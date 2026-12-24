@@ -942,3 +942,20 @@ La cuantificación de calcio valvular sin contraste queda como componente opcion
 4. ACR, *Head Trauma*: la TAC craneal sin contraste es la adquisición inicial habitual cuando está indicada; CTA/CTV son estudios vasculares específicos según sospecha. https://acsearch.acr.org/docs/69481/Narrative/
 
 **Alcance:** esta tanda no valida todas las plantillas neuro-CT. Continúa pendiente la revisión individual del resto del catálogo CT y, en particular, la distinción de protocolos temporales, faciales, espinales y musculoesqueléticos.
+
+
+## Tanda 29 — CT musculoesquelética y columna
+
+**Resultado:** una plantilla existente se separó por objetivo clínico en dos definiciones (planificación preoperatoria vs. complicaciones de prótesis), añadiendo una plantilla activa nueva; además se corrigió la plantilla CT de trauma espinal. El catálogo pasa de 440 a **441 definiciones**, con **366 activas** y 75 inactivas.
+
+### Correcciones y separación
+- **TAC Articular para Planificación Preoperatoria (Anatomía Ósea)** (UUID conservado: `ae3bbcc1-ec01-4775-a696-892037160dd9`): se limitó a articulación nativa y planificación ósea. Se eliminaron los hallazgos protésicos mezclados. Las mediciones deben corresponder a la articulación y método de referencia, no aplicar un único conjunto de métricas a hombro, cadera, rodilla y tobillo.
+- **Nueva: TAC de Prótesis Articular (Aflojamiento / Osteólisis / Fractura Periprotésica)** (`f1a0c003-0001-4000-8000-000000000002`): plantilla distinta para prótesis ya implantadas, con valoración de componentes, alineación, líneas radiolúcidas, osteólisis, migración, fractura periprotésica y artefactos. Se aclara que el contraste IV no es rutinario para aflojamiento y que la CT no excluye infección ni evalúa todos los tejidos blandos.
+- **TAC de Columna por Trauma** (`c8d53135-230d-415d-99cd-4069e4f03986`): se especificó la limitación de CT para lesión ligamentosa, medular o radicular; no se debe declarar excluida por una CT ósea. Se separa la CTA ante sospecha vascular y se indica la RM como estudio complementario pertinente ante sospecha de lesión neural/ligamentosa.
+
+### Fuentes externas contrastadas
+1. ACR, *Acute Spinal Trauma* (revisión 2024): CT sin contraste es la imagen inicial en escenarios de trauma espinal de alto riesgo; ante sospecha de lesión ligamentosa, medular o radicular, la RM del área de interés es la siguiente modalidad apropiada. https://acsearch.acr.org/docs/69359/Narrative/
+2. ACR, *Acute Shoulder Pain* (revisión 2024): CT sin contraste es apropiada para caracterizar fracturas complejas o fracturas ocultas seleccionadas, mientras que la evaluación inicial depende de radiografías y contexto clínico. https://acsearch.acr.org/docs/69433/Narrative/
+3. ACR, *Imaging After Shoulder Arthroplasty* (actualización 2026): CT con reducción de artefacto metálico puede caracterizar componentes, stock óseo, líneas radiolúcidas, osteólisis, migración y fracturas periprotésicas; el contraste IV no suele mejorar la evaluación del aflojamiento. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=224
+
+**Límite:** la plantilla preoperatoria solicita mediciones específicas según articulación, pero no prescribe un único método universal de planificación ni calcula automáticamente el tamaño de implantes. La revisión no certifica parámetros de adquisición de un equipo concreto.
