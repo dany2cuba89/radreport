@@ -1031,3 +1031,20 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 4. SNMMI, *Appropriate Use Criteria for the Use of Nuclear Medicine in Musculoskeletal Infection Imaging*: selección de modalidades en osteomielitis complicada e infección de material ortopédico. https://pmc.ncbi.nlm.nih.gov/articles/PMC8612196/
 
 **Límite:** esta tanda no valida todavía los protocolos de gammagrafía hepatoesplénica, oncología ni terapia metabólica; permanecen pendientes de cotejo.
+
+
+## Tanda 33 — Medicina Nuclear: gammagrafía hepatoesplénica y pool sanguíneo
+
+**Resultado:** se separaron dos procedimientos que compartían una plantilla paraguas. Se añadió una plantilla de gammagrafía hepatoesplénica con coloide, se corrigió la plantilla de pool sanguíneo con eritrocitos autólogos para hemangioma y se retiró del selector el registro combinado. Cambio neto: **+1 definición y −0 plantillas activas**.
+
+### Cambios
+- `c19e56a8-fd60-4d30-a93d-41acd662e437`: inactiva para nuevos estudios; mezclaba Tc-99m sulfuro coloidal y eritrocitos marcados.
+- `6e3a4ca7-5272-4579-8c7d-941e38a576af`: conservada activa y limitada a pool sanguíneo hepático con eritrocitos autólogos marcados para caracterización de hemangioma. Se retiraron afirmaciones no sustentadas sobre FNH y recomendaciones automáticas de seguimiento/biopsia.
+- `f1a0c006-0001-4000-8000-000000000001`: nueva **Gammagrafía Hepatoesplénica con Coloide (Tc-99m Sulfuro Coloidal)**, con distribución reticuloendotelial, tamaño/morfología y posible desplazamiento coloidal.
+
+### Fuentes externas contrastadas
+1. ACR–ACNM–SNMMI–SPR, *Practice Parameter for the Performance of Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy*: indicaciones, adquisición con coloide y estudios de eritrocitos marcados para hemangioma. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
+2. ACR–SNM–SPR, *Practice Guideline for the Performance of Liver and Spleen Scintigraphy*: distribución del Tc-99m sulfuro coloidal, tiempos de adquisición, pool sanguíneo con RBC y límites de interpretación. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2010/Liver_Spleen_Scintigraphy_1382731942520_6.pdf
+3. EANM, *Technologists’ Guide*, sección de imagen hepatoesplénica: indicaciones de coloide y eritrocitos dañados/marcados, con separación por objetivo. https://eanm.org/wp-content/uploads/2024/06/EANM_2023_TechGuide.pdf
+
+**Límite:** esta tanda no valida todavía las plantillas oncológicas ni de terapia metabólica.
