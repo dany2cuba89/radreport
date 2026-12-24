@@ -715,12 +715,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Cerebral (Simple / Contraste)",
+    "name": "RM Cerebral de Ictus (DWI / FLAIR / SWI)",
     "modality": "MR",
     "id": "3aaa2fdb-814a-4f75-a02c-efb7ce465870",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Resonancia magnética de encéfalo",
+    "description": "Protocolo rápido para sospecha de isquemia cerebral; MRA/PWI se añaden solo si no retrasan el circuito urgente.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -845,12 +845,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Cerebral - Flujo Liquido (Cisternografía / Flujo CSF)",
+    "name": "RM Cine de Flujo de LCR (Fase-Contraste)",
     "modality": "MR",
     "id": "bb399104-2010-442b-9989-c0a3625a9996",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Flujo Liquido (Cisternografía / Flujo CSF)",
+    "description": "Estudio dinámico cine de flujo de LCR, principalmente acueductal; cisternografía para fuga de LCR se informa en plantilla separada.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1040,12 +1040,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Cerebral - Protocolo Epilepsia / Demencia / Esclerosis Múltiple",
+    "name": "RM Cerebral Multimodal (plantilla paraguas retirada)",
     "modality": "MR",
     "id": "39bcd97c-48a1-4c93-bd1d-451bbfecbbd6",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "RMN cerebral con secuencias dedicadas (3D T1, FLAIR, DWI, SWI, etc.)",
+    "description": "Registro histórico inactivo: combinaba protocolos de epilepsia, demencia y EM con secuencias distintas; existen plantillas dedicadas.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1098,7 +1098,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1300,12 +1300,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Cerebral Simple + Contraste (Completa)",
+    "name": "RM Cerebral sin y con Contraste (Lesión / Infección / Tumor)",
     "modality": "MR",
     "id": "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral Simple + Contraste (Completa)",
+    "description": "RM cerebral completa pre y postgadolinio para caracterización de lesión, infección o neoplasia; protocolos específicos de epilepsia, EM y tumor se mantienen separados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1365,12 +1365,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Cerebral con Contraste (Post-Gadolinio)",
+    "name": "RM Cerebral con Contraste (Meninges / Pares Craneales / Lesión)",
     "modality": "MR",
     "id": "44c0ec85-c107-45bd-b0b4-030b11fee599",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral con Contraste (Post-Gadolinio)",
+    "description": "RM cerebral pre y postgadolinio para evaluación de lesión, meninges o pares craneales; venografía y angiografía requieren protocolos dedicados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4588,6 +4588,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con evaluación hormonal y contexto clínico. La necesidad de seguimiento, PET/CT, biopsia o valoración quirúrgica depende de tamaño, características, antecedentes y guías endocrinológicas; no recomendar procedimientos automáticamente. Excluir feocromocitoma antes de biopsia según protocolo clínico.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_audit"
+  },
+  {
+    "id": "f5b6c7d8-e9f0-4a12-b3c4-d5e6f708192a",
+    "name": "RM Cisternografía (Fuga de LCR / Base de Cráneo)",
+    "modality": "MR",
+    "body_part": "BASE DE CRANEO",
+    "version": "1.0",
+    "description": "Secuencias 3D fuertemente T2 para evaluar posible fuga de LCR y comunicación con senos/nasofaringe; no equivale a cine de flujo ni a mielografía dinámica.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM de base de cráneo/cisternografía no invasiva con secuencia 3D isotrópica fuertemente T2 de alta resolución (CISS/FIESTA/SPACE u otra equivalente), reconstrucciones multiplanares y T2/FLAIR/T1 convencionales; T1 postgadolinio si se requiere valorar paquimeninge o inflamación. Incluir senos paranasales y base craneal según sitio sospechado. No administrar gadolinio intratecal de rutina; su uso es off-label y no es primera línea.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir defecto óseo visible en base craneal (correlacionar con CT), meningocele/encefalocele, trayecto de LCR hacia seno/nasofaringe/oído medio, líquido en cavidad adyacente, engrosamiento paquimeníngeo y signos de hipotensión intracraneal. Localizar lado, nivel y continuidad demostrable. Señalar si no se visualiza sitio de fuga; MRI negativa no excluye fuga intermitente.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fuga de LCR [demostrada/sospechada/no localizada], con posible sitio en [localización], defecto óseo/encefalocele asociado [sí/no/no evaluable]. Explicitar limitaciones y si la técnica no permite localización definitiva.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica y beta-2 transferrina si existe rinorrea/otorrea. Si persiste alta sospecha y MRI no localiza la fuga, discutir CT de alta resolución para defecto óseo y mielografía dinámica/DSM/CTM con equipo especializado. No recomendar cisternografía radionúclida ni gadolinio intratecal como primera línea.",
         "order": 3
       }
     ],
