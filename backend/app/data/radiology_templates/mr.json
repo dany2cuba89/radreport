@@ -3185,12 +3185,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Multiparamétrica Próstata (mpMRI - PI-RADS v2.1) / Biopsia Fusión / Vigilancia Activa",
+    "name": "RM de Próstata para Biopsia Dirigida (Mapeo de Lesiones)",
     "modality": "MR",
     "id": "91b5fb30-208d-430c-88ca-8ba82807d71c",
     "body_part": "PROSTÁTICA",
     "version": "1.0",
-    "description": "mpMRI prostática completa T2/DWI/ADC/DCE",
+    "description": "mpMRI prebiopsia con localización sectorial y datos para fusión RM-ecografía; la biopsia es un procedimiento separado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3250,12 +3250,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Multiparamétrica de Próstata (mpMRI)",
+    "name": "RM Multiparamétrica de Próstata (Diagnóstico / PI-RADS v2.1)",
     "modality": "MR",
     "id": "c98e4348-63e0-4360-b932-505b838aa283",
     "body_part": "PROSTÁTICA",
     "version": "1.0",
-    "description": "RMN prostática T2, DWI/ADC, DCE, espectroscopía opcional",
+    "description": "mpMRI de próstata en paciente sin tratamiento radical previo para detección/localización de cáncer clínicamente significativo.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3315,12 +3315,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Pélvica - Prostática (mpMRI PI-RADS v2.1 / Biopsia Fusión / Vigilancia Activa)",
+    "name": "RM de Próstata en Vigilancia Activa (PI-RADS / PRECISE)",
     "modality": "MR",
     "id": "3f084798-38a3-44a8-8009-1abb77f4136b",
     "body_part": "PRÓSTATA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Pélvica - Prostática (mpMRI PI-RADS v2.1 / Biopsia Fusión / Vigilancia Activa)",
+    "description": "Seguimiento por MRI de cáncer prostático localizado no tratado radicalmente; requiere comparación con MRI basal y correlación con PSA/biopsia.",
     "defaults": {
       "Técnica": {
         "required": true,
