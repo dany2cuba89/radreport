@@ -1790,3 +1790,27 @@ La revisión encontró tres preguntas clínicas que requieren protocolos diferen
 3. Gornik HL, et al. *2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease*. Circulation. 2024;149:e1313–e1410. Recomienda mapeo ecográfico de safena mayor en CLTI candidata a revascularización; el mapeo documenta permeabilidad, diámetro, longitud y ramas/trombosis, y puede incluir safena menor y venas de miembro superior como conductos alternativos. DOI: 10.1161/CIR.0000000000001251. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251
 
 **Límites:** TVP aguda, reflujo crónico y mapeo de conducto son exámenes con indicaciones, posición, maniobras y resultados distintos. No se usa una plantilla de reflujo para excluir TVP, ni el mapeo preoperatorio determina por sí solo la selección final del conducto. No se imponen diámetros mínimos universales ni se recomienda una intervención desde el informe.
+
+
+## Tanda 66 — TVP de miembro superior y mapeo preoperatorio para acceso de hemodiálisis
+
+La revisión distingue el dúplex de trombosis/permeabilidad de miembro superior, la cartografía preoperatoria para crear un acceso arteriovenoso y el estudio de una FAV/AVG ya creada. Son preguntas clínicas y protocolos diferentes; no se reutiliza la plantilla de TVP para seleccionar venas ni la de maduración para el mapeo preoperatorio.
+
+### 1. TVP y permeabilidad de miembro superior
+- Se conserva el UUID `00375965-157a-4ffb-a546-b9316f947640` y se amplía la técnica a yugular interna, subclavia, axilar, braquiales, cefálica y basílica; venas del antebrazo según indicación.
+- Se explicita que la compresión se realiza solo donde sea anatómicamente posible; en subclavia/segmentos centrales se valoran color y espectro. En estudios unilaterales se comparan espectros subclavios derecho e izquierdo.
+- Se incorporan contexto de catéter/PICC y electrodos, trombosis asociada, colaterales y signos indirectos de obstrucción central. Se advierte que la ecografía no visualiza adecuadamente todo el territorio braquiocefálico/cava superior y no excluye obstrucción central cuando este no es evaluable.
+
+### 2. Mapeo preoperatorio para acceso de hemodiálisis
+- Se añade `2d8b7a61-4c93-4e20-9f15-6a7b8c9d0e31`: **Eco-Doppler de Mapeo Venoso Preoperatorio para Acceso de Hemodiálisis (FAV/AVG)**.
+- Cartografía por separado de cefálica, basílica, mediana cubital/perforante, braquiales y axilar, con medidas segmentarias de diámetro interno, profundidad, distensibilidad con torniquete, longitud continua utilizable, trayecto, ramas, variantes, trombosis y cambios de pared.
+- Incluye antecedentes que modifican la planificación (PICC/CVC, marcapasos/electrodos, venopunciones, cirugía y accesos previos) y evaluación arterial dirigida de inflow cuando esté solicitada/protocolizada, sin presentarla como estudio arterial completo.
+- No fija un diámetro mínimo universal ni declara aptitud quirúrgica por una medida aislada. La sospecha de enfermedad central se señala como limitación ecográfica y puede requerir venografía/otra modalidad.
+
+### Fuentes externas contrastadas
+1. ACR–AIUM–SRU. *Practice Parameter for the Performance of Ultrasound Vessel Mapping Prior to Dialysis Access Creation*. Parámetros de mapeo venoso: trayecto cefálico/basílico, compresibilidad, permeabilidad, diámetro interno, profundidad, longitud y distensión con torniquete. https://onlinelibrary.wiley.com/doi/10.1002/jum.15876
+2. IAC. *Standards and Guidelines for Vascular Testing Accreditation*, abril de 2025, sección 4.7.4B–4.7.6B: cobertura del dúplex venoso de miembro superior, espectros subclavios bilaterales en estudio unilateral y requisitos de mapeo venoso (permeabilidad y diámetro). https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf
+3. Lok CE, et al. *KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update*. Recomendaciones 7.3–7.6: mapeo ecográfico selectivo según riesgo, venografía si se sospecha estenosis central y ausencia de diámetro mínimo universal; vasos <2 mm requieren evaluación cuidadosa de calidad/factibilidad. https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf
+4. *Hemodialysis Access: US for Preprocedural Mapping and Evaluation of Maturity and Access Dysfunction*. Radiographics. 2023. Técnica de mapeo arterial/venoso, posición, torniquete, mediciones y limitaciones de visualización central. https://pmc.ncbi.nlm.nih.gov/articles/PMC10772307/
+
+**Límites:** el mapeo preoperatorio no diagnostica maduración ni disfunción de una fístula ya creada; el dúplex de TVP no sustituye la cartografía quirúrgica; la evaluación de venas centrales por ecografía es limitada. Los diámetros se informan como mediciones, no como decisión quirúrgica automática.
