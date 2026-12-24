@@ -5216,7 +5216,7 @@
   {
     "name": "Venografía-RM del Sistema Venoso Central e Iliocavo",
     "modality": "MR",
-    "id": "f1a0c002-0001-4000-8000-000000000005",
+    "id": "f1a0c002-0001-4000-8000-000000000007",
     "body_part": "VASCULAR VENOSA CENTRAL",
     "version": "1.0",
     "description": "Evaluación dirigida de venas braquiocefálicas, vena cava superior, vena cava inferior y ejes ilíacos para sospecha de trombosis, estenosis, obstrucción, compresión extrínseca, anomalías o planificación. Seleccionar y documentar el territorio realmente cubierto; no sustituye protocolos específicos de venas pulmonares o sistema portal.",
@@ -5281,7 +5281,7 @@
   {
     "name": "RM del Sistema Venoso Portal y Hepático",
     "modality": "MR",
-    "id": "f1a0c002-0001-4000-8000-000000000006",
+    "id": "f1a0c002-0001-4000-8000-000000000008",
     "body_part": "VASCULAR PORTAL-HEPÁTICA",
     "version": "1.0",
     "description": "Evaluación por RM del sistema portal, esplénico, mesentérico y venas hepáticas para caracterizar trombosis, extensión, transformación cavernomatosa, permeabilidad y posibles causas tumorales o complicaciones portales.",
