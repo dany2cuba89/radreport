@@ -1110,7 +1110,7 @@
     "id": "0649002a-4cf2-4c3b-a7f5-880d3e80bc26",
     "body_part": "ONCOLÓGICO",
     "version": "1.0",
-    "description": "Gammagrafía oncológica / inmunogammagrafía / MIBG",
+    "description": "Gammagrafía oncológica / inmunogammagrafía / MIBG INACTIVA para nuevos estudios: Plantilla paraguas retirada: combinaba MIBI mamario, rastreo con I-131, MIBG e inmunogammagrafía con anticuerpos; además duplicaba territorios y preguntas clínicas diferentes. La linfocintigrafía de ganglio centinela tiene plantilla propia. No se conserva como protocolo recomendado el MIBI mamario ni la inmunogammagrafía histórica. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1163,7 +1163,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1175,7 +1175,7 @@
     "id": "fa0d057f-b4b1-43a8-a8a7-d6d1aef822c3",
     "body_part": "ONCOLÓGICO",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Oncológica (MIBI Mamaria / Ganglios Centinela / MIBG Neuroendocrino / Octreoscan / FDG-PET)",
+    "description": "Plantilla estándar para Gammagrafía Oncológica (MIBI Mamaria / Ganglios Centinela / MIBG Neuroendocrino / Octreoscan / FDG-PET) INACTIVA para nuevos estudios: Plantilla paraguas retirada: mezclaba PET de receptores de somatostatina, Octreoscan, FDG-PET, MIBG y ganglio centinela. SSTR-PET, FDG-PET, MIBG y linfocintigrafía responden a indicaciones y protocolos distintos. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1228,7 +1228,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1630,7 +1630,7 @@
     "id": "5bd33f78-45d6-4db9-b518-304903f3b4a1",
     "body_part": "TERAPIA",
     "version": "1.0",
-    "description": "Plantilla estándar para Terapia Metabólica (I-131 Tiroides / Lu-177 DOTATATE / Ra-223 Ósea / Y-90 Radioembolización)",
+    "description": "Plantilla estándar para Terapia Metabólica (I-131 Tiroides / Lu-177 DOTATATE / Ra-223 Ósea / Y-90 Radioembolización) INACTIVA para nuevos estudios: Plantilla paraguas retirada: mezclaba I-131, Lu-177 DOTATATE, Ra-223 y radioembolización Y-90, tratamientos con indicaciones, vías de administración, preparación, monitorización y dosimetría no intercambiables. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1683,7 +1683,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -2604,6 +2604,526 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con función hepática, antecedentes y estudios anatómicos. Si existe lesión focal indeterminada, considerar caracterización con modalidad apropiada (ecografía, TC o RM).",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "PET/TC de Receptores de Somatostatina (68Ga / 64Cu-DOTATATE)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000001",
+    "body_part": "ONCOLOGÍA NEUROENDOCRINA",
+    "version": "1.0",
+    "description": "Estudio PET dirigido a expresión de receptores de somatostatina en tumores neuroendocrinos; modalidad preferente frente a gammagrafía SPECT con In-111 pentetreótido cuando está disponible y es apropiada.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "PET/TC con trazador SSTR [68Ga-DOTATATE / 64Cu-DOTATATE u otro aprobado]. Registrar actividad, hora de administración, intervalo hasta adquisición, cobertura, preparación, glucemia si procede, contraste y estudios comparativos. Documentar tratamiento con análogos de somatostatina y su intervalo respecto al estudio."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Correlacionar con TC/RM y, si existe, FDG-PET. No asignar Krenning de SPECT a PET sin aclarar el método."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos compatibles con enfermedad [SSTR-positiva / heterogénea / sin expresión demostrable] en [sitios], con extensión [ ]. La captación apoya expresión del blanco terapéutico, pero no sustituye histología ni gradación tumoral."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con anatomía, histología, grado y contexto clínico. Si se considera PRRT, valorar elegibilidad en equipo multidisciplinario y conforme al protocolo terapéutico vigente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "PET/TC con trazador SSTR [68Ga-DOTATATE / 64Cu-DOTATATE u otro aprobado]. Registrar actividad, hora de administración, intervalo hasta adquisición, cobertura, preparación, glucemia si procede, contraste y estudios comparativos. Documentar tratamiento con análogos de somatostatina y su intervalo respecto al estudio.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Correlacionar con TC/RM y, si existe, FDG-PET. No asignar Krenning de SPECT a PET sin aclarar el método.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos compatibles con enfermedad [SSTR-positiva / heterogénea / sin expresión demostrable] en [sitios], con extensión [ ]. La captación apoya expresión del blanco terapéutico, pero no sustituye histología ni gradación tumoral.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con anatomía, histología, grado y contexto clínico. Si se considera PRRT, valorar elegibilidad en equipo multidisciplinario y conforme al protocolo terapéutico vigente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía con 123I-MIBG (Feocromocitoma / Paraganglioma / Neuroblastoma)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000002",
+    "body_part": "TUMORES NEUROENDOCRINOS",
+    "version": "1.0",
+    "description": "Imagen funcional noradrenérgica para tumores MIBG-avid; no es intercambiable con PET SSTR ni con FDG-PET.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Administración de [123I-MIBG] según ficha técnica y protocolo. Registrar actividad, preparación y bloqueo tiroideo cuando corresponda, medicación interferente revisada, intervalo de adquisición (habitualmente alrededor de 24 h), imágenes planares de cuerpo entero y SPECT/TC de regiones de interés."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir distribución fisiológica, focos de captación anómala, localización anatómica, número, tamaño y correlación SPECT/TC. Documentar enfermedad primaria y metastásica, captación relativa y comparación con estudios previos. Señalar limitaciones por lesiones pequeñas o biología MIBG-no ávida."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-avid en [localización], con extensión [ ]. Un estudio negativo no excluye tumor neuroendocrino ni enfermedad no MIBG-avid."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con bioquímica, genética, TC/RM y contexto clínico. Si se contempla terapia con 131I-MIBG, confirmar captación suficiente y elegibilidad en equipo especializado."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración de [123I-MIBG] según ficha técnica y protocolo. Registrar actividad, preparación y bloqueo tiroideo cuando corresponda, medicación interferente revisada, intervalo de adquisición (habitualmente alrededor de 24 h), imágenes planares de cuerpo entero y SPECT/TC de regiones de interés.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir distribución fisiológica, focos de captación anómala, localización anatómica, número, tamaño y correlación SPECT/TC. Documentar enfermedad primaria y metastásica, captación relativa y comparación con estudios previos. Señalar limitaciones por lesiones pequeñas o biología MIBG-no ávida.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-avid en [localización], con extensión [ ]. Un estudio negativo no excluye tumor neuroendocrino ni enfermedad no MIBG-avid.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con bioquímica, genética, TC/RM y contexto clínico. Si se contempla terapia con 131I-MIBG, confirmar captación suficiente y elegibilidad en equipo especializado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "PET/TC Oncológico con 18F-FDG",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000003",
+    "body_part": "ONCOLOGÍA",
+    "version": "1.0",
+    "description": "Evaluación metabólica oncológica para indicaciones apropiadas; plantilla distinta de PET/TC FDG en infección/inflamación y de PET SSTR.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "PET/TC con [18F]-FDG. Documentar indicación y pregunta clínica, glucemia, ayuno, actividad, intervalo inyección-adquisición, cobertura, contraste, equipo/reconstrucción y estudios comparativos. Registrar tratamientos recientes y condiciones que puedan alterar captación."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir lesiones por localización anatómica, tamaño en TC, intensidad/patrón de captación y SUV cuando proceda. Comparar con fondo de referencia y estudios previos con protocolos comparables. Registrar enfermedad nueva, respuesta mixta, hallazgos incidentales y limitaciones; indicar escala específica (p. ej. Deauville) solo cuando aplique."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos [sin evidencia metabólica / compatibles con enfermedad metabólicamente activa / indeterminados] en [localización]. Evolución [respuesta / estabilidad / progresión / respuesta mixta] respecto a [estudio y fecha], según criterios apropiados a la neoplasia."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con histología y modalidad anatómica. Si se utiliza para respuesta, mantener criterios y métodos comparables; no interpretar SUV aislado como diagnóstico ni aplicar Deauville fuera de su indicación."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "PET/TC con [18F]-FDG. Documentar indicación y pregunta clínica, glucemia, ayuno, actividad, intervalo inyección-adquisición, cobertura, contraste, equipo/reconstrucción y estudios comparativos. Registrar tratamientos recientes y condiciones que puedan alterar captación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir lesiones por localización anatómica, tamaño en TC, intensidad/patrón de captación y SUV cuando proceda. Comparar con fondo de referencia y estudios previos con protocolos comparables. Registrar enfermedad nueva, respuesta mixta, hallazgos incidentales y limitaciones; indicar escala específica (p. ej. Deauville) solo cuando aplique.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [sin evidencia metabólica / compatibles con enfermedad metabólicamente activa / indeterminados] en [localización]. Evolución [respuesta / estabilidad / progresión / respuesta mixta] respecto a [estudio y fecha], según criterios apropiados a la neoplasia.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con histología y modalidad anatómica. Si se utiliza para respuesta, mantener criterios y métodos comparables; no interpretar SUV aislado como diagnóstico ni aplicar Deauville fuera de su indicación.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Rastreo Corporal con Radioyodo (123I / 131I) en Cáncer Diferenciado de Tiroides",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000004",
+    "body_part": "TIROIDES / ONCOLOGÍA",
+    "version": "1.0",
+    "description": "Imagen diagnóstica preterapéutica o seguimiento con radioyodo en cáncer diferenciado de tiroides; separar del informe de administración terapéutica de I-131.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicar contexto [diagnóstico / seguimiento / preterapéutico], preparación [TSH recombinante / retirada hormonal], radiofármaco [123I / baja actividad de 131I], actividad, fecha/hora, intervalo de adquisición y cobertura. Documentar tiroglobulina/anticuerpos, cirugía y radioyodo previo si disponibles. SPECT/TC focal si realizado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución de actividad en lecho tiroideo, cuello, mediastino y resto del cuerpo; describir focos, intensidad, localización y correlación SPECT/TC. Distinguir captación fisiológica, contaminación y hallazgos sospechosos. Comparar con rastreos previos y correlacionar con Tg/anti-Tg."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Rastreo [sin captación anómala / con captación en lecho tiroideo / sospechoso de enfermedad locorregional o a distancia / indeterminado]. La captación debe correlacionarse con anatomía y bioquímica; no atribuir automáticamente todo foco a metástasis."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con ecografía cervical, Tg/anti-Tg y riesgo dinámico. Si se administra I-131 terapéutico, realizar y documentar por separado el rastreo posterapéutico con la actividad administrada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicar contexto [diagnóstico / seguimiento / preterapéutico], preparación [TSH recombinante / retirada hormonal], radiofármaco [123I / baja actividad de 131I], actividad, fecha/hora, intervalo de adquisición y cobertura. Documentar tiroglobulina/anticuerpos, cirugía y radioyodo previo si disponibles. SPECT/TC focal si realizado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución de actividad en lecho tiroideo, cuello, mediastino y resto del cuerpo; describir focos, intensidad, localización y correlación SPECT/TC. Distinguir captación fisiológica, contaminación y hallazgos sospechosos. Comparar con rastreos previos y correlacionar con Tg/anti-Tg.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Rastreo [sin captación anómala / con captación en lecho tiroideo / sospechoso de enfermedad locorregional o a distancia / indeterminado]. La captación debe correlacionarse con anatomía y bioquímica; no atribuir automáticamente todo foco a metástasis.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecografía cervical, Tg/anti-Tg y riesgo dinámico. Si se administra I-131 terapéutico, realizar y documentar por separado el rastreo posterapéutico con la actividad administrada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Terapia con 131I (Ablación / Tratamiento de Cáncer Diferenciado de Tiroides)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000005",
+    "body_part": "TERAPIA RADIONUCLÍDICA",
+    "version": "1.0",
+    "description": "Registro de administración terapéutica de radioyodo; no combinar con rastreo diagnóstico ni con otros radiofármacos terapéuticos.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y objetivo [ablación de remanente / adyuvancia / tratamiento de enfermedad conocida]. Documentar evaluación de riesgo, preparación y estimulación de TSH, embarazo/lactancia descartados según protocolo, actividad prescrita y administrada, vía, fecha, consentimiento, instrucciones de radioprotección y incidencias."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Actividad prescrita [ ] y realmente administrada [ ]; vía [oral], lote [ ], residuo/medición si aplica. Tolerancia, vómitos, extravasación si procede y medidas de radioprotección entregadas. Dosimetría [si realizada] y datos clínicos relevantes."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Administración de 131I [completada / parcial / no administrada] para [objetivo], con [incidencias / sin incidencias inmediatas]. Este informe documenta la terapia y no sustituye al rastreo posterapéutico."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Planificar rastreo corporal posterapéutico conforme al protocolo, habitualmente dentro de los días posteriores a la administración. Seguimiento con endocrinología/medicina nuclear, Tg/anti-Tg y controles indicados."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y objetivo [ablación de remanente / adyuvancia / tratamiento de enfermedad conocida]. Documentar evaluación de riesgo, preparación y estimulación de TSH, embarazo/lactancia descartados según protocolo, actividad prescrita y administrada, vía, fecha, consentimiento, instrucciones de radioprotección y incidencias.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Actividad prescrita [ ] y realmente administrada [ ]; vía [oral], lote [ ], residuo/medición si aplica. Tolerancia, vómitos, extravasación si procede y medidas de radioprotección entregadas. Dosimetría [si realizada] y datos clínicos relevantes.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración de 131I [completada / parcial / no administrada] para [objetivo], con [incidencias / sin incidencias inmediatas]. Este informe documenta la terapia y no sustituye al rastreo posterapéutico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Planificar rastreo corporal posterapéutico conforme al protocolo, habitualmente dentro de los días posteriores a la administración. Seguimiento con endocrinología/medicina nuclear, Tg/anti-Tg y controles indicados.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Terapia con 177Lu-DOTATATE (PRRT)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000006",
+    "body_part": "TERAPIA RADIONUCLÍDICA",
+    "version": "1.0",
+    "description": "Terapia con radionúclido dirigido a receptores de somatostatina para tumores neuroendocrinos SSTR-positivos; cada ciclo se documenta por separado.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y evidencia de expresión SSTR en imagen; evaluación multidisciplinaria. Registrar ciclo [n/total], actividad prescrita/administrada, producto/lote, fecha, aminoácidos nefroprotectores, premedicación, acceso IV, función renal, hemograma, función hepática y consentimiento. Documentar desviaciones del protocolo."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Administración y actividad residual, tolerancia, incidencias/extravasación. Protección renal con aminoácidos [inicio/duración], hidratación y diuresis según protocolo. Imágenes posterapia [si realizadas] y biodistribución; dosimetría [si validada]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Administración del ciclo [n] de PRRT [completada / interrumpida / no administrada]. No inferir respuesta tumoral a partir de imágenes posterapia aisladas."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Seguimiento hematológico, renal y hepático antes del siguiente ciclo; registrar toxicidades y reevaluación multidisciplinaria. Ajustes o suspensión solo según protocolo vigente y equipo tratante."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y evidencia de expresión SSTR en imagen; evaluación multidisciplinaria. Registrar ciclo [n/total], actividad prescrita/administrada, producto/lote, fecha, aminoácidos nefroprotectores, premedicación, acceso IV, función renal, hemograma, función hepática y consentimiento. Documentar desviaciones del protocolo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración y actividad residual, tolerancia, incidencias/extravasación. Protección renal con aminoácidos [inicio/duración], hidratación y diuresis según protocolo. Imágenes posterapia [si realizadas] y biodistribución; dosimetría [si validada].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración del ciclo [n] de PRRT [completada / interrumpida / no administrada]. No inferir respuesta tumoral a partir de imágenes posterapia aisladas.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Seguimiento hematológico, renal y hepático antes del siguiente ciclo; registrar toxicidades y reevaluación multidisciplinaria. Ajustes o suspensión solo según protocolo vigente y equipo tratante.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Terapia con 223Ra-Dicloruro (Metástasis Óseas de Cáncer de Próstata)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000007",
+    "body_part": "TERAPIA RADIONUCLÍDICA",
+    "version": "1.0",
+    "description": "Terapia alfa dirigida a metástasis óseas en el contexto clínico aprobado; no es tratamiento genérico para metástasis óseas de cualquier tumor.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Confirmar indicación oncológica y ausencia de contraindicaciones según ficha técnica vigente. Registrar ciclo [n/6], peso, actividad prescrita y administrada, lote, fecha, vía IV, hemograma reciente, consentimiento, estado clínico y tratamiento concomitante relevante."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Actividad administrada y residual, permeabilidad de vía, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma y fecha, síntomas, eventos adversos y medicación concomitante. Imágenes posteriores solo si se realizaron por indicación específica."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Administración de 223Ra [completada / diferida / no administrada], ciclo [n/6], para indicación documentada. Este informe no constituye evaluación de respuesta radiológica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Control de hemograma antes de cada ciclo y seguimiento clínico. Registrar toxicidad hematológica y coordinación con oncología/urología; cumplir ficha técnica y recomendaciones locales de radioprotección."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Confirmar indicación oncológica y ausencia de contraindicaciones según ficha técnica vigente. Registrar ciclo [n/6], peso, actividad prescrita y administrada, lote, fecha, vía IV, hemograma reciente, consentimiento, estado clínico y tratamiento concomitante relevante.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Actividad administrada y residual, permeabilidad de vía, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma y fecha, síntomas, eventos adversos y medicación concomitante. Imágenes posteriores solo si se realizaron por indicación específica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración de 223Ra [completada / diferida / no administrada], ciclo [n/6], para indicación documentada. Este informe no constituye evaluación de respuesta radiológica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Control de hemograma antes de cada ciclo y seguimiento clínico. Registrar toxicidad hematológica y coordinación con oncología/urología; cumplir ficha técnica y recomendaciones locales de radioprotección.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radioembolización Hepática con Microesferas de 90Y (Planificación / Tratamiento / Verificación)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000008",
+    "body_part": "TERAPIA LOCORREGIONAL HEPÁTICA",
+    "version": "1.0",
+    "description": "Procedimiento multidisciplinario de radiología intervencionista y medicina nuclear; diferenciar mapeo pretratamiento, administración y verificación postratamiento.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Fase [mapeo / tratamiento]. Documentar producto [resina / vidrio], angiografía y posición de catéter, ramas embolizadas, actividad prescrita, método de dosimetría, Tc-99m MAA y distribución, fracción de shunt pulmonar, volúmenes tumorales/hepáticos y plan de tratamiento. En terapia, registrar actividad calibrada, residuo, sitio de infusión y datos de procedimiento."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución prevista o real de microesferas; imágenes postratamiento [90Y PET/CT / SPECT/CT] y calidad cuantitativa. Documentar cobertura tumoral, dosis absorbida estimada, exposición hepática no tumoral y extrahepática, shunt y posibles focos fuera del objetivo. Identificar método de reconstrucción/dosimetría y limitaciones."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Fase [completada / parcial / no realizada]. Distribución postratamiento [concordante / discordante] con el plan, con [hallazgos de actividad fuera del objetivo / sin evidencia de ello]. Dosimetría interpretada según método documentado; no equiparar estudio de mapeo con distribución real final."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Seguimiento clínico, bioquímico y por imagen conforme al protocolo hepático. Comunicar hallazgos extrahepáticos o desviaciones de distribución al equipo tratante; documentar complicaciones y plan de reevaluación."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fase [mapeo / tratamiento]. Documentar producto [resina / vidrio], angiografía y posición de catéter, ramas embolizadas, actividad prescrita, método de dosimetría, Tc-99m MAA y distribución, fracción de shunt pulmonar, volúmenes tumorales/hepáticos y plan de tratamiento. En terapia, registrar actividad calibrada, residuo, sitio de infusión y datos de procedimiento.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución prevista o real de microesferas; imágenes postratamiento [90Y PET/CT / SPECT/CT] y calidad cuantitativa. Documentar cobertura tumoral, dosis absorbida estimada, exposición hepática no tumoral y extrahepática, shunt y posibles focos fuera del objetivo. Identificar método de reconstrucción/dosimetría y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fase [completada / parcial / no realizada]. Distribución postratamiento [concordante / discordante] con el plan, con [hallazgos de actividad fuera del objetivo / sin evidencia de ello]. Dosimetría interpretada según método documentado; no equiparar estudio de mapeo con distribución real final.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Seguimiento clínico, bioquímico y por imagen conforme al protocolo hepático. Comunicar hallazgos extrahepáticos o desviaciones de distribución al equipo tratante; documentar complicaciones y plan de reevaluación.",
         "order": 3
       }
     ],
