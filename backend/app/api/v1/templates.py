@@ -67,9 +67,13 @@ async def get_template(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(get_current_active_user)
 ):
+    builtin = get_builtin_template(str(template_id))
+    if builtin:
+        return TemplateResponse.model_validate(builtin)
+
     result = await db.execute(select(Template).where(Template.id == template_id))
     template = result.scalar_one_or_none()
-    if not template:
+    if not template or template.created_by is None:
         raise HTTPException(status_code=404, detail="Plantilla no encontrada")
     return TemplateResponse.model_validate(template)
 
@@ -97,10 +101,13 @@ async def update_template(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(require_role(UserRole.ESPECIALISTA, UserRole.ADMIN))
 ):
+    if get_builtin_template(str(template_id)):
+        raise HTTPException(status_code=403, detail="Las plantillas oficiales están bloqueadas; duplíquela para personalizarla")
+
     result = await db.execute(select(Template).where(Template.id == template_id))
     template = result.scalar_one_or_none()
-    if not template:
-        raise HTTPException(status_code=404, detail="Plantilla no encontrada")
+    if not template or template.created_by is None:
+        raise HTTPException(status_code=404, detail="Plantilla personalizada no encontrada")
 
     update_data = template_data.model_dump(exclude_unset=True)
     for field, value in update_data.items():
@@ -117,10 +124,13 @@ async def delete_template(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(require_role(UserRole.ADMIN))
 ):
+    if get_builtin_template(str(template_id)):
+        raise HTTPException(status_code=403, detail="Las plantillas oficiales no se pueden eliminar")
+
     result = await db.execute(select(Template).where(Template.id == template_id))
     template = result.scalar_one_or_none()
-    if not template:
-        raise HTTPException(status_code=404, detail="Plantilla no encontrada")
+    if not template or template.created_by is None:
+        raise HTTPException(status_code=404, detail="Plantilla personalizada no encontrada")
 
     await db.delete(template)
     await db.commit()
