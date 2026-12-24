@@ -1582,3 +1582,23 @@ Se revisó la cobertura pediátrica de ecografía y se añadieron protocolos ind
 5. ACR, *Appropriateness Criteria: Abdominal Pain—Child* (2026): ecografía abdominal como estudio inicial apropiado ante sospecha de invaginación; radiografía puede complementar cuando se evalúan complicaciones como obstrucción o perforación. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=351
 
 **Límites y decisiones de catálogo:** la ecografía abdominal pediátrica general continúa cubierta por el protocolo abdominal adaptable a los órganos realmente explorados; no se duplicó solo por edad. La invaginación y la apendicitis sí reciben plantillas separadas por sus preguntas clínicas y técnicas distintas. No se creó un Doppler pediátrico genérico: el catálogo no justifica agrupar territorios vasculares pediátricos distintos bajo una sola plantilla. La plantilla no reemplaza evaluación clínica, experiencia pediátrica ni protocolos de comunicación urgente.
+
+
+## Tanda 57 — Píloro y tracto urinario pediátrico
+
+Se añadieron dos protocolos dirigidos tras revisar el catálogo activo. La ecografía renal/vesical genérica existente no contenía los elementos pediátricos necesarios para documentar anomalías congénitas, dilatación prenatal, parénquima por edad, uréteres, vejiga y momento posnatal; se conserva sin alteración para sus usos generales.
+
+### 1. Estenosis hipertrófica del píloro
+- `f1a0c007-0001-4000-8000-000000000001`: protocolo dinámico para lactantes con evaluación de grosor muscular (excluyendo mucosa), longitud del canal, morfología, apertura y paso del contenido durante observación. Se evita el diagnóstico por una sola medida y se advierte sobre pilorospasmo, prematuridad, edad/peso y limitaciones técnicas. Los umbrales publicados varían entre protocolos; la interpretación debe combinar mediciones y dinámica.
+
+### 2. Tracto urinario pediátrico
+- `f1a0c007-0001-4000-8000-000000000002`: protocolo para anomalías prenatales, dilatación pielocalicial, ITU febril/atípica y sospecha de obstrucción. Incluye longitud renal, parénquima, pelvis/cálices, uréteres, vejiga y residuo cuando sea factible; documenta hidratación, edad y momento posnatal. Se aclara que la ecografía no confirma/excluye por sí sola reflujo vesicoureteral ni mide función diferencial.
+
+### Fuentes externas contrastadas
+1. SoR/BMUS, *Guidelines for Professional Ultrasound Practice*, revisión 8, diciembre de 2025, sección de tracto gastrointestinal pediátrico: técnica dinámica y mediciones del píloro, evaluación de invaginación y apéndice. https://www.bmus.org/media/resources/2025-SoR-and-BMUS-guidelines-9th-Ed-FINAL.pdf
+2. Canadian Association of Radiologists, *Pediatric Imaging Referral Guideline* (2024): ecografía inicial para sospecha de estenosis pilórica; indicaciones de imagen urinaria en ITU febril, anomalías y sospecha de obstrucción. https://journals.sagepub.com/doi/full/10.1177/08465371241296820
+3. ESR Essentials / European Society of Paediatric Radiology, *renal imaging in children—practice recommendations* (2025/2026): valoración de tamaño, parénquima, sistema colector, uréteres y vejiga en dilatación pielocalicial; limitaciones del estudio neonatal muy precoz y necesidad de individualizar pruebas adicionales. https://pmc.ncbi.nlm.nih.gov/articles/PMC13086778/
+4. AIUM, *Practice Parameter for the Performance of an Ultrasound Examination of the Abdomen and/or Retroperitoneum*: evaluación renal y vesical, medición renal longitudinal, corteza, sistema colector y evaluación intestinal pediátrica con sonda lineal/compresión graduada. https://onlinelibrary.wiley.com/doi/10.1002/jum.15874
+5. Starship Children's Hospital, protocolo de ecografía para sospecha de estenosis pilórica (2023; revisión periódica vencida en 2025): referencia técnica institucional para preparación, posición, ventana, evaluación dinámica y mediciones. Se usa como apoyo técnico, no como guía normativa vigente. https://media.starship.org.nz/ultrasound-pyloric-stenosis/US_1165_US_Assessment_for_Suspected_Pyloric_Stenosis.pdf
+
+**Límites:** no se creó un Doppler renal pediátrico dentro de esta tanda: el estudio vascular renal es una pregunta hemodinámica específica y permanece separado. No se asignan automáticamente grados de hidronefrosis, reflujo, profilaxis ni calendarios de seguimiento sin sistema de clasificación, contexto clínico y protocolo local.
