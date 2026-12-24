@@ -3570,7 +3570,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón [sin alteración significativa / retraso de transporte / reducción o ausencia de vías / colaterales / reflujo dérmico / mixto] en [extremidad/lado], [asimétrico/simétrico]. Interpretar en conjunto y con el protocolo/t trazador empleados; no atribuir etiología primaria o secundaria ni nivel anatómico exacto de obstrucción solo por la imagen.",
+        "placeholder": "Patrón [sin alteración significativa / retraso de transporte / reducción o ausencia de vías / colaterales / reflujo dérmico / mixto] en [extremidad/lado], [asimétrico/simétrico]. Interpretar en conjunto y con el protocolo y trazador empleados; no atribuir etiología primaria o secundaria ni nivel anatómico exacto de obstrucción solo por la imagen.",
         "order": 2
       },
       {
