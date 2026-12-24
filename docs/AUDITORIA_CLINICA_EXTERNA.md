@@ -1621,3 +1621,18 @@ La plantilla escrotal activa anterior agrupaba varicocele, patología epididimar
 4. Royal Children's Hospital Melbourne, *Clinical Practice Guideline: Acute scrotal pain or swelling*: valoración quirúrgica no debe retrasarse por investigaciones; una ecografía negativa no elimina por completo la posibilidad de torsión. https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/
 
 **Límites:** ACR contempla adultos y niños en el escenario de dolor escrotal agudo; la separación aquí es por urgencia y objetivo clínico, no porque exista un protocolo pediátrico universal distinto. En pacientes con sospecha clínica alta, la conducta quirúrgica prima sobre la obtención de imágenes. El estudio ecográfico no debe utilizarse como autorización para demorar exploración cuando esté indicada.
+
+
+## Tanda 59 — Torsión anexial/ovárica: ecografía pélvica urgente
+
+La plantilla pélvica transabdominal existente es general y la transvaginal ginecológica describe masas anexiales, pero ninguna estructura el protocolo urgente para sospecha de torsión anexial. Se incorpora una plantilla específica, aplicable según edad y contexto; en niñas/prepuberales se prioriza el abordaje transabdominal y la vía transvaginal no se presupone.
+
+### 1. Sospecha de torsión anexial/ovárica
+- `b8c9d013-4e3f-4a61-9b20-000000000001`: nuevo protocolo urgente. Documenta tamaño y volumen de ambos ovarios, posición, edema estromal, distribución periférica de folículos, lesiones asociadas, pedículo/signo del remolino, perfusión arterial y venosa comparativa y líquido libre. Advierte que el flujo Doppler conservado no excluye torsión parcial o intermitente y exige comunicación/valoración urgente ante sospecha clínica alta.
+
+### Fuentes externas contrastadas
+1. ACR, *Appropriateness Criteria: Acute Pelvic Pain in the Reproductive Age Group*: ecografía pélvica y Doppler son estudios iniciales apropiados cuando se sospecha etiología ginecológica; la modalidad/abordaje depende de embarazo y contexto clínico. https://acsearch.acr.org/docs/69503/Narrative/
+2. American Academy of Pediatrics, *Factors Associated With Delay in Care for Children and Adolescents With Adnexal Torsion*, Pediatrics 2025: la ecografía transabdominal es la modalidad inicial en población pediátrica/adolescente; el flujo Doppler aislado no debe dirigir la decisión porque puede conservarse en torsión confirmada. https://publications.aap.org/pediatrics/article/155/3/e2024069823/201011/Factors-Associated-With-Delay-in-Care-for-Children
+3. Nationwide Children's Hospital, *Ovarian Torsion Clinical Pathway* (2023): evaluación urgente, ecografía pélvica con Doppler y consulta ginecológica cuando la sospecha clínica o los hallazgos son preocupantes. https://www.nationwidechildrens.org/-/media/nch/for-medical-professionals/clinical-pathways/ovarian-torsion-mass_clinical-pathway.ashx
+
+**Límites:** la plantilla estructura el informe, no establece por sí sola el diagnóstico ni excluye torsión. Los hallazgos Doppler deben integrarse con morfología, pedículo, clínica y valoración especializada. No se prescribe vía transvaginal en menores ni se recomienda retrasar consulta/intervención para completar imágenes.
