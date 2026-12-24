@@ -219,7 +219,7 @@ PDF_TEMPLATE = """
             </div>
             <div class="info-item">
                 <span class="info-label">Plantilla</span>
-                <span class="info-value">{{ study.template.name if study.template else 'Reporte libre' }}</span>
+                <span class="info-value">{{ template_name }}</span>
             </div>
         </div>
     </div>
@@ -279,6 +279,14 @@ def generate_study_pdf(
                 # Font not found, will use system default
                 font_paths[name] = None
 
+    # Resolve the template title from the packaged catalog; SQL rows are not required.
+    builtin_template = get_builtin_template(str(study.template_id)) if study.template_id else None
+    template_name = (
+        builtin_template["name"] if builtin_template
+        else (study.study_description or "Plantilla personalizada") if study.template_id
+        else "Reporte libre"
+    )
+
     # Create Jinja2 environment
     env = Environment(loader=BaseLoader())
     template = env.from_string(PDF_TEMPLATE)
@@ -286,6 +294,7 @@ def generate_study_pdf(
     # Render HTML
     html_content = template.render(
         study=study,
+        template_name=template_name,
         datetime=datetime,
         is_signed=is_signed,
         hospital_name=hospital_name,
