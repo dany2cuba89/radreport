@@ -130,28 +130,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "PET/CT con 18F-FDG (protocolo general)",
+    "name": "PET/CT con 18F-FDG para Oncología",
     "modality": "PT",
     "id": "1550dbac-e2ce-4851-9f5b-56ad66e03c7f",
     "body_part": "PET-CT",
     "version": "1.0",
-    "description": "PET/CT con 18F-FDG; indicar motivo clínico y protocolo de preparación y adquisición.",
+    "description": "PET/CT con 18F-FDG para indicaciones oncológicas: estadificación, reestadificación, evaluación de respuesta y planificación cuando proceda. No es plantilla para infección/inflamación ni para otros radiotrazadores PET.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Documentar neoplasia conocida/sospechada, histología si disponible, pregunta clínica y objetivo [diagnóstico/estadificación/reestadificación/respuesta/planificación]. Registrar tratamientos y fechas (quimioterapia, inmunoterapia, radioterapia, cirugía, factores estimulantes de colonias), estudios basales/comparativos, peso, talla, glucemia, ayuno (habitualmente ≥4–6 h), actividad neta FDG, hora de inyección y tiempo de captación (objetivo estandarizado cercano a 60 min; registrar valor real). Documentar cobertura [cuerpo entero/vertex-muslos/territorial], posición, equipo, actividad por peso si protocolo lo requiere, CT [baja dosis para corrección/localización o diagnóstica con/sin contraste], reconstrucción, corrección de atenuación, imágenes no corregidas y calidad/co-registro. Mantener condiciones comparables en controles; no imponer actividad, glucemia ni cobertura universal."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución fisiológica de FDG: cerebro, miocardio (variable), hígado, bazo, tracto GI, riñones, vejiga, tejido pardo. [Hallazgos patológicos]: Lesión [localización], SUVmax [X], SUVmean [Y], dimensión [Z] cm. [Número de lesiones]. Ganglios: [localización, SUVmax]. Estadificación: [TNM / Lugano / FIGO]. Respuesta terapia: [Deauville 1-5 / PERCIST / RECIST]."
+        "text": "Describir distribución fisiológica y hallazgos por región. Para cada lesión relevante: localización anatómica precisa, tamaño y correlato CT, intensidad/patrón de captación y SUV/SUL cuando sea técnicamente válido; identificar lesiones diana/no diana y enfermedad nueva. Documentar ganglios, lesiones extranodales, médula ósea y hallazgos incidentales/diferenciales. En respuesta, comparar con basal y registrar método/criterios apropiados (p. ej., PERCIST para tumores sólidos seleccionados; Deauville/Lugano solo en linfoma y contexto indicado). Consignar artefactos, actividad fisiológica, inflamación, cambios postratamiento y discrepancias PET-CT. Revisar PET corregido y no corregido."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "PET-CT: [Normal / Estadificación / Respuesta metabólica / Recurrencia / Progresión / Hallazgo inflamatorio]."
+        "text": "Conclusión dirigida a la pregunta oncológica: distribución y extensión metabólica [ ], comparación [ ], lesiones nuevas o cambios [ ]. Asignar estadio o categoría de respuesta solo si la neoplasia y el protocolo permiten aplicar un sistema validado; nombrar el sistema y sus limitaciones. La captación FDG no equivale a histología y puede ser baja/ausente en tumores poco ávidos o lesiones pequeñas; la ausencia de captación no excluye enfermedad."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Biopsia de lesión más accesible/agresiva. Correlación con TAC/RMN/ marcadores tumorales."
+        "text": "Sugerir correlación anatómica, seguimiento o toma de muestra solo si el hallazgo puede cambiar manejo y la indicación lo justifica. Si se recomienda biopsia, identificar la lesión accesible y relevante, sin asumir que la de mayor SUV sea siempre la óptima. Evitar intervalos universales de control y recomendaciones automáticas de tratamiento. En respuesta seriada, procurar misma técnica, equipo/protocolo y condiciones temporales respecto al tratamiento."
       }
     },
     "sections": [
@@ -160,7 +160,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "PET/CT con 18F-FDG. Registrar indicación clínica concreta, peso y talla, glucemia previa, radiofármaco, actividad neta administrada, hora de inyección e intervalo de captación. Preparación habitual: ayuno de al menos 4 h (idealmente 6 h), hidratación con agua y reposo durante la captación; adaptar en diabetes y a protocolos especiales. La adquisición suele iniciarse alrededor de 60 min tras la inyección. Indicar cobertura anatómica y si la CT es de baja dosis para corrección/localización o diagnóstica con contraste. La actividad, glucemia aceptable y parámetros de adquisición dependen del equipo, paciente, indicación y protocolo; no fijar MBq/kg ni umbral de glucosa universal.",
+        "placeholder": "Neoplasia/indicación [ ], histología y estado clínico [ ], pregunta [diagnóstico/estadificación/reestadificación/respuesta/planificación]. Tratamientos previos/actuales y fechas [quimioterapia/inmunoterapia/radioterapia/cirugía/G-CSF u otros]. Estudios comparativos [fecha y modalidad]. Peso [ ], talla [ ], glucemia [ ], ayuno [ ], FDG actividad neta [ ], hora [ ], captación [ ] min. Cobertura [vertex-muslos/cuerpo entero/regional], posición [ ], equipo [ ], CT [baja dosis/diagnóstica, con/sin contraste], reconstrucción y corrección de atenuación [ ], disponibilidad de PET no corregido [ ], calidad y co-registro [ ].",
         "order": 0
       },
       {
@@ -168,7 +168,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución fisiológica y focos de captación anómala por región, indicando localización, tamaño/correlato morfológico en CT, intensidad y SUV/SUL cuando proceda. Comparar con estudios previos y documentar limitaciones, artefactos y posibles focos inflamatorios o infecciosos. La captación de FDG no es específica de neoplasia; integrar historia, tratamiento reciente y otras imágenes.",
+        "placeholder": "Distribución fisiológica [ ]. Por región/órgano: lesiones [localización precisa, número, tamaño CT, patrón/intensidad FDG, SUVmax/SUVpeak/SUL si válido], ganglios [estación/tamaño/captación], enfermedad extranodal [ ], médula ósea [ ], hallazgos incidentales/diferenciales [ ]. Lesiones diana/no diana [ ] y nuevas [ ]. Comparación con basal [fecha/protocolo] y cambios [ ]. Si respuesta, criterio aplicado [PERCIST / Deauville-Lugano / otro validado para tumor] y parámetros requeridos [ ]. Revisar CT, PET corregido/no corregido, artefactos, cambios postratamiento e inflamación.",
         "order": 1
       },
       {
@@ -176,7 +176,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión integrada con la indicación: distribución metabólica [sin hallazgos sospechosos / hallazgos descritos], localización y extensión. Si se evalúa respuesta, identificar el criterio utilizado (p. ej. PERCIST o Deauville solo en el contexto apropiado) y comparar con el estudio basal. No inferir histología ni excluir enfermedad en regiones con limitaciones propias de FDG.",
+        "placeholder": "Conclusión respecto a [pregunta clínica]: enfermedad metabólicamente [no identificable / presente / progresiva / en respuesta / indeterminada] en [localización y extensión]. Comparación [ ]. Estadio/categoría [solo si aplicable], sistema utilizado [ ] y limitaciones [ ]. No equiparar captación con histología ni excluir enfermedad en tumores poco ávidos, lesiones pequeñas o regiones limitadas.",
         "order": 2
       },
       {
@@ -184,7 +184,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendar correlación, estudio adicional o control solo si los hallazgos y la pregunta clínica lo justifican. Especificar la lesión diana y la modalidad sugerida cuando proceda. No fijar un intervalo universal de repetición ni indicar suspensión o modificación del tratamiento desde el informe.",
+        "placeholder": "Correlación/biopsia/imagen adicional/control [solo si cambia manejo y está justificado]. Si se propone biopsia, identificar lesión accesible y relevante, no necesariamente la de SUV máximo. Para evaluación seriada, mantener técnica y condiciones comparables y documentar intervalo respecto al tratamiento. No prescribir terapia ni calendario universal desde el informe.",
         "order": 3
       }
     ],
@@ -195,28 +195,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "PET/CT con 18F-FDG (oncología, infección o inflamación)",
+    "name": "PET/CT con 18F-FDG para Infección e Inflamación",
     "modality": "PT",
     "id": "2993652e-77c9-46cf-8a94-76dc3ded711c",
     "body_part": "PET-CT",
     "version": "1.0",
-    "description": "PET/CT con 18F-FDG en indicaciones oncológicas o inflamatorias/infecciosas; especificar indicación.",
+    "description": "PET/CT con 18F-FDG para sospecha o evaluación de infección e inflamación, incluida fiebre/inflamación de origen desconocido y procesos focales. No es una plantilla oncológica ni admite otros radiotrazadores.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Documentar pregunta clínica, foco/territorio sospechado, duración y evolución, fiebre, CRP/VSG y otros datos relevantes sin asumir umbrales diagnósticos. Registrar hemocultivos/microbiología, cirugía/trauma/procedimientos recientes, prótesis/dispositivos, diabetes/glucemia, inmunosupresión, vacunación reciente y tratamientos con antibióticos, glucocorticoides o inmunomoduladores (fármaco, dosis y fechas). Ayuno ≥6 h según protocolo; glucemia previa y preparación especial si sospecha cardíaca: ayuno prolongado 12–24 h y dieta rica en grasa/baja en carbohidratos, con cumplimiento documentado. Registrar FDG actividad neta, hora, intervalo (mínimo habitual 60 min; prolongado según indicación), cobertura [vertex-muslos/cuerpo entero/focal; incluir pies si sospecha en extremidades inferiores], CT [baja dosis/diagnóstica, con/sin contraste], equipo, reconstrucción, PET corregido/no corregido y calidad. La preparación y adquisición se adaptan a indicación, paciente y protocolo local."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Trazador: [FDG / Ga-68 DOTATATE / PSMA / FAPI / FLT / Colina]. Distribución fisiológica: [esperada]. Hallazgos: lesión [localización, SUVmax X, SUVmean Y, tamaño Z cm]. Ganglios: [localización, SUVmax]. Estadificación: [TNM / Lugano / FIGO]. Respuesta: [Deauville 1-5 / PERCIST / RECIST / EORTC]."
+        "text": "Describir distribución fisiológica y focos anómalos por localización anatómica, patrón [focal/difuso/linear/vascular/periprotésico], intensidad visual, extensión y correlato CT. Documentar tejidos blandos, hueso, articulaciones, vasos, prótesis/injertos, colecciones y posibles focos a distancia. Revisar imágenes PET no corregidas en presencia de metal/prótesis y la co-registración PET-CT. Considerar causas infecciosas, inflamatorias no infecciosas, neoplásicas, reparación postquirúrgica/traumática y captación fisiológica/reactiva. SUV es complementario; no hay umbral universal que confirme infección."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "PET-CT [trazador]: [Estadificación / Respuesta / Recurrencia / Búsqueda foco desconocido]"
+        "text": "Patrón [favorece infección / favorece inflamación no infecciosa / indeterminado / sin foco metabólico identificable] en [sitio], con extensión [ ]. Describir diagnóstico diferencial y correlación anatómica/clínica. No atribuir etiología solo por intensidad/SUV; un estudio negativo no excluye infección de bajo metabolismo, pequeña, tratada o técnicamente limitada. Si el estudio fue focal, no afirmar ausencia de enfermedad fuera del campo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Biopsia lesión más accesible/agresiva. Correlación TAC/RM/marcadores. Terapia dirigida (Lu-177 PSMA/DOTATATE) si elegible."
+        "text": "Correlacionar con microbiología, laboratorio, exploración, evolución y estudios anatómicos. Si se identifica foco accesible y el resultado puede modificar manejo, sugerir muestreo dirigido o estudio específico; no indicar antibióticos, cirugía ni biopsia automáticamente. En sospecha de infección protésica/vascular, integrar criterios clínicos y pruebas específicas. Si hubo glucocorticoides, antibióticos, cirugía reciente o preparación cardíaca subóptima, explicitar el posible impacto y limitaciones."
       }
     },
     "sections": [
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "PET/CT con 18F-FDG para sospecha o evaluación de infección/inflamación. Registrar pregunta clínica, localización sospechada, antecedentes, tratamiento antibiótico/glucocorticoide/inmunomodulador y fechas, estudios previos, glucemia, actividad neta administrada, hora de inyección e intervalo de captación. Ayuno, hidratación, reposo y cobertura anatómica se adaptan a la indicación y al protocolo específico; algunos estudios focales pueden requerir preparación distinta. Describir CT de baja dosis o diagnóstica y si se administró contraste. No incluir instrucciones para DOTATATE u otros trazadores en esta plantilla.",
+        "placeholder": "Pregunta clínica y sospecha [ ], territorio/foco [ ], duración/evolución [ ], fiebre [ ], CRP/VSG/leucocitos [ ], microbiología/cultivos [ ]. Antecedentes: cirugía/trauma/procedimientos recientes [fecha], prótesis/injerto/dispositivo [ ], neoplasia/tratamiento reciente [ ], vacunación [sitio/fecha], inmunosupresión [ ]. Antibióticos/glucocorticoides/inmunomoduladores [fármaco, dosis, inicio y duración]. Diabetes y glucemia [ ]. Ayuno [ ] h; si sospecha cardíaca, dieta alta en grasa/baja en carbohidratos y ayuno prolongado [cumplimiento]. FDG actividad neta [ ], hora [ ], captación [ ] min. Cobertura [vertex-muslos/cuerpo entero/focal], incluir pies si sospecha de extremidad inferior. CT [baja dosis/diagnóstica, con/sin contraste], equipo/reconstrucción, PET corregido y no corregido [ ], calidad/co-registro [ ].",
         "order": 0
       },
       {
@@ -233,7 +233,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución de FDG y focos de captación, localización, extensión, intensidad y correlato anatómico en CT; consignar SUV/SUL si se utiliza, cambios estructurales, prótesis/dispositivos, colecciones, engrosamiento vascular o tejidos afectados. Comparar con imágenes y tratamientos previos. Considerar que infección, inflamación, reparación tisular y neoplasia pueden mostrar captación; no etiquetar etiología solo por SUV.",
+        "placeholder": "Distribución fisiológica [ ]. Focos [localización precisa, patrón focal/difuso/lineal/vascular/periprotésico, extensión, intensidad visual y SUV si se informa, correlato CT]. Describir tejidos blandos, hueso/articulaciones, vasos, prótesis/injertos, colecciones y focos a distancia. Comparar con CT/RM/PET previos y tratamientos. En implantes metálicos revisar PET no corregido para artefactos de atenuación. Hallazgos diferenciales: infección, inflamación estéril, neoplasia, reparación postquirúrgica/traumática o captación fisiológica. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -241,7 +241,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumen de los focos de captación y su correlato anatómico, indicando si el patrón favorece proceso infeccioso/inflamatorio, neoplásico o permanece indeterminado, siempre en contexto clínico. Explicitar limitaciones y diagnósticos diferenciales pertinentes; no concluir «sin neoplasia oculta» si el estudio no fue diseñado para excluirla.",
+        "placeholder": "Patrón [favorece infección / favorece inflamación no infecciosa / indeterminado / sin foco metabólico identificable] en [localización], con extensión [ ]. Correlación anatómica [ ]. No concluir infección por SUV aislado ni excluirla por estudio negativo si lesión pequeña, bajo metabolismo, tratamiento previo, preparación inadecuada o cobertura limitada. Diagnóstico diferencial [ ].",
         "order": 2
       },
       {
@@ -249,7 +249,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Sugerir correlación con microbiología, laboratorio, exploración y estudios anatómicos o toma de muestra cuando el hallazgo sea accesible y la pregunta clínica lo requiera. El momento de un PET/CT de control depende de la enfermedad, tratamiento y pregunta clínica; no recomendar de forma automática repetirlo a las 8–12 semanas ni prescribir tratamiento.",
+        "placeholder": "Correlacionar con cultivos/microbiología, CRP/VSG, exploración y evolución. Considerar muestreo dirigido o modalidad específica si el hallazgo es accesible y cambiaría manejo. En prótesis/injerto vascular, integrar criterios y pruebas específicas. Explicitar impacto potencial de glucocorticoides, antibióticos, cirugía reciente o supresión miocárdica inadecuada. No indicar tratamiento ni control con intervalo fijo.",
         "order": 3
       }
     ],
