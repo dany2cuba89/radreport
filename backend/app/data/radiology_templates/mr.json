@@ -4030,28 +4030,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-RM Aorta Torácica / Abdominal / Ilíacas / Runoff",
+    "name": "Angio-RM Aorta Torácica / Abdominal / Ilíacas / Runoff (plantilla paraguas retirada)",
     "modality": "MR",
     "id": "21d2bc17-7cd7-446f-890e-211b2ed24179",
-    "body_part": "VASCULAR AÓRTICA",
+    "body_part": "AORTA",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-RM Aorta Torácica / Abdominal / Ilíacas / Runoff",
+    "description": "Registro histórico inactivo: mezclaba aortografía torácica/abdominal con angiografía de miembros inferiores. Sustituida por plantilla aórtica dedicada y runoff periférico independiente.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angio-RM de aorta torácica/abdominal, ilíacas y runoff con secuencias 3D con/sin contraste."
+        "text": "Angio-RM de aorta con cobertura definida por la indicación (torácica, abdominal o toracoabdominal), secuencias anatómicas y angiográficas 3D con/sin contraste según función renal, contraindicación y protocolo local. ECG-gating para raíz/aorta ascendente cuando sea relevante; documentar cobertura, contraste, calidad y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Aorta y ramas ilíaco-femorales de calibre normal, sin aneurisma, disección, estenosis significativa ni oclusión. Runoff distal permeable bilateralmente. Sin fístula ni malformación vascular."
+        "text": "Aorta por segmentos incluidos: raíz, senos, unión sinotubular, ascendente, arco, descendente torácica, hiato, suprarrenal e infrarrenal. Diámetros máximos medidos perpendicularmente al eje central [mm] y nivel exacto. Aneurisma, flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, inflamación y ramas supraaórticas/viscerales/renales solo si cubiertas. Extensión y complicaciones [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angio-RM aorta/runoff: [Normal / Aneurisma / Disección / Estenosis / Oclusión / Enfermedad arterial periférica]."
+        "text": "Aortopatía [tipo] en [segmento], diámetro máximo [mm], extensión [ ], ramas afectadas [ ], complicaciones [ ]. Segmentos no cubiertos/no valorables [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vascular. Confirmar con angio-TAC/angiografía convencional si hallazgo intervenible; control de factores de riesgo."
+        "text": "Correlacionar con estudios previos y modalidad complementaria según sospecha y urgencia. Seguimiento o valoración especializada según diámetro, crecimiento, etiología y contexto clínico; no aplicar umbrales universales ni indicar cirugía automáticamente."
       }
     },
     "sections": [
@@ -4060,7 +4060,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "ARM de aorta torácica, abdominal, ilíacas y runoff femoropoplíneo distal en 3-4 estaciones con secuencias 3D T1 angio GR por estación, contraste EV en bolo y sustracción; adquisición sin ECG-gating en abdomen y con gatillo si se evalúa raíz. MIP, VR, CPR y cortes fuente.",
+        "placeholder": "Indicación [aneurisma / disección / síndrome aórtico agudo / coartación / vasculitis / seguimiento / otra]. Cobertura [torácica / abdominal / toracoabdominal] y límites anatómicos [ ]. Secuencias anatómicas T1/T2/bSSFP y angiografía 3D [CE-MRA / no contrastada]; ECG-gating [sí/no] para raíz/ascendente; contraste, temporización, respiración, reconstrucciones y calidad [ ].",
         "order": 0
       },
       {
@@ -4068,7 +4068,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Diámetros aórticos torácico [mm], abdominal suprarrenal/infrarrenal/ostial [mm]; aneurisma sacular o fusiforme [no/sí, tamaño]; trombo mural y variantes de arco [...]. Origen de renales, tronco celíaco y mesentérica superior [...]. Ilíacas y femorales comunes/profundas/superficiales con estenosis u oclusión segmentaria [...]. Colaterales por hipogástricas [...]. Calidad diagnóstica [...]; artefacto de susceptibilidad por material dental/metálico.",
+        "placeholder": "Describir por segmentos incluidos y medir diámetros en plano perpendicular al eje central: raíz/senos, unión sinotubular, ascendente, arco, descendente, hiato, suprarrenal e infrarrenal [solo los cubiertos]. Pared: flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, realce/inflamación [ ]. Ramas y vasos de salida incluidos [ ]. Relación con estructuras, complicaciones y comparación [ ].",
         "order": 1
       },
       {
@@ -4076,7 +4076,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Aneurisma aórtico [presente/ausente, Ø máximo mm]; enfermedad oclusiva iliofemoral [TASC II A/B/C/D]; sin disección [confirmado/no valorable].",
+        "placeholder": "Aortopatía [ ], segmento [ ], diámetro máximo [mm] y método/plano de medición [ ]; extensión [ ]; ramas [ ]; complicaciones [ ]. Limitaciones y segmentos no cubiertos [ ].",
         "order": 2
       },
       {
@@ -4084,39 +4084,39 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia del aneurisma con ecografía/TC según diámetro; estudio preoperatorio si ≥55 mm o sintomático; correlación cardiovascular.",
+        "placeholder": "Comparación con estudios previos con técnica comparable. Si sospecha de síndrome aórtico agudo o complicación, comunicación urgente y modalidad confirmatoria según disponibilidad/protocolo; seguimiento individualizado por equipo vascular/cardiovascular.",
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "content_v2"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   },
   {
-    "name": "Angio-RM Carotídeas / Vertebrales / Cerebral",
+    "name": "Angio-RM de Troncos Supraaórticos (Carótidas y Vertebrales)",
     "modality": "MR",
     "id": "389df291-578c-4c56-b4d2-2af63faabe43",
-    "body_part": "VASCULAR CEREBRAL",
+    "body_part": "VASCULAR CERVICAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-RM Carotídeas / Vertebrales / Cerebral",
+    "description": "Angiografía por RM de arterias cervicales extracraneales. No incluye el polígono de Willis ni sustituye una angio-RM intracraneal dedicada.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angio-RM de troncos supraaórticos y cerebral con TOF 3D y/o contraste, reconstrucciones MIP."
+        "text": "Angio-RM cervical con cobertura desde el arco aórtico/orígenes de troncos supraaórticos hasta la base del cráneo, técnica contrastada 3D o no contrastada validada según indicación. Reconstrucciones MIP y revisión obligatoria de imágenes fuente. Registrar cobertura y artefactos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Carótidas, vertebrales y polígono de Willis permeables, sin estenosis significativa, aneurisma ni malformación arteriovenosa. Flujo distal simétrico. Sin oclusión."
+        "text": "Arco y orígenes incluidos [ ]; carótidas comunes, bifurcaciones y carótidas internas/externas por lado; estenosis [segmento, longitud y estimación si fiable], oclusión, disección, aneurisma y tortuosidad. Vertebrales por segmentos cervicales, origen, dominancia, hipoplasia y estenosis. Subclavias si cubiertas. Señalar artefactos por flujo/turbulencia y limitaciones de cuantificación."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angio-RM carotídeo/cerebral: [Normal / Estenosis carotídea / Aneurisma / MAV / Oclusión / Disección]."
+        "text": "Hallazgo cervical [ ], lado y segmento [ ], extensión/grado cuando sea fiable [ ]. Arterias intracraneales/polígono de Willis no evaluados por este protocolo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Neurología/neurocirugía. Angio-TAC/DSA si hallazgo sospechoso; control de factores de riesgo."
+        "text": "Correlación con Doppler, CTA o evaluación especializada si el grado de estenosis cambia la conducta o la RM es limitada. No extrapolar hallazgos cervicales a circulación intracraneal ni indicar intervención automáticamente."
       }
     },
     "sections": [
@@ -4125,7 +4125,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "ARM de troncos supraaórticos e intracraneal: angio-RM TOF 3D del cuello y del polígono de Willis, angio-RM con contraste de troncos supraaórticos en proyecciones laterales/oblicuas y cortes fuente axiales; reconstrucciones MIP rotacionales y VR. Verificación de saturación arterial y cobertura de arco aórtico a bifurcación carotídea.",
+        "placeholder": "Indicación [AIT/ictus / estenosis / disección / síntomas vertebrobasilares / otra]. Cobertura desde [arco/orígenes] hasta [base de cráneo]; técnica [CE-MRA / no contrastada], secuencia 3D, temporización, contraste y reconstrucciones. Revisar imágenes fuente además de MIP. Calidad/limitaciones [ ].",
         "order": 0
       },
       {
@@ -4133,7 +4133,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Carótida interna y común con estenosis [NASCET %] y placa blanda/calcificada [...], ulceración [...]. Carótida externa y flujo vertebral anterógrado [...] con hipoplasia dominante [...]; estenosis ostial vertebral [...]. Arteria subclavia sin estenosis [...]. Polígono de Willis: permeable, sin aneurisma sacular [descartado/no valorable]; fístula dural [...].",
+        "placeholder": "Por lado: carótida común, bifurcación, carótida interna extracraneal y externa; segmento, longitud y severidad de estenosis [ ], oclusión, disección, aneurisma y tortuosidad [ ]. Describir placa solo en lo que la RM permite caracterizar; no inferir calcio. Arterias vertebrales: origen, segmentos V1-V3, calibre, dominancia, estenosis/oclusión/disección [ ]. Subclavias y arco si incluidos [ ]. Artefacto de flujo/turbulencia [ ].",
         "order": 1
       },
       {
@@ -4141,7 +4141,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estenosis carotídea [grado NASCET] [...]; vertebrobasilar sin estenosis significativa [descartado]; aneurisma intracraneal [ausente/dudoso].",
+        "placeholder": "Enfermedad arterial cervical [ ], vaso/lado/segmento [ ], extensión [ ], estimación de estenosis y método si fiable [ ]. Limitaciones [ ]. Circulación intracraneal no valorada.",
         "order": 2
       },
       {
@@ -4149,39 +4149,39 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con Doppler carotídeo y angio-TC si estenosis >50%; seguimiento intervalado; valoración por neurología vascular/neurocirugía.",
+        "placeholder": "Si la cuantificación es decisiva o existe discordancia, correlacionar con Doppler/CTA u otra modalidad apropiada. Comunicar hallazgos agudos relevantes según protocolo institucional.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "content_v2"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   },
   {
-    "name": "RMN Cerebral - Angio-RM (TOF / Contraste) Carótidas / Vertebrales / Círculo Willis",
+    "name": "Angio-RM Intracraneal (Polígono de Willis y Circulación Cerebral)",
     "modality": "MR",
     "id": "b02c50d0-b0a1-4183-ac18-f1aa33d05b66",
-    "body_part": "VASCULAR CEREBRAL",
+    "body_part": "VASCULAR INTRACRANEAL",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Angio-RM (TOF / Contraste) Carótidas / Vertebrales / Círculo Willis",
+    "description": "Angiografía por RM de arterias intracraneales para aneurisma, estenosis, oclusión o malformación vascular. No incluye evaluación completa de bifurcaciones carotídeas ni troncos supraaórticos cervicales.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angio-RM cerebral con técnica TOF 3D (y contraste si indicado), reconstrucciones MIP y planos axiales."
+        "text": "Angio-RM intracraneal, habitualmente TOF 3D, con reconstrucciones MIP y evaluación de imágenes fuente. Técnica contrastada u otra secuencia complementaria solo según indicación y limitaciones del TOF. Documentar cobertura, calidad y artefactos por flujo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arterias cerebrales media/anterior/posterior, comunicantes y basilar de calibre normal. Sin aneurismas, malformaciones arteriovenosas, estenosis ni oclusiones."
+        "text": "Carótidas internas intracraneales, segmentos A1/A2, M1/M2, vertebrales intracraneales, basilar y segmentos P1/P2; comunicantes y variantes del polígono. Estenosis, oclusión, aneurisma (localización, dimensiones y cuello si medible), malformación vascular y vasos aferentes/drenaje si visibles. Artefactos por flujo lento/turbulento y límites de resolución [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angio-RM cerebral: [Normal / Aneurisma / MAV / Estenosis / Oclusión / Disección]."
+        "text": "Hallazgo arterial intracraneal [ ], vaso/segmento [ ], dimensiones/extensión [ ], limitaciones [ ]. Variantes anatómicas relevantes [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Neurocirugía/neurorradiología si aneurisma o MAV; control de factores de riesgo vascular."
+        "text": "CTA o angiografía por catéter si la caracterización no invasiva es equívoca o se requiere planificación terapéutica. Seguimiento de aneurismas individualizado por morfología, tamaño, localización, antecedentes y factores clínicos; sin intervalos automáticos."
       }
     },
     "sections": [
@@ -4190,7 +4190,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-RM craneal con secuencia TOF 3D de alta resolución en estación de cráneo y de cuello, y angio-RM con gadolinio si TOF artefactado o sospecha de fístula/aneurisma; reconstrucciones MIP rotacionales y VR, cortes axiales fuente. Evaluación de bifurcación carotídea, vertebrales y polígono de Willis.",
+        "placeholder": "Indicación [aneurisma / hemorragia subaracnoidea / estenosis / oclusión / MAV / otra]. Angio-RM TOF 3D intracraneal con cobertura [ ], reconstrucciones MIP y revisión de imágenes fuente. Contraste/secuencias adicionales [solo si adquiridos]. Calidad, movimiento y artefactos [ ].",
         "order": 0
       },
       {
@@ -4198,7 +4198,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Polígono de Willis completo/incompleto [variante: A1 hipoplásica, comunicante posterior, fetal]; aneurisma sacular en [segmento/arteria] de [mm], cuello [mm] [ausente/dudoso]. Carótida interna en segmento cavernoso/oftálmico sin/con estenosis [%] [...]. Vertebrales con dominancia [derecha/izquierda], PICA/aneurisma [...]. Malformación arteriovenosa [nido, drenaje, Spetzler-Martin] [...]. TOF con artefacto por flujo lento en [segmento], corregido con contraste [...].",
+        "placeholder": "Carótidas internas intracraneales [ ], ACA A1-A2 [ ], ACM M1-M2 [ ], vertebrales intracraneales [ ], basilar [ ], ACP P1-P2 [ ], comunicantes [ ]. Estenosis/oclusión por segmento [ ]; aneurisma: arteria, segmento, domo en tres ejes y cuello si resoluble [ ]; MAV/fístula y vasos aferentes/drenaje visibles [ ]. Variantes [ ]. Señalar limitación de TOF por flujo lento/turbulento y resolución.",
         "order": 1
       },
       {
@@ -4206,7 +4206,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Aneurisma [segmento] [ausente/posible/presente] [mm]; estenosis intracraneal [grado]; malformación vascular [tipo y Spetzler-Martin]; variante anatómica benigna (fetal/comunicante posterior) [...].",
+        "placeholder": "Hallazgo [aneurisma / estenosis / oclusión / malformación / variante], vaso y segmento [ ], tamaño/extensión [ ], certeza y limitaciones [ ]. No asignar riesgo ni conducta por un umbral aislado.",
         "order": 2
       },
       {
@@ -4214,15 +4214,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con angio-TC/arteriografía si aneurisma sospechoso; control con ARM TOF a 6-12 meses en aneurisma <5 mm; derivación a neurocirugía/neurorradiología si aneurisma >7 mm o sintomático.",
+        "placeholder": "CTA o angiografía por catéter si la definición anatómica es insuficiente o se planifica tratamiento. Seguimiento individualizado y correlación con antecedentes/estudios previos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "content_v2"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   },
   {
     "name": "RMN Cerebral - Venografía-RM (Senos Venosos)",
@@ -4290,28 +4290,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-RM Miembros (Runoff)",
+    "name": "Angio-RM Arterial de Miembros Inferiores (Runoff)",
     "modality": "MR",
     "id": "eab5c02a-fe2a-4762-854e-48c97791cd8b",
-    "body_part": "VASCULAR PERIFÉRICA",
+    "body_part": "VASCULAR ARTERIAL PERIFÉRICA",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-RM Miembros (Runoff)",
+    "description": "Evaluación de enfermedad arterial periférica de miembros inferiores. El territorio aortoilíaco se incluye solo si está adquirido; no sustituye una angio-RM aórtica dedicada.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angio-RM de miembros inferiores/runoff con contraste o técnica no contrastada, estaciones múltiples y reconstrucciones."
+        "text": "Angio-RM de miembros inferiores con/sin contraste según indicación y protocolo, cobertura y estaciones documentadas. Puede incluir abdomen/pelvis y eje aortoilíaco cuando se solicita runoff completo. Revisar MIP y cortes fuente; consignar calidad de estación distal y artefactos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arterias ilíacas, femorales, poplíteas y tibiales permeables, sin estenosis significativas, oclusión ni aneurisma. Runoff distal bilateral preservado."
+        "text": "Documentar por lado y segmento realmente cubierto: aorta distal/ilíacas si incluidas, femorales común, profunda y superficial, poplítea, tibial anterior, tibial posterior y peronea. Estenosis (localización, longitud y grado estimado), oclusión, reconstitución, colaterales, aneurisma y vasos de salida al pie si visibles. Calidad por estación y limitaciones [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angio-RM de miembros: [Normal / Estenosis / Oclusión / Aneurisma / Enfermedad arterial periférica]."
+        "text": "Enfermedad arterial periférica [ ], lado, segmentos y extensión [ ]; vasos distales/runoff [ ]; limitaciones [ ]. No asignar Rutherford/TASC si faltan datos clínicos o anatómicos necesarios."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vascular. Angio-TAC/DSA si revascularización; antiagregación y ejercicio supervisado."
+        "text": "Correlación con clínica, índice tobillo-brazo/Doppler y equipo vascular. CTA/angiografía si se requiere cartografía adicional para intervención. No indicar revascularización ni tratamiento farmacológico automáticamente."
       }
     },
     "sections": [
@@ -4320,7 +4320,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Runoff arterial de miembros inferiores mediante ARM con contraste, técnica híbrida bolus-chase con mesa desplazable (tres estaciones: aortoilíaca, femoropoplínea y distal), secuencia 3D T1 gradiente con máscara de sustracción; opcional tiempo de tránsito con TWIST. Reconstrucciones MIP y cortes axiales fuente.",
+        "placeholder": "Indicación [claudicación / isquemia crónica amenazante / isquemia aguda / planificación]. Cobertura [aortoilíaca + bilateral / unilateral / miembros desde ... hasta ...]; técnica [CE-MRA bolus-chase / no contrastada], estaciones, temporización y reconstrucciones. Documentar contraste, calidad y limitaciones por estación.",
         "order": 0
       },
       {
@@ -4328,7 +4328,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta distal e ilíacas sin aneurisma [...]; estenosis de ilíaca primitiva/externa [%] [...]. Femoral común/superficial/profunda, poplítea y troncos tibiales (anterior, posterior y peroneo) con permeabilidad [...]. Oclusión segmentaria de [...], longitud [cm]; circulación colateral [...]. Enfermedad de tres vasos [...]; calidad de estación distal [...].",
+        "placeholder": "Por lado y segmento cubierto: ilíacas [si incluidas], femoral común/profunda/superficial, poplítea, tibial anterior/posterior y peronea; estenosis [sitio, longitud, estimación], oclusión [longitud], reconstitución, colaterales, aneurisma y vasos de salida al tobillo/pie si visibles. Señalar segmentos no evaluables y calidad distal.",
         "order": 1
       },
       {
@@ -4336,7 +4336,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesiones iliofemorales y poplíteotibiales [...]; isquemia crónica grado Rutherford [0-6]; TASC II [...]; distal outflow malo [sí/no].",
+        "placeholder": "Enfermedad arterial [ ], lado [ ], territorio [ ], estenosis/oclusiones [ ], runoff distal [ ], limitaciones [ ]. Clasificación clínica/anatómica solo si se dispone de datos suficientes.",
         "order": 2
       },
       {
@@ -4344,15 +4344,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Estudio endovascular si claudicación limitante o isquemia crítica; completar con angio-TC o arteriografía para revascularización; control de riesgo cardiovascular.",
+        "placeholder": "Correlacionar con clínica y pruebas fisiológicas. CTA/angiografía según necesidad de planificación y decisión del equipo vascular; comunicar sospecha de isquemia aguda según protocolo urgente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "content_v2"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   },
   {
     "name": "Venografía-RM (Senos Venosos Cerebrales / Vena Cava / Porta)",
@@ -5862,5 +5862,70 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
+  },
+  {
+    "name": "Angio-RM de Aorta Torácica y/o Abdominal",
+    "modality": "MR",
+    "id": "f1a0c002-0003-4000-8000-000000000001",
+    "body_part": "AORTA",
+    "version": "1.0",
+    "description": "Evaluación dedicada de aorta torácica y/o abdominal para aneurisma, disección, enfermedad congénita, inflamatoria u otra aortopatía. No incluye runoff arterial de miembros inferiores; definir cobertura según la pregunta clínica.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Angio-RM de aorta con cobertura definida por la indicación (torácica, abdominal o toracoabdominal), secuencias anatómicas y angiográficas 3D con/sin contraste según función renal, contraindicación y protocolo local. ECG-gating para raíz/aorta ascendente cuando sea relevante; documentar cobertura, contraste, calidad y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Aorta por segmentos incluidos: raíz, senos, unión sinotubular, ascendente, arco, descendente torácica, hiato, suprarrenal e infrarrenal. Diámetros máximos medidos perpendicularmente al eje central [mm] y nivel exacto. Aneurisma, flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, inflamación y ramas supraaórticas/viscerales/renales solo si cubiertas. Extensión y complicaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Aortopatía [tipo] en [segmento], diámetro máximo [mm], extensión [ ], ramas afectadas [ ], complicaciones [ ]. Segmentos no cubiertos/no valorables [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con estudios previos y modalidad complementaria según sospecha y urgencia. Seguimiento o valoración especializada según diámetro, crecimiento, etiología y contexto clínico; no aplicar umbrales universales ni indicar cirugía automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [aneurisma / disección / síndrome aórtico agudo / coartación / vasculitis / seguimiento / otra]. Cobertura [torácica / abdominal / toracoabdominal] y límites anatómicos [ ]. Secuencias anatómicas T1/T2/bSSFP y angiografía 3D [CE-MRA / no contrastada]; ECG-gating [sí/no] para raíz/ascendente; contraste, temporización, respiración, reconstrucciones y calidad [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir por segmentos incluidos y medir diámetros en plano perpendicular al eje central: raíz/senos, unión sinotubular, ascendente, arco, descendente, hiato, suprarrenal e infrarrenal [solo los cubiertos]. Pared: flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, realce/inflamación [ ]. Ramas y vasos de salida incluidos [ ]. Relación con estructuras, complicaciones y comparación [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Aortopatía [ ], segmento [ ], diámetro máximo [mm] y método/plano de medición [ ]; extensión [ ]; ramas [ ]; complicaciones [ ]. Limitaciones y segmentos no cubiertos [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comparación con estudios previos con técnica comparable. Si sospecha de síndrome aórtico agudo o complicación, comunicación urgente y modalidad confirmatoria según disponibilidad/protocolo; seguimiento individualizado por equipo vascular/cardiovascular.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   }
 ]
