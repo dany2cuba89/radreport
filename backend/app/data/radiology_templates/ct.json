@@ -623,7 +623,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de columna con adquisición helicoidal de 0,6 mm desde el segmento indicado, reconstrucciones sagitales, coronales y 3D, ventana ósea y de partes blandas; simple. Si se requiere valorar médula o raíces, se completa con RMN o mielo-TAC según recurso.",
+        "placeholder": "TAC de columna [cervical/torácica/lumbar] sin contraste IV, limitada al segmento solicitado y con cobertura que incluya las uniones anatómicas necesarias. Registrar grosor de adquisición/reconstrucción, algoritmo óseo, MPR sagitales y coronales y dosis. Reconstrucciones 3D si aportan a la caracterización de fractura. La CTA se realiza como estudio separado ante sospecha de lesión arterial; la RM es necesaria cuando se sospecha lesión medular, ligamentosa o radicular.",
         "order": 0
       },
       {
@@ -631,7 +631,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Se valoran cuerpos vertebrales, pedículos, láminas, apófisis articulares y espacios intervertebrales del segmento [cervical/dorsal/lumbar]. Alineación [conservada / escoliosis / listesis]. [Fractura por estallido de ... con fragmento retropulsado y compromiso del canal ...% / fractura de pedículo / osteofitos marginales / degeneración discal con pinzamiento / hernia discal calcificada / canal estrecho ... mm / base de odontoides ...]. Forámenes intervertebrales [permeables / estenosis foraminal]. Sin lesión lítica ni blástica; partes blandas paravertebrales sin colección.",
+        "placeholder": "Describir alineación y unión craneocervical cuando esté incluida; cuerpos vertebrales, elementos posteriores, facetas, articulaciones y canal. Para fracturas: nivel, morfología, desplazamiento, retropulsión, compromiso del canal, afectación de elementos posteriores y extensión a articulaciones. Señalar hematoma/edema de partes blandas solo si es visible. No excluir lesión ligamentosa, medular o radicular mediante CT; documentar limitación del método.",
         "order": 1
       },
       {
@@ -639,7 +639,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de columna sin fractura aguda / fractura ... con retropulsión / espondilolistesis / estenosis de canal / cambios degenerativos multinivel]. [Clasificación de AO Spine o Magerl si trauma].",
+        "placeholder": "Resumir fractura, nivel, patrón, desplazamiento y compromiso del canal/elementos posteriores, o ausencia de lesión ósea aguda en el segmento evaluado. Aplicar clasificación AO Spine solo si la región y los datos permiten hacerlo. Si persiste sospecha de lesión medular, ligamentosa o radicular, señalar que CT no la excluye y que la RM es la modalidad complementaria pertinente.",
         "order": 2
       },
       {
@@ -1333,12 +1333,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC Articular Preoperatoria / Evaluación de Prótesis",
+    "name": "TAC Articular para Planificación Preoperatoria (Anatomía Ósea)",
     "modality": "CT",
     "id": "ae3bbcc1-ec01-4775-a696-892037160dd9",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "CT ósea para planificación preoperatoria, cuantificación de stock óseo y evaluación de prótesis/hardware.",
+    "description": "CT de una articulación concreta para planificación quirúrgica ósea; las mediciones y reconstrucciones se seleccionan según la articulación y la pregunta del cirujano. No es plantilla de evaluación de prótesis implantada.",
     "defaults": {},
     "sections": [
       {
@@ -1346,7 +1346,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de articulación de extremidad dirigida a valoración degenerativa, protésica o prequirúrgica, con cortes de 0,5 mm y reconstrucciones MPR y 3D opcionales; protocolo sin contraste y con reducción de artefacto metálico. Se incluyen ejes mecánicos, versión y cobertura ósea de la región solicitada.",
+        "placeholder": "TAC de la articulación [especificar] para planificación preoperatoria, habitualmente sin contraste IV. Registrar lateralidad, cobertura, posición, grosor/reconstrucción, algoritmo óseo y disponibilidad de reconstrucciones 3D/segmentación. Consignar solo las mediciones solicitadas y validadas para esa articulación (p. ej., versión/inclinación glenoidea, cobertura y stock óseo; ejes, versión o deformidad en otras articulaciones). No aplicar un único conjunto de mediciones a hombro, cadera, rodilla y tobillo. No asumir protocolo de reducción de artefacto metálico si no hay implantes.",
         "order": 0
       },
       {
@@ -1354,7 +1354,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación [hombro/codo/muñeca/cadera/rodilla/tobillo] con pinzamiento articular [leve/moderado/severo] en compartimento ...; osteofitos marginales y geodas subcondrales. [Prótesis articular total en posición adecuada, sin signos de aflojamiento, osteólisis periprotésica ni desgaste del polietileno / sin material de osteosíntesis]. Alineación [conservada / varo-valgo ...°]. Eje mecánico ... . Partes blandas y tendones sin calcificaciones [o tendinopatía calcificante]. No fractura periprotésica ni lesión lítica.",
+        "placeholder": "Describir articulación y lateralidad, alineación, superficies articulares, deformidad, pérdida/defecto óseo, osteofitos, geodas y relación con referencias anatómicas. Informar las mediciones preoperatorias específicas de la articulación solicitada, con método/plano de referencia y unidades. Describir estructuras extraarticulares solo si son evaluables. No incluir afirmaciones sobre prótesis, aflojamiento o integridad de componentes implantados.",
         "order": 1
       },
       {
@@ -1362,7 +1362,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Artrosis ... grado ... / Prótesis ... sin aflojamiento ni complicaciones / eje mecánico ...]. [Clasificación de Kellgren-Lawrence o valoración de alineación].",
+        "placeholder": "Resumir la anatomía ósea relevante para la planificación, deformidad y defectos óseos, junto con las mediciones solicitadas. Indicar limitaciones técnicas o mediciones no reproducibles. No recomendar modelo/tamaño de implante ni técnica quirúrgica automáticamente.",
         "order": 2
       },
       {
@@ -3128,6 +3128,54 @@
         "required": true,
         "default_text": "",
         "placeholder": "Concluir presencia/ausencia de hallazgos de trombosis venosa en los segmentos técnicamente evaluables; especificar seno/vena, extensión y grado de oclusión. Señalar variantes anatómicas y limitaciones que impidan excluir trombosis. Describir complicaciones parenquimatosas demostradas sin inferir etiología no confirmada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "TAC de Prótesis Articular (Aflojamiento / Osteólisis / Fractura Periprotésica)",
+    "modality": "CT",
+    "id": "f1a0c003-0001-4000-8000-000000000002",
+    "body_part": "ARTICULACIÓN / PRÓTESIS",
+    "version": "1.0",
+    "description": "Evaluación de complicaciones óseas y mecánicas de una prótesis articular ya implantada; separada de la planificación preoperatoria de una articulación nativa.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TAC de la articulación protésica [especificar articulación y lateralidad], habitualmente sin contraste IV. Registrar cobertura, posición, parámetros de adquisición, reconstrucciones multiplanares y algoritmo de reducción de artefacto metálico utilizado (si disponible). Comparar con estudios previos cuando existan. El contraste IV no es rutinario para valorar aflojamiento/osteólisis; si se investiga infección o complicación de partes blandas, justificar y describir protocolo específico.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir tipo y componentes protésicos identificables, orientación/alineación, posición y relación con referencias óseas. Evaluar líneas radiolúcidas, osteólisis, migración, hundimiento, fractura periprotésica, luxación/subluxación, heterotopia ósea y signos de desgaste o complicación mecánica que sean realmente evaluables. Describir stock óseo y tejidos blandos solo dentro de las limitaciones por artefacto. No afirmar ausencia de infección ni integridad de tejidos blandos si el protocolo no permite evaluarlos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Concluir si existen signos de complicación mecánica u ósea, especificando componente y localización (aflojamiento, osteólisis, migración, fractura periprotésica, luxación u osificación heterotópica). Señalar limitaciones por artefacto y cualquier comparación temporal disponible. No declarar estabilidad definitiva basándose solo en ausencia de un signo aislado.",
         "order": 2
       },
       {
