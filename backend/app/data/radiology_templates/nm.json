@@ -3464,23 +3464,23 @@
     "id": "f1a0c009-0001-4000-8000-000000000003",
     "body_part": "DRENAJE LINFÁTICO / ONCOLOGÍA",
     "version": "1.0",
-    "description": "Mapeo preoperatorio de ganglio centinela",
+    "description": "Mapeo linfático preoperatorio para identificación y localización de uno o más ganglios centinela; la captación no determina compromiso metastásico histológico.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Documentar neoplasia y sitio de inyección, trazador/actividad, técnica y número de inyecciones [intradérmica/peritumoral/subareolar], hora, imágenes dinámicas y estáticas, SPECT/TC si se realizó y marcación cutánea."
+        "text": "Documentar tumor, localización exacta y procedimiento quirúrgico previsto; radiotrazador y preparación según indicación/protocolo local, actividad, volumen, hora, número, sitio, profundidad y vía de cada depósito [intradérmico/peritumoral/periareolar/subcutáneo u otra]. Registrar posición del paciente, imágenes dinámicas inmediatas sobre el territorio de drenaje, proyecciones planares tardías y SPECT/TC cuando ayude a localizar drenaje profundo, ectópico o no concluyente. Documentar tiempo entre inyección e imagen, marcación cutánea/fiduciales, contaminación o dificultades técnicas y comunicación al cirujano. No imponer una única técnica de inyección, actividad o ventana temporal a todos los tumores."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir tiempo de visualización, número de ganglios centinela, localización anatómica por estación y lateralidad, vías de drenaje, ganglios extra-regionales y limitaciones. Distinguir ganglio centinela identificado de ganglio sospechoso por morfología (no evaluable por captación solamente)."
+        "text": "Describir sitio de inyección, trayectos linfáticos y secuencia temporal de drenaje. Identificar todos los ganglios centinela de primer escalón y su número por cuenca, localización anatómica precisa, lateralidad, profundidad/distancia a referencias cutáneas, tiempo de visualización y si son ectópicos o en tránsito. Describir ganglios de segundo/tercer escalón por separado, cuencas no visualizadas, drenaje bilateral/contralateral, reflujo o interrupción del trayecto, contaminación y limitaciones. La captación identifica drenaje funcional, no benignidad ni malignidad."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mapeo [exitoso / parcial / sin ganglio centinela visualizado], con [n] ganglio(s) en [localización]. La captación no determina estado histopatológico."
+        "text": "Mapeo [completo / parcial / no concluyente / sin ganglio centinela visualizado], con [n] ganglio(s) centinela en [cuenca/localización/lateralidad], drenaje [habitual / atípico / múltiple]. Diferenciar ausencia de visualización de ausencia anatómica de drenaje. La gammagrafía no establece estado histopatológico ni sustituye biopsia del ganglio."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar localización al equipo quirúrgico y correlacionar con técnica intraoperatoria. La ausencia de visualización no excluye drenaje alternativo ni metástasis."
+        "text": "Comunicar oportunamente al equipo quirúrgico el número y localización de cada ganglio centinela, cuencas atípicas y marcación cutánea, con imágenes etiquetadas cuando sea posible. Si el mapeo es parcial o no visualiza ganglio, discutir medidas adicionales según tumor, técnica y protocolo institucional; no interpretar como ausencia de metástasis."
       }
     },
     "sections": [
@@ -3489,7 +3489,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Inyección de [99mTc-nanocoloide / trazador aprobado] en [sitio] mediante [técnica], actividad [ ], número de depósitos [ ]. Adquisición dinámica inmediata, imágenes planares tardías y SPECT/TC según indicación; documentar hora y marcación cutánea.",
+        "placeholder": "Tumor/indicación [ ], localización del primario o cicatriz, cirugía prevista. Radiotrazador [según tumor y protocolo], actividad, volumen, hora, número de depósitos, sitio anatómico, profundidad y vía [intradérmica/peritumoral/periareolar/subcutánea/otra]. Posición del paciente [ ]. Adquisición dinámica inmediata del territorio de drenaje, proyecciones planares tardías y SPECT/TC [si realizado/indicado]. Registrar tiempos, marcación cutánea/fiduciales, contaminación, incidencias y comunicación con cirugía. No asumir un esquema universal de actividad, inyección o adquisición.",
         "order": 0
       },
       {
@@ -3497,7 +3497,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Trayectos de drenaje [ ], primer ganglio(s) centinela [n], localización [estación/lateralidad], tiempo de aparición [ ]. Ganglios adicionales/ectópicos [ ]. Marcación cutánea [realizada/no]. Limitaciones [ ].",
+        "placeholder": "Sitio de inyección y calidad [ ]. Trayectos linfáticos [ ]. Ganglios centinela de primer escalón: número por cuenca [ ], localización anatómica precisa, lateralidad, profundidad/distancia a referencias cutáneas, tiempo de visualización y carácter ectópico/en tránsito [ ]. Ganglios de segundo/tercer escalón [ ] descritos por separado. Drenaje bilateral/contralateral o cuencas no visualizadas [ ]. Reflujo, interrupción, contaminación o limitaciones [ ].",
         "order": 1
       },
       {
@@ -3505,7 +3505,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Se identifica(n) [n] ganglio(s) centinela en [localización] / no se identifica ganglio centinela. La imagen no permite determinar metástasis histológica.",
+        "placeholder": "Mapeo [completo / parcial / no concluyente / sin ganglio centinela visualizado]. Se identifican [n] ganglios centinela en [cuencas/localizaciones], con drenaje [habitual/atípico/múltiple]. La no visualización no demuestra ausencia anatómica de drenaje. La captación gammagráfica no determina metástasis ni estado histopatológico.",
         "order": 2
       },
       {
@@ -3513,7 +3513,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Trasladar localización al equipo quirúrgico. Si no se visualiza drenaje, considerar medidas adicionales según protocolo institucional y tipo de tumor.",
+        "placeholder": "Comunicar directamente al equipo quirúrgico número y localización de ganglios centinela, drenaje ectópico/múltiple y sitios de marcación; adjuntar imágenes etiquetadas. Si el mapeo es parcial o negativo, discutir medidas adicionales según tumor, técnica y protocolo institucional. El resultado no sustituye evaluación histológica.",
         "order": 3
       }
     ],
@@ -3529,23 +3529,23 @@
     "id": "f1a0c009-0001-4000-8000-000000000004",
     "body_part": "SISTEMA LINFÁTICO / EXTREMIDADES",
     "version": "1.0",
-    "description": "Evaluación funcional del drenaje linfático y linfedema",
+    "description": "Evaluación funcional del transporte linfático superficial y, cuando esté indicado, profundo en extremidades; la interpretación requiere correlación clínica y comparación bilateral bajo protocolo técnico documentado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Registrar extremidad y lateralidad, etiología sospechada, cirugía/radioterapia previa, trazador/actividad, sitios y profundidad de inyección interdigital/subcutánea, tiempos de adquisición dinámica y tardía, ejercicio/maniobras y cuantificación si se realizó."
+        "text": "Documentar motivo, extremidad/lateralidad, edema y antecedentes de cirugía, radioterapia, infección, trauma o enfermedad venosa. Registrar radiotrazador, tamaño de partícula cuando se conozca, actividad, volumen, sitio, número, profundidad y vía de depósitos (habitualmente interdigitales subcutáneos/intradérmicos), y si se estudiaron ambos lados en condiciones comparables. Adquirir imágenes dinámicas/tempranas y estáticas tardías desde el sitio de inyección hasta cuencas proximales y abdomen/hígado según protocolo; documentar ejercicio/estimulación muscular, tiempos exactos y eventual SPECT/TC para territorios profundos/centrales o hallazgos dudosos. La evaluación del sistema profundo requiere protocolo específico y no debe suponerse a partir de inyecciones superficiales. Registrar incidencias que alteren migración, incluida posible inyección intravascular."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir visualización y trayecto de cadenas linfáticas, simetría y actividad ganglionar inguinal/ilíaca/paraórtica o axilar según extremidad, tiempo de tránsito, colaterales, reflujo dérmico, retención en sitio de inyección y actividad extra-linfática. Comparar ambos lados."
+        "text": "Comparar lados y describir visualización, número/calibre y continuidad de vasos linfáticos, progresión proximal, tiempo de aparición ganglionar y distribución por cuencas (poplítea, inguinal, ilíaca, axilar u otras según extremidad), colaterales, ganglios en tránsito, reflujo dérmico/dermal backflow, retención en depósitos y actividad extra-linfática. Describir captación hepática/vascular tardía si observada y su contexto. Si se cuantifica, consignar método (p. ej., aclaramiento del depósito, captación ganglionar o índice de transporte), corrección por decaimiento, tiempos y referencia local validada; los tiempos y umbrales dependen de trazador, tamaño de partícula, inyección y ejercicio."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Patrón [normal / retraso de transporte / obstrucción o ausencia de visualización / reflujo dérmico / circulación colateral], predominio [derecho/izquierdo/bilateral]. Cuantificación [si disponible] y limitaciones."
+        "text": "Patrón [sin alteración significativa / retraso de transporte / reducción o ausencia de visualización de vías / colaterales / reflujo dérmico / alteración mixta], predominio [derecho/izquierdo/bilateral], con comparación entre lados y limitaciones. Los hallazgos demuestran alteración funcional del transporte, pero no distinguen por sí solos etiología primaria de secundaria ni sustituyen evaluación clínica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica, estadio y mediciones de volumen. No inferir causa anatómica específica ni nivel quirúrgico solo por linfocintigrafía."
+        "text": "Correlacionar con exploración, evolución, mediciones de volumen, antecedentes y evaluación venosa. Si se requiere planificación quirúrgica o evaluación de territorios profundos/centrales, considerar técnica complementaria (SPECT/TC u otra modalidad linfática) según pregunta clínica. No inferir causa, nivel anatómico exacto de obstrucción ni indicación quirúrgica a partir de un único signo o punto de corte no validado."
       }
     },
     "sections": [
@@ -3554,7 +3554,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Inyección subcutánea/intradérmica de [99mTc-nanocoloide] en espacios interdigitales de [pie/mano] bilateral o unilateral. Registrar actividad, sitios, tiempos de adquisición dinámica y estática, maniobras de ejercicio y protocolo cuantitativo si se utilizó.",
+        "placeholder": "Indicación, extremidad/lateralidad, edema y antecedentes (cirugía, radioterapia, infección, trauma, enfermedad venosa). Trazador [99mTc-nanocoloide u otro], tamaño de partícula si conocido, actividad, volumen, sitios/número/profundidad/vía de depósitos [interdigital subcutánea/intradérmica u otros]. Estudio [unilateral/bilateral] con condiciones comparables. Imágenes dinámicas/tempranas y estáticas tardías desde depósitos hasta cuencas proximales y abdomen/hígado; registrar tiempos exactos, ejercicio/estimulación muscular, SPECT/TC [si indicado], y si se exploró sistema profundo mediante protocolo específico. Documentar sospecha de inyección intravascular, extravasación u otras incidencias.",
         "order": 0
       },
       {
@@ -3562,7 +3562,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Visualización de vasos linfáticos [ ], progresión proximal [simétrica/asimétrica], tiempo de tránsito [ ], ganglios [inguinales/ilíacos/axilares] y simetría. Reflujo dérmico [ausente/presente], colaterales [ ], retención distal [ ], actividad fuera del sistema linfático [ ].",
+        "placeholder": "Comparación derecha/izquierda. Vasos linfáticos: visualización, número/calibre, continuidad y progresión proximal [ ]. Tiempo de tránsito y momento de visualización de ganglios [ ], por cuencas [poplítea/inguinal/ilíaca/axilar/otras]. Colaterales/ganglios en tránsito [ ], reflujo dérmico [ ], retención en depósitos [ ], actividad extra-linfática [ ], actividad hepática/vascular tardía [ ]. Cuantificación [método, valor, corrección por decaimiento y referencia local] si realizada. Señalar influencia de tamaño de partícula, profundidad de inyección, ejercicio y tiempos.",
         "order": 1
       },
       {
@@ -3570,7 +3570,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [normales / compatibles con alteración del transporte linfático en ...], con [retraso, colaterales, reflujo dérmico o ausencia de progresión].",
+        "placeholder": "Patrón [sin alteración significativa / retraso de transporte / reducción o ausencia de vías / colaterales / reflujo dérmico / mixto] en [extremidad/lado], [asimétrico/simétrico]. Interpretar en conjunto y con el protocolo/t trazador empleados; no atribuir etiología primaria o secundaria ni nivel anatómico exacto de obstrucción solo por la imagen.",
         "order": 2
       },
       {
@@ -3578,7 +3578,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con evaluación clínica y linfológica. Si se cuantifica, consignar método y valores; no extrapolar puntos de corte no validados.",
+        "placeholder": "Correlacionar con clínica, exploración, volumen de extremidades, antecedentes y evaluación venosa. Para planificación quirúrgica o sospecha de afectación profunda/central, considerar SPECT/TC u otra técnica linfática complementaria según pregunta clínica. No extrapolar umbrales de tránsito/cuantificación entre trazadores o protocolos ni indicar cirugía a partir de un hallazgo aislado.",
         "order": 3
       }
     ],
