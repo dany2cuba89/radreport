@@ -610,3 +610,31 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 10. DC/TMD — Diagnostic Criteria for Temporomandibular Disorders: diagnóstico clínico y límites de imagen para dolor/disfunción. https://www.rdc-tmdinternational.org/TMDAssessmentDiagnosis/DCTMD.aspx
 
 **Nota de alcance:** quedan pendientes 40 definiciones MR adicionales; incluyen mama, pelvis ginecológica, cardíaca, vascular, espectroscopía, órbitas, cuello y otros.
+
+
+## Tanda 17 — RM mamaria: diagnóstico, cribado, estadificación, biopsia y marcaje (MR)
+
+**Resultado:** 5 plantillas existentes revisadas y 1 plantilla nueva de localización prequirúrgica.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `0f7ff885-7506-4b77-a8ae-0671def71814` | RM mamaria bilateral diagnóstica | Se actualiza al léxico BI-RADS MRI v2025; se retiran dosis/fases universales, fecha menstrual obligatoria y diagnósticos automáticos de multifocalidad/carcinoma. |
+| `a4582f70-d1f7-42a4-8f40-c3d7f7b5bc36` | RM mamaria bilateral de cribado (alto riesgo) | Se limita a riesgo elevado definido por modelo/condición de riesgo; no mezcla estadificación ni neoadyuvancia; MRI complementa, no sustituye mamografía. |
+| `f55add54-2558-4bbb-9bb1-af9e01b66ef7` | RM mamaria bilateral (estadificación/respuesta neoadyuvante) | Se separa del cribado y del problema diagnóstico; se exige comparación basal y no se declara respuesta patológica completa por MRI. |
+| `6f73529b-35c7-452c-b396-f690653e64ac` | RM mamaria unilateral (problema diagnóstico/seguimiento focal) | Se limita a indicaciones unilaterales concretas; se documenta la limitación de no evaluar la mama contralateral. |
+| `3dcf55f7-c6ca-4920-9ecc-964cfeb2436b` | Biopsia mamaria guiada por RM (lesión MRI-only) | Se limita a lesiones BI-RADS 4/5 visibles solo en MRI tras second-look; incluye cancelación si el blanco no realza, clip y correlación radiológico-patológica. |
+| `f6c7d8e9-f012-4a3b-8c5d-6e7f8091a2b3` | Marcaje prequirúrgico mamario guiado por RM | Nueva plantilla separada de biopsia; documenta blanco, dispositivo, coordenadas y verificación postprocedimiento. |
+
+### Fuentes externas contrastadas
+
+1. ACR — BI-RADS v2025: terminología, evaluación final y recomendaciones de manejo; en MRI se elimina «focus» y se describen hallazgos pequeños por morfología. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS
+2. ACR — Practice Parameter for the Performance and Interpretation of Breast MRI: bobina dedicada, protocolo dinámico, indicaciones, calidad, interpretación y correlación con biopsia. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=123&ReleaseId=2
+3. EUSOBI/ESR — ESR Essentials: Screening for Breast Cancer: General Recommendations: MRI anual en riesgo genético elevado/lifetime risk ≥20% y en radioterapia torácica joven; complemento de mamografía. https://link.springer.com/article/10.1007/s00330-024-10740-5
+4. American Cancer Society — Breast Cancer Screening Recommendations: riesgo alto y límites de evidencia en riesgo intermedio; MRI se realiza junto con mamografía, no en sustitución. https://www.cancer.org/cancer/types/breast-cancer/screening-tests-and-early-detection/american-cancer-society-recommendations-for-the-early-detection-of-breast-cancer.html
+5. Royal College of Radiologists — Guidance on Screening and Symptomatic Breast Imaging (2025): MRI dinámica para estadificación y respuesta neoadyuvante; clip tumoral antes de terapia y comparación basal/final. https://backoffice.rcr.ac.uk/media/043jyjqj/guidance-on-screening-and-symptomatic-breast-imaging-2025.pdf
+6. ASCO — NeoSTEEP: Standardized Definitions for Efficacy End Points in Neoadjuvant Breast Cancer Clinical Trials: MRI puede evaluar respuesta, pero el protocolo debe mantenerse consistente y la respuesta patológica se determina en pieza quirúrgica. https://ascopubs.org/doi/10.1200/JCO.23.00435
+7. ACR — Practice Parameter for MRI-Guided Breast Interventions: indicación en lesiones MRI-only sospechosas, técnica, muestreo, clip y correlación radiológico-patológica. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=123&ReleaseId=2
+8. Canadian Association of Radiologists — Breast Imaging and Intervention Practice Guidelines (2025): biopsia MRI-guided con vacío, clip postbiopsia, mamografía de confirmación y localización prequirúrgica cuando corresponde. https://car.ca/wp-content/uploads/2025/03/Breast-Imaging-and-Intervention-2025-EN.pdf
+9. UCLA Health — MRI-Guided Breast Biopsy: secuencia práctica de targeting, vacuum-assisted biopsy, clip y mamografía postprocedimiento. https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/procedures/how-perform-mri-guided-breast-biopsy
+
+**Nota de alcance:** quedan pendientes 34 definiciones MR adicionales, incluidas cardíaca, pelvis ginecológica/MSK, vascular, espectroscopía, órbitas, cuello, glándulas salivales y otras.
