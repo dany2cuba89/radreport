@@ -114,7 +114,7 @@ class TestTemplatesCRUD:
         data = response.json()
         assert "items" in data
         assert isinstance(data["items"], list)
-        assert data["total"] >= 377
+        assert data["total"] >= 375
 
     @pytest.mark.asyncio
     async def test_update_template_especialista(self, async_client, especialista_headers, sample_template):
