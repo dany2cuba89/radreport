@@ -285,3 +285,56 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 5. ESVS — 2023 Clinical Practice Guidelines on Atherosclerotic Carotid and Vertebral Artery Disease: método NASCET para cuantificar estenosis carotídea y evitar equivalencias entre sistemas. https://www.ejves.com/article/S1078-5884(22)00237-4/pdf
 
 **Nota de alcance:** la CTA de troncos supraaórticos, carótidas, vertebrales y arco aórtico aún debe auditarse como plantilla vascular independiente.
+
+
+## Tanda 9 — Angio-TAC vascular por territorio (CT)
+
+**Resultado:** 8 protocolos vasculares revisados y dos plantillas paraguas desactivadas.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `5c095ef1-59a4-4d2b-8b91-38ef4571b114` | Angio-TAC aortoilíaca/femoropoplítea | Se limita al territorio anatómico indicado y a la cobertura efectivamente adquirida; se eliminan prescripciones de estatina/antiagregante/revascularización. |
+| `dd8a2d08-82af-41cc-9a20-1613700bea82` | Angio-TAC de aorta abdominal/EVAR | Se corrige medición perpendicular al eje central, se distingue aneurisma/disección/rotura y se exige fase tardía cuando se evalúa endofuga; se elimina Crawford para aneurisma abdominal aislado. |
+| `98e0af4b-721c-4a43-8275-c1b054547599` | Angio-TAC de aorta torácica | Se añade medición segmentaria con sincronización ECG para raíz/ascendente y se retiran diámetros «normales» universales y recomendaciones quirúrgicas automáticas. |
+| `e0414a93-5dfb-46ee-ab68-be7dff2f671e` | Angio-TAC de arco y troncos supraaórticos | Se exige método NASCET para estenosis carotídea cuando proceda; se elimina indicación automática de endarterectomía/stent por porcentaje aislado. |
+| `212c4a66-08c3-4d3f-8e4a-e8cfc9aeb114` | Angio-TAC cerebral | Se separa CTA arterial de venografía; no se afirma permeabilidad de senos durales ni se prescribe embolización/trombectomía o intervalos por tamaño aislado. |
+| `c3dd6123-8fe4-4c65-b5b0-de9bfd9e78a7` | Angio-TAC pulmonar (CTPA) | Se eliminan parámetros fijos universales; se informa por nivel arterial, calidad y signos de sobrecarga derecha, sin prescribir anticoagulación/trombólisis. |
+| `2c4c884b-8d07-4f34-9935-7fa7b198eb9a` | Angio-TAC ilíaca/pélvica | Se delimita cobertura y se describen lesiones por vaso/lado; se eliminan tratamientos y seguimiento automáticos. |
+| `9c0f877a-9b6c-440e-8889-319f6777ac59` | Angio-TAC mesentérica | Se restringe a isquemia mesentérica; se elimina mezcla con arterias renales/suprarrenales y se especifican fases arterial/portal sin contraste oral rutinario. |
+| `61ef82e9-8245-4c61-bee1-54326a1cba8f` | Plantilla paraguas vascular multiterritorial | Desactivada: mezclaba aorta, ramas viscerales, ilíacas y runoff. |
+| `6fd9dbce-7ffe-44d2-bc12-cd00af519292` | Plantilla paraguas arterial/venosa multiterritorial | Desactivada: combinaba territorios y fases incompatibles. |
+
+### Fuentes externas contrastadas
+
+#### Aorta torácica y abdominal
+
+1. ACR — Appropriateness Criteria, Thoracic Aortic Aneurysm or Dissection–Treatment Planning and Follow-Up (2024): selección de CTA/MRA y seguimiento según reparación, síntomas y anatomía. https://acsearch.acr.org/docs/3099659/Narrative/
+2. ACC/AHA — 2022 Guideline for the Diagnosis and Management of Aortic Disease: medición por CT/MR, sincronización ECG de raíz/ascendente y vigilancia individualizada por diámetro, crecimiento y etiología. https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106
+3. ESVS — 2024 Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms: seguimiento post-EVAR por riesgo, sellado y endofuga. https://cprv.fr/aneurism-esvs-2024.pdf
+4. Society for Vascular Surgery — AAA Practice Guidelines: seguimiento por imagen y evaluación de endofuga después de EVAR. https://www.vascularsociety.gr/wp-content/uploads/2017/12/2018-SVS-guidelines.pdf
+
+#### Carótidas y vasos supraaórticos
+
+1. ACR — Appropriateness Criteria, Cerebrovascular Diseases–Stroke and Stroke-Related Conditions: CTA/MRA de cabeza/cuello según TIA, ictus o sospecha de disección. https://acsearch.acr.org/docs/3149012/Narrative/
+2. ESVS — 2023 Clinical Practice Guidelines on Atherosclerotic Carotid and Vertebral Artery Disease: adopción del método NASCET y diferencias con ECST. https://www.ejves.com/article/S1078-5884(22)00237-4/pdf
+3. Radiology Partners — Stroke Head & Neck CTA Interpretation Reporting Pearls: documentación de oclusiones y medición NASCET. https://www.radpartners.com/wp-content/uploads/2023/08/2023-08-Neuroradiology-Stroke-Clinical-Pathway.pdf
+
+#### Arterias pulmonares / TEP
+
+1. ACR — Appropriateness Criteria, Suspected Pulmonary Embolism: CTPA solo en escenarios de probabilidad clínica/D-dímero apropiados; diferencia CTA pulmonar de CT torácica convencional. https://acsearch.acr.org/docs/69404/Narrative/
+2. ESC/ERS — 2019 Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism: CTPA, relación VD/VI y signos de sobrecarga derecha; la imagen no sustituye la estratificación clínica. https://academic.oup.com/eurheartj/article/41/4/543/5556136
+3. RadiologyInfo/ACR-RSNA — Suspected Pulmonary Embolism: algoritmo diagnóstico y selección de CTPA frente a V/Q según contexto. https://www.radiologyinfo.org/en/info/acs-suspected-pe
+
+#### Enfermedad arterial periférica y runoff
+
+1. ACR — Appropriateness Criteria, Lower Extremity Arterial Claudication–Imaging Assessment for Revascularization: CTA abdomen/pelvis con runoff como una opción de imagen anatómica; alternativas Doppler/MRA. https://acsearch.acr.org/docs/69411/Narrative/
+2. ACR — Appropriateness Criteria, Lower Extremity Arterial Disease: utilidad de CTA para estenosis/oclusión y planificación anatómica. https://acsearch.acr.org/docs/69411/Narrative/
+3. ESVS — Clinical Practice Guidelines on the Management of Atherosclerotic Carotid and Vertebral Artery Disease: marco vascular para evaluación arterial y mediciones de estenosis; las decisiones terapéuticas no se derivan solo del porcentaje de CTA. https://www.ejves.com/article/S1078-5884(22)00237-4/pdf
+
+#### Isquemia mesentérica
+
+1. ACR — Appropriateness Criteria, Imaging of Mesenteric Ischemia: CTA abdomen/pelvis con contraste como prueba inicial apropiada en sospecha aguda y crónica. https://acsearch.acr.org/docs/70909/Narrative/
+2. World Society of Emergency Surgery — Acute Mesenteric Ischemia: Updated Guidelines (2022): CTA urgente, fases arterial y venosa, MPR y ausencia de contraste oral rutinario. https://wjes.biomedcentral.com/articles/10.1186/s13017-022-00443-x
+3. ACR — Appropriateness Criteria, Major Blunt Trauma: distingue CTA de abdomen/pelvis frente a CT venosa rutinaria según sospecha vascular/traumática. https://acsearch.acr.org/docs/3102405/Narrative/
+
+**Nota de alcance:** siguen pendientes otros protocolos CT de extremidades, mediastino, pared torácica y CBCT, además de los registros CT inactivos que aún requieren decidir si deben conservarse o sustituirse.
