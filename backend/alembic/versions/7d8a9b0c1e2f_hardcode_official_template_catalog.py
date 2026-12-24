@@ -27,7 +27,7 @@ def _catalog_records():
     for path in sorted(catalog_dir.glob("*.json")):
         records.extend(json.loads(path.read_text(encoding="utf-8")))
     if len(records) != 414:
-        raise RuntimeError(f"Expected 413 built-in templates, found {len(records)}")
+        raise RuntimeError(f"Expected 414 built-in templates, found {len(records)}")
     return records
 
 
@@ -40,7 +40,7 @@ def upgrade() -> None:
         "ALTER TABLE studies DROP CONSTRAINT IF EXISTS studies_template_id_fkey"
     ))
 
-    # Delete only the 413 known built-in rows. User-created templates have different
+    # Delete only the 414 known built-in rows. User-created templates have different
     # UUIDs and remain in the templates table. Existing study.template_id values survive.
     for record in _catalog_records():
         bind.execute(
