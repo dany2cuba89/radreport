@@ -230,19 +230,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía MSK Cadera (Efusiones, Sinovitis, Tendones, Bursa, Snap, Graf Infantil)",
+    "name": "Ecografía Musculoesquelética de Cadera (Adulto)",
     "modality": "US",
     "id": "3ba683fb-3c1d-4f14-b453-2d8e95d2fb03",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Cadera (Efusiones, Sinovitis, Tendones, Bursa, Snap, Graf Infantil)",
+    "description": "Evaluación ecográfica musculoesquelética de cadera adulta: recesos, tendones, bursas y maniobras dinámicas. No incluye protocolo de displasia del desarrollo de la cadera infantil (Graf).",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz (convexa en pacientes obesos) para tejidos superficiales y convexa para cadera profunda; exploración anterior (recto femoral, iliopsoas, iliopectíneo, cápsula coxofemoral), lateral (glúteo medio/menor, trocánter) y posterior (isquiotibiales, glúteo mayor, bursa isquioglútea); maniobras dinámicas (flexión, rotación, snap) y comparación contralateral.",
+        "placeholder": "Sonda lineal de alta frecuencia y convexa según profundidad. Evaluación anterior (receso, iliopsoas, recto femoral), lateral (glúteos y bursa trocantérica), posterior (isquiotibiales y región glútea) y dinámica según síntomas. Registrar limitaciones y comparación contralateral cuando sea útil.",
         "order": 0
       },
       {
@@ -250,7 +250,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cápsula coxofemoral anterior [sin derrame: distancia cuello-cápsula <5 mm / derrame de 6 mm con sinovitis hipervascularizada], receso [normal]. Tendón iliopsoas [normal / tendinosis con engrosamiento], bolsa iliopectínea [sin líquido / bursitis de 8 mm]. Recto femoral [fibrilar normal]. Trocánter mayor: glúteo medio y menor [normales / tendinosis con bursitis trocantérica de 3 mm]; [signo del snap conservado / chasquido dinámico con banda iliotibial]. Cartílago coxofemoral [preservado].",
+        "placeholder": "Receso anterior: derrame/sinovitis y medición si se realiza. Iliopsoas y recto femoral: tendones, bursas y signos de rotura/tendinopatía. Región lateral: glúteo medio/menor, bursa trocantérica y snapping dinámico si explorado. Región posterior: tendones isquiotibiales y bursas. Describir localización, tamaño, vascularidad y limitaciones.",
         "order": 1
       },
       {
@@ -258,7 +258,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cadera [sin derrame significativo ni tendinopatía / derrame y sinovitis con bursitis iliopectínea; tendinopatía del glúteo medio; bursitis trocantérica; discreto pinzamiento femoroacetabular].",
+        "placeholder": "Hallazgos musculoesqueléticos de cadera [normal / tendinopatía / rotura / bursitis / derrame / sinovitis / resalte dinámico], especificando lado y estructura.",
         "order": 2
       },
       {
@@ -266,7 +266,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Reposo relativo, antiinflamatorios y fisioterapia de cadera; [derrame o sinovitis persistente: valorar artrocentesis y RM; tendinopatía crónica: programa excéntrico 12 semanas; snap doloroso refractario: infiltración ecoguiada y valorar cirugía].",
+        "placeholder": "Correlación clínica. RM o evaluación adicional solo si la pregunta clínica persiste o los hallazgos ecográficos son limitados.",
         "order": 3
       }
     ],
@@ -1196,19 +1196,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Mamaria (Bilateral/Unilateral) ± Elastografía",
+    "name": "Ecografía Mamaria Bilateral Diagnóstica (± Elastografía)",
     "modality": "US",
     "id": "2fe10fa7-13fe-4518-afbf-6d521b0b84e9",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Ecografía mamaria complementaria",
+    "description": "Ecografía mamaria bilateral diagnóstica; registrar alcance (dirigida o completa), indicación, localización y descriptores BI-RADS. Elastografía opcional y complementaria, nunca sustituye la morfología.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía mamaria bilateral con sonda lineal 12-15 MHz en decúbito supino y oblicuo posterior; barrido sistemático de ambos cuadrantes, con elastografía shear-wave (2D-SWE) de todo nódulo de [ ] mm y elastografía por compresión (strain) para lesiones seleccionadas; se registran kPa, m/s y relación de deformación frente al tejido graso adyacente.",
+        "placeholder": "Ecografía mamaria bilateral con transductor lineal de alta frecuencia. Indicar si es exploración completa o dirigida, motivo, correlación con mamografía/RM y regiones evaluadas. Elastografía solo si realizada, especificando técnica y equipo.",
         "order": 0
       },
       {
@@ -1216,7 +1216,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ambas mamas con parénquima fibroglandular [ ] y ectasia ductal leve. Nódulo en [cuadrante] de [ ] mm, hipoecoico, borde [ ], vascularidad [ ]; elastografía shear-wave: promedio [ ] kPa ( [ ] m/s), relación [ ]; strain ratio [ ]. Quiste simple de [ ] mm. Ganglios axilares [ ].",
+        "placeholder": "Describir composición del tejido sin asignar categorías de densidad mamográfica; cada hallazgo con lado, localización horaria/cuadrante, distancia al pezón, tamaño en tres dimensiones cuando sea posible, forma, orientación, márgenes, ecogenicidad, características posteriores, vascularidad, cambios ductales/cutáneos y axila si evaluada. Elastografía opcional: método y resultado complementario, sin reemplazar descriptores morfológicos.",
         "order": 1
       },
       {
@@ -1224,7 +1224,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulo mamario de [ ] mm, BI-RADS [ ]; elastografía [blanda/intermedia/rígida], compatible con [lesión benigna/rasgo sospechoso]. Quiste simple [ ] mm, BI-RADS 2.",
+        "placeholder": "Hallazgos mamarios [ ]; BI-RADS US [0-6] según evaluación completa. Si elastografía disponible, consignarla como dato complementario y no como criterio para anular la morfología.",
         "order": 2
       },
       {
@@ -1232,7 +1232,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar rigidez con morfología; BI-RADS 3 con elastografía blanda: seguimiento ecográfico en [6 meses]. BI-RADS 4A o superior: biopsia dirigida. No aplicar elastografía en lesiones puramente quísticas.",
+        "placeholder": "Recomendación basada en BI-RADS y contexto clínico: completar estudio, seguimiento o biopsia según categoría. La elastografía por sí sola no debe elevar ni reducir la categoría BI-RADS.",
         "order": 3
       }
     ],
@@ -1242,12 +1242,12 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Mamaria (Bilateral/Unilateral) ± Elastografía / BAAF guiada",
+    "name": "Ecografía mamaria con BAAF combinada (retirada del selector)",
     "modality": "US",
     "id": "1c621cb4-b070-469f-bc31-f24230bdd908",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Ecografía mamaria complementaria",
+    "description": "Plantilla histórica retirada: mezclaba ecografía diagnóstica con procedimiento de punción aspirativa. Usar ecografía mamaria diagnóstica y plantilla independiente de biopsia/punción guiada.",
     "sections": [
       {
         "id": "technique",
@@ -1282,7 +1282,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -1380,12 +1380,12 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Mamaria Bilateral (Densidad, Masas, Quistes, Ganglios Axilares ± Elastografía)",
+    "name": "Ecografía mamaria bilateral (duplicado paraguas retirado)",
     "modality": "US",
     "id": "4f2dd023-4341-499f-bc2b-d7ffb17dc65c",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Mamaria Bilateral (Densidad, Masas, Quistes, Ganglios Axilares ± Elastografía)",
+    "description": "Plantilla redundante: su evaluación diagnóstica está cubierta por la plantilla bilateral específica. No utilizar densidad ecográfica A-D, que corresponde a categorías de composición mamográfica.",
     "sections": [
       {
         "id": "technique",
@@ -1420,7 +1420,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -3036,12 +3036,12 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Transvaginal (Ginecológica / Obstétrica Temprana)",
+    "name": "Ecografía transvaginal ginecológica / obstétrica combinada (retirada del selector)",
     "modality": "US",
     "id": "6deb22a7-509f-4a20-bb68-496405fac28d",
     "body_part": "TRANSVAGINAL",
     "version": "1.0",
-    "description": "Ecografía endovaginal de alta resolución",
+    "description": "Plantilla histórica combinada retirada: el informe ginecológico y la evaluación de embarazo temprano tienen objetivos, mediciones y criterios distintos; sustituidas por protocolos separados.",
     "sections": [
       {
         "id": "technique",
@@ -3076,7 +3076,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
