@@ -1471,7 +1471,7 @@ Se revisaron siete plantillas activas de ecocardiografía. El objetivo fue elimi
 **Límites:** los valores de referencia y la cuantificación dependen de edad, tamaño corporal, ritmo, método, equipo y calidad. No deben rellenarse mediciones no adquiridas ni extrapolar severidad desde un parámetro aislado. El TEE 3D no es obligatorio en todo TEE; el estudio fetal dirigido a ritmo no reemplaza el estudio estructural completo. La selección de tratamiento, intervención y seguimiento corresponde al equipo clínico.
 
 
-## Tanda 51 — Eco-Doppler vascular: territorios y preguntas clínicas
+## Tanda 53 — Eco-Doppler vascular: territorios y preguntas clínicas
 
 Se revisan ocho protocolos activos de ultrasonido vascular y se añade un noveno dedicado al acceso de hemodiálisis. La corrección principal es separar permeabilidad/trombosis, reflujo crónico, enfermedad arterial nativa y acceso arteriovenoso; no deben compartir criterios ni conclusiones automáticas.
 
