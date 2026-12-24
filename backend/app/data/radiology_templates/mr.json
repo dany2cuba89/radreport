@@ -2020,23 +2020,23 @@
     "id": "b1b1a340-da92-4ce4-a792-d71325c38e60",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Cuello / Espacios Cervicales",
+    "description": "RM de cuello para masa cervical no tiroidea/no salival, adenopatías, sospecha de tumor de vía aerodigestiva superior o infección profunda seleccionada. No sustituye protocolos dedicados de glándulas salivales, tiroides, órbitas ni plexo braquial.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de cuello con secuencias T1/T2/STIR y contraste si indicado, planos axial/coronal/sagital."
+        "text": "RM de cuello desde base de cráneo hasta opérculo torácico (ampliar a cara/base de cráneo según sospecha). T1 y T2 multiplanares, T2/STIR con supresión grasa, DWI/ADC y T1 posgadolinio con supresión grasa; cobertura y planos adaptados a la lesión. Registrar antecedente oncológico, endoscopia/biopsia, cirugía, antibióticos, contraste y limitaciones. En sospecha de masa vascular pulsátil, valorar protocolo vascular específico en vez de asumir que el protocolo convencional la caracteriza."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Espacios cervicales y músculos prevertebrales/paravertebrales de señal normal. Glándulas submandibulares y parótidas sin masas. Laringe, tráquea y esófago cervical sin engrosamiento. Ganglios cervicales de tamaño y morfología normal. Carótidas y yugulares permeables."
+        "text": "Describir lesión por compartimento y nivel cervical, dimensiones en tres ejes, componente sólido/quístico, señal, restricción y patrón de realce; relación con fascia, espacios profundos, vía aerodigestiva, glándulas salivales, vasos, base de cráneo y mediastino superior según cobertura. Ganglios por niveles, número, eje corto, morfología, necrosis, conglomerados y extensión extranodal sospechada. Si infección: edema, flemón, colección con pared/realce, difusión y extensión por espacios; diferenciar colección de necrosis tumoral cuando posible. Identificar posible primario mucoso, pero no declarar ausencia fuera de la cobertura."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cuello: [Normal / Adenopatías / Masa cervical / Tumor / Infección / Quiste]."
+        "text": "Caracterización y extensión de masa [ ], compartimento/nivel [ ]; adenopatías [ ], distribución y rasgos sospechosos [ ]; posible primario [ ]; infección/colección [ ]. Indicar incertidumbre y límites. Una lesión quística cervical adulta no debe etiquetarse como quiste benigno sin evaluación etiológica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "ORL/cirugía de cabeza y cuello. TAC/PET si adenopatía sospechosa; biopsia si masa."
+        "text": "Correlación con exploración y nasofibrolaringoscopia/biopsia según contexto. Para masa cervical persistente o sospechosa, completar evaluación dirigida y muestreo según equipo tratante. Nódulos tiroideos se evalúan con protocolo tiroideo/ecografía; masas salivales con protocolo dedicado. No recomendar tratamiento ni cirugía automáticamente."
       }
     },
     "sections": [
@@ -2045,7 +2045,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de cuello y espacios cervicales: axial T1 y T2/DP FS de base de cráneo a opérculo torácico, sagital T1 y T2, STIR, DWI/ADC y T1 con contraste y supresión grasa; evaluación de espacios parafaríngeo, masticador, submandibular, carotídeo, retrofaríngeo, visceral y posterior; cobertura de nasofaringe-orofaringe y laringe según indicación.",
+        "placeholder": "Indicación [masa cervical / adenopatía / tumor de vía aerodigestiva / infección profunda]. Lateralidad, evolución, síntomas, antecedente tumoral, endoscopia/biopsia y tratamiento [ ]. Cobertura [base de cráneo-opérculo torácico / ampliada]. T1, T2/STIR FS, DWI/ADC, T1 FS poscontraste [ ]. Calidad y limitaciones [ ].",
         "order": 0
       },
       {
@@ -2053,7 +2053,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Espacios cervicales: adenopatías [nivel I-VI], [n], tamaño máximo [mm], necrosis/realce [sí/no], cápsula [extracapsular sí/no]; nódulo tiroideo [mm] con [realce/restricción], bocio [sí/no]; submandibular/parótida [lesión]; quiste branquial [sí/no], quiste de la valécula [sí/no], absceso [localización] con restricción y realce periférico [sí/no]. Masa del espacio carotídeo/parafaríngeo [mm] con desplazamiento de carótida [medial/lateral]; paraganglioma [blanco sal y pimienta]. Orofaringe/nasofaringe: hipertrofia linfoide, tumor [sí/no], invasión de espacios [sí/no]. Plexo braquial y vértebras cervicales [...].",
+        "placeholder": "Masa [sitio/compartimento/nivel], dimensiones [ ], señal T1/T2 [ ], componente sólido/quístico [ ], DWI/ADC [ ], realce [ ], relación con espacios profundos, vasos, vía aerodigestiva, base de cráneo y mediastino [ ]. Ganglios por nivel [n, eje corto, morfología, necrosis, conglomerado, extensión extranodal]. Primario mucoso visible [ ]. Si infección: edema/flemón [ ], colección [ ], pared/realce/restricción [ ], espacios afectados y extensión [ ].",
         "order": 1
       },
       {
@@ -2061,7 +2061,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Adenomegalias cervicales [nivel], [reactivas/sospechosas] con [criterios]; masa [espacio] compatible con [tumor de glándulas salivales/paraganglioma/linfonodo necrótico]; colección/absceso [localización] sin extensión mediastínica; bocio multinodular [sí/no]; resto sin hallazgos.",
+        "placeholder": "Masa cervical [ ], adenopatías [ ], posible origen [ ], infección/colección [ ], extensión y limitaciones [ ].",
         "order": 2
       },
       {
@@ -2069,14 +2069,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "PAAF/biopsia de nódulo tiroideo y adenopatías con criterios (TIRADS); RMN de cuello contrastada y PET-TC si sospecha de neoplasia; drenaje y antibioticoterapia si absceso; control con ecografía tiroidea.",
+        "placeholder": "Correlación clínica y endoscópica; biopsia/aspiración según indicación. Considerar protocolos dedicados tiroideo o salival si corresponde.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -2280,23 +2280,23 @@
     "id": "f307d2dc-c636-4620-9d54-646beefe0ff5",
     "body_part": "GLÁNDULAS SALIVALES",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Glándulas Salivales",
+    "description": "RM dedicada de glándulas salivales mayores y menores para caracterización de masa, extensión local/perineural y enfermedad ductal/inflamatoria seleccionada. La clasificación histológica no se establece por imagen.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de glándulas salivales con secuencias T1/T2/STIR y difusión, planos axial/coronal; contraste si indicado."
+        "text": "RM de parótidas, submandibulares y sublinguales con T1 y T2 multiplanares, T2/STIR con supresión grasa, DWI/ADC y T1 posgadolinio con supresión grasa. Ampliar cobertura a base de cráneo y trayectos nerviosos cuando se sospeche extensión perineural. Sialografía-RM 3D fuertemente ponderada en T2 puede añadirse si la pregunta es ductal/obstructiva; registrar estímulo secretor si usado. Contraste dinámico/perfusión solo si protocolo local y pregunta lo justifican. Registrar lateralidad, síntomas, episodios de inflamación, cirugía, radioterapia y biopsia."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Parótidas y submandibulares de tamaño y señal normales, sin lesiones focales. Conductos de Wharton/Stensen no dilatados. Ganglios cervicales normales. Sin infiltración de partes blandas."
+        "text": "Por glándula: tamaño, señal, atrofia/grasa, lesión focal (lado, lóbulo, dimensiones, márgenes, T1/T2, DWI/ADC y realce), relación con nervio facial/espacio parafaríngeo, piel, mandíbula y base de cráneo. Buscar extensión perineural en nervios pertinentes y ganglios regionales. Si enfermedad ductal: conductos visibles, ectasia/estenosis, defectos de señal/cálculos (RM puede no detectar todos), sialectasias y cambios inflamatorios. Distinguir masa sólida, quística y colección; describir absceso si existe."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN glándulas salivales: [Normal / Adenoma pleomorfo / Tumor de Warthin / Sialoadenitis / Litiasis / Tumor maligno]."
+        "text": "Lesión salival [glándula/lado/localización/tamaño], características [ ], extensión local/perineural [ ], ganglios [ ]; o enfermedad inflamatoria/ductal [ ]. Hallazgos pueden sugerir diferencial, pero no confirmar subtipo histológico ni benignidad."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cirugía maxilofacial/ORL. PAAF/biopsia si lesión; control si proceso inflamatorio."
+        "text": "Correlación con ecografía y PAAF/biopsia cuando indicada. Si sospecha de malignidad o extensión perineural, asegurar cobertura de cuello/base de cráneo y discutir con equipo especializado. Sialografía-RM complementa evaluación ductal; no sustituye histología."
       }
     },
     "sections": [
@@ -2305,7 +2305,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de glándulas salivales con bobina de cuello: axial y coronal T1, T2 FS, STIR, DWI/ADC y T1 con contraste dinámico y supresión grasa; evaluación de parótidas (lóbulos superficial y profundo respecto al plano del nervio facial), submandibular, sublingual y glándulas menores; sialografía RMN con estímulo de ácido cítrico si sialoadenitis.",
+        "placeholder": "Indicación [masa / sospecha tumoral / sialadenitis recurrente / obstrucción ductal / extensión perineural]. Glándula/lado [ ]. Antecedentes, cirugía, radioterapia, biopsia [ ]. T1, T2/STIR FS, DWI/ADC, T1 FS poscontraste [ ]; cobertura de base de cráneo [ ]; sialografía-RM/estímulo secretor [ ]. Calidad y limitaciones [ ].",
         "order": 0
       },
       {
@@ -2313,7 +2313,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándula parótida derecha/izquierda: lesión [mm] en [lóbulo superficial/profundo], [bien/mal delimitada], T2 [hiper/hipointensa], restricción en DWI [sí/no, ADC], realce [precoz/lento/progresivo], cápsula [sí/no], extensión al espacio parafaríngeo [sí/no] y relación con el nervio facial [sí/no]. Parénquima glandular [normal/atrófico/graso] con sialectasias [sí/no] y cálculos [defecto de señal] [...]. Glándula submandibular [normal/lesión], sublingual [normal/quiste de retención]. Ganglios intraparotídeos [mm, n]; adenopatías cervicales [nivel]; infiltración de piel o mandíbula [sí/no].",
+        "placeholder": "Parótida [ ], submandibular [ ], sublingual/glándulas menores [ ]. Lesión [lado, glándula, lóbulo, dimensiones, márgenes, T1/T2, DWI/ADC, realce]. Relación con nervio facial y espacio parafaríngeo [ ]. Extensión perineural/base de cráneo [ ]. Piel/mandíbula [ ]. Ganglios [ ]. Conductos: ectasia/estenosis/defectos de señal, sialectasias [ ]. Inflamación/colección [ ].",
         "order": 1
       },
       {
@@ -2321,7 +2321,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor [parotídeo] [lóbulo] de [mm], [Warthin/pleomorfo/maligno] [sospecha], con [cápsula] y [relación con el nervio facial no/sí]; sialoadenitis crónica [sialectasias/cálculos] [sí/no]; quiste de retención [mm] / ausencia de lesión [confirmada].",
+        "placeholder": "Lesión [ ], extensión [ ], ganglios [ ]; cambios inflamatorios/ductales [ ]. Diferencial radiológico [ ] sin afirmar histología.",
         "order": 2
       },
       {
@@ -2329,14 +2329,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con PAAF/biopsia y antecedente de tabaquismo (Warthin); parotidectomía superficial con disección del nervio facial si lesión sospechosa; control ecográfico de lesión benigna asintomática; sialoendoscopia si cálculos.",
+        "placeholder": "Correlación ecográfica y citohistológica según indicación. Ampliar cobertura si sospecha perineural. Manejo según equipo clínico; no indicar parotidectomía ni tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
