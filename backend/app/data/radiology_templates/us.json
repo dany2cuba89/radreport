@@ -3731,14 +3731,14 @@
     "id": "3019a003-6583-41cf-bf65-4e3e8bf189de",
     "body_part": "VASCULAR PERIFÉRICA",
     "version": "1.0",
-    "description": "Dúplex de arterias nativas de miembros superiores para isquemia, estenosis, oclusión o síndrome de robo subclavio. No incluye evaluación funcional de fístula/injerto de hemodiálisis, que requiere protocolo dedicado.",
+    "description": "Dúplex de arterias nativas de miembros superiores para isquemia, estenosis, oclusión, lesión y sospecha de robo subclavio. No es el protocolo para isquemia distal asociada a FAV/AVG ni para evaluación funcional del acceso de hemodiálisis; estos requieren estudio dedicado. El síndrome de salida torácica requiere protocolo posicional específico.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado y pregunta clínica [isquemia / embolia / robo subclavio / lesión / otra]. Modo B, color y Doppler espectral de subclavia, axilar, braquial, radial y cubital; incluir tronco braquiocefálico y comparación contralateral cuando proceda. Registrar ángulo, posiciones/manobras, calidad y segmentos no visualizados.",
+        "placeholder": "Indicación, síntomas, lado y pregunta clínica [isquemia / embolia / enfermedad arterial / sospecha de robo subclavio / trauma / otra]. Registrar presión arterial bilateral si disponible y diferencia interbraquial. Modo B, color y Doppler espectral de arterias subclavia, axilar y braquial; incluir radial, cubital, tronco braquiocefálico y comparación contralateral según indicación. En sospecha de robo subclavio, documentar segmento subclavio proximal a vertebral cuando accesible y arteria vertebral ipsilateral, con dirección de flujo en reposo (antegrado, bidireccional o retrógrado), morfología espectral y respuesta a hiperemia reactiva inducida por manguito si es apropiada y se realiza conforme al protocolo del laboratorio. Registrar velocidades, relación de velocidades, ángulo, calidad y segmentos no visualizados. No realizar maniobras posicionales de salida torácica salvo solicitud/protocolo específico.",
         "order": 0
       },
       {
@@ -3746,7 +3746,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por vaso y lado: permeabilidad, placa, estenosis con velocidades y relación según criterio validado, oclusión, aneurisma, onda distal y colaterales. Para sospecha de robo subclavio, documentar dirección de flujo vertebral en reposo y con maniobra provocadora validada, si se realiza. Injertos/stents: anastomosis y segmentos proximal, medio y distal.",
+        "placeholder": "Por vaso y lado: permeabilidad, placa, estenosis con PSV y relación según criterios validados para ese segmento, oclusión, aneurisma, disección/lesión, onda distal y colaterales. Para sospecha de robo subclavio: describir lesión proximal (localización, extensión, PSV/relación), dirección y patrón del flujo vertebral en reposo, y cambio con hiperemia provocada si se realizó; diferenciar flujo antegrado con muesca, bidireccional y completamente retrógrado. Registrar presión arterial de ambos brazos y diferencia si disponible. Si hay síntomas posicionales, consignar que no se evaluó síndrome de salida torácica si no se realizó protocolo provocador dedicado. No incluir evaluación de FAV/AVG, flujo de acceso ni compresión de acceso.",
         "order": 1
       },
       {
@@ -3754,7 +3754,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enfermedad arterial [ ], lado/segmento [ ], parámetros hemodinámicos [ ], repercusión distal [ ]. Robo subclavio [ausente/presente] solo si se documentó el protocolo correspondiente. Limitaciones [ ].",
+        "placeholder": "Enfermedad arterial [ ], lado/segmento [ ], severidad y parámetros hemodinámicos [ ], repercusión distal [ ]. Robo subclavio [sin evidencia / patrón pre-robo / parcial-bidireccional / completo-retrógrado / no concluyente], correlacionado con lesión subclavia y respuesta vertebral documentada. Limitaciones [ ]. No inferir síndrome clínico únicamente por inversión vertebral sin integrar síntomas y contexto.",
         "order": 2
       },
       {
@@ -3762,7 +3762,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica y con presión bilateral/índice dedo-brazo u otra prueba fisiológica si procede. Imagen complementaria/valoración vascular si la anatomía no es concluyente o la conducta depende de ella.",
+        "placeholder": "Correlación con síntomas neurológicos/vertebrobasilares o de claudicación del brazo y diferencia de presión interbraquial. Considerar imagen anatómica complementaria/valoración vascular si la lesión es significativa o la anatomía no es concluyente. Para síntomas posicionales compatibles con salida torácica, solicitar protocolo arterial/venoso provocador específico. Para isquemia de mano asociada a acceso de hemodiálisis, utilizar protocolo dedicado de isquemia distal asociada a FAV/AVG; no extrapolar esta plantilla.",
         "order": 3
       }
     ],
@@ -4712,14 +4712,14 @@
     "modality": "US",
     "body_part": "SISTEMA VASCULAR",
     "version": "1.0",
-    "description": "Evaluación dúplex específica de fístula arteriovenosa nativa para maduración, disfunción y complicaciones. No incluye injerto protésico de hemodiálisis ni bypass arterial de extremidad.",
+    "description": "Evaluación dúplex específica de fístula arteriovenosa nativa para maduración, disfunción y complicaciones. Si se sospecha isquemia distal asociada al acceso, el estudio dirigido debe documentar perfusión digital y maniobras con compresión según protocolo dedicado. No incluye injerto protésico ni bypass arterial.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [evaluación de maduración / dificultad de canulación / disfunción / bajo flujo / edema / sospecha de robo / postintervención]. Confirmar lado, configuración y fecha de creación/revisión. Modo B, color y espectral. Seguir arteria de inflow proximal, anastomosis, segmento arterializado de vena de salida y trayecto accesible hasta drenaje central; valorar venas centrales cuando esté indicado. Medir diámetro interno y profundidad desde piel por segmentos potenciales de punción, longitud utilizable, flujo volumétrico con método/sitio documentados y velocidades en zonas sospechosas. Evaluar circulación distal y maniobras de compresión solo si están indicadas y protocolizadas. Registrar calidad y segmentos no visualizados.",
+        "placeholder": "Indicación [evaluación de maduración / dificultad de canulación / disfunción / bajo flujo / edema / sospecha de isquemia distal asociada al acceso / postintervención]. Confirmar lado, configuración y fecha de creación/revisión. Modo B, color y espectral. Seguir arteria de inflow proximal, anastomosis, segmento arterializado de vena de salida y trayecto accesible hasta drenaje central; valorar venas centrales cuando esté indicado. Medir diámetro interno y profundidad desde piel por segmentos potenciales de punción, longitud utilizable, flujo volumétrico con método/sitio documentados y velocidades en zonas sospechosas. Si hay síntomas de isquemia distal, evaluar circulación arterial distal y perfusión digital; documentar hallazgos basales y con compresión manual breve del acceso solo si está indicada, es segura y se realiza conforme al protocolo específico. La evaluación dirigida puede requerir presiones digitales/índice dedo-brazo y pletismografía con y sin compresión. Registrar calidad y segmentos no visualizados.",
         "order": 0
       },
       {
@@ -4727,7 +4727,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteria de inflow [permeabilidad, calibre, onda y PSV]; anastomosis [morfología, permeabilidad, PSV y relación si se calcula]; vena de salida arterializada por segmentos [diámetro, profundidad, longitud recta utilizable, tortuosidad, ramas accesorias, trombo, estenosis y velocidades]; flujo volumétrico [mL/min, sitio y método]; drenaje venoso proximal/central [si evaluado]; aneurisma/pseudoaneurisma, hematoma, colección o signos de infección [ ]; perfusión distal, ondas y signos de robo/isquemia [ ]; comparación con estudios previos [ ].",
+        "placeholder": "Arteria de inflow [permeabilidad, calibre, onda y PSV]; anastomosis [morfología, permeabilidad, PSV y relación si se calcula]; vena de salida arterializada por segmentos [diámetro, profundidad, longitud recta utilizable, tortuosidad, ramas accesorias, trombo, estenosis y velocidades]; flujo volumétrico [mL/min, sitio y método]; drenaje venoso proximal/central [si evaluado]; aneurisma/pseudoaneurisma, hematoma, colección o signos de infección [ ]; perfusión distal, dirección de flujo en arteria distal a la anastomosis (antegrado/bidireccional/retrógrado), ondas y signos de isquemia [ ]; cambios hemodinámicos con compresión del acceso si se realizó [ ]; presión digital/índice dedo-brazo y pletismografía con/sin compresión si disponibles [ ]; comparación con estudios previos [ ].",
         "order": 1
       },
       {
@@ -4735,7 +4735,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "FAV nativa [permeable / trombosada / con hallazgos de estenosis o disfunción / estudio limitado]. Describir localización y repercusión de cada lesión, cambios de flujo y complicaciones. Para maduración, informar diámetro, profundidad y longitud utilizable por segmentos; no declarar maduración/aptitud de canulación por un único parámetro ni aplicar regla universal. La evaluación anatómica no sustituye la valoración clínica ni el desempeño durante diálisis.",
+        "placeholder": "FAV nativa [permeable / trombosada / con hallazgos de estenosis o disfunción / estudio limitado]. Describir localización y repercusión de cada lesión, cambios de flujo y complicaciones. El flujo retrógrado distal aislado puede ser habitual y no diagnostica isquemia clínica; integrar síntomas, perfusión digital y respuesta a compresión si se evaluó. Para maduración, informar diámetro, profundidad y longitud utilizable por segmentos; no declarar maduración/aptitud de canulación por un único parámetro ni aplicar regla universal. La evaluación anatómica no sustituye la valoración clínica ni el desempeño durante diálisis.",
         "order": 2
       },
       {
@@ -4743,7 +4743,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen físico, maduración, facilidad de canulación, presiones, flujo de bomba, Kt/V y otros indicadores de diálisis. Según KDOQI, la vigilancia ecográfica rutinaria adicional al seguimiento clínico no tiene beneficio demostrado para mejorar permeabilidad y no debe motivar intervención preventiva aislada. Si existen indicadores clínicos persistentes y lesión concordante, valoración oportuna por equipo de acceso vascular. No indicar angioplastia/revisión por estenosis aislada sin disfunción clínica.",
+        "placeholder": "Correlacionar con examen físico, maduración, facilidad de canulación, presiones, flujo de bomba, Kt/V y otros indicadores de diálisis. Según KDOQI, la vigilancia ecográfica rutinaria adicional al seguimiento clínico no tiene beneficio demostrado para mejorar permeabilidad y no debe motivar intervención preventiva aislada. Si existe sospecha de isquemia distal asociada al acceso, completar protocolo dedicado de perfusión de mano y evaluación hemodinámica con/sin compresión; la inversión de flujo distal aislada no justifica intervención. Si existen indicadores clínicos persistentes y lesión concordante, valoración oportuna por equipo de acceso vascular. No indicar angioplastia/revisión por estenosis aislada sin disfunción clínica.",
         "order": 3
       }
     ],
@@ -4758,14 +4758,14 @@
     "modality": "US",
     "body_part": "SISTEMA VASCULAR",
     "version": "1.0",
-    "description": "Evaluación dúplex específica de injerto protésico arteriovenoso de hemodiálisis. Diferencia anastomosis arterial y venosa, cuerpo protésico y drenaje; no usar como plantilla de FAV nativa ni de bypass arterial de extremidad.",
+    "description": "Evaluación dúplex específica de injerto protésico arteriovenoso de hemodiálisis. Diferencia anastomosis arterial y venosa, cuerpo protésico y drenaje. Ante sospecha de isquemia distal asociada al acceso, completar evaluación dirigida de perfusión de mano y efecto de compresión; no confundir con robo subclavio ni bypass arterial de extremidad.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfunción / bajo flujo / presiones anormales / dificultad de canulación / edema / sospecha de trombosis / postintervención]. Identificar lado, configuración recta o en asa, material si se conoce, localización de anastomosis arterial y venosa, fecha de creación/revisión y segmentos de punción. Modo B, color y espectral desde arteria de inflow hasta anastomosis arterial, cuerpo protésico completo, anastomosis venosa y vena de outflow; explorar venas centrales cuando proceda. Medir flujo volumétrico con sitio/método, velocidades y relación en lesiones sospechosas; documentar limitaciones.",
+        "placeholder": "Indicación [disfunción / bajo flujo / presiones anormales / dificultad de canulación / edema / sospecha de trombosis / isquemia distal asociada al acceso / postintervención]. Identificar lado, configuración recta o en asa, material si se conoce, localización de anastomosis arterial y venosa, fecha de creación/revisión y segmentos de punción. Modo B, color y espectral desde arteria de inflow hasta anastomosis arterial, cuerpo protésico completo, anastomosis venosa y vena de outflow; explorar venas centrales cuando proceda. Si hay síntomas de isquemia distal, añadir evaluación arterial distal y perfusión digital; registrar mediciones basales y con compresión manual breve del injerto solo si está indicada y es segura. Medir flujo volumétrico con sitio/método, velocidades y relación en lesiones sospechosas; documentar limitaciones.",
         "order": 0
       },
       {
@@ -4773,7 +4773,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteria de inflow proximal [ ]; anastomosis arterial [ ]; cuerpo del injerto por segmentos [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/aneurisma, seroma/infección]; anastomosis venosa [ ]; vena de outflow y drenaje central [si evaluado]; PSV y relación de velocidades en lesión y segmentos de referencia [ ]; flujo volumétrico [mL/min, método/sitio]; circulación distal y signos de robo/isquemia [ ]; comparación temporal [ ]. Distinguir lesión de anastomosis venosa, arterial o intraprotésica.",
+        "placeholder": "Arteria de inflow proximal [ ]; anastomosis arterial [ ]; cuerpo del injerto por segmentos [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/aneurisma, seroma/infección]; anastomosis venosa [ ]; vena de outflow y drenaje central [si evaluado]; PSV y relación de velocidades en lesión y segmentos de referencia [ ]; flujo volumétrico [mL/min, método/sitio]; circulación distal, dirección de flujo distal a la anastomosis, ondas y signos de isquemia [ ]; cambios con compresión del acceso [si realizada]; presión digital/índice dedo-brazo y pletismografía con/sin compresión [si disponibles]; comparación temporal [ ]. Distinguir lesión de anastomosis venosa, arterial o intraprotésica.",
         "order": 1
       },
       {
@@ -4781,7 +4781,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "AVG [permeable / trombosis parcial o completa / disfunción con lesión localizada / estudio limitado]. Precisar si la alteración está en anastomosis arterial, cuerpo protésico, anastomosis venosa o outflow. Describir repercusión y complicaciones. No trasladar criterios hemodinámicos ni distribución típica de estenosis de FAV nativa; no aplicar umbrales universales de PSV o flujo.",
+        "placeholder": "AVG [permeable / trombosis parcial o completa / disfunción con lesión localizada / estudio limitado]. Precisar si la alteración está en anastomosis arterial, cuerpo protésico, anastomosis venosa o outflow. Describir repercusión y complicaciones. El flujo retrógrado distal aislado no confirma isquemia clínica; correlacionar con síntomas, perfusión digital y respuesta a compresión. No trasladar criterios hemodinámicos ni distribución típica de estenosis de FAV nativa; no aplicar umbrales universales de PSV o flujo.",
         "order": 2
       },
       {
@@ -4789,7 +4789,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen físico y parámetros de diálisis (presión venosa, flujo alcanzable, recirculación, sangrado prolongado, adecuación). KDOQI desaconseja vigilancia rutinaria adicional e intervención preemptiva de estenosis sin indicadores clínicos; la ecografía es complementaria y debe responder a sospecha o disfunción. Si existe disfunción clínica persistente con lesión concordante, valoración por equipo de acceso vascular. No indicar intervención por hallazgo anatómico aislado.",
+        "placeholder": "Correlacionar con examen físico y parámetros de diálisis (presión venosa, flujo alcanzable, recirculación, sangrado prolongado, adecuación). KDOQI desaconseja vigilancia rutinaria adicional e intervención preemptiva de estenosis sin indicadores clínicos; la ecografía es complementaria y debe responder a sospecha o disfunción. Si se sospecha isquemia distal asociada al acceso, completar protocolo dedicado de perfusión digital y respuesta hemodinámica a compresión; no inferir síndrome clínico por flujo retrógrado aislado. Si existe disfunción clínica persistente con lesión concordante, valoración por equipo de acceso vascular. No indicar intervención por hallazgo anatómico aislado.",
         "order": 3
       }
     ],
@@ -4974,6 +4974,52 @@
         "required": false,
         "default_text": "",
         "placeholder": "La selección de FAV/AVG corresponde al equipo de acceso vascular y debe preservar opciones futuras, considerando anatomía, calidad y contexto individual. KDOQI 2019 no establece un diámetro mínimo universal para crear FAV; vasos <2 mm requieren evaluación cuidadosa de factibilidad y calidad, no exclusión automática. Si hay antecedentes/dispositivos o patrón Doppler que sugieran estenosis/oclusión central, recordar que la ecografía tiene sensibilidad limitada para venas centrales y considerar venografía u otra modalidad cuando el resultado cambie la planificación. Este examen es preoperatorio: no aplicar criterios de maduración, flujo volumétrico ni estenosis de una FAV/AVG ya creada; para ello usar protocolo de acceso establecido.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Eco-Doppler Arterial de Mano por Sospecha de Isquemia Distal Asociada a Acceso de Hemodiálisis (DASS/DHIS)",
+    "modality": "US",
+    "id": "c4e2b791-6f35-4a82-9d10-3b5c7e8f1a62",
+    "body_part": "VASCULAR ARTERIAL / ACCESO DE HEMODIÁLISIS",
+    "version": "1.0",
+    "description": "Estudio dirigido de isquemia de mano/dedos en paciente con FAV o AVG, que integra el circuito de acceso, inflow arterial, circulación distal y perfusión digital, con evaluación hemodinámica basal y durante compresión del acceso cuando esté indicada. No confundir con robo subclavio ni con simple inversión de flujo distal asintomática.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, lado, síntomas (dolor en reposo, frialdad, parestesias, déficit motor, lesión trófica/necrosis), relación temporal con hemodiálisis y gravedad clínica. Tipo de acceso [FAV nativa/AVG], localización, configuración y fecha de creación/revisión. Registrar examen físico/pulsos y temperatura/color de mano si disponibles, presión arterial sistémica y factores de enfermedad arterial fija. Modo B, color y Doppler espectral desde arteria proximal de inflow (subclavia/axilar/braquial según alcance), arteria de alimentación, anastomosis y arterias radial/cubital distales hasta muñeca/arco palmar cuando sea accesible; seguir arteria distal a anastomosis y documentar dirección de flujo. Evaluar el acceso y su flujo volumétrico si no existe estudio reciente o es necesario para la pregunta clínica. Obtener ondas/velocidades y perfusión digital basal; añadir presión sistólica digital, índice dedo-brazo y pletismografía/PVR si están disponibles. Repetir mediciones con compresión manual breve y controlada del acceso (preferentemente distal a anastomosis según configuración) solo si es clínicamente segura, tolerada y autorizada por el protocolo local; documentar técnica y grado de compresión. Registrar segmentos no visualizados, calcificación y limitaciones. No retrasar valoración urgente ante isquemia amenazante de la extremidad.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso y configuración [ ]; flujo volumétrico y método/sitio [ ]; arteria de inflow [permeabilidad, estenosis, PSV/relación, onda]; anastomosis [ ]; arterias braquial, radial y cubital [calibre, placa/calcificación, estenosis/oclusión, velocidades y ondas]; arteria distal a anastomosis [dirección antegrada/bidireccional/retrógrada, patrón espectral]; arco palmar y arterias digitales si evaluados [ ]; perfusión digital basal [presión sistólica, índice dedo-brazo, PVR/pletismografía, onda]; con compresión del acceso [cambio de dirección/velocidad, amplitud de onda, presión digital/índice y PVR]; respuesta sintomática durante maniobra [ ]; diferencias entre basal y compresión [ ]; lesiones arteriales fijas/proximales, colaterales y limitaciones [ ]. Aclarar si la compresión fue incompleta/no realizada y por qué.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos que pueden contribuir a hipoperfusión distal: [estenosis/oclusión de inflow, enfermedad arterial distal, alto flujo del acceso, colaterales insuficientes u otra]. Perfusión digital basal [ ]; cambio con compresión del acceso [mejora/no mejora/no evaluable], con parámetros [ ]. Dirección de flujo distal [ ]. Hallazgos compatibles/no concluyentes para componente hemodinámico relacionado con acceso; correlacionar con síntomas y examen clínico. El flujo retrógrado o bidireccional distal aislado es frecuente y no establece por sí mismo DASS/DHIS ni indica intervención. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación urgente con clínica y equipo de acceso vascular/cirugía vascular según gravedad. En dolor de reposo progresivo, déficit motor/sensitivo, ulceración o necrosis, comunicación clínica urgente; no demorar por completar pruebas. Considerar evaluación fisiológica digital (presión/índice dedo-brazo, pletismografía) y estudio anatómico adicional de inflow/outflow cuando la causa no quede definida o cambie la planificación. La mejoría con compresión apoya un componente hemodinámico del acceso, pero no sustituye integración clínica ni excluye enfermedad arterial fija. No indicar ligadura, banding, DRIL, RUDI o PAI desde el informe ecográfico; la estrategia requiere valoración multidisciplinaria.",
         "order": 3
       }
     ],
