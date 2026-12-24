@@ -4383,7 +4383,7 @@
     "content_source": "hardcoded"
   },
   {
-    "id": "f1a0c007-0001-4000-8000-000000000001",
+    "id": "a7b8c901-3d2e-4f60-8a10-000000000001",
     "name": "Ecografía del Píloro (Sospecha de Estenosis Hipertrófica)",
     "modality": "US",
     "body_part": "PÍLORO / ANTRO GÁSTRICO",
@@ -4430,7 +4430,7 @@
     "content_source": "hardcoded"
   },
   {
-    "id": "f1a0c007-0001-4000-8000-000000000002",
+    "id": "a7b8c901-3d2e-4f60-8a10-000000000002",
     "name": "Ecografía Renal y de Vías Urinarias Pediátrica (Congénita, ITU e Hidronefrosis)",
     "modality": "US",
     "body_part": "RIÑONES / URÉTERES / VEJIGA",
