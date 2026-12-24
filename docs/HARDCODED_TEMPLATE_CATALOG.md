@@ -34,7 +34,7 @@ históricos que la referencian sigan pudiendo recuperar su definición.
 `studies.template_id` conserva el UUID de la plantilla, pero ya no tiene una clave
 foránea hacia `templates`. Así, un estudio puede referenciar una plantilla oficial
 que solo existe en el paquete de la aplicación. Los estudios existentes conservan sus
-UUID y sus informes; la migración elimina únicamente las filas de los 413 UUID oficiales
+UUID y sus informes; la migración elimina únicamente las filas correspondientes a los 414 UUID oficiales
 de SQL y deja las plantillas personalizadas.
 
 La migración está en
