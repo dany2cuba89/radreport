@@ -194,7 +194,7 @@ export function TemplatesPage() {
       <PageHeader
         icon={<LayoutTemplate size={22} />}
         title="Plantillas"
-        subtitle="Plantillas de informes estructurados por modalidad"
+        subtitle="Catálogo oficial integrado y plantillas personalizadas"
         badge={!loading ? templates.length.toLocaleString("es-ES") : undefined}
         actions={
           <button onClick={openCreateModal} className="btn-primary">
@@ -292,27 +292,35 @@ export function TemplatesPage() {
                         >
                           <Eye size={18} />
                         </button>
-                        <button
-                          onClick={() => openEditModal(template)}
-                          className="p-2 text-slate-400 hover:text-primary-600 hover:bg-primary-50 rounded"
-                          title="Editar"
-                        >
-                          <Edit size={18} />
-                        </button>
+                        {template.is_builtin ? (
+                          <span className="px-2 py-1 rounded-lg bg-slate-100 text-slate-600 text-xs font-medium">Oficial · protegida</span>
+                        ) : (
+                          <>
+                            <button
+                              onClick={() => openEditModal(template)}
+                              className="p-2 text-slate-400 hover:text-primary-600 hover:bg-primary-50 rounded"
+                              title="Editar"
+                            >
+                              <Edit size={18} />
+                            </button>
+                          </>
+                        )}
                         <button
                           onClick={() => handleDuplicate(template)}
                           className="p-2 text-slate-400 hover:text-blue-600 hover:bg-blue-50 rounded"
-                          title="Duplicar"
+                          title="Crear copia personalizada"
                         >
                           <Copy size={18} />
                         </button>
-                        <button
-                          onClick={() => handleDelete(template.id)}
-                          className="p-2 text-slate-400 hover:text-red-600 hover:bg-red-50 rounded"
-                          title="Eliminar"
-                        >
-                          <Trash2 size={18} />
-                        </button>
+                        {!template.is_builtin && (
+                          <button
+                            onClick={() => handleDelete(template.id)}
+                            className="p-2 text-slate-400 hover:text-red-600 hover:bg-red-50 rounded"
+                            title="Eliminar"
+                          >
+                            <Trash2 size={18} />
+                          </button>
+                        )}
                       </div>
                     </div>
                   </div>
