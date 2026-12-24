@@ -1321,3 +1321,25 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 6. ACR O-RADS MRI Risk Stratification and Management System: criterios de las categorías 0–5 y definición de tejido sólido con realce. https://cs.acr.org/-/media/ACR/Files/RADS/O-RADS/O-RADS-MRI-Risk-Score-Assessment_2020_May-2024.pdf
 
 **Límites:** las categorías FIGO/TNM no se asignan si faltan datos anatómicos; la RM no sustituye histología ni estadificación quirúrgica cuando estas sean necesarias. O-RADS MRI no debe calcularse con adquisiciones incompletas o sin evaluación adecuada del realce. Las recomendaciones de conducta no se automatizan en la plantilla.
+
+
+## Tanda 47 — Espectroscopia cerebral por indicación y refinamiento de cuello/glándulas salivales
+
+### A. Espectroscopia cerebral (¹H-MRS): separación de indicaciones
+
+Se desactiva el registro combinado `4f7fcbc0-53de-4d8d-9109-8076cd77cf5a`, que mezclaba tumor, epilepsia y enfermedad metabólica. Se crean tres plantillas:
+
+- `f1a0c002-0001-4000-8000-000000000014`: **Espectroscopía Cerebral ¹H-MRS — Lesión Tumoral / Tratamiento**. Documenta voxel(es), secuencia, TE/TR, calidad y metabolitos medibles; integra con anatomía, difusión y perfusión. No infiere histología, grado o recurrencia por MRS aislada.
+- `f1a0c002-0001-4000-8000-000000000015`: **Espectroscopía Cerebral ¹H-MRS — Epilepsia**. Compara regiones temporales/hipocampales según hipótesis, documenta asimetría y limitaciones, y no equipara asimetría con zona epileptógena confirmada.
+- `f1a0c002-0001-4000-8000-000000000016`: **Espectroscopía Cerebral ¹H-MRS — Enfermedad Metabólica / Leucodistrofia**. Dirige voxel y metabolitos a la hipótesis clínica; evita diagnosticar una enfermedad metabólica por un pico aislado.
+
+**Fuentes:** ACR Appropriateness Criteria, *Brain Tumors* (MRS como complemento en evaluación pretratamiento de tumor intraaxial): https://acsearch.acr.org/docs/3195155/Narrative/ ; ACR–ASNR–SPR Practice Parameter for MRS del SNC (indicaciones incluyen neoplasia, epilepsia, encefalopatías y trastornos metabólicos; selección de TE/voxel según pregunta y control de artefactos): https://www.asnr.org/wp-content/uploads/2021/08/MR-Spectroscopy.pdf ; consenso metodológico de MRS cerebral: https://pmc.ncbi.nlm.nih.gov/articles/PMC7179569/
+
+### B. RM de cuello y glándulas salivales: refinamiento de alcance
+
+- `b1b1a340-da92-4ce4-a792-d71325c38e60`: se redefine como RM de masa cervical no tiroidea/no salival, adenopatías, vía aerodigestiva superior e infección profunda seleccionada. Se retiran como indicaciones mezcladas la caracterización tiroidea, la evaluación salival dedicada y el plexo braquial. Se estructura la descripción por compartimentos/niveles, espacios profundos, vasos, vía aerodigestiva, ganglios y extensión infecciosa.
+- `f307d2dc-c636-4620-9d54-646beefe0ff5`: se refina como protocolo dedicado de glándulas salivales; distingue caracterización de masa, extensión perineural y evaluación ductal/inflamatoria. La sialografía-RM queda como secuencia adicional según pregunta, no requisito universal. Se elimina la recomendación automática de parotidectomía.
+
+**Fuentes:** ACR Appropriateness Criteria, *Neck Mass/Adenopathy* (RM con y sin contraste suele ser apropiada en masa no parotídea/no tiroidea; el contraste ayuda a evaluar necrosis ganglionar, abscesos y espacios profundos): https://acsearch.acr.org/docs/69504/Narrative/ ; ASCO, *Management of Salivary Gland Malignancy* (RM con contraste y difusión cuando preocupa invasión perineural/base de cráneo; cobertura de glándulas y cuello para adenopatías): https://ascopubs.org/doi/10.1200/JCO.21.00449
+
+**Límites:** la MRS es complementaria y dependiente de la calidad, voxel, campo y secuencia; los cocientes no tienen umbrales universales aplicables a todos los equipos. La RM de cuello no sustituye ecografía/protocolo tiroideo ni protocolos dedicados de plexo o glándulas salivales. La imagen salival no establece histología definitiva.
