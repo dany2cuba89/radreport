@@ -35,6 +35,7 @@ class TestTemplatesCRUD:
         assert data["body_part"] == "Cráneo"
         assert len(data["sections"]) == 3
         assert data["is_active"] is True
+        assert data["is_builtin"] is False
 
     @pytest.mark.asyncio
     async def test_create_template_admin(self, async_client, admin_headers):
@@ -113,6 +114,7 @@ class TestTemplatesCRUD:
         data = response.json()
         assert "items" in data
         assert isinstance(data["items"], list)
+        assert data["total"] >= 377
 
     @pytest.mark.asyncio
     async def test_update_template_especialista(self, async_client, especialista_headers, sample_template):
@@ -193,6 +195,46 @@ class TestTemplatesFiltering:
         for t in data["items"]:
             assert t["modality"] == "CT"
             assert t["body_part"] and "tórax" in t["body_part"].lower()
+
+
+class TestBuiltinTemplateCatalog:
+    """Official templates are loaded from the application package, not SQL."""
+
+    @pytest.mark.asyncio
+    async def test_official_catalog_is_complete_and_marked_builtin(self, async_client, especialista_headers):
+        response = await async_client.get(
+            "/api/v1/templates?limit=1000",
+            headers=especialista_headers,
+        )
+        assert response.status_code == 200
+        data = response.json()
+        assert data["total"] == 377
+        assert len(data["items"]) == 377
+        assert all(item["is_builtin"] is True for item in data["items"])
+        assert len({item["id"] for item in data["items"]}) == 377
+
+    @pytest.mark.asyncio
+    async def test_builtin_template_is_readable_but_immutable(self, async_client, admin_headers):
+        builtin_id = "9afcc4d7-bf5c-43de-8301-e0bf47b0444b"
+        response = await async_client.get(
+            f"/api/v1/templates/{builtin_id}",
+            headers=admin_headers,
+        )
+        assert response.status_code == 200
+        assert response.json()["is_builtin"] is True
+
+        update = await async_client.patch(
+            f"/api/v1/templates/{builtin_id}",
+            json={"name": "No debe cambiar"},
+            headers=admin_headers,
+        )
+        assert update.status_code == 403
+
+        delete = await async_client.delete(
+            f"/api/v1/templates/{builtin_id}",
+            headers=admin_headers,
+        )
+        assert delete.status_code == 403
 
 
 class TestTemplatesPermissions:
