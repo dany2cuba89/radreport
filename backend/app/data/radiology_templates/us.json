@@ -3363,14 +3363,14 @@
     "id": "6e78f5f7-81b9-4db9-9ab4-2dfe5ccf7540",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Estudio de permeabilidad del sistema venoso profundo y búsqueda de trombosis venosa profunda/superficial según indicación. No es el protocolo de reflujo venoso crónico ni de mapeo preintervención.",
+    "description": "Estudio dúplex de permeabilidad y trombosis venosa profunda/superficial de miembros inferiores. No es el protocolo de reflujo crónico ni el mapeo preoperatorio de conducto venoso.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado y extensión [completo / limitado / seguimiento]. Compresión transversal seriada con modo B y Doppler color/espectral. Evaluar como mínimo femoral común, unión safenofemoral, femoral proximal/media/distal, poplítea y venas tibiales posteriores/peroneas según protocolo; ampliar a venas musculares, ilíacas o cava si la sospecha y los hallazgos lo requieren. Documentar segmentos no valorables.",
+        "placeholder": "Indicación, lado, síntomas, fecha de inicio y extensión [completo / limitado / seguimiento]. Modo B con compresión transversal seriada donde sea anatómicamente posible, Doppler color y espectral. Evaluar como mínimo vena femoral común, unión safenofemoral, femoral proximal/media/distal, poplítea, tibiales posteriores y peroneas según protocolo; ampliar a gastrocnemias/soleas, venas superficiales sintomáticas, ilíacas o cava según sospecha. En estudio unilateral registrar Doppler espectral de ambas femorales comunes para comparar fasicidad; asimetría o trombo proximal motiva valorar territorio ilíaco. Documentar segmentos no evaluables y contraindicación a compresión.",
         "order": 0
       },
       {
@@ -3378,7 +3378,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por segmento: compresibilidad, material intraluminal, calibre, color y flujo espectral, fasicidad respiratoria y aumento distal. Si trombo: vena, segmento, extensión, oclusividad, distancia a unión profunda relevante, características ecográficas sin datación categórica aislada y comparación con estudios previos. En examen unilateral registrar flujos femorales comunes bilaterales cuando el protocolo lo requiera.",
+        "placeholder": "Por segmento: compresibilidad, material intraluminal, calibre, flujo color, espontaneidad/fasicidad y aumento distal. Si TVP: vena, nivel, extensión, oclusividad, relación con unión profunda, características ecográficas y comparación con estudios previos; no datar de forma categórica por ecogenicidad aislada. Si trombosis venosa superficial: nombre de vena, tributarias, longitud y distancia del extremo del trombo a unión safenofemoral/safenopoplítea u otra unión profunda relevante. Describir venas musculares cuando examinadas, colaterales y signos indirectos de obstrucción proximal.",
         "order": 1
       },
       {
@@ -3386,7 +3386,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TVP [presente/ausente/no concluyente] en [lado y segmentos]; trombosis superficial [si aplica] y distancia a unión profunda [ ]; limitaciones [ ]. No inferir antigüedad exacta del trombo por ecogenicidad aislada. No informar reflujo crónico ni CEAP en este protocolo.",
+        "placeholder": "TVP [presente/ausente/no concluyente] en [lado y segmentos], extensión y oclusividad [ ]; trombosis venosa superficial [vena, longitud, distancia a unión profunda] [ ]; patrón espectral proximal [ ]; limitaciones [ ]. No inferir antigüedad exacta del trombo por ecogenicidad aislada. No informar reflujo crónico ni CEAP en este protocolo.",
         "order": 2
       },
       {
@@ -3394,7 +3394,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si estudio limitado y sospecha clínica persiste, sugerir reevaluación/otra modalidad según algoritmo institucional. Sospecha de extensión ilíaca/cava o trombosis proximal con patrón indirecto debe consignarse para evaluación adicional.",
+        "placeholder": "Si el estudio es limitado y persiste sospecha clínica, recomendar reevaluación/otra modalidad según algoritmo institucional y probabilidad clínica. Si hay sospecha de extensión ilíaca/cava, trombo proximal o patrón espectral indirecto, consignarlo para evaluación adicional. Comunicar con prontitud hallazgos agudos relevantes conforme al protocolo local.",
         "order": 3
       }
     ],
@@ -3818,19 +3818,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Eco-Doppler Venoso de Miembros Inferiores para Reflujo y Mapeo",
+    "name": "Eco-Doppler Venoso de Miembros Inferiores para Reflujo (Insuficiencia Venosa y Cartografía para Varices)",
     "modality": "US",
     "id": "2f998190-8e21-402e-a71d-d4120b7d3403",
     "body_part": "VASCULAR VENOSA",
     "version": "1.0",
-    "description": "Protocolo de insuficiencia venosa crónica y mapeo superficial/profundo para planificación. Requiere evaluación dependiente y maniobras provocadoras; no debe combinarse con un estudio de TVP aguda como si fueran el mismo examen.",
+    "description": "Evaluación de reflujo venoso crónico superficial y profundo y cartografía anatómica para planificación de tratamiento de varices. No sustituye el estudio de TVP aguda ni el mapeo de conducto venoso para bypass arterial.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [reflujo / varices / úlcera / planificación]. Posición dependiente, preferiblemente de pie cuando sea posible; modo B, compresión y Doppler espectral con Valsalva en femoral común/unión safenofemoral y aumento distal en otros segmentos. Registrar duración de reflujo, diámetro y posición de medición; documentar segmentos no evaluables. Excluir/descartar TVP según protocolo antes de caracterizar reflujo.",
+        "placeholder": "Indicación [varices / edema / cambios cutáneos / úlcera / planificación de tratamiento]. Registrar lado, síntomas, antecedentes de trombosis/intervención y CEAP clínico si está disponible. Evaluar preferiblemente de pie; si no es posible, sentado o en Trendelenburg inverso. Modo B, compresión, color y espectral. Valsalva para femoral común/unión safenofemoral y aumento distal manual o con manguito para segmentos distales. Registrar duración del reflujo con calipers, diámetro y posición dependiente; seguir el origen y trayecto de cada fuente de reflujo. Documentar segmentos no evaluables.",
         "order": 0
       },
       {
@@ -3838,7 +3838,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado: sistema profundo (femoral común, femoral, poplítea) y superficial (unión safenofemoral, safena mayor por niveles, safena menor/unión safenopoplítea, safena anterior accesoria y perforantes cuando indicadas). Registrar tiempo de reflujo en segundos, diámetro con extremidad dependiente, fuente y trayecto del reflujo, tributarias y relación con úlceras. Describir permeabilidad y trombosis si se identifican.",
+        "placeholder": "Por lado: sistema profundo (femoral común, femoral por niveles, poplítea y segmentos adicionales indicados); unión safenofemoral, safena mayor por niveles, safena anterior accesoria/posterior accesoria, unión safenopoplítea y safena menor; tributarias y perforantes cuando indicadas. Registrar duración de reflujo por segmento y diámetro con extremidad dependiente, sitio de medición, continuidad y fuente del reflujo. Umbrales orientativos de guía: >1 s en femoral común/femoral/poplítea; >0,5 s en safenas, tibiales, femoral profunda y perforantes. Para perforante patológica en contexto CEAP C2, considerar además flujo hacia afuera >0,5 s y diámetro >3,5 mm. No inferir enfermedad por diámetro aislado. Documentar relación con varices/úlcera y permeabilidad/trombosis incidental.",
         "order": 1
       },
       {
@@ -3846,7 +3846,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Insuficiencia [profunda/superficial], lado y territorio, fuente del reflujo, duración por segmento y diámetros relevantes [ ]. Mapeo anatómico [ ]. CEAP solo si se dispone de los datos clínicos completos; no declarar aptitud terapéutica automática.",
+        "placeholder": "Reflujo [superficial/profundo/mixto], lado, fuente y extensión axial/segmentaria, duración por segmento y diámetros relevantes [ ]; tributarias/perforantes [ ]; cartografía anatómica para enfermedad varicosa [ ]; trombosis/obstrucción concomitante [ ]; limitaciones [ ]. CEAP solo si se dispone de datos clínicos suficientes. No declarar aptitud terapéutica ni indicar procedimiento automáticamente.",
         "order": 2
       },
       {
@@ -3854,7 +3854,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si existe TVP aguda, diferir el estudio de reflujo y manejar según protocolo clínico. El mapa debe ser revisado por el equipo tratante; no prescribir ablación ni técnica de tratamiento desde la plantilla.",
+        "placeholder": "El dúplex es el estudio de elección para caracterizar reflujo en enfermedad venosa crónica. El mapa debe revisarse con el equipo tratante; no prescribir ablación, escleroterapia ni técnica de tratamiento desde la plantilla. Si se identifica trombosis aguda, priorizar el protocolo clínico de trombosis y no interpretar el examen como cartografía electiva de reflujo. No confundir este mapeo para varices con el mapeo de safena para bypass arterial.",
         "order": 3
       }
     ],
@@ -4882,6 +4882,52 @@
         "required": false,
         "default_text": "",
         "placeholder": "El seguimiento clínico y ABI forman parte de la evaluación posoperatoria. En bypass infrainguinal protésico, la guía ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria con ABI+DUS en ausencia de síntomas; la decisión de DUS/intervalo debe individualizarse. Ante nuevos síntomas, cambios de pulsos o ABI, realizar evaluación y valoración vascular. No prescribir calendario ni intervención automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "e18d51a6-3b74-4c90-9d62-7f1a5b3c8e20",
+    "name": "Eco-Doppler de Mapeo Venoso Preoperatorio para Bypass Autólogo de Miembro Inferior",
+    "modality": "US",
+    "body_part": "SISTEMA VENOSO DE MIEMBROS INFERIORES",
+    "version": "1.0",
+    "description": "Cartografía preoperatoria de conductos venosos autólogos potenciales para bypass arterial de extremidad inferior. Evalúa continuidad, permeabilidad, diámetro, longitud disponible, profundidad y variantes; no es un estudio de reflujo ni de TVP como indicación primaria.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [planificación de bypass / CLTI / enfermedad arterial periférica]; lado y segmento arterial previsto [ ]; cirugía venosa previa, trombosis o ablación previa [ ]. Dúplex bilateral en decúbito supino y/o posición dependiente según segmento, con compresión seriada, modo B y Doppler color/espectral. Mapear safena mayor desde unión safenofemoral hasta tobillo, safena menor desde unión safenopoplítea hasta tobillo y otros conductos alternativos si se solicitan. Usar torniquete/maniobras para distensión si forman parte del protocolo. Registrar diámetro interno por segmentos, longitud continua disponible, profundidad, trayecto, ramas, tortuosidad, duplicación, variantes, trombo, cambios posflebíticos y segmentos no visualizados. Identificar método de medición y posición.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Safena mayor derecha/izquierda: permeabilidad y compresibilidad por segmentos [ingle, muslo proximal/medio/distal, rodilla, pierna proximal/media/distal]; diámetro interno en cada nivel [mm], profundidad [mm], longitud continua utilizable [cm], ramas/duplicación/tortuosidad [ ], trombo o cambios posflebíticos [ ]. Safena menor derecha/izquierda: unión, trayecto, permeabilidad, diámetros por niveles, profundidad, longitud y variantes [ ]. Venas alternativas evaluadas [ ]. Segmentos ausentes, previamente cosechados, ablacionados, trombosados o no aptos anatómicamente [ ]. Marcar/adjuntar mapa esquemático y lado de cada segmento. No clasificar aptitud con umbral universal: el diámetro de 3 mm utilizado en estudios no es un criterio único ni sustituye valoración quirúrgica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Conducto potencial [safena mayor derecha/izquierda, safena menor u otro] con [continuidad/permeabilidad], longitud estimada [ ] cm, rango de diámetros [ ] mm y profundidad [ ]. Segmentos con trombosis, cambios posflebíticos, ramas o discontinuidad [ ]. Disponibilidad anatómica [a valorar por cirugía vascular / limitada / no identificada], sin declarar idoneidad definitiva solo por ecografía.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La guía ACC/AHA 2024 recomienda mapeo ecográfico de safena mayor en pacientes con isquemia crónica amenazante de extremidad candidatos a bypass quirúrgico o estrategia de revascularización. La selección final del conducto y estrategia corresponde al equipo vascular, integrando longitud, calidad, diámetro, anatomía, sitio de bypass y alternativas. Considerar mapeo de safena menor o venas de miembro superior si safena mayor no es adecuada y el equipo lo solicita. No recomendar bypass ni afirmar aptitud por un solo diámetro.",
         "order": 3
       }
     ],
