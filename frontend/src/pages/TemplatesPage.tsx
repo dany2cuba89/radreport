@@ -148,10 +148,10 @@ export function TemplatesPage() {
   };
 
   const handleDelete = async (id: string) => {
-    if (!confirm("¿Eliminar esta plantilla?")) return;
+    if (!confirm("¿Desactivar esta plantilla? Los informes anteriores conservarán su referencia.")) return;
     try {
       await templateService.deleteTemplate(id);
-      toast.success("Plantilla eliminada");
+      toast.success("Plantilla desactivada");
       loadTemplates();
     } catch (error) {
       toast.error("Error eliminando plantilla");
