@@ -123,7 +123,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1098,7 +1098,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1943,7 +1943,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -3319,6 +3319,331 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar de forma prioritaria actividad extrahepática o distribución no prevista. Correlacionar con evolución clínica, función hepática y seguimiento anatómico/metabólico; indicar incertidumbre de dosimetría.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Cardíaca para Amiloidosis ATTR (99mTc-PYP / DPD / HMDP)",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000001",
+    "body_part": "CORAZÓN",
+    "version": "1.0",
+    "description": "Imagen planar y SPECT para evaluación de amiloidosis cardíaca ATTR",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Registrar trazador [99mTc-PYP / 99mTc-DPD / 99mTc-HMDP], actividad, vía, hora de administración, intervalo de adquisición [2-3 h preferido / 1 h según protocolo], proyecciones planares y SPECT cardíaco obligatorio. Documentar calidad, estudios previos y si se adquirió SPECT/TC."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir captación miocárdica en SPECT, distribución [difusa / focal], relación con costillas (grado visual 0-3), actividad residual en pool sanguíneo, captación ósea superpuesta y artefactos. H/CL [si se calcula, valor, tiempo y método]. Indicar si la captación corresponde realmente a miocardio."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Resultado [no sugestivo / equívoco / sugestivo de ATTR] según captación miocárdica confirmada en SPECT y grado visual. La imagen no distingue ATTR de AL por sí sola; correlacionar obligatoriamente con evaluación de componente monoclonal."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "En sospecha clínica, completar cadenas ligeras libres séricas e inmunofijación sérica y urinaria. Si existe componente monoclonal, no establecer ATTR no invasivamente solo por gammagrafía; valoración hematológica/cardiológica y confirmación adicional según contexto."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "99mTc-PYP/DPD/HMDP IV. Registrar actividad, hora y protocolo. Adquirir imágenes planares y SPECT cardíaco; SPECT es necesario para diferenciar captación miocárdica verdadera de pool sanguíneo o superposición ósea. Si persiste pool, documentar adquisición tardía/repetición según protocolo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad [adecuada/limitada]. Captación miocárdica en SPECT [ausente / presente], distribución [difusa/focal], grado visual [0/1/2/3] respecto a costillas. Pool sanguíneo residual [ausente/presente]. H/CL [ ] a [ ] h, si se calculó; no usarlo aislado. Hallazgos extracardíacos [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio [no sugestivo / equívoco / sugestivo] de amiloidosis cardíaca ATTR por [criterios]. La clasificación como ATTR requiere excluir AL mediante estudio monoclonal; la gammagrafía no diagnostica AL.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con cadenas ligeras libres e inmunofijación sérica y urinaria. En caso de componente monoclonal o discordancia clínica, recomendar evaluación especializada y considerar biopsia/otras pruebas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Evaluación de Viabilidad Miocárdica (Perfusión / 18F-FDG PET)",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000002",
+    "body_part": "CORAZÓN",
+    "version": "1.0",
+    "description": "Estudio de viabilidad mediante comparación perfusión-metabolismo",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Documentar pregunta clínica, modalidad de perfusión [PET / SPECT / Tl-201], trazador, actividad, protocolo de reposo y preparación metabólica para 18F-FDG [carga de glucosa/insulina o clamp], glucemia, actividad FDG e intervalo. Registrar función regional y estudios comparativos."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir por segmentos el defecto de perfusión en reposo (localización, extensión, severidad), captación FDG correspondiente, calidad de preparación metabólica, artefactos de atenuación y motilidad/engrosamiento regional. Cuantificar extensión de mismatch/match si el software y método están validados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [mismatch perfusión reducida-FDG preservado compatible con viabilidad / match con reducción concordante compatible con cicatriz / indeterminado]. No inferir beneficio de revascularización únicamente por imagen."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integrar con anatomía coronaria, función ventricular, síntomas y riesgo. Si no se dispone de perfusión adecuada o la preparación metabólica es subóptima, declarar limitación y evitar conclusión categórica."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio de perfusión miocárdica en reposo con [trazador/modalidad] y metabolismo con 18F-FDG. Documentar dieta, carga de glucosa/insulina o clamp, glucemia, actividad y tiempos. La FDG debe interpretarse junto con perfusión y función regional.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por segmentos: perfusión [normal/reducida/ausente] y FDG [preservada/reducida/ausente]; patrón match/mismatch, extensión (% VI) y severidad. FEVI y motilidad regional [ ]. Calidad de preparación [adecuada/subóptima]. Artefactos/limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Viabilidad [preservada / cicatriz predominante / mixta / indeterminada] en [segmentos], basada en correspondencia perfusión-metabolismo. Si falta perfusión correlativa, no emitir clasificación definitiva de viabilidad.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con función ventricular, anatomía coronaria y contexto clínico para decisiones de revascularización.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Linfocintigrafía para Localización de Ganglio Centinela",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000003",
+    "body_part": "DRENAJE LINFÁTICO / ONCOLOGÍA",
+    "version": "1.0",
+    "description": "Mapeo preoperatorio de ganglio centinela",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Documentar neoplasia y sitio de inyección, trazador/actividad, técnica y número de inyecciones [intradérmica/peritumoral/subareolar], hora, imágenes dinámicas y estáticas, SPECT/TC si se realizó y marcación cutánea."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir tiempo de visualización, número de ganglios centinela, localización anatómica por estación y lateralidad, vías de drenaje, ganglios extra-regionales y limitaciones. Distinguir ganglio centinela identificado de ganglio sospechoso por morfología (no evaluable por captación solamente)."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mapeo [exitoso / parcial / sin ganglio centinela visualizado], con [n] ganglio(s) en [localización]. La captación no determina estado histopatológico."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar localización al equipo quirúrgico y correlacionar con técnica intraoperatoria. La ausencia de visualización no excluye drenaje alternativo ni metástasis."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Inyección de [99mTc-nanocoloide / trazador aprobado] en [sitio] mediante [técnica], actividad [ ], número de depósitos [ ]. Adquisición dinámica inmediata, imágenes planares tardías y SPECT/TC según indicación; documentar hora y marcación cutánea.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Trayectos de drenaje [ ], primer ganglio(s) centinela [n], localización [estación/lateralidad], tiempo de aparición [ ]. Ganglios adicionales/ectópicos [ ]. Marcación cutánea [realizada/no]. Limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Se identifica(n) [n] ganglio(s) centinela en [localización] / no se identifica ganglio centinela. La imagen no permite determinar metástasis histológica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Trasladar localización al equipo quirúrgico. Si no se visualiza drenaje, considerar medidas adicionales según protocolo institucional y tipo de tumor.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Linfocintigrafía de Extremidades para Linfedema",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000004",
+    "body_part": "SISTEMA LINFÁTICO / EXTREMIDADES",
+    "version": "1.0",
+    "description": "Evaluación funcional del drenaje linfático y linfedema",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Registrar extremidad y lateralidad, etiología sospechada, cirugía/radioterapia previa, trazador/actividad, sitios y profundidad de inyección interdigital/subcutánea, tiempos de adquisición dinámica y tardía, ejercicio/maniobras y cuantificación si se realizó."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir visualización y trayecto de cadenas linfáticas, simetría y actividad ganglionar inguinal/ilíaca/paraórtica o axilar según extremidad, tiempo de tránsito, colaterales, reflujo dérmico, retención en sitio de inyección y actividad extra-linfática. Comparar ambos lados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [normal / retraso de transporte / obstrucción o ausencia de visualización / reflujo dérmico / circulación colateral], predominio [derecho/izquierdo/bilateral]. Cuantificación [si disponible] y limitaciones."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica, estadio y mediciones de volumen. No inferir causa anatómica específica ni nivel quirúrgico solo por linfocintigrafía."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Inyección subcutánea/intradérmica de [99mTc-nanocoloide] en espacios interdigitales de [pie/mano] bilateral o unilateral. Registrar actividad, sitios, tiempos de adquisición dinámica y estática, maniobras de ejercicio y protocolo cuantitativo si se utilizó.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Visualización de vasos linfáticos [ ], progresión proximal [simétrica/asimétrica], tiempo de tránsito [ ], ganglios [inguinales/ilíacos/axilares] y simetría. Reflujo dérmico [ausente/presente], colaterales [ ], retención distal [ ], actividad fuera del sistema linfático [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [normales / compatibles con alteración del transporte linfático en ...], con [retraso, colaterales, reflujo dérmico o ausencia de progresión].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con evaluación clínica y linfológica. Si se cuantifica, consignar método y valores; no extrapolar puntos de corte no validados.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Ósea Trifásica (Flujo / Pool Sanguíneo / Fase Ósea)",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000005",
+    "body_part": "ESQUELETO / REGIÓN DE INTERÉS",
+    "version": "1.0",
+    "description": "Estudio trifásico dirigido para hiperemia y remodelación osteoblástica",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Registrar región, indicación, trazador [99mTc-difosfonato], actividad, sitio/hora de inyección y adquisición: flujo dinámico, pool sanguíneo precoz y fase ósea tardía. Indicar cobertura, SPECT/CT y parámetros CT/DLP cuando proceda."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Fase de flujo: [normal/aumentada/disminuida] en [sitio]. Pool: [normal/aumentado] en [tejidos blandos]. Fase ósea: captación [focal/difusa] en [estructura]. SPECT/CT localiza [ ]. Comparación contralateral [ ]. Limitaciones por cirugía, prótesis, fractura o contaminación [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [trifásico concordante / solo fase ósea / solo hiperemia / negativo / indeterminado] en [localización]. La captación trifásica es inespecífica y debe correlacionarse con clínica y otras modalidades; no diagnosticar infección protésica solo por captación."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Según sospecha, correlacionar con radiografía, RM, leucocitos marcados/FDG-PET o microbiología. Si la pregunta es infección de prótesis, elegir técnica específica y reconocer limitaciones de la gammagrafía ósea."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "99mTc-difosfonato IV en bolo. Adquisición dinámica de flujo durante el primer minuto, imágenes de pool sanguíneo en fase tisular precoz y fase ósea tardía (habitualmente 2-4 h). Registrar región, actividad, tiempos, proyecciones y SPECT/CT si realizado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Flujo: [ ]. Pool: [ ]. Fase tardía: [ ]. Localización anatómica por SPECT/CT [ ]. Comparación contralateral [ ]. Describir si la captación afecta hueso, partes blandas o ambos; incidencias y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio trifásico [positivo / negativo / indeterminado] en [región], con patrón [ ], de carácter [inespecífico / sugestivo en el contexto clínico].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica y pruebas anatómicas/microbiológicas según indicación. No concluir osteomielitis o aflojamiento séptico únicamente por captación inespecífica.",
         "order": 3
       }
     ],
