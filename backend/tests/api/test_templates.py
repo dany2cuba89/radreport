@@ -208,16 +208,29 @@ class TestBuiltinTemplateCatalog:
         )
         assert response.status_code == 200
         data = response.json()
-        assert data["total"] == 371
-        assert len(data["items"]) == 371
-        assert all(item["is_builtin"] is True for item in data["items"])
-        assert len({item["id"] for item in data["items"]}) == 371
-        assert all(len(item["sections"]) == 4 for item in data["items"])
+        active_builtins = [item for item in data["items"] if item["is_builtin"]]
+        assert len(active_builtins) == 364
+        assert len({item["id"] for item in active_builtins}) == 364
+        assert all(item["is_active"] is True for item in active_builtins)
+        assert all(len(item["sections"]) == 4 for item in active_builtins)
         assert all(
             not (section.get("default_text") or "").strip() and (section.get("placeholder") or "").strip()
-            for item in data["items"]
+            for item in active_builtins
             for section in item["sections"]
         )
+
+        # Inactive official entries remain addressable for historical reports,
+        # but must not appear in the default selector.
+        inactive_response = await async_client.get(
+            "/api/v1/templates?limit=1000&is_active=false",
+            headers=especialista_headers,
+        )
+        assert inactive_response.status_code == 200
+        inactive_data = inactive_response.json()
+        inactive_builtins = [item for item in inactive_data["items"] if item["is_builtin"]]
+        assert len(inactive_builtins) == 75
+        assert len({item["id"] for item in inactive_builtins}) == 75
+        assert not ({item["id"] for item in active_builtins} & {item["id"] for item in inactive_builtins})
 
     @pytest.mark.asyncio
     async def test_builtin_template_is_readable_but_immutable(self, async_client, admin_headers):
