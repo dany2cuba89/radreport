@@ -265,3 +265,23 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 3. ACR — Appropriateness Criteria, Pelvic Pain in the Reproductive Age Group: selección de ecografía, CT y RM según etiología probable y resultado de la ecografía. https://acsearch.acr.org/docs/69503/narrative
 
 **Nota de alcance:** quedan pendientes CT de cuello, CBCT dental/ATM, mediastino, pared torácica, angiografía de aorta/vasos, extremidades y otros protocolos.
+
+
+## Tanda 8 — Cuello: partes blandas y protocolo vascular separado (CT)
+
+**Resultado:** 1 plantilla revisada; una plantilla paraguas adicional fue desactivada.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `619a4de5-eac0-4674-8049-41e6819f102a` | TAC de cuello con contraste IV (masa/infección) | Se limita a partes blandas, masas, adenopatías e infección; se eliminan fases simples + contrastadas de rutina y recomendaciones automáticas de drenaje/antibióticos/biopsia. |
+| `1d9f766d-8a64-4ff8-a291-91d8cb4b759a` | Plantilla paraguas de cuello | Desactivada: mezclaba CT de partes blandas con angio-TAC carotídea/vertebral. El protocolo vascular se mantiene separado en las plantillas CTA dedicadas. No se considera validada. |
+
+### Fuentes externas contrastadas
+
+1. ACR — Appropriateness Criteria, Neck Mass/Adenopathy: CT de cuello con contraste suele ser apropiada para masa cervical no pulsátil; CTA se reserva para sospecha vascular. https://acsearch.acr.org/docs/69504/Narrative/
+2. American Academy of Otolaryngology–Head and Neck Surgery — Clinical Practice Guideline: Evaluation of the Neck Mass in Adults: CT/MR con contraste ante masa de riesgo; evita CT simple + contrastada de rutina por radiación duplicada. https://journals.sagepub.com/doi/full/10.1177/0194599817722550
+3. RadiologyInfo/ACR-RSNA — Neck Mass/Adenopathy: selección de CT, RM y ecografía según localización y sospecha. https://www.radiologyinfo.org/en/info/acs-neck-mass-adenopathy
+4. ACR — Appropriateness Criteria, Cerebrovascular Diseases–Stroke and Stroke-Related Conditions: CTA de cuello en TIA/ictus y escenarios vasculares seleccionados. https://acsearch.acr.org/docs/3149012/Narrative
+5. ESVS — 2023 Clinical Practice Guidelines on Atherosclerotic Carotid and Vertebral Artery Disease: método NASCET para cuantificar estenosis carotídea y evitar equivalencias entre sistemas. https://www.ejves.com/article/S1078-5884(22)00237-4/pdf
+
+**Nota de alcance:** la CTA de troncos supraaórticos, carótidas, vertebrales y arco aórtico aún debe auditarse como plantilla vascular independiente.
