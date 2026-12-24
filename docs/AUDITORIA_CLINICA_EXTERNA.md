@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global:** auditoría en curso. Hay 113 identificadores del catálogo con revisión individual documentada en las tandas 1–17; tras añadir la revisión de Carrasquilla (retirada por falta de respaldo verificable), hay 114/416 registros revisados. Quedan 302 definiciones por cotejar individualmente. La presencia de una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 124 identificadores con revisión individual documentada, de un catálogo de 421 definiciones; quedan 297 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -678,3 +678,28 @@ La búsqueda externa sí encuentra descripciones diferenciadas de Hirtz/submento
 4. International Society for Clinical Densitometry, *Official Adult Positions 2023*: [posiciones oficiales](https://iscd.org/official-positions-2023/), diferencia DXA central, VFA, TBS y dispositivos no centrales; no respalda tratar DXA y ultrasonido cuantitativo como una misma técnica.
 
 **Límite de esta tanda:** no valida todavía cada plantilla CR activa ni sus placeholders. La auditoría continúa registro por registro. Los procedimientos intervencionistas que aparecen bajo CR se revisarán también por pertinencia de modalidad (fluoroscopia/angiografía/intervencionismo), sin asumir que la clasificación heredada sea correcta.
+
+
+## Tanda 20 — Desagrupación de artrografías (CR)
+
+**Problema detectado:** la plantilla «Artrografía (Hombro / Cadera / Rodilla / Tobillo / Muñeca)» compartía un único texto de hallazgos que mezclaba estructuras incompatibles entre articulaciones (por ejemplo, meniscos/labrum y referencias a discografía/sialografía). Esto podía inducir a seleccionar una plantilla genérica y dejar campos irrelevantes.
+
+**Corrección aplicada:** se retiró del selector la plantilla paraguas y se añadieron cinco definiciones activas independientes, manteniendo la plantilla anterior en el catálogo para resolver informes históricos:
+
+| ID | Nueva plantilla |
+|---|---|
+| `c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801` | Artrografía de Hombro |
+| `c5a1f9e2-6b37-4d18-9a42-0e71b6c3d802` | Artrografía de Cadera |
+| `c5a1f9e2-6b37-4d18-9a42-0e71b6c3d803` | Artrografía de Rodilla |
+| `c5a1f9e2-6b37-4d18-9a42-0e71b6c3d804` | Artrografía de Tobillo |
+| `c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805` | Artrografía de Muñeca |
+
+Cada plantilla separa la documentación de la inyección guiada de los hallazgos de artro-TC/artro-RM cuando esa adquisición se haya realizado. Los campos específicos cambian por articulación: manguito rotador/labrum para hombro; labrum acetabular y unión cabeza-cuello para cadera; meniscos y compartimentos para rodilla; articulaciones opacificadas y superficies condrales para tobillo; CFCT y ligamentos intrínsecos para muñeca. Los placeholders indican qué estructuras describir y prohíben dar por evaluadas las que no estén incluidas en las imágenes.
+
+**Fuentes externas contrastadas:**
+
+1. Lungu E, Moser TP. *A practical guide for performing arthrography under fluoroscopic or ultrasound guidance*. Insights into Imaging (2015). Describe accesos y particularidades anatómicas de hombro, cadera, rodilla, tobillo y muñeca; sustenta que el procedimiento y el abordaje dependen de la articulación. https://link.springer.com/article/10.1007/s13244-015-0442-9
+2. ACR/RSNA RadiologyInfo. *Direct Arthrography*. Diferencia artrografía directa e indirecta y explica la inyección intraarticular guiada, así como la posibilidad de evaluación posterior con técnicas de imagen. https://www.radiologyinfo.org/en/info/arthrog
+3. European Society of Radiology, ECR 2023. *Fluoroscopic arthrography of the peripheral joints: a practical approach*. Describe la opacificación intraarticular y la variación de técnica según articulación. https://epos.myesr.org/poster/esr/ecr2023/C-11910/background
+
+**Límite de validación:** estas fuentes respaldan la separación anatómica y los principios técnicos de la artrografía; no sustituyen el protocolo institucional ni constituyen validación de cada posible hallazgo patológico. Las plantillas se mantienen como guías editables, no como informes automáticos ni listas cerradas de diagnósticos.
