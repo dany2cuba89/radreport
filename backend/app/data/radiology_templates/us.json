@@ -5027,5 +5027,97 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Eco-Doppler Arterial Dinámico de Salida Torácica (TOS Arterial)",
+    "modality": "US",
+    "id": "4f1d7a92-3c68-4b05-9e21-6a8f2d0c7b43",
+    "body_part": "VASCULAR PERIFÉRICA",
+    "version": "1.0",
+    "description": "Dúplex arterial dirigido y posicional ante sospecha de síndrome de salida torácica arterial. Separado del Doppler arterial convencional de miembro superior, del robo subclavio y de la isquemia distal asociada a acceso de hemodiálisis.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, lado sintomático, síntomas (claudicación, frialdad, palidez/cianosis, dolor, parestesias), desencadenantes y duración [ ]. Antecedentes de trauma/fractura clavicular, cirugía o anomalía ósea [ ]. Registrar pulsos, color/temperatura y presión bilateral si disponibles. Modo B, color y Doppler espectral de subclavia en segmento accesible y axilar; ampliar a braquial y vasos distales según indicación. Obtener registro basal bilateral en posición neutra, hombros relajados y brazo aducido. Repetir gradualmente en posiciones provocadoras protocolizadas por el laboratorio (p. ej., abducción/rotación externa a 90°, hiperabducción y/o maniobras costoclaviculares/Adson modificadas), consignando ángulo, posición exacta, duración, lado y síntomas reproducidos. En cada posición registrar permeabilidad, morfología de onda, PSV/EDV si medibles, turbulencia, reducción/abolición de señal y recuperación al volver a neutro. Comparar lado contralateral si factible. No forzar posiciones dolorosas ni prolongar maniobras; detener si aparecen síntomas intensos o signos de isquemia. Registrar limitaciones y segmentos no visualizados.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por lado y posición (neutra y cada maniobra): arteria subclavia/axilar [visualización, calibre, permeabilidad, diámetro si medido, PSV/EDV, morfología de onda, turbulencia, estenosis focal o pérdida de señal]; cambios hemodinámicos reproducibles y tiempo de recuperación al retornar a neutro [ ]; síntomas concurrentes [sí/no, descripción]. Arteria braquial y vasos distales si evaluados [ondas/flujo/embolias/oclusión]. Buscar lesión estructural: aneurisma, dilatación posestenótica, trombo mural, estenosis fija, oclusión, irregularidad intimal y signos de embolización distal [ ]. Anomalías óseas/tejidos visibles solo si se identifican ecográficamente [ ]. Documentar respuesta contralateral y calidad técnica [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos dinámicos [ausentes / reducción de flujo / cambio de onda / oclusión posicional] en [lado, vaso y posición], con [reproducción/no reproducción] de síntomas. Lesión arterial fija o complicación estructural [ ]. Hallazgos [compatibles / sugestivos / no concluyentes] en contexto clínico; la compresión posicional aislada no confirma TOS arterial. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con clínica, exploración vascular y anomalías anatómicas. La compresión o alteración espectral provocada puede observarse en sujetos asintomáticos; no diagnosticar TOS ni indicar intervención por cambio Doppler posicional aislado. Si hay sospecha significativa, aneurisma, trombo, embolización o isquemia, recomendar valoración vascular e imagen anatómica complementaria (CTA/MRA con posiciones apropiadas según protocolo). La isquemia aguda de mano requiere valoración urgente. Este protocolo no evalúa robo subclavio (lesión proximal y flujo vertebral) ni DASS/DHIS (acceso de hemodiálisis y perfusión digital).",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Eco-Doppler Venoso Dinámico de Salida Torácica (TOS Venoso)",
+    "modality": "US",
+    "id": "5a2e8c13-7d49-4f60-a3b2-9c1e6d8f4a75",
+    "body_part": "VASCULAR PERIFÉRICA",
+    "version": "1.0",
+    "description": "Dúplex venoso dinámico para sospecha de síndrome de salida torácica venoso, incluida trombosis axilosubclavia asociada al esfuerzo (Paget-Schroetter). Separado del protocolo convencional de TVP de miembro superior; puede complementarlo, pero añade evaluación posicional y correlación con síntomas.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, lado, edema, pesadez, congestión/cianosis, circulación colateral superficial y relación con ejercicio/esfuerzo o elevación del brazo [ ]. Inicio agudo/crónico y sospecha de trombosis asociada al esfuerzo [ ]. Antecedentes de catéter, PICC, marcapasos/electrodos, trombosis, cirugía o acceso de hemodiálisis [ ]. Modo B, color y Doppler espectral. Evaluar venas yugular interna, subclavia, axilar y braquiales; incluir cefálica/basílica y colaterales visibles según indicación. Evaluar compresibilidad en segmentos accesibles (axilar/braquial); no intentar comprimir directamente la vena subclavia bajo clavícula. En neutro documentar permeabilidad, llenado color, espontaneidad, fasicidad respiratoria/cardiaca y respuesta a aumento distal. Repetir en posiciones provocadoras protocolizadas (p. ej., abducción/rotación externa, hiperabducción y posición costoclavicular), consignando ángulo, duración, síntomas y cambios de flujo/colapso. Comparar lado contralateral si factible. Evitar maniobras forzadas; registrar limitaciones por clavícula, profundidad o anatomía.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por lado y segmento: yugular interna, subclavia, axilar, braquiales y venas superficiales examinadas [permeabilidad, compresibilidad donde sea posible, material intraluminal, calibre, color, espectro y fasicidad]. Si trombosis: vena, extensión, segmento, oclusividad, características agudas/crónicas/indeterminadas sin datación por ecogenicidad aislada, relación con esfuerzo o dispositivo y extensión central accesible [ ]. Colaterales torácicas/hombro [ ]. En neutro y cada maniobra: cambio de calibre/luz, colapso o estrechamiento, flujo color, señal espectral, fasicidad, respuesta a aumento distal y recuperación al volver a neutro [ ]. Registrar reproducción de síntomas [ ]. Documentar segmentos centrales no visualizados/no evaluables; la ecografía no excluye enfermedad en vena braquiocefálica o cava superior.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Trombosis venosa axilosubclavia [presente/ausente/no concluyente], extensión [ ], y signos indirectos de obstrucción central [ ]. Cambios posicionales [ausentes / reducción de flujo / colapso u oclusión] en [lado, segmento y posición], con síntomas [reproducidos/no reproducidos]. Hallazgos [compatibles / sugestivos / no concluyentes] para componente venoso de salida torácica; compresión posicional aislada no confirma enfermedad clínica. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Ante trombosis axilosubclavia aguda o sospecha de trombosis por esfuerzo, comunicar oportunamente y recomendar valoración clínica/vascular urgente según contexto. Si la sospecha persiste y la ecografía es limitada o se requiere definir anatomía central, considerar venografía por TC/RM o venografía convencional según pregunta clínica y planificación. La ausencia de trombo en segmentos visibles no excluye obstrucción central ni compresión dinámica. La pérdida de flujo con abducción puede ocurrir sin TOS sintomático; interpretar junto con síntomas y hallazgos anatómicos. No indicar anticoagulación, trombólisis o cirugía automáticamente desde el informe.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
