@@ -3869,14 +3869,14 @@
     "id": "00375965-157a-4ffb-a546-b9316f947640",
     "body_part": "VASCULAR VENOSA",
     "version": "1.0",
-    "description": "Estudio dúplex de venas profundas y superficiales de miembros superiores para trombosis y permeabilidad. El mapeo venoso preoperatorio y la evaluación de fístula de hemodiálisis son protocolos distintos.",
+    "description": "Estudio dúplex de venas profundas y superficiales de miembros superiores para trombosis y permeabilidad, incluyendo evaluación de obstrucción venosa central mediante signos directos/indirectos. El mapeo preoperatorio para crear acceso de hemodiálisis y el Doppler de una FAV/AVG ya creada son protocolos distintos.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado y contexto [catéter / edema / dolor / sospecha TVP / otra]. Modo B con compresión transversal donde sea anatómicamente posible, Doppler color y espectral. Evaluar yugular interna, subclavia, axilar, braquiales, cefálica y basílica; documentar limitación de compresión en segmentos centrales y comparar subclavias bilaterales cuando corresponda.",
+        "placeholder": "Indicación, lado, síntomas, fecha de inicio y contexto [catéter venoso central/PICC, marcapasos o electrodos, edema, dolor, sospecha TVP, seguimiento]. Registrar antecedentes de acceso vascular, cirugía, venopunciones y trombosis. Modo B con compresión transversal seriada donde sea anatómicamente posible, Doppler color y espectral. Evaluar yugular interna, subclavia, axilar, venas braquiales pareadas, cefálica y basílica; incluir venas radiales/ulnares o territorios adicionales si la indicación lo requiere. En subclavia y otros segmentos centrales no compresibles, valorar color y espectro, sin forzar compresión. Documentar flujo espontáneo, fasicidad respiratoria y aumento distal. En examen unilateral obtener espectros de ambas subclavias para comparación. Registrar segmentos no visualizados y limitaciones.",
         "order": 0
       },
       {
@@ -3884,7 +3884,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por vena: compresibilidad, permeabilidad, trombo, color y flujo espectral/fasicidad. Si trombosis: lado, vena, segmento, extensión y relación con catéter/uniones centrales; describir colaterales y patrón indirecto de obstrucción central. No inferir ausencia de trombosis central solo por segmentos no compresibles pero con flujo conservado.",
+        "placeholder": "Por vena y segmento: compresibilidad cuando sea posible, permeabilidad, material intraluminal, calibre, flujo color y espectro (espontaneidad, fasicidad, respuesta a aumento distal). Incluir yugular interna, subclavia, axilar, braquiales, cefálica y basílica; describir venas del antebrazo si examinadas. Si trombosis: lado, vena, segmento, extensión, oclusividad, relación con catéter/electrodo y confluencias centrales; diferenciar hallazgos agudos, crónicos/postrombóticos o indeterminados sin fechar por ecogenicidad aislada. Registrar colaterales, pérdida de fasicidad, asimetría de flujo y otros signos indirectos de obstrucción central. La ecografía puede no visualizar adecuadamente venas braquiocefálicas y cava superior.",
         "order": 1
       },
       {
@@ -3892,7 +3892,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TVP [presente/ausente/no concluyente] en [lado/segmento], extensión [ ], catéter/colaterales [ ], limitaciones [ ]. No informar maduración de FAV, flujo de acceso ni aptitud para punción en este protocolo.",
+        "placeholder": "TVP [presente/ausente/no concluyente] en [lado, vena y extensión], [oclusiva/no oclusiva]; cambios postrombóticos [ ]; relación con catéter/electrodo [ ]; permeabilidad y patrón espectral central [ ]; signos indirectos de obstrucción [ ]; limitaciones [ ]. No excluir obstrucción central si los segmentos proximales no fueron visualizados. No informar mapeo para creación de acceso, maduración de FAV, flujo de acceso ni aptitud para punción en este protocolo.",
         "order": 2
       },
       {
@@ -3900,7 +3900,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si hay sospecha de obstrucción central no evaluable, recomendar imagen adicional según contexto. Estudio de acceso de diálisis requiere protocolo dedicado.",
+        "placeholder": "Si existe sospecha clínica persistente de obstrucción central y la ecografía es limitada/no concluyente, recomendar valoración para venografía u otra imagen transversal según contexto y función renal. Comunicar hallazgos agudos relevantes conforme al protocolo local. Para planificación de acceso de hemodiálisis, solicitar mapeo preoperatorio dedicado; para acceso ya creado, utilizar Doppler de FAV nativa o AVG según corresponda.",
         "order": 3
       }
     ],
@@ -4929,6 +4929,48 @@
         "default_text": "",
         "placeholder": "La guía ACC/AHA 2024 recomienda mapeo ecográfico de safena mayor en pacientes con isquemia crónica amenazante de extremidad candidatos a bypass quirúrgico o estrategia de revascularización. La selección final del conducto y estrategia corresponde al equipo vascular, integrando longitud, calidad, diámetro, anatomía, sitio de bypass y alternativas. Considerar mapeo de safena menor o venas de miembro superior si safena mayor no es adecuada y el equipo lo solicita. No recomendar bypass ni afirmar aptitud por un solo diámetro.",
         "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Eco-Doppler de Mapeo Venoso Preoperatorio para Acceso de Hemodiálisis (FAV/AVG)",
+    "modality": "US",
+    "id": "2d8b7a61-4c93-4e20-9f15-6a7b8c9d0e31",
+    "body_part": "VASCULAR VENOSA",
+    "version": "1.0",
+    "description": "Cartografía preoperatoria de venas de miembros superiores y evaluación vascular dirigida para planificación de acceso arteriovenoso de hemodiálisis. Distingue la selección anatómica de venas nativas de la evaluación de una FAV/AVG ya creada y del estudio de TVP. La selección final depende del equipo de acceso y del contexto clínico.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y plan quirúrgico previsto [FAV radiocefálica / braquiocefálica / braquiobasílica / AVG / otro]. Lado dominante [ ]; brazo preferido/contraindicaciones [ ]; antecedentes de PICC/CVC, marcapasos/electrodos, venopunciones repetidas, trombosis, cirugía, acceso previo o extracción de vena [ ]. Evaluar primero el brazo no dominante salvo contraindicación, y ambos brazos cuando se solicite o sea necesario para comparar alternativas. Modo B, Doppler color y espectral con transductor lineal de alta frecuencia; paciente en posición cómoda y ambiente templado. Mapear venas cefálica y basílica desde muñeca/antebrazo hasta brazo proximal, venas mediana cubital y perforante del codo, venas braquiales pareadas y axilar; documentar drenaje proximal accesible. Evaluar permeabilidad y compresibilidad donde sea anatómicamente posible. Medir diámetro interno en plano transversal con presión mínima, profundidad desde piel y longitud continua utilizable; documentar posición y método. Aplicar torniquete o manguito para valorar distensibilidad y repetir medidas tras dilatación si forma parte del protocolo. Añadir evaluación arterial dirigida de radial, cubital y braquial (permeabilidad, diámetro, calcificación y onda Doppler) según protocolo local/solicitud; no equivale a un estudio arterial completo. Registrar segmentos no visualizados y limitaciones."
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lado derecho/izquierdo y dominancia [ ]. Sistema venoso profundo: yugular interna, subclavia, axilar y braquiales [permeabilidad, compresibilidad donde posible, espectro/fasicidad; segmentos no evaluables]. Sistema superficial: cefálica [muñeca, antebrazo distal/medio/proximal, fosa antecubital, brazo distal/medio/proximal], basílica [antebrazo, fosa antecubital, brazo distal/medio/proximal], mediana cubital/perforante y otras venas [ ]; para cada segmento: diámetro interno sin y/o con torniquete [mm], profundidad [mm], permeabilidad/compresibilidad, distensibilidad, longitud continua [cm], trayecto/rectitud, ramas, duplicación, tortuosidad, pared engrosada/esclerosis, estenosis, trombo/cambios postrombóticos y drenaje hacia sistema profundo. Señalar sitios de bifurcación, confluencias y segmentos potenciales para anastomosis o transposición; medir longitud útil y profundidad de los tramos. Arterias radial, cubital y braquial si evaluadas: diámetro, permeabilidad, calcificación, onda y estenosis significativa [ ]. Antecedentes/dispositivos y cicatrices que condicionen el brazo [ ]. Venas centrales: flujo/espectro y signos indirectos [ ]; indicar expresamente si braquiocefálicas/VCI superior no son valorables. Mapa esquemático por lado y segmentos [adjunto/no disponible]."
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Alternativas venosas por lado: [cefálica/basílica/mediana cubital/braquial/axilar], continuidad y permeabilidad [ ], longitud utilizable [ ] cm, rango de diámetros internos [ ] mm (con/sin torniquete), profundidad [ ] mm y distensibilidad [ ]. Segmentos con trombosis, estenosis, esclerosis, ramas o trayecto desfavorable [ ]. Drenaje central [sin signos indirectos / sospechoso / no evaluable]. Evaluación arterial dirigida [hallazgos/limitaciones]. Resumen de opciones anatómicas para discusión con cirugía vascular [ ]. No declarar idoneidad definitiva ni excluir una configuración por un único diámetro; integrar calidad, distensibilidad, longitud, profundidad, inflow, outflow, comorbilidades y preferencias del equipo."
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La selección de FAV/AVG corresponde al equipo de acceso vascular y debe preservar opciones futuras, considerando anatomía, calidad y contexto individual. KDOQI 2019 no establece un diámetro mínimo universal para crear FAV; vasos <2 mm requieren evaluación cuidadosa de factibilidad y calidad, no exclusión automática. Si hay antecedentes/dispositivos o patrón Doppler que sugieran estenosis/oclusión central, recordar que la ecografía tiene sensibilidad limitada para venas centrales y considerar venografía u otra modalidad cuando el resultado cambie la planificación. Este examen es preoperatorio: no aplicar criterios de maduración, flujo volumétrico ni estenosis de una FAV/AVG ya creada; para ello usar protocolo de acceso establecido."
       }
     ],
     "is_active": true,
