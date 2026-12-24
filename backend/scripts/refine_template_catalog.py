@@ -300,10 +300,16 @@ DEACTIVATE = {
     "ac761238-6a22-4943-9069-2ec61bcf9110": "Plantilla paraguas retirada: usar ecografía abdominal completa, superior, renal, vesical o vascular específica.",
     "32b6981f-0c3e-44e7-8c9a-968dee3e99cf": "Plantilla paraguas retirada: usar la plantilla obstétrica por trimestre, gemelar o 3D/4D específica.",
     "00b5c1aa-480a-4c1e-96df-ea4e676014d8": "Plantilla paraguas retirada: usar la plantilla MSK/pediátrica de la región anatómica específica.",
+    "cf005ab6-cca7-4b2b-93b3-8f8c61a69c90": "Plantilla paraguas retirada: existen plantillas independientes para tórax PA/lateral, portátil, lordótica, decúbito e inspiración/espiración.",
+    "5a73e602-5130-496b-957f-ea1d3e7a1b90": "Plantilla paraguas retirada: usar la plantilla obstétrica del trimestre correspondiente.",
+    "5f8fd408-2cda-44d2-a4dd-80222dd39c5f": "Plantilla paraguas retirada: existen plantillas independientes para ecografía mamaria bilateral y unilateral.",
+    "c829b4d0-fc8f-4fbe-9760-0c1379baef6f": "Plantilla paraguas retirada: usar Eco-Doppler arterial de miembros inferiores o superiores según el territorio.",
+    "1d2290a5-f179-4ecc-87fa-348de5e35497": "Plantilla paraguas retirada: usar el protocolo vascular específico (carotídeo, arterial/venoso de miembros o abdominal).",
+    "4dca4de3-5dad-43d6-b06a-2a6358ee117c": "Plantilla paraguas retirada: seleccionar ecografía pélvica abdominal o transvaginal según la vía realizada.",
+    "be92e619-ea8d-4157-bcc0-b6b4afa6f1a0": "Plantilla paraguas retirada: seleccionar la plantilla pélvica, obstétrica, transrectal o cervicométrica específica."
     "e65e1b44-24c0-45ef-934e-206277ccb083": "Plantilla paraguas retirada: usar la plantilla urológica o vascular específica.",
     "8bca37ec-18d5-4d9c-bbb4-0a02240886d3": "Plantilla paraguas retirada: usar ecocardiograma transtorácico, transesofágico o de estrés específico.",
     "a12ffdc1-a2a5-465f-b488-49569ce0474a": "Plantilla paraguas retirada: perfusión miocárdica y ventriculografía nuclear son estudios diferentes.",
-    "276a9c64-f2cc-4843-b186-462a3dd806d4": "Plantilla paraguas retirada: usar la plantilla V/Q o ventilación específica según la solicitud.",
 }
 
 
@@ -351,6 +357,7 @@ async def run(apply: bool) -> None:
                 item.name = data["name"]
                 item.description = data["description"]
                 item.sections = data["sections"]
+                item.is_active = True
                 item.updated_at = datetime.utcnow()
             changed += 1
 
