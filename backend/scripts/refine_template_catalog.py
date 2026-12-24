@@ -16,7 +16,6 @@ import asyncio
 from copy import deepcopy
 from datetime import datetime
 from typing import Any
-from uuid import UUID
 
 from sqlalchemy import select
 
@@ -71,8 +70,11 @@ UPDATES: dict[str, dict[str, Any]] = {
         "description": (
             "Radiografía de cráneo en proyecciones AP o PA y lateral, según la solicitud. "
             "No sustituye la TC en traumatismo craneal agudo cuando esta está indicada. "
-            "Referencias: WHO Manual of Diagnostic Imaging; Dartmouth Health Skull Protocol; "
-            "University of Utah Skull Protocol; ACR Head Trauma."
+            "Referencias técnicas independientes: WHO Manual of Diagnostic Imaging; Dartmouth Health "
+            "2025 Skull Protocol; South Georgia Radiology Skull/Facial Bones Protocol. Para trauma: "
+            "ACR Head Trauma Criteria. WHO: https://portal.nu.edu.sa/documents/1881691/0/WHO_.The.WHO.Manual.of.Diagnostic.Imaging_Radiographic_Technique_and_Projections.pdf; "
+            "Dartmouth: https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2025/12/DX-Protocol-2025-Updated.pdf; "
+            "South Georgia: https://southgeorgiaradiology.com/wp-content/uploads/2018/10/Radiography-Protocol-Skull-Facial-Bones.pdf."
         ),
         "sections": template_sections(
             "Indicar proyecciones realmente obtenidas (AP/PA y lateral), posición del paciente, "
@@ -174,7 +176,10 @@ UPDATES: dict[str, dict[str, Any]] = {
         "description": (
             "TC craneal sin contraste intravenoso. Protocolo de primera línea en numerosas "
             "situaciones urgentes para valorar hemorragia aguda, traumatismo y efecto de masa. "
-            "Referencias: ACR CT Head Practice Parameter; RadiologyInfo Head CT."
+            "Referencias: ACR–ASNR–SPR CT Head Practice Parameter; UT Southwestern CT Head Protocol; "
+            "RadiologyInfo Head CT. ACR: https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=76; "
+            "UT Southwestern: https://www.utsouthwestern.edu/departments/radiology/protocols/assets/Head.pdf; "
+            "RadiologyInfo: https://www.radiologyinfo.org/en/info/headct."
         ),
         "sections": template_sections(
             "TC multidetector sin contraste IV desde base del cráneo hasta vértex. Documentar "
@@ -371,7 +376,8 @@ async def run(apply: bool) -> None:
 
         active_after = sum(
             1 for item in templates
-            if item.is_active and str(item.id) not in DEACTIVATE
+            if str(item.id) in UPDATES
+            or (item.is_active and str(item.id) not in DEACTIVATE)
         )
         print(f"Plantillas encontradas: {len(templates)}")
         print(f"Plantillas con texto prellenado movido a placeholder: {global_placeholder_moves}")
