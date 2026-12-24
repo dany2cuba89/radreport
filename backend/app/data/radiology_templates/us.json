@@ -3772,19 +3772,19 @@
     "updated_at": "2026-12-24T00:00:00"
   },
   {
-    "name": "Eco-Doppler Testicular (Espermatoceles, Varicocele, Torsión, Tumores, Flujo)",
+    "name": "Eco-Doppler Escrotal No Urgente (Varicocele, Epidídimo y Lesiones)",
     "modality": "US",
     "id": "82d7daa2-f751-4fce-a535-7d7c9e6ca697",
     "body_part": "VASCULAR TESTICULAR",
     "version": "1.0",
-    "description": "Plantilla estándar para Eco-Doppler Testicular (Espermatoceles, Varicocele, Torsión, Tumores, Flujo)",
+    "description": "Evaluación escrotal no urgente para varicocele, alteraciones epididimarias, hidrocele y caracterización de lesiones testiculares. La sospecha de torsión o escroto agudo requiere protocolo urgente independiente y no debe retrasarse la valoración quirúrgica.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-14 MHz en decúbito supino, testículos elevados, modo B bilateral en planos longitudinal y transversal, Doppler color con baja velocidad de flujo y espectral de arterias testiculares/intratesticulares, cordón y venas del plexo pampiniforme; se repite con Valsalva y bipedestación; comparación contralateral.",
+        "placeholder": "Sonda lineal de alta frecuencia; modo B bilateral comparativo de ambos testículos, epidídimos, cordones y pared escrotal. Doppler color/power y espectral según indicación. Para varicocele, evaluar plexos pampiniformes en decúbito y bipedestación, en reposo y con Valsalva; documentar diámetros y reflujo con duración. Registrar limitaciones técnicas y maniobras no realizadas.",
         "order": 0
       },
       {
@@ -3792,7 +3792,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Testículo derecho [4,2 x 2,8 x 2,5 cm, volumen 15 mL] e izquierdo [4,0 x 2,7 x 2,3 cm, 13 mL], parénquima homogéneo [o lesión hipoecoica de X mm hipervascularizada]. Epidídimo cabeza 1,2 cm, con [quiste/espermatocele de X mm] o [aumento de tamaño con hiperemia]. Flujo intratesticular simétrico con [IR 0,7]; venas pampiniformes [2 mm] con reflujo en Valsalva [>3 s, grado II-III]. Sin torsión [ni signos de infarto] ni hidrocele significativo [o líquido peritesticular de X mL].",
+        "placeholder": "Testículo derecho [dimensiones y volumen] e izquierdo [dimensiones y volumen], con posición, contornos y ecogenicidad [conservados/alterados]. Epidídimos [descripción]; lesión focal [localización, tres dimensiones, composición, márgenes, vascularidad]. Plexos pampiniformes [diámetro máximo por lado y posición], reflujo con Valsalva [ausente/presente, duración]. Hidrocele/varicocele/quiste epididimario [descripción]. Si se identifica hallazgo sospechoso, describirlo sin asignar histología por ecografía. No utilizar esta plantilla para escroto agudo ni para descartar torsión.",
         "order": 1
       },
       {
@@ -3800,7 +3800,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Varicocele [izquierdo grado II-III Dubin-Amelar / ausente]; testículo [normal / lesión sospechosa de neoplasia primaria / epididimitis aguda / torsión con ausencia de flujo]. [Sin signos de torsión].",
+        "placeholder": "Hallazgo principal: [varicocele y lado / quiste epididimario / hidrocele / lesión intratesticular indeterminada o sospechosa / otro]. Lateralidad y características relevantes. Evitar conclusión de benignidad/malignidad no sustentada por imagen.",
         "order": 2
       },
       {
@@ -3808,7 +3808,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Recomendación individualizada según hallazgos y contexto clínico; no generar seguimiento automático. Si durante el estudio aparece dolor agudo o sospecha de torsión, activar evaluación urgente según protocolo institucional y no retrasar valoración quirúrgica.",
         "order": 3
       }
     ],
@@ -4475,5 +4475,51 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "hardcoded"
+  },
+  {
+    "name": "Ecografía Doppler Escrotal Urgente (Escroto Agudo / Sospecha de Torsión)",
+    "modality": "US",
+    "id": "b8c9d012-4e3f-4a61-9b20-000000000001",
+    "body_part": "ESCROTO Y CORDONES ESPERMÁTICOS",
+    "version": "1.0",
+    "description": "Protocolo urgente para dolor o tumefacción escrotal aguda cuando la imagen está indicada y puede realizarse sin retrasar la evaluación quirúrgica. Evalúa ambos testículos, perfusión, epidídimos y cordones; el flujo arterial conservado no excluye torsión parcial o intermitente.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, lado sintomático y tiempo de evolución [si disponible]. Sonda lineal de alta frecuencia. Modo B bilateral comparativo en planos longitudinal y transversal; documentar posición/orientación, volumen y ecogenicidad. Doppler color/power con ajustes de bajo flujo y parámetros comparables en ambos lados; Doppler espectral arterial y venoso cuando sea técnicamente posible. Evaluar ambos epidídimos y cordones espermáticos hasta región inguinal, buscando torsión/espiralización del cordón. Registrar limitaciones. No demorar consulta/intervención quirúrgica cuando la sospecha clínica sea alta.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Testículo derecho [dimensiones, volumen, posición, eje y ecogenicidad] e izquierdo [ídem]. Perfusión intratesticular comparativa [simétrica/disminuida/aumentada/no demostrable]; documentar señal arterial y venosa y espectro por lado si es posible. Cordón espermático [normal / engrosado / signo del remolino / masa extratesticular]. Epidídimo [tamaño, ecogenicidad y vascularidad]. Hidrocele/reactividad, engrosamiento de pared, edema, hematocele o hernia [describir]. Hallazgos secundarios y limitaciones técnicas [describir]. El flujo arterial conservado no descarta torsión parcial, intermitente o precoz.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Hallazgos altamente sospechosos de torsión / hallazgos equívocos que no excluyen torsión / sin signos ecográficos identificados de torsión en el examen actual / epididimitis-orquitis u otra causa]. Indicar lateralidad, signos directos del cordón y repercusión perfusional. La ecografía no debe sobreponerse a una sospecha clínica alta ni retrasar exploración quirúrgica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicación inmediata y documentada al equipo clínico/cirugía ante sospecha de torsión, perfusión comprometida o estudio indeterminado con sospecha persistente. No retrasar valoración quirúrgica por completar imágenes. Un estudio negativo o flujo conservado no excluye torsión cuando la clínica sea preocupante; correlación y decisión urgente por el equipo tratante.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
