@@ -13,7 +13,7 @@ from sqlalchemy.orm import selectinload
 from app.auth import get_current_active_user, require_role
 from app.config import get_settings
 from app.database import get_db
-from app.models import Study, StudyStatus, Modality, User, UserRole, Patient, SystemConfig, StudyComment, AuditLog
+from app.models import Study, StudyStatus, Modality, User, UserRole, Patient, SystemConfig, StudyComment, AuditLog, Template
 from app.schemas import (
     StudyCreate, StudyUpdate, StudyResponse, StudyListResponse,
     StudyAssignRequest, StudyCommentCreate, StudyCommentResponse, BulkPdfRequest,
@@ -22,6 +22,7 @@ from app.services.pdf import generate_study_pdf
 from app.services import log_study_action
 from app.utils import generate_accession_number
 from app.api.v1.notifications import send_notification
+from app.services.template_catalog import get_builtin_template
 
 router = APIRouter()
 
@@ -32,7 +33,6 @@ def _study_query(study_id=None):
         selectinload(Study.author),
         selectinload(Study.reviewer),
         selectinload(Study.assignee),
-        selectinload(Study.template),
     )
     if study_id is not None:
         query = query.where(Study.id == study_id)
@@ -491,7 +491,6 @@ async def create_study(
         selectinload(Study.patient),
         selectinload(Study.author),
         selectinload(Study.reviewer),
-        selectinload(Study.template)
     ).where(Study.id == study.id)
     result = await db.execute(query)
     study = result.scalar_one()
@@ -564,7 +563,8 @@ async def update_study(
             # El autor termina el informe y lo envía a aprobación
             if not _can_edit_content(study, current_user):
                 raise HTTPException(status_code=403, detail="Solo el autor del estudio puede marcarlo como revisado")
-            _validate_report_sections(
+            await _validate_report_sections(
+                db,
                 study,
                 prospective_report,
                 update_data.get("structured_data", study.structured_data),
@@ -582,7 +582,8 @@ async def update_study(
                 raise HTTPException(status_code=403, detail="Solo un especialista puede aprobar el estudio")
             if study.reviewer_id and study.reviewer_id != current_user.id and not is_admin:
                 raise HTTPException(status_code=403, detail="Este estudio está asignado a otro especialista")
-            _validate_report_sections(
+            await _validate_report_sections(
+                db,
                 study,
                 prospective_report,
                 update_data.get("structured_data", study.structured_data),
@@ -760,16 +761,25 @@ async def update_study(
     return StudyResponse.model_validate(study)
 
 
-def _validate_report_sections(study: Study, report_text: Optional[str], structured_data: Optional[dict]) -> None:
-    """Valida que las secciones requeridas de la plantilla estén completas.
-
-    Solo se exige cuando el cliente envía datos estructurados (editor de secciones);
-    los informes de texto libre siguen siendo válidos.
-    """
+async def _validate_report_sections(
+    db: AsyncSession,
+    study: Study,
+    report_text: Optional[str],
+    structured_data: Optional[dict],
+) -> None:
+    """Valida secciones requeridas usando el catálogo de código o una plantilla personalizada."""
     if not (report_text or "").strip():
         raise HTTPException(status_code=400, detail="El estudio debe tener un informe antes de ser revisado o aprobado")
-    template = study.template
-    template_sections = (template.sections if template and template.sections else []) or []
+
+    template = get_builtin_template(str(study.template_id)) if study.template_id else None
+    if template is None and study.template_id:
+        result = await db.execute(select(Template).where(Template.id == study.template_id))
+        template = result.scalar_one_or_none()
+
+    template_sections = (
+        template.get("sections") if isinstance(template, dict)
+        else (template.sections if template else [])
+    ) or []
     if template_sections and structured_data:
         missing = []
         for section in template_sections:
