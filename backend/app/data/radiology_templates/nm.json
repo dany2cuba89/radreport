@@ -720,7 +720,7 @@
     "id": "c19e56a8-fd60-4d30-a93d-41acd662e437",
     "body_part": "HEPÁTICO/ESPLÉNICO",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Hepática / Esplénica (Coloides / RBC Marcados / Hemangioma)",
+    "description": "INACTIVA para nuevos estudios: mezclaba gammagrafía reticuloendotelial con coloide y gammagrafía de pool sanguíneo con eritrocitos marcados, técnicas con objetivos y radiofármacos diferentes. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -773,35 +773,35 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Hepática / Esplénica (Coloides / RBC marcados) / Hemangioma",
+    "name": "Gammagrafía de Pool Sanguíneo Hepático con Eritrocitos Autólogos Marcados (Hemangioma)",
     "modality": "NM",
     "id": "6e3a4ca7-5272-4579-8c7d-941e38a576af",
     "body_part": "HEPÁTICO/ESPLÉNICO",
     "version": "1.0",
-    "description": "Gammagrafía hepatoesplénica",
+    "description": "Caracterización de lesión hepática compatible con hemangioma mediante pool sanguíneo con eritrocitos autólogos marcados con Tc-99m; no es una gammagrafía de coloide hepatoesplénica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Pool sanguíneo hepático con eritrocitos autólogos marcados con Tc-99m. Documentar método de marcaje, actividad administrada, proyección, fase dinámica inicial si se adquirió, imágenes planares y/o SPECT/TC tardío [30-60 min o más, según protocolo]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Hígado: tamaño, forma, captación [homogénea / defectos focales: hemangioma/FNH/adenoma/HCC/metástasis / hígado shock / cirrosis]. Bazo: [normal / esplenomegalia / captación invertida hígado-bazo]. SPECT/CT: [localización precisa lesiones]."
+        "text": "Lesión focal conocida en [segmento], tamaño [mm]. Fase de flujo [patrón]. En imágenes tardías se observa [llenado progresivo centrípeto / captación persistente / ausencia de patrón característico]. Correlación SPECT/TC con localización anatómica. Otras lesiones [descripción]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Gammagrafía hepática: [Normal / Lesiones focales X / Cirrosis / Hemangioma / Metástasis]"
+        "text": "Hallazgos [típicos / no típicos / indeterminados] para hemangioma hepático en [segmento]. La ausencia de patrón típico no permite caracterizar la lesión por este estudio."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC/RM hepática trifásica caracterización. Biopsia si indeterminado."
+        "text": "Correlacionar con ecografía, TC o RM según el contexto. Evitar recomendar biopsia de forma automática; la decisión depende de la caracterización multimodal y del equipo tratante."
       }
     },
     "sections": [
@@ -810,7 +810,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio dirigido de hemangioma hepático con glóbulos rojos autólogos marcados con Tc-99m (20-25 mCi IV): fase dinámica de perfusión, imágenes planares [anterior/posterior] y SPECT/TC a los 60-120 min; comparación con estudio morfológico.",
+        "placeholder": "Pool sanguíneo hepático con eritrocitos autólogos marcados con Tc-99m. Documentar método de marcaje, actividad administrada, proyección, fase dinámica inicial si se adquirió, imágenes planares y/o SPECT/TC tardío [30-60 min o más, según protocolo].",
         "order": 0
       },
       {
@@ -818,7 +818,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión focal en segmento [II/IV/VIII] de [mm], hipoatenuante en TC, que en fase de perfusión muestra [hipocaptación/isocaptación] y en fase tardía presenta [relleno centrípeto progresivo hasta hacerse hipercaptante respecto al hígado]. Bazo y médula [sin captación anómala]. No [ascitis/derrame].",
+        "placeholder": "Lesión focal conocida en [segmento], tamaño [mm]. Fase de flujo [patrón]. En imágenes tardías se observa [llenado progresivo centrípeto / captación persistente / ausencia de patrón característico]. Correlación SPECT/TC con localización anatómica. Otras lesiones [descripción].",
         "order": 1
       },
       {
@@ -826,7 +826,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón gammagráfico típico de [hemangioma hepático] en segmento [zona], sin [signos de malignidad]; [confirma] diagnóstico no invasivo.",
+        "placeholder": "Hallazgos [típicos / no típicos / indeterminados] para hemangioma hepático en [segmento]. La ausencia de patrón típico no permite caracterizar la lesión por este estudio.",
         "order": 2
       },
       {
@@ -834,7 +834,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No requiere [seguimiento] si es típico y asintomático; control con [ecografía/TC] en [6-12 meses] si duda o crecimiento; evitar [biopsia percutánea] por riesgo hemorrágico.",
+        "placeholder": "Correlacionar con ecografía, TC o RM según el contexto. Evitar recomendar biopsia de forma automática; la decisión depende de la caracterización multimodal y del equipo tratante.",
         "order": 3
       }
     ],
@@ -2539,6 +2539,71 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con clínica, laboratorio y microbiología. Dirigir muestreo al foco cuando esté indicado. En prótesis o cirugía reciente, interpretar con cautela y conforme al protocolo específico de la localización.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Hepatoesplénica con Coloide (Tc-99m Sulfuro Coloidal)",
+    "modality": "NM",
+    "id": "f1a0c006-0001-4000-8000-000000000001",
+    "body_part": "HÍGADO / BAZO",
+    "version": "1.0",
+    "description": "Evaluación del tamaño, morfología y distribución reticuloendotelial hepática, esplénica y medular con Tc-99m sulfuro coloidal; separada de la gammagrafía de pool sanguíneo para hemangioma.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Administración IV de Tc-99m sulfuro coloidal. Documentar actividad, preparación, proyecciones planares y tiempo postinyección (habitualmente alrededor de 10-20 min); indicar si se realizó SPECT/TC."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Hígado: tamaño [ ], morfología [ ], distribución del coloide [homogénea / heterogénea], defectos fotopénicos [localización]. Bazo: tamaño [ ], captación [ ]. Médula ósea: [no visible / captación aumentada]. Distribución relativa y posible desplazamiento coloidal [describir]. SPECT/TC: [correlación anatómica]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Distribución reticuloendotelial [dentro de límites / alterada], con [hallazgo principal]. Hallazgos que pueden apoyar [enfermedad hepática difusa / hiperesplenismo / tejido esplénico funcional / lesión focal fotopénica], sin caracterizar por sí solos toda lesión focal."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con función hepática, antecedentes y estudios anatómicos. Si existe lesión focal indeterminada, considerar caracterización con modalidad apropiada (ecografía, TC o RM)."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración IV de Tc-99m sulfuro coloidal. Documentar actividad, preparación, proyecciones planares y tiempo postinyección (habitualmente alrededor de 10-20 min); indicar si se realizó SPECT/TC.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hígado: tamaño [ ], morfología [ ], distribución del coloide [homogénea / heterogénea], defectos fotopénicos [localización]. Bazo: tamaño [ ], captación [ ]. Médula ósea: [no visible / captación aumentada]. Distribución relativa y posible desplazamiento coloidal [describir]. SPECT/TC: [correlación anatómica].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución reticuloendotelial [dentro de límites / alterada], con [hallazgo principal]. Hallazgos que pueden apoyar [enfermedad hepática difusa / hiperesplenismo / tejido esplénico funcional / lesión focal fotopénica], sin caracterizar por sí solos toda lesión focal.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con función hepática, antecedentes y estudios anatómicos. Si existe lesión focal indeterminada, considerar caracterización con modalidad apropiada (ecografía, TC o RM).",
         "order": 3
       }
     ],
