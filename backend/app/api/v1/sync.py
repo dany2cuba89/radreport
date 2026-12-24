@@ -12,6 +12,7 @@ from app.auth import get_current_active_user
 from app.database import get_db
 from app.models import Study, Template, Patient, OfflineQueue, User, StudyStatus, Modality
 from app.schemas import SyncRequest, SyncResponse, StudyResponse, TemplateResponse, PatientResponse
+from app.services.template_catalog import list_builtin_templates
 
 router = APIRouter()
 
@@ -72,9 +73,10 @@ class SyncPatientCreate(BaseModel):
 
 class SyncTemplateCreate(BaseModel):
     name: str
+    modality: Modality
+    body_part: Optional[str] = None
     description: Optional[str] = None
-    specialty: Optional[str] = None
-    structure: dict = {}
+    sections: List[dict] = []
 
 
 @router.post("", response_model=SyncResponse)
@@ -138,10 +140,13 @@ async def sync_offline_data(
                     synced_patients.append(patient)
 
             elif action.action == "create_template":
-                template_data = action.payload
-                # Validate and coerce types
-                template_validated = SyncTemplateCreate(**template_data)
-                template = Template(**template_validated.model_dump())
+                if current_user.role not in (UserRole.ESPECIALISTA, UserRole.ADMIN):
+                    raise HTTPException(status_code=403, detail="Solo especialistas y administradores pueden crear plantillas")
+                template_validated = SyncTemplateCreate(**action.payload)
+                template = Template(
+                    **template_validated.model_dump(),
+                    created_by=current_user.id,
+                )
                 db.add(template)
                 await db.flush()
                 synced_templates.append(template)
@@ -179,10 +184,9 @@ async def sync_offline_data(
     # Return current server state for client to reconcile
     studies_q = select(Study).options(
         selectinload(Study.patient),
-        selectinload(Study.author),
-        selectinload(Study.template)
+        selectinload(Study.author)
     ).where(Study.author_id == current_user.id).limit(100)
-    templates_q = select(Template).where(Template.is_active == True).limit(50)
+    templates_q = select(Template).where(Template.is_active.is_(True), Template.created_by.is_not(None)).limit(1000)
     patients_q = select(Patient).limit(200)
 
     if sync_request.last_sync:
@@ -198,7 +202,17 @@ async def sync_offline_data(
         synced=synced,
         failed=failed,
         studies=[StudyResponse.model_validate(s) for s in studies_result.scalars().all()],
-        templates=[TemplateResponse.model_validate(t) for t in templates_result.scalars().all()],
+        templates=[
+            *[
+                TemplateResponse.model_validate(item)
+                for item in list_builtin_templates()
+                if item["is_active"]
+            ],
+            *[
+                TemplateResponse.model_validate(item)
+                for item in templates_result.scalars().all()
+            ],
+        ],
         patients=[PatientResponse.model_validate(p) for p in patients_result.scalars().all()],
     )
 
