@@ -275,6 +275,225 @@ UPDATES: dict[str, dict[str, Any]] = {
 }
 
 
+
+    # Plain abdominal radiography: supine, erect/decubitus and KUB are not interchangeable.
+    "f8887bce-2bc5-4740-8de2-f27a5fe3f3c1": {
+        "name": "Radiografía Simple de Abdomen (Decúbito Supino)",
+        "description": (
+            "Radiografía abdominal AP en decúbito supino. Una proyección supina no excluye por sí "
+            "sola neumoperitoneo ni obstrucción. Referencias: ACR–SAR–SPR Abdominal Radiography "
+            "Practice Parameter; Clinical Tree Abdominal Radiography; BMJ Education & Practice."
+        ),
+        "sections": template_sections(
+            "Proyección AP en decúbito supino. Incluir ambos flancos y abdomen desde las cúpulas "
+            "diafragmáticas hasta la sínfisis púbica, según tamaño y protocolo. Documentar limitaciones.",
+            "Patrón de gas intestinal y distribución. Calibre de intestino delgado y colon. "
+            "Contenido fecal. Sombras de órganos y planos grasos si visibles. Calcificaciones "
+            "y cuerpos extraños radiopacos. Huesos incluidos. Neumoperitoneo solo si hay signos "
+            "directos visibles; una imagen supina negativa no lo descarta.",
+            "Radiografía abdominal supina: [hallazgo principal]. Indicar si el patrón es no "
+            "obstructivo, sugestivo de íleo/obstrucción o no concluyente, sin sobreinterpretar."
+        ),
+    },
+    "c53f9af5-ed3c-4626-905c-3b9ac578335a": {
+        "name": "Radiografía Simple de Abdomen (Erecto)",
+        "description": (
+            "Proyección abdominal en bipedestación o sedestación con rayo horizontal. Útil para "
+            "niveles hidroaéreos y neumoperitoneo en el contexto apropiado. Referencias: ACR–SAR–SPR "
+            "Abdominal Radiography Practice Parameter; Clinical Tree; BMJ Education & Practice."
+        ),
+        "sections": template_sections(
+            "Proyección AP/PA en posición erecta con rayo horizontal. Documentar posición y tiempo "
+            "en bipedestación antes de la exposición; incluir cúpulas diafragmáticas si se evalúa "
+            "aire libre. Si el paciente no puede incorporarse, no etiquetar como erecto: usar la "
+            "proyección de decúbito lateral correspondiente.",
+            "Niveles hidroaéreos: número, distribución y altura relativa. Asas dilatadas y patrón "
+            "de gas. Aire subdiafragmático o signos de neumoperitoneo. Calcificaciones y cuerpos "
+            "extraños radiopacos. Describir limitaciones.",
+            "Radiografía abdominal erecta: [hallazgo]. Los niveles hidroaéreos aislados no "
+            "establecen por sí solos obstrucción mecánica."
+        ),
+    },
+    "c6c08c83-2228-43af-b54c-0cad7e610c35": {
+        "name": "Radiografía Simple de Abdomen (Serie)",
+        "description": (
+            "Serie abdominal con las proyecciones indicadas en la solicitud y protocolo local. "
+            "No asumir que toda serie incluye las mismas vistas. Referencias: ACR–SAR–SPR Abdominal "
+            "Radiography Practice Parameter; Clinical Tree; BMJ Education & Practice."
+        ),
+        "sections": template_sections(
+            "Enumerar cada proyección realizada: [AP supino] [erecto con rayo horizontal] "
+            "[decúbito lateral izquierdo/derecho] [tórax erecto, si se realizó]. Registrar "
+            "posición, lateralidad y limitaciones de cada vista.",
+            "Comparar las proyecciones: patrón de gas, calibre y distribución de asas; niveles "
+            "hidroaéreos; signos de aire libre; calcificaciones/cuerpos extraños; hallazgos óseos. "
+            "Precisar en qué proyección se identifica cada hallazgo.",
+            "Serie abdominal: [hallazgo principal]. Integrar los hallazgos de todas las vistas y "
+            "señalar si el estudio es limitado o no concluyente."
+        ),
+    },
+    "a4f2514d-2c9f-4b4c-acb7-c61dd72cb897": {
+        "name": "Radiografía Simple de Abdomen (Erecto y Decúbito)",
+        "description": (
+            "Estudio con proyecciones erecta y en decúbito según orden. Registrar qué decúbito "
+            "se utilizó; no confundir con la serie abdominal completa si no se obtuvo proyección "
+            "supina o torácica."
+        ),
+        "sections": template_sections(
+            "Documentar por separado proyección erecta y proyección en decúbito: posición del "
+            "paciente, orientación del rayo (horizontal cuando corresponda), lateralidad del "
+            "decúbito y cobertura anatómica.",
+            "Vista erecta: niveles hidroaéreos y aire libre. Vista en decúbito: distribución del "
+            "gas, niveles y signos de obstrucción/perforación. Correlacionar ambas vistas y describir "
+            "hallazgos no evaluables por posición.",
+            "Estudio abdominal erecto y en decúbito: [hallazgo integrado]."
+        ),
+    },
+    "c2d30e06-9b96-4c7c-acd8-a713a63277b1": {
+        "name": "Radiografía de Abdomen Pediátrica (Protocolo de Obstrucción)",
+        "description": (
+            "Plantilla pediátrica dirigida a sospecha de obstrucción. Adaptar proyecciones a edad "
+            "y condición clínica; evitar repetir imágenes sin justificación. Referencias: ACR–SAR–SPR "
+            "Abdominal Radiography Practice Parameter; ACR Suspected Small-Bowel Obstruction; BMJ."
+        ),
+        "sections": template_sections(
+            "Indicar edad y condición clínica. Registrar proyecciones realizadas (AP supino, "
+            "horizontal beam erecto/decúbito, lateral cruzada si está indicada por protocolo neonatal). "
+            "Documentar cobertura y limitaciones; no forzar posiciones.",
+            "Distribución y calibre de asas. Patrón de gas distal/rectal. Niveles hidroaéreos. "
+            "Pared intestinal: neumatosis si visible. Gas portal, neumoperitoneo, masa o calcificación. "
+            "En neonatos, describir el patrón según sospecha y proyección obtenida.",
+            "Estudio pediátrico: [hallazgo]. Indicar si hay patrón obstructivo, hallazgos que sugieran "
+            "complicación o estudio no concluyente. No asignar etiología definitiva solo por radiografía.",
+            "Correlación pediátrica urgente si se sospecha obstrucción, isquemia, perforación o "
+            "enterocolitis necrosante. Considerar ecografía/TC/fluoroscopia según edad, indicación "
+            "y protocolo institucional."
+        ),
+    },
+    "390db0cd-8f88-47ee-964b-d3bc664e7da0": {
+        "name": "Radiografía Simple de Abdomen (KUB — Riñones, Uréteres y Vejiga)",
+        "description": (
+            "Radiografía simple KUB dirigida al tracto urinario. La sensibilidad depende de la "
+            "composición/radiopacidad del cálculo; un KUB negativo no excluye litiasis."
+        ),
+        "sections": template_sections(
+            "Proyección AP en decúbito supino que incluya ambos riñones, trayecto ureteral y vejiga. "
+            "Documentar preparación si se indicó, cobertura y artefactos.",
+            "Sombras renales y contornos cuando visibles. Calcificaciones en proyección renal, "
+            "trayecto ureteral y vejiga: número, tamaño, localización y lateralidad. Diferenciar "
+            "posibles flebolitos u otras calcificaciones cuando sea posible. Gas/fecaloma que limite "
+            "la evaluación. Estructuras óseas incluidas.",
+            "KUB: [litiasis radiopaca / calcificación indeterminada / sin cálculo radiopaco visible]. "
+            "No excluir litiasis radiolúcida ni obstrucción urinaria con una radiografía negativa.",
+            "Ecografía o TC sin contraste según sospecha clínica, evolución y protocolo local."
+        ),
+    },
+    # Chest projections are separate protocols, not interchangeable templates.
+    "9e0714ba-02d0-41e6-a860-31f881e089d9": {
+        "name": "Radiografía de Tórax (AP Portátil)",
+        "description": (
+            "Radiografía frontal AP portátil. La magnificación cardíaca y la inspiración limitada "
+            "pueden afectar la valoración. Referencias: ACR Chest Radiography Practice Parameter; "
+            "St Vincent's Adult X-ray Protocols; Merck Manual Chest Imaging."
+        ),
+        "sections": template_sections(
+            "Proyección AP portátil, documentando posición (supino/semierecto/erecto), distancia "
+            "y limitaciones. Incluir ambos vértices y senos costofrénicos cuando sea posible. "
+            "Anotar rotación, inspiración y dispositivos superpuestos.",
+            "Pulmones y pleuras: opacidades, atelectasia, derrame, neumotórax. Silueta cardíaca y "
+            "mediastino teniendo en cuenta magnificación AP. Diafragmas. Huesos. Posición de tubos, "
+            "catéteres, electrodos y otros dispositivos, con extremo y complicaciones visibles.",
+            "Tórax AP portátil: [hallazgo principal]. No diagnosticar cardiomegalia solo por "
+            "magnificación de una proyección AP portátil."
+        ),
+    },
+    "ea6ea632-1406-486a-ae9d-b292b58cc07c": {
+        "name": "Radiografía de Tórax (Apical Lordótica)",
+        "description": (
+            "Proyección AP lordótica para despejar los vértices pulmonares de las clavículas. "
+            "Referencias: ACR Chest Radiography Practice Parameter; Dartmouth Health Chest Protocol; "
+            "St Vincent's Adult X-ray Protocols."
+        ),
+        "sections": template_sections(
+            "Proyección AP lordótica; documentar si se obtuvo como vista aislada o adicional a PA. "
+            "Confirmar que las clavículas se proyectan por encima de los vértices y que ambos "
+            "ápices están incluidos.",
+            "Vértices pulmonares: opacidad, nódulo, cavitación, engrosamiento pleural o asimetría. "
+            "Clavículas y primeras costillas. Comparación con PA/lateral si disponibles. "
+            "Describir superposición o rotación.",
+            "Proyección lordótica apical: [hallazgo específico de los vértices]. No extrapolar "
+            "la valoración de todo el tórax si el campo fue limitado."
+        ),
+    },
+    "2b560cb1-85b7-4580-b894-191384164a6b": {
+        "name": "Radiografía de Tórax (PA y Lateral)",
+        "description": (
+            "Estudio torácico estándar en bipedestación: PA y lateral izquierda, si el paciente "
+            "puede tolerarlo. Referencias: ACR Chest Radiography Practice Parameter; Dartmouth Health "
+            "Chest Protocol; St Vincent's Adult X-ray Protocols; Merck Manual."
+        ),
+        "sections": template_sections(
+            "Proyecciones PA erecta y lateral izquierda erecta, preferentemente en inspiración "
+            "máxima. Documentar si se modificó a AP, sedestación o portátil. Evaluar rotación, "
+            "inspiración, penetración y cobertura.",
+            "Pulmones desde vértices hasta senos costofrénicos. Pleuras y cisuras. Silueta cardíaca "
+            "(índice cardiotorácico solo si proyección PA adecuada), mediastino e hilios. Diafragmas. "
+            "Huesos y tejidos blandos. Correlacionar hallazgos en ambas proyecciones.",
+            "Tórax PA y lateral: [hallazgo principal]. Indicar localización lobar/segmentaria y "
+            "si el hallazgo se confirma en ambas proyecciones."
+        ),
+    },
+    "ec099914-9c89-447a-bb51-4f499929b29c": {
+        "name": "Radiografía de Tórax (Decúbito Lateral)",
+        "description": (
+            "Proyección torácica en decúbito lateral con rayo horizontal, útil para valorar "
+            "movilidad de derrame pleural o neumotórax según el lado solicitado. Referencias: ACR "
+            "Chest Radiography Practice Parameter; Dartmouth Health Chest Protocol; Merck Manual."
+        ),
+        "sections": template_sections(
+            "Proyección en decúbito lateral derecho/izquierdo [especificar], con rayo horizontal. "
+            "Registrar qué lado queda abajo y si la vista se solicita para derrame o neumotórax.",
+            "Líquido pleural: cantidad y movilidad hacia el lado dependiente. Aire pleural: "
+            "localización en el lado no dependiente. Pulmón adyacente y limitaciones por posición. "
+            "No confundir lateralidad del paciente con lado apoyado.",
+            "Tórax en decúbito lateral [derecho/izquierdo]: [derrame libre/móvil, loculado, "
+            "neumotórax u otro hallazgo]."
+        ),
+    },
+    "bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710": {
+        "name": "Radiografía de Tórax (Inspiración y Espiración)",
+        "description": (
+            "Proyecciones en inspiración y espiración para una pregunta clínica concreta, por "
+            "ejemplo neumotórax pequeño o atrapamiento aéreo. No sustituye TC cuando esta está indicada."
+        ),
+        "sections": template_sections(
+            "Obtener y etiquetar proyección en inspiración y en espiración; documentar posición, "
+            "cooperación y limitaciones. Confirmar que ambas imágenes son comparables.",
+            "Comparar volumen pulmonar, movilidad diafragmática y cambios de transparencia. "
+            "Buscar neumotórax visible, atrapamiento aéreo/asimetría de vaciamiento y hallazgos "
+            "pleuropulmonares asociados. Describir limitaciones por esfuerzo insuficiente.",
+            "Tórax inspiración/espiración: [hallazgo comparativo]. No excluir neumotórax pequeño "
+            "si la técnica o la calidad son insuficientes."
+        ),
+    },
+    "df77c044-5298-45ed-9732-81caec94c448": {
+        "name": "Telecardiograma / Perfilograma Torácico",
+        "description": (
+            "Plantilla para telecardiograma y/o perfilograma torácico. Registrar si se obtuvo "
+            "proyección PA de distancia larga y si el perfil corresponde a una lateral torácica."
+        ),
+        "sections": template_sections(
+            "Indicar estudio realizado: [telecardiograma PA de distancia larga / perfilograma lateral / "
+            "ambos]. Registrar posición, inspiración, distancia foco-receptor si conocida y calidad.",
+            "Silueta cardíaca y relación cardiotorácica solo si la proyección PA y la inspiración "
+            "son adecuadas. Contornos mediastínicos, vascularidad pulmonar, campos pulmonares, "
+            "diafragmas y estructuras óseas. En perfil, describir hallazgos retroesternales y "
+            "retrocardíacos si evaluables.",
+            "Telecardiograma/perfilograma: [hallazgo]. No calcular índice cardiotorácico en AP "
+            "portátil ni en proyección rotada o subinspirada."
+        ),
+    },
+
 # These are exact duplicate/misassigned legacy records. Deactivation preserves
 # historical study references and avoids deleting records from the database.
 DEACTIVATE = {
@@ -286,6 +505,10 @@ DEACTIVATE = {
         "Duplicado de Radiografía de Cráneo (Carrasquilla); el contenido previo "
         "estaba mal asignado a unión craneocervical."
     ),
+    "f0bd089b-1b23-4e09-a660-393b309a24ad": "Duplicado de Radiografía de Tórax (AP Portátil).",
+    "3dd1a38a-695e-44f4-9411-3378242be041": "Duplicado de proyección de tórax lordótica/apical lordótica; conservar la plantilla Apical Lordótica.",
+    "413059e6-64fc-474e-948a-6051043aa99b": "Duplicado de proyección de tórax lordótica; conservar la plantilla Apical Lordótica.",
+    "464b646c-3c78-4e6e-b326-7776dce38839": "Duplicado de Radiografía de Tórax (PA y Lateral).",
     # Umbrella records are retired only where the catalog already contains
     # dedicated, active templates for the constituent examinations.
     "90d1d854-3649-46aa-93bd-65c92dadcb9e": "Plantilla paraguas retirada: existen plantillas independientes para abdomen supino, erecto y serie.",
