@@ -1060,8 +1060,8 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 - `5bd33f78-45d6-4db9-b518-304903f3b4a1`: mezclaba I-131, Lu-177 DOTATATE, Ra-223 y radioembolización Y-90.
 
 ### Ocho plantillas nuevas
-1. `f1a0c007-0001-4000-8000-000000000001` — PET/TC de receptores de somatostatina (68Ga / 64Cu-DOTATATE).
-2. `f1a0c007-0001-4000-8000-000000000002` — Gammagrafía con 123I-MIBG para feocromocitoma, paraganglioma y neuroblastoma.
+1. `a7b8c901-3d2e-4f60-8a10-000000000001` — PET/TC de receptores de somatostatina (68Ga / 64Cu-DOTATATE).
+2. `a7b8c901-3d2e-4f60-8a10-000000000002` — Gammagrafía con 123I-MIBG para feocromocitoma, paraganglioma y neuroblastoma.
 3. `f1a0c007-0001-4000-8000-000000000003` — PET/TC oncológico con 18F-FDG.
 4. `f1a0c007-0001-4000-8000-000000000004` — Rastreo corporal con radioyodo en cáncer diferenciado de tiroides.
 5. `f1a0c007-0001-4000-8000-000000000005` — Terapia con 131I.
@@ -1589,10 +1589,10 @@ Se revisó la cobertura pediátrica de ecografía y se añadieron protocolos ind
 Se añadieron dos protocolos dirigidos tras revisar el catálogo activo. La ecografía renal/vesical genérica existente no contenía los elementos pediátricos necesarios para documentar anomalías congénitas, dilatación prenatal, parénquima por edad, uréteres, vejiga y momento posnatal; se conserva sin alteración para sus usos generales.
 
 ### 1. Estenosis hipertrófica del píloro
-- `f1a0c007-0001-4000-8000-000000000001`: protocolo dinámico para lactantes con evaluación de grosor muscular (excluyendo mucosa), longitud del canal, morfología, apertura y paso del contenido durante observación. Se evita el diagnóstico por una sola medida y se advierte sobre pilorospasmo, prematuridad, edad/peso y limitaciones técnicas. Los umbrales publicados varían entre protocolos; la interpretación debe combinar mediciones y dinámica.
+- `a7b8c901-3d2e-4f60-8a10-000000000001`: protocolo dinámico para lactantes con evaluación de grosor muscular (excluyendo mucosa), longitud del canal, morfología, apertura y paso del contenido durante observación. Se evita el diagnóstico por una sola medida y se advierte sobre pilorospasmo, prematuridad, edad/peso y limitaciones técnicas. Los umbrales publicados varían entre protocolos; la interpretación debe combinar mediciones y dinámica.
 
 ### 2. Tracto urinario pediátrico
-- `f1a0c007-0001-4000-8000-000000000002`: protocolo para anomalías prenatales, dilatación pielocalicial, ITU febril/atípica y sospecha de obstrucción. Incluye longitud renal, parénquima, pelvis/cálices, uréteres, vejiga y residuo cuando sea factible; documenta hidratación, edad y momento posnatal. Se aclara que la ecografía no confirma/excluye por sí sola reflujo vesicoureteral ni mide función diferencial.
+- `a7b8c901-3d2e-4f60-8a10-000000000002`: protocolo para anomalías prenatales, dilatación pielocalicial, ITU febril/atípica y sospecha de obstrucción. Incluye longitud renal, parénquima, pelvis/cálices, uréteres, vejiga y residuo cuando sea factible; documenta hidratación, edad y momento posnatal. Se aclara que la ecografía no confirma/excluye por sí sola reflujo vesicoureteral ni mide función diferencial.
 
 ### Fuentes externas contrastadas
 1. SoR/BMUS, *Guidelines for Professional Ultrasound Practice*, revisión 8, diciembre de 2025, sección de tracto gastrointestinal pediátrico: técnica dinámica y mediciones del píloro, evaluación de invaginación y apéndice. https://www.bmus.org/media/resources/2025-SoR-and-BMUS-guidelines-9th-Ed-FINAL.pdf
