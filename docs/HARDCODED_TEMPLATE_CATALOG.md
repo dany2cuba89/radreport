@@ -14,8 +14,8 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-El catálogo contiene 410 identificadores estables. 371 están activos para selección;
-39 registros duplicados o paraguas están conservados en los archivos como inactivos.
+El catálogo contiene 410 identificadores estables. 372 están activos para selección;
+41 registros duplicados o paraguas están conservados en los archivos como inactivos.
 La aplicación carga estos archivos al iniciar y no consulta SQL para obtener el catálogo
 oficial. El Dockerfile copia `app/` completo, por lo que los JSON viajan dentro de la imagen.
 
