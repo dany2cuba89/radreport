@@ -1430,12 +1430,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC Cuello (Simple / Contraste / Angio-TAC Carotídeas/Vertebrales)",
+    "name": "TAC de Cuello Mixto (plantilla paraguas retirada)",
     "modality": "CT",
     "id": "1d9f766d-8a64-4ff8-a291-91d8cb4b759a",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "TAC partes blandas cuello / angio-TAC cervical",
+    "description": "Registro histórico inactivo: mezclaba CT de partes blandas y angio-TAC de carótidas/vertebrales, que requieren protocolos separados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1488,19 +1488,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cuello (Simple / Contraste)",
+    "name": "TAC de Cuello con Contraste IV (Masa / Infección)",
     "modality": "CT",
     "id": "619a4de5-eac0-4674-8049-41e6819f102a",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "TAC de partes blandas de cuello",
+    "description": "CT de partes blandas cervicales para masa, adenopatía, infección o extensión tumoral; CTA vascular es un protocolo separado.",
     "defaults": {
       "Técnica": {
         "required": true,
