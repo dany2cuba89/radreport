@@ -781,7 +781,7 @@ Los placeholders distinguen LGE/transmuralidad, perfusión de primer paso, crite
 **Identificadores afectados en esta tanda (15):**
 - RM cardíaca paraguas retiradas: `e924c38b-2989-4495-8c77-143b830ec709`, `4c917b58-b045-4e35-a98c-0efda9bb17d9`, `e247939b-beb8-4f81-8c2c-ccb906b49835`.
 - RM pélvica paraguas retirada: `ef2a29b6-a818-4385-9fd6-70ee2848f1be`.
-- Nuevas RM cardíacas: `f1a0c002-0001-4000-8000-000000000001` a `f1a0c002-0001-4000-8000-000000000005`.
+- Nuevas RM cardíacas: `f1a0c002-0001-4000-8000-000000000001` a `f1a0c002-0001-4000-8000-000000000007`.
 - Ecografía pélvica/transvaginal paraguas retirada: `418a381f-28b8-4f77-8089-faf1fc675be8`.
 - Doppler visceral paraguas retirado: `7259b488-c31a-4de2-bb9c-6c377e3733a9`.
 - Nuevas ecografías: `f1a0c001-0001-4000-8000-000000000001` a `f1a0c001-0001-4000-8000-000000000004`.
@@ -1285,8 +1285,8 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 
 ### Registros
 - `57c44457-6bfd-49aa-95de-03d21fed8f09`: **Venografía-RM (Senos Venosos Cerebrales / Vena Cava / Porta)**. Desactivada para nuevas solicitudes; se conserva el registro histórico. Agrupaba tres territorios con técnicas, cobertura y criterios de lectura distintos.
-- `f1a0c002-0001-4000-8000-000000000005`: **Venografía-RM del Sistema Venoso Central e Iliocavo**. Plantilla dedicada a venas braquiocefálicas/SVC y/o IVC/ejes ilíacos, con obligación de declarar territorio realmente cubierto, técnica contrastada/no contrastada, acceso y lado de inyección, dispositivos, extensión segmentaria, colaterales y artefactos de mezcla/flujo. No extrapola permeabilidad fuera del campo.
-- `f1a0c002-0001-4000-8000-000000000006`: **RM del Sistema Venoso Portal y Hepático**. Plantilla separada para porta y ramas, esplénica, mesentérica y venas hepáticas; caracteriza grado/extensión de trombosis, cavernomatosis, trombo tumoral, hipertensión portal y Budd-Chiari. Reconoce Doppler como evaluación inicial frecuente y RM como caracterización/estudio complementario; evita confundir flujo lento con trombo y no prescribe anticoagulación/TIPS desde el informe.
+- `f1a0c002-0001-4000-8000-000000000007`: **Venografía-RM del Sistema Venoso Central e Iliocavo**. Plantilla dedicada a venas braquiocefálicas/SVC y/o IVC/ejes ilíacos, con obligación de declarar territorio realmente cubierto, técnica contrastada/no contrastada, acceso y lado de inyección, dispositivos, extensión segmentaria, colaterales y artefactos de mezcla/flujo. No extrapola permeabilidad fuera del campo.
+- `f1a0c002-0001-4000-8000-000000000008`: **RM del Sistema Venoso Portal y Hepático**. Plantilla separada para porta y ramas, esplénica, mesentérica y venas hepáticas; caracteriza grado/extensión de trombosis, cavernomatosis, trombo tumoral, hipertensión portal y Budd-Chiari. Reconoce Doppler como evaluación inicial frecuente y RM como caracterización/estudio complementario; evita confundir flujo lento con trombo y no prescribe anticoagulación/TIPS desde el informe.
 
 ### Fuentes externas contrastadas
 1. ACR Appropriateness Criteria, *Thoracic Venous Occlusions—Suspected Superior Vena Cava Syndrome* (nuevo 2025): MRV/MRA torácica con y sin contraste como opciones apropiadas para obstrucción de SVC/braquiocefálicas; CT/CTV suele ser alternativa importante. https://acsearch.acr.org/docs/3196043/Narrative
