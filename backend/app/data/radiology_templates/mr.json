@@ -2470,12 +2470,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Mamaria - Biopsia Guiada / Marcaje Prequirúrgico",
+    "name": "Biopsia Mamaria Guiada por RM (Lesión MRI-Only)",
     "modality": "MR",
     "id": "3dcf55f7-c6ca-4920-9ecc-964cfeb2436b",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Mamaria - Biopsia Guiada / Marcaje Prequirúrgico",
+    "description": "Biopsia percutánea de lesión sospechosa visible solo por RM, sin correlato accesible en ecografía/mamografía; no incluye marcaje prequirúrgico independiente.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2600,12 +2600,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Mamaria Bilateral (Screening Alto Riesgo / Estadificación / Neoadyuvancia)",
+    "name": "RM Mamaria Bilateral de Cribado (Alto Riesgo)",
     "modality": "MR",
     "id": "a4582f70-d1f7-42a4-8f40-c3d7f7b5bc36",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Mamaria Bilateral (Screening Alto Riesgo / Estadificación / Neoadyuvancia)",
+    "description": "RM mamaria de cribado en mujeres con riesgo elevado definido por modelo validado o condición genética/radioterapia torácica; no mezcla estadificación ni respuesta a neoadyuvancia.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2665,12 +2665,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Mamaria Bilateral (Screening Alto Riesgo / Estadificación / Problema Diagnóstico / Respuesta Neoadyuvancia)",
+    "name": "RM Mamaria Bilateral (Estadificación / Respuesta Neoadyuvante)",
     "modality": "MR",
     "id": "f55add54-2558-4bbb-9bb1-af9e01b66ef7",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RMN mamaria con contraste según indicación",
+    "description": "RM mamaria para extensión locorregional de cáncer conocido y evaluación de respuesta a terapia neoadyuvante; no se utiliza como cribado de alto riesgo.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2730,12 +2730,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Mamaria Unilateral (Problema Diagnóstico)",
+    "name": "RM Mamaria Unilateral (Problema Diagnóstico / Seguimiento Focal)",
     "modality": "MR",
     "id": "6f73529b-35c7-452c-b396-f690653e64ac",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Mamaria Unilateral (Problema Diagnóstico)",
+    "description": "RM focal de una mama en indicaciones seleccionadas; incluir comparación contralateral disponible y correlación con mamografía/ecografía.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4636,6 +4636,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con clínica y beta-2 transferrina si existe rinorrea/otorrea. Si persiste alta sospecha y MRI no localiza la fuga, discutir CT de alta resolución para defecto óseo y mielografía dinámica/DSM/CTM con equipo especializado. No recomendar cisternografía radionúclida ni gadolinio intratecal como primera línea.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_audit"
+  },
+  {
+    "id": "f6c7d8e9-f012-4a3b-8c5d-6e7f8091a2b3",
+    "name": "Marcaje Prequirúrgico Mamario Guiado por RM",
+    "modality": "MR",
+    "body_part": "MAMA",
+    "version": "1.0",
+    "description": "Localización preoperatoria de lesión o extensión MRI-only cuando biopsia o localización con otra modalidad no es factible; procedimiento distinto de biopsia percutánea.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Marcaje/localización mamaria guiada por RM en bobina de intervención, decúbito prono. Revisar MRI diagnóstica, mamografía/US, biopsia y clip previo. Localizar lesión/clip, administrar gadolinio si se requiere para visualizar blanco, calcular coordenadas y colocar guía (wire u otro dispositivo aprobado para el procedimiento). Registrar lado, localización, distancia al pezón, profundidad, dispositivo, posición, anestesia, complicaciones y mamografía de confirmación. No realizar biopsia en este procedimiento salvo que se haya solicitado por separado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Blanco de localización [lesión/clip] en [lado/cuadrante], a [cm] del pezón, tamaño [mm], profundidad [mm]. Dispositivo colocado con punta a [mm] del blanco, trayecto y extensión cubiertos; confirmación por RM y mamografía postprocedimiento [sí/no], migración [sí/no]. Complicaciones [hematoma/ninguna].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Marcaje prequirúrgico guiado por RM de [lado/localización] [completado/cancelado], dispositivo en posición [adecuada/no adecuada], con confirmación por imagen [sí/no].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Coordinar con equipo quirúrgico y correlacionar con imagen postprocedimiento. Documentar retiro del dispositivo y pieza quirúrgica. No emitir recomendación de mastectomía/conservación ni tratamiento; la extensión debe integrar patología y otras imágenes.",
         "order": 3
       }
     ],
