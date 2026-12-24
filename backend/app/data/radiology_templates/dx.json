@@ -1,1 +1,327 @@
-[{"name":"Ortopantomografía (Panorámica)","modality":"DX","id":"252520e0-810c-4b2e-913c-8b553252751b","body_part":"DENTAL","version":"1.0","description":"Radiografía panorámica maxilofacial","defaults":{"Técnica":{"required":true,"text":"Estudio realizado según protocolo estándar."},"Hallazgos":{"required":true,"text":"Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."},"Impresión Diagnóstica":{"required":true,"text":"Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"},"Recomendaciones":{"required":false,"text":"TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."}},"sections":[{"id":"technique","label":"Técnica","required":true,"default_text":"","placeholder":"Radiografía panorámica dental (ortopantomografía) con equipo rotacional de ranura estrecha; paciente de pie con plano de Frankfurt paralelo al suelo y mordida en bloque posicionador; exposición 70-85 kVp, 8-12 mA, colimación vertical de 0.5 mm y tiempo de barrido 12-16 s, cubriendo maxilar, mandíbula, ATM y tercios medios faciales.","order":0},{"id":"findings","label":"Hallazgos","required":true,"default_text":"","placeholder":"Dentición [presente/parcial/ausente] con [n] piezas; terceros molares [incluidos/erupcionados/ausentes] y su relación con seno maxilar y conducto mandibular. Hueso alveolar con altura y densidad [conservada/disminuida] en [ubicación]. Senos maxilares [neumatizados/opacificados]; piso nasal y tabique [sin alteraciones/desviados]. Cóndilos y ATM simétricos con [normalidad/aplanamiento]. No se identifican [lesiones osteolíticas/radiopacidades] en [zona].","order":1},{"id":"impression","label":"Impresión Diagnóstica","required":true,"default_text":"","placeholder":"Hallazgos dentarios y maxilofaciales compatibles con [dentición sana / caries y enfermedad periodontal / terceros molares retenidos / quiste o lesión ósea], sin evidencia de [fractura/lesión agresiva].","order":2},{"id":"recommendations","label":"Recomendaciones","required":false,"default_text":"","placeholder":"Correlacionar con exploración clínica odontológica; derivar a [odontología/endodoncia/cirugía maxilofacial] para [manejo de caries/extracción de terceros molares]; considerar [TC de haz cónico o periapical] si el hallazgo no es concluyente.","order":3}],"is_active":true,"created_by":null,"created_at":"2026-12-23T00:00:00","updated_at":"2026-12-23T00:00:00","content_source":"content_v2"},{"name":"Radiografía Dental (Periapical / Interproximal / Oclusal)","modality":"DX","id":"a318c600-0c80-422b-a85c-b1baee8ab841","body_part":"DENTAL","version":"1.0","description":"Radiografía intraoral","defaults":{"Técnica":{"required":true,"text":"Estudio realizado según protocolo estándar."},"Hallazgos":{"required":true,"text":"Diente(s) evaluado(s): [número(s) FDI]. Corona: [restauración / caries / fractura / prótesis]. Raíz(es): [longitud, curvatura, reabsorción]. Periapical: [espacio ligamentario normal / ensanchado / imagen radiolúcida (granuloma/quiste/absceso)]. hueso alveolar: [cresta ósea normal / pérdida horizontal/vertical]. Tratamiento endodóntico previo: [material, longitud, calidad obturación]."},"Impresión Diagnóstica":{"required":true,"text":"Radiografía dental: [Caries / Patología periapical / Periodontal / Normal]"},"Recomendaciones":{"required":false,"text":"Tratamiento: obturación / endodoncia / cirugía apical / exodoncia / periodontología."}},"sections":[{"id":"technique","label":"Técnica","required":true,"default_text":"","placeholder":"Radiografía intraoral con sensor digital de 16-18 mm; según región: periapical con técnica del paralelismo o bisectriz y cono de 40 cm (70 kVp, 7-10 mA), interproximal con aleta o posicionador y angulación horizontal de 10-15° para coronas de premolares y molares, u oclusal de maxilar o mandíbula con película de 57x76 mm y haz perpendicular al plano oclusal (65-70 kVp).","order":0},{"id":"findings","label":"Hallazgos","required":true,"default_text":"","placeholder":"Coronas y restauraciones [en buen estado/defectuosas]; caries [interproximales/oclusales] en [diente]. Cámaras pulpares y conductos [normales/obturados con material radiopaco] hasta [ápice]. Espacio del ligamento periodontal [uniforme/ensanchado] en [pieza]; lámina dura [íntegra/interrumpida]. Hueso alveolar con pérdida de altura [leve/moderada] en [sector]. Ápices sin [rarefacción periapical/granuloma].","order":1},{"id":"impression","label":"Impresión Diagnóstica","required":true,"default_text":"","placeholder":"Diagnóstico dental compatible con [caries proximal / periodontitis apical crónica / periodontitis leve-moderada / pieza con tratamiento endodóntico correcto]; [sin signos de infección activa / absceso apical crónico].","order":2},{"id":"recommendations","label":"Recomendaciones","required":false,"default_text":"","placeholder":"Iniciar tratamiento [restaurador/endodóntico] en [diente]; control radiográfico [a los 6-12 meses] del tratamiento endodóntico; valorar [exodoncia/ferulización] según clínica periodontal.","order":3}],"is_active":true,"created_by":null,"created_at":"2026-12-23T00:00:00","updated_at":"2026-12-23T00:00:00","content_source":"content_v2"},{"name":"Radiografía Dental Periapical / Interproximal / Oclusal","modality":"DX","id":"d99b501b-6241-453f-9736-bf059f314ede","body_part":"DENTAL","version":"1.0","description":"Plantilla estándar para Radiografía Dental Periapical / Interproximal / Oclusal","defaults":{"Técnica":{"required":true,"text":"Estudio realizado según protocolo estándar."},"Hallazgos":{"required":true,"text":"Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."},"Impresión Diagnóstica":{"required":true,"text":"Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"},"Recomendaciones":{"required":false,"text":"TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."}},"sections":[{"id":"technique","label":"Técnica","required":true,"default_text":"","placeholder":"Toma intraoral calibrada por pieza: periapical con receptor digital tamaño 2 y guía de angulación individualizada para evitar elongación; interproximal de aleta horizontal para espacio interproximal de premolares y molares; oclusal con proyección axial o de 65° para descartar litiasis salival, fístula o lesión palatina. Mínima distancia y dosis (60-70 kVp, 0.1-0.2 s).","order":0},{"id":"findings","label":"Hallazgos","required":true,"default_text":"","placeholder":"Se evalúa pieza [número]: obturación [radiopaca/adaptada] sin caries recurrente. Conducto [único/múltiple] con relleno [homogéneo/heterogéneo] y [extensión/defecto] a [mm] del ápice. Ligamento periodontal y lámina dura [conservados/engrosados]; [sin/con] radiolucidez periapical de [mm]. Nivel óseo interproximal [conservado] con crestas [agudas/redondeadas]. No hay [restos radiculares/estallido cortical].","order":1},{"id":"impression","label":"Impresión Diagnóstica","required":true,"default_text":"","placeholder":"Pieza [número] con [tratamiento endodóntico satisfactorio / periodontitis apical / caries proximal]; [se descarta] [fractura radicular/lesión periapical activa].","order":2},{"id":"recommendations","label":"Recomendaciones","required":false,"default_text":"","placeholder":"Mantener [control clínico] y radiografía periapical comparativa [en 6-12 meses]; si persiste dolor o radiolucidez, reevaluar con [CBCT de alta resolución]; profilaxis antibiótica según indicación antes de procedimientos.","order":3}],"is_active":true,"created_by":null,"created_at":"2026-12-23T00:00:00","updated_at":"2026-12-23T00:00:00","content_source":"content_v2"},{"name":"Radiografía Panorámica (Ortopantomografía)","modality":"DX","id":"5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9","body_part":"DENTAL","version":"1.0","description":"Plantilla estándar para Radiografía Panorámica (Ortopantomografía)","defaults":{"Técnica":{"required":true,"text":"Estudio realizado según protocolo estándar."},"Hallazgos":{"required":true,"text":"Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."},"Impresión Diagnóstica":{"required":true,"text":"Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"},"Recomendaciones":{"required":false,"text":"TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."}},"sections":[{"id":"technique","label":"Técnica","required":true,"default_text":"","placeholder":"Ortopantomografía con paciente en bipedestación, posición de Crickitt o Clark corregida, centrado por plano intercomisural y línea media con láser; foco 0.5 mm, 70-85 kVp, 10-14 mA, tiempo 14-18 s; se solicitan además proyecciones periapical/oclusal si se requiere evaluación de piezas concretas.","order":0},{"id":"findings","label":"Hallazgos","required":true,"default_text":"","placeholder":"Patrón eruptivo [mixto/adulto] con [n] gérmenes dentarios y terceros molares [en desarrollo/impactados]. Relación sagital y transversal [clase I/II/III] y línea media [coincidente/desviada] en [mm]. Ramas y cuerpo mandibular [simétricos/asimétricos]; cóndilos [íntegros]. Senos maxilares [libres] y senos [patológicos] no. No se observan [imágenes quísticas/radiopacidades] en [maxilar/mandíbula].","order":1},{"id":"impression","label":"Impresión Diagnóstica","required":true,"default_text":"","placeholder":"Radiografía panorámica compatible con [estadío de dentición mixta/terceros molares impactados/maloclusión]; sin [lesión ósea relevante/fractura].","order":2},{"id":"recommendations","label":"Recomendaciones","required":false,"default_text":"","placeholder":"Planificar [ortodoncia/exodoncia de terceros molares/cirugía ortognática] con estudio [cefalométrico y modelos digitales]; repetir panorámica [a los 12-18 meses] si se vigila erupción de terceros molares.","order":3}],"is_active":true,"created_by":null,"created_at":"2026-12-23T00:00:00","updated_at":"2026-12-23T00:00:00","content_source":"content_v2"},{"name":"Radiografía de Dientes / Periapical / Interproximal","modality":"DX","id":"9a5a150a-9df7-431f-aa7f-80d19dacefed","body_part":"DENTAL","version":"1.0","description":"Plantilla estándar para Radiografía de Dientes / Periapical / Interproximal","defaults":{"Técnica":{"required":true,"text":"Estudio realizado según protocolo estándar."},"Hallazgos":{"required":true,"text":"Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."},"Impresión Diagnóstica":{"required":true,"text":"Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"},"Recomendaciones":{"required":false,"text":"TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."}},"sections":[{"id":"technique","label":"Técnica","required":true,"default_text":"","placeholder":"Estudio de piezas dentarias con interproximales bilateral de aleta para premolares y molares y periapicales de piezas sintomáticas; receptor digital con posicionador Rinn, haz perpendicular al receptor, tiempo de exposición [0.08-0.25 s], 60-70 kVp; revisión sistemática de todas las piezas de la boca.","order":0},{"id":"findings","label":"Hallazgos","required":true,"default_text":"","placeholder":"Dentición con [número] piezas y [restauraciones]. Se identifican radiolucideces interproximales compatibles con caries en [pieza/cara] [sin/superando] la unión amelodentinaria; [no] hay compromiso pulpar. Restauraciones [adaptadas/sobreextendidas] en [pieza]. Espacio periodontal [normal] y hueso crestal [sin pérdida significativa/ con pérdida horizontal leve]. No [lesiones periapicales/ radiopacidades sospechosas].","order":1},{"id":"impression","label":"Impresión Diagnóstica","required":true,"default_text":"","placeholder":"Enfermedad odontológica con [caries proximales múltiples / lesión no cavitada] en [piezas]; [sin/sí] signos de pulpitis o compromiso periapical.","order":2},{"id":"recommendations","label":"Recomendaciones","required":false,"default_text":"","placeholder":"Plan de [restauraciones conservadoras / sellantes / fluoroterapia]; higiene y cepillado; control interproximal [a los 6-12 meses] y verificación clínica de lesiones equívocas antes de restaurar.","order":3}],"is_active":true,"created_by":null,"created_at":"2026-12-23T00:00:00","updated_at":"2026-12-23T00:00:00","content_source":"content_v2"}]
+[
+  {
+    "name": "Ortopantomografía (Panorámica)",
+    "modality": "DX",
+    "id": "252520e0-810c-4b2e-913c-8b553252751b",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Radiografía panorámica maxilofacial",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Estudio realizado según protocolo estándar."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografía panorámica dental (ortopantomografía) con equipo rotacional de ranura estrecha; paciente de pie con plano de Frankfurt paralelo al suelo y mordida en bloque posicionador; exposición 70-85 kVp, 8-12 mA, colimación vertical de 0.5 mm y tiempo de barrido 12-16 s, cubriendo maxilar, mandíbula, ATM y tercios medios faciales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Dentición [presente/parcial/ausente] con [n] piezas; terceros molares [incluidos/erupcionados/ausentes] y su relación con seno maxilar y conducto mandibular. Hueso alveolar con altura y densidad [conservada/disminuida] en [ubicación]. Senos maxilares [neumatizados/opacificados]; piso nasal y tabique [sin alteraciones/desviados]. Cóndilos y ATM simétricos con [normalidad/aplanamiento]. No se identifican [lesiones osteolíticas/radiopacidades] en [zona].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos dentarios y maxilofaciales compatibles con [dentición sana / caries y enfermedad periodontal / terceros molares retenidos / quiste o lesión ósea], sin evidencia de [fractura/lesión agresiva].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración clínica odontológica; derivar a [odontología/endodoncia/cirugía maxilofacial] para [manejo de caries/extracción de terceros molares]; considerar [TC de haz cónico o periapical] si el hallazgo no es concluyente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radiografía Periapical Diagnóstica (Pieza Sintomática)",
+    "modality": "DX",
+    "id": "a318c600-0c80-422b-a85c-b1baee8ab841",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Radiografía intraoral periapical localizada para dolor, trauma, lesión apical o evaluación de una pieza.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Estudio realizado según protocolo estándar."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Diente(s) evaluado(s): [número(s) FDI]. Corona: [restauración / caries / fractura / prótesis]. Raíz(es): [longitud, curvatura, reabsorción]. Periapical: [espacio ligamentario normal / ensanchado / imagen radiolúcida (granuloma/quiste/absceso)]. hueso alveolar: [cresta ósea normal / pérdida horizontal/vertical]. Tratamiento endodóntico previo: [material, longitud, calidad obturación]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Radiografía dental: [Caries / Patología periapical / Periodontal / Normal]"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Tratamiento: obturación / endodoncia / cirugía apical / exodoncia / periodontología."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografía intraoral con sensor digital de 16-18 mm; según región: periapical con técnica del paralelismo o bisectriz y cono de 40 cm (70 kVp, 7-10 mA), interproximal con aleta o posicionador y angulación horizontal de 10-15° para coronas de premolares y molares, u oclusal de maxilar o mandíbula con película de 57x76 mm y haz perpendicular al plano oclusal (65-70 kVp).",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Coronas y restauraciones [en buen estado/defectuosas]; caries [interproximales/oclusales] en [diente]. Cámaras pulpares y conductos [normales/obturados con material radiopaco] hasta [ápice]. Espacio del ligamento periodontal [uniforme/ensanchado] en [pieza]; lámina dura [íntegra/interrumpida]. Hueso alveolar con pérdida de altura [leve/moderada] en [sector]. Ápices sin [rarefacción periapical/granuloma].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Diagnóstico dental compatible con [caries proximal / periodontitis apical crónica / periodontitis leve-moderada / pieza con tratamiento endodóntico correcto]; [sin signos de infección activa / absceso apical crónico].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Iniciar tratamiento [restaurador/endodóntico] en [diente]; control radiográfico [a los 6-12 meses] del tratamiento endodóntico; valorar [exodoncia/ferulización] según clínica periodontal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radiografía Periapical de Control Endodóntico",
+    "modality": "DX",
+    "id": "d99b501b-6241-453f-9736-bf059f314ede",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Comparación radiográfica de una pieza tratada endodónticamente, con técnica y angulación reproducibles.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Estudio realizado según protocolo estándar."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Toma intraoral calibrada por pieza: periapical con receptor digital tamaño 2 y guía de angulación individualizada para evitar elongación; interproximal de aleta horizontal para espacio interproximal de premolares y molares; oclusal con proyección axial o de 65° para descartar litiasis salival, fístula o lesión palatina. Mínima distancia y dosis (60-70 kVp, 0.1-0.2 s).",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Se evalúa pieza [número]: obturación [radiopaca/adaptada] sin caries recurrente. Conducto [único/múltiple] con relleno [homogéneo/heterogéneo] y [extensión/defecto] a [mm] del ápice. Ligamento periodontal y lámina dura [conservados/engrosados]; [sin/con] radiolucidez periapical de [mm]. Nivel óseo interproximal [conservado] con crestas [agudas/redondeadas]. No hay [restos radiculares/estallido cortical].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Pieza [número] con [tratamiento endodóntico satisfactorio / periodontitis apical / caries proximal]; [se descarta] [fractura radicular/lesión periapical activa].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Mantener [control clínico] y radiografía periapical comparativa [en 6-12 meses]; si persiste dolor o radiolucidez, reevaluar con [CBCT de alta resolución]; profilaxis antibiótica según indicación antes de procedimientos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Ortopantomografía para Dentición Mixta / Erupción",
+    "modality": "DX",
+    "id": "5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Panorámica dirigida a evaluación de desarrollo, erupción y posición dentaria en dentición mixta/adolescente.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Estudio realizado según protocolo estándar."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ortopantomografía con paciente en bipedestación, posición de Crickitt o Clark corregida, centrado por plano intercomisural y línea media con láser; foco 0.5 mm, 70-85 kVp, 10-14 mA, tiempo 14-18 s; se solicitan además proyecciones periapical/oclusal si se requiere evaluación de piezas concretas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón eruptivo [mixto/adulto] con [n] gérmenes dentarios y terceros molares [en desarrollo/impactados]. Relación sagital y transversal [clase I/II/III] y línea media [coincidente/desviada] en [mm]. Ramas y cuerpo mandibular [simétricos/asimétricos]; cóndilos [íntegros]. Senos maxilares [libres] y senos [patológicos] no. No se observan [imágenes quísticas/radiopacidades] en [maxilar/mandíbula].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografía panorámica compatible con [estadío de dentición mixta/terceros molares impactados/maloclusión]; sin [lesión ósea relevante/fractura].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Planificar [ortodoncia/exodoncia de terceros molares/cirugía ortognática] con estudio [cefalométrico y modelos digitales]; repetir panorámica [a los 12-18 meses] si se vigila erupción de terceros molares.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radiografía Interproximal (Bitewing) para Caries / Cresta Alveolar",
+    "modality": "DX",
+    "id": "9a5a150a-9df7-431f-aa7f-80d19dacefed",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Radiografía intraoral de aleta de mordida para evaluación de superficies proximales y nivel óseo crestal.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Estudio realizado según protocolo estándar."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio de piezas dentarias con interproximales bilateral de aleta para premolares y molares y periapicales de piezas sintomáticas; receptor digital con posicionador Rinn, haz perpendicular al receptor, tiempo de exposición [0.08-0.25 s], 60-70 kVp; revisión sistemática de todas las piezas de la boca.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Dentición con [número] piezas y [restauraciones]. Se identifican radiolucideces interproximales compatibles con caries en [pieza/cara] [sin/superando] la unión amelodentinaria; [no] hay compromiso pulpar. Restauraciones [adaptadas/sobreextendidas] en [pieza]. Espacio periodontal [normal] y hueso crestal [sin pérdida significativa/ con pérdida horizontal leve]. No [lesiones periapicales/ radiopacidades sospechosas].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Enfermedad odontológica con [caries proximales múltiples / lesión no cavitada] en [piezas]; [sin/sí] signos de pulpitis o compromiso periapical.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Plan de [restauraciones conservadoras / sellantes / fluoroterapia]; higiene y cepillado; control interproximal [a los 6-12 meses] y verificación clínica de lesiones equívocas antes de restaurar.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  }
+]
