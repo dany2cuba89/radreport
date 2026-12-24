@@ -850,7 +850,7 @@
     "id": "cabdcb9a-97ee-47a2-997c-25305c27f252",
     "body_part": "INFECCIÓN",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Infección/Inflamación (Leucocitos Marcados / Anti-Granulocitos / Ciprofloxacina / MIBG / FDG-PET / Osteomielitis / Prótesis)",
+    "description": "Plantilla estándar para Gammagrafía Infección/Inflamación (Leucocitos Marcados / Anti-Granulocitos / Ciprofloxacina / MIBG / FDG-PET / Osteomielitis / Prótesis) INACTIVA para nuevos estudios: Plantilla paraguas retirada: mezclaba leucocitos marcados, anti-granulocitos, ciprofloxacina, MIBG y FDG-PET, técnicas que no comparten radiofármaco, tiempos ni criterios de interpretación. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -903,7 +903,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -915,7 +915,7 @@
     "id": "fd6891e2-cb0a-4500-a33a-6a79c2fc8055",
     "body_part": "INFECCIÓN/INFLAMACIÓN",
     "version": "1.0",
-    "description": "Detección foco infeccioso",
+    "description": "Detección foco infeccioso INACTIVA para nuevos estudios: Plantilla paraguas retirada: combina leucocitos/anti-granulocitos con FDG-PET y mezcla infección, osteomielitis y prótesis; sustituida por protocolos independientes. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -968,7 +968,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -980,7 +980,7 @@
     "id": "2c37048f-c5fd-4da7-8b3c-1ec525c1e809",
     "body_part": "INFECCIÓN/INFLAMACIÓN",
     "version": "1.0",
-    "description": "Detección de foco infeccioso/inflamatorio oculto",
+    "description": "Detección de foco infeccioso/inflamatorio oculto INACTIVA para nuevos estudios: Plantilla paraguas retirada: mezclaba gammagrafía con leucocitos marcados y PET/TC con FDG; se sustituyen por protocolos independientes. Se conserva para compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1033,7 +1033,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -2409,6 +2409,136 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía con Leucocitos Autólogos Marcados (In-111 / Tc-99m HMPAO)",
+    "modality": "NM",
+    "id": "f1a0c005-0001-4000-8000-000000000001",
+    "body_part": "INFECCIÓN / INFLAMACIÓN",
+    "version": "1.0",
+    "description": "Localización de infección mediante leucocitos autólogos marcados; protocolo y tiempos dependen del trazador y la indicación.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Leucocitos autólogos marcados con [In-111 oxina / Tc-99m HMPAO]. Documentar método de marcaje, actividad administrada, control de calidad, hora de inyección y adquisiciones realizadas [tempranas / intermedias / tardías, según trazador y protocolo]. Imágenes planares y SPECT/TC de [región]; comparación con estudio medular solo si se realizó."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución fisiológica en [órganos]. Foco(s) de captación en [localización], patrón [focal / multifocal / difuso] y evolución temporal [aumenta / persiste / disminuye] entre adquisiciones. Correlación SPECT/TC: [hallazgos anatómicos]. Si se realizó estudio medular comparativo: [concordante / discordante] en [localización]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos [positivos / negativos / indeterminados] para infección activa en [localización]. La interpretación considera distribución, evolución temporal y correlación anatómica; no atribuir infección protésica únicamente por captación inespecífica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica, cultivos y estudios anatómicos. Considerar aspiración/biopsia cuando esté indicada y sea factible. Si el resultado es indeterminado, recomendar modalidad complementaria según localización y contexto."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Leucocitos autólogos marcados con [In-111 oxina / Tc-99m HMPAO]. Documentar método de marcaje, actividad administrada, control de calidad, hora de inyección y adquisiciones realizadas [tempranas / intermedias / tardías, según trazador y protocolo]. Imágenes planares y SPECT/TC de [región]; comparación con estudio medular solo si se realizó.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución fisiológica en [órganos]. Foco(s) de captación en [localización], patrón [focal / multifocal / difuso] y evolución temporal [aumenta / persiste / disminuye] entre adquisiciones. Correlación SPECT/TC: [hallazgos anatómicos]. Si se realizó estudio medular comparativo: [concordante / discordante] en [localización].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [positivos / negativos / indeterminados] para infección activa en [localización]. La interpretación considera distribución, evolución temporal y correlación anatómica; no atribuir infección protésica únicamente por captación inespecífica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica, cultivos y estudios anatómicos. Considerar aspiración/biopsia cuando esté indicada y sea factible. Si el resultado es indeterminado, recomendar modalidad complementaria según localización y contexto.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "PET/TC con 18F-FDG para Infección e Inflamación",
+    "modality": "NM",
+    "id": "f1a0c005-0001-4000-8000-000000000002",
+    "body_part": "INFECCIÓN / INFLAMACIÓN",
+    "version": "1.0",
+    "description": "Evaluación metabólica de infección o inflamación; plantilla distinta de la gammagrafía con leucocitos marcados y de PET oncológico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "PET/TC con [18F]-FDG. Documentar indicación, glucemia, ayuno/preparación, actividad administrada, intervalo inyección-adquisición, cobertura anatómica y uso de contraste. Adquisición [estática / protocolo específico] con reconstrucción y corrección de atenuación; registrar estudios previos y tratamientos recientes relevantes."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución fisiológica y focos de captación [localización, patrón, intensidad/SUV cuando proceda]. Correlación con TC: [alteración anatómica, colección, erosión, material protésico, cambios posquirúrgicos]. Precisar relación temporal con cirugía, fractura o procedimiento. Diferenciar captación en partes blandas y hueso cuando sea posible."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos [compatibles / no concluyentes / no sugestivos] de proceso infeccioso/inflamatorio en [localización]. Considerar cambios posquirúrgicos, reparación tisular y otras causas de captación; no equiparar hipermetabolismo aislado con infección confirmada."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica, laboratorio y microbiología. Dirigir muestreo al foco cuando esté indicado. En prótesis o cirugía reciente, interpretar con cautela y conforme al protocolo específico de la localización."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "PET/TC con [18F]-FDG. Documentar indicación, glucemia, ayuno/preparación, actividad administrada, intervalo inyección-adquisición, cobertura anatómica y uso de contraste. Adquisición [estática / protocolo específico] con reconstrucción y corrección de atenuación; registrar estudios previos y tratamientos recientes relevantes.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución fisiológica y focos de captación [localización, patrón, intensidad/SUV cuando proceda]. Correlación con TC: [alteración anatómica, colección, erosión, material protésico, cambios posquirúrgicos]. Precisar relación temporal con cirugía, fractura o procedimiento. Diferenciar captación en partes blandas y hueso cuando sea posible.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [compatibles / no concluyentes / no sugestivos] de proceso infeccioso/inflamatorio en [localización]. Considerar cambios posquirúrgicos, reparación tisular y otras causas de captación; no equiparar hipermetabolismo aislado con infección confirmada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica, laboratorio y microbiología. Dirigir muestreo al foco cuando esté indicado. En prótesis o cirugía reciente, interpretar con cautela y conforme al protocolo específico de la localización.",
         "order": 3
       }
     ],
