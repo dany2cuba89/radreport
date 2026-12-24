@@ -1560,12 +1560,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC Articular/Extremidad (Hombro, Codo, Muñeca, Cadera, Rodilla, Tobillo, Pie, Miembro) ± 3D / Tomografía Lineal",
+    "name": "TAC articular multirregional (plantilla paraguas retirada)",
     "modality": "CT",
     "id": "65115462-0ad4-486b-a03a-f1f8ff61ee3c",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "TAC articular trauma complejo / planificación quirúrgica / tomografía lineal",
+    "description": "Registro histórico inactivo: agrupaba múltiples articulaciones, tomografía lineal y protocolos 3D distintos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1618,19 +1618,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Extremidad / Articulación (3D Opcional)",
+    "name": "TAC de Extremidad / Articulación por Trauma",
     "modality": "CT",
     "id": "c7b627cb-ef1a-444a-a263-c77d642c49c1",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Extremidad / Articulación (3D Opcional)",
+    "description": "CT sin contraste para fractura, luxación y planificación ósea postraumática; región anatómica especificada.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1690,12 +1690,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Extremidad / Articulación (3D opcional)",
+    "name": "TAC Articular Preoperatoria / Evaluación de Prótesis",
     "modality": "CT",
     "id": "ae3bbcc1-ec01-4775-a696-892037160dd9",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "TAC articular para trauma complejo, planificación quirúrgica",
+    "description": "CT ósea para planificación preoperatoria, cuantificación de stock óseo y evaluación de prótesis/hardware.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1885,12 +1885,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "CBCT (Tomografía Cone Beam) - Maxilofacial / Dental / Senos / ATM",
+    "name": "CBCT multirregional dental/maxilofacial/ATM (plantilla paraguas retirada)",
     "modality": "CT",
     "id": "bc2c0e00-d516-41fc-b6d8-87d5b9356afb",
     "body_part": "MAXILOFACIAL",
     "version": "1.0",
-    "description": "Plantilla estándar para CBCT (Tomografía Cone Beam) - Maxilofacial / Dental / Senos / ATM",
+    "description": "Registro histórico inactivo: mezclaba implantología/endodoncia, senos paranasales y ATM, con FOV y criterios distintos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1943,19 +1943,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Mediastino (Simple / Contraste)",
+    "name": "TAC de Mediastino (Masa / Adenopatías)",
     "modality": "CT",
     "id": "41744b66-d5f1-4152-a7b0-2b18bcdcf5a8",
     "body_part": "MEDIASTINO",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Mediastino (Simple / Contraste)",
+    "description": "CT torácica dirigida a caracterización de masa mediastinal; una fase con o sin contraste según pregunta, no ambas de rutina.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3703,5 +3703,149 @@
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
+  },
+  {
+    "name": "CBCT Dentoalveolar (Implantología / Endodoncia)",
+    "modality": "CT",
+    "id": "c6b2a1d4-5e7f-4a8b-9c0d-1e2f3a4b5c6d",
+    "body_part": "DENTOALVEOLAR",
+    "version": "1.0",
+    "description": "CBCT de campo limitado para planificación implantológica, endodoncia o patología dentoalveolar seleccionada.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "CBCT de campo de visión limitado, centrado en la región dentoalveolar de interés. Registrar indicación, pieza(s), lado, equipo, FOV, tamaño de voxel, parámetros de exposición, dosis y artefactos. Elegir el menor FOV y la menor dosis que respondan la pregunta; no fijar voxel/FOV universal. Documentar si el estudio es preimplantológico, endodóntico o postraumático.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir piezas dentarias y raíces incluidas, tratamiento endodóntico, lesiones periapicales, fracturas radiculares visibles, corticales, reborde alveolar y relación con conducto mandibular, agujero mentoniano, piso nasal y seno maxilar. En planificación implantológica, medir altura/anchura del reborde en sitios concretos y señalar estructuras de riesgo; no declarar «apto para implante» sin integrar evaluación clínica y margen de seguridad.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Resumen por pieza/región de patología dentoalveolar y medidas anatómicas relevantes. Señalar artefactos o limitaciones. No inferir vitalidad pulpar ni diagnóstico histológico a partir de CBCT.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con examen odontológico y radiografías 2D. Para planificación implantológica, proporcionar mediciones al odontólogo/cirujano. No recomendar tratamiento endodóntico, extracción, injerto, implante o controles periódicos de forma automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_audit"
+  },
+  {
+    "name": "CBCT de Senos Maxilares / Piso Nasal (Planificación Dentoalveolar)",
+    "modality": "CT",
+    "id": "d7c3b2e5-6f80-4b9c-a1d2-2f3a4b5c6d7e",
+    "body_part": "SENOS MAXILARES",
+    "version": "1.0",
+    "description": "CBCT focalizado en senos maxilares y piso nasal para planificación dentoalveolar o procedimientos odontológicos seleccionados; no sustituye CT de senos para enfermedad sinonasal.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "CBCT con FOV adaptado a maxilar y senos maxilares para pregunta dentoalveolar (p. ej. relación de raíces, piso sinusal o planificación de elevación de seno). Registrar indicación, lado, equipo, FOV, voxel, exposición y artefactos. Usar FOV mínimo. No solicitar CBCT para rinosinusitis aguda no complicada ni para evaluación integral de tejidos blandos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir piso y paredes óseas del seno maxilar, septos, relación con raíces dentarias, implantes, comunicación oroantral, engrosamiento mucoso visible y opacificación parcial si está dentro del FOV. Describir cavidad nasal/piso nasal cuando se visualicen. El CBCT tiene limitaciones para tejidos blandos, ostiomeatal complex y extensión de infección; no inferir diagnóstico de sinusitis solo por engrosamiento mucoso.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Conclusión centrada en anatomía ósea y relación dento-sinusal. Indicar hallazgos incidentales visibles y limitaciones de FOV/tejido blando.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si la pregunta es enfermedad sinonasal, complicación, masa o evaluación completa de senos, recomendar CT convencional o RM según indicación. No prescribir antibióticos, cirugía ni seguimiento.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_audit"
+  },
+  {
+    "name": "CBCT de Articulaciones Temporomandibulares (ATM)",
+    "modality": "CT",
+    "id": "e8d4c3f6-7a91-4cad-b2e3-3a4b5c6d7e8f",
+    "body_part": "ATM",
+    "version": "1.0",
+    "description": "CBCT bilateral de ATM para evaluación ósea degenerativa, anomalía o trauma; no evalúa adecuadamente disco ni tejidos blandos.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "CBCT bilateral de ATM con FOV limitado y posicionamiento estandarizado. Registrar lado, posición mandibular (boca cerrada y/o abierta si se solicita), equipo, FOV, voxel, exposición, dosis y artefactos. Evitar series adicionales si no responden una pregunta clínica.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir cóndilos, fosas mandibulares, eminencias articulares y espacios articulares: forma, tamaño, aplanamiento, erosiones, osteofitos, esclerosis, quistes subcondrales, anquilosis, fractura y asimetría. Comparar ambos lados. CBCT evalúa hueso; no permite valorar con fiabilidad posición del disco, derrame o tejidos blandos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Conclusión sobre alteración ósea de ATM, lateralidad y severidad descriptiva. No diagnosticar desplazamiento discal ni trastorno muscular por CBCT.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si se sospecha desplazamiento/perforación discal, sinovitis o lesión de tejidos blandos, recomendar RM de ATM según indicación. No indicar férula, fisioterapia, infiltración, cirugía ni controles fijos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_audit"
   }
 ]
