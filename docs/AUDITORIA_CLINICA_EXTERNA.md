@@ -1090,3 +1090,18 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 9. EANM, *FDG PET/CT: Procedure Guidelines for Tumour Imaging, version 3.0*: https://www.sciencedirect.com/science/article/pii/S3051292125000065
 
 **Límite:** no se ha validado aún la selección de pacientes, dosimetría individual ni cumplimiento regulatorio local; las plantillas son estructuras de informe y no sustituyen protocolos institucionales, ficha técnica ni autorización del especialista.
+
+
+## Tanda 35 — Y-90: separación de mapeo, administración y verificación
+
+**Resultado:** se retiró del selector la plantilla que combinaba las tres fases de radioembolización y se crearon tres informes específicos. Cambio neto: **+2 definiciones y +2 plantillas activas**.
+
+- `f1a0c007-0001-4000-8000-000000000008`: plantilla combinada inactiva; se conserva para informes históricos.
+- `f1a0c008-0001-4000-8000-000000000001`: **Mapeo hepático pretratamiento con 99mTc-MAA**. Documenta catéter, territorios, shunt pulmonar y distribución prevista.
+- `f1a0c008-0001-4000-8000-000000000002`: **Administración intraarterial de microesferas de 90Y**. Registra producto, actividad prescrita/administrada/residual, catéter, territorios e incidencias.
+- `f1a0c008-0001-4000-8000-000000000003`: **Imagen postratamiento y dosimetría de 90Y**. Separa distribución realmente observada, actividad extraobjetivo y dosimetría cuantitativa validada.
+
+### Fuente externa
+AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembolization*. La guía distingue evaluación pretratamiento con MAA, administración terapéutica y verificación postratamiento; advierte que la distribución de MAA no reproduce necesariamente la distribución final de microesferas y que la dosimetría cuantitativa requiere adquisición/reconstrucción adecuadas. https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/
+
+**Límite:** la plantilla registra el procedimiento y los datos disponibles; no sustituye dosimetría institucional validada, selección de pacientes ni protocolos de radioprotección.
