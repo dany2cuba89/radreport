@@ -1559,3 +1559,26 @@ Revisión de neurosonografía neonatal, displasia del desarrollo de la cadera y 
 
 **Límites:** la neurosonografía depende de edad y ventanas acústicas; la clasificación Graf exige adquisición reproducible y formación específica; el ecocardiograma pediátrico completo requiere competencia especializada y nomogramas pediátricos validados. Las plantillas no sustituyen protocolos locales ni valoración por especialistas.
 
+
+
+## Tanda 56 — Columna neonatal y ecografía abdominal pediátrica dirigida
+
+Se revisó la cobertura pediátrica de ecografía y se añadieron protocolos independientes solo donde la pregunta clínica y la técnica justifican una plantilla propia. No se convirtió la ecografía abdominal genérica en un protocolo pediátrico ni se mezclaron urgencias intestinales distintas.
+
+### 1. Columna neonatal e infantil
+- `f1a0c006-0001-4000-8000-000000000002`: nueva plantilla para evaluación del canal espinal, nivel y movilidad del cono, cauda equina, filum terminale, saco tecal, elementos posteriores y estigmas cutáneos/tractos. Se documenta cómo se identifica el nivel vertebral y se reconoce la limitación progresiva por osificación. No se indica ecografía automáticamente para hoyuelos coccígeos simples de bajo riesgo; se reserva la evaluación a estigmas de riesgo, sospecha clínica y anomalías asociadas.
+
+### 2. Sospecha pediátrica de apendicitis
+- `f1a0c006-0001-4000-8000-000000000003`: nueva plantilla dirigida a fosa ilíaca derecha con compresión graduada, identificación completa del apéndice cuando sea posible, diámetro, compresibilidad, hiperemia, cambios periappendiculares y complicaciones. Se prohíbe interpretar apéndice no visualizado como estudio negativo y se documenta el carácter indeterminado cuando corresponda.
+
+### 3. Sospecha de invaginación intestinal
+- `f1a0c006-0001-4000-8000-000000000004`: nueva plantilla independiente para localización/tipo, dimensiones, extensión, grasa y vasos mesentéricos incluidos, perfusión mural, líquido, obstrucción y puntos guía. Se distingue el estudio diagnóstico de la reducción terapéutica guiada; signos de compromiso vascular o perforación requieren comunicación urgente.
+
+### Fuentes externas contrastadas
+1. AIUM, *Practice Parameter for the Performance of an Ultrasound Examination of the Neonatal and Infant Spine*, revisión 2026, DOI: 10.1002/jum.70507. https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jum.70507
+2. AIUM, parámetro de columna neonatal/infantil (revisión 2026): indicaciones de estigmas cutáneos de riesgo, identificación del nivel del cono, filum, saco tecal, movilidad de raíces y limitaciones por osificación. https://www.aium.org/resources/practice-parameters/neonatal-spine
+3. ACR, *Appropriateness Criteria: Suspected Appendicitis—Child*: estratificación clínica y ecografía inicial en escenarios apropiados; si la ecografía es equívoca/no diagnóstica y persiste sospecha, considerar RM o TC según contexto. https://acsearch.acr.org/docs/3105874/Narrative/
+4. IDSA, *Guideline Update on Complicated Intra-abdominal Infections* (2024): ecografía como modalidad inicial sugerida en niños con sospecha de apendicitis; RM o TC tras estudio inicial no concluyente si persiste sospecha. https://www.idsociety.org/practice-guideline/intra-abdominal-infections/
+5. ACR, *Appropriateness Criteria: Abdominal Pain—Child* (2026): ecografía abdominal como estudio inicial apropiado ante sospecha de invaginación; radiografía puede complementar cuando se evalúan complicaciones como obstrucción o perforación. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=351
+
+**Límites y decisiones de catálogo:** la ecografía abdominal pediátrica general continúa cubierta por el protocolo abdominal adaptable a los órganos realmente explorados; no se duplicó solo por edad. La invaginación y la apendicitis sí reciben plantillas separadas por sus preguntas clínicas y técnicas distintas. No se creó un Doppler pediátrico genérico: el catálogo no justifica agrupar territorios vasculares pediátricos distintos bajo una sola plantilla. La plantilla no reemplaza evaluación clínica, experiencia pediátrica ni protocolos de comunicación urgente.
