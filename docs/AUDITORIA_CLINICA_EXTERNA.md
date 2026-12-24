@@ -1654,3 +1654,31 @@ La revisión del Doppler renal identificó que el catálogo ya distinguía las a
 4. *Vascular and lymphatic complications after renal transplant* (2025/2026): describe la variabilidad de criterios Doppler entre centros y la necesidad de integrar PSV, gradiente, turbulencia y morfología distal, evitando diagnosticar estenosis por una sola cifra. https://pmc.ncbi.nlm.nih.gov/articles/PMC12602614/
 
 **Límites y decisiones de catálogo:** el Doppler de arterias renales nativas conserva su plantilla independiente; el nuevo estudio no se mezcla con ecografía renal pediátrica general ni con Doppler de fístula de hemodiálisis. La plantilla no diagnostica rechazo, no sustituye biopsia ni función renal y no establece umbrales/intervenciones universales. Los criterios cuantitativos deben validarse en el laboratorio y en el equipo de trasplante.
+
+
+## Tanda 61 — Sistema mesentérico y separación de vigilancia TIPS
+
+Se revisaron las plantillas activas de Doppler mesentérico y hepatoportal frente a los estándares de documentación vascular y la guía EASL 2025. La decisión fue mantener el Doppler mesentérico como un protocolo arterial visceral único con ramas específicas para enfermedad fija y compresión dinámica celíaca, pero separar la vigilancia de TIPS del estudio hepatoportal nativo.
+
+### 1. Doppler arterial mesentérico
+- `f1a0c001-0001-4000-8000-000000000004`: se amplía la cobertura documentada para incluir aorta adyacente, tronco celíaco, AMS, AMI, arteria hepática como referencia cuando proceda y stents por segmentos (vaso nativo proximal, stent proximal/medio/distal y vaso nativo distal).
+- Se explicitan ángulo Doppler ≤60°, PSV/EDV, espectros distales y documentación de segmentos no valorables.
+- La compresión dinámica del tronco celíaco se evalúa con maniobras respiratorias y, si está incluido en el protocolo local, cambios de posición. Se distingue de la enfermedad aterosclerótica fija; no se diagnostica síndrome del ligamento arcuato por una velocidad aislada ni se extrapolan criterios de estenosis fija a un patrón dinámico.
+- No se introducen puntos de corte universales: las mediciones deben interpretarse con criterios validados por el laboratorio, preparación y técnica documentadas.
+
+### 2. Sistema hepatoportal nativo
+- `31c80c09-b910-4217-8cf0-022388912062`: se limita al estudio hepatoportal nativo. Se amplía la adquisición a porta extrahepática e intrahepática, venas esplénica y mesentérica superior, venas hepáticas derecha/media/izquierda, cava, parénquima hepático, ascitis y colaterales/shunts espontáneos.
+- Se elimina la vigilancia intrastent de TIPS de esta plantilla. No se estima el gradiente portosistémico invasivo con Doppler ni se infiere presión portal/gravedad a partir de una sola velocidad.
+
+### 3. Vigilancia de TIPS
+- `c6d4e2a2-9f73-4b85-a2c1-6e8f0d3b7a91`: nueva plantilla activa para control basal y vigilancia de derivación portosistémica intrahepática transyugular. Registra vena porta de entrada, ramas derecha/izquierda, extremo portal, segmento medio y extremo hepático del stent, vena hepática de salida, cava y comparación con estudios previos.
+- La impresión integra velocidades por segmento, dirección del flujo portal, turbulencia, cambios temporales y limitaciones; no diagnostica disfunción por una cifra aislada ni calcula el gradiente invasivo.
+- Ante sospecha clínica o Doppler anormal, se indica comunicación con hepatología/radiología intervencionista y consideración de venografía con medición del gradiente según valoración especializada. Se incorpora como referencia de vigilancia EASL 2025 (Doppler 4–6 semanas tras creación y luego cada 6 meses o ante sospecha), sin convertir el calendario en recomendación automática individual.
+
+### Fuentes externas contrastadas
+1. IAC, *Standards and Guidelines for Vascular Testing Accreditation*, publicado abril de 2025, sección 5B: distingue los sistemas viscerales mesentérico, hepatoportal, renal y trasplante renal; exige documentación de aorta adyacente, tronco celíaco, AMS, AMI y stents, con espectros/velocidades en los sitios definidos por protocolo. https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf
+2. IAC, *Standards and Guidelines for Vascular Testing Accreditation* (2024), sección 5.9.2B: detalla la documentación del sistema hepatoportal (porta extra e intrahepática, venas hepáticas, cava, parénquima, colaterales y espectros portal, esplénico, mesentérico, hepáticos y cava) y los segmentos de medición específicos del TIPS. Se utiliza como referencia técnica complementaria junto al estándar IAC 2025. https://intersocietal.org/wp-content/uploads/2024/09/IACVascularTestingStandards2024.pdf
+3. EASL, *Clinical Practice Guidelines on TIPS*, Journal of Hepatology, 2025; 83:177–210: Doppler como primera evaluación de posible disfunción, angiografía y medición del gradiente cuando exista sospecha clínica o ecográfica; vigilancia Doppler recomendada a las 4–6 semanas y después cada 6 meses o ante sospecha. https://www.journal-of-hepatology.eu/article/S0168-8278%2825%2900066-2/fulltext
+4. Boike et al., *North American Practice-Based Recommendations for Transjugular Intrahepatic Portosystemic Shunts in Portal Hypertension*, Clinical Gastroenterology and Hepatology, 2022: cambios de dirección portal, velocidades anormales en TIPS y recurrencia de complicaciones de hipertensión portal como motivos para considerar venografía/manometría, individualizando la decisión. https://www.cghjournal.org/article/S1542-3565%2821%2900749-7/fulltext
+
+**Límites y decisiones de catálogo:** el Doppler mesentérico conserva una plantilla porque el territorio arterial se evalúa como examen visceral, pero sus indicaciones fijas, dinámicas y post-stent tienen ramas de adquisición explícitas. El sistema hepatoportal nativo y la vigilancia intrastent de TIPS sí quedan en plantillas distintas por requerir mapas vasculares y preguntas clínicas diferentes. No se prescriben umbrales universales ni intervención automática; el Doppler es una prueba de evaluación/seguimiento y no reemplaza la confirmación hemodinámica invasiva cuando está indicada.
