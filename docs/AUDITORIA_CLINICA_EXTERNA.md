@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 143 identificadores con revisión individual documentada, de un catálogo de 436 definiciones; quedan 293 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 145 identificadores con revisión individual documentada, de un catálogo de 436 definiciones; quedan 291 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -776,3 +776,12 @@ Los placeholders distinguen LGE/transmuralidad, perfusión de primer paso, crite
 7. ACR Appropriateness Criteria, *Imaging of Mesenteric Ischemia*: Doppler dúplex abdominal puede utilizarse como estudio inicial en isquemia mesentérica crónica; la exploración es dependiente de ayuno, ventana y experiencia. https://acsearch.acr.org/docs/70909/Narrative/
 
 **Límites:** los criterios de velocidades Doppler mesentéricas varían entre estudios y laboratorios; las plantillas no fijan umbrales universales ni diagnostican estenosis solo con un número. La interpretación debe utilizar criterios validados localmente y considerar respiración, ayuno, colaterales y limitaciones técnicas. Los protocolos CMR dependen de indicación y secuencias realmente adquiridas; no se deben completar criterios de Lake Louise, perfusión, LGE ni Qp/Qs si faltan las adquisiciones necesarias.
+
+
+**Identificadores afectados en esta tanda (15):**
+- RM cardíaca paraguas retiradas: `e924c38b-2989-4495-8c77-143b830ec709`, `4c917b58-b045-4e35-a98c-0efda9bb17d9`, `e247939b-beb8-4f81-8c2c-ccb906b49835`.
+- RM pélvica paraguas retirada: `ef2a29b6-a818-4385-9fd6-70ee2848f1be`.
+- Nuevas RM cardíacas: `f1a0c002-0001-4000-8000-000000000001` a `f1a0c002-0001-4000-8000-000000000005`.
+- Ecografía pélvica/transvaginal paraguas retirada: `418a381f-28b8-4f77-8089-faf1fc675be8`.
+- Doppler visceral paraguas retirado: `7259b488-c31a-4de2-bb9c-6c377e3733a9`.
+- Nuevas ecografías: `f1a0c001-0001-4000-8000-000000000001` a `f1a0c001-0001-4000-8000-000000000004`.
