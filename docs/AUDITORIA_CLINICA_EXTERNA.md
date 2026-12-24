@@ -1535,3 +1535,27 @@ Se revisan seis plantillas obstétricas activas. El objetivo es evitar que un in
 
 **Límites:** las plantillas estandarizan la documentación y no sustituyen la capacitación del operador, la validación de curvas/algoritmos de cribado, la valoración de medicina materno-fetal ni las guías obstétricas locales. No se deben inferir aneuploidía, inviabilidad, restricción de crecimiento, TTTS o TAPS sin criterios completos.
 
+## Tanda 55 — Ecografía neonatal y pediátrica
+
+Revisión de neurosonografía neonatal, displasia del desarrollo de la cadera y ecocardiografía pediátrica. Se cotejaron parámetros AIUM y guías ASE; se preservan UUID históricos y se evita confundir estudios diagnósticos completos con evaluaciones focales.
+
+### 1. Neurosonografía neonatal e infantil
+- `06fcea36-5c5e-44f7-84b4-76bf63980d95`: plantilla transfontanelar general retirada del selector por solapamiento clínico con el protocolo más completo; se conserva inactiva para informes históricos.
+- `ed0d12de-922e-410f-ac8f-3b741cea0bcd`: renombrada y ampliada como neurosonografía neonatal e infantil. Incluye barridos coronales y sagitales, ventanas mastoideas/posteriores cuando proceden, matriz germinal, ventrículos, sustancia blanca, ganglios basales y fosa posterior. Se incorporan índices ventriculares y comparación seriada ajustados a edad gestacional/cronológica. Se diferencia hemorragia intraventricular de infarto hemorrágico periventricular (PVHI), evitando clasificar PVHI simplemente como grado IV de Papile. No se diagnostica leucomalacia por hiperecogenicidad aislada temprana; Doppler solo con indicación concreta.
+
+### 2. Displasia del desarrollo de la cadera
+- `dbbf2b80-3554-4ece-b2b6-2418af1fa90a`: se separa la morfología estática Graf de la evaluación dinámica de estabilidad. Se exige plano coronal estandarizado reproducible, identificación de referencias anatómicas y documentación bilateral; se registran alfa/beta y clasificación según edad. Se evita presentar Barlow/Ortolani como mediciones ecográficas, y cobertura femoral solo se informa si se mide con método explícito. Se contextualiza el momento de cribado (habitualmente desde 6 semanas, salvo examen clínico anormal) y la pérdida de fiabilidad con osificación avanzada.
+
+### 3. Ecocardiograma pediátrico
+- `99b4d620-11ba-45f8-94b9-4bd64935b63c`: convertido en ecocardiograma transtorácico pediátrico completo con análisis segmentario secuencial. Se eliminan ejemplos prellenados potencialmente falsos (FEVI 65%, PSAP fija, shunts preseleccionados) y se incorporan datos antropométricos, Z-scores pediátricos, retorno venoso, conexiones AV/VA, septos, válvulas, tractos de salida, arco, función ventricular y evaluación de presión pulmonar con método y limitaciones. Se distingue explícitamente del TNE neonatal y del cPOCUS limitado; estos últimos no sustituyen el estudio diagnóstico completo ni deben usarse como cribado de cardiopatía congénita.
+
+### Fuentes externas contrastadas
+1. AIUM, *Practice Parameter for the Performance of Neurosonography in Neonates and Infants*, revisión 2024. https://onlinelibrary.wiley.com/doi/10.1002/jum.16551
+2. AAP, *Routine Neuroimaging of the Preterm Brain* (2020): indicaciones y seguimiento según edad gestacional/riesgo. https://publications.aap.org/pediatrics/article/146/5/e2020029082/75330/Routine-Neuroimaging-of-the-Preterm-Brain
+3. AIUM, *Practice Parameter for the Performance of the Ultrasound Examination for Detection and Assessment of Developmental Dysplasia of the Hip* (2023). https://onlinelibrary.wiley.com/doi/10.1002/jum.16431
+4. AIUM–ACR–SPR–SRU, parámetro de displasia de cadera infantil: limitación de la ecografía con osificación femoral y preferencia por radiografía cuando la relación cabeza-trirradiado ya no se visualiza adecuadamente. https://onlinelibrary.wiley.com/doi/10.1002/jum.14829
+5. ASE, *Guidelines for Performing a Comprehensive Pediatric Transthoracic Echocardiogram* (2024): análisis segmentario, mediciones y Z-scores, conexiones venosas, evaluación anatómica/hemodinámica completa. https://www.asecho.org/guideline/comprehensive-pediatric-tte/
+6. ASE, *Guidelines and Recommendations for Targeted Neonatal Echocardiography and Cardiac POCUS in the NICU* (2024): distinción entre TNE, cPOCUS y ecocardiograma diagnóstico completo. https://www.asecho.org/guideline/targeted-neonatal-echocardiography-tne/
+
+**Límites:** la neurosonografía depende de edad y ventanas acústicas; la clasificación Graf exige adquisición reproducible y formación específica; el ecocardiograma pediátrico completo requiere competencia especializada y nomogramas pediátricos validados. Las plantillas no sustituyen protocolos locales ni valoración por especialistas.
+
