@@ -1048,3 +1048,45 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 3. EANM, *Technologists’ Guide*, sección de imagen hepatoesplénica: indicaciones de coloide y eritrocitos dañados/marcados, con separación por objetivo. https://eanm.org/wp-content/uploads/2024/06/EANM_2023_TechGuide.pdf
 
 **Límite:** esta tanda no valida todavía las plantillas oncológicas ni de terapia metabólica.
+
+
+## Tanda 34 — Medicina Nuclear: oncología y terapias radionuclídicas
+
+**Resultado:** se retiraron del selector tres plantillas paraguas y se añadieron ocho protocolos separados. Cambio neto: **+8 definiciones y +5 plantillas activas**.
+
+### Plantillas paraguas retiradas
+- `0649002a-4cf2-4c3b-a7f5-880d3e80bc26`: mezclaba MIBI mamario, I-131, MIBG e inmunogammagrafía; también contenía ganglio centinela, ya cubierto por la plantilla de linfocintigrafía.
+- `fa0d057f-b4b1-43a8-a8a7-d6d1aef822c3`: mezclaba SSTR-PET, Octreoscan, FDG-PET, MIBG y ganglio centinela.
+- `5bd33f78-45d6-4db9-b518-304903f3b4a1`: mezclaba I-131, Lu-177 DOTATATE, Ra-223 y radioembolización Y-90.
+
+### Ocho plantillas nuevas
+1. `f1a0c007-0001-4000-8000-000000000001` — PET/TC de receptores de somatostatina (68Ga / 64Cu-DOTATATE).
+2. `f1a0c007-0001-4000-8000-000000000002` — Gammagrafía con 123I-MIBG para feocromocitoma, paraganglioma y neuroblastoma.
+3. `f1a0c007-0001-4000-8000-000000000003` — PET/TC oncológico con 18F-FDG.
+4. `f1a0c007-0001-4000-8000-000000000004` — Rastreo corporal con radioyodo en cáncer diferenciado de tiroides.
+5. `f1a0c007-0001-4000-8000-000000000005` — Terapia con 131I.
+6. `f1a0c007-0001-4000-8000-000000000006` — Terapia con 177Lu-DOTATATE (PRRT).
+7. `f1a0c007-0001-4000-8000-000000000007` — Terapia con 223Ra-dicloruro.
+8. `f1a0c007-0001-4000-8000-000000000008` — Radioembolización hepática con microesferas de 90Y.
+
+### Decisiones clínicas y límites
+- SSTR-PET se separa de FDG-PET: expresan procesos biológicos distintos. El parámetro ACR/ACNM/SNMMI señala que SSTR-PET ha desplazado en gran medida al Octreoscan SPECT cuando está disponible; no se mantiene un protocolo genérico que los trate como equivalentes.
+- 123I-MIBG se limita a tumores con captación MIBG apropiada; un estudio negativo no excluye todos los tumores neuroendocrinos.
+- El rastreo diagnóstico/posterapéutico de radioyodo se separa de la administración terapéutica de 131I.
+- PRRT con 177Lu-DOTATATE exige documentación de expresión SSTR, evaluación multidisciplinaria, protección renal con aminoácidos y controles hematológicos/renales.
+- 223Ra se limita al contexto clínico aprobado de cáncer de próstata con metástasis óseas; se documenta ciclo y hemograma, no se presenta como terapia genérica para metástasis óseas.
+- Y-90 se identifica como radioembolización locorregional multidisciplinaria, no como terapia IV genérica. Se documentan mapeo con MAA, shunt pulmonar, dosimetría y verificación postratamiento; la distribución real puede diferir de la predicha por MAA.
+- MIBI mamario e inmunogammagrafía con anticuerpos históricos no se presentan como estudios oncológicos de rutina actuales. La linfocintigrafía de ganglio centinela permanece en su plantilla propia.
+
+### Fuentes externas contrastadas
+1. ACR–ACNM–SNMMI, *Practice Parameter for Ga-68 and Cu-64 DOTATATE PET/CT Imaging for Neuroendocrine Tumors*: https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=18
+2. EANM/SNMMI, *Practice Guideline for Radionuclide Imaging of Phaeochromocytoma and Paraganglioma*: https://pmc.ncbi.nlm.nih.gov/articles/PMC7446938/
+3. SNMMI, *Procedure Standard for Scintigraphy for Differentiated Thyroid Cancer*: https://tech.snmjournals.org/content/jnmt/48/3/202.full
+4. American Thyroid Association 2025, *Management Guidelines for Adult Patients with Differentiated Thyroid Cancer*: https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/
+5. NANETS/SNMMI, *Procedure Standard for Somatostatin Receptor-Based PRRT with 177Lu-DOTATATE*: https://pmc.ncbi.nlm.nih.gov/articles/PMC12079155/
+6. ACR, *Practice Parameter for Radium-223 Dichloride Therapy*: https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=47&ReleaseId=2
+7. SNMMI/EANM, *Procedure Standard for Palliative Nuclear Medicine Therapies of Bone Metastases*: https://tech.snmjournals.org/content/jnmt/51/3/176.full
+8. AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 Microsphere Radioembolization*: https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/
+9. EANM, *FDG PET/CT: Procedure Guidelines for Tumour Imaging, version 3.0*: https://www.sciencedirect.com/science/article/pii/S3051292125000065
+
+**Límite:** no se ha validado aún la selección de pacientes, dosimetría individual ni cumplimiento regulatorio local; las plantillas son estructuras de informe y no sustituyen protocolos institucionales, ficha técnica ni autorización del especialista.
