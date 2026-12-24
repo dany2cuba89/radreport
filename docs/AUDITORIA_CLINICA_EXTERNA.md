@@ -924,3 +924,21 @@ La cuantificación de calcio valvular sin contraste queda como componente opcion
 8. CAD-RADS 2.0, consenso SCCT/ACC/ACR/NASCI. La clasificación incluye categoría de estenosis, carga de placa y modificadores; el estado no diagnóstico debe señalarse cuando segmentos relevantes no pueden evaluarse. https://www.jacc.org/doi/full/10.1016/j.jcmg.2022.07.002
 
 **Límite:** no se certifican protocolos de adquisición para equipos concretos ni se fijan umbrales universales de inyección, diámetro vascular o clasificación clínica. Las plantillas solicitan que se documenten los parámetros realmente utilizados, el territorio cubierto y las limitaciones. La revisión no reemplaza validación por radiólogo responsable ni protocolos institucionales.
+
+
+## Tanda 28 — Neuro-CT: perfusión cerebral y venografía intracraneal
+
+**Resultado:** dos plantillas existentes corregidas y una plantilla oficial nueva añadida. El catálogo pasa de 439 a **440 definiciones**; las activas pasan de 364 a **365**. Las inactivas permanecen en 75.
+
+### Correcciones y alta
+- **TAC de Cráneo Perfusión (CTP) - Ictus** (`759e759d-c52a-4048-92ca-3cf1e7d5c075`): se retiraron el volumen/velocidad de contraste, duración y cobertura presentados como universales, así como el juicio automático de «favorable para reperfusión». Ahora exige registrar cobertura, muestreo, software/versión, mapas, umbrales y limitaciones reales. ASPECTS se informa en la TAC simple, no como resultado de CTP. CTA y NCCT se consignan por separado si se realizaron.
+- **TAC de Cráneo con Contraste** (`b74a6a9a-115d-4f28-9f39-d799e1580c8b`): se eliminó la afirmación de que una TAC contrastada convencional evalúa/excluye trombosis de senos durales. Se diferencia de una CTV dedicada y se eliminaron parámetros universales de inyección/retardo.
+- **Nueva: Venografía-TAC intracraneal (CTV de senos venosos)** (`f1a0c003-0001-4000-8000-000000000001`): protocolo independiente para evaluación de senos durales/sistema venoso cerebral, con registro de fase venosa, cobertura, variantes anatómicas, segmentos no evaluables y complicaciones parenquimatosas. No se reutiliza una plantilla arterial ni una TAC craneal convencional.
+
+### Fuentes externas contrastadas
+1. ACR, *Cerebrovascular Disease*, variante de sospecha de trombosis de senos venosos: CTV de cabeza con contraste es una opción apropiada y la temporización debe optimizarse para estructuras venosas; una TAC craneal contrastada no ofrece la misma evaluación. https://acsearch.acr.org/docs/69478/Narrative/
+2. ACR, *Practice Parameter for the Performance of CT Perfusion in Neuroradiologic Imaging* (DocId 170): los mapas y volúmenes automatizados deben interpretarse conjuntamente, considerando calidad, movimiento, datos anatómicos y conocimiento del método. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=170&ReleaseId=2
+3. *CT perfusion in acute stroke: Practical guidance for implementation in clinical practice*: los algoritmos y paquetes de posprocesamiento difieren y pueden producir volúmenes de core/hipoperfusión no directamente comparables; los umbrales deben vincularse al software validado. https://pmc.ncbi.nlm.nih.gov/articles/PMC6727131/
+4. ACR, *Head Trauma*: la TAC craneal sin contraste es la adquisición inicial habitual cuando está indicada; CTA/CTV son estudios vasculares específicos según sospecha. https://acsearch.acr.org/docs/69481/Narrative/
+
+**Alcance:** esta tanda no valida todas las plantillas neuro-CT. Continúa pendiente la revisión individual del resto del catálogo CT y, en particular, la distinción de protocolos temporales, faciales, espinales y musculoesqueléticos.
