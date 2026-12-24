@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global:** auditoría en curso. Este documento registra únicamente la primera tanda completada (modalidad MG, 10/10 definiciones). No implica que las otras 400 plantillas estén validadas.
+**Estado global:** auditoría en curso. Hay 113 identificadores del catálogo con revisión individual documentada en las tandas 1–17; tras añadir la revisión de Carrasquilla (retirada por falta de respaldo verificable), hay 114/416 registros revisados. Quedan 302 definiciones por cotejar individualmente. La presencia de una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -638,3 +638,22 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 9. UCLA Health — MRI-Guided Breast Biopsy: secuencia práctica de targeting, vacuum-assisted biopsy, clip y mamografía postprocedimiento. https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/procedures/how-perform-mri-guided-breast-biopsy
 
 **Nota de alcance:** quedan pendientes 35 definiciones MR adicionales, incluidas cardíaca, pelvis ginecológica/MSK, vascular, espectroscopía, órbitas, cuello, glándulas salivales y otras.
+
+
+## Tanda 18 — Proyección de base de cráneo «Carrasquilla» (CR)
+
+**Resultado:** retirada del selector activo; se conserva como registro histórico inactivo para no romper referencias de estudios previos.
+
+| ID | Plantilla | Resultado |
+|---|---|---|
+| `9b1b0766-2702-4ab6-8d1b-c26e05b9ac13` | Radiografía de base de cráneo (nombre heredado «Carrasquilla») | No se encontró documentación técnica independiente que identifique «Carrasquilla» como proyección radiográfica estándar ni que defina posición, dirección/angulación del rayo, centrado o criterios de imagen. Se desactiva; no se sustituye automáticamente por Hirtz o Towne. |
+
+La búsqueda externa sí encuentra descripciones diferenciadas de Hirtz/submentovértice y Towne, que no son intercambiables: Hirtz se describe como incidencia submentovértice con hiperextensión cervical; Towne es una incidencia AP axial/semiaxial con angulación caudal. La documentación del Hospital Profesor Jorge Cavelier describe para base de cráneo la proyección submentovértice y otras incidencias, pero no Carrasquilla.
+
+**Fuentes externas consultadas:**
+1. Clínica Universidad de Navarra — [Proyección de Hirtz](https://www.cun.es/diccionario-medico/terminos/proyeccion-hirtz): definición, técnica y diferenciación respecto de Towne.
+2. Clínica Universidad de Navarra — [Proyección de Towne](https://www.cun.es/diccionario-medico/terminos/proyeccion-towne): técnica AP axial/semiaxial y anatomía evaluada.
+3. E.S.E. Hospital Profesor Jorge Cavelier — [Manual de procedimientos para la toma de imágenes diagnósticas ionizantes](https://hospitalcajica.com.co/intranet/wp-content/uploads/2023/08/M-ADT-IMG-M-10-MANUAL-DE-PROCEDIMIENTOS-PARA-LA-TOMA-DE-IMAGENES-DIAGNOSTICAS-IONIZANTES.pdf): protocolo institucional de base de cráneo mediante submentovértice.
+4. Revista Médica Clínica Las Condes — [Manejo del trauma facial: una guía práctica](https://www.sciencedirect.com/science/article/pii/S0716864010705034): distingue Hirtz, Towne y Waters como proyecciones diferentes.
+
+**Decisión:** «Carrasquilla» se trata como denominación no verificable o posible error de transcripción del catálogo heredado. No hay base para afirmar que sea sinónimo de Hirtz, Towne ni otra técnica. Solo podría reactivarse si se aporta un protocolo institucional primario que describa la técnica con precisión.
