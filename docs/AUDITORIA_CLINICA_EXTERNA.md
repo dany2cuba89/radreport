@@ -162,3 +162,38 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 7. Canadian Association of Radiologists / Canadian Society of Thoracic Radiology — Cardiac CT Practice Guidelines, Part 2: Non-Coronary Imaging: planificación de intervenciones estructurales y TAVR. https://journals.sagepub.com/doi/10.1177/08465371241233228
 
 **Nota de alcance:** esta tanda no valida aún angio-TAC de aorta, carótidas, arterias pulmonares, vasos viscerales ni miembros; tampoco CT cardíaca para otras intervenciones estructurales.
+
+
+## Tanda 5 — CT craneal, perfusión, órbitas, peñascos y senos (CT)
+
+**Resultado:** 10 plantillas revisadas y corregidas.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `cf8d1d77-42b2-4917-ac71-f12888030d39` | TAC de cráneo simple | Se retiran afirmaciones normales precargadas y recomendaciones de alta/controles automáticos; se advierte que una CT normal no excluye isquemia temprana. |
+| `d0ece97e-97e6-4cf3-955e-6a87189c67d8` | TAC de cráneo espectral/dual energy | Se limita a reconstrucciones espectrales realmente adquiridas; se evita confundir mapas de yodo con perfusión o CTA. |
+| `759e759d-c52a-4048-92ca-3cf1e7d5c075` | TAC de perfusión cerebral (CTP) | Se eliminan volumen de cobertura y umbrales universales; se exige identificar software, mapas, calidad y limitaciones. Se aclara que CTP no debe retrasar reperfusión cuando no es necesaria. |
+| `a80b9f54-8323-4010-a535-6babea61cd23` | TAC de cráneo sin y con contraste | Se reserva a indicaciones seleccionadas; se excluye como protocolo rutinario de ictus o trauma y se evita recomendar tratamiento. |
+| `b74a6a9a-115d-4f28-9f39-d799e1580c8b` | TAC de cráneo con contraste | Se especifica el uso en indicaciones seleccionadas; una fase convencional no se presenta como venografía ni angiografía. |
+| `39006ba9-430a-4231-bf07-73255a8b3ab9` | TAC de macizo facial/órbitas sin contraste | Se centra en trauma óseo y órbita; se eliminan umbrales quirúrgicos y antibióticos automáticos. |
+| `a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1` | TAC de órbitas/macizo facial con contraste | Se limita a infección/masa y extensión de tejidos blandos; trauma óseo queda en plantilla sin contraste. |
+| `92639c7e-0464-4faf-9590-9a062f546ce9` | TAC de peñascos/mastoides HRCT | Se corrigen reconstrucciones y cobertura; se distingue ocupación inespecífica de criterios óseos y se indica RM-DWI cuando la pregunta sea colesteatoma residual. |
+| `fa0975c1-e460-4e61-b8c1-f1ddf0c35cad` | TAC de base de cráneo/silla turca (ósea) | Se elimina el diagnóstico de microadenoma por CT como si fuera fiable; se limita a anatomía ósea y se prioriza RM dedicada para lesión hipofisaria. |
+| `137ea584-7ecd-43e8-90b0-93cd2ffcc539` | TAC de senos paranasales sin contraste | Se restringe a enfermedad crónica/anatomía preoperatoria; se elimina la indicación de imagen para rinosinusitis aguda no complicada y tratamiento médico prescrito por el informe. |
+
+### Fuentes externas contrastadas
+
+1. ACR — Appropriateness Criteria, Head Trauma: CT craneal sin contraste para escenarios donde está indicada la imagen; no usar contraste rutinario en trauma craneal leve. https://acsearch.acr.org/docs/69481/Narrative
+2. ACR — Appropriateness Criteria, Cerebrovascular Diseases–Stroke and Stroke-Related Conditions: NCCT para excluir hemorragia y selección de CTA/CTP según escenario. https://acsearch.acr.org/docs/3149012/Narrative
+3. AHA/ASA — 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: imagen inicial, CTA/CTP, ventanas extendidas y límites de perfusión avanzada. https://www.ahajournals.org/doi/10.1161/STR.0000000000000513
+4. ASNR/ACR/SNIS — Imaging Recommendations for Acute Stroke and TIA Patients: protocolos de imagen vascular y perfusión, con variabilidad entre software y centros. https://www.asnr.org/wp-content/uploads/2021/08/Acute-Stroke.pdf
+5. Canadian Stroke Best Practices — Imaging Selection Criteria for Endovascular Therapy (6–24 h): uso de CTP automatizada y criterios de mismatch en escenarios seleccionados. https://www.strokebestpractices.ca/-/media/1-stroke-best-practices/acute-stroke-management/csbpr7-asm-box4c.pdf
+6. ACR — Practice Parameter for CT of the Head and Neck: adquisición y reconstrucciones de estudios craneales y temporales. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169
+7. ACR Accreditation Support — CT Adult Head and Neck Module (2026): cobertura, series y parámetros técnicos de huesos temporales y senos. https://accreditationsupport.acr.org/support/solutions/articles/11000049636-technique-parameters-and-anatomic-coverage-ct-adult-head-and-neck-module-revised-5-6-2026-
+8. ACR — Appropriateness Criteria, Orbits, Vision, and Visual Loss: CT orbitaria fina sin contraste para trauma óseo y evaluación de fracturas. https://acsearch.acr.org/docs/69486/Narrative/
+9. ACR — Appropriateness Criteria, Sinonasal Disease: no recomienda imagen en rinosinusitis aguda no complicada; CT sin contraste en planificación quirúrgica y otras indicaciones seleccionadas. https://acsearch.acr.org/docs/69502/narrative
+10. RadiologyInfo/ACR-RSNA — Sinonasal Disease: selección de CT/RM según enfermedad no complicada, complicación, masa o planificación quirúrgica. https://www.radiologyinfo.org/en/info/acs-sinonasal-disease
+11. ACR — Appropriateness Criteria, Neuroendocrine Imaging (Pituitary): RM de silla turca como estudio preferido; CT puede ser alternativa seleccionada y CT sin/con contraste no es estudio inicial de rutina. https://acsearch.acr.org/docs/69485/Narrative/
+12. Pituitary Society — International Consensus Guideline on Pituitary Incidentaloma (2025): RM con protocolo hipofisario para caracterización; CT no es sustituto rutinario de RM. https://www.nature.com/articles/s41574-025-01134-8
+
+**Nota de alcance:** siguen pendientes los protocolos CT de columna, pelvis, cuello, CBCT dental/ATM, colonografía, enterografía, urotac, mediastino, pared torácica, vasos, aorta y extremidades.
