@@ -1418,3 +1418,24 @@ Se revisan cuatro registros activos y se corrige una agrupación anatómica que 
 6. ACR Appropriateness Criteria, *Thoracic Aortic Aneurysm or Dissection—Treatment Planning and Follow-Up*: contempla MRA de tórax o de tórax-abdomen-pelvis según extensión conocida; no obliga a incluir runoff periférico. https://acsearch.acr.org/docs/3099659/Narrative/
 
 **Límites:** MRA TOF puede sobreestimar estenosis o simular oclusión por flujo lento/turbulento; deben revisarse las imágenes fuente y usar CTA/angiografía cuando la duda sea clínicamente decisiva. Las mediciones y clasificaciones dependen de cobertura y calidad. No se fijan umbrales universales de intervención, seguimiento de aneurisma ni revascularización en el texto de plantilla. Los protocolos renal (`f1a0c002-0002-4000-8000-000000000001`) y mesentérico (`f1a0c002-0002-4000-8000-000000000002`) continúan separados.
+
+
+## Tanda 51 — RM urológica y órbitas
+
+### 1. Separación de vejiga, uretra y próstata
+- `b02c677a-1a08-4248-b73d-53f6461e355c`: se elimina la mezcla vejiga/uretra/próstata y se redefine como **RM Multiparamétrica de Vejiga (VI-RADS)**. Los tres protocolos prostáticos ya existentes permanecen separados. Se limita VI-RADS a los casos en que se realiza RM con protocolo y calidad adecuados; se documenta TURBT/biopsia previa y se evita presentar VI-RADS como estadio histopatológico o reemplazo de cistoscopia/TURBT.
+- `f1a0c002-0003-4000-8000-000000000002`: nueva **RM Uretrográfica (Uretra y Lesiones Periuretrales)** para trauma pélvico/PFUI, estenosis posterior compleja seleccionada, divertículo, fístula, tumor o absceso. Se especifica que la RM es complementaria y no estudio inicial rutinario de toda estenosis.
+- La plantilla prostática `c98e4348-63e0-4360-b932-505b838aa283` y las plantillas de biopsia dirigida/vigilancia activa se mantienen independientes.
+
+### 2. RM de órbitas y vías ópticas
+- `df349bd7-629d-492a-b625-094ed43e031e`: se elimina el hallazgo normal prellenado y la recomendación automática de seguimiento/biopsia. Se estructura la evaluación por compartimentos: globo/contenido intraocular, nervio óptico por segmentos, vaina, quiasma, músculos (vientre y tendón), grasa, ápice, glándula lagrimal y extensión intracraneal incluida. El contraste y la ampliación cerebral se condicionan a la indicación.
+
+### Fuentes externas contrastadas
+1. ACR, *VI-RADS*: sistema estandarizado de adquisición e interpretación de RM vesical para estimar probabilidad de invasión muscular; su propia página recoge que la implementación y utilidad clínica continúan evolucionando. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/vi-rads
+2. EAU, *Muscle-invasive and Metastatic Bladder Cancer — Diagnostic Evaluation*: describe VI-RADS y su rendimiento, pero advierte que la práctica óptima y su incorporación rutinaria aún requieren evidencia; si se realiza RM para estadificación primaria, el consenso citado favorece antes de TURBT. https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/diagnostic-evaluation
+3. EAU, *Urethral Strictures — Diagnostic Evaluation*: RUG sigue siendo estudio ampliamente utilizado para localizar y medir estenosis; la RM puede aportar anatomía adicional y se considera complemento en estenosis posterior/lesiones asociadas. https://uroweb.org/guidelines/urethral-strictures/chapter/diagnostic-evaluation
+4. AUA, *Urethral Stricture Disease Guideline Amendment 2023*: recomienda confirmar y caracterizar estenosis mediante cistoscopia, RUG, VCUG o ecografía uretral; no establece RM como primera prueba universal. https://www.auajournals.org/doi/full/10.1097/JU.0000000000003482
+5. ACR, *Orbits, Vision, and Visual Loss*: RM de órbitas sin y con contraste es preferida para muchas patologías de tejidos blandos, nervio óptico y masas; la TC complementa cuando la pregunta es traumática/ósea o calcificación. https://acsearch.acr.org/docs/69486/Narrative
+6. ACR/ESUR/AdMeTech, *PI-RADS v2.1*: sistema prostático independiente para adquisición, interpretación y reporte; se conserva fuera de la plantilla vesical. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS
+
+**Límites:** VI-RADS estima probabilidad de invasión de muscular propia y no sustituye histología ni debe aplicarse si el protocolo/calidad no lo permite. La RM uretral no reemplaza RUG/VCUG o endoscopia en la evaluación habitual. La RM orbitaria debe responder a una pregunta clínica definida; no se fijan controles universales ni indicaciones automáticas de biopsia.
