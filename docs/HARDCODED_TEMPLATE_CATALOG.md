@@ -69,4 +69,4 @@ que existen exactamente 416 IDs únicos y cuatro secciones por registro.
 ## Auditoría clínica externa
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-A fecha de esta revisión hay 114/416 registros con revisión individual documentada (incluida la retirada de Carrasquilla por falta de respaldo verificable); quedan 302 por cotejar. El desglose por modalidad y las fuentes específicas están en el documento de auditoría. Los protocolos paraguas inactivos también requieren revisión para decidir si se eliminan, conservan como históricos o se sustituyen por protocolos separados. La integración en código no equivale a validación clínica.
+A fecha de esta revisión hay 119/416 registros con revisión individual documentada; quedan 297 por cotejar. La tanda CR 19 retiró cinco plantillas paraguas que mezclaban procedimientos o regiones anatómicas incompatibles. Las fuentes y decisiones por UUID están en el documento de auditoría. La integración en código no equivale a validación clínica.
