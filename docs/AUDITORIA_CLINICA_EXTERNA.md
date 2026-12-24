@@ -139,3 +139,26 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 10. American College of Surgeons — TQIP Best Practices Guidelines: Spine Injury: CT como modalidad inicial para trauma óseo de columna; RM para médula/tejidos neurales. https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf
 
 **Nota de alcance:** esta tanda no valida todavía las plantillas de CT de cráneo, cara/órbitas, columna, pelvis, cuello, corazón, vascular, colonografía, enterografía, mastoides ni extremidades.
+
+
+## Tanda 4 — CT cardíaca y vascular estructural (CT)
+
+**Resultado:** 3 plantillas revisadas y separadas por objetivo.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `53b6386f-6f3c-47db-ade4-6a5abae6a824` | Angio-TAC coronario (CCTA) | Se limita a anatomía coronaria y reporte CAD-RADS 2.0; se eliminan evaluación universal de válvulas, FEVI, orejuela y venas pulmonares. |
+| `3525bc4e-99fc-4609-8386-9df78b4e2d2a` | TAC de calcio coronario (CAC/Agatston) | Se separa la puntuación de calcio (sin contraste) de la angiografía; no se infiere estenosis ni ausencia de placa no calcificada. |
+| `66a8d05b-a506-4a97-b74a-b4e2bbf748d0` | Angio-TAC para planificación TAVI/TAVR | Se convierte en protocolo dedicado de raíz aórtica y accesos iliofemorales, con medidas de anillo, ostia coronarios, raíz y vasos de acceso; se elimina la mezcla con CAD-RADS y score CAC. |
+
+### Fuentes externas contrastadas
+
+1. SCCT — Interpretation and Reporting of Coronary CT Angiography (2026 update): consenso vigente de interpretación, limitaciones, carga de placa, estenosis y CAD-RADS 2.0. https://www.journalofcardiovascularct.com/article/S1934-5925(26)00480-6/fulltext
+2. SCCT/ACC/ACR/NASCI — CAD-RADS 2.0 (2022): categorías de estenosis, carga de placa P1–P4 y modificadores. https://www.jacc.org/guidelines/doi/10.1016/j.jcmg.2022.07.002
+3. ACR — Appropriateness Criteria, Chest Pain–Possible Acute Coronary Syndrome: selección de CCTA y limitaciones del score de calcio como prueba aislada en dolor torácico agudo. https://acsearch.acr.org/docs/69403/Narrative/
+4. SCCT/NASCI — Expert Consensus on Coronary CT Imaging of Atherosclerotic Plaque: documentación de carga de placa y puntuación CAC; distingue la cuantificación de calcio de la evaluación de estenosis. https://www.journalofcardiovascularct.com/article/S1934-5925(20)30474-3/fulltext
+5. SCCT — CT Imaging Before TAVI/TAVR: adquisición ECG-sincronizada de raíz aórtica, valoración del anillo, alturas coronarias y evaluación de accesos vasculares. https://www.jacc.org/doi/full/10.1016/j.jcmg.2018.12.003
+6. European Society of Cardiovascular Radiology (ESCR) — CT and MR Imaging Prior to TAVI: estandarización de adquisición, mediciones y reporte. https://link.springer.com/article/10.1007/s00330-019-06357-8
+7. Canadian Association of Radiologists / Canadian Society of Thoracic Radiology — Cardiac CT Practice Guidelines, Part 2: Non-Coronary Imaging: planificación de intervenciones estructurales y TAVR. https://journals.sagepub.com/doi/10.1177/08465371241233228
+
+**Nota de alcance:** esta tanda no valida aún angio-TAC de aorta, carótidas, arterias pulmonares, vasos viscerales ni miembros; tampoco CT cardíaca para otras intervenciones estructurales.
