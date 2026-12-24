@@ -109,3 +109,33 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 8. ACR Manual on Contrast Media: cribado individual de antecedentes y factores de riesgo; evita restricciones o premedicación por alergias no relacionadas sin indicación. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
 
 **Nota de alcance:** esta tanda no valida aún las otras plantillas CT de tórax, cráneo, columna, pelvis, vascular, colonografía, cuello, corazón ni extremidades.
+
+
+## Tanda 3 — TAC torácica (CT)
+
+**Resultado:** 7 plantillas torácicas revisadas y corregidas.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `67323a6b-6fc2-483b-8174-d6966cff554d` | TAC de tórax urgente (trauma) | Se diferencia CT simple de CT contrastada según sospecha; se elimina la prescripción automática de toracostomía/descompresión y se centra el informe en lesiones demostrables y comunicación crítica. |
+| `09ec57ae-3d1c-4035-b992-0630996ca8f1` | TAC de baja dosis para cribado | Se restringe a cribado en asintomáticos elegibles y a Lung-RADS; se eliminan recomendaciones de Fleischner y criterios no propios del cribado. |
+| `3828ab9d-5ef6-4bc7-b133-d49928c88fbc` | Nódulo pulmonar incidental | Se separa del cribado y se limita Fleischner a adultos/contextos incluidos en la guía; se eliminan Lung-RADS y recomendaciones universales. |
+| `007085d3-2add-451e-b107-53f2939a2814` | HRCT (EPID/vía aérea) | Se separa de seguimiento de nódulos; se ajustan cortes finos, inspiración y uso selectivo de prono/espiración; se elimina el intervalo fijo de 6–12 meses. |
+| `8427e723-1925-4a85-aad6-5ed42a56ad34` | TAC de tórax simple convencional | Se separa de HRCT y se explicita que el estudio sin contraste no caracteriza de forma fiable todos los vasos. |
+| `af7826a3-bdcb-4386-8167-d1956bbcc918` | TAC de tórax con contraste IV (fase única) | Se elimina la adquisición simple + contrastada de rutina; se registra fase según indicación. |
+| `9141f885-5762-4b37-84a4-e1e9aef25a50` | TAC de tórax oncológico con contraste | Se separa de angio-TAC pulmonar; se reserva RECIST para evaluación seriada y se elimina Deauville fuera de linfoma. |
+
+### Fuentes externas contrastadas
+
+1. ACR — Practice Parameter for the Performance of Thoracic CT: objetivos, indicaciones, evaluación anatómica y documentación de CT torácica. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=13
+2. ACR — Practice Parameter for HRCT of the Lungs: cortes finos, algoritmo de alta frecuencia, adquisición inspiratoria y uso selectivo de prono/espiración; el contraste suele aportar poco en enfermedad pulmonar difusa. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=83&ReleaseId=2
+3. ACR — Lung-RADS v2022: categorías y manejo de hallazgos en cribado de cáncer pulmonar. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS
+4. USPSTF — Lung Cancer Screening: población elegible y cribado anual mediante LDCT, con decisión compartida y balance de beneficios/daños. https://uspstf.ahrq.gov/uspstf/recommendation/lung-cancer-screening
+5. CHEST — ACR Lung-RADS v2022 Assessment Categories and Management Recommendations: detalles de categorías y manejo de hallazgos de cribado. https://journal.chestnet.org/article/S0012-3692(23)05673-8/fulltext
+6. RSNA/Fleischner Society — Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images (2017): seguimiento de nódulos incidentales y ámbito de aplicación. https://pubs.rsna.org/doi/pdf/10.1148/radiol.2017161659
+7. NCBI Bookshelf — CT Diagnosis and Management of Focal Lung Disease: resumen de umbrales y seguimiento Fleischner, incluidos nódulos sólidos y subsólidos. https://www.ncbi.nlm.nih.gov/books/NBK553863/
+8. Society of Thoracic Surgeons — Follow-Up of Lung Nodules: recuerda que Fleischner aplica a nódulos incidentales fuera del cribado y que el riesgo individual importa. https://www.sts.org/follow-lung-nodules
+9. ACR — Appropriateness Criteria, Major Blunt Trauma (2025): diferencia el valor de CT simple y contrastada en trauma torácico, especialmente para lesión vascular. https://www.jacr.org/article/S1546-1440(26)00057-8/pdf
+10. American College of Surgeons — TQIP Best Practices Guidelines: Spine Injury: CT como modalidad inicial para trauma óseo de columna; RM para médula/tejidos neurales. https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf
+
+**Nota de alcance:** esta tanda no valida todavía las plantillas de CT de cráneo, cara/órbitas, columna, pelvis, cuello, corazón, vascular, colonografía, enterografía, mastoides ni extremidades.
