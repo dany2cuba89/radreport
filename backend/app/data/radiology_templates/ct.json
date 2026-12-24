@@ -383,7 +383,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC cardíaco con contraste yodado, sincronización ECG y adquisición prospectiva diastólica; cobertura cardíaca completa con evaluación de coronarias, cámaras, válvulas aórtica y mitral, aurícula izquierda y venas pulmonares, aorta ascendente. Reconstrucciones multiplanares, 3D y análisis de función ventricular.",
+        "placeholder": "Angio-TAC coronaria (CCTA) con contraste yodado y sincronización ECG. Registrar modalidad de sincronización (prospectiva/retrospectiva/volumétrica), frecuencia y ritmo cardíacos relevantes, calidad diagnóstica, cobertura, técnica de contraste y reconstrucciones utilizadas. La selección de fase y parámetros depende del equipo, frecuencia cardíaca y protocolo local. No asumir que se realizó score de calcio, perfusión, evaluación funcional ventricular, venas pulmonares ni protocolo TAVI si no fueron adquiridos específicamente.",
         "order": 0
       },
       {
@@ -391,7 +391,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Coronarias: [score de calcio ... / estenosis ...]. Aorta ascendente de ... mm sin dilatación aneurismática. Válvula aórtica [tricúspide/bicúspide con calcificación grado ...], área estimada ... cm2; válvula mitral sin calcificación significativa. Aurícula izquierda de volumen ... mL; orejuela izquierda sin trombo. Venas pulmonares con drenaje normal a la aurícula izquierda. FEVI ...% sin trastorno de motilidad; pericardio sin derrame.",
+        "placeholder": "Describir por separado tronco coronario izquierdo, descendente anterior y ramas, circunfleja y ramas, coronaria derecha y dominancia. Para cada segmento evaluable: placa (calcificada, no calcificada o mixta), extensión, estenosis máxima estimada y calidad/limitaciones. Registrar segmentos no evaluables y artefactos. Informar CAD-RADS conforme a la versión vigente cuando el estudio sea técnicamente adecuado. Añadir hallazgos cardíacos, aórticos o extracardíacos solo si fueron evaluados y son pertinentes. El score de calcio no se infiere de la CCTA si no se adquirió una serie sin contraste dedicada.",
         "order": 1
       },
       {
@@ -399,7 +399,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Corazón estructural normal; CAD-RADS 0-1 / Aorta ascendente borderline ... mm / Estenosis aórtica moderada con calcio valvular ...]; [planificación de TAVI con diámetros anulares ... mm / ausencia de trombo en orejuela].",
+        "placeholder": "Resumir presencia y distribución de aterosclerosis coronaria, estenosis máxima y CAD-RADS (con modificadores aplicables) cuando proceda. Señalar limitaciones que afecten la clasificación. No incluir diámetros anulares TAVI, análisis de orejuela, venas pulmonares ni score de calcio dedicado salvo adquisición e indicación específica.",
         "order": 2
       },
       {
@@ -1394,7 +1394,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enterotac (enterografía por TAC) con preparación oral de contraste negativo o neutro (polietilenglicol o manitol, 1,5-2 L) y fase de enterografía portal con contraste yodado 60-80 min postingesta o fase enterográfica tardía; adquisición en decúbito con cortes de 1 mm y reconstrucciones MPR, MIP y enterográficas; sin contraste si está contraindicado.",
+        "placeholder": "Enterografía por TAC con ayuno y contraste oral neutro para lograr distensión uniforme del intestino delgado. Registrar agente, volumen administrado, duración de ingesta, tolerancia y calidad de distensión. Los regímenes varían por institución; como referencia ACR, la ingesta suele distribuirse durante 30–60 min y la adquisición comenzar aproximadamente 45–70 min después de iniciar la ingesta (ajustar en anatomía gastrointestinal modificada). Administrar contraste IV y seleccionar fase según protocolo local e indicación. Registrar reconstrucciones y limitaciones; no usar un retardo fijo universal.",
         "order": 0
       },
       {
@@ -1402,7 +1402,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distensión adecuada de yeyuno e íleon hasta íleon terminal. Asas intestinales de pared fina (<3 mm) con realce mucoso homogéneo; [engrosamiento segmentario de íleon distal de ... mm con hiperrealce y signos de actividad / estenosis con dilatación preestenótica / fístula enterocutánea / colección / signo del peinado / afectación discontinua]. Mesenterio con [adenopatías reactivas / grasa trabeculada / vasa recta prominentes]. No dilatación patológica del intestino delgado proximal. Colon de aspecto conservado. No líquido libre ni abscesos.",
+        "placeholder": "Valorar distensión y segmentos efectivamente visualizados. Describir por segmento la pared (grosor, realce, estratificación), extensión longitudinal, hiperemia/hipervascularidad mesentérica, grasa mesentérica, úlceras, estenosis y dilatación preestenótica, fístulas, abscesos, obstrucción y complicaciones. Registrar hallazgos extraintestinales y limitaciones por distensión o movimiento. No afirmar normalidad de segmentos no adecuadamente distendidos.",
         "order": 1
       },
       {
@@ -1410,7 +1410,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Enterotac compatible con enfermedad de Crohn activa, estenosante o penetrante en ... (score MaRIA ...) / Enterotac sin hallazgos de inflamación intestinal]. Sin complicaciones agudas como obstrucción o perforación.",
+        "placeholder": "Resumir localización, extensión y actividad de los hallazgos inflamatorios, estenosis o complicaciones penetrantes. Usar índices (p. ej., MaRIA) únicamente si se dispone de los elementos necesarios y el método está validado para el contexto; no asignar puntuaciones automáticamente.",
         "order": 2
       },
       {
@@ -1908,7 +1908,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Urotac (TAC de tracto urinario) en fases simple (cálculos), nefrográfica (70-100 s) y excretora (8-12 min) con contraste yodado, y posible fase arterial; cortes de 0,6-1 mm, MPR, MIP y reconstrucciones 3D del árbol urinario. Hidratación previa y furosemida opcional para la fase excretora.",
+        "placeholder": "Uro-TAC para hematuria o evaluación urotelial. Registrar las fases realmente adquiridas (sin contraste, nefrográfica, excretora u otras), cobertura, calidad de opacificación del sistema colector/uréteres, reconstrucciones y limitaciones. La selección de fases, el retardo excretor, hidratación y uso de diurético dependen de la indicación, función renal, anatomía y protocolo institucional; no son parámetros universales. Diferenciar este protocolo de CT para litiasis sin contraste.",
         "order": 0
       },
       {
@@ -1916,7 +1916,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones de tamaño, posición y contorno normales, con nefrograma simétrico; no se observan [litiasis renal derecha ... mm en cáliz o uréter / hidronefrosis grado ... / quistes simples / masa renal con realce ... / cistitis / engrosamiento urotelial]. Árbol excretor: pelvis y cálices con eliminación simétrica [o retraso excretor / defecto de repleción]. Uréteres permeables sin dilatación. Vejiga distendida con pared fina y sin lesiones endoluminales. No adenopatías retroperitoneales. La fase excretora confirma permeabilidad ureteral.",
+        "placeholder": "Riñones: tamaño, parénquima, lesiones, litiasis y realce según fases disponibles. Sistema colector y uréteres: grado de opacificación, defectos de repleción, engrosamiento, estenosis, dilatación o lesión focal; indicar segmentos no opacificados/no evaluables. Vejiga: distensión, pared y lesiones endoluminales. Describir ganglios y hallazgos extraurológicos pertinentes. No afirmar permeabilidad de todo el trayecto ureteral si existen segmentos no opacificados.",
         "order": 1
       },
       {
@@ -1924,7 +1924,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Urotac sin litiasis ni signos de obstrucción urinaria / Litiasis ureteral ... mm con hidronefrosis grado ... / Tumor urotelial ... / Quiste renal Bosniak I]. [Función renal conservada bilateral].",
+        "placeholder": "Responder a la indicación (hematuria/lesión urotelial, litiasis u obstrucción) con localización y extensión. Diferenciar hallazgos demostrados de segmentos no evaluables por falta de opacificación. Clasificar lesiones quísticas con Bosniak solo si el protocolo y las imágenes cumplen los requisitos de la versión aplicable.",
         "order": 2
       },
       {
@@ -2309,7 +2309,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax completo con fase simple sin contraste y fase con contraste yodado (80-100 mL, portal a los 60-70 s o arterial según indicación), cortes de 1-1,5 mm, reconstrucciones axiales, coronales y sagitales, ventana pulmonar, mediastínica y ósea. Se registra el protocolo y la fase.",
+        "placeholder": "TAC de tórax con contraste intravenoso en la fase indicada por la pregunta clínica. Registrar si se adquirió únicamente fase contrastada o alguna fase adicional, región anatómica cubierta, momento/fase de adquisición, parámetros de contraste y reconstrucción. La fase arterial pulmonar para TEP requiere protocolo de angio-TAC específico; no se presupone en el estudio torácico contrastado rutinario. No fijar volumen de contraste, retardo ni grosor de corte como universales.",
         "order": 0
       },
       {
@@ -2317,7 +2317,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase simple: [sin alteraciones / calcificaciones / nódulo]. Fase contrastada: [nódulo pulmonar de ... mm con realce leve / masa pulmonar con realce heterogéneo / adenopatías mediastínicas e hiliares ... mm con realce / derrame pleural / engrosamiento pleural]. Mediastino: aorta y tronco pulmonar de calibre normal; arterias pulmonares permeables [o defectos de repleción]. Tráquea y bronquios permeables; parénquima sin infiltración fuera de ... . Corazón de tamaño normal; pericardio sin derrame. No lesiones óseas líticas.",
+        "placeholder": "Describir pulmones, vías aéreas, pleuras, mediastino, hilios, corazón, grandes vasos, pared torácica y estructuras óseas incluidas según la indicación. Caracterizar lesiones por localización, dimensiones y rasgos relevantes. Evaluar permeabilidad vascular solo en los vasos y con la calidad/fase que permitan hacerlo; no excluir TEP mediante un estudio que no tenga protocolo y opacificación pulmonar adecuados. No consignar una fase simple si no fue adquirida.",
         "order": 1
       },
       {
@@ -2325,7 +2325,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de tórax simple y contrastado sin neoplasia ni adenopatías / nódulo o masa pulmonar ... con adenopatías mediastínicas ... (estadio) / derrame pleural ... a considerar / neumonía con realce heterogéneo]. [TNM si oncología]",
+        "placeholder": "Sintetizar los hallazgos relevantes para la indicación clínica. Diferenciar hallazgos incidentales de los relacionados con la pregunta clínica. Si la fase o calidad no permite responder una pregunta vascular específica, explicitar la limitación en lugar de emitir una conclusión negativa.",
         "order": 2
       },
       {
@@ -2357,7 +2357,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax con contraste yodado en fase arterial y portal según indicación: angio-TAC pulmonar con bolus tracking en tronco pulmonar o TAC oncológico con fase portal a 60-70 s; cortes de 1 mm, reconstrucciones MIP, MPR, 3D vascular y ventana mediastínica y pulmonar. Cubre de vértice a diafragma.",
+        "placeholder": "TAC torácica para estadificación o seguimiento oncológico, con contraste intravenoso cuando esté indicado. Registrar cobertura, fase realmente adquirida, técnica de contraste y reconstrucciones. La angio-TAC pulmonar para sospecha de TEP es un protocolo separado y no debe mezclarse con el protocolo oncológico rutinario. Documentar comparación con estudios previos y cualquier limitación técnica.",
         "order": 0
       },
       {
@@ -2365,7 +2365,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC: [defecto de repleción en arteria pulmonar lobar o segmentaria derecha ... / sin tromboembolia]. Aorta torácica sin disección; tronco pulmonar ... mm; VD/VI ... . Oncológico: [masa pulmonar ... mm / adenopatías mediastínicas paratraqueales ... mm / nódulos pulmonares múltiples / derrame pleural / invasión vascular / realce hepático focal]. Parénquima [sin consolidación / atelectasia / linfangitis]. Huesos sin lesiones líticas. Corazón y pericardio normales.",
+        "placeholder": "Describir tumor primario (localización, dimensiones y extensión), relación con estructuras adyacentes, ganglios por estación y eje corto, nódulos pulmonares, pleura, pared torácica, huesos y hallazgos en órganos incluidos en la cobertura. Comparar lesiones diana/no diana con estudio previo cuando se realice evaluación de respuesta. No incluir hallazgos de TEP ni parámetros VD/VI como parte obligatoria del protocolo oncológico; valorar vasos solo según la fase disponible.",
         "order": 1
       },
       {
@@ -2373,7 +2373,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Angio-TAC pulmonar positiva para TEP / negativa / TAC oncológico con enfermedad ... estadio ... / sin evidencia de neoplasia ni tromboembolia]. [Deauville o RECIST si control]",
+        "placeholder": "Resumir extensión torácica de la enfermedad y cambios respecto al estudio comparativo. Aplicar RECIST 1.1 solo cuando exista evaluación formal de respuesta y lesiones medibles; Deauville corresponde a evaluación metabólica PET, no a la TAC anatómica convencional. No declarar ausencia de TEP salvo que se haya realizado una angio-TAC pulmonar adecuada.",
         "order": 2
       },
       {
