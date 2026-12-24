@@ -66,6 +66,7 @@ const sectionSchema = z.object({
   label: z.string(),
   required: z.boolean().default(false),
   content: z.string().default(""),
+  placeholder: z.string().optional(),
   order: z.number().default(0),
 });
 
@@ -302,6 +303,7 @@ export function StudyEditorPage() {
         content: study.structured_data && Object.prototype.hasOwnProperty.call(study.structured_data, s.id)
           ? String(study.structured_data[s.id] ?? "")
           : (s.default_text || ""),
+        placeholder: s.placeholder || "",
         order: idx,
       }));
       setValue("sections", sectionsData);
@@ -494,6 +496,7 @@ export function StudyEditorPage() {
         label: s.label,
         required: s.required,
         content: s.default_text || "",
+        placeholder: s.placeholder || "",
         order: idx,
       }));
       setValue("sections", newSections);
@@ -1482,7 +1485,7 @@ export function StudyEditorPage() {
                         {...register(`sections.${index}.content`)}
                         rows={4}
                         className="w-full px-3 py-2 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 resize-y font-medium"
-                        placeholder="Contenido de la sección..."
+                        placeholder={section.placeholder || "Contenido de la sección..."}
                       />
                       {errors.sections?.[index]?.content && (
                         <p className="mt-1 text-sm text-red-600">{errors.sections[index].content.message}</p>
