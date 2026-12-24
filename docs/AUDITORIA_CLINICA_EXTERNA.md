@@ -387,3 +387,26 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 3. Radiology Clinics / RSNA — Imaging of Chest Wall Trauma and Reconstruction: evaluación de fracturas, fijación, mallas y complicaciones posquirúrgicas. https://pubs.rsna.org/doi/10.1148/rg.2021200122
 
 **Nota de alcance:** con esta tanda queda revisado el grupo CT activo. Los 10 registros CT inactivos deben conservarse solo como historial/paraguas; no se presentan como protocolos clínicamente validados.
+
+
+## Tanda 11 — Radiografía dental intraoral y panorámica (DX)
+
+**Resultado:** 5/5 plantillas DX revisadas y separadas por indicación.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `252520e0-810c-4b2e-913c-8b553252751b` | Ortopantomografía general | Se eliminan parámetros universales de kVp/mA/tiempo; se limita la interpretación a estructuras visibles y se evita diagnosticar sinusitis/ATM por panorámica. |
+| `5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9` | Ortopantomografía para dentición mixta/erupción | Se separa de panorámica general; se retira la asignación de clase esquelética I/II/III, que no se determina con panorámica. |
+| `a318c600-0c80-422b-a85c-b1baee8ab841` | Periapical diagnóstica de pieza sintomática | Se centra en una pieza/región y hallazgos visibles; no diagnostica vitalidad pulpar ni absceso por imagen aislada. |
+| `d99b501b-6241-453f-9736-bf059f314ede` | Periapical de control endodóntico | Se exige comparación con estudio basal y evolución temporal; se elimina CBCT de rutina y profilaxis antibiótica automática. |
+| `9a5a150a-9df7-431f-aa7f-80d19dacefed` | Bitewing para caries/cresta alveolar | Se limita a superficies proximales y hueso crestal; la frecuencia depende del riesgo de caries y no de un intervalo universal. |
+
+### Fuentes externas contrastadas
+
+1. FDA — The Selection of Patients for Dental Radiographic Examinations: selección según historia, examen clínico, etapa dentaria y riesgo; intervalos de bitewing individualizados. https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/selection-patients-dental-radiographic-examinations
+2. ADA/AAOMR — Patient Selection for Dental Radiography and Cone-Beam CT (2026): examen clínico previo, selección individual de periapical, bitewing, panorámica y CBCT; evitar screening radiográfico rutinario. https://www.sciencedirect.com/science/article/pii/S2212440325013252
+3. American Dental Association — X-Rays/Radiographs: recomendaciones actualizadas de selección y protección radiológica para imagen dental 2D/3D. https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs
+4. European Society of Endodontology — S3 Clinical Practice Guideline on Treatment of Pulpal and Apical Disease: periapical con técnica de paralelismo, correlación clínica y seguimiento de curación endodóntica. https://onlinelibrary.wiley.com/doi/full/10.1111/iej.13974
+5. AAE/AAOMR — 2025 Update on CBCT in Endodontics: la radiografía periapical sigue siendo parte esencial de evaluación; CBCT limitado solo ante signos/síntomas contradictorios o pregunta compleja no resuelta. https://www.oooojournal.net/article/S2212-4403(25)01213-1/fulltext
+
+**Nota de alcance:** esta tanda cubre DX completo. La panorámica y las intraorales no deben usarse como sustituto de CBCT/CT cuando la pregunta tridimensional lo requiera, ni CBCT para caries rutinaria.
