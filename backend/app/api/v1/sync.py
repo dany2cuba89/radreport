@@ -10,7 +10,7 @@ from sqlalchemy.orm import selectinload
 
 from app.auth import get_current_active_user
 from app.database import get_db
-from app.models import Study, Template, Patient, OfflineQueue, User, StudyStatus, Modality
+from app.models import Study, Template, Patient, OfflineQueue, User, UserRole, StudyStatus, Modality
 from app.schemas import SyncRequest, SyncResponse, StudyResponse, TemplateResponse, PatientResponse
 from app.services.template_catalog import list_builtin_templates
 
