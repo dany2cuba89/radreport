@@ -410,6 +410,10 @@ export function TemplatesPage() {
                               <label className="block text-xs font-medium text-slate-600 mb-1">Texto por defecto</label>
                               <textarea {...register(`sections.${index}.default_text`)} rows={2} className="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary-500" placeholder="Texto predefinido para esta sección..." />
                             </div>
+                            <div>
+                              <label className="block text-xs font-medium text-slate-600 mb-1">Guía / placeholder (no se inserta en el informe)</label>
+                              <textarea {...register(`sections.${index}.placeholder`)} rows={3} className="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-primary-500" placeholder="Indicaciones para redactar esta sección..." />
+                            </div>
                             <button type="button" onClick={() => remove(index)} className="mt-2 text-red-600 hover:text-red-800 text-sm font-medium flex items-center gap-1">
                               <Trash2 size={16} />
                               Eliminar sección
