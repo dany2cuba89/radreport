@@ -900,7 +900,6 @@ async def duplicate_study(
         selectinload(Study.patient),
         selectinload(Study.author),
         selectinload(Study.reviewer),
-        selectinload(Study.template)
     ).where(Study.id == study_id)
     result = await db.execute(query)
     study = result.scalar_one_or_none()
@@ -938,7 +937,6 @@ async def duplicate_study(
         selectinload(Study.patient),
         selectinload(Study.author),
         selectinload(Study.reviewer),
-        selectinload(Study.template)
     ).where(Study.id == new_study.id)
     result = await db.execute(query)
     new_study = result.scalar_one()
