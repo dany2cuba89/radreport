@@ -4030,28 +4030,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-RM Aorta Torácica / Abdominal / Ilíacas / Runoff (plantilla paraguas retirada)",
+    "name": "Angio-RM Aorta Torácica / Abdominal / Ilíacas / Runoff (histórica, inactiva)",
     "modality": "MR",
     "id": "21d2bc17-7cd7-446f-890e-211b2ed24179",
-    "body_part": "AORTA",
+    "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Registro histórico inactivo: mezclaba aortografía torácica/abdominal con angiografía de miembros inferiores. Sustituida por plantilla aórtica dedicada y runoff periférico independiente.",
+    "description": "Registro histórico inactivo conservado sin alterar su contenido clínico original. Agrupaba aorta torácica/abdominal, ilíacas y runoff; sustituido por protocolos de aorta y runoff independientes.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angio-RM de aorta con cobertura definida por la indicación (torácica, abdominal o toracoabdominal), secuencias anatómicas y angiográficas 3D con/sin contraste según función renal, contraindicación y protocolo local. ECG-gating para raíz/aorta ascendente cuando sea relevante; documentar cobertura, contraste, calidad y limitaciones."
+        "text": "Angio-RM de aorta torácica/abdominal, ilíacas y runoff con secuencias 3D con/sin contraste."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Aorta por segmentos incluidos: raíz, senos, unión sinotubular, ascendente, arco, descendente torácica, hiato, suprarrenal e infrarrenal. Diámetros máximos medidos perpendicularmente al eje central [mm] y nivel exacto. Aneurisma, flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, inflamación y ramas supraaórticas/viscerales/renales solo si cubiertas. Extensión y complicaciones [ ]."
+        "text": "Aorta y ramas ilíaco-femorales de calibre normal, sin aneurisma, disección, estenosis significativa ni oclusión. Runoff distal permeable bilateralmente. Sin fístula ni malformación vascular."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Aortopatía [tipo] en [segmento], diámetro máximo [mm], extensión [ ], ramas afectadas [ ], complicaciones [ ]. Segmentos no cubiertos/no valorables [ ]."
+        "text": "Angio-RM aorta/runoff: [Normal / Aneurisma / Disección / Estenosis / Oclusión / Enfermedad arterial periférica]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con estudios previos y modalidad complementaria según sospecha y urgencia. Seguimiento o valoración especializada según diámetro, crecimiento, etiología y contexto clínico; no aplicar umbrales universales ni indicar cirugía automáticamente."
+        "text": "Vascular. Confirmar con angio-TAC/angiografía convencional si hallazgo intervenible; control de factores de riesgo."
       }
     },
     "sections": [
@@ -4060,7 +4060,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [aneurisma / disección / síndrome aórtico agudo / coartación / vasculitis / seguimiento / otra]. Cobertura [torácica / abdominal / toracoabdominal] y límites anatómicos [ ]. Secuencias anatómicas T1/T2/bSSFP y angiografía 3D [CE-MRA / no contrastada]; ECG-gating [sí/no] para raíz/ascendente; contraste, temporización, respiración, reconstrucciones y calidad [ ].",
+        "placeholder": "ARM de aorta torácica, abdominal, ilíacas y runoff femoropoplíneo distal en 3-4 estaciones con secuencias 3D T1 angio GR por estación, contraste EV en bolo y sustracción; adquisición sin ECG-gating en abdomen y con gatillo si se evalúa raíz. MIP, VR, CPR y cortes fuente.",
         "order": 0
       },
       {
@@ -4068,7 +4068,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir por segmentos incluidos y medir diámetros en plano perpendicular al eje central: raíz/senos, unión sinotubular, ascendente, arco, descendente, hiato, suprarrenal e infrarrenal [solo los cubiertos]. Pared: flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, realce/inflamación [ ]. Ramas y vasos de salida incluidos [ ]. Relación con estructuras, complicaciones y comparación [ ].",
+        "placeholder": "Diámetros aórticos torácico [mm], abdominal suprarrenal/infrarrenal/ostial [mm]; aneurisma sacular o fusiforme [no/sí, tamaño]; trombo mural y variantes de arco [...]. Origen de renales, tronco celíaco y mesentérica superior [...]. Ilíacas y femorales comunes/profundas/superficiales con estenosis u oclusión segmentaria [...]. Colaterales por hipogástricas [...]. Calidad diagnóstica [...]; artefacto de susceptibilidad por material dental/metálico.",
         "order": 1
       },
       {
@@ -4076,7 +4076,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Aortopatía [ ], segmento [ ], diámetro máximo [mm] y método/plano de medición [ ]; extensión [ ]; ramas [ ]; complicaciones [ ]. Limitaciones y segmentos no cubiertos [ ].",
+        "placeholder": "Aneurisma aórtico [presente/ausente, Ø máximo mm]; enfermedad oclusiva iliofemoral [TASC II A/B/C/D]; sin disección [confirmado/no valorable].",
         "order": 2
       },
       {
@@ -4084,7 +4084,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparación con estudios previos con técnica comparable. Si sospecha de síndrome aórtico agudo o complicación, comunicación urgente y modalidad confirmatoria según disponibilidad/protocolo; seguimiento individualizado por equipo vascular/cardiovascular.",
+        "placeholder": "Vigilancia del aneurisma con ecografía/TC según diámetro; estudio preoperatorio si ≥55 mm o sintomático; correlación cardiovascular.",
         "order": 3
       }
     ],
@@ -4092,7 +4092,7 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "clinical_split_v2"
+    "content_source": "content_v2"
   },
   {
     "name": "Angio-RM de Troncos Supraaórticos (Carótidas y Vertebrales)",
