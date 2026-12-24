@@ -132,6 +132,6 @@ async def delete_template(
     if not template or template.created_by is None:
         raise HTTPException(status_code=404, detail="Plantilla personalizada no encontrada")
 
-    await db.delete(template)
+    template.is_active = False
     await db.commit()
 
