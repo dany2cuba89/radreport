@@ -898,3 +898,29 @@ La cuantificación de calcio valvular sin contraste queda como componente opcion
 5. ACR — *Manual on Contrast Media*, apartado de contraste enteral neutro. Explica su función para distensión luminal y evaluación del realce mural en enterografía. https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf
 
 **Alcance pendiente:** esta tanda no valida el resto de plantillas CT ni equivale a una auditoría completa de la modalidad. Continúa pendiente revisar los protocolos vasculares, neuro-CT, musculoesqueléticos, colonografía y las plantillas obstétricas/vasculares de US. Las referencias de consenso no sustituyen la revisión de cada plantilla y del protocolo local.
+
+
+## Tanda 27 — HRCT pulmonar y protocolos CT vasculares
+
+**Resultado:** siete plantillas activas corregidas individualmente. Se corrigieron errores de contenido y se retiraron afirmaciones que podían sobreinterpretar lo que una adquisición CT permite concluir.
+
+### Correcciones
+- **HRCT pulmonar / EPID / pequeña vía aérea** (`007085d3-2add-451e-b107-53f2939a2814`): la plantilla estaba escrita como seguimiento de nódulo pulmonar. Se reemplazó por evaluación de patrón intersticial y enfermedad de pequeña vía aérea, con series inspiratorias y espiratorias/pronas solo cuando la indicación lo requiera y se hayan adquirido. Se aclara que no es plantilla de seguimiento de nódulos.
+- **Angio-TAC aortoilíaca/femoropoplítea** (`5c095ef1-59a4-4d2b-8b91-38ef4571b114`): se limita la interpretación a los segmentos incluidos; runoff tibial/pedal no se presupone. Se eliminó Rutherford como clasificación derivable de CTA, porque es una clasificación clínica.
+- **Angio-TAC de aorta abdominal** (`dd8a2d08-82af-41cc-9a20-1613700bea82`): se corrigió el protocolo de endoprótesis: las fases deben elegirse según la pregunta y vigilancia; una fase arterial aislada no excluye todas las endofugas. Se añadió medición ortogonal/centerline y comparación del saco. Crawford no se aplica a aneurisma abdominal aislado.
+- **Angio-TAC de aorta torácica** (`98e0af4b-721c-4a43-8275-c1b054547599`): se eliminaron límites universales de normalidad de diámetro (<40/<35 mm) sin contexto; se exige medición ortogonal, registro de cobertura y extensión evaluada. Se diferencia protocolo torácico de evaluación completa de síndrome aórtico.
+- **Angio-TAC de vasos supraaórticos** (`e0414a93-5dfb-46ee-ab68-be7dff2f671e`): se amplió la descripción de cobertura y se especificó medición NASCET con referencia distal; se evita concluir significación hemodinámica únicamente por CTA.
+- **Angio-TAC cerebral** (`212c4a66-08c3-4d3f-8e4a-e8cfc9aeb114`): se eliminó la afirmación de que una CTA arterial excluye trombosis de senos durales (requiere CTV/MRV). ASPECTS no se asigna a partir de la CTA aislada, sino de la evaluación parenquimatosa correspondiente.
+- **Angio-TAC pulmonar** (`c3dd6123-8fe4-4c65-b5b0-de9bfd9e78a7`): se eliminaron velocidad y umbral de bolo como universales; se requiere informar calidad de opacificación y segmentos diagnósticos/no evaluables. Qanadli queda opcional, no requisito.
+
+### Fuentes externas contrastadas
+1. ACR–SPR–STR, *Practice Parameter for the Performance of High-Resolution CT (HRCT) of the Lungs*. Define HRCT como estudio de enfermedad pulmonar difusa, describe inspiración completa y adquisiciones espiratorias/pronas según la indicación, no seguimiento de nódulos. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=83&ReleaseId=2
+2. ACR–ASNR–SPR, *Practice Parameter for the Performance of CTA of the Head and Neck*. Enumera indicaciones arteriales (aneurisma, ictus, estenosis, disección, vasculopatía y trauma) y exige justificar exposición y cobertura. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=72&ReleaseId=2
+3. ACR Appropriateness Criteria, *Cerebrovascular Disease*. Distingue CTA para enfermedad arterial de CTV para trombosis venosa de senos durales. https://acsearch.acr.org/docs/69478/Narrative/
+4. ACR Appropriateness Criteria, *Abdominal Aortic Aneurysm or Dissection—Interventional Planning and Follow-Up, Update 2025*. Describe CTA de fase única, bifásica o trifásica según pregunta, reconstrucciones 3D/centerline y evaluación de endoprótesis. https://www.jacr.org/article/S1546-1440%2826%2900077-3/pdf
+5. ACR Appropriateness Criteria, *Thoracic Aorta Interventional Planning and Follow-Up*. Describe la utilidad de fases sin contraste, arterial y tardía para evaluar endoprótesis y endofugas, según indicación. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=237
+6. ACR Appropriateness Criteria, *Suspected Acute Aortic Syndrome*. CTA torácica o CTA de tórax/abdomen/pelvis se selecciona según sospecha y extensión; no es correcto presuponer que una cobertura torácica aislada excluye enfermedad distal. https://acsearch.acr.org/docs/69402/narrative/
+7. NASCET, *North American Symptomatic Carotid Endarterectomy Trial*. El porcentaje de estenosis carotídea se calcula comparando el diámetro mínimo luminal con el diámetro de referencia de la carótida interna distal normal. https://pubmed.ncbi.nlm.nih.gov/1852179/
+8. CAD-RADS 2.0, consenso SCCT/ACC/ACR/NASCI. La clasificación incluye categoría de estenosis, carga de placa y modificadores; el estado no diagnóstico debe señalarse cuando segmentos relevantes no pueden evaluarse. https://www.jacc.org/doi/full/10.1016/j.jcmg.2022.07.002
+
+**Límite:** no se certifican protocolos de adquisición para equipos concretos ni se fijan umbrales universales de inyección, diámetro vascular o clasificación clínica. Las plantillas solicitan que se documenten los parámetros realmente utilizados, el territorio cubierto y las limitaciones. La revisión no reemplaza validación por radiólogo responsable ni protocolos institucionales.
