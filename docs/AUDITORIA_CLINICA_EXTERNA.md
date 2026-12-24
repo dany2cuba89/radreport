@@ -220,3 +220,48 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 7. American Roentgen Ray Society — Finding the Leak: Tips for CSF Leak and Venous Fistula Localization: utilidad de mielografía dinámica y hallazgos que deben documentarse. https://r3journal.arrs.org/finding-the-leak-tips-for-csf-leak-and-venous-fistula-localization/
 
 **Nota de alcance:** falta auditar CT de cuello, pelvis, CBCT, colonografía, enterografía, urotac, mediastino, pared torácica, vascular, aorta, extremidades y otros protocolos craneales.
+
+
+## Tanda 7 — Colonografía, enterografía, uro-TAC y pelvis (CT)
+
+**Resultado:** 6 plantillas revisadas; una plantilla paraguas adicional fue desactivada por mezclar procedimientos incompatibles.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `6d2a5247-290e-4dfb-97d1-ce7d36050eb2` | Colonografía por CT | Se incorpora C-RADS v2023 para hallazgos colónicos y extracolónicos; se evita clasificar como negativo un estudio inadecuado y se retiran recomendaciones automáticas de colonoscopia/intervalos. |
+| `60b0d76f-a042-483c-96aa-90f7e269768b` | Enterografía por CT | Se corrige el tiempo/volumen oral rígido, se elimina MaRIA (índice de MR) y se prioriza MR/US para controles repetidos por radiación acumulada. |
+| `658b78f9-395a-4595-a163-0a7a557fa2bd` | Uro-TAC con contraste (hematuria/urotelio) | Se separa de litiasis simple; se documentan fases realmente adquiridas y segmentos ureterales no opacificados; se retira furosemida universal. |
+| `2b51055a-5838-486c-9e23-359e9ae2beec` | TAC de pelvis con contraste IV (fase única) | Se elimina la mezcla de fase simple, angiografía y colonografía; se reserva a indicación pélvica contrastada. |
+| `404ba098-fbe4-4168-9ff7-f87e746b17d1` | TAC de pelvis simple | Se explicitan limitaciones sin contraste y se eliminan hallazgos normales/seguimiento automáticos. |
+| `1b7134cb-e4b6-4a2e-8a6d-52a27be5beb0` | TAC de pelvis oncológico/ginecológico/urológico con contraste | Se exige registrar cobertura y tumor/indicación; se evita asignar TNM completo con cobertura parcial y se retiran intervalos de control universales. |
+| `7d9f84cc-1435-4c78-917a-cd711f4ed024` | Plantilla paraguas de pelvis | Desactivada: mezclaba CT pélvica, angio-TAC ilíaca y colonografía, ya separadas en protocolos dedicados. No se considera validada. |
+
+### Fuentes externas contrastadas
+
+#### Colonografía por CT
+
+1. ACR — C-RADS®: sistema de reporte con categorías colónicas y extracolónicas y versión actual. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/C-RADS
+2. RSNA — CT Colonography Reporting and Data System (C-RADS): Version 2023 Update: define C0–C4, hallazgos extracolónicos y manejo por categoría. https://pubs.rsna.org/doi/10.1148/radiol.232007
+3. RadiologyInfo/ACR-RSNA — CT Colonography: preparación, insuflación, adquisición de baja dosis y posiciones. https://www.radiologyinfo.org/en/info/ct_colo
+4. NIDDK — Virtual Colonoscopy: explica el procedimiento y diferencia con colonoscopia óptica. https://www.niddk.nih.gov/health-information/diagnostic-tests/virtual-colonoscopy
+
+#### Enterografía por CT
+
+1. ACR–SABI–SAR–SPR — Practice Parameter for CT Enterography: indicaciones, preparación oral, fase única para inflamación/masa y uso multifásico solo para pregunta vascular. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=75&ReleaseId=2
+2. ACR — Appropriateness Criteria, Crohn Disease: CTE/MRE para sospecha y actividad; alternativas según escenario clínico. https://acsearch.acr.org/docs/69470/Narrative/
+3. ECCO–ESGAR–ESP–IBUS — Guideline on Diagnostics and Monitoring of IBD (2025), Part 2: CT debe reservarse principalmente para escenarios donde RM/US no están disponibles por exposición a radiación; oral contrast y fase enteric/portal. https://academic.oup.com/ecco-jcc/article/19/7/jjaf107/8220327
+
+#### Uro-TAC
+
+1. ACR — Appropriateness Criteria, Hematuria: selección de CT urográfica según riesgo y escenario clínico; no toda microhematuria requiere CTU. https://acsearch.acr.org/docs/69490/narrative
+2. European Association of Urology — Upper Tract Urothelial Carcinoma, Diagnosis: CT urography como técnica de mayor exactitud y uso de fases excretoras para urotelio. https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/diagnosis
+3. American Urological Association — Diagnosis and Management of Non-Metastatic UTUC: imagen contrastada del tracto superior con imágenes retardadas del sistema colector/uréter. https://www.auanet.org/documents/Guidelines/PDF/UTUC%202023/UTUC%20Unabridged%20FINAL%2011-07-23.pdf
+4. RadiologyInfo/ACR-RSNA — Urography: indicaciones de CTU/MRU para hematuria, cálculos y tumores del tracto urinario. https://www.radiologyinfo.org/en/info/urography
+
+#### Pelvis
+
+1. ACR — Appropriateness Criteria, Major Blunt Trauma: CT abdomen-pelvis con contraste y CT-cistografía en escenarios seleccionados de trauma genitourinario. https://acsearch.acr.org/docs/3102405/Narrative
+2. ACR — Appropriateness Criteria, Female Chronic Pelvic Pain: CT con contraste en situaciones seleccionadas cuando la ecografía no resuelve la pregunta. https://acsearch.acr.org/docs/3102399/Narrative
+3. ACR — Appropriateness Criteria, Pelvic Pain in the Reproductive Age Group: selección de ecografía, CT y RM según etiología probable y resultado de la ecografía. https://acsearch.acr.org/docs/69503/narrative
+
+**Nota de alcance:** quedan pendientes CT de cuello, CBCT dental/ATM, mediastino, pared torácica, angiografía de aorta/vasos, extremidades y otros protocolos.
