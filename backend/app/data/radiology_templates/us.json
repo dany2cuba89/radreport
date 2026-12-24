@@ -4195,11 +4195,11 @@
   },
   {
     "id": "f1a0c001-0001-4000-0000-000000000004",
-    "name": "Eco-Doppler de Fístula Arteriovenosa / Acceso de Hemodiálisis",
+    "name": "Eco-Doppler de Acceso de Hemodiálisis (plantilla histórica combinada retirada)",
     "modality": "US",
     "body_part": "VASCULAR ACCESO DE DIÁLISIS",
     "version": "1.0",
-    "description": "Evaluación dúplex dedicada de fístula arteriovenosa nativa o injerto protésico para disfunción, maduración o planificación de intervención.",
+    "description": "Plantilla histórica que combinaba fístula nativa e injerto protésico de hemodiálisis. Se conserva para informes previos; sustituida en el catálogo activo por protocolos separados de AVF nativa y AVG protésico, dada su anatomía y distribución de estenosis diferentes.",
     "defaults": {},
     "sections": [
       {
@@ -4235,7 +4235,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
@@ -4698,6 +4698,190 @@
         "required": false,
         "default_text": "",
         "placeholder": "Si se sospecha endofuga, hay crecimiento del saco, alteración de rama, estudio limitado o discordancia clínica, recomendar valoración por cirugía vascular y angio-TC multifásica según función renal/contexto; si la angio-TC está contraindicada, considerar CEUS cuando esté disponible. Endofuga tipo I/III sospechada, deterioro de sellado o crecimiento significativo del saco requieren comunicación prioritaria al equipo vascular. Tipo II con saco estable/en reducción no implica intervención automática: seguimiento y decisión dependen de evolución, guía y equipo tratante. No asignar calendario de vigilancia ni indicar reintervención automáticamente. Esta plantilla se limita a EVAR infrarrenal estándar; EVAR fenestrado/ramificado, chimeneas y dispositivos complejos requieren protocolo individualizado con evaluación de ramas viscerales/renales.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "a64f17c2-8b39-4d51-a2e7-8c6f5b4d3e21",
+    "name": "Eco-Doppler de Fístula Arteriovenosa Nativa (Maduración y Disfunción)",
+    "modality": "US",
+    "body_part": "SISTEMA VASCULAR",
+    "version": "1.0",
+    "description": "Evaluación dúplex específica de fístula arteriovenosa nativa para maduración, disfunción y complicaciones. No incluye injerto protésico de hemodiálisis ni bypass arterial de extremidad.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [evaluación de maduración / dificultad de canulación / disfunción / bajo flujo / edema / sospecha de robo / postintervención]. Confirmar lado, configuración y fecha de creación/revisión. Modo B, color y espectral. Seguir arteria de inflow proximal, anastomosis, segmento arterializado de vena de salida y trayecto accesible hasta drenaje central; valorar venas centrales cuando esté indicado. Medir diámetro interno y profundidad desde piel por segmentos potenciales de punción, longitud utilizable, flujo volumétrico con método/sitio documentados y velocidades en zonas sospechosas. Evaluar circulación distal y maniobras de compresión solo si están indicadas y protocolizadas. Registrar calidad y segmentos no visualizados.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteria de inflow [permeabilidad, calibre, onda y PSV]; anastomosis [morfología, permeabilidad, PSV y relación si se calcula]; vena de salida arterializada por segmentos [diámetro, profundidad, longitud recta utilizable, tortuosidad, ramas accesorias, trombo, estenosis y velocidades]; flujo volumétrico [mL/min, sitio y método]; drenaje venoso proximal/central [si evaluado]; aneurisma/pseudoaneurisma, hematoma, colección o signos de infección [ ]; perfusión distal, ondas y signos de robo/isquemia [ ]; comparación con estudios previos [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "FAV nativa [permeable / trombosada / con hallazgos de estenosis o disfunción / estudio limitado]. Describir localización y repercusión de cada lesión, cambios de flujo y complicaciones. Para maduración, informar diámetro, profundidad y longitud utilizable por segmentos; no declarar maduración/aptitud de canulación por un único parámetro ni aplicar regla universal. La evaluación anatómica no sustituye la valoración clínica ni el desempeño durante diálisis.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con examen físico, maduración, facilidad de canulación, presiones, flujo de bomba, Kt/V y otros indicadores de diálisis. Según KDOQI, la vigilancia ecográfica rutinaria adicional al seguimiento clínico no tiene beneficio demostrado para mejorar permeabilidad y no debe motivar intervención preventiva aislada. Si existen indicadores clínicos persistentes y lesión concordante, valoración oportuna por equipo de acceso vascular. No indicar angioplastia/revisión por estenosis aislada sin disfunción clínica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "b75a28d3-9c40-4e62-b3f8-9d7e6c5b4a32",
+    "name": "Eco-Doppler de Injerto Protésico de Hemodiálisis (AVG)",
+    "modality": "US",
+    "body_part": "SISTEMA VASCULAR",
+    "version": "1.0",
+    "description": "Evaluación dúplex específica de injerto protésico arteriovenoso de hemodiálisis. Diferencia anastomosis arterial y venosa, cuerpo protésico y drenaje; no usar como plantilla de FAV nativa ni de bypass arterial de extremidad.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [disfunción / bajo flujo / presiones anormales / dificultad de canulación / edema / sospecha de trombosis / postintervención]. Identificar lado, configuración recta o en asa, material si se conoce, localización de anastomosis arterial y venosa, fecha de creación/revisión y segmentos de punción. Modo B, color y espectral desde arteria de inflow hasta anastomosis arterial, cuerpo protésico completo, anastomosis venosa y vena de outflow; explorar venas centrales cuando proceda. Medir flujo volumétrico con sitio/método, velocidades y relación en lesiones sospechosas; documentar limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteria de inflow proximal [ ]; anastomosis arterial [ ]; cuerpo del injerto por segmentos [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/aneurisma, seroma/infección]; anastomosis venosa [ ]; vena de outflow y drenaje central [si evaluado]; PSV y relación de velocidades en lesión y segmentos de referencia [ ]; flujo volumétrico [mL/min, método/sitio]; circulación distal y signos de robo/isquemia [ ]; comparación temporal [ ]. Distinguir lesión de anastomosis venosa, arterial o intraprotésica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "AVG [permeable / trombosis parcial o completa / disfunción con lesión localizada / estudio limitado]. Precisar si la alteración está en anastomosis arterial, cuerpo protésico, anastomosis venosa o outflow. Describir repercusión y complicaciones. No trasladar criterios hemodinámicos ni distribución típica de estenosis de FAV nativa; no aplicar umbrales universales de PSV o flujo.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con examen físico y parámetros de diálisis (presión venosa, flujo alcanzable, recirculación, sangrado prolongado, adecuación). KDOQI desaconseja vigilancia rutinaria adicional e intervención preemptiva de estenosis sin indicadores clínicos; la ecografía es complementaria y debe responder a sospecha o disfunción. Si existe disfunción clínica persistente con lesión concordante, valoración por equipo de acceso vascular. No indicar intervención por hallazgo anatómico aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "c86b39e4-ad51-4f73-c4a9-0e8f7d6c5b43",
+    "name": "Eco-Doppler de Vigilancia de Bypass Infrainguinal Autógeno (Vena)",
+    "modality": "US",
+    "body_part": "SISTEMA VASCULAR",
+    "version": "1.0",
+    "description": "Protocolo de evaluación y vigilancia dúplex de bypass arterial infrainguinal con conducto venoso autólogo. Distingue el injerto venoso de los bypass protésicos; integra ABI y evaluación clínica cuando estén disponibles.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [basal posoperatorio / vigilancia / nuevos síntomas / cambio de ABI / sospecha de estenosis o fallo]. Registrar fecha, territorio y configuración del bypass, conducto autólogo (safena u otro), in situ/revertido/no invertido, inflow y outflow, intervenciones previas y estudios comparativos. Dúplex desde arteria de inflow proximal, anastomosis proximal, conducto completo (proximal, medio, distal), anastomosis distal y arteria de outflow. Medir PSV y espectros en segmentos comparables y lesiones; documentar ángulo, ABI por lado si se realiza, presión braquial/tobillo y método; consignar segmentos no visualizados.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Inflow [onda/PSV]; anastomosis proximal [ ]; injerto venoso [trayecto, permeabilidad, diámetro, flujo/espectro por segmentos, PSV y relación de velocidades en lesión]; anastomosis distal [ ]; outflow [ ]; lesión focal [localización, longitud, PSV, relación, onda distal]; bajo flujo o trombosis [ ]; ABI actual [ ] vs basal [ ], fecha/método; perfusión distal [ ]; comparación con dúplex previos [ ]. Documentar conducto alternativo y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Bypass venoso autólogo [permeable sin alteración significativa / lesión sospechosa / bajo flujo / trombosis / no concluyente]. Localizar y cuantificar hallazgos con mediciones y cambios respecto a línea basal; integrar ABI y síntomas. No usar un único valor aislado para indicar revisión; aplicar criterios validados por el laboratorio y el contexto del conducto.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Para bypass venoso infrainguinal, la guía ACC/AHA 2024 considera razonable ABI y dúplex a 1–3 meses, 6 y 12 meses y luego anual si no hay síntomas nuevos; individualizar con equipo vascular. Nuevos síntomas, caída de ABI o hallazgos preocupantes requieren valoración vascular. No recomendar intervención automática ni extrapolar este calendario al bypass protésico.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "d97c40f5-be62-4085-d8b1-1f9a0e8d7c65",
+    "name": "Eco-Doppler de Bypass Infrainguinal Protésico",
+    "modality": "US",
+    "body_part": "SISTEMA VASCULAR",
+    "version": "1.0",
+    "description": "Protocolo de evaluación de bypass arterial infrainguinal con conducto protésico. Separa su anatomía y evidencia de seguimiento de la vigilancia de bypass venoso autólogo; la utilidad de DUS/ABI rutinarios es menos cierta.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [basal posoperatorio / nuevos síntomas / sospecha de disfunción / control solicitado]. Registrar fecha, territorio, configuración, material protésico si se conoce, inflow/outflow, anastomosis, intervenciones previas y estudios comparativos. Explorar arteria de inflow, anastomosis proximal, cuerpo protésico completo, anastomosis distal y arteria de outflow. Obtener Doppler color/espectral y velocidades en segmentos comparables y zonas anormales; documentar ABI y método si se realiza, síntomas y pulsos disponibles. Registrar limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Inflow [ ]; anastomosis proximal [ ]; cuerpo protésico [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/colección]; anastomosis distal [ ]; outflow [ ]; velocidades y espectros por segmentos, PSV/relación solo con método validado [ ]; flujo bajo o trombosis [ ]; ABI [ ] y comparación con basal [ ]; perfusión distal [ ]; cambios temporales y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Bypass protésico [permeable / con estenosis sospechosa / bajo flujo / trombosis / no concluyente]. Precisar localización, extensión, repercusión distal y comparación con línea basal. No asumir que los criterios o rendimiento de vigilancia de bypass venoso son equivalentes para material protésico; no asignar fallo ni intervención por una velocidad aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "El seguimiento clínico y ABI forman parte de la evaluación posoperatoria. En bypass infrainguinal protésico, la guía ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria con ABI+DUS en ausencia de síntomas; la decisión de DUS/intervalo debe individualizarse. Ante nuevos síntomas, cambios de pulsos o ABI, realizar evaluación y valoración vascular. No prescribir calendario ni intervención automática.",
         "order": 3
       }
     ],
