@@ -4768,19 +4768,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM sincronizada con ECG. Cine para función ventricular; perfusión de primer paso durante estrés farmacológico [agente/dosis según protocolo] y reposo si adquirido; gadolinio [tipo/actividad]. Registrar respuesta hemodinámica, contraindicación/interrupción, artefactos y secuencias adicionales (LGE/mapping) realmente obtenidas."
+        "text": "RM cardíaca sincronizada con ECG. Cine en ejes estándar y stack de eje corto. Perfusión de primer paso durante estrés farmacológico (agente, dosis y respuesta) con gadolinio; perfusión de reposo solo si adquirida. Registrar preparación y factores que alteren respuesta vasodilatadora (cafeína/metilxantinas), presión arterial, frecuencia, síntomas, ECG, interrupción y reversión farmacológica. Añadir LGE, mapping o cuantificación de flujo solo si se realizaron. Documentar campo, secuencia, resolución y artefactos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Perfusión de primer paso: defectos de realce, localización por segmentos AHA, extensión y persistencia; distinguir artefactos de susceptibilidad/movimiento. Comparar estrés/reposo cuando ambos estén disponibles. Función ventricular y motilidad si adquiridas. LGE solo si realizado, describiendo cicatriz por separado. Registrar calidad y limitaciones."
+        "text": "Función/volúmenes ventriculares y motilidad regional. Perfusión por segmentos AHA: localización, extensión, intensidad y persistencia del defecto; distinguir defecto subendocárdico territorial de artefacto de banda oscura, movimiento o susceptibilidad. Comparar estrés/reposo solo cuando ambos estén disponibles. LGE (si adquirido) como hallazgo tisular separado. Si cuantitativa, informar flujo miocárdico y reserva con método/unidades y referencias del centro; no mezclar con lectura visual."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Sin defecto de perfusión inducible / defecto inducible en ... / estudio limitado o no diagnóstico], indicando territorios y segmentos evaluables. No atribuir estenosis coronaria anatómica por defecto de perfusión aislado."
+        "text": "Resultado [negativo / defecto inducible / no concluyente], territorio y segmentos evaluables [ ]. Indicar si fue solo visual o cuantitativo y limitaciones. La perfusión no identifica por sí sola la anatomía coronaria ni establece automáticamente la necesidad de revascularización."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con probabilidad clínica y otros estudios coronarios. La conducta invasiva requiere integración clínica; no emitir recomendación automática."
+        "text": "Correlación con probabilidad clínica, ECG, biomarcadores y anatomía coronaria disponible. Si estudio no diagnóstico, explicar limitación y alternativa según contexto; no prescribir coronariografía ni tratamiento automáticamente."
       }
     },
     "sections": [
@@ -4789,7 +4789,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM sincronizada con ECG. Cine para función ventricular; perfusión de primer paso durante estrés farmacológico [agente/dosis según protocolo] y reposo si adquirido; gadolinio [tipo/actividad]. Registrar respuesta hemodinámica, contraindicación/interrupción, artefactos y secuencias adicionales (LGE/mapping) realmente obtenidas.",
+        "placeholder": "Indicación [ ]. Campo/secuencia [ ], estrés [agente, dosis, hora], gadolinio [tipo/dosis], cine [ ], perfusión de estrés [ ], reposo [sí/no], LGE/mapping [ ]. Preparación/cafeína [ ], respuesta hemodinámica [ ], síntomas/ECG [ ], reversión [ ], calidad [ ].",
         "order": 0
       },
       {
@@ -4797,7 +4797,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión de primer paso: defectos de realce, localización por segmentos AHA, extensión y persistencia; distinguir artefactos de susceptibilidad/movimiento. Comparar estrés/reposo cuando ambos estén disponibles. Función ventricular y motilidad si adquiridas. LGE solo si realizado, describiendo cicatriz por separado. Registrar calidad y limitaciones.",
+        "placeholder": "FEVI/FEVD, volúmenes y motilidad [ ]. Perfusión por segmentos AHA [ ], defecto [localización, transmuralidad, extensión, persistencia], artefactos [ ]. Comparación reposo [ ]. LGE [patrón/localización/extensión] si adquirido. Flujo cuantitativo [método, unidades, valores y referencia] si disponible.",
         "order": 1
       },
       {
@@ -4805,7 +4805,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin defecto de perfusión inducible / defecto inducible en ... / estudio limitado o no diagnóstico], indicando territorios y segmentos evaluables. No atribuir estenosis coronaria anatómica por defecto de perfusión aislado.",
+        "placeholder": "Perfusión [ ], territorio [ ], extensión [ ], función ventricular [ ], LGE [ ], calidad/limitaciones [ ].",
         "order": 2
       },
       {
@@ -4813,7 +4813,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con probabilidad clínica y otros estudios coronarios. La conducta invasiva requiere integración clínica; no emitir recomendación automática.",
+        "placeholder": "Integrar con contexto clínico y anatomía coronaria. Estudio no diagnóstico [causa] y evaluación adicional según criterio clínico.",
         "order": 3
       }
     ],
@@ -4833,19 +4833,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM cardíaca sincronizada con ECG: cine SSFP, T1 mapping nativo, T2 mapping o secuencias sensibles a edema, LGE y T1 postcontraste/ECV si disponibles. Registrar tiempo desde inicio de síntomas, ritmo, contraste, artefactos y secuencias no adquiridas."
+        "text": "RM cardíaca sincronizada con ECG: cine bSSFP, T1 mapping nativo, T2 mapping o secuencia sensible a edema, LGE; ECV/T1 postcontraste si disponibles. Registrar tiempo desde inicio de síntomas, ritmo, campo, secuencias, valores y referencias locales, contraste, artefactos y secuencias no adquiridas. Aplicar criterios Lake Louise revisados solo si hay al menos un marcador T1-based y uno T2-based interpretables."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Función y volúmenes ventriculares; edema por T2 mapping/secuencias sensibles a T2; lesión miocárdica no isquémica por T1 mapping/ECV y LGE; patrón, localización y extensión del realce. Evaluar pericardio y derrame. Registrar por separado criterios T1 y T2 disponibles; no declarar criterios completos si falta uno de los dominios requeridos."
+        "text": "Volúmenes y función VI/VD, motilidad. Marcadores T2: T2 mapping elevado o señal T2/STIR compatible con edema. Marcadores T1: T1 nativo/ECV elevado y/o LGE no isquémico. Describir patrón y distribución (subepicárdico, mesomiocárdico, parcheado), segmentos AHA, extensión y pericardio. Distinguir lesión isquémica, sarcoidosis y otras miocardiopatías según patrón. No aplicar umbrales universales sin referencia específica de equipo/campo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Hallazgos compatibles / no concluyentes / sin criterios de RM para inflamación miocárdica], especificando los marcadores T1/T2 efectivamente presentes y limitaciones. Considerar diagnósticos diferenciales según patrón."
+        "text": "Hallazgos [compatibles / parcialmente compatibles / no concluyentes] con inflamación miocárdica. Dominios T1 [ ], T2 [ ]; criterios revisados [cumplidos/no cumplidos/no evaluables]. La ausencia de criterios no excluye miocarditis, especialmente según momento clínico y calidad."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con clínica, ECG, troponina y evolución temporal. Una RM negativa muy precoz o tardía no excluye por sí sola miocarditis."
+        "text": "Correlación con síntomas, ECG, troponina, función ventricular y evolución temporal. Si sospecha persiste con estudio precoz/tardío o limitado, interpretar con cautela y considerar reevaluación según equipo clínico; no recomendar biopsia o tratamiento automáticamente."
       }
     },
     "sections": [
@@ -4854,7 +4854,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cardíaca sincronizada con ECG: cine SSFP, T1 mapping nativo, T2 mapping o secuencias sensibles a edema, LGE y T1 postcontraste/ECV si disponibles. Registrar tiempo desde inicio de síntomas, ritmo, contraste, artefactos y secuencias no adquiridas.",
+        "placeholder": "Síntomas y fecha de inicio [ ], troponina/ECG [ ], ritmo [ ], campo [ ]. Cine, T1 mapping [valores], T2 mapping [valores], STIR/T2 [ ], LGE [ ], ECV [ ], contraste [ ]. Referencias locales y artefactos [ ].",
         "order": 0
       },
       {
@@ -4862,7 +4862,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Función y volúmenes ventriculares; edema por T2 mapping/secuencias sensibles a T2; lesión miocárdica no isquémica por T1 mapping/ECV y LGE; patrón, localización y extensión del realce. Evaluar pericardio y derrame. Registrar por separado criterios T1 y T2 disponibles; no declarar criterios completos si falta uno de los dominios requeridos.",
+        "placeholder": "FEVI/FEVD, volúmenes y motilidad [ ]. T2-based [valor/distribución]. T1-based [T1/ECV/LGE, patrón y segmentos]. Pericardio/derrame [ ]. Diagnósticos diferenciales [ ].",
         "order": 1
       },
       {
@@ -4870,7 +4870,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Hallazgos compatibles / no concluyentes / sin criterios de RM para inflamación miocárdica], especificando los marcadores T1/T2 efectivamente presentes y limitaciones. Considerar diagnósticos diferenciales según patrón.",
+        "placeholder": "Dominios T1 [ ], T2 [ ]; criterios Lake Louise revisados [ ], patrón y extensión [ ], limitaciones [ ].",
         "order": 2
       },
       {
@@ -4878,7 +4878,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con clínica, ECG, troponina y evolución temporal. Una RM negativa muy precoz o tardía no excluye por sí sola miocarditis.",
+        "placeholder": "Correlación clínico-bioquímica y temporal. Explicar si la ausencia de criterios se debe a momento o limitación técnica.",
         "order": 3
       }
     ],
@@ -4898,19 +4898,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM cardíaca con ECG: cine SSFP en ejes estándar, stack de eje corto, LGE y mapping T1/T2/ECV cuando disponible. Registrar secuencias adquiridas, contraste, calidad y limitaciones."
+        "text": "RM cardíaca sincronizada con ECG: cine bSSFP en 2, 3 y 4 cámaras y stack contiguo de eje corto para ambos ventrículos; T1/T2 mapping y LGE según sospecha; T2/STIR si edema; T1 postcontraste/ECV si disponible. Registrar campo, secuencias, contraste, ritmo, calidad y referencias locales para mapping."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Morfología y espesores; volúmenes indexados, masa, FEVI/FEVD y motilidad; patrón de hipertrofia/dilatación; LGE (patrón, distribución y extensión); T1/T2/ECV con valores y referencia local cuando estén disponibles; trombos, aneurismas y pericardio. Describir hallazgos que apoyen fenotipo hipertrófico, dilatado, arritmogénico o infiltrativo sin adjudicar etiología solo por imagen."
+        "text": "VI/VD: volúmenes telediastólico y telesistólico indexados, FE, masa, espesores, motilidad y dimensiones auriculares. Describir patrón de hipertrofia/dilatación, trabeculación y geometría; LGE por patrón, localización y porcentaje/segmentos; T1/T2/ECV con unidades y rango local. Evaluar trombo, aneurisma, pericardio y aorta proximal si cubierta. Hallazgos del VD se describen objetivamente; no aplicar criterios diagnósticos de miocardiopatía arritmogénica sin integrar criterios clínicos, ECG y familiares."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Fenotipo [ ] con función ventricular [ ]; caracterización tisular [ ]; hallazgos de fibrosis/infiltración [ ]. Señalar diagnósticos diferenciales y limitaciones, sin inferir etiología genética."
+        "text": "Fenotipo morfofuncional [ ], función VI/VD [ ], caracterización tisular [ ], fibrosis/infiltración [ ]. Diagnóstico diferencial [ ]; indicar datos insuficientes. La RM puede apoyar fenotipo, pero no establece etiología genética ni diagnóstico definitivo aislado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con antecedentes familiares, ECG, ecocardiografía y pruebas de laboratorio. Cribado familiar/genético solo según evaluación cardiológica."
+        "text": "Correlación con ECG, ecocardiografía, antecedentes familiares, genética y laboratorio según fenotipo. Cribado familiar/genético solo por indicación cardiológica y consentimiento; no recomendar automáticamente."
       }
     },
     "sections": [
@@ -4919,7 +4919,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cardíaca con ECG: cine SSFP en ejes estándar, stack de eje corto, LGE y mapping T1/T2/ECV cuando disponible. Registrar secuencias adquiridas, contraste, calidad y limitaciones.",
+        "placeholder": "Indicación/fenotipo sospechado [ ]. Antecedentes familiares [ ], ECG/eco [ ]. Campo/ritmo [ ], cine 2/3/4 cámaras y stack [ ], LGE [ ], T1/T2/ECV [ ], contraste [ ], calidad/referencia local [ ].",
         "order": 0
       },
       {
@@ -4927,7 +4927,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Morfología y espesores; volúmenes indexados, masa, FEVI/FEVD y motilidad; patrón de hipertrofia/dilatación; LGE (patrón, distribución y extensión); T1/T2/ECV con valores y referencia local cuando estén disponibles; trombos, aneurismas y pericardio. Describir hallazgos que apoyen fenotipo hipertrófico, dilatado, arritmogénico o infiltrativo sin adjudicar etiología solo por imagen.",
+        "placeholder": "VI: VTD/VTS indexados, FE, masa, espesor máximo y motilidad [ ]. VD: VTD/VTS indexados, FE, dimensiones y motilidad [ ]. Aurículas [ ]. Hipertrofia/dilatación/trabeculación [ ]. LGE [patrón, segmentos, extensión]. Mapping [valores/unidades]. Trombo/aneurisma/pericardio/aorta [ ].",
         "order": 1
       },
       {
@@ -4935,7 +4935,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fenotipo [ ] con función ventricular [ ]; caracterización tisular [ ]; hallazgos de fibrosis/infiltración [ ]. Señalar diagnósticos diferenciales y limitaciones, sin inferir etiología genética.",
+        "placeholder": "Fenotipo [ ], función [ ], tejido [ ], LGE [ ], diferenciales y limitaciones [ ].",
         "order": 2
       },
       {
@@ -4943,7 +4943,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con antecedentes familiares, ECG, ecocardiografía y pruebas de laboratorio. Cribado familiar/genético solo según evaluación cardiológica.",
+        "placeholder": "Correlación cardiológica integral; genética/familia solo según sospecha clínica.",
         "order": 3
       }
     ],
@@ -4963,19 +4963,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM sincronizada con ECG: cine para anatomía y función biventricular; angiografía RM o 3D SSFP según indicación; contraste de fase para flujos aórtico/pulmonar y vasos relevantes; cuantificación Qp/Qs si técnicamente válida. Registrar cirugía previa, anatomía conocida, cobertura y secuencias realizadas."
+        "text": "RM sincronizada con ECG: cine para anatomía y función biventricular; angiografía RM con contraste o 3D SSFP según indicación; contraste de fase perpendicular al vaso para flujos aórtico/pulmonar y vasos relevantes, con corrección de fondo y control de aliasing. Cuantificar Qp/Qs solo si las medidas son técnicamente válidas y adquiridas en sitios apropiados. Registrar edad/talla/superficie corporal, cirugía/intervenciones, anatomía conocida, ritmo, cobertura y secuencias."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Situs y conexiones auriculoventriculares/ventriculoarteriales; anatomía de grandes vasos, ramas pulmonares, conductos, shunts y vías de retorno venoso; volúmenes y FE ventriculares; velocidades/volúmenes de flujo, Qp/Qs y distribución diferencial pulmonar si adquiridos. Describir estenosis, insuficiencia, dilatación y colaterales. No completar anatomía no cubierta."
+        "text": "Situs, conexiones AV/VA, retorno venoso y anatomía de grandes vasos, ramas pulmonares, conductos, shunts y reparaciones. Volúmenes indexados y FE VI/VD; dimensiones y función. Flujos: volumen sistólico/flujo neto en aorta y arteria pulmonar, Qp/Qs, regurgitación y distribución diferencial pulmonar si adquiridos. Describir estenosis, dilatación, colaterales, aneurismas y material protésico. Para cada flujo, consignar plano, dirección, valores, corrección y limitaciones; no calcular Qp/Qs con medidas discordantes o artefactadas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cardiopatía congénita [tipo/anatomía] con repercusión [ ]; función ventricular [ ]; flujo/shunt Qp/Qs [ ] si calculable. Precisar limitaciones y datos no obtenidos."
+        "text": "Cardiopatía congénita [anatomía], estado postreparación [ ], repercusión ventricular [ ], obstrucción/regurgitación [ ], shunt Qp/Qs [ ] si técnicamente válido. Precisar qué estructuras o flujos no fueron evaluables."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con historia quirúrgica y ecocardiografía. Discusión en equipo de cardiopatías congénitas cuando proceda; no inferir indicación quirúrgica automática."
+        "text": "Correlación con historia quirúrgica, ecocardiografía y estudios previos. Discusión en equipo de cardiopatías congénitas; no inferir indicación quirúrgica por un valor aislado."
       }
     },
     "sections": [
@@ -4984,7 +4984,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM sincronizada con ECG: cine para anatomía y función biventricular; angiografía RM o 3D SSFP según indicación; contraste de fase para flujos aórtico/pulmonar y vasos relevantes; cuantificación Qp/Qs si técnicamente válida. Registrar cirugía previa, anatomía conocida, cobertura y secuencias realizadas.",
+        "placeholder": "Indicación/diagnóstico conocido [ ]. Edad, talla, peso, SC [ ]. Cirugía/intervenciones y fecha [ ]. Ritmo [ ]. Cine [ ], angiografía [ ], contraste de fase [vasos/planos], corrección de fondo/aliasing [ ], cobertura [ ].",
         "order": 0
       },
       {
@@ -4992,7 +4992,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs y conexiones auriculoventriculares/ventriculoarteriales; anatomía de grandes vasos, ramas pulmonares, conductos, shunts y vías de retorno venoso; volúmenes y FE ventriculares; velocidades/volúmenes de flujo, Qp/Qs y distribución diferencial pulmonar si adquiridos. Describir estenosis, insuficiencia, dilatación y colaterales. No completar anatomía no cubierta.",
+        "placeholder": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ].",
         "order": 1
       },
       {
@@ -5000,7 +5000,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cardiopatía congénita [tipo/anatomía] con repercusión [ ]; función ventricular [ ]; flujo/shunt Qp/Qs [ ] si calculable. Precisar limitaciones y datos no obtenidos.",
+        "placeholder": "Anatomía [ ], repercusión [ ], función [ ], flujo/shunt [ ], limitaciones [ ].",
         "order": 2
       },
       {
@@ -5008,7 +5008,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con historia quirúrgica y ecocardiografía. Discusión en equipo de cardiopatías congénitas cuando proceda; no inferir indicación quirúrgica automática.",
+        "placeholder": "Integrar con historia quirúrgica y equipo congénito; explicar si Qp/Qs no es fiable/no calculable.",
         "order": 3
       }
     ],
