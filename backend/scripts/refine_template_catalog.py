@@ -281,6 +281,29 @@ DEACTIVATE = {
         "Duplicado de Radiografía de Cráneo (Carrasquilla); el contenido previo "
         "estaba mal asignado a unión craneocervical."
     ),
+    # Umbrella records are retired only where the catalog already contains
+    # dedicated, active templates for the constituent examinations.
+    "90d1d854-3649-46aa-93bd-65c92dadcb9e": "Plantilla paraguas retirada: existen plantillas independientes para abdomen supino, erecto y serie.",
+    "64c5bc31-85bf-4613-92dd-098635f67fda": "Plantilla paraguas retirada: usar la plantilla específica del segmento vertebral solicitado.",
+    "b11defb6-6efd-45dc-94b6-7865633c79b3": "Plantilla paraguas retirada: usar la plantilla individual de la extremidad/articulación estudiada.",
+    "45345550-177d-42a5-b132-5cda1601f625": "Plantilla paraguas retirada: existen plantillas independientes para mamografía bilateral, unilateral y biopsia estereotáxica.",
+    "6b845034-8813-4b43-b643-3e645f3c242a": "Plantilla paraguas retirada: usar la plantilla del procedimiento urológico contrastado específico.",
+    "2e1bdbd9-3c54-4d71-8d29-cee00f61493d": "Plantilla paraguas retirada: existen plantillas independientes para los protocolos abdominales específicos.",
+    "8e259d95-0f29-4d07-a41e-77f1af325006": "Plantilla paraguas retirada: separar angio-TC coronaria, aórtica y pulmonar según el estudio solicitado.",
+    "6c5dea9a-603c-4269-b3f0-18756a58724c": "Plantilla paraguas retirada: usar TC craneal, facial/orbitario, selar o mastoideo específico.",
+    "ac1b1dc1-e87e-4ee3-9285-3567ce85e355": "Plantilla paraguas retirada: existen plantillas independientes para TC torácica simple, contraste, angio-TC y nódulo.",
+    "2c061615-4618-49de-82c2-a0aed294b6cf": "Plantilla paraguas retirada: usar el protocolo cerebral específico (rutina, contraste, epilepsia, tumor, demencia o EM).",
+    "687d9aac-06be-4def-a60a-94651f3d45ba": "Plantilla paraguas retirada: usar la plantilla específica de columna cervical, dorsal, lumbar o lumbosacra.",
+    "dd86589d-41c8-456d-a7e1-405b201c1d76": "Plantilla paraguas retirada: usar el protocolo abdominal/hepático, pancreático, renal o vascular específico.",
+    "31416d8f-7426-414d-964d-21a809bdc650": "Plantilla paraguas retirada: usar la plantilla de la articulación específica.",
+    "383bc749-ab02-415c-b595-e480ba5a1da3": "Plantilla paraguas retirada: usar la plantilla pélvica ginecológica, rectal o urológica específica.",
+    "ac761238-6a22-4943-9069-2ec61bcf9110": "Plantilla paraguas retirada: usar ecografía abdominal completa, superior, renal, vesical o vascular específica.",
+    "32b6981f-0c3e-44e7-8c9a-968dee3e99cf": "Plantilla paraguas retirada: usar la plantilla obstétrica por trimestre, gemelar o 3D/4D específica.",
+    "00b5c1aa-480a-4c1e-96df-ea4e676014d8": "Plantilla paraguas retirada: usar la plantilla MSK/pediátrica de la región anatómica específica.",
+    "e65e1b44-24c0-45ef-934e-206277ccb083": "Plantilla paraguas retirada: usar la plantilla urológica o vascular específica.",
+    "8bca37ec-18d5-4d9c-bbb4-0a02240886d3": "Plantilla paraguas retirada: usar ecocardiograma transtorácico, transesofágico o de estrés específico.",
+    "a12ffdc1-a2a5-465f-b488-49569ce0474a": "Plantilla paraguas retirada: perfusión miocárdica y ventriculografía nuclear son estudios diferentes.",
+    "276a9c64-f2cc-4843-b186-462a3dd806d4": "Plantilla paraguas retirada: usar la plantilla V/Q o ventilación específica según la solicitud.",
 }
 
 
