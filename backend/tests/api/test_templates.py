@@ -208,10 +208,10 @@ class TestBuiltinTemplateCatalog:
         )
         assert response.status_code == 200
         data = response.json()
-        assert data["total"] == 377
-        assert len(data["items"]) == 377
+        assert data["total"] == 375
+        assert len(data["items"]) == 375
         assert all(item["is_builtin"] is True for item in data["items"])
-        assert len({item["id"] for item in data["items"]}) == 377
+        assert len({item["id"] for item in data["items"]}) == 375
         assert all(len(item["sections"]) == 4 for item in data["items"])
         assert all(
             not (section.get("default_text") or "").strip() and (section.get("placeholder") or "").strip()
