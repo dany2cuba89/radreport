@@ -3055,12 +3055,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC (Aorta / Ilíacas / Viscerales / Miembros)",
+    "name": "Angio-TAC vascular multiterritorial (plantilla paraguas retirada)",
     "modality": "CT",
     "id": "61ef82e9-8245-4c61-bee1-54326a1cba8f",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angio-TAC de territorio vascular",
+    "description": "Registro histórico inactivo: mezclaba aorta, ramas viscerales, ilíacas y runoff de miembros en un solo protocolo.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3113,19 +3113,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC (Aorta / Ilíacas / Viscerales / Renales / Miembros / Runoff / Venoso)",
+    "name": "Angio-TAC arterial y venosa multiterritorial (plantilla paraguas retirada)",
     "modality": "CT",
     "id": "6fd9dbce-7ffe-44d2-bc12-cd00af519292",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angio-TAC vascular territorial",
+    "description": "Registro histórico inactivo: mezclaba múltiples territorios arteriales y venosos con fases incompatibles.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3178,19 +3178,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC Aortoilíaca/Femoropoplítea",
+    "name": "Angio-TAC Aortoilíaca y Femoropoplítea",
     "modality": "CT",
     "id": "5c095ef1-59a4-4d2b-8b91-38ef4571b114",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angio-TAC de aorta abdominal y miembros inferiores",
+    "description": "CTA arterial dirigida a aorta infrarrenal, ilíacas y ejes femoropoplíteos; ampliar a runoff distal solo si se solicita.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3640,12 +3640,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC Visceral (Renales / Mesentéricas / Celíaca / Suprarrenales)",
+    "name": "Angio-TAC Mesentérica (Isquemia Aguda/Crónica)",
     "modality": "CT",
     "id": "9c0f877a-9b6c-440e-8889-319f6777ac59",
     "body_part": "VASCULAR VISCERAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-TAC Visceral (Renales / Mesentéricas / Celíaca / Suprarrenales)",
+    "description": "CTA de arterias mesentéricas para sospecha de isquemia; no agrupa protocolos renales, suprarrenales ni aneurismas viscerales.",
     "defaults": {
       "Técnica": {
         "required": true,
