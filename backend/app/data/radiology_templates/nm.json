@@ -1,27 +1,27 @@
 [
   {
-    "name": "Gammagrafía Perfusión Miocárdica (SPECT/CT - Stress/Reposo 1-2 días / Viabilidad / Función)",
+    "name": "Gammagrafía de Perfusión Miocárdica SPECT/TC (Estrés/Reposo, Protocolo de 2 Días)",
     "modality": "NM",
     "id": "5095d0fa-109b-4c5d-a8c9-0a20fc2fcf0f",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Perfusión Miocárdica (SPECT/CT - Stress/Reposo 1-2 días / Viabilidad / Función)",
+    "description": "Perfusión miocárdica SPECT/TC con protocolo de dos días; la viabilidad metabólica por FDG y la ventriculografía MUGA se informan por separado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "SPECT/TC de perfusión miocárdica con protocolo de dos días; secuencia, estrés, trazador, actividades y parámetros técnicos documentados."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Estrés: [ejercicio / farmacológico (dipiridamol/dobutamina/adenosina/regadenoson)]. Imágenes: [corto eje / eje vertical largo / eje horizontal largo]. Perfusión en reposo: [normal / defecto fijo]. Perfusión en estrés: [normal / defecto reversible (isquemia) / defecto fijo (cicatriz)]. Territorios: [RCA / LAD / LCx]. Extensión: [pequeña / moderada / grande] (% miocardio). FEVI (gated SPECT): [X]%. Movimiento parietal: [normal / hipocinesia / aquinesia / discinesia]. Viabilidad (nitroglicerina/redistribución/tardío): [presente / ausente]."
+        "text": "Describir defectos de perfusión, reversibilidad, extensión/severidad, función ventricular, calidad y datos del estrés."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "MPI: [Normal / Isquemia territorio X / Infarto previo / Cardiomiopatía]"
+        "text": "Perfusión [normal / anormal / indeterminada] con localización, extensión y correlación funcional."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cateterismo cardíaco si isquemia moderada-grave / extensa / tronco común / disfunción severa. Revascularización (PCI/CABG) si indicado. Optimización médica."
+        "text": "Correlación clínica y cardiovascular según hallazgos; sin decisiones terapéuticas automáticas."
       }
     },
     "sections": [
@@ -30,7 +30,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "SPECT/TC de perfusión miocárdica con Tc-99m sestamibi o tetrofosmina: estrés [esfuerzo físico/adenosina/dipiridamol] con 8-12 mCi y reposo 24-36 mCi en protocolo de 2 días, o 1 día; adquisición ECG-gateada 64x64, reconstrucción y cuantificación SSS/SRS/SDS.",
+        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 2 días con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar día y secuencia [estrés primero / reposo primero], actividad de cada administración, tipo de estrés y agente, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Documentar equipo, adquisición ECG-gateada, corrección de atenuación/posicionamiento, reconstrucción y calidad. Ajustar actividad y protocolo a cámara, paciente y protocolo validado local; no usar dosis fijas universales.",
         "order": 0
       },
       {
@@ -38,7 +38,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VI de tamaño [normal/dilatado] y FEVI [n]%. Defecto de perfusión [fijo/parcialmente reversible/reversible] en territorio de [DA/Cx/CD], en [segmentos apical/anterior/inferolateral], con SSS [x], SRS [y], SDS [z]. [No] hay dilatación isquémica transitoria; motilidad regional [hipoquinesia en segmento]. Reposo: [persiste el defecto/relleno completo].",
+        "placeholder": "Calidad y artefactos [movimiento / atenuación / actividad extracardíaca / ninguno]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad entre estrés y reposo. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional en reposo y/o postestrés según gating y calidad. ECG/estrés: síntomas, capacidad funcional, FC, TA, respuesta cronotrópica, arritmias y cambios ST [ ].",
         "order": 1
       },
       {
@@ -46,7 +46,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Defecto [reversible/fijo/mixto] en territorio de [coronaria], compatible con [isquemia miocárdica en territorio / necrosis previa]; [sin] criterios de alto riesgo.",
+        "placeholder": "Perfusión [normal / defecto reversible / fijo / mixto / indeterminada] en [territorio/segmentos], de extensión [ ] y severidad [ ]. Función ventricular [ ] con FEVI [ ]%. Hallazgos de alto riesgo [presentes/ausentes/no evaluables]: [ ]. Integrar imágenes con datos clínicos y estrés; no equiparar defecto fijo automáticamente a infarto sin historia/ECG u otra correlación.",
         "order": 2
       },
       {
@@ -54,14 +54,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si isquemia extensa (>10% del VI) o SDS alto, derivar a [cardiología/intervencionismo]; optimizar [antiagregación/estatina/betabloqueo]; control con [SPECT/TC o PET] y correlación [coronariografía].",
+        "placeholder": "Correlacionar con síntomas, ECG, probabilidad clínica y estudios previos. Recomendar evaluación adicional solo según patrón, riesgo global y contexto; no convertir un valor aislado de SDS o porcentaje de isquemia en indicación automática de coronariografía/revascularización. Si la pregunta es viabilidad metabólica, utilizar el protocolo específico de perfusión/FDG.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -195,28 +195,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía de Perfusión Miocárdica (SPECT / SPECT-CT) - Estrés/Reposo",
+    "name": "Gammagrafía de Perfusión Miocárdica SPECT/TC (Estrés/Reposo, Protocolo de 1 Día)",
     "modality": "NM",
     "id": "6faa8471-71a6-4a78-912c-ca2cb23c1fdc",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "MPI - Gammagrafía de perfusión con Tc-99m Sestamibi/Tetrofosmin",
+    "description": "Perfusión miocárdica SPECT/TC en protocolo de un día, incluyendo estrategia estrés-primero con reposo opcional cuando sea técnicamente y clínicamente apropiado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "SPECT/TC de perfusión miocárdica de un día; registrar estrategia de adquisición, estrés, trazador, actividades y parámetros técnicos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Estrés: [ejercicio / farmacológico (dipiridamol/dobutamina/adenosina/regadenoson)]. Imágenes: [corto eje / eje vertical largo / eje horizontal largo]. Perfusión en reposo: [normal / defecto fijo]. Perfusión en estrés: [normal / defecto reversible (isquemia) / defecto fijo (cicatriz)]. Territorios: [RCA / LAD / LCx]. Extensión: [pequeña / moderada / grande] (% miocardio). FEVI (gated SPECT): [X]%. Movimiento parietal: [normal / hipocinesia / aquinesia / discinesia]. Viabilidad (nitroglicerina/redistribución/tardío): [presente / ausente]."
+        "text": "Describir calidad, defectos, reversibilidad si existe fase de reposo, scores, función ventricular y respuesta al estrés."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "MPI: [Normal / Isquemia territorio X / Infarto previo / Cardiomiopatía]"
+        "text": "Perfusión [normal / anormal / indeterminada], con alcance de las fases realmente adquiridas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cateterismo cardíaco si isquemia moderada-grave / extensa / tronco común / disfunción severa. Revascularización (PCI/CABG) si indicado. Optimización médica."
+        "text": "Correlación clínica; completar reposo u otra modalidad solo si la calidad o los hallazgos lo requieren."
       }
     },
     "sections": [
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "SPECT/TC miocárdico con Tc-99m tetrofosmina en protocolo de 1 día: reposo 8-10 mCi y estrés [farmacológico con regadenosón/dipiridamol o ejercicio] 24-30 mCi; adquisición 15-20 min post, ECG-gateada, corrección por atenuación con TC de baja dosis; reconstrucción y cuantificación automática.",
+        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 1 día con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar estrategia [estrés primero con reposo opcional / reposo-estrés], tipo de estrés [ejercicio / farmacológico], agente, actividad y hora de cada administración, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Documentar equipo, ECG-gating, corrección de atenuación/posicionamiento, reconstrucción y calidad. La actividad y secuencia dependen de cámara, paciente, conteo y protocolo validado; no fijar dosis universales.",
         "order": 0
       },
       {
@@ -233,7 +233,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión miocárdica con [defecto moderado-severo] en [territorio de la descendente anterior/circunfleja], en [segmentos anterior y apical], que [mejora en reposo] (reversible). SSS [x], SRS [y], SDS [z], porcentaje de miocardio isquémico [n]%. FEVI post-estrés [n]% con [caída transitoria/sin dilatación isquémica]. Defecto [no/de atenuación] en pared inferior. Motilidad regional [hipoquinesia/normales].",
+        "placeholder": "Calidad y artefactos [ ]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad estrés/reposo si se adquirieron ambas fases. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional si gating técnicamente adecuado. Datos de estrés: síntomas, capacidad funcional, FC, TA, arritmias y cambios ECG [ ]. Si solo se adquirió estrés, declarar explícitamente que no existe comparación de reposo.",
         "order": 1
       },
       {
@@ -241,7 +241,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Isquemia miocárdica [reversible en territorio de DA / de moderada extensión], sin [infarto transmural extenso]; riesgo [moderado-alto] por SSS [x] y SDS [z].",
+        "placeholder": "Perfusión [normal / defecto reversible / fijo / mixto / indeterminada] en [territorio/segmentos], extensión [ ], severidad [ ]. FEVI [ ]% y función regional [ ]. Integrar perfusión, función, artefactos y datos clínicos; un estudio estrés-only normal debe cumplir criterios técnicos y funcionales apropiados. No inferir cicatriz o viabilidad solo por defecto fijo aislado.",
         "order": 2
       },
       {
@@ -249,39 +249,39 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Estratificar riesgo con [puntaje SSS/SDS]; derivar a [coronariografía/FFR] si SDS >7 o isquemia >10%; ajustar [estatina, antianginosos]; repetir [perfusión] en [2-3 años] o antes si cambia [síntoma].",
+        "placeholder": "Correlacionar con indicación, síntomas, ECG y estudios previos. Si el estrés-only es no concluyente por artefactos, calidad o hallazgos discordantes, considerar imágenes de reposo u otra modalidad según criterio del especialista. Evitar umbrales aislados que dicten automáticamente angiografía o revascularización.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Ventriculografía Nuclear (Reposo / Stress - FEVI)",
+    "name": "Ventriculografía Nuclear MUGA/ERNA (Reposo y Estrés por Ejercicio, si indicado)",
     "modality": "NM",
     "id": "b9d8ded0-c916-45ed-896c-7772a8bde803",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ventriculografía Nuclear (Reposo / Stress - FEVI)",
+    "description": "Cuantificación de función ventricular mediante angiografía radionúclida de equilibrio con eritrocitos marcados; el estrés es una adquisición funcional separada y no un estudio de perfusión.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "ERNA/MUGA con eritrocitos marcados y adquisición ECG-gateada; documentar protocolo de reposo y estrés solo si realizado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Estrés: [ejercicio / farmacológico (dipiridamol/dobutamina/adenosina/regadenoson)]. Imágenes: [corto eje / eje vertical largo / eje horizontal largo]. Perfusión en reposo: [normal / defecto fijo]. Perfusión en estrés: [normal / defecto reversible (isquemia) / defecto fijo (cicatriz)]. Territorios: [RCA / LAD / LCx]. Extensión: [pequeña / moderada / grande] (% miocardio). FEVI (gated SPECT): [X]%. Movimiento parietal: [normal / hipocinesia / aquinesia / discinesia]. Viabilidad (nitroglicerina/redistribución/tardío): [presente / ausente]."
+        "text": "Informar FEVI, función global/regional, calidad, ritmo y respuesta al estrés si adquirida."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "MPI: [Normal / Isquemia territorio X / Infarto previo / Cardiomiopatía]"
+        "text": "Función ventricular por ERNA con FEVI [ ]%; limitaciones y respuesta al estrés si procede."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cateterismo cardíaco si isquemia moderada-grave / extensa / tronco común / disfunción severa. Revascularización (PCI/CABG) si indicado. Optimización médica."
+        "text": "Correlación con modalidad anatómica/funcional según la pregunta clínica."
       }
     },
     "sections": [
@@ -290,7 +290,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventriculografía nuclear (MUGA) con glóbulos rojos autólogos marcados con Tc-99m [in vivo/in vitro] 20-30 mCi IV; adquisición ECG-gateada en reposo y en [esfuerzo físico en bicicleta/estrés farmacológico], 16-32 frames/ciclo, colimador LEHR y proyección LAO 40-50°; cálculo de FEVI, VTD, VTS y motilidad.",
+        "placeholder": "Angiografía radionúclida de equilibrio (ERNA/MUGA) con eritrocitos autólogos marcados con 99mTc por método [in vivo / modificado in vivo / in vitro]. Adquisición ECG-gateada en reposo y, solo si está indicada, tras ejercicio [modalidad/carga]. Registrar actividad, calidad del marcaje, ritmo y estabilidad ECG, número de frames por ciclo [16–32], colimador, proyección LAO óptima para separar ambos ventrículos, vistas adicionales, duración/conteo y software de análisis. Registrar FC/TA basal, durante estrés y recuperación, síntomas y arritmias. No describir defectos de perfusión ni aplicar criterios SPECT MPI.",
         "order": 0
       },
       {
@@ -298,7 +298,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "FEVI en reposo [n]%, con VTD [mL] y VTS [mL]; en estrés [n]%, [aumento/caída] de [n] puntos porcentuales. Motilidad regional [normal/hipoquinesia inferolateral], sin [aneurisma/trombo]. Volumen auricular [normal]. Respuesta [frecuencia/TA] [adecuada/hipertensiva]. Al paciente le fue posible [alcanzar FC objetivo/el esfuerzo]. Variabilidad interadquisición [baja].",
+        "placeholder": "Calidad, ritmo y porcentaje de latidos rechazados [ ]. FEVI [ ]% en reposo y [ ]% postestrés si adquirido; método/ROI y reproducibilidad [ ]. Volúmenes ventriculares si el método los proporciona. Motilidad regional/global [ ]. Función del VD [si evaluada]. Comparación con estudio previo [fecha, modalidad, equipo y FEVI] solo si metodológicamente comparable. Limitaciones por arritmia, movimiento, conteo o separación ventricular [ ].",
         "order": 1
       },
       {
@@ -306,7 +306,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventriculografía nuclear con FEVI [conservada/levemente reducida/moderadamente reducida (n%)]; [respuesta contráctil normal / disfunción sistólica global / isquemia inducible con caída de FEVI].",
+        "placeholder": "Función sistólica ventricular izquierda [conservada / reducida / indeterminada] con FEVI [ ]% por ERNA. Respuesta al ejercicio [aumento / sin cambio / descenso] de [ ] puntos, si se realizó. Describir alteraciones regionales observadas sin atribuir isquemia coronaria por MUGA aislada.",
         "order": 2
       },
       {
@@ -314,39 +314,39 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si FEVI <50%, [optimizar tratamiento por IC] y considerar [DAI si <35% tras optimización]; si caída con estrés, [SPECT de perfusión/coronariografía]; seguimiento [funcional] en [3-12 meses].",
+        "placeholder": "Correlacionar con ecocardiografía/RM y contexto clínico. La ERNA de estrés es una indicación selectiva; no sustituye SPECT/PET de perfusión para evaluar isquemia. Si el objetivo es vigilancia de cardiotoxicidad, utilizar plantilla de seguimiento cardio-oncológico y comparar medidas seriadas compatibles.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Ventriculografía Nuclear (Reposo / Stress)",
+    "name": "Ventriculografía Nuclear MUGA/ERNA para Seguimiento Cardio-Oncológico",
     "modality": "NM",
     "id": "96105748-052c-4a31-96a0-04267577b17a",
-    "body_part": "CARDÍACA",
+    "body_part": "CARDÍACA / CARDIO-ONCOLOGÍA",
     "version": "1.0",
-    "description": "Ventriculografía nuclear para FEVI/volúmenes",
+    "description": "Evaluación seriada de FEVI mediante ERNA/MUGA cuando esté clínicamente indicada, habitualmente si ecocardiografía no es diagnóstica o no resulta factible; no constituye primera línea universal de vigilancia.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "ERNA/MUGA en reposo para evaluación seriada; documentar indicación, método, calidad y tratamiento cardiotóxico."
       },
       "Hallazgos": {
         "required": true,
-        "text": "FEVI: [X]% (normal >50-55%). Volúmenes: VTSI/VDSI [normales / aumentados]. Cinética: [normal / hipocinesia/acinesia/discinesia segmento X]. Stress: [isquemia inducida / no]."
+        "text": "FEVI actual y comparación técnicamente válida con estudios previos, incluyendo modalidad, fecha y diferencia absoluta."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Ventriculografía: FEVI [X]% - [Normal / Disfunción / Isquemia]"
+        "text": "Evolución de la FEVI [estable / disminuida / aumentada / no comparable] y limitaciones."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación ecocardiograma/RMN cardíaca. Cateterismo si FEVI baja/isquemia."
+        "text": "Integración con cardio-oncología y modalidad de referencia; no decidir terapia oncológica desde la plantilla."
       }
     },
     "sections": [
@@ -355,7 +355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventriculografía nuclear seriada con eritrocitos marcados Tc-99m 20-25 mCi en proyección LAO óptima con 16-24 frames, adquirida en reposo y repetida en forma basal y post-[quimioterapia con antraciclinas/trastuzumab] o con [ejercicio submáximo]; control de FEVI y comparación con estudios previos; adquisición de [3] réplicas para valorar variabilidad.",
+        "placeholder": "ERNA/MUGA en reposo para seguimiento de función ventricular durante o después de tratamiento potencialmente cardiotóxico. Registrar fármaco(s), dosis acumulada, fechas/ciclos, factores de riesgo, indicación y modalidad previa. Documentar eritrocitos marcados con 99mTc, método de marcaje, actividad, calidad, ECG-gating (16–32 frames), proyección LAO óptima, vistas, equipo, software y método de cálculo. Registrar si ecocardiografía fue no diagnóstica/no factible o motivo clínico para ERNA; considerar que ecocardiografía y CMR suelen preferirse para vigilancia cuando son adecuadas.",
         "order": 0
       },
       {
@@ -363,7 +363,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "FEVI actual [n]% (estudio previo [fecha]: [n]%), con diferencia de [n] puntos porcentuales; [por encima/por debajo] del límite de [10 puntos/FEVI 50%]. VTD [mL], VTS [mL]; motilidad regional [conservada/hipoquinesia septal]. No [trombo intracavitario/dilatación aneurismática]. Función diastólica [no evaluable]. Dosis acumulada de [antraciclina] [mg/m2]. Respuesta [adecuada al protocolo].",
+        "placeholder": "FEVI actual [ ]%, fecha [ ], calidad y limitaciones [ ]. FEVI previa [ ]% en [fecha] por [misma modalidad / modalidad diferente]; diferencia absoluta [ ] puntos porcentuales. Describir volúmenes y motilidad regional si disponibles. Ritmo, latidos rechazados, calidad del marcaje y reproducibilidad [ ]. Tratamiento oncológico, dosis acumulada y biomarcadores relevantes [si disponibles]. No extrapolar umbrales entre modalidades ni comparar estudios técnicamente no equivalentes.",
         "order": 1
       },
       {
@@ -371,7 +371,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventriculografía de seguimiento con FEVI [n]%, [sin caída significativa / descenso ≥10 puntos a valorar / disfunción sistólica subclínica]; [apto para continuar / suspender y reevaluar] tratamiento cardiotóxico.",
+        "placeholder": "Comparación seriada: FEVI [estable / disminuida / aumentada / no comparable], cambio absoluto [ ] puntos. Función sistólica [ ]. El hallazgo debe interpretarse con síntomas, biomarcadores, modalidad de referencia y definición institucional/guía vigente de disfunción relacionada con terapia oncológica; la imagen aislada no decide continuar, suspender o modificar quimioterapia.",
         "order": 2
       },
       {
@@ -379,14 +379,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Continuar [quimioterapia] si FEVI ≥50% y caída <10 puntos; si caída ≥10 puntos con FEVI <50%, [suspender y valorar cardio-oncología/IECA-betabloqueo]; repetir MUGA antes de cada [ciclo/dosis acumulada].",
+        "placeholder": "Comunicar descenso relevante de FEVI o nueva disfunción al equipo de cardio-oncología/oncología para evaluación integrada. Confirmar discordancias con ecocardiografía de calidad o CMR según disponibilidad. Mantener la misma modalidad y método para seguimiento cuando sea posible; no imponer calendario, umbral de suspensión ni tratamiento desde la plantilla.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
