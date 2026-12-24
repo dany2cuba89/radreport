@@ -1131,3 +1131,27 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 5. SNMMI, *Practice Guideline for Bone Scintigraphy 4.0*: distingue survey planar, estudios regionales y trifásicos; recomienda describir fases, distribución, comparación y hallazgos SPECT/CT. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf
 
 **Límites:** las plantillas no establecen diagnóstico etiológico automático ni sustituyen protocolos institucionales. Para PYP/DPD/HMDP, la imagen no distingue ATTR de AL; la evaluación monoclonal es indispensable. La gammagrafía ósea tiene sensibilidad limitada para lesiones predominantemente líticas y la captación trifásica no es específica de infección. La cuantificación linfática depende del protocolo y de la validación local.
+
+
+## Tanda 37 — Medicina Nuclear: V/Q, tiroides, renograma y vaciamiento gástrico
+
+**Resultado:** seis plantillas activas refinadas; no se añadieron ni eliminaron registros. Se preservan las diferencias reales entre V/Q planar/SPECT, V/Q SPECT/TC y perfusión urgente sin ventilación.
+
+### Cambios aplicados
+- `e5a34f2d-ff6b-441f-a165-5b4c4fef095c`: V/Q planar y/o SPECT. Se sustituyeron categorías híbridas de probabilidad por descripción anatómica de defectos y clasificación apropiada a la modalidad.
+- `a5fe6c5c-422e-4c69-a00d-bd5f7042fb3d`: V/Q SPECT/TC. Impresión tricotómica EANM: positivo, negativo o no diagnóstico; especifica mismatch segmentario o de dos subsegmentos con morfología vascular. Aclara que la TC de baja dosis no es una angio-TC.
+- `276a9c64-f2cc-4843-b186-462a3dd806d4`: perfusión urgente Q-only. No permite etiquetar mismatch ni aplicar criterios V/Q si no se adquirió ventilación; exige correlación radiográfica y criterios de perfusión-only validados (p. ej. PISAPED) o declarar indeterminado.
+- `dade0760-afc5-47c8-a024-6c5c6f807e04`: gammagrafía tiroidea. Se retiró I-131 como trazador diagnóstico genérico de imagen benigna; distingue pertecnetato (captación por NIS, no organificación) de I-123. Se eliminó el falso umbral universal de captación y la asociación automática «nódulo frío = maligno/PAAF»; PAAF depende de ecografía y contexto.
+- `e21a6a10-9c3d-4a5b-8f21-001000000004`: renograma dinámico. MAG3 pasa a ser el trazador preferido para renografía diurética, en especial con función reducida; DTPA queda como opción contextual. La interpretación integra curvas, función diferencial, respuesta diurética, micción y efecto reservorio; T½ aislado no diagnostica obstrucción.
+- `e21a6a10-9c3d-4a5b-8f21-001000000001`: vaciamiento gástrico. Exige documentar alimento exacto, ingesta, glucemia y medicación; distingue sólido de líquido y requiere medición directa a 4 h cuando se aplica el protocolo sólido adulto estandarizado.
+
+### Fuentes externas contrastadas
+1. SNMMI/EANM/ACNM/ANZSNM, *Procedure Standard/Procedure Guideline for Ventilation–Perfusion Pulmonary Scintigraphy* (2026): criterios tricotómicos para V/Q SPECT, descripción de mismatch/match/reverse mismatch y patrones anatómicos vasculares. https://pmc.ncbi.nlm.nih.gov/articles/PMC13834498/
+2. EANM, *Guideline for ventilation/perfusion SPECT for diagnosis of pulmonary embolism and beyond*: mismatch de al menos un segmento o dos subsegmentos para criterio positivo; normalidad, match/reverse mismatch y defectos no vasculares como negativos; patrones extensos no específicos no diagnósticos. https://pmc.ncbi.nlm.nih.gov/articles/PMC6813289/
+3. EANM/SNMMI, *Practice Guideline for Radioiodine Uptake and Thyroid Scintigraphy*: diferencia fisiología y tiempos de adquisición de I-123 y Tc-99m pertecnetato; pertecnetato no es organificado. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2019/EANM%20SNMMI%20Radio%20Iodine%20Uptake%20%28RAIU%29%20and%20Scintigraphy.pdf
+4. ACR, *Practice Parameter for Thyroid Scintigraphy and Uptake Measurements* (documento revisado 2026): I-123 o pertecnetato como trazadores de imagen funcional; I-131 no es el trazador de elección para enfermedad benigna por mayor dosis tiroidea. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=60
+5. SNMMI/EANM, *Diuretic Renal Scintigraphy in Adults With Suspected Upper Urinary Tract Obstruction*: preferencia por trazadores tubulares como MAG3 en renografía diurética; múltiples parámetros necesarios y riesgo de falsos positivos/indeterminación en función reducida o pelvis dilatada. https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/
+6. ACR, *Practice Parameter for Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy*: comida sólida estandarizada, medición seriada hasta 4 h, glucemia y referencias específicas de cada comida; la fase líquida tiene protocolo propio. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
+7. AGA, *Clinical Practice Guideline on Management of Gastroparesis* (2025): medición directa a 4 h, sin extrapolar matemáticamente desde tiempos anteriores. https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S0016-5085%2825%2905857-3/fulltext
+
+**Límites:** los criterios de perfusión-only dependen de técnica y correlación radiográfica; no intercambiar con criterios V/Q. Las referencias de captación tiroidea dependen del trazador, tiempo y método. La interpretación renal no se reduce a un valor de T½; el vaciamiento gástrico requiere referencias validadas para el alimento realmente administrado.
