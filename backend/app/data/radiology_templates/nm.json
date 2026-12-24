@@ -395,7 +395,7 @@
     "id": "ead8a89e-a3b8-456c-aaeb-f334540bfc61",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Cerebral (Perfusión / Dopamina Transportador DAT-SPECT / Beta-Amilode PET)",
+    "description": "Plantilla estándar para Gammagrafía Cerebral (Perfusión / Dopamina Transportador DAT-SPECT / Beta-Amilode PET) INACTIVA para nuevos estudios: mezclaba perfusión cerebral, DAT-SPECT y PET amiloide, que responden a preguntas distintas y usan radiofármacos/procesamiento diferentes. Se conserva por compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -448,7 +448,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -460,7 +460,7 @@
     "id": "d962f330-da5f-4875-b045-64e925d59345",
     "body_part": "ENDOCRINO",
     "version": "1.0",
-    "description": "Gammagrafía tiroidea y paratiroides",
+    "description": "Gammagrafía tiroidea y paratiroides INACTIVA para nuevos estudios: mezclaba gammagrafía tiroidea y paratiroidea; la tiroidea dispone de plantilla propia y la paratiroidea se separa. Se conserva por compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -513,7 +513,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -525,7 +525,7 @@
     "id": "3a2f4e32-2b7f-4621-8a80-f2ce7b3b4162",
     "body_part": "ENDOCRINO",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Tiroidea (Tc-99m / I-123 / I-131) / Paratiroides (Sestamibi SPECT/CT)",
+    "description": "Plantilla estándar para Gammagrafía Tiroidea (Tc-99m / I-123 / I-131) / Paratiroides (Sestamibi SPECT/CT) INACTIVA para nuevos estudios: duplicaba la combinación tiroidea/paratiroidea; la paratiroides se separa de la gammagrafía tiroidea. Se conserva por compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -578,7 +578,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1500,7 +1500,7 @@
     "id": "ac8eeee0-27bb-4004-be74-bf54146bd467",
     "body_part": "RENAL",
     "version": "1.0",
-    "description": "Estudio funcional renal - perfusión, función, drenaje, morfología cortical",
+    "description": "Estudio funcional renal - perfusión, función, drenaje, morfología cortical INACTIVA para nuevos estudios: mezclaba renograma dinámico MAG3/DTPA y gammagrafía cortical DMSA; son estudios con objetivos y protocolos distintos, ya existen plantillas dedicadas. Se conserva por compatibilidad con informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1553,7 +1553,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -2273,5 +2273,149 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c004-0001-4000-8000-000000000001",
+    "name": "SPECT de Perfusión Cerebral (Tc-99m HMPAO / ECD)",
+    "modality": "NM",
+    "body_part": "CEREBRO",
+    "version": "1.0",
+    "description": "Perfusión cerebral regional mediante SPECT; distinto de DAT-SPECT y PET de amiloide.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración IV de Tc-99m HMPAO o ECD según protocolo validado. Registrar radiofármaco, actividad, intervalo inyección-adquisición, condiciones basales o de activación, medicación relevante, estado clínico y cooperación. Adquisición SPECT de todo el encéfalo; SPECT/CT solo si se realizó.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir distribución regional de captación cortical y subcortical, simetría, gradientes, defectos focales/difusos y calidad técnica. Si se utiliza análisis semicuantitativo, indicar software, base normativa, correcciones y limitaciones. No inferir perfusión de una región no incluida ni traducir patrones aislados a diagnóstico etiológico definitivo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón de perfusión [sin alteraciones significativas / hipoperfusión regional en ... / alteración difusa / indeterminado], con limitaciones. Interpretar en contexto clínico y de otras modalidades; no equiparar a estudio de transportador dopaminérgico ni a PET amiloide.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c004-0001-4000-8000-000000000002",
+    "name": "SPECT de Transportador Dopaminérgico (DaT-SPECT, I-123 Ioflupano)",
+    "modality": "NM",
+    "body_part": "ESTRIADO / CEREBRO",
+    "version": "1.0",
+    "description": "Evaluación de integridad dopaminérgica presináptica nigroestriatal con I-123 ioflupano; no diferencia por sí sola entre enfermedad de Parkinson, PSP y atrofia multisistémica.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración IV de I-123 ioflupano según ficha técnica y protocolo local. Registrar actividad, hora de administración/adquisición, medicación que pueda interferir, preparación tiroidea y control de movimiento. SPECT cerebral con colimador y ventana energética apropiados; CT de atenuación si se realizó. Registrar reconstrucción y software de cuantificación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Valorar captación estriatal bilateral, caudado y putamen, morfología, intensidad y simetría. Describir patrón de reducción (posterior putaminal, asimétrico, difuso) y artefactos de movimiento. Cuantificación (SBR, asimetría u otros) solo con software/base normativa identificados; no aplicar puntos de corte universales no validados localmente.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Captación estriatal conservada / reducción presináptica dopaminérgica], especificando distribución y asimetría. Un estudio anormal apoya déficit nigroestriatal presináptico, pero no distingue por sí solo las distintas enfermedades neurodegenerativas parkinsonianas ni sustituye la valoración clínica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c004-0001-4000-8000-000000000003",
+    "name": "Gammagrafía Paratiroidea (Sestamibi, planar / SPECT-CT)",
+    "modality": "NM",
+    "body_part": "PARATIROIDES / CUELLO / MEDIASTINO",
+    "version": "1.0",
+    "description": "Localización preoperatoria de tejido paratiroideo hiperfuncionante en pacientes con hiperparatiroidismo bioquímicamente establecido; separada de la gammagrafía tiroidea.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar indicación y datos bioquímicos pertinentes (calcio/PTH), radiofármaco y actividad, técnica de una o dos fases o doble trazador, tiempos de adquisición, proyecciones y si se realizó SPECT/CT. Documentar cirugía cervical previa y estudios anatómicos disponibles. No imponer un protocolo único cuando existen variantes aceptadas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir focos de captación persistente o discordante respecto al tejido tiroideo, localización anatómica (incluidos sitios ectópicos), relación con tiroides y hallazgos SPECT/CT. Considerar lavado rápido, enfermedad multiglandular, nódulos tiroideos y limitaciones; un estudio negativo o equívoco no excluye hiperplasia o adenoma.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Foco(s) sugestivo(s) de tejido paratiroideo hiperfuncionante en ... / sin foco localizador / estudio equívoco], con localización y limitaciones. No diagnosticar hiperparatiroidismo solo por imagen: correlacionar con confirmación bioquímica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
   }
 ]
