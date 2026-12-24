@@ -3074,7 +3074,7 @@
     "id": "f1a0c007-0001-4000-8000-000000000008",
     "body_part": "TERAPIA LOCORREGIONAL HEPÁTICA",
     "version": "1.0",
-    "description": "Procedimiento multidisciplinario de radiología intervencionista y medicina nuclear; diferenciar mapeo pretratamiento, administración y verificación postratamiento.",
+    "description": "Procedimiento multidisciplinario de radiología intervencionista y medicina nuclear; diferenciar mapeo pretratamiento, administración y verificación postratamiento. INACTIVA para nuevos estudios: agrupaba mapeo pretratamiento con Tc-99m MAA, administración intraarterial de microesferas Y-90 y verificación postratamiento; se sustituyó por informes separados para cada fase/procedimiento. Se conserva para compatibilidad histórica.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3124,6 +3124,201 @@
         "required": false,
         "default_text": "",
         "placeholder": "Seguimiento clínico, bioquímico y por imagen conforme al protocolo hepático. Comunicar hallazgos extrahepáticos o desviaciones de distribución al equipo tratante; documentar complicaciones y plan de reevaluación.",
+        "order": 3
+      }
+    ],
+    "is_active": false,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Mapeo Hepático Pretratamiento para Radioembolización (99mTc-MAA)",
+    "modality": "NM",
+    "id": "f1a0c008-0001-4000-8000-000000000001",
+    "body_part": "RADIOEMBOLIZACIÓN HEPÁTICA",
+    "version": "1.0",
+    "description": "Estudio de planificación previo a radioembolización; estima distribución del macroagregado y shunt hepatopulmonar, pero no garantiza la distribución final de microesferas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Tras planificación angiográfica y colocación de catéter en posición prevista para tratamiento, administrar 99mTc-MAA por vía intraarterial. Documentar posición, ramas embolizadas, actividad, adquisición planar y SPECT/CT, cobertura, método de cálculo de shunt pulmonar y estudios anatómicos revisados."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución intrahepática de MAA por territorios, actividad pulmonar y cálculo de fracción de shunt [método]. Captación extrahepática [localización]. Volúmenes y segmentación [ ], regiones de interés y limitaciones técnicas. Señalar si la posición del catéter difiere de la prevista."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mapeo [apto / no apto / requiere modificación] para planificación, con shunt pulmonar estimado [ ] y distribución [ ]. La distribución de MAA es una aproximación pretratamiento y no predice de forma exacta la distribución final de microesferas."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integrar con angiografía, anatomía, producto de microesferas y modelo dosimétrico validado. Documentar cambios de catéter/flujo y reevaluar seguridad antes de autorizar tratamiento."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Tras planificación angiográfica y colocación de catéter en posición prevista para tratamiento, administrar 99mTc-MAA por vía intraarterial. Documentar posición, ramas embolizadas, actividad, adquisición planar y SPECT/CT, cobertura, método de cálculo de shunt pulmonar y estudios anatómicos revisados.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución intrahepática de MAA por territorios, actividad pulmonar y cálculo de fracción de shunt [método]. Captación extrahepática [localización]. Volúmenes y segmentación [ ], regiones de interés y limitaciones técnicas. Señalar si la posición del catéter difiere de la prevista.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Mapeo [apto / no apto / requiere modificación] para planificación, con shunt pulmonar estimado [ ] y distribución [ ]. La distribución de MAA es una aproximación pretratamiento y no predice de forma exacta la distribución final de microesferas.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con angiografía, anatomía, producto de microesferas y modelo dosimétrico validado. Documentar cambios de catéter/flujo y reevaluar seguridad antes de autorizar tratamiento.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Administración Intraarterial de Microesferas de 90Y (Radioembolización Hepática)",
+    "modality": "NM",
+    "id": "f1a0c008-0001-4000-8000-000000000002",
+    "body_part": "RADIOEMBOLIZACIÓN HEPÁTICA",
+    "version": "1.0",
+    "description": "Informe del procedimiento terapéutico de administración intraarterial de microesferas de Y-90; separado del mapeo MAA y de la imagen postratamiento.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Documentar indicación, producto [resina / vidrio], actividad prescrita, actividad medida y administrada, calibración/fecha de referencia, lote, dosis residual, posición del catéter, arterias tratadas, ramas protegidas/embolizadas, volumen y velocidad de infusión, angiografía de control y dosimetría prescrita."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Procedimiento guiado por imagen: posición del microcatéter [ ], territorios tratados [ ], administración [completa / parcial], actividad residual y estimación de actividad realmente administrada. Registrar reflujo, estasis, vasoespasmo, embolización no objetivo, extravasación u otras incidencias; estado al finalizar."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Radioembolización [completada / parcial / suspendida] en [territorio], con actividad administrada [ ] y [sin / con] incidencias. La evaluación de distribución y dosis absorbida final requiere estudio postratamiento cuando esté indicado."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilancia clínica y seguimiento por equipo multidisciplinario. Realizar verificación postratamiento según protocolo local; documentar eventos adversos y plan de seguimiento hepático."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Documentar indicación, producto [resina / vidrio], actividad prescrita, actividad medida y administrada, calibración/fecha de referencia, lote, dosis residual, posición del catéter, arterias tratadas, ramas protegidas/embolizadas, volumen y velocidad de infusión, angiografía de control y dosimetría prescrita.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Procedimiento guiado por imagen: posición del microcatéter [ ], territorios tratados [ ], administración [completa / parcial], actividad residual y estimación de actividad realmente administrada. Registrar reflujo, estasis, vasoespasmo, embolización no objetivo, extravasación u otras incidencias; estado al finalizar.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radioembolización [completada / parcial / suspendida] en [territorio], con actividad administrada [ ] y [sin / con] incidencias. La evaluación de distribución y dosis absorbida final requiere estudio postratamiento cuando esté indicado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Vigilancia clínica y seguimiento por equipo multidisciplinario. Realizar verificación postratamiento según protocolo local; documentar eventos adversos y plan de seguimiento hepático.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Imagen Postratamiento y Dosimetría de Microesferas de 90Y",
+    "modality": "NM",
+    "id": "f1a0c008-0001-4000-8000-000000000003",
+    "body_part": "RADIOEMBOLIZACIÓN HEPÁTICA",
+    "version": "1.0",
+    "description": "Verificación de distribución real y dosimetría postratamiento tras radioembolización; no confundir con mapeo pretratamiento con MAA.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Imagen postadministración con [90Y PET/CT / 90Y bremsstrahlung SPECT/CT / modalidad disponible]. Documentar tiempo postratamiento, cobertura, adquisición, corrección de atenuación/dispersión, reconstrucción, calibración cuantitativa y método de dosimetría. Identificar producto y actividad administrada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución de microesferas en territorios hepáticos, cobertura tumoral y parénquima no tumoral; actividad fuera del objetivo [localización]. Dosimetría absorbida [método/modelo], volúmenes, incertidumbre y parámetros de reconstrucción. Diferenciar evaluación cualitativa de cuantificación validada; imágenes planares o SPECT no cuantitativa no deben reportarse como dosimetría absoluta."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Distribución postratamiento [concordante / discordante] con el plan, con [hallazgos extrahepáticos / sin actividad extraobjetivo visible]. Dosis estimada a tumor y tejido sano [ ], con limitaciones del método."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar de forma prioritaria actividad extrahepática o distribución no prevista. Correlacionar con evolución clínica, función hepática y seguimiento anatómico/metabólico; indicar incertidumbre de dosimetría."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Imagen postadministración con [90Y PET/CT / 90Y bremsstrahlung SPECT/CT / modalidad disponible]. Documentar tiempo postratamiento, cobertura, adquisición, corrección de atenuación/dispersión, reconstrucción, calibración cuantitativa y método de dosimetría. Identificar producto y actividad administrada.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución de microesferas en territorios hepáticos, cobertura tumoral y parénquima no tumoral; actividad fuera del objetivo [localización]. Dosimetría absorbida [método/modelo], volúmenes, incertidumbre y parámetros de reconstrucción. Diferenciar evaluación cualitativa de cuantificación validada; imágenes planares o SPECT no cuantitativa no deben reportarse como dosimetría absoluta.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución postratamiento [concordante / discordante] con el plan, con [hallazgos extrahepáticos / sin actividad extraobjetivo visible]. Dosis estimada a tumor y tejido sano [ ], con limitaciones del método.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar de forma prioritaria actividad extrahepática o distribución no prevista. Correlacionar con evolución clínica, función hepática y seguimiento anatómico/metabólico; indicar incertidumbre de dosimetría.",
         "order": 3
       }
     ],
