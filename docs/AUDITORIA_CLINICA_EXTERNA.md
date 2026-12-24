@@ -1814,3 +1814,28 @@ La revisión distingue el dúplex de trombosis/permeabilidad de miembro superior
 4. *Hemodialysis Access: US for Preprocedural Mapping and Evaluation of Maturity and Access Dysfunction*. Radiographics. 2023. Técnica de mapeo arterial/venoso, posición, torniquete, mediciones y limitaciones de visualización central. https://pmc.ncbi.nlm.nih.gov/articles/PMC10772307/
 
 **Límites:** el mapeo preoperatorio no diagnostica maduración ni disfunción de una fístula ya creada; el dúplex de TVP no sustituye la cartografía quirúrgica; la evaluación de venas centrales por ecografía es limitada. Los diámetros se informan como mediciones, no como decisión quirúrgica automática.
+
+
+## Tanda 67 — Doppler arterial de miembro superior y diferenciación del robo vascular
+
+Se revisa la plantilla de arterias nativas de miembros superiores y se crea un protocolo dedicado a isquemia distal asociada a acceso de hemodiálisis. La auditoría separa tres escenarios: enfermedad arterial nativa/robo subclavio, isquemia de mano relacionada con FAV/AVG y evaluación de maduración/disfunción del acceso.
+
+### 1. Enfermedad arterial nativa y robo subclavio
+- Se conserva `3019a003-6583-41cf-bf65-4e3e8bf189de`; se precisa el estudio de arterias subclavia, axilar y braquial, con radial/cubital y tronco braquiocefálico según indicación.
+- Para sospecha de robo subclavio se documenta lesión subclavia proximal, presión interbraquial si disponible, dirección y patrón de flujo vertebral en reposo y respuesta a hiperemia reactiva si se realiza. Se distinguen patrón pre-robo, bidireccional y retrógrado completo, sin diagnosticar síndrome clínico por inversión vertebral aislada.
+- Se excluye expresamente la isquemia distal asociada a FAV/AVG y el síndrome de salida torácica posicional, que requieren evaluación específica.
+
+### 2. Isquemia distal asociada a acceso de hemodiálisis (DASS/DHIS)
+- Se añade `c4e2b791-6f35-4a82-9d10-3b5c7e8f1a62`: **Eco-Doppler Arterial de Mano por Sospecha de Isquemia Distal Asociada a Acceso de Hemodiálisis (DASS/DHIS)**.
+- Integra inflow, anastomosis/acceso cuando procede, arterias radial y cubital, arteria distal a anastomosis, arco palmar/digitales si accesibles, perfusión digital y respuesta hemodinámica con y sin compresión manual breve del acceso cuando sea segura y esté indicada.
+- Se incluyen presiones digitales, índice dedo-brazo y pletismografía/PVR si disponibles; se diferencia enfermedad arterial fija de un componente hemodinámico relacionado con el acceso.
+- Se actualizan las plantillas activas de FAV nativa y AVG para remitir al protocolo dedicado cuando exista sospecha de isquemia de mano.
+- Se subraya que flujo retrógrado/bidireccional distal puede ser habitual y no confirma síndrome clínico ni justifica intervención por sí solo.
+
+### Fuentes externas contrastadas
+1. AIUM. *Practice Parameter for the Performance of Vascular Ultrasound for Postoperative Assessment of Hemodialysis Access, 2024 Revision*. J Ultrasound Med. 2024;43:E39–E49. Indicación ante síntomas de isquemia de mano/dedos; causas posibles (estenosis de inflow, enfermedad distal, colaterales, alto flujo); PVR con y sin compresión y compresión manual de la FAV para evaluar redistribución del flujo. https://onlinelibrary.wiley.com/doi/10.1002/jum.16549
+2. Higgins MCS, et al. *ACR Appropriateness Criteria® Dialysis Fistula Malfunction*. J Am Coll Radiol. 2023;20:S382–S412. DASS/DHIS: dúplex y fistulografía/arteriografía para definir circuito y causas; inversión distal aislada no predice isquemia clínica; presión/índice digital y pletismografía pueden complementar. https://www.jacr.org/article/S1546144023006166/pdf
+3. ACR–AIUM–SRU. *Practice Parameter for the Performance of Peripheral Arterial Ultrasound Using Color and Spectral Doppler*. Cobertura arterial de miembro superior (subclavia, axilar, braquial; radial/cubital según contexto), mediciones espectrales y evaluación provocadora dedicada si se sospecha salida torácica. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=107&ReleaseId=2
+4. IAC. *Standards and Guidelines for Vascular Testing Accreditation*, abril de 2025. Documentación de accesos de hemodiálisis: tipo de acceso, inflow, anastomosis, outflow, espectros/velocidades, volumen de flujo y documentación con/sin maniobras provocadoras si se evalúa robo. https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf
+
+**Límites:** el flujo retrógrado distal a una FAV no equivale a DASS/DHIS; la prueba de compresión debe realizarse solo cuando sea segura y según protocolo; las mediciones fisiológicas digitales complementan, no reemplazan, la clínica. El robo subclavio se define por enfermedad proximal y alteración del flujo vertebral, no por el mismo protocolo usado para isquemia de mano por acceso. No se recomiendan procedimientos terapéuticos automáticos desde la plantilla.
