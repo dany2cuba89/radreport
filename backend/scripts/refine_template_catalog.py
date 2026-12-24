@@ -602,7 +602,7 @@ async def run(apply: bool) -> None:
         print(f"Plantillas encontradas: {len(templates)}")
         print(f"Plantillas con texto prellenado movido a placeholder: {global_placeholder_moves}")
         print(f"Plantillas corregidas: {len(UPDATES)}")
-        print(f"Duplicados desactivados (sin borrar referencias históricas): {len(DEACTIVATE)}")
+        print(f"Plantillas duplicadas/paraguas desactivadas (sin borrar referencias históricas): {len(DEACTIVATE)}")
         print(f"Cambios previstos: {changed}")
         print(f"Plantillas activas estimadas tras aplicar: {active_after}")
         if apply:
