@@ -601,37 +601,6 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 1. ACR — Appropriateness Criteria, Chronic Shoulder Pain: MRI sin contraste para sospecha de lesión de manguito/labrum tras radiografías; artro-RM solo en escenarios seleccionados. https://acsearch.acr.org/docs/3101482/Narrative/
 2. ACR — Appropriateness Criteria, Chronic Knee Pain: MRI sin contraste después de radiografías cuando persiste sospecha de menisco/ligamento/osteocondral. https://acsearch.acr.org/docs/69432/Narrative/
 3. ACR — Appropriateness Criteria, Chronic Hip Pain: MRI sin contraste o artro-RM según sospecha labral/FAI y radiografías. https://acsearch.acr.org/docs/69425/Narrative/
-4. ACR — Appropriateness Criteria, Chronic Elbow Pain: MRI sin contraste para lesión tendinosa/ligamentosa y osteocondral seleccionada. https://acsearch.acr.org/docs/69423/Narrative/
-5. ACR — Appropriateness Criteria, Chronic Wrist Pain: MRI/arthro-MRI según sospecha TFCC o ligamentos intrínsecos tras radiografías. https://acsearch.acr.org/docs/69427/Narrative/
-6. ACR — Appropriateness Criteria, Chronic Ankle Pain: MRI sin contraste para lesión osteocondral, tendones y ligamentos cuando radiografías no resuelven. https://acsearch.acr.org/docs/69422/Narrative/
-7. European Society of Musculoskeletal Radiology (ESSR) — MRI Protocol Recommendations: secuencias, planos y FOV dedicados por articulación. https://www.essr.org/subcommittees/msk-radiology/
-8. ACR — Appropriateness Criteria, Temporomandibular Disorders: MRI para disco/tejidos blandos y CT/CBCT para cambios óseos. https://acsearch.acr.org/docs/3171448/Narrative/
-9. AAOMR/AAOP — Clinical Recommendations Regarding Use of CBCT in TMJ: CBCT para componente óseo; MRI para disco y tejidos blandos. https://aaomr.org/common/Uploaded%20files/Position%20Papers/aaomr_aaop_tmj_position_paper.pdf
-10. DC/TMD — Diagnostic Criteria for Temporomandibular Disorders: diagnóstico clínico y límites de imagen para dolor/disfunción. https://www.rdc-tmdinternational.org/TMDAssessmentDiagnosis/DCTMD.aspx
-
-**Nota de alcance:** quedan pendientes 40 definiciones MR adicionales; incluyen mama, pelvis ginecológica, cardíaca, vascular, espectroscopía, órbitas, cuello y otros protocolos.
-
-
-## Tanda 16 — RM musculoesquelética: hombro, codo, muñeca, cadera, rodilla, tobillo y ATM (MR)
-
-**Resultado:** 7 plantillas regionales revisadas; se desactivó una plantilla articular paraguas.
-
-| ID | Plantilla tras la revisión | Resultado |
-|---|---|---|
-| `9e3b1235-d09d-46e4-9794-30543d9a45e7` | RM de hombro | Se ordenan manguito, labrum, bíceps y articulación; artro-RM solo para indicaciones seleccionadas; no se prescriben cirugías/infiltraciones. |
-| `7128d087-e578-4489-9503-2c182bfe2b6a` | RM de codo | Se describen tendones, ligamentos, nervio cubital y lesiones osteocondrales por región; se retiran recomendaciones automáticas. |
-| `ce49695b-391b-4e0d-89d6-5700d0d99170` | RM de muñeca | Se separa evaluación estática de inestabilidad dinámica; artro-RM solo si la pregunta lo justifica. |
-| `4485e17c-dbcc-4cf4-aa77-f9428ba73f7d` | RM de cadera | Se diferencia morfología FAI de síndrome clínico y se reserva artro-RM a sospecha labral seleccionada. |
-| `b969d09d-d5e5-42f0-bc5a-be309edcc857` | RM de rodilla | Se precisa lectura de meniscos/raíces, ligamentos, cartílago y osteocondral; se evita inferir rotura por degeneración intrasustancia. |
-| `506e9c61-9356-4a92-8028-69f13c9499b3` | RM de tobillo/pie | Se separan ligamentos, tendones, lesión osteocondral y fractura por estrés; contraste no es rutina. |
-| `e08dc2c9-200d-4794-b859-f09685cc8548` | RM de ATM | Se especifican boca cerrada/abierta y posición discal; CT/CBCT para hueso y RM para disco/tejidos blandos. |
-| `84fe74ff-e648-4914-8816-521b9e90f2c0` | RM articular multirregional | Desactivada: mezclaba seis articulaciones con protocolos anatómicos y FOV distintos. |
-
-### Fuentes externas contrastadas
-
-1. ACR — Appropriateness Criteria, Chronic Shoulder Pain: MRI sin contraste para sospecha de lesión de manguito/labrum tras radiografías; artro-RM solo en escenarios seleccionados. https://acsearch.acr.org/docs/3101482/Narrative/
-2. ACR — Appropriateness Criteria, Chronic Knee Pain: MRI sin contraste después de radiografías cuando persiste sospecha de menisco/ligamento/osteocondral. https://acsearch.acr.org/docs/69432/Narrative/
-3. ACR — Appropriateness Criteria, Chronic Hip Pain: MRI sin contraste o artro-RM según sospecha labral/FAI y radiografías. https://acsearch.acr.org/docs/69425/Narrative/
 4. ACR — Appropriateness Criteria, Chronic Elbow Pain: MRI sin contraste en escenarios seleccionados de lesión tendinosa/ligamentosa, lesión osteocondral o fractura oculta. https://acsearch.acr.org/docs/69423/Narrative/
 5. ACR — Appropriateness Criteria, Chronic Wrist Pain: MRI/arthro-MRI según sospecha TFCC o ligamentos intrínsecos tras radiografías. https://acsearch.acr.org/docs/69427/Narrative/
 6. ACR — Appropriateness Criteria, Chronic Ankle Pain: MRI sin contraste para lesión osteocondral, tendones y ligamentos cuando radiografías no resuelven. https://acsearch.acr.org/docs/69422/Narrative/
