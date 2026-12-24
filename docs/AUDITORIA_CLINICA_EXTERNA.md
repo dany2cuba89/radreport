@@ -824,3 +824,35 @@ Se corrigió la plantilla bilateral de mama: alcance (dirigida/completa), locali
 **Límites:** la Angio-RM debe limitarse al territorio realmente cubierto y a las secuencias adquiridas; no es válido informar tromboembolismo pulmonar central como si fuera una Angio-TC pulmonar. La MRS no debe interpretar metabolitos de un órgano con parámetros de otro. La elastografía mamaria es complementaria y no sustituye los criterios morfológicos BI-RADS. La artro-RM de cadera presupone un procedimiento intraarticular y no debe mezclarse con RM nativa.
 
 **UUID afectados:** `fd574132-ab3e-4fc0-a9df-57c27d82c55c`, `f9ce7a81-0351-4d16-823f-6202c2923cfa`, `700f5460-5213-4c49-88be-9113e9a80d25`, `7ed2664c-b7e1-43a7-b69b-4fdd4bd8941a`, `4843231f-b4fa-41b7-afcc-adf7ece07673`, `c33c8ed3-5a46-4b95-859b-c3837eb404c7`, `f10c7325-3fb9-4035-8797-bca34b975100`, `4485e17c-dbcc-4cf4-aa77-f9428ba73f7d`, `f1a0c002-0002-4000-8000-000000000001`, `f1a0c002-0002-4000-8000-000000000002`, `f1a0c002-0002-4000-8000-000000000003`, `1c621cb4-b070-469f-bc31-f24230bdd908`, `4f2dd023-4341-499f-bc2b-d7ffb17dc65c`, `6deb22a7-509f-4a20-bb68-496405fac28d`, `2fe10fa7-13fe-4518-afbf-6d521b0b84e9`, `3ba683fb-3c1d-4f14-b453-2d8e95d2fb03`.
+
+
+## Tanda 25 — Ecografía duplicada y seguridad de contenido por defecto (US / CT)
+
+### Desagrupación y duplicados de ecografía
+Se retiraron del selector cuatro registros que no representan protocolos independientes:
+- `a3d01d50-f825-40cd-bdca-d4237a4ff80d`: duplicado de ecografía abdominal completa; incluía estructuras/Doppler no necesariamente explorados y mediciones normales de ejemplo.
+- `7102925a-a94f-4b48-b084-fd8ea5261a76`: duplicado de ecografía infantil Graf, con valores de ejemplo.
+- `c47f3f08-2d6f-4756-88be-cc22d3c141aa`: mezclaba ecografía ginecológica con embarazo temprano; se mantienen los dos protocolos específicos.
+- `670cea33-e120-4d84-8c3b-80076a0a96dd`: paraguas prenatal/fetal que mezclaba trimestre, biometría, Doppler y anomalías; se mantienen protocolos por trimestre y estudios especializados.
+
+### Seguridad de plantillas y defaults
+Se encontraron valores de ejemplo y recomendaciones clínicas directivas en placeholders de informes. Ejemplos: valores anatómicos normales escritos como si fueran hallazgos, intervalos de control fijos, umbrales genéricos para biopsia, recomendaciones de cirugía, fármacos y derivaciones que dependen de contexto clínico.
+
+Para evitar que una plantilla induzca a copiar un hallazgo no observado o una conducta terapéutica no indicada:
+- Se vació el objeto heredado `defaults` de las 71 plantillas US activas (4 tenían contenido).
+- Se vació `defaults` de las 51 plantillas CT activas (48 tenían contenido, incluyendo ejemplos de normalidad y recomendaciones).
+- Se sustituyó el placeholder de recomendaciones de las 71 US y 51 CT activas por una instrucción neutral: no prescribir tratamiento ni intervalos automáticos; correlacionar con indicación, hallazgos y protocolo institucional.
+- Se conservaron los campos de técnica, hallazgos e impresión como estructura del informe; el placeholder no debe convertirse en texto prellenado del informe.
+
+Esto es una medida de seguridad editorial, no una sustitución de guías clínicas ni una certificación de cada protocolo.
+
+**Fuentes externas:**
+1. ACR, *Practice Parameter for the Performance of a Diagnostic Breast Ultrasound Examination*: exige describir alcance, indicación, lesiones y mediciones, y recomienda sistemas de reporte aceptados como BI-RADS US. https://cs.acr.org/-/media/ACR/Files/Practice-Parameters/Breast-US.pdf
+2. ACR, *BI-RADS v2025*: establece terminología y estructura de evaluación estandarizada; las recomendaciones dependen de categoría y contexto, no de una instrucción genérica fija. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS
+3. AIUM, *Practice Parameter for the Performance of Ultrasound of the Female Pelvis* (2024): distingue indicaciones y abordajes transabdominal/transvaginal, con documentación de estructuras efectivamente evaluadas. https://onlinelibrary.wiley.com/doi/10.1002/jum.16556
+4. AIUM, *Practice Parameter for the Performance of the Musculoskeletal Ultrasound Examination*: el examen puede ser completo o dirigido según la pregunta clínica y estructura sintomática; las regiones articulares y maniobras dinámicas no deben asumirse como realizadas en todos los casos. https://onlinelibrary.wiley.com/doi/abs/10.1002/jum.16228
+5. ACR, *Practice Parameters and Technical Standards*: marco general de consenso para protocolos y calidad; la parametrización concreta debe ajustarse a examen y centro. https://prod.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Practice-Parameters-and-Technical-Standards
+6. ACR, *CT International Recognition Requirements*: identifica módulos y coberturas anatómicas CT diferenciados (cabeza/cuello, tórax, abdomen, cardíaco y pediátricos), lo que respalda no usar un único protocolo inespecífico para todos. https://accreditationsupport.acr.org/support/solutions/articles/11000132630-ct-international-recognition-requirements
+
+**Hallazgo adicional de integración:** el cargador `backend/app/services/template_catalog.py` seguía exigiendo exactamente 416 plantillas aunque el catálogo ya había crecido a 439. Se corrigió a 439; sin esta corrección, el backend fallaría al importar/cargar el catálogo actualizado.
+
