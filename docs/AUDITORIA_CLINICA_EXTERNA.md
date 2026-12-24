@@ -197,3 +197,26 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 12. Pituitary Society — International Consensus Guideline on Pituitary Incidentaloma (2025): RM con protocolo hipofisario para caracterización; CT no es sustituto rutinario de RM. https://www.nature.com/articles/s41574-025-01134-8
 
 **Nota de alcance:** siguen pendientes los protocolos CT de columna, pelvis, cuello, CBCT dental/ATM, colonografía, enterografía, urotac, mediastino, pared torácica, vasos, aorta y extremidades.
+
+
+## Tanda 6 — Columna: trauma, degenerativa y mielo-TAC (CT)
+
+**Resultado:** 3 plantillas revisadas y separadas por protocolo.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `d4ee5551-c158-4958-8cc6-725ecf0200ce` | Mielo-TAC de columna (contraste intratecal) | Se separa de CT simple; se documenta administración intratecal, técnica convencional/dinámica y limitaciones para localizar fugas. Se elimina la instrucción incorrecta de sedestación universal. |
+| `c8d53135-230d-415d-99cd-4069e4f03986` | TAC de columna por trauma | Se centra en trauma y evaluación ósea; MRI queda para lesión ligamentosa, medular o radicular; se elimina tratamiento automático. |
+| `10e7264a-c7b5-4995-8e98-a5a655ad8dd5` | TAC de columna degenerativa | Se centra en osteofitos, canal óseo y forámenes; se elimina Modic como descriptor CT y se aclara que CT no sustituye RM para tejidos neurales. |
+
+### Fuentes externas contrastadas
+
+1. ACR — Appropriateness Criteria, Acute Spinal Trauma (revisado 2024): CT sin contraste como imagen inicial apropiada en trauma de alto riesgo; RM para lesión ligamentosa, medular o radicular. https://acsearch.acr.org/docs/69359/Narrative/
+2. American College of Surgeons — TQIP Best Practices Guidelines: Spine Injury: MDCT sin contraste como modalidad inicial en trauma cervical/toracolumbar; RM para estructura interna de médula. https://www.facs.org/media/3iknlu30/acs-tqip-best-practices-spine-injury-guidelines.pdf
+3. RadiologyInfo/ACR-RSNA — Suspected Spine Trauma: selección de CT, RM y CT-mielografía según sospecha y limitaciones. https://www.radiologyinfo.org/en/info/acs-spine-trauma
+4. ACR–ASNR–SPR — Practice Parameter for Myelography and Cisternography: contraste intratecal no iónico, control fluoroscópico, selección del nivel y CT posmielografía. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64&ReleaseId=2
+5. ACR — Appropriateness Criteria, Myelopathy (2026): RM como estudio preferido para médula; CT-mielografía en preguntas seleccionadas, por ejemplo cuando hay artefacto de material. https://acsearch.acr.org/docs/69484/Narrative/
+6. Neurology: Clinical Practice — Diagnosis and Treatment of Spontaneous Intracranial Hypotension: diferencia mielografía convencional de técnicas dinámicas/decúbito para localizar fístulas de LCR. https://www.neurology.org/doi/10.1212/CPJ.0000000000200290
+7. American Roentgen Ray Society — Finding the Leak: Tips for CSF Leak and Venous Fistula Localization: utilidad de mielografía dinámica y hallazgos que deben documentarse. https://r3journal.arrs.org/finding-the-leak-tips-for-csf-leak-and-venous-fistula-localization/
+
+**Nota de alcance:** falta auditar CT de cuello, pelvis, CBCT, colonografía, enterografía, urotac, mediastino, pared torácica, vascular, aorta, extremidades y otros protocolos craneales.
