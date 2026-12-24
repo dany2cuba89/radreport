@@ -1725,3 +1725,40 @@ La revisión del catálogo activo encontró una plantilla que mezclaba la medici
 3. Society for Vascular Surgery, *Abdominal Aortic Aneurysm Clinical Practice Guidelines*, recomendaciones de vigilancia postoperatoria: imagen basal durante el primer mes con TC contrastada y dúplex color; controles posteriores según endofuga y evolución del saco. https://vascular.org/sites/files/2022-02/SVS_Guideline_AAA_Slides_0.pdf
 
 **Límite de validación:** la plantilla es un informe dúplex para EVAR estándar; no pretende reemplazar CTA, CEUS, angiografía ni la decisión del equipo vascular. No se extrapolan criterios de EVAR complejo a dispositivos infrarrenales estándar.
+
+
+## Tanda 64 — Separación de accesos de hemodiálisis y bypass infrainguinal
+
+La plantilla histórica de acceso de hemodiálisis combinaba fístula nativa e injerto protésico. Aunque ambos son accesos arteriovenosos para diálisis, difieren en anatomía, configuración y distribución habitual de lesiones. Además, la vigilancia de un bypass arterial de extremidad no debe confundirse con la evaluación de un acceso de hemodiálisis. Se desactiva la plantilla combinada, conservando su UUID para informes históricos, y se crean cuatro protocolos activos independientes.
+
+### 1. Fístula arteriovenosa nativa (AVF)
+- `a64f17c2-8b39-4d51-a2e7-8c6f5b4d3e21`: protocolo dedicado a maduración y disfunción de FAV nativa.
+- Registra arteria de inflow, anastomosis, vena arterializada de salida, trayecto y drenaje central cuando corresponde; incluye diámetro, profundidad y longitud utilizable para canulación, flujo volumétrico con método/sitio documentados, estenosis, ramas accesorias, aneurisma/pseudoaneurisma, trombosis y perfusión distal/robo.
+- La maduración no se declara a partir de un solo umbral ni sustituye la valoración clínica y de canulación.
+
+### 2. Injerto protésico de hemodiálisis (AVG)
+- `b75a28d3-9c40-4e62-b3f8-9d7e6c5b4a32`: protocolo propio para injerto protésico.
+- Diferencia inflow arterial, anastomosis arterial, cuerpo protésico, anastomosis venosa y outflow; contempla estenosis intraprotésica o yuxtaanastomótica, trombosis, pseudoaneurisma, colección/infección y flujo volumétrico.
+- No traslada la anatomía, distribución de lesiones ni criterios de una FAV nativa al AVG.
+
+### 3. Bypass infrainguinal autógeno (vena)
+- `c86b39e4-ad51-4f73-c4a9-0e8f7d6c5b43`: vigilancia específica del conducto venoso autólogo, desde inflow y anastomosis proximal a conducto completo, anastomosis distal y outflow.
+- Integra ABI, comparación basal/temporal, velocidades y espectros por segmentos, lesión focal y flujo bajo, sin umbrales universales ni intervención basada en una cifra aislada.
+- ACC/AHA 2024 considera razonable ABI+DUS a 1–3 meses, 6 y 12 meses y luego anual para bypass infrainguinal autógeno asintomático; la pauta se presenta como referencia de guía, no como calendario individual automático.
+
+### 4. Bypass infrainguinal protésico
+- `d97c40f5-be62-4085-d8b1-1f9a0e8d7c65`: plantilla separada para conducto protésico.
+- Conserva el mapa anatómico de inflow, anastomosis proximal, cuerpo protésico, anastomosis distal y outflow, pero no asume el mismo rendimiento de vigilancia que en el bypass venoso.
+- ACC/AHA 2024 señala que la efectividad de ABI+DUS rutinarios en bypass infrainguinal protésico sin síntomas nuevos es incierta; se evita recomendar un calendario universal.
+
+### Decisiones clínicas transversales
+- KDOQI 2019 prioriza monitorización clínica periódica tanto de AVF como de AVG. No recomienda angioplastia preemptiva de estenosis sin indicadores clínicos; para AVF la evidencia no permite recomendar vigilancia rutinaria adicional para mejorar permeabilidad y para AVG se sugiere no realizarla rutinariamente. Los hallazgos de imagen son complementarios y no deben activar intervención por sí solos.
+- IAC 2025 exige identificar explícitamente tipo de fístula/injerto, inflow, anastomosis, outflow y velocidades/espectros; para bypass periférico exige documentar injerto y anastomosis y obtener mediciones en zonas anormales y distalmente.
+- Se conserva la plantilla general de enfermedad arterial periférica para el estudio nativo segmentario; las cuatro nuevas plantillas resuelven preguntas específicas de maduración/disfunción de acceso o vigilancia post bypass.
+
+### Fuentes externas contrastadas
+1. Lok CE, et al. *KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update*. Am J Kidney Dis. 2020;75(4 Suppl 2):S1–S164. Guideline 13 (monitorización y vigilancia AVF/AVG; recomendaciones 13.1–13.9). https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf
+2. Intersocietal Accreditation Commission (IAC). *Standards and Guidelines for Vascular Testing Accreditation*, publicado abril de 2025. Sección 3B: documentación arterial periférica y bypass con anastomosis; sección 3.10B: tipo de AVF/AVG, inflow, anastomosis, outflow y velocidades/espectros. https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf
+3. Gornik HL, et al. *2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease*. J Am Coll Cardiol. 2024. Recomendaciones de seguimiento postrevascularización: ABI+DUS razonable para bypass infrainguinal autógeno; efectividad incierta para bypass protésico asintomático. DOI: 10.1016/j.jacc.2024.02.013. https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.013
+
+**Límites:** los criterios de velocidad y flujo dependen del laboratorio, anatomía, configuración y contexto clínico; no se fijan puntos de corte universales. La plantilla no diagnostica maduración o fallo a partir de un parámetro aislado ni prescribe intervención. La vigilancia del bypass venoso no se extrapola al protésico, y ninguna de las dos se extrapola a un acceso de hemodiálisis.
