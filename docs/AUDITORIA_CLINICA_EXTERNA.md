@@ -856,3 +856,22 @@ Esto es una medida de seguridad editorial, no una sustitución de guías clínic
 
 **Hallazgo adicional de integración:** el cargador `backend/app/services/template_catalog.py` seguía exigiendo exactamente 416 plantillas aunque el catálogo ya había crecido a 439. Se corrigió a 439; sin esta corrección, el backend fallaría al importar/cargar el catálogo actualizado.
 
+
+
+## Tanda 26 — CT cardíaca: score de calcio coronario y planificación TAVI/TAVR
+
+### Hallazgos y correcciones
+La plantilla **TAC de Calcio Coronario (CAC / Agatston)** mezclaba cuantificación de calcio con angio-TAC coronaria contrastada, evaluación de estenosis, función ventricular y asignación de CAD-RADS. Se corrigió para representar el estudio de calcio coronario sin contraste: score total y por vaso cuando esté disponible, distribución de calcio y limitaciones. Se especifica que el CAC no permite estimar la luz, estenosis ni placa no calcificada y que un score cero no excluye toda enfermedad coronaria.
+
+La plantilla **Angio-TAC para Planificación de TAVI/TAVR** describía principalmente score de calcio y anatomía coronaria, omitiendo los elementos nucleares de planificación. Se corrigió para separar la adquisición ECG-sincronizada de raíz aórtica/corazón de la evaluación angiográfica aorto-ilio-femoral (habitualmente no sincronizada), e incorporar descripción del anillo (área, perímetro y diámetros), senos de Valsalva, unión sinotubular, alturas coronarias, calcificación y diámetros mínimos/tortuosidad/calcificación de accesos. Se evita recomendar tamaño de prótesis o vía de acceso automáticamente.
+
+La cuantificación de calcio valvular sin contraste queda como componente opcional ante una pregunta clínica específica sobre gravedad de estenosis aórtica; no se presenta como requisito rutinario ni como método para medir el anillo.
+
+**UUID corregidos:** `3525bc4e-99fc-4609-8386-9df78b4e2d2a` (CAC) y `66a8d05b-a506-4a97-b74a-b4e2bbf748d0` (TAVI/TAVR).
+
+**Fuentes externas:**
+1. SCCT, *Computed tomography imaging in the context of TAVI/TAVR: expert consensus document*. Define la adquisición ECG-sincronizada de raíz aórtica y la CTA aorto/ilio/femoral para accesos; el calcio valvular sin contraste es complementario en escenarios seleccionados y no sirve para sizing anular. https://www.journalofcardiovascularct.com/article/S1934-5925%2818%2930536-7/fulltext
+2. SCCT, *Expert consensus document on CT imaging before TAVI/TAVR*, tabla de evaluación de accesos: CTA con contraste, reconstrucciones multiplanares/centerline, diámetro luminal mínimo, tortuosidad y calcificación. https://cdn.ymaws.com/scct.org/resource/resmgr/Media/News/Guidelines_TAVI_TAVR.pdf
+3. SCCT, *2022 use of coronary CTA for patients presenting with acute chest pain*: el CAC no sustituye CCTA ni excluye síndrome coronario agudo/estenosis por placa no calcificada. https://www.journalofcardiovascularct.com/article/S1934592522002787/pdf
+
+**Límite de esta tanda:** la corrección alinea los campos del informe con los elementos de adquisición e interpretación descritos por el consenso; no certifica parámetros técnicos para todos los escáneres ni sustituye el protocolo del centro o la discusión del Heart Team.
