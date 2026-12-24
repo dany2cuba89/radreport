@@ -1261,3 +1261,19 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 5. Revisión pictórica de 2026 sobre linfocintigrafía de extremidades: influencia del trazador, tamaño de partícula, técnica de inyección, ejercicio y tiempos; interpretación integrada y límites para diferenciar etiología. https://link.springer.com/article/10.1007/s13139-026-01097-2
 
 **Límites:** la técnica de ganglio centinela depende del tumor, localización y protocolo quirúrgico; no se universalizan trazador, dosis ni vía de inyección. En linfedema, tránsito y captación dependen del trazador, tamaño de partícula, profundidad, ejercicio y tiempos; no se asigna etiología primaria/secundaria ni se indica cirugía solo por gammagrafía.
+
+
+## Tanda 44 — PET/CT con 18F-FDG: separación oncológica e infeccioso-inflamatoria
+
+**Resultado:** dos plantillas activas refinadas y delimitadas por indicación, sin altas ni bajas. Se elimina el contenido residual de plantilla paraguas: no se mezclan trazadores PET distintos, estadificación oncológica, infección e inflamación en el mismo flujo de informe.
+
+### Registros revisados
+- `1550dbac-e2ce-4851-9f5b-56ad66e03c7f`: **PET/CT con 18F-FDG para Oncología**. Se limita a diagnóstico, estadificación, reestadificación, respuesta y planificación oncológica. Se detallan histología/pregunta, tratamiento y fechas, glucemia/ayuno, actividad neta y tiempo de captación, cobertura, CT de baja dosis frente a diagnóstica, calidad/co-registro y comparación reproducible. Se retiran los campos genéricos que mezclaban TNM, Lugano, FIGO, Deauville, PERCIST y RECIST sin selección por enfermedad; se requiere aplicar solo el criterio validado para el tumor y objetivo. SUV/SUL quedan sujetos a calidad y comparabilidad; no se infiere histología ni se excluye tumor por ausencia de captación.
+- `2993652e-77c9-46cf-8a94-76dc3ded711c`: **PET/CT con 18F-FDG para Infección e Inflamación**. Se restringe a FDG y a preguntas infeccioso-inflamatorias. Se incorporan fiebre, CRP/VSG, cultivos, antibióticos/glucocorticoides, diabetes/glucemia, cirugía/trauma reciente, prótesis, inmunosupresión y vacunación. Se documenta preparación especial para sospecha cardíaca (ayuno prolongado y dieta alta en grasa/baja en carbohidratos), cobertura ajustada al foco e inclusión de pies en sospecha de extremidad inferior. Se refuerza la revisión PET no corregida ante metal/prótesis y que ningún SUV aislado confirma infección.
+
+### Fuentes externas contrastadas
+1. Boellaard et al., *[18F]FDG PET/CT: EANM procedure guidelines for tumour imaging: version 3.0* (diciembre de 2025). Delimita expresamente la guía oncológica respecto a infección/inflamación y otros trazadores; estandarización y armonización cuantitativa, cobertura, CT de baja dosis frente a diagnóstica y criterios de comparación. https://www.sciencedirect.com/science/article/pii/S3051292125000065
+2. Abikhzer et al., *EANM/SNMMI guideline/procedure standard for [18F]FDG hybrid PET use in infection and inflammation in adults v2.0* (2024). Preparación, glucemia, antibióticos/glucocorticoides, cirugía/trauma, dispositivos, cobertura anatómica, adquisición y revisión de PET no corregido. https://link.springer.com/article/10.1007/s00259-024-06915-3
+3. Hess et al., *EANM consensus document on the use of [18F]FDG PET/CT in fever and inflammation of unknown origin* (2024). Ayuno, preparación especial en sospecha cardíaca, limitaciones por glucocorticoides, cobertura mínima, papel de CT y lectura visual contextual. https://link.springer.com/article/10.1007/s00259-024-06732-8
+
+**Límites:** la plantilla oncológica no asigna automáticamente sistemas de estadio/respuesta y exige comparar estudios técnicamente equivalentes. La plantilla infeccioso-inflamatoria no usa puntos de corte universales de SUV ni convierte captación en diagnóstico etiológico; un estudio focal no excluye enfermedad fuera de su cobertura.
