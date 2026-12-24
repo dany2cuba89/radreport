@@ -4521,5 +4521,51 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "b8c9d013-4e3f-4a61-9b20-000000000001",
+    "name": "Ecografía Pélvica Urgente Doppler (Sospecha de Torsión Anexial/Ovárica)",
+    "modality": "US",
+    "body_part": "PELVIS / ANEXOS",
+    "version": "1.0",
+    "description": "Protocolo urgente para dolor pélvico agudo con sospecha de torsión anexial/ovárica. Evaluación morfológica y vascular de ambos ovarios y pedículos; el flujo Doppler conservado no excluye torsión. No retrasar valoración ginecológica/quirúrgica ante sospecha clínica alta.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía pélvica transabdominal con vejiga adecuadamente distendida; complementar vía transvaginal solo cuando sea clínicamente apropiado, aceptado y factible. Documentar edad/estado puberal y limitaciones relevantes. Evaluar ambos ovarios y anexos en planos ortogonales; medir tres dimensiones y volumen. Doppler color/power con ajustes de bajo flujo y comparación bilateral; Doppler espectral arterial y venoso cuando sea posible. Buscar pedículo vascular retorcido/signo del remolino. Registrar si la evaluación fue incompleta. No retrasar valoración urgente por completar el examen.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ovario derecho: posición, dimensiones/volumen, ecogenicidad/edema estromal, distribución folicular (periférica/central), folículos y lesión/quiste asociado. Ovario izquierdo: mismos parámetros. Pedículos/trompas: engrosamiento, torsión o signo del remolino si visible. Perfusión arterial y venosa por lado [presente/disminuida/no demostrada], comparativa y con limitaciones; no usar flujo conservado como criterio de exclusión. Líquido libre/hemoperitoneo, edema de tejidos adyacentes y otros hallazgos. Documentar dolor focal durante exploración si procede.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Hallazgos sospechosos de torsión anexial / hallazgos equívocos que no excluyen torsión / sin signos ecográficos identificados en este examen], indicando lateralidad, aumento de volumen, edema, posición, signo del remolino y estado del flujo. La presencia de flujo Doppler no excluye torsión parcial o intermitente; no emitir exclusión categórica si persiste sospecha clínica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicación inmediata y documentada al equipo de ginecología/cirugía ante hallazgos sospechosos o examen indeterminado con sospecha persistente. Valoración urgente si la sospecha clínica es alta, incluso con flujo Doppler conservado. No indicar seguimiento rutinario como sustituto de valoración urgente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
