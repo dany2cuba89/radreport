@@ -715,12 +715,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC Columna (Cervical / Dorsal / Lumbar / Cuerpos / Espacios Intervertebrales / Escoliosis 3D / Topograma / Mielo-TAC)",
+    "name": "Mielo-TAC de Columna (Contraste Intratecal)",
     "modality": "CT",
     "id": "d4ee5551-c158-4958-8cc6-725ecf0200ce",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "TAC columna trauma/estenosis/degenerativa / reconstrucción 3D",
+    "description": "CT posmielografía para preguntas seleccionadas sobre espacio subaracnoideo, raíces, canal o fuga de LCR; procedimiento distinto de CT simple de columna.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -780,12 +780,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Columna (Cervical / Dorsal / Lumbar / Cuerpos / Espacios)",
+    "name": "TAC de Columna por Trauma (Segmento de Interés)",
     "modality": "CT",
     "id": "c8d53135-230d-415d-99cd-4069e4f03986",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Columna (Cervical / Dorsal / Lumbar / Cuerpos / Espacios)",
+    "description": "CT sin contraste para trauma cervical, torácico o lumbar según región de interés.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -845,12 +845,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Columna (Cervical / Dorsal / Lumbar)",
+    "name": "TAC de Columna Degenerativa (Segmento de Interés)",
     "modality": "CT",
     "id": "10e7264a-c7b5-4995-8e98-a5a655ad8dd5",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "TAC de columna para trauma, estenosis, patología discal",
+    "description": "CT sin contraste para evaluación ósea de cambios degenerativos, osteofitos y estenosis; RM para médula/raíces y tejidos blandos.",
     "defaults": {
       "Técnica": {
         "required": true,
