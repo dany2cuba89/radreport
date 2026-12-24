@@ -1105,12 +1105,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cráneo Simple + Contraste (Completo)",
+    "name": "TAC de Cráneo sin y con Contraste (Indicación Seleccionada)",
     "modality": "CT",
     "id": "a80b9f54-8323-4010-a535-6babea61cd23",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Cráneo Simple + Contraste (Completo)",
+    "description": "Adquisición pre y postcontraste reservada a preguntas clínicas específicas; no es protocolo rutinario de trauma ni ictus.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1365,12 +1365,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Macizo Facial / Órbitas (Simple / Contraste)",
+    "name": "TAC de Órbitas y Macizo Facial con Contraste (Infección / Masa)",
     "modality": "CT",
     "id": "a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1",
     "body_part": "CRÁNEO/FACIAL",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Macizo Facial / Órbitas (Simple / Contraste)",
+    "description": "Estudio contrastado de órbitas y macizo facial para infección, masa o extensión de tejidos blandos; distinto de trauma óseo.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2275,12 +2275,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Base de Cráneo / Silla Turca (Simple / Contraste)",
+    "name": "TAC de Base de Cráneo y Silla Turca (Evaluación Ósea)",
     "modality": "CT",
     "id": "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
     "body_part": "SELLA TÚRCICA",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Base de Cráneo / Silla Turca (Simple / Contraste)",
+    "description": "Evaluación de base de cráneo, silla turca y canales óseos; la caracterización de lesiones hipofisarias es preferentemente por RM.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2340,12 +2340,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Senos Paranasales (Simple / Contraste)",
+    "name": "TAC de Senos Paranasales sin Contraste (Anatomía / Preoperatorio)",
     "modality": "CT",
     "id": "137ea584-7ecd-43e8-90b0-93cd2ffcc539",
     "body_part": "SENOS PARANASALES",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Senos Paranasales (Simple / Contraste)",
+    "description": "Estudio anatómico de senos paranasales para enfermedad crónica o planificación quirúrgica; no se indica en rinosinusitis aguda no complicada.",
     "defaults": {
       "Técnica": {
         "required": true,
