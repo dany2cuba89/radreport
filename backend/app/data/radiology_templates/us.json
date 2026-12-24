@@ -4567,5 +4567,51 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Eco-Doppler de Injerto Renal (Trasplante: Perfusión, Vasos y Complicaciones)",
+    "modality": "US",
+    "id": "c6d4e2a1-9f73-4b85-a2c1-6e8f0d3b7a91",
+    "body_part": "RIÑÓN TRASPLANTADO",
+    "version": "1.0",
+    "description": "Evaluación ecográfica y Doppler específica del injerto renal y sus anastomosis. Incluye perfusión, arterias y vena del injerto, vasos ilíacos relacionados, parénquima, sistema colector y complicaciones periinjerto. No sustituye el Doppler de arterias renales nativas.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y contexto temporal [posoperatorio inmediato / disfunción aguda / seguimiento / hipertensión / sospecha vascular / otro]. Confirmar lado, localización y anatomía quirúrgica del injerto, tipo de anastomosis y estudios previos cuando estén disponibles. Sonda convexa o sectorial; lineal si el injerto es superficial. Modo B, Doppler color/power y espectral optimizados. Evaluar injerto en planos longitudinal y transversal; medir longitud máxima, parénquima y sistema colector. Identificar todas las arterias del injerto, anastomosis y trayecto hasta hilio; estudiar vena renal hasta anastomosis. Explorar arteria y vena ilíacas adyacentes proximal y distalmente a las anastomosis (o los vasos receptores reales si son otros). Obtener espectros en anastomosis y segmentos proximal, medio y distal de cada arteria; muestrear arterias intrarrenales en polos superior, medio e inferior. Corrección angular <60° y paralela al flujo para velocidades. Documentar calidad, vasos/segmentos no visualizados y comparación con estudios previos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Injerto: localización, orientación y dimensiones [ ]; ecogenicidad/diferenciación corticomedular [ ]; lesiones focales [ ]; perfusión global y segmentaria [ ]. Colecciones periinjerto [localización, dimensiones y características]; sistema colector [sin/con dilatación, nivel si identificable]; uréter visible/stent [ ]; vejiga [ ]. Arterias: número [ ]; cada arteria y anastomosis [permeabilidad, aliasing, PSV en anastomosis/proximal/medio/distal, relación con vaso ilíaco receptor si se calcula, turbulencia y espectro distal]; vasos receptores [PSV y morfología proximal/distal]. Arteria intrarrenal en polos superior/medio/inferior [RI y tiempo de aceleración si medido; morfología, tardus-parvus si presente]. Vena del injerto [permeabilidad, trayecto, flujo y espectro]; anastomosis venosa y vena ilíaca [ ]. Trombosis, estenosis, pseudoaneurisma, fístula arteriovenosa, infarto o alteración focal de perfusión [ ]. Registrar limitaciones y comparación temporal [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Injerto renal [perfundido sin alteración Doppler significativa / con hallazgo vascular descrito / estudio limitado o no concluyente]. Arteria(s) [sin signos Doppler de estenosis hemodinámicamente significativa / hallazgos sugestivos de estenosis en anastomosis o segmento ...], sustentado por velocidades, gradiente/relación y cambios espectrales distales. Vena [permeable / alteración descrita]. Perfusión parenquimatosa [ ]. Complicaciones [colección, obstrucción, trombosis, pseudoaneurisma, fístula u otra]. No diagnosticar rechazo ni disfunción parenquimatosa específica por RI aislado; integrar con función renal, tiempo posoperatorio y contexto clínico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar inmediatamente hallazgos que sugieran compromiso vascular agudo del injerto (ausencia/disminución crítica de perfusión, trombosis arterial o venosa, complicación anastomótica) al equipo de trasplante según protocolo institucional y dejar constancia de la comunicación. Si el estudio es técnicamente limitado o indeterminado y persiste sospecha clínica, sugerir correlación con función renal y valoración por equipo de trasplante; considerar angio-TC/angio-RM u otra modalidad según función renal, urgencia y criterio especializado. No aplicar umbrales universales de PSV/RI ni recomendar intervención a partir de un parámetro aislado; utilizar criterios validados localmente y comparación con línea basal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
