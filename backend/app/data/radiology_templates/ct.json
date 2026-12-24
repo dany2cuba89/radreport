@@ -2730,12 +2730,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax - Pesquisa de Nódulo Pulmonar (Low Dose)",
+    "name": "TAC de Tórax para Nódulo Pulmonar Incidental (Fleischner)",
     "modality": "CT",
     "id": "3828ab9d-5ef6-4bc7-b133-d49928c88fbc",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TAC baja dosis para screening/seguimiento de nódulos",
+    "description": "Caracterización y seguimiento de nódulos incidentales en adultos; no es una plantilla de cribado Lung-RADS.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2795,12 +2795,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax - Seguimiento Nódulo (Fleischner)",
+    "name": "TAC de Tórax de Alta Resolución (EPID / Vía Aérea)",
     "modality": "CT",
     "id": "007085d3-2add-451e-b107-53f2939a2814",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Tórax - Seguimiento Nódulo (Fleischner)",
+    "description": "HRCT para enfermedad pulmonar difusa o de pequeña vía aérea; protocolo distinto del seguimiento de nódulos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2860,12 +2860,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax Simple (Alta Resolución / Estándar)",
+    "name": "TAC de Tórax Simple (Convencional)",
     "modality": "CT",
     "id": "8427e723-1925-4a85-aad6-5ed42a56ad34",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TAC de tórax sin contraste - pulmonar/mediastino",
+    "description": "TAC de tórax sin contraste para evaluación general; HRCT tiene plantilla separada.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2925,12 +2925,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax Simple + Contraste (Completo)",
+    "name": "TAC de Tórax con Contraste IV (Fase Única)",
     "modality": "CT",
     "id": "af7826a3-bdcb-4386-8167-d1956bbcc918",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Tórax Simple + Contraste (Completo)",
+    "description": "TAC de tórax contrastada para indicaciones mediastínicas, pleurales, infecciosas u oncológicas según fase seleccionada.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2990,12 +2990,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax con Contraste (Angio-TAC / Estudio Oncológico)",
+    "name": "TAC de Tórax Oncológico con Contraste IV",
     "modality": "CT",
     "id": "9141f885-5762-4b37-84a4-e1e9aef25a50",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TAC torácico con contraste IV para neoplasia, embolia, mediastino",
+    "description": "Estudio anatómico contrastado para estadificación o seguimiento de neoplasia torácica; no sustituye a la angio-TAC pulmonar.",
     "defaults": {
       "Técnica": {
         "required": true,
