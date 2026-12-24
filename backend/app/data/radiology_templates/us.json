@@ -4659,5 +4659,51 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Eco-Doppler de Vigilancia Post-EVAR (Endoprótesis Aórtica Abdominal)",
+    "modality": "US",
+    "id": "e7b6a914-3c82-4d5f-9a61-2f8c7b0d5e43",
+    "body_part": "AORTA ABDOMINAL / ENDOPRÓTESIS",
+    "version": "1.0",
+    "description": "Seguimiento ecográfico dúplex de reparación endovascular estándar de aneurisma de aorta abdominal (EVAR). Evalúa saco aneurismático, posible endofuga y permeabilidad de ramas; no sustituye la angio-TC basal ni excluye endofuga cuando el estudio es negativo o limitado.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y fecha/tipo de EVAR [ ]; fecha y modalidad del estudio basal/postoperatorio [ ]; comparar con la misma modalidad y método de medición cuando sea posible. Sonda convexa de baja frecuencia; barrido longitudinal y transversal del saco excluido, cuello proximal, zonas de sellado visibles, cuerpo del injerto y ramas ilíacas hasta sus segmentos distales accesibles. Modo B, Doppler color y espectral con ajustes para flujo lento; documentar flujo dentro/fuera del injerto y del saco. Si está disponible y clínicamente indicado, ecografía con contraste (CEUS) para búsqueda/caracterización de endofuga. Registrar calidad técnica, gas, profundidad, calcificación, segmentos y anastomosis no visualizados. La angio-TC postoperatoria temprana (habitualmente dentro de 30 días) evalúa endofuga, solapamiento y longitud de sellado; este dúplex no reemplaza esa evaluación anatómica.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Saco aneurismático excluido: diámetro máximo [ ] × [ ] cm, plano/nivel y método de medición [ ]; comparación con basal [fecha, modalidad, diámetro] y cambio [crecimiento/estable/disminución, mm]. Endofuga: [no identificada / sospechosa / identificada / indeterminada]; localización y patrón de flujo [ ]; momento de llenado si CEUS [ ]; origen probable solo si puede sustentarse: tipo I (sellado proximal/distal), tipo II (ramas colaterales), tipo III (unión/componentes o defecto del injerto), otro/no clasificable [ ]. No asignar tipo definitivo si la ecografía no permite demostrar origen. Injerto principal: posición y segmentos visibles [ ]; ramas derecha/izquierda: permeabilidad [ ], flujo/espectros y velocidades medidas [ ], estenosis/trombosis/kinking sospechado [ ]. Zonas de sellado y solapamiento: evaluables [sí/no]; longitud anatómica [no valorable por ecografía si corresponde]. Colecciones, pseudoaneurisma, fístula o signos indirectos de infección [ ]. Limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Control ecográfico de EVAR [sin endofuga identificable / endofuga sospechosa o demostrada / estudio no concluyente]. Saco aneurismático [disminuye / estable / aumenta] respecto a [estudio comparable], diámetro máximo actual [ ] cm y variación [ ] mm. Ramas del injerto [permeables / con alteración sospechosa / no evaluables]. Hallazgos que requieren caracterización adicional [ ]. La ausencia de endofuga en dúplex no excluye endofuga; la ecografía no valora de forma fiable el solapamiento, longitud de sellado ni toda la geometría del dispositivo.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si se sospecha endofuga, hay crecimiento del saco, alteración de rama, estudio limitado o discordancia clínica, recomendar valoración por cirugía vascular y angio-TC multifásica según función renal/contexto; si la angio-TC está contraindicada, considerar CEUS cuando esté disponible. Endofuga tipo I/III sospechada, deterioro de sellado o crecimiento significativo del saco requieren comunicación prioritaria al equipo vascular. Tipo II con saco estable/en reducción no implica intervención automática: seguimiento y decisión dependen de evolución, guía y equipo tratante. No asignar calendario de vigilancia ni indicar reintervención automáticamente. Esta plantilla se limita a EVAR infrarrenal estándar; EVAR fenestrado/ramificado, chimeneas y dispositivos complejos requieren protocolo individualizado con evaluación de ramas viscerales/renales.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
