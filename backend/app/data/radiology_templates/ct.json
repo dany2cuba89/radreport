@@ -455,12 +455,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC Coronario / Cardíaco",
+    "name": "Angio-TAC Coronario (CCTA)",
     "modality": "CT",
     "id": "53b6386f-6f3c-47db-ade4-6a5abae6a824",
     "body_part": "CARDIO",
     "version": "1.0",
-    "description": "TAC cardíaco sincronizado con ECG para coronarias",
+    "description": "Angiografía coronaria por CT con sincronización ECG; informe estructurado CAD-RADS.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -520,12 +520,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC Cardíaco / Angio-TAC Coronario (Score Calcio / Función / Anomalías)",
+    "name": "TAC de Calcio Coronario (CAC / Agatston)",
     "modality": "CT",
     "id": "3525bc4e-99fc-4609-8386-9df78b4e2d2a",
     "body_part": "CARDIO",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC Cardíaco / Angio-TAC Coronario (Score Calcio / Función / Anomalías)",
+    "description": "Cuantificación de calcio coronario por CT sin contraste; no es una angiografía coronaria.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -585,12 +585,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC Coronario (Score Calcio / Función Ventricular / Anomalías)",
+    "name": "Angio-TAC para Planificación de TAVI/TAVR",
     "modality": "CT",
     "id": "66a8d05b-a506-4a97-b74a-b4e2bbf748d0",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "TAC cardíaco sincronizado ECG",
+    "description": "Protocolo cardíaco y vascular para planificación preprocedimiento de implante valvular aórtico transcatéter.",
     "defaults": {
       "Técnica": {
         "required": true,
