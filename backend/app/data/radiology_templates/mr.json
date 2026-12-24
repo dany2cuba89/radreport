@@ -195,12 +195,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Articular (Hombro / Rodilla / Cadera / Tobillo / Codo / Muñeca)",
+    "name": "RM articular multirregional (plantilla paraguas retirada)",
     "modality": "MR",
     "id": "84fe74ff-e648-4914-8816-521b9e90f2c0",
     "body_part": "ARTICULACIONES",
     "version": "1.0",
-    "description": "RMN musculoesquelética de alta resolución",
+    "description": "Registro histórico inactivo: agrupaba rodilla, hombro, cadera, muñeca, tobillo y codo; se conservan protocolos anatómicos independientes.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -253,7 +253,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
