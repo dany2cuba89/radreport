@@ -71,24 +71,7 @@
     "body_part": "ABDOMEN",
     "version": "1.0",
     "description": "TAC abdominal sin contraste (litiasis, hemorragia, trauma)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: tamaño, densidad homogénea. Vesícula: pared delgada, sin litiasis. Vías biliares: no dilatadas. Páncreas: morfología normal. Bazo: tamaño normal. Riñones: tamaño, contornos, corticomedular. Suprarrenales: morfología normal. Aorta/IVC: calibre normal. Sin líquido libre. Sin neumoperitoneo. Colon: pared normal."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC abdomen: [Normal / Litiasis / Inflamación / Tumor / Quiste / Obstrucción / Colección]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TAC con contraste trifásico para caracterización hepática/pancreática."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -119,7 +102,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Indicar estudio complementario únicamente cuando el hallazgo no pueda caracterizarse con el protocolo realizado y la pregunta clínica lo requiera. No recomendar tratamiento, cirugía o seguimiento vascular basándose en umbrales genéricos de esta plantilla.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -136,24 +119,7 @@
     "body_part": "ABDOMEN",
     "version": "1.0",
     "description": "TAC abdominal contrastada de fase única seleccionada según indicación clínica; no implica protocolo trifásico.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: [fase arterial/portovenosa/tardía] - LI-RADS [1-5]. VB: [litiasis / coledocolitiasis / colangiocarcinoma]. Páncreas: [normal / pancreatitis / IPMN tipo / quiste / adenocarcinoma]. Bazo/Riñones/Suprarrenales: [normales / lesiones: quistes Bosniak / adenoma / feocromocitoma / metástasis]. Aorta/IVC: [permeables / aneurisma / trombosis]. [Enterotac]: delgado [normal / Crohn / tumor]. [Urotac]: tracto excretor [litiasis / obstrucción / tumor]. [PET-CT]: SUVmax, estadificación TNM/Lugano/FIGO, respuesta Deauville/PERCIST."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC abdomen: [Normal / LI-RADS X / Pancreatitis / IPMN / Neoplasia / Litiasis / Obstrucción / Crohn / Metástasis / Trombosis porta]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN hepática/pancreática/MRCP caracterización. CPRE litiasis coledoco. Biopsia LI-RADS 4-5. Cirugía/QT/RQT neoplasia. TIPS/anticoagulación trombosis porta."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -184,7 +150,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Sugerir caracterización adicional (RM, ecografía con contraste o TAC multifásica) solo si corresponde al hallazgo y a los criterios de adecuación. No indicar procedimientos o tratamiento clínico desde una plantilla genérica.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -201,24 +167,7 @@
     "body_part": "ABDOMEN",
     "version": "1.0",
     "description": "Protocolo hepático multifásico para caracterización de lesiones; no agrupa protocolos pancreáticos ni renales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: [fase arterial/portovenosa/tardía] - LI-RADS [1-5]. VB: [litiasis / coledocolitiasis / colangiocarcinoma]. Páncreas: [normal / pancreatitis / IPMN tipo / quiste / adenocarcinoma]. Bazo/Riñones/Suprarrenales: [normales / lesiones: quistes Bosniak / adenoma / feocromocitoma / metástasis]. Aorta/IVC: [permeables / aneurisma / trombosis]. [Enterotac]: delgado [normal / Crohn / tumor]. [Urotac]: tracto excretor [litiasis / obstrucción / tumor]. [PET-CT]: SUVmax, estadificación TNM/Lugano/FIGO, respuesta Deauville/PERCIST."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC abdomen: [Normal / LI-RADS X / Pancreatitis / IPMN / Neoplasia / Litiasis / Obstrucción / Crohn / Metástasis / Trombosis porta]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN hepática/pancreática/MRCP caracterización. CPRE litiasis coledoco. Biopsia LI-RADS 4-5. Cirugía/QT/RQT neoplasia. TIPS/anticoagulación trombosis porta."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -249,7 +198,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendar RM hepática, ecografía con contraste, comparación previa o evaluación multidisciplinaria solo cuando la caracterización sea indeterminada o la indicación lo requiera. No recomendar biopsia, tratamiento oncológico ni intervalos de control de forma automática.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -266,24 +215,7 @@
     "body_part": "ABDOMEN",
     "version": "1.0",
     "description": "Protocolo dedicado a masa pancreática y estadificación locorregional; distinto de TAC abdominal rutinaria y de protocolos hepáticos/renales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: [fase arterial/portovenosa/tardía] - LI-RADS [1-5]. VB: [litiasis / coledocolitiasis / colangiocarcinoma]. Páncreas: [normal / pancreatitis / IPMN tipo / quiste / adenocarcinoma]. Bazo/Riñones/Suprarrenales: [normales / lesiones: quistes Bosniak / adenoma / feocromocitoma / metástasis]. Aorta/IVC: [permeables / aneurisma / trombosis]. [Enterotac]: delgado [normal / Crohn / tumor]. [Urotac]: tracto excretor [litiasis / obstrucción / tumor]. [PET-CT]: SUVmax, estadificación TNM/Lugano/FIGO, respuesta Deauville/PERCIST."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC abdomen: [Normal / LI-RADS X / Pancreatitis / IPMN / Neoplasia / Litiasis / Obstrucción / Crohn / Metástasis / Trombosis porta]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN hepática/pancreática/MRCP caracterización. CPRE litiasis coledoco. Biopsia LI-RADS 4-5. Cirugía/QT/RQT neoplasia. TIPS/anticoagulación trombosis porta."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -314,7 +246,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Sugerir correlación con RM/MRCP, ecoendoscopia o evaluación multidisciplinaria si la caracterización o estadificación lo requiere. No indicar cirugía, quimioterapia o seguimiento automático.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -331,24 +263,7 @@
     "body_part": "ABDOMEN",
     "version": "1.0",
     "description": "Protocolo renal dedicado a caracterización de masa; no es un estudio abdominal trifásico genérico ni protocolo hepático.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: [fase arterial/portovenosa/tardía] - realce [homogéneo / heterogéneo / nódulo hiper/hipovascular]. Sin lesiones focales hepáticas / lesiones: [número, segmento, tamaño, caracterización LI-RADS]. Vesícula/VB: normales. Páncreas: realce homogéneo, conducto de Wirsung < 3mm. Bazo: realce homogéneo. Suprarrenales: [normales / nódulo < 1cm / > 1cm - caracterización washout]. Riñones: realce corticomedular normal, sin masas / quistes Bosniak [I-IV]. Aorta/IVC: permeables. Ganglios retroperitoneales: no aumentados."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC abdomen con contraste: [Normal / Lesiones LI-RADS X / Hallazgo]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN hepática/pancreática para mejor caracterización. Biopsia si LI-RADS 4-5. PET-TAC staging oncológico."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -379,7 +294,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la lesión permanece indeterminada o existe contraindicación al contraste, sugerir modalidad alternativa según criterios de adecuación (RM o ecografía con contraste cuando esté disponible). No indicar cirugía, ablación, biopsia o vigilancia sin contexto clínico y urológico.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -461,24 +376,7 @@
     "body_part": "CARDIO",
     "version": "1.0",
     "description": "Angiografía coronaria por CT con sincronización ECG; informe estructurado CAD-RADS.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Frecuencia cardíaca: [X] lpm (controlada con betabloqueador). Arteria coronaria derecha (RCA): [normal / placa no obstructiva / estenosis X%]. Arteria descendente anterior (LAD): [normal / placa / estenosis X%]. Circunfleja (LCx): [normal / placa / estenosis X%]. Tronco común: [normal]. Score de calcio (Agatston): [X]. Función ventricular: FEVI [X]%. Anomalías congénitas: [ausentes / describir]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC coronario: [Normal / Enfermedad coronaria X vasos / Score calcio X]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cateterismo cardíaco si estenosis > 50% en tronco común / > 70% en vaso proximal / isquemia demostrada. CTA coronario serial si placa no obstructiva."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -509,7 +407,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Control de imagen de aorta ascendente en 12 meses si 40-45 mm / estudio de viabilidad y decisión de recambio valvular si estenosis severa sintomática / seguimiento cardiológico y estatina].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -526,24 +424,7 @@
     "body_part": "CARDIO",
     "version": "1.0",
     "description": "Cuantificación de calcio coronario por CT sin contraste; no es una angiografía coronaria.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "[Coronario]: FC [X] lpm (controlada). RCA/LAD/LCx/Tronco: [normal / placa <50% / estenosis 50-69% / ≥70%]. Score Agatston: [X]. FEVI: [X]%. Anomalías: [ausentes / puente miocárdico / origen anómalo / fístula]. [Aorta]: diámetro [X] cm, sin disección/aneurisma/úlcera/hematoma intramural. [Pulmonar]: TEP [ausente/presente - segmento, carga trombótica]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC cardio/aórtico: [Normal / Placa no obstructiva / Enfermedad 1/2/3 vasos / Tronco común / Score calcio X / Anomalía / TEP / Aneurisma / Disección]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cateterismo ≥70% proximal/tronco común/isquemia. CTA serial placa no obstructiva. CABG/PCI Heart Team. TEVAR/EVAR aneurisma >5.5cm/sintomático. Anticoagulación TEP."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -574,7 +455,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Según CAD-RADS: 0-1 manejo preventivo de factores de riesgo; 2 estatina y control en 1-2 años; 3-5 [estudio de isquemia, FFR-CT o angiografía invasiva según síntomas]. [Control de FEVI con ecocardiograma si disfunción].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -591,24 +472,7 @@
     "body_part": "CARDÍACA",
     "version": "1.0",
     "description": "Protocolo cardíaco y vascular para planificación preprocedimiento de implante valvular aórtico transcatéter.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "FC: [X] lpm (controlada). RCA/LAD/LCx/Tronco: [normal / placa <50% / estenosis 50-69% / ≥70%]. Score Agatston: [X]. FEVI: [X]%. Anomalías: [ausentes / puente miocárdico / origen anómalo / fístula]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC coronario: [Normal / Placa no obstructiva / Enfermedad 1/2/3 vasos / Tronco común / Score calcio X]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cateterismo si ≥70% proximal / tronco común / isquemia demostrada. CTA serial placa no obstructiva."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -639,7 +503,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "CAD-RADS 0-1: sin pruebas adicionales, control de factores de riesgo en 1-2 años. CAD-RADS 2: estatina y seguimiento clínico. CAD-RADS 3-5: [estudio de isquemia, FFR-CT y derivación a cardiología]; [angio-TAC de control en 12 meses si placa de alto riesgo].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -656,24 +520,7 @@
     "body_part": "COLON",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Abdomen - Colono-TAC (Colonoscopía Virtual)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de abdomen/pelvis con preparación intestinal, insuflación de aire/CO2 y adquisición volumétrica en decúbito supino/prono; reconstrucciones 2D/3D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Colon distendido y adecuadamente evaluado en todos los segmentos. Sin pólipos, masas, estenosis ni engrosamiento mural. Apéndice y válvula ileocecal normales. Sin adenopatías ni líquido libre."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Colono-TAC: [Normal / Pólipo(s) / Masa o neoplasia / Estenosis / Diverticulosis / Estudio incompleto]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Colonoscopía si pólipo >=6 mm o hallazgo sospechoso. Repetir si estudio incompleto. Screening según guías."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -704,7 +551,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Colonoscopía óptica para polipectomía si pólipo ≥6 mm o sospecha de malignidad / repetir colono-TAC en 5-10 años si C1 según riesgo / derivación a cirugía oncológica si masa maligna; completar con TAC abdominal para estadificación].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -721,24 +568,7 @@
     "body_part": "COLUMNA",
     "version": "1.0",
     "description": "CT posmielografía para preguntas seleccionadas sobre espacio subaracnoideo, raíces, canal o fuga de LCR; procedimiento distinto de CT simple de columna.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cuerpos: [altura conservada / fractura compresiva grado]. Arcos post: [integros / fractura]. Canal/forámenes: [calibre normal / estenosis central/foraminal grado]. Discos: [hidratación / hernia: tipo, compresión raíz/bolsa/médula]. Lig. amarillo: [normal / hipertrofiado]. Espondilolistesis: [grado Meyerding]. [3D]: reconstrucción realizada. [Mielo-TAC]: Rx mielografía incluida."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC columna: [Normal / Fractura / Hernia discal / Estenosis / Espondilolistesis / Trauma complejo / Mielo-TAC]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN columna médula/raíces/partes blandas. Cirugía descompresiva/estabilización déficit neurológico/inestabilidad."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -769,7 +599,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Control con RMN si dolor radicular, déficit neurológico o sospecha de mielopatía / seguimiento radiográfico de escoliosis en 6-12 meses / TAC de control postestabilización en 6 meses / valoración por neurocirugía si estenosis sintomática].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -786,24 +616,7 @@
     "body_part": "COLUMNA",
     "version": "1.0",
     "description": "CT sin contraste para trauma cervical, torácico o lumbar según región de interés.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cuerpos vertebrales: altura conservada, sin fracturas compresivas. Arcos posteriores: láminas, apófisis articulares, espinosas íntegras. Canales raquídeo y foraminales: calibre normal / estenosis [central/foraminal/recuerdo] grado [leve/moderado/severo]. Discos: altura conservada / deshidratación / hernia discal [central/paramediana/foraminal/extraforaminal] compresión [raíz/bolsa dural]. Ligamento amarillo: hipertrofiado / normal. Espondilolistesis: [ausente / grado I-IV Meyerding]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC columna: [Normal / Hernia discal / Estenosis / Espondilolistesis]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN columna para evaluación de médula/raíces/partes blandas. Cirugía si compresión severa/deficit neurológico."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -834,7 +647,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Inmovilización y valoración neuroquirúrgica si fractura inestable o déficit / RMN si dolor radicular persistente o sospecha de mielopatía / control radiológico en 4-8 semanas si fractura estable; fisioterapia y analgesia si cambios degenerativos].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -851,24 +664,7 @@
     "body_part": "COLUMNA",
     "version": "1.0",
     "description": "CT sin contraste para evaluación ósea de cambios degenerativos, osteofitos y estenosis; RM para médula/raíces y tejidos blandos.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cuerpos vertebrales: altura conservada, sin fracturas compresivas. Arcos posteriores: láminas, apófisis articulares, espinosas íntegras. Canales raquídeo y foraminales: calibre normal / estenosis [central/foraminal/recuerdo] grado [leve/moderado/severo]. Discos: altura conservada / deshidratación / hernia discal [central/paramediana/foraminal/extraforaminal] compresión [raíz/bolsa dural]. Ligamento amarillo: hipertrofiado / normal. Espondilolistesis: [ausente / grado I-IV Meyerding]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC columna: [Normal / Hernia discal / Estenosis / Espondilolistesis]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN columna para evaluación de médula/raíces/partes blandas. Cirugía si compresión severa/deficit neurológico."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -899,7 +695,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Manejo conservador con fisioterapia, analgesia y rehabilitación; valoración por traumatología o neurocirugía si estenosis severa sintomática o déficit / RMN si radiculopatía progresiva / control radiológico en 1-2 años si escoliosis].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -916,24 +712,7 @@
     "body_part": "CRÁNEO",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Cráneo Espectral / Dual Energy",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Sistema ventricular: simétrico, de calibre normal, sin desplazamiento de línea media. Cisternas basales abiertas. Surcos corticales preservados. Parénquima cerebral: densidad homogénea, diferenciación gris-blanca conservada. Sin hipodensidades ni hiperdensidades agudas. Senos paranasales aerados. Calota craneal íntegra. Senos venosos permeables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC craneal: [Normal / Infarto / Hemorragia / Tumor / Hidrocefalia / Traumatismo / Infección]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TAC con contraste si sospecha neoplasia/infección. RMN para mejor caracterización de lesiones."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -964,7 +743,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Valoración neurológica urgente e ingreso en unidad de stroke; control tensional y neuroimagen a las 24 h si hemorragia / trombólisis o trombectomía si ictus isquémico dentro de ventana y sin contraindicación]. Angio-TAC o RMN según relevancia clínica.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -981,24 +760,7 @@
     "body_part": "CRÁNEO",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Cráneo Perfusion (CTP) - Ictus",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Sistema ventricular: simétrico, de calibre normal, sin desplazamiento de línea media. Cisternas basales abiertas. Surcos corticales preservados. Parénquima cerebral: densidad homogénea, diferenciación gris-blanca conservada. Sin hipodensidades ni hiperdensidades agudas. Senos paranasales aerados. Calota craneal íntegra. Senos venosos permeables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC craneal: [Normal / Infarto / Hemorragia / Tumor / Hidrocefalia / Traumatismo / Infección]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TAC con contraste si sospecha neoplasia/infección. RMN para mejor caracterización de lesiones."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1029,7 +791,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Activación de código ictus y trombectomía endovascular o trombólisis según ventana e imagen; ingreso en unidad de cuidados neurovasculares / control de neuroimagen a las 24-48 h y rehabilitación temprana; angio-TAC o RMN de control según evolución].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1046,24 +808,7 @@
     "body_part": "CRÁNEO",
     "version": "1.0",
     "description": "Tomografía axial computada de cráneo sin contraste",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Sistema ventricular: simétrico, de calibre normal, sin desplazamiento de línea media. Cisternas basales abiertas. Surcos corticales preservados. Parénquima cerebral: densidad homogénea, diferenciación gris-blanca conservada. Sin hipodensidades ni hiperdensidades agudas. Senos paranasales aerados. Calota craneal íntegra. Senos venosos permeables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC craneal: [Normal / Infarto / Hemorragia / Tumor / Hidrocefalia / Traumatismo / Infección]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TAC con contraste si sospecha neoplasia/infección. RMN para mejor caracterización de lesiones."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1094,7 +839,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Alta con observación clínica si trauma leve y TAC normal según criterios de Canadian CT Head; control con TAC en 6-24 h si trauma moderado o uso de anticoagulantes / RMN si síntomas persistentes y TAC normal / valoración neurológica urgente si déficit]. No requiere más imagen de rutina si asintomático.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1111,24 +856,7 @@
     "body_part": "CRÁNEO",
     "version": "1.0",
     "description": "Adquisición pre y postcontraste reservada a preguntas clínicas específicas; no es protocolo rutinario de trauma ni ictus.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Sistema ventricular: simétrico, de calibre normal, sin desplazamiento de línea media. Cisternas basales abiertas. Surcos corticales preservados. Parénquima cerebral: densidad homogénea, diferenciación gris-blanca conservada. Sin hipodensidades ni hiperdensidades agudas. Senos paranasales aerados. Calota craneal íntegra. Senos venosos permeables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC craneal: [Normal / Infarto / Hemorragia / Tumor / Hidrocefalia / Traumatismo / Infección]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TAC con contraste si sospecha neoplasia/infección. RMN para mejor caracterización de lesiones."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1159,7 +887,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[RMN cerebral con contraste y difusión si lesión indeterminada o sospecha de absceso o tumor / valoración neuroquirúrgica si efecto de masa o hidrocefalia / control con TAC o RMN tras tratamiento antimicrobiano o cirugía en 4-8 semanas; correlación con neurooncología].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1176,24 +904,7 @@
     "body_part": "CRÁNEO",
     "version": "1.0",
     "description": "TAC craneal pre y post contraste intravenoso",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Estudio pre-contraste: [hallazgos base]. Post-contraste: realce homogéneo de plexos coroideos, hipófisis, glándula pineal, meninges (fino). Sin realce parenquimatoso anómalo, nódulo, masa o meninges engrosadas. Barrera hematoencefálica íntegra. Senos venosos permeables sin trombosis."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC craneal con contraste: [Sin realce patológico / Lesión con realce / Absceso / Tumor / Metástasis / Inflamación]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN cerebral con contraste para mejor resolución de tejidos blandos."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1224,7 +935,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[RMN con contraste y espectroscopía o perfusión si tumor primario o lesión atípica / punción lumbar si sospecha de meningitis y no hay contraindicación / anticoagulación si trombosis de seno dural; control con imagen en 4-8 semanas / valoración por neurocirugía].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1241,24 +952,7 @@
     "body_part": "CRÁNEO",
     "version": "1.0",
     "description": "TAC de cara, senos paranasales u órbitas",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Senos paranasales: maxilares, frontales, etmoidales, esfenoidales aerados. Tabiques nasales en eje. Órbitas: globos oculares, músculos extraoculares, nervio óptico, grasa orbitaria normales. Paredes orbitarias íntegras. Maxilares, zigomáticos, nasales, frontal, palatinos sin fracturas. Conducto nasolacrimal permeable."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC macizo facial/órbitas: [Normal / Fractura / Cuerpo extraño / Celulitis / Lesión orbitaria / Tumor]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN órbitas si patología de partes blandas/globo ocular."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1289,7 +983,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Valoración por cirugía maxilofacial y oftalmología; cirugía si atrapamiento muscular, enoftalmos >2 mm o fractura desplazada / control con TAC en 10-14 días para fracturas sin indicación quirúrgica inmediata / antibiótico y descongestivo si hemoseno].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1371,24 +1065,7 @@
     "body_part": "CRÁNEO/FACIAL",
     "version": "1.0",
     "description": "Estudio contrastado de órbitas y macizo facial para infección, masa o extensión de tejidos blandos; distinto de trauma óseo.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Ventriculos: simétricos, calibre normal. Línea media: centrada. Cisternas: abiertas. Parénquima: densidad normal, gris-blanca diferenciada. Senos: aerados. Órbitas: globos, músculos, nervio óptico, grasa normales. Silla turca: hipófisis normal. Huesos: íntegros. [Contraste]: realce [normal / meníngeo / parenquimatoso / hipofisario]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC [región]: [Normal / Hemorragia / Isquemia / Tumor / Fractura / Sinusitis / Adenoma hipofisario / Neurinoma acústico / Fractura facial]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN cerebral mejor resolución tejidos blandos. Angio-RM/TAC vascular. Neurocirugía tumor/hemorragia."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1419,7 +1096,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Ingreso y antibioticoterapia intravenosa; drenaje quirúrgico urgente si absceso subperióstico u orbitario o deterioro visual / RMN orbitaria con contraste si masa o afectación del seno cavernoso / control con TAC a las 48-72 h si no mejoría / valoración por oftalmología y otorrinolaringología].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1501,24 +1178,7 @@
     "body_part": "CUELLO",
     "version": "1.0",
     "description": "CT de partes blandas cervicales para masa, adenopatía, infección o extensión tumoral; CTA vascular es un protocolo separado.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Espacios cervicales (I-VI) sin adenopatías sospechosas (> 1 cm eje corto, necróticas). Tiroides: [homogénea / nódulos]. Laringe, hipofaringe, faringe: mucosa regular, luz permeable. Vásculas cervicales (carótidas, yugulares) permeables. Columna cervical: alineación conservada, sin fracturas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC cuello: [Normal / Adenopatías / Masa / Tumor / Infección / Estenosis]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN cuello para mejor estadificación tumoral. PAAF si adenopatía sospechosa."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1549,7 +1209,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Completar con ecografía tiroidea y punción si nódulo / TAC con contraste o RMN si adenopatía no concluyente; biopsia o PET-CT según sospecha de linfoma o metástasis / drenaje si absceso / control clínico y odontológico si infección de origen dental].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1631,24 +1291,7 @@
     "body_part": "EXTREMIDADES",
     "version": "1.0",
     "description": "CT sin contraste para fractura, luxación y planificación ósea postraumática; región anatómica especificada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "[Articulación evaluada]: superficies articulares [regulares / irregulares / fractura]. Fragmentos: [número, desplazamiento, depresión]. Espacio articular: [preservado / reducido]. Partes blandas: [edema / hematoma]. Reconstrucción 3D: [realizada / no solicitada]. Clasificación [AO/OTA / específica]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC articular: [Normal / Fractura tipo X / Artrosis / Cuerpo libre / Lesión lítica / Inestabilidad]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN si lesión ligamentaria/meniscal/cartílago. Planificación quirúrgica con modelo 3D si fractura compleja."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1679,7 +1322,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Inmovilización y carga según indicación ortopédica; TAC de control en 4-6 semanas para consolidación si fractura / RMN si lesión ligamentaria asociada / retiro de material según evolución; fisioterapia temprana].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1696,24 +1339,7 @@
     "body_part": "EXTREMIDADES",
     "version": "1.0",
     "description": "CT ósea para planificación preoperatoria, cuantificación de stock óseo y evaluación de prótesis/hardware.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "[Articulación evaluada]: superficies articulares [regulares / irregulares / fractura]. Fragmentos: [número, desplazamiento, depresión]. Espacio articular: [preservado / reducido]. Partes blandas: [edema / hematoma]. Reconstrucción 3D: [realizada / no solicitada]. Clasificación [AO/OTA / específica]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC articular: [Normal / Fractura tipo X / Artrosis / Cuerpo libre / Lesión lítica / Inestabilidad]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN si lesión ligamentaria/meniscal/cartílago. Planificación quirúrgica con modelo 3D si fractura compleja."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1744,7 +1370,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Manejo conservador con fisioterapia, infiltración y analgesia si artrosis; valoración por cirugía ortopédica si artrosis severa con limitación funcional / control con TAC o radiografía en 1-2 años si prótesis asintomática / estudio de partes blandas con RMN o ecografía si síntomas periarticulares].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1761,24 +1387,7 @@
     "body_part": "INTESTINO",
     "version": "1.0",
     "description": "CT enterography para intestino delgado, especialmente enfermedad inflamatoria; protocolo distinto de CT abdomen rutinaria.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de abdomen/pelvis con contraste oral neutro/positivo y contraste IV en fase entérica; reconstrucciones multiplanares."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Asas de intestino delgado de calibre normal, con pared fina y realce homogéneo. Sin estenosis, fístulas, abscesos ni signos de actividad inflamatoria (engrosamiento, estriación, penetración). Sin adenopatías significativas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Enterotac: [Normal / Enfermedad de Crohn activa / Estenosis / Fístula / Diverticulitis / Tumor]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con clínica y laboratorio (PCR/calprotectina). Entero-RMN si seguimiento de Crohn; endoscopia/biopsia si lesión."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1809,7 +1418,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Tratamiento inmunomodulador o biológico según actividad y valoración multidisciplinaria; repetir enterografía o RMN enterografía en 6-12 meses para evaluar respuesta / derivación quirúrgica si estenosis sintomática o absceso drenable / verificar hidratación previa al contraste oral].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1826,24 +1435,7 @@
     "body_part": "MASTOIDES",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Mastoides / Roca Petrousa (Alta Resolución)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de mastoides y roca petrosa sin contraste en cortes finos (0.5-1 mm), reconstrucciones óseas multiplanares."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Celdillas mastoideas y conducto auditivo externo aerados. Cadena osicular íntegra. Cóclea, vestíbulo y canales semicirculares sin malformación. Acueductos vestibular y coclear normales. Sin erosión del tegmen ni colesteatoma."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC mastoides: [Normal / Mastoiditis / Colesteatoma / Otosclerosis / Fractura temporal / Malformación]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "ORL. RMN si sospecha de complicación intracraneal o colesteatoma recurrente."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1874,7 +1466,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Valoración por otorrinolaringología; cirugía del oído medio si colesteatoma o erosión osicular / RMN con difusión si sospecha de colesteatoma residual o complicación intracraneana / antibiótico y drenaje si mastoiditis aguda; control con HRCT postoperatorio si procede].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -1956,24 +1548,7 @@
     "body_part": "MEDIASTINO",
     "version": "1.0",
     "description": "CT torácica dirigida a caracterización de masa mediastinal; una fase con o sin contraste según pregunta, no ambas de rutina.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de tórax centrada en mediastino, sin/con contraste IV, cortes de 1-3 mm y reconstrucciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Mediastino sin adenopatías patológicas ni masas. Estructuras prevasculares normales. Tráquea y bronquios principales permeables. Corazón y grandes vasos de calibre normal. Sin derrame pericárdico."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC de mediastino: [Normal / Adenopatías / Masa mediastínica / Timoma / Linfoma / Quiste]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC y/o biopsia mediastínica si adenopatía o masa sospechosa. RMN para caracterización de masas."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2004,7 +1579,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Biopsia por mediastinoscopía, EBUS o punción percutánea para diagnóstico hístico / PET-CT y estadificación si linfoma o neoplasia pulmonar / drenaje quirúrgico y antibiótico si mediastinitis / RMN si invasión neurovascular dudosa y control con TAC postratamiento].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2086,24 +1661,7 @@
     "body_part": "PELVIS",
     "version": "1.0",
     "description": "CT pélvica contrastada en una fase seleccionada según indicación; no combina fase simple, angiografía ni colonografía.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Vejiga: distendida, pared < 3mm. [Mujer: útero, ovarios, vagina - normales / hallazgos]. [Hombre: próstata, vesículas seminales - normales]. Recto: pared normal, grasa perirrectal limpia. Huesos pélvicos: sin fracturas, lesiones líticas/blásticas. Ganglios ilíacos/obturadores: < 1 cm. Vasos ilíacos: permeables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC pelvis: [Normal / Quiste-masa ovárica / Mioma / Absceso / Tumor / Adenopatías / Líquido libre]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN pélvica para mejor estadificación ginecológica/rectal/prostática."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2134,7 +1692,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Tratamiento según hallazgo: inmovilización y valoración traumatológica si fractura inestable / antibiótico y drenaje si colección / RMN pélvica si masa uterina o anexial / control con TAC simple en 6-8 semanas si fractura]. Correlación con ecografía si sospecha ginecológica.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2151,24 +1709,7 @@
     "body_part": "PELVIS",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Pelvis Simple",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "[Mujer]: útero/ovarios/vagina [normales / miomas / quistes / tumor]. [Hombre]: próstata/vesículas [normales / HBP / tumor]. Recto: tumor [distancia MRF / T3/T4 / EMVI / N/M]. Ganglios ilíacos/obturadores: [<1cm / aumentados]. Huesos: [normales / metástasis / fractura]. [Colono-TAC]: colon distendido, pared [normal / pólipos / masa / divertículos]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC pelvis: [Normal / Neoplasia ginecológica/rectal/prostática / Metástasis / Litiasis / Diverticulitis / Pólipos colonoscopía virtual]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN pélvica mejor estadificación ginecológica/rectal/prostática. Colonoscopía terapéutica pólipos. Biopsia TAC-guiada."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2199,7 +1740,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Valoración clínica según síntoma; TAC con contraste si sospecha de masa, absceso o traumatismo / ecografía urológica si litiasis o síntomas urinarios / control radiológico si fractura]. No requiere seguimiento imagenológico si estudio normal.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2216,24 +1757,7 @@
     "body_part": "PELVIS",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Pelvis con Contraste (Oncológico / Ginecológico / Urológico)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "[Mujer]: útero/ovarios/vagina [normales / miomas / quistes / tumor]. [Hombre]: próstata/vesículas [normales / HBP / tumor]. Recto: tumor [distancia MRF / T3/T4 / EMVI / N/M]. Ganglios ilíacos/obturadores: [<1cm / aumentados]. Huesos: [normales / metástasis / fractura]. [Colono-TAC]: colon distendido, pared [normal / pólipos / masa / divertículos]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC pelvis: [Normal / Neoplasia ginecológica/rectal/prostática / Metástasis / Litiasis / Diverticulitis / Pólipos colonoscopía virtual]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN pélvica mejor estadificación ginecológica/rectal/prostática. Colonoscopía terapéutica pólipos. Biopsia TAC-guiada."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2264,7 +1788,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[RMN pélvica multiparamétrica para estadificación local y planificación quirúrgica o radioterápica si neoplasia / biopsia hística y comité oncológico / seguimiento con TAC abdomen-pelvis cada 3-6 meses según protocolo / PET-CT si sospecha de metástasis a distancia o adenopatías indeterminadas].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2281,24 +1805,7 @@
     "body_part": "SELLA TÚRCICA",
     "version": "1.0",
     "description": "Evaluación de base de cráneo, silla turca y canales óseos; la caracterización de lesiones hipofisarias es preferentemente por RM.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de base de cráneo y silla turca sin/con contraste IV, cortes finos y reconstrucciones óseas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Silla turca de tamaño y contornos normales; hipófisis de altura conservada. Conductos ópticos y fisuras orbitarias superiores simétricos. Senos esfenoidales aerados. Sin erosión, hiperostosis ni lesión selar/paraselar."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC base de cráneo/silla turca: [Normal / Macroadenoma / Meningioma / Lesión lítica / Fractura / Sinusitis esfenoidal]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RMN de silla turca con contraste y estudio dinámico si sospecha de adenoma o lesión hipofisaria. Endocrinología/neurocirugía."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2329,7 +1836,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[RMN de silla turca con contraste y perfil hormonal si adenoma hipofisario / campimetría visual si compromiso quiasmático / seguimiento con RMN en 6-12 meses si macroadenoma o postcirugía / evaluación neuroquirúrgica si visión afectada].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2346,24 +1853,7 @@
     "body_part": "SENOS PARANASALES",
     "version": "1.0",
     "description": "Estudio anatómico de senos paranasales para enfermedad crónica o planificación quirúrgica; no se indica en rinosinusitis aguda no complicada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de senos paranasales sin contraste en cortes finos axiales/coronales y reconstrucciones óseas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Senos maxilares, frontales, etmoidales y esfenoidales aerados, sin engrosamiento mucoso, niveles líquidos ni opacificación. Complejo ostio-meatal y recesos frontales permeables. Cornetes y tabique nasal sin alteraciones significativas. Órbita y fosa craneal anterior íntegras."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC senos paranasales: [Normal / Sinusitis aguda o crónica / Poliposis / Mucocele / Variante anatómica / Lesión]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "ORL. Tratamiento médico/quirúrgico según clínica. TAC de control si cirugía endoscópica."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2394,7 +1884,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Tratamiento médico con lavado salino, corticoide nasal y antibiótico si sinusitis bacteriana aguda; repetir imagen solo si persistencia >12 semanas o empeoramiento / derivación a otorrinolaringología para cirugía endoscópica si sinusitis crónica refractaria o pólipos / RMN si sospecha de masa y extensión intracraneana].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2411,24 +1901,7 @@
     "body_part": "TRACTO URINARIO",
     "version": "1.0",
     "description": "Urografía por CT para evaluación de riñones, uréteres y vejiga, especialmente hematuria y sospecha urotelial; no es el protocolo simple de litiasis.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "TAC de abdomen y pelvis sin contraste más fases nefrográfica/excretora con contraste IV; reconstrucciones coronales/3D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Riñones de tamaño, posición y contorno normales. Sin litiasis ni dilatación del sistema colector. Uréteres permeables y vejiga de pared fina, sin cálculos ni masas. Realce parenquimatoso homogéneo y excreción simétrica. Sin adenopatías retroperitoneales."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Urotac: [Normal / Litiasis renal o ureteral / Hidronefrosis / Tumor urotelial / Quiste renal / Inflamación]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Urología. TAC/ecografía de seguimiento según hallazgo; litotricia/endourología si cálculos obstructivos."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2459,7 +1932,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[TAC de control sin contraste en 4-8 semanas si litiasis tratada / derivación urológica urgente si obstrucción con fiebre o anuria / cistoscopía y biopsia si lesión urotelial / seguimiento con TAC renal según Bosniak].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2541,24 +2014,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Pared Torácica / Malla / Quirúrgico",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima: [nódulos: número, localización, tipo (sólido/vidrio esmeril/parcial), tamaño, márgenes, calcificación - Lung-RADS]. Mediastino: [adenopatías >1cm / masa / tiroides]. Pleura: [derrame / engrosamiento / placas]. Pared/Diafragma: normales. [Contraste]: TEP, aorta, mediastino oncológico. [HRCT]: patrón intersticial [UIP/NSIP/HP/otros]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC tórax: [Normal / Nódulo Lung-RADS X / TEP / Neoplasia / Adenopatías / Enfermedad intersticial / Derrame / Aneurisma / Disección]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC nódulo >8mm/mediastino. Biopsia TAC/EBUS. Seguimiento Fleischner nódulos <6mm. RQT/QT neoplasia."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2589,7 +2045,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Analgesia multimodo, fisioterapia respiratoria y control clínico si fracturas no complicadas / cirugía de reconstrucción o drenaje si dehiscencia de malla, colección o volet costal / TAC de control en 6-8 semanas si fractura complicada / seguimiento por cirugía torácica tras reconstrucción].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2606,24 +2062,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Tórax - Ingreso Urgencias (Trauma / Neumotórax)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima: [nódulos: número, localización, tipo (sólido/vidrio esmeril/parcial), tamaño, márgenes, calcificación - Lung-RADS]. Mediastino: [adenopatías >1cm / masa / tiroides]. Pleura: [derrame / engrosamiento / placas]. Pared/Diafragma: normales. [Contraste]: TEP, aorta, mediastino oncológico. [HRCT]: patrón intersticial [UIP/NSIP/HP/otros]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC tórax: [Normal / Nódulo Lung-RADS X / TEP / Neoplasia / Adenopatías / Enfermedad intersticial / Derrame / Aneurisma / Disección]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC nódulo >8mm/mediastino. Biopsia TAC/EBUS. Seguimiento Fleischner nódulos <6mm. RQT/QT neoplasia."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2654,7 +2093,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Manejo urgente: descompresión pleural si neumotórax inestable o a tensión / toracostomía si hemotórax o neumotórax significativo / estabilización y control de aorta si lesión vascular / analgesia y fisioterapia respiratoria]. Control con radiografía o TAC en 24-48 h y seguimiento traumatológico.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2671,24 +2110,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Tórax - Pesquisa Nódulo Pulmonar (Low Dose)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima: [nódulos: número, localización, tipo (sólido/vidrio esmeril/parcial), tamaño, márgenes, calcificación - Lung-RADS]. Mediastino: [adenopatías >1cm / masa / tiroides]. Pleura: [derrame / engrosamiento / placas]. Pared/Diafragma: normales. [Contraste]: TEP, aorta, mediastino oncológico. [HRCT]: patrón intersticial [UIP/NSIP/HP/otros]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC tórax: [Normal / Nódulo Lung-RADS X / TEP / Neoplasia / Adenopatías / Enfermedad intersticial / Derrame / Aneurisma / Disección]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC nódulo >8mm/mediastino. Biopsia TAC/EBUS. Seguimiento Fleischner nódulos <6mm. RQT/QT neoplasia."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2719,7 +2141,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Ante Lung-RADS 1-2: repetir TAC low dose anual si persiste criterio de tamizaje / Lung-RADS 3: control con TAC low dose en 6 meses / Lung-RADS 4A: control en 3 meses o TAC con contraste o PET-CT según tamaño y sospecha; derivación a neumología si nódulo ≥8 mm o crecimiento].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2736,24 +2158,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "Caracterización y seguimiento de nódulos incidentales en adultos; no es una plantilla de cribado Lung-RADS.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Nódulo(s) pulmonar(es): [número], localización [lóbulo/segmento], tipo [sólido/parcialmente sólido/vidrio esmeril], dimensiones [mm], márgenes [lobulado/espiculado/regular], calcificación [ausente/puntiforme/central]. Categorización Lung-RADS: [1-4X]. Sin adenopatías mediastínicas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Lung-RADS [1-4X]: [Descripción]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Seguimiento según Lung-RADS. PET-TAC/biopsia si 4A-4B. Resección si 4X."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2784,7 +2189,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Seguimiento con TAC low dose en 3-6-12 meses según Fleischner 2017 y riesgo; PET-CT y biopsia o resección si nódulo con crecimiento o >8 mm con características de alto riesgo / evaluación multidisciplinaria por neumología y cirugía torácica]. Evitar control anual si nódulo benigno calcificado.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2801,24 +2206,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "HRCT para enfermedad pulmonar difusa o de pequeña vía aérea; protocolo distinto del seguimiento de nódulos.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima: [nódulos: número, localización, tipo (sólido/vidrio esmeril/parcial), tamaño, márgenes, calcificación - Lung-RADS]. Mediastino: [adenopatías >1cm / masa / tiroides]. Pleura: [derrame / engrosamiento / placas]. Pared/Diafragma: normales. [Contraste]: TEP, aorta, mediastino oncológico. [HRCT]: patrón intersticial [UIP/NSIP/HP/otros]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC tórax: [Normal / Nódulo Lung-RADS X / TEP / Neoplasia / Adenopatías / Enfermedad intersticial / Derrame / Aneurisma / Disección]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC nódulo >8mm/mediastino. Biopsia TAC/EBUS. Seguimiento Fleischner nódulos <6mm. RQT/QT neoplasia."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2849,7 +2237,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Si estable: suspender seguimiento en nódulo sólido ≤6 mm de bajo riesgo o mantener según Fleischner; si crecimiento o nódulo >8 mm con sospecha: PET-CT, biopsia o valoración por neumología y cirugía torácica / control en 3 meses para nódulos subsólidos o en vidrio deslustrado / correlación con antecedentes oncológicos].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2866,24 +2254,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "TAC de tórax sin contraste para evaluación general; HRCT tiene plantilla separada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima pulmonar: sin nódulos, masas, consolidaciones, patrón intersticial, bronquiectasias, enfisema, quistes. Vías respiratorias: calibre normal. Mediastino: silueta cardíaca normal, aorta, vena cava, tronco pulmonar, azigos normales. Sin adenopatías mediastínicas (> 1 cm). Pleura: sin derrame, engrosamiento, placas. Pared torácica: normal. Diafragma: cúpulas normales. Grasa pericárdica/mediastínica normal."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC de tórax: [Normal / Nódulo / Consolidación / EPOC / Adenopatías / Derrame / Tumor]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TAC con contraste si nódulo > 8mm o mediastino. PET-TAC si nódulo > 8mm sospechoso. Seguimiento Fleischner si nódulos < 6mm."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2914,7 +2285,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Correlación con clínica, pruebas de función respiratoria y autoinmunidad; derivación a neumología y discusión en comité de enfermedad pulmonar intersticial / RMN o biopsia si patrón no concluyente / control con HRCT en 6-12 meses según diagnóstico y tratamiento / vacunación y cese del tabaco].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2931,24 +2302,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "TAC de tórax contrastada para indicaciones mediastínicas, pleurales, infecciosas u oncológicas según fase seleccionada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima: [nódulos: número, localización, tipo (sólido/vidrio esmeril/parcial), tamaño, márgenes, calcificación - Lung-RADS]. Mediastino: [adenopatías >1cm / masa / tiroides]. Pleura: [derrame / engrosamiento / placas]. Pared/Diafragma: normales. [Contraste]: TEP, aorta, mediastino oncológico. [HRCT]: patrón intersticial [UIP/NSIP/HP/otros]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC tórax: [Normal / Nódulo Lung-RADS X / TEP / Neoplasia / Adenopatías / Enfermedad intersticial / Derrame / Aneurisma / Disección]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC nódulo >8mm/mediastino. Biopsia TAC/EBUS. Seguimiento Fleischner nódulos <6mm. RQT/QT neoplasia."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2979,7 +2333,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[PET-CT y biopsia para estadificación y diagnóstico hístico si masa o adenopatías sospechosas / toracocentesis diagnóstica si derrame pleural / control con TAC tras tratamiento antibiótico u oncológico en 6-12 semanas / valoración por neumología y cirugía torácica].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -2996,24 +2350,7 @@
     "body_part": "TÓRAX",
     "version": "1.0",
     "description": "Estudio anatómico contrastado para estadificación o seguimiento de neoplasia torácica; no sustituye a la angio-TAC pulmonar.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Arteria pulmonar: permeable, sin defectos de relleno (TEP). Aorta torácica: calibre normal, sin disección/aneurisma. Vena cava superior/azigos permeables. Mediastino: sin adenopatías patológicas. Pericardio: sin derrame/engrosamiento. Parénquima: [hallazgos]. Pared torácica: sin invasión."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC torácico con contraste: [Normal / TEP / Neoplasia / Adenopatías]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "PET-TAC para estadificación oncológica. Biopsia guiada por TAC/EBUS si lesión accesible."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3044,7 +2381,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Anticoagulación si TEP y valoración de riesgo; estudio de trombofilia si TEP no provocado o recurrente / completar estadificación con PET-CT y biopsia si cáncer / control con TAC a las 6-8 semanas para respuesta / derivación oncológica y neumológica].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3191,24 +2528,7 @@
     "body_part": "VASCULAR",
     "version": "1.0",
     "description": "CTA arterial dirigida a aorta infrarrenal, ilíacas y ejes femoropoplíteos; ampliar a runoff distal solo si se solicita.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Aorta abdominal: diámetro [X] cm. Ilíacas: permeables. Femorales/poplíteas: permeables. Runoff [bueno/limitado]. Sin aneurisma/estenosis/oclusión."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC aortoilíaca/femoropoplítea: [Normal / Estenosis / Oclusión / Aneurisma / Disección / Enfermedad arterial periférica]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Angiografía convencional si intervención endovascular."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3239,7 +2559,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Manejo médico con estatina, antiagregante e inhibidor de ECA si claudicación; [ejercicio supervisado por 3 meses / revascularización endovascular o quirúrgica]. Control clínico y eco-Doppler arterial; angio-TAC de recontrol si empeora.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3256,24 +2576,7 @@
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Aorta Abdominal (Aneurisma / Dissección / Endoprótesis)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC de aorta abdominal con contraste IV en fase arterial, reconstrucciones axiales, coronales, sagitales y 3D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Aorta abdominal de calibre normal (diámetro máximo [X] mm), sin aneurisma, disección, úlcera penetrante ni hematoma intramural. Arterias renales, mesentéricas e ilíacas permeables. Endoprótesis [si aplica: bien posicionada, sin endofuga]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC aorta abdominal: [Normal / Aneurisma / Disección / Endofuga / Estenosis / Oclusión]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Vascular. Seguimiento ecográfico/TAC si aneurisma; tratamiento endovascular o quirúrgico según tamaño/síntomas."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3304,7 +2607,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Vigilancia con eco o angio-TAC cada 6-12 meses si aneurisma de 30-44 mm y cada 3-6 meses si 45-54 mm; tratamiento endovascular si >55 mm en varones o >50 mm en mujeres / angio-TAC de control en 1-6 meses post-EVAR / cirugía urgente si rotura o síntomas].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3321,24 +2624,7 @@
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Aorta Torácica (Disección / Aneurisma / Trauma)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC de aorta torácica con contraste IV, fase arterial y reconstrucciones ECG-gate si disponible."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Aorta torácica ascendente, arco y descendente de calibre normal (máximo [X] mm). Sin disección, hematoma intramural, úlcera penetrante, aneurisma ni rotura. Sin derrame pericárdico/pleural. Grandes vasos normales."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "TAC aorta torácica: [Normal / Aneurisma / Disección / Hematoma intramural / Trauma aórtico / Endofuga]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cirugía vascular/cardiovascular. Control tensional y seguimiento imagenológico; intervención si diámetro significativo o complicación."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3369,7 +2655,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Cirugía cardiovascular urgente si disección tipo A, rotura o hematoma inestable / control antihipertensivo estricto y angio-TAC seriado en 3-6 meses si tipo B no complicado / angio-TAC de control si aneurisma entre 40-55 mm y evitar esfuerzos; RMN o angio-TAC anual].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3386,24 +2672,7 @@
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
     "description": "Plantilla estándar para Angio-TAC Carotídeas / Vertebrales / Arco Aórtico",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC de troncos supraaórticos, carótidas y vertebrales con contraste IV en fase arterial; reconstrucciones MPR/MIP/3D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Arco aórtico, troncos braquiocefálicos, carótidas comunes/internas/externas y vertebrales permeables. Sin estenosis hemodinámicamente significativa, placa complicada, disección ni aneurisma. Flujo intracraneal simétrico."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC carotídeo/vertebral: [Normal / Estenosis carotídea X% / Placa ulcerada / Disección / Oclusión / Aneurisma]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Control de factores de riesgo y antiagregación. Valorar endarterectomía/stent si estenosis significativa sintomática. Seguimiento Doppler."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3434,7 +2703,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control por neurología vascular con eco-Doppler carotídeo cada 6-12 meses; [endarterectomía o stent si estenosis 70-99% sintomática o ≥60% en varones / tratamiento médico con antiagregante y estatina si <50%]. Evaluar cirugía en placa inestable.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3451,24 +2720,7 @@
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
     "description": "Plantilla estándar para Angio-TAC Cerebral (Círculo de Willis)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC cerebral con contraste IV en fase arterial, reconstrucciones MIP/3D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Polígono de Willis completo, sin aneurismas, malformaciones arteriovenosas, estenosis ni oclusiones. Arterias cerebrales media/anterior/posterior y comunicantes permeables. Sin signos de hemorragia subaracnoidea."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC cerebral: [Normal / Aneurisma / MAV / Estenosis / Oclusión / Vasoespasmo / Hemorragia]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Neurocirugía/neurorradiología si aneurisma o MAV. Angiografía digital si se requiere tratamiento endovascular."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3499,7 +2751,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Vigilancia con angio-RMN o angio-TAC anual si aneurisma <7 mm sin factores de riesgo / derivación urgente a neurorradiología intervencionista si aneurisma >7 mm, sintomático o irregular / trombectomía si oclusión aguda].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3516,24 +2768,7 @@
     "body_part": "VASCULAR PULMONAR",
     "version": "1.0",
     "description": "Plantilla estándar para Angio-TAC Pulmonar (TEP / Embolia)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC torácica con contraste IV en fase arterial pulmonar, cortes de 1 mm y reconstrucciones MPR."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Tronco pulmonar y ramas lobares/segmentarias/subsegmentarias permeables, sin defectos de repleción. Sin signos de sobrecarga derecha (RV/LV <1). Sin infarto pulmonar ni derrame pleural significativo. Parénquima pulmonar sin consolidaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC pulmonar: [Normal / TEP central, lobar o segmentario / TEP subsegmentario / Cor pulmonale agudo / Infarto pulmonar]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Anticoagulación si TEP. Valorar trombólisis si inestabilidad. Seguimiento clínico/ecocardiográfico."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3564,7 +2799,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si TEP confirmado: anticoagulación según riesgo (embolectomía si inestabilidad). Si negativa y sospecha persistente: [eco-Doppler de miembros inferiores / gammagrafía V/Q / angio-RMN]. Considerar causas alternativas si embarazo o alergia al yodo.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3581,24 +2816,7 @@
     "body_part": "VASCULAR PÉLVICA",
     "version": "1.0",
     "description": "Plantilla estándar para TAC de Pelvis - Angio-TAC Ilíacas / Runoff",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC de pelvis y miembros inferiores (runoff) con contraste IV, fase arterial y reconstrucciones 3D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Aorta distal, ilíacas comunes/externas/internas, femorales, poplíteas y tibiales/peroneas permeables. Sin estenosis significativas, aneurismas, disección ni fístulas. Runoff distal preservado bilateralmente."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Angio-TAC ilíaco/runoff: [Normal / Enfermedad arterial periférica / Estenosis X / Oclusión / Aneurisma / Fístula]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Vascular. Angioplastia/stent/bypass si estenosis significativa sintomática. Antiagregación y control de riesgo cardiovascular."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3629,7 +2847,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Manejo con antiagregante, estatina y control de factores de riesgo; revascularización endovascular o quirúrgica si estenosis ≥70% sintomática o isquemia crítica / seguimiento con angio-TAC o eco-Doppler a los 6-12 meses si aneurisma o endoprótesis / control de sangrado si fuga].",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3646,24 +2864,7 @@
     "body_part": "VASCULAR VISCERAL",
     "version": "1.0",
     "description": "Angio-TAC dirigida a circulación celíaca y mesentérica para sospecha de isquemia, estenosis, trombosis, aneurisma o sangrado. La evaluación de arterias renales corresponde a plantilla/protocolo renal independiente.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC de abdomen y pelvis con contraste IV, adquisición sincronizada con realce arterial y fase venosa portal según indicación clínica. Registrar cobertura, fases realmente adquiridas, calidad del realce y reconstrucciones MPR/MIP/3D. No asumir evaluación renal dedicada si no fue incluida."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir tronco celíaco y ramas principales (hepática, esplénica y gástrica izquierda), arteria mesentérica superior e inferior, ostia, calibre, permeabilidad, estenosis, oclusión, trombo, disección, aneurisma y circulación colateral. Valorar además pared y realce intestinal, neumatosis, gas portal/mesentérico, edema, líquido libre y signos de infarto. En fase venosa, describir vena porta, vena mesentérica superior y esplénica cuando sean evaluables. No incluir arterias renales/suprarrenales salvo que estén dentro de la cobertura y sean parte explícita de la indicación."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Responder a la indicación: [sin alteración vascular mesentérica significativa / estenosis u oclusión de ... / trombosis venosa mesentérica / signos de isquemia intestinal / aneurisma o disección ...]. Precisar extensión y signos de complicación cuando estén presentes."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "No automatizar tratamiento ni seguimiento. Recomendar valoración urgente/interdisciplinaria únicamente cuando los hallazgos y el contexto clínico lo justifiquen."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3694,7 +2895,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No automatizar tratamiento ni seguimiento. Recomendar valoración urgente/interdisciplinaria únicamente cuando los hallazgos y el contexto clínico lo justifiquen.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3742,7 +2943,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen odontológico y radiografías 2D. Para planificación implantológica, proporcionar mediciones al odontólogo/cirujano. No recomendar tratamiento endodóntico, extracción, injerto, implante o controles periódicos de forma automática.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3790,7 +2991,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la pregunta es enfermedad sinonasal, complicación, masa o evaluación completa de senos, recomendar CT convencional o RM según indicación. No prescribir antibióticos, cirugía ni seguimiento.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3838,7 +3039,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se sospecha desplazamiento/perforación discal, sinovitis o lesión de tejidos blandos, recomendar RM de ATM según indicación. No indicar férula, fisioterapia, infiltración, cirugía ni controles fijos.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
@@ -3855,24 +3056,7 @@
     "body_part": "VASCULAR RENAL",
     "version": "1.0",
     "description": "Angio-TAC abdominal dirigida a arterias renales y anatomía vascular renal en sospecha de enfermedad renovascular o para planificación/seguimiento cuando esté indicada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-TAC de abdomen con contraste IV, adquisición sincronizada con realce arterial renal y reconstrucciones MPR/MIP/3D. Registrar cobertura, fases realmente adquiridas, calidad del realce y limitaciones; adaptar el protocolo a función renal, indicación y protocolo institucional."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir arterias renales principales y accesorias, origen, trayecto, calibre, permeabilidad, placas, estenosis (localización y extensión), oclusión, disección, aneurisma o displasia fibromuscular si visible. Evaluar perfusión y tamaño renal, infartos, asimetría, cicatrices, parénquima y estructuras perirrenales; describir vena renal si está incluida. No asumir que una CTA renal caracteriza masas renales; usar protocolo renal dedicado si esa es la pregunta."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Responder a la indicación: [sin estenosis significativa / estenosis de arteria renal derecha/izquierda con localización y grado estimado / oclusión / aneurisma / disección / alteración perfusional]. Indicar limitaciones técnicas y variantes anatómicas relevantes."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "No establecer conducta terapéutica ni umbrales automáticos. Sugerir correlación clínica y valoración especializada solo si la alteración descrita lo amerita."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3903,7 +3087,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No establecer conducta terapéutica ni umbrales automáticos. Sugerir correlación clínica y valoración especializada solo si la alteración descrita lo amerita.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
         "order": 3
       }
     ],
