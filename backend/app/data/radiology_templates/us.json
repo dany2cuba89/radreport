@@ -4240,5 +4240,146 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v2"
+  },
+  {
+    "id": "f1a0c006-0001-4000-8000-000000000002",
+    "name": "Ecografía de Columna Neonatal e Infantil (Canal Espinal y Disrafismo Oculto)",
+    "modality": "US",
+    "body_part": "COLUMNA LUMBOSACRA",
+    "version": "1.0",
+    "description": "Ecografía diagnóstica de columna y canal espinal en neonatos y lactantes con ventana acústica adecuada; indicada ante estigmas cutáneos de riesgo, sospecha de disrafismo, médula anclada u otras alteraciones del canal. No es cribado obligatorio de hoyuelos coccígeos simples de bajo riesgo.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda lineal de alta frecuencia; convexa/microconvexa si la profundidad o campo lo requieren. Decúbito prono o lateral, flexión suave sin comprometer respiración. Barridos sagitales medio y parasagitales, transversales desde región lumbosacra hasta cóccix; ampliar cranealmente según indicación. Identificar referencias vertebrales para asignar nivel del cono, idealmente contando desde L5/unión lumbosacra; documentar edad gestacional/corregida, edad cronológica, indicación y ventana acústica. Cine de movilidad de cono y raíces; Doppler solo si pregunta vascular concreta.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cono medular: nivel vertebral y morfología [ ]; posición dentro del canal [ ]. Movilidad del cono/raíces con pulsación y cambios posicionales [ ]. Cauda equina [ ]. Filum terminale: trayecto, ecogenicidad y grosor medido [ ] mm. Saco tecal: nivel de terminación [ ]. Canal, espacio subaracnoideo, dura/epidural [ ]. Vértebras y elementos posteriores [ ]. Médula dividida/diastematomielia, siringe/hidromielia, lipoma, quiste, hematoma o masa [ ]. Piel y tejido subcutáneo: localización del estigma, distancia al ano, base visible, trayecto/seno y comunicación con canal [ ]. Limitaciones por osificación/edad/ventana [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio [sin anomalía demostrable en los segmentos evaluados / hallazgo descrito]. Nivel del cono [ ] con movilidad [ ]. Filum [ ]. Estigma cutáneo y eventual trayecto [ ]. Si nivel o anatomía no se identifican de forma fiable, declarar estudio limitado/no concluyente; no diagnosticar médula anclada por un único signo aislado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La ecografía es más útil antes de la osificación posterior avanzada; si la ventana es insuficiente o persiste sospecha clínica, valorar RM. Un hoyuelo coccígeo simple, bajo, con base visible y sin otros estigmas no exige automáticamente ecografía. Hoyuelos atípicos (base no visible, >2,5 cm del ano o asociados a otros estigmas), masas, mechón piloso, hemangioma o anomalía anorrectal requieren evaluación según protocolo clínico. No indicar cirugía ni seguimiento automático desde el informe.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "hardcoded"
+  },
+  {
+    "id": "f1a0c006-0001-4000-8000-000000000003",
+    "name": "Ecografía de Cuadrante Inferior Derecho Pediátrico (Apéndice / Sospecha de Apendicitis)",
+    "modality": "US",
+    "body_part": "APÉNDICE Y FOSA ILÍACA DERECHA",
+    "version": "1.0",
+    "description": "Ecografía dirigida en niños y adolescentes con sospecha clínica de apendicitis. Estudio por compresión graduada y evaluación de apéndice, tejidos periapendiculares y diagnósticos alternativos; no equivale a ecografía abdominal completa ni a POCUS.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda lineal de alta frecuencia; convexa complementaria si profundidad o habitus lo requieren. Localizar ciego y válvula ileocecal, explorar fosa ilíaca derecha con compresión graduada y barridos sistemáticos; identificar apéndice desde su base hasta extremo distal cuando sea posible. Doppler color con ajustes de bajo flujo para hiperemia, sin sustituir criterios morfológicos. Registrar tolerancia, compresibilidad, sitio de máximo dolor, calidad y segmentos no visualizados.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Apéndice [visualizado completamente / parcialmente / no visualizado], origen [ ], diámetro externo máximo [ ] mm, compresibilidad [ ], pared/estratificación [ ], contenido [ ], apendicolito [ ], hiperemia [ ], cambios inflamatorios periappendiculares [grasa hiperecogénica, líquido, flemón, colección], líquido libre [ ]. Ciego/íleon terminal [ ]. Signos de complicación [absceso, perforación sospechada, obstrucción]. Hallazgos alternativos [ ]. Punto de máximo dolor y correlación sonográfica [ ]. Limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Hallazgos compatibles con apendicitis aguda / sin signos ecográficos de apendicitis en apéndice completamente visualizado / estudio indeterminado por apéndice no visualizado o visualización parcial]. Si sospecha de complicación, describirla específicamente. No considerar un apéndice no visualizado como resultado negativo; integrar signos secundarios y limitaciones.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si ecografía no concluyente y persiste sospecha clínica, recomendar reevaluación clínica y considerar RM o TC según disponibilidad, urgencia y protocolo pediátrico; evitar repetir ecografías no diagnósticas de forma automática. Comunicar de inmediato signos de perforación, absceso o peritonitis. La indicación de imagen depende también del riesgo clínico; no sustituye valoración quirúrgica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "hardcoded"
+  },
+  {
+    "id": "f1a0c006-0001-4000-8000-000000000004",
+    "name": "Ecografía de Abdomen Pediátrico para Sospecha de Invaginación Intestinal",
+    "modality": "US",
+    "body_part": "INTESTINO / INVAGINACIÓN",
+    "version": "1.0",
+    "description": "Estudio dirigido en niños con sospecha de invaginación intestinal. La ecografía abdominal es la modalidad inicial preferida; diferenciar invaginación ileocólica de enteroentérica transitoria y buscar signos de complicación o punto guía.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda lineal de alta frecuencia y convexa según edad/profundidad. Barrido sistemático de abdomen, especialmente región ileocecal y colon; documentar localización, extensión y movilidad de la lesión. Evaluar en dos planos, con Doppler color para perfusión de pared y mesenterio cuando técnicamente posible. Explorar líquido libre, obstrucción y posibles puntos guía. No retrasar comunicación urgente si hay sospecha de compromiso vascular/perforación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Invaginación [ausente/presente/no concluyente], localización [ ], tipo probable [ileocólica/ile ileal/colo-colónica/otra], diámetro transversal [ ] mm, longitud [ ] mm, extensión [ ], signo de diana/pseudorriñón [ ], grasa/vasos mesentéricos incluidos [ ], flujo mural [conservado/disminuido/ausente/no evaluable]. Líquido atrapado o libre [ ], edema mural [ ], dilatación proximal [ ], punto guía [ ], perforación/complicación sospechada [ ]. Hallazgos alternativos [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Sin evidencia ecográfica de invaginación en el examen actual / invaginación [tipo y extensión] / estudio indeterminado]. Describir signos de sufrimiento intestinal o complicación; la ausencia de flujo detectable debe interpretarse con ajustes técnicos y contexto, no aisladamente.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicación inmediata con urgencias/cirugía pediátrica ante invaginación persistente, sospecha de isquemia, perforación u obstrucción. Si la clínica persiste y el examen es negativo o limitado, valorar reevaluación según evolución. La reducción neumática/hidrostática es una intervención guiada por protocolo y equipo especializado, no una recomendación automática del informe.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "hardcoded"
   }
 ]
