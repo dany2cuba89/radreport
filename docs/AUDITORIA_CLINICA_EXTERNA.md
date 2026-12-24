@@ -1375,3 +1375,21 @@ Se revisan tres plantillas activas que contenían recomendaciones o protocolos d
 **Fuentes:** ACR Appropriateness Criteria, *Sinonasal Disease* (2021 update): https://acsearch.acr.org/docs/69502/Narrative/ ; ACR Appropriateness Criteria, *Sinonasal Disease*, variante de masa nasosinusal: https://acsearch.acr.org/docs/69502/Narrative/
 
 **Límites:** estas plantillas no sustituyen protocolos específicos de recto, próstata, ginecología, articulaciones ni TC ósea. Las decisiones de biopsia, cirugía, tratamiento endocrino y seguimiento se mantienen bajo evaluación clínica especializada.
+
+
+## Tanda 49 — Revisión externa de RM cardíaca
+
+Se cotejan y refinan cuatro protocolos de RM cardíaca que estaban activos. Se conserva la separación entre perfusión de estrés, inflamación, fenotipo de miocardiopatía y cardiopatía congénita.
+
+- `f1a0c002-0001-4000-8000-000000000002` — **Perfusión miocárdica de estrés:** preparación y respuesta al estrés, ECG/hemodinámica, perfusión de primer paso por segmentos AHA, artefactos, reposo solo si adquirido y cuantificación solo si el método está disponible. Se evita inferir anatomía coronaria o revascularización a partir de perfusión aislada.
+- `f1a0c002-0001-4000-8000-000000000003` — **Miocarditis/inflamación:** se explicitan los dos dominios de los criterios Lake Louise revisados: al menos un marcador T1-based y uno T2-based interpretables. ECV opcional, referencias locales para mapping y cautela según momento clínico.
+- `f1a0c002-0001-4000-8000-000000000004` — **Miocardiopatías:** cuantificación VI/VD indexada, LGE, mapping y fenotipo; se evita diagnosticar etiología genética o miocardiopatía arritmogénica por imagen aislada.
+- `f1a0c002-0001-4000-8000-000000000005` — **Cardiopatía congénita/flujos:** planos de contraste de fase perpendiculares al vaso, corrección de fondo/aliasing, Qp/Qs solo si técnicamente válido, volúmenes y FE indexados y documentación de cirugía previa.
+
+### Fuentes externas
+1. SCMR, *Guidelines for reporting cardiovascular magnetic resonance examinations* (2022): elementos estructurales, funcionales, perfusión, caracterización tisular y datos clínicos por escenario. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+2. SCMR, *Standardized cardiovascular magnetic resonance imaging protocols: 2020 update*: protocolos por enfermedad, secuencias cine, LGE, perfusión y consideraciones de campo. https://www.journalofcmr.com/article/S1097-6647%2823%2900269-7/fulltext
+3. SCMR expert consensus, *Guidelines and protocols for cardiovascular magnetic resonance in children and adults with congenital heart disease*: anatomía, función, flujos y seguimiento de cardiopatías congénitas. https://www.journalofcmr.com/article/S1097-6647%2823%2900767-6/fulltext
+4. SCMR expert consensus statement on quantitative myocardial perfusion CMR (2025): adquisición, cobertura espacial y parámetros para cuantificación de perfusión. https://www.journalofcmr.com/article/S1097-6647%2825%2900102-4/fulltext
+
+**Límites:** los valores de mapping, flujo y perfusión cuantitativa dependen de campo, fabricante, secuencia, corrección y referencias locales. Los criterios diagnósticos no deben extrapolarse si faltan secuencias o calidad. Las decisiones terapéuticas requieren integración cardiológica.
