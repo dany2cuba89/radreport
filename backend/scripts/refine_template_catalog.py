@@ -272,10 +272,6 @@ UPDATES: dict[str, dict[str, Any]] = {
             "institucional de ictus. Los resultados automatizados no sustituyen la valoración clínica."
         ),
     },
-}
-
-
-
     # Plain abdominal radiography: supine, erect/decubitus and KUB are not interchangeable.
     "f8887bce-2bc5-4740-8de2-f27a5fe3f3c1": {
         "name": "Radiografía Simple de Abdomen (Decúbito Supino)",
@@ -493,6 +489,7 @@ UPDATES: dict[str, dict[str, Any]] = {
             "portátil ni en proyección rotada o subinspirada."
         ),
     },
+}
 
 # These are exact duplicate/misassigned legacy records. Deactivation preserves
 # historical study references and avoids deleting records from the database.
