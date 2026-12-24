@@ -2215,7 +2215,7 @@
     "id": "4f7fcbc0-53de-4d8d-9109-8076cd77cf5a",
     "body_part": "ESPECTROSCOPÍA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Espectroscopía (1H-MRS) - Tumor / Epilepsia / Metabólico",
+    "description": "Registro histórico inactivo. Sustituido por informes de espectroscopia cerebral dirigidos a pregunta tumoral, epilepsia o enfermedad metabólica; la MRS es complementaria y no un diagnóstico aislado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2268,7 +2268,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -5659,6 +5659,201 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlación con ecografía y contexto clínico. Manejo según riesgo y guías locales; la categoría no es diagnóstico histológico.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Espectroscopía Cerebral ¹H-MRS — Lesión Tumoral / Tratamiento",
+    "modality": "MR",
+    "id": "f1a0c002-0001-4000-8000-000000000014",
+    "body_part": "ESPECTROSCOPÍA TUMORAL",
+    "version": "1.0",
+    "description": "MRS como complemento de RM anatómica/perfusión en lesión intracraneal tumoral o indeterminada; no sustituye histología ni debe usarse como cribado.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "¹H-MRS añadida a RM cerebral dirigida. Registrar campo magnético, fabricante/plataforma si pertinente, secuencia (PRESS/STEAM/semi-LASER u otra), TE/TR, voxel único o multivoxel, dimensiones y localización del voxel, número de promedios, supresión de agua, shimming, referencia contralateral y calidad espectral. Especificar si se adquirió antes o después del contraste. No imponer TE/3 T universales."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Indicar lesión anatómica y región muestreada; relación del voxel con componente sólido, necrosis, edema y tejido normal. Describir NAA, Cho, Cr, mI, lactato, lípidos y metabolitos específicos (p. ej., 2-HG) solo si la secuencia permite identificarlos con fiabilidad. Informar ratios y/o cuantificación con método/unidades; señalar contaminación por lípidos, volumen parcial, mala homogeneidad o supresión deficiente. Integrar con difusión, perfusión, realce y evolución."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón metabólico [ ], concordante/no concordante con lesión [ ]. Hallazgos pueden apoyar diferencial o caracterización, pero no establecen histología ni grado tumoral por sí solos. Limitaciones [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con RM convencional, perfusión, antecedentes terapéuticos y anatomía patológica cuando disponible. Para sospecha de recurrencia frente a lesión relacionada con tratamiento, integrar con evolución y otras técnicas; no emitir diagnóstico definitivo por MRS aislada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación/pregunta [caracterización pretratamiento / diferencial / recurrencia vs cambio postratamiento]. Campo [ ], secuencia [ ], TE/TR [ ], voxel(es) [dimensiones y coordenadas], multivoxel/voxel único [ ], referencia [ ], supresión/shimming [ ], contraste antes/después [ ], calidad [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lesión [localización y dimensiones], zona muestreada [ ], componente sólido/necrosis/edema [ ]. Espectro: NAA [ ], Cho [ ], Cr [ ], mI [ ], lactato [ ], lípidos [ ], 2-HG u otro metabolito solo si validado [ ]. Ratios/método [ ]. Artefactos, contaminación y limitaciones [ ]. Correlación con DWI/ADC, perfusión y realce [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón espectral [ ], interpretación complementaria [ ], limitaciones [ ]. No inferir histología o grado únicamente por MRS.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con RM anatómica, perfusión, evolución clínica y patología. MRS no sustituye biopsia ni criterios de respuesta.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Espectroscopía Cerebral ¹H-MRS — Epilepsia",
+    "modality": "MR",
+    "id": "f1a0c002-0001-4000-8000-000000000015",
+    "body_part": "ESPECTROSCOPÍA EPILEPSIA",
+    "version": "1.0",
+    "description": "MRS complementaria en evaluación seleccionada de epilepsia, especialmente temporal; protocolo y lateralidad deben documentarse y no sustituye RM de protocolo de epilepsia ni EEG.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "¹H-MRS complementaria a RM cerebral con protocolo de epilepsia. Registrar campo, secuencia, TE/TR, voxel y orientación bilateral (hipocampo/temporal mesial u otra región), dimensiones, promedios, supresión de agua, shimming, referencia contralateral y calidad. Ajustar ubicación al foco sospechado y evitar contaminación por LCR, hueso o grasa."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Comparación lado a lado de NAA, Cho, Cr y otros metabolitos detectables; consignar ratios/método y asimetría. Correlacionar con volumen y señal hipocampal, arquitectura, esclerosis mesial temporal y otros hallazgos estructurales. Documentar si el estudio se realizó cerca de una crisis, estado postictal o tratamiento, si conocido. Señalar solapamiento metabólico y artefactos."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Asimetría/patrón metabólico [ ], lado [ ], concordancia con hallazgos estructurales [ ]. MRS puede aportar información lateralizadora complementaria, pero no localiza de forma definitiva la zona epileptógena ni reemplaza EEG/video-EEG."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con semiología, EEG/video-EEG y RM de epilepsia. La selección para cirugía requiere evaluación multidisciplinaria; no emitir lateralización quirúrgica automática."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [epilepsia temporal / foco extratemporal / evaluación prequirúrgica]. Campo [ ], secuencia [ ], TE/TR [ ], voxel derecho [ ], voxel izquierdo [ ], referencia [ ], supresión/shimming y calidad [ ]. Fecha de última crisis si disponible [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Metabolitos por lado: NAA [ ], Cho [ ], Cr [ ], mI/Glx/lactato si medidos [ ]. Ratios y método [ ]. Asimetría [ ]. Correlación con volumen/señal hipocampal, arquitectura y RM estructural [ ]. Contaminación/artefactos [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [ ], lateralidad sugerida [ ], correlación estructural [ ], limitaciones [ ]. No equiparar asimetría espectral con zona epileptógena confirmada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con EEG/video-EEG, semiología y RM de epilepsia; evaluación prequirúrgica multidisciplinaria.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Espectroscopía Cerebral ¹H-MRS — Enfermedad Metabólica / Leucodistrofia",
+    "modality": "MR",
+    "id": "f1a0c002-0001-4000-8000-000000000016",
+    "body_part": "ESPECTROSCOPÍA METABÓLICA",
+    "version": "1.0",
+    "description": "MRS dirigida a sospecha de enfermedad metabólica, mitocondrial, trastorno de sustancia blanca o encefalopatía; metabolitos y regiones según hipótesis clínica.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "¹H-MRS complementaria a RM cerebral. Registrar campo, secuencia, TE/TR, voxel(es), regiones (sustancia blanca afectada y referencia no afectada; ganglios basales/ventrículos u otras según indicación), tamaño, supresión de agua, shimming, promedios y calidad. Elegir TE y localización según metabolito/entidad sospechada; no fijar un protocolo universal. Si se busca un metabolito específico, indicar si la técnica está validada para su detección."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir NAA, Cr, Cho, mI, Glx, lactato y otros picos solo si identificables; registrar localización y distribución, no solo presencia/ausencia. Correlacionar con patrón T2/FLAIR, difusión, afectación simétrica/asimétrica, edad y contexto clínico/laboratorio. Diferenciar lactato real de artefacto lipídico y considerar contaminación ventricular/LCR. No atribuir etiología metabólica específica por un pico aislado."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón metabólico [ ], distribución [ ], concordancia con RM [ ]. Interpretación [compatible con / sugestiva de / inespecífica para] el contexto clínico. Especificar que la MRS aislada no confirma un error innato del metabolismo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con edad, clínica, bioquímica/metabolitos, genética y evaluación especializada. Seleccionar estudios confirmatorios según hipótesis; no recomendar tratamiento metabólico por MRS aislada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación/hipótesis [mitocondrial / leucodistrofia / trastorno metabólico / encefalopatía / otra]. Campo [ ], secuencia [ ], TE/TR [ ], voxel(es) y regiones [ ], referencia [ ], metabolito objetivo [ ], calidad y limitaciones [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón anatómico T2/FLAIR/DWI [ ]. Metabolitos por región: NAA [ ], Cr [ ], Cho [ ], mI [ ], Glx [ ], lactato [ ], otros picos identificables [ ]. Distribución y comparación con referencia [ ]. Artefactos/contaminación [ ]. Correlación clínica y bioquímica disponible [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón metabólico [ ], distribución [ ], relación con hipótesis [ ], limitaciones [ ]. No confirmar etiología por MRS aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación con bioquímica, genética y evaluación neurometabólica. Estudios confirmatorios según sospecha clínica.",
         "order": 3
       }
     ],
