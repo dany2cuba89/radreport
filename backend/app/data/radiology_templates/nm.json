@@ -1755,28 +1755,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Ósea (Cuerpo Entero / SPECT / SPECT-CT)",
+    "name": "Gammagrafía Ósea de Cuerpo Entero (Planar ± SPECT/TC Dirigido)",
     "modality": "NM",
     "id": "2fe70a1d-4f45-421e-9832-1cf7ee297811",
-    "body_part": "ÓSEA",
+    "body_part": "ÓSEA / CUERPO ENTERO",
     "version": "1.0",
-    "description": "Gammagrafía ósea con Tc-99m MDP/HDP",
+    "description": "Survey planar de todo el esqueleto para distribución de actividad osteoblástica; SPECT/TC es una adquisición tomográfica complementaria focal, no sinónimo de survey corporal.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Survey planar de cuerpo entero con difosfonato Tc-99m; documentar actividad administrada, tiempos, cobertura y adquisiciones complementarias."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Captación fisiológica: columna, cinturas, extremos largos, cráneo, mandíbula, riñones, vejiga. [Hallazgos]: Focos de hipercaptación: [número, localización, intensidad (leve/moderada/intensa), patrón (articular/lineal/focal/difuso)]. [Diagnóstico diferencial: metástasis / fractura / artrosis / artritis / osteomielitis / enfermedad de Paget / osteoma osteoide / callo de fractura]. SPECT/CT: [correlación anatómica precisa]."
+        "text": "Distribución axial/apendicular y focos por localización, patrón, intensidad, correlato anatómico y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Gammagrafía ósea: [Normal / Metástasis / Fracturas / Artrosis / Proceso inflamatorio]"
+        "text": "Patrón de actividad osteoblástica y probabilidad contextual; reconocer sensibilidad limitada para lesiones predominantemente líticas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC/RM correlación anatómica. Biopsia si lesión solitaria sospechosa. Marcadores tumorales (PSA, CA15-3, CEA, AFP)."
+        "text": "Correlación anatómica/funcional dirigida según indicación; sin controles ni procedimientos automáticos."
       }
     },
     "sections": [
@@ -1785,7 +1785,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gammagrafía ósea de cuerpo entero con Tc-99m MDP 20-30 mCi IV, hidratación previa, imágenes planares [anterior y posterior] a las 2-4 h con colimador de alta resolución y campo completo; SPECT/TC dirigido a [columna/pelvis/cadera] por hallazgo planar; revisión de [sondas].",
+        "placeholder": "Indicación clínica y neoplasia/antecedentes relevantes [ ]. Administrar [99mTc-MDP / 99mTc-HDP / otro difosfonato] IV; registrar actividad real, hora, sitio de inyección y extravasación si existe. Imágenes planares tardías de cuerpo entero anterior/posterior a [ ] h; registrar cobertura, velocidad/conteo, colimador y calidad. Vistas focales adicionales [ ]. SPECT o SPECT/TC [no realizado / región y motivo], con protocolo y cobertura. Hidratación y micción según tolerancia/contraindicaciones. No fijar actividad ni adquisición universal; adaptar a edad, peso, equipo y protocolo.",
         "order": 0
       },
       {
@@ -1793,7 +1793,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución ósea fisiológica con captación [normal/aumentada] en [cráneo/esternón/sacroilíacas/rodillas]. Se identifican focos [n] de hipercaptación en [vértebras lumbares/costillas/pelvis/fémur proximal], de [intensidad], compatibles con [metástasis/cambios degenerativos/fracturas]. Tiroides [no visualizada] [signo de tiroides normal]. Riñones [normales]. No [captación en partes blandas].",
+        "placeholder": "Distribución del trazador y calidad [ ]. Describir captación axial y apendicular, simetría y focos anormales con localización anatómica precisa, número, intensidad relativa, patrón y correlato en vistas/SPECT/TC. Evaluar articulaciones, columna, costillas, pelvis y huesos largos cuando estén incluidos. Actividad renal/vesical y tejidos blandos si relevante; artefactos, contaminación, extravasación o limitaciones. En SPECT/TC describir por separado componente funcional y correlato anatómico. No asumir que toda captación es metastásica.",
         "order": 1
       },
       {
@@ -1801,7 +1801,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gammagrafía ósea con [lesiones focales múltiples sugestivas de metástasis óseas / hallazgos degenerativos sin evidencia de diseminación]; [patrón hot spots vs superscan no].",
+        "placeholder": "Patrón [sin hallazgos óseos sospechosos / focal(es) indeterminado(s) / sugestivo(s) de enfermedad osteoblástica / patrón difuso], en [localización]. Hallazgos degenerativos/traumáticos [ ]. Limitaciones: la gammagrafía refleja actividad osteoblástica y puede tener sensibilidad reducida en metástasis predominantemente líticas; integrar con contexto y otras modalidades.",
         "order": 2
       },
       {
@@ -1809,7 +1809,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con [PSA, TC, RM o PET/TC] y tratar según [estadio oncológico]; si foco único, [radiografía/RM] para caracterizar; control con [gammagrafía] en [3-6 meses] si seguimiento de metástasis.",
+        "placeholder": "Correlacionar con indicación, estudios anatómicos previos y evolución. Para foco solitario o equívoco, considerar radiografía, TC, RM o SPECT/TC focal según localización y pregunta. En sospecha de enfermedad predominantemente lítica, elegir modalidad más apropiada (p. ej. TC/RM/FDG-PET según tumor). No recomendar marcadores tumorales inespecíficos, biopsia ni control en intervalo fijo de forma automática.",
         "order": 3
       }
     ],
@@ -1820,28 +1820,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Ósea (Survey / Por Región 1-3 / SPECT / SPECT-CT)",
+    "name": "Gammagrafía Ósea Regional (Vistas Focales ± SPECT/TC)",
     "modality": "NM",
     "id": "1bd4ab07-d5ff-490c-b2d6-1320d90556c8",
-    "body_part": "ÓSEA",
+    "body_part": "ÓSEA / REGIONAL",
     "version": "1.0",
-    "description": "Gammagrafía ósea corporal/regional con Tc-99m MDP/HDP",
+    "description": "Estudio planar limitado a una o varias regiones anatómicas seleccionadas; no equivale a survey de cuerpo entero y no permite afirmar ausencia de enfermedad fuera del campo adquirido.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Adquisición planar limitada a región/es especificadas, con SPECT/TC complementario solo si realizado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Captación fisiológica: columna, cinturas, extremos, cráneo, mandíbula, riñones, vejiga. Focos hipercaptación: [número, localización, intensidad (leve/moderada/intensa), patrón (articular/lineal/focal/difuso)]. Dx diferencial: [metástasis / fractura / artrosis / artritis / osteomielitis / Paget / osteoma osteoide / callo]. SPECT/CT: [correlación anatómica]."
+        "text": "Describir exclusivamente anatomía incluida, localización y correlato; declarar límites del campo estudiado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Gammagrafía ósea: [Normal / Metástasis / Fracturas / Artrosis / Proceso inflamatorio / Paget]"
+        "text": "Conclusión circunscrita a la región adquirida, con etiología probable o indeterminación."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC/RM correlación anatómica. Biopsia lesión solitaria sospechosa. Marcadores: PSA, CA15-3, CEA, AFP."
+        "text": "Estudio anatómico dirigido o survey corporal solo cuando responda a la pregunta clínica."
       }
     },
     "sections": [
@@ -1850,7 +1850,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gammagrafía ósea regional con Tc-99m MDP 15-25 mCi IV: survey segmentario de [columna/pelvis/extremidades], imágenes planares ortogonales [A/P, laterales], SPECT/TC dirigido a los hallazgos equívocos y reconstrucción axial/coronal/sagital; comparación con [radiografía simple/RM] cuando existe.",
+        "placeholder": "Indicación y región anatómica [ ]. Trazador [99mTc-MDP / 99mTc-HDP / otro difosfonato], actividad real [ ], hora/sitio de inyección y calidad. Adquisición planar focal [proyecciones], cobertura exacta y tiempo postinyección [ ]. Indicar si se trata de vistas adicionales tras un survey corporal o de estudio regional inicial. SPECT/TC [no realizado / región, motivo y cobertura]. Registrar comparación anatómica disponible y limitaciones.",
         "order": 0
       },
       {
@@ -1858,7 +1858,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "En la región estudiada, [cuerpo vertebral L4/sacroilíaca/acetábulo], se aprecia foco de hipercaptación [facetario/en pedículo/en cuerpo vertebral] con [afectación del arco posterior/del cuerpo]. SPECT/TC lo ubica en [articulación facetaria/placa terminal], compatible con [artrosis/fractura por insuficiencia/metástasis]. No [captación en otros niveles/placas osteofitarias]. Resto del esqueleto [sin focos patológicos].",
+        "placeholder": "Describir únicamente estructuras incluidas en el campo: distribución, focos de captación, lateralidad, localización anatómica y relación con articulación, cortical, médula o partes blandas. Caracterizar patrón e intensidad relativa y correlación con radiografía/TC/RM. En SPECT/TC precisar ubicación exacta y correlato estructural. Indicar explícitamente si la evaluación es regional y no se ha explorado el resto del esqueleto.",
         "order": 1
       },
       {
@@ -1866,7 +1866,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio óseo regional que identifica [patología degenerativa facetaria / fractura por estrés / metástasis única] en [nivel]; [no se confirma] lesión en otros niveles.",
+        "placeholder": "Hallazgo regional [sin anomalía significativa / degenerativo / traumático / indeterminado / sospechoso], localizado en [ ]. La captación refleja remodelación/flujo y no es etiológicamente específica. No extender conclusión a regiones no adquiridas.",
         "order": 2
       },
       {
@@ -1874,7 +1874,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se confirma [metástasis], valorar [PET/TC, RM o biopsia]; si [degenerativa], manejo [rehabilitación/analgesia] y no repetir gammagrafía salvo [cambio clínico]; correlacionar con [RM] si foco equívoco.",
+        "placeholder": "Si el hallazgo es indeterminado, recomendar modalidad anatómica dirigida según la pregunta (radiografía, TC o RM). Para sospecha de metástasis multifocal o estadificación, considerar survey corporal u otra modalidad apropiada. No sugerir biopsia, marcadores ni tratamiento de manera automática.",
         "order": 3
       }
     ],
@@ -3589,28 +3589,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Ósea Trifásica (Flujo / Pool Sanguíneo / Fase Ósea)",
+    "name": "Gammagrafía Ósea Trifásica (Flujo, Pool y Fase Ósea Tardía)",
     "modality": "NM",
     "id": "f1a0c009-0001-4000-8000-000000000005",
-    "body_part": "ESQUELETO / REGIÓN DE INTERÉS",
+    "body_part": "ÓSEA / MULTIFÁSICA",
     "version": "1.0",
-    "description": "Estudio trifásico dirigido para hiperemia y remodelación osteoblástica",
+    "description": "Estudio multifásico focal para valorar perfusión, hiperemia de tejidos blandos y remodelación ósea; hallazgos inespecíficos que requieren correlación clínica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Registrar región, indicación, trazador [99mTc-difosfonato], actividad, sitio/hora de inyección y adquisición: flujo dinámico, pool sanguíneo precoz y fase ósea tardía. Indicar cobertura, SPECT/CT y parámetros CT/DLP cuando proceda."
+        "text": "Estudio multifásico focal: flujo durante inyección, pool precoz y fase ósea tardía; documentar tiempos y región."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Fase de flujo: [normal/aumentada/disminuida] en [sitio]. Pool: [normal/aumentado] en [tejidos blandos]. Fase ósea: captación [focal/difusa] en [estructura]. SPECT/CT localiza [ ]. Comparación contralateral [ ]. Limitaciones por cirugía, prótesis, fractura o contaminación [ ]."
+        "text": "Describir cada fase por separado, su concordancia, localización y correlato SPECT/TC."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Patrón [trifásico concordante / solo fase ósea / solo hiperemia / negativo / indeterminado] en [localización]. La captación trifásica es inespecífica y debe correlacionarse con clínica y otras modalidades; no diagnosticar infección protésica solo por captación."
+        "text": "Patrón trifásico y grado de inespecificidad; no atribuir infección automáticamente."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Según sospecha, correlacionar con radiografía, RM, leucocitos marcados/FDG-PET o microbiología. Si la pregunta es infección de prótesis, elegir técnica específica y reconocer limitaciones de la gammagrafía ósea."
+        "text": "Correlación clínica y microbiológica; técnica específica para infección protésica cuando esté indicada."
       }
     },
     "sections": [
@@ -3619,7 +3619,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "99mTc-difosfonato IV en bolo. Adquisición dinámica de flujo durante el primer minuto, imágenes de pool sanguíneo en fase tisular precoz y fase ósea tardía (habitualmente 2-4 h). Registrar región, actividad, tiempos, proyecciones y SPECT/CT si realizado.",
+        "placeholder": "Indicación y región [ ]. Administrar bolo IV de [99mTc-MDP / 99mTc-HDP / difosfonato], registrar actividad, sitio y calidad de inyección. Fase 1: imágenes dinámicas de flujo durante la inyección, con región y duración [ ]. Fase 2: imágenes estáticas de pool inmediatamente después, dentro de los primeros 10 min. Fase 3: imágenes tardías óseas habitualmente a las 2–4 h; fase adicional tardía [si realizada]. Vistas y SPECT/TC [ ]. Registrar cirugía, prótesis, trauma reciente, antibióticos y limitaciones.",
         "order": 0
       },
       {
@@ -3627,7 +3627,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Flujo: [ ]. Pool: [ ]. Fase tardía: [ ]. Localización anatómica por SPECT/CT [ ]. Comparación contralateral [ ]. Describir si la captación afecta hueso, partes blandas o ambos; incidencias y limitaciones [ ].",
+        "placeholder": "Fase de flujo: [aumento / simetría / disminución] de perfusión en [ ]. Pool: [hiperemia / ausencia de hiperemia] en [hueso/tejidos blandos]. Fase ósea tardía: captación [focal/difusa] en [estructura]. Comparación contralateral [ ]. SPECT/TC localiza el hallazgo en [componente óseo / partes blandas / interfaz protésica]. Documentar si las fases son concordantes o discordantes y la calidad de cada una.",
         "order": 1
       },
       {
@@ -3635,7 +3635,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio trifásico [positivo / negativo / indeterminado] en [región], con patrón [ ], de carácter [inespecífico / sugestivo en el contexto clínico].",
+        "placeholder": "Patrón [hiperémico y osteoblástico concordante / solo aumento tardío / solo hiperemia / sin alteraciones / indeterminado] en [ ]. Hallazgos compatibles con proceso activo, pero no específicos de infección. No diagnosticar osteomielitis, infección protésica o aflojamiento séptico exclusivamente por captación trifásica.",
         "order": 2
       },
       {
@@ -3643,7 +3643,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y pruebas anatómicas/microbiológicas según indicación. No concluir osteomielitis o aflojamiento séptico únicamente por captación inespecífica.",
+        "placeholder": "Integrar con examen clínico, marcadores inflamatorios, microbiología y modalidad anatómica. Si la pregunta es infección protésica, considerar técnicas específicas (p. ej. leucocitos marcados ± médula ósea) según contexto y protocolo. Comunicar limitaciones por cirugía reciente, fractura, prótesis o inflamación no infecciosa.",
         "order": 3
       }
     ],
