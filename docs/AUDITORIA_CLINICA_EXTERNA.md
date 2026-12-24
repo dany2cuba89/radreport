@@ -1,0 +1,65 @@
+# Auditoría clínica externa del catálogo de plantillas
+
+## Alcance y criterio de validación
+
+La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre la mera estructura JSON. Se contrastan: identidad del procedimiento, indicación y modalidad, técnica/proyecciones o secuencias, anatomía evaluada, descriptores, clasificación, limitaciones y recomendaciones de seguimiento. Se separan protocolos cuando la diferencia modifica la adquisición, el objetivo o la interpretación.
+
+Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
+
+**Estado global:** auditoría en curso. Este documento registra únicamente la primera tanda completada (modalidad MG, 10/10 definiciones). No implica que las otras 400 plantillas estén validadas.
+
+## Tanda 1 — Mamografía y procedimientos mamarios (MG)
+
+**Resultado:** 10 de 10 definiciones revisadas y corregidas en `backend/app/data/radiology_templates/mg.json`.
+
+| ID | Plantilla | Resultado de la revisión |
+|---|---|---|
+| `09acd410-0fe5-430a-b53e-548a5e32e045` | Galactografía | Se limita a ductografía para secreción patológica; se exige identificar el conducto con secreción activa; se eliminan diagnósticos histológicos (p. ej. carcinoma in situ) como conclusión directa y términos de realce inapropiados. |
+| `be1fb0a1-1d49-4700-b564-44318ba4a7bc` | Tomosíntesis | Se eliminan ángulos y espesores universales dependientes del equipo; se separan descriptores de mamografía 2D y tomosíntesis; se elimina «realce» como descriptor de DBT convencional. |
+| `748df0e9-4e44-49f8-ad9d-1de1f8452923` | Mamografía bilateral de tamizaje | Se restringe a pacientes asintomáticas y vistas rutinarias CC/MLO; las vistas adicionales pasan a evaluación diagnóstica. |
+| `10238549-36d6-470f-9185-ffaf011ce44d` | Biopsia percutánea con aguja de corte estereotáxica/DBT | Se corrige el uso incorrecto de BAAF: se diferencia muestreo citológico de biopsia con aguja de corte; se elimina la obligación universal de clip y de radiografía de espécimen; se exige concordancia radiológico-patológica. |
+| `3240b4b3-7ff7-4b4d-b207-05443a62fd54` | Biopsia asistida por vacío | Se corrige el nombre para no llamar BAAF a la BAV; se especifica muestreo asistido por vacío y correlación radiológico-patológica, sin recomendar cirugía o intervalos fijos automáticamente. |
+| `0772e1c4-0d15-481b-b09f-c4409cdb7c27` | Mamografía postratamiento | Se retira el intervalo universal de 6–12 meses durante 2–3 años; se exige comparar con estudios previos y adaptar seguimiento al tratamiento y protocolo oncológico. |
+| `b13072d2-9142-4a21-b85f-617b2d464c1c` | Mamografía diagnóstica | Se distingue de tamizaje; se admite unilateral o bilateral según indicación y vistas complementarias dirigidas. |
+| `91d25915-31ab-4fbe-a454-c6e96bc172f8` | Mamografía con contraste (CEM) | Se corrige la concentración de yodo fija e incorrecta; se sustituye por pauta de referencia ACR de 1–1,5 mL/kg (máximo 150 mL), con agente/protocolo local, y ventana de adquisición aproximada de 2–2,5 min; se eliminan exclusiones automáticas por embarazo, función renal o alergia sin evaluación individual. |
+| `485008db-5b8a-4f75-bd95-aa9143dbf645` | Proyecciones adicionales | Se eliminan ángulos universales y seguimientos automáticos; se registra qué vista se hizo y si el hallazgo persiste o se resuelve. |
+| `16d138f0-9773-4eee-9146-45b87bf8e2e7` | Mamografía con implantes | Se aclara que la mamografía no descarta rotura intracapsular de implante de silicona; las vistas de desplazamiento mejoran la evaluación del tejido mamario, y la evaluación de integridad requiere modalidad apropiada (US/RM según indicación). |
+
+### Fuentes externas contrastadas
+
+#### Tamizaje, diagnóstico y terminología
+
+1. ACR — Breast Imaging Frequently Asked Questions (2021): el tamizaje rutinario se limita ordinariamente a CC y MLO; el estudio diagnóstico responde a síntomas/hallazgos y puede requerir vistas adicionales. https://cs.acr.org/-/media/ACR/Files/Advocacy/2021-Breast-Imaging-Frequently-Asked-Questions.pdf
+2. National Cancer Institute — Breast Cancer Screening (PDQ): describe las proyecciones CC y MLO para tamizaje y los estándares de calidad mamográfica. https://www.cancer.gov/types/breast/hp/breast-screening-pdq
+3. FDA — Mammography Quality Standards Act (MQSA): requisitos de calidad y notificación de densidad mamaria vigentes. https://www.fda.gov/radiation-emitting-products/mammography-quality-standards-act-mqsa-and-mqsa-program/regulations-mammography-quality-standards-act-mqsa
+4. ACR — BI-RADS v2025: terminología, estructura del informe, categorías y recomendaciones estandarizadas para mamografía, ecografía y RM mamaria. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS
+
+#### Biopsia mamaria guiada por estereotaxia/tomosíntesis
+
+1. ACR — Practice Parameter for the Performance of Stereotactic/Tomosynthesis-Guided Breast Interventional Procedures: elección de guía/dispositivo, muestreo, concordancia y control de calidad. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=65
+2. Canadian Association of Radiologists — Practice Guidelines on Breast Imaging and Interventions: selección de aguja, biopsia asistida por vacío y preferencia por biopsia con aguja gruesa cuando sea segura. https://journals.sagepub.com/doi/10.1177/08465371261451254
+3. Royal College of Pathologists — Non-operative reporting of breast cancer screening: describe la biopsia asistida por vacío y su uso en muestras mamarias guiadas por imagen. https://www.rcpath.org/static/4b16f19c-f7bd-456c-b212f557f8040f66/G150-Non-op-reporting-breast-cancer-screening.pdf
+
+#### Mamografía con contraste (CEM)
+
+1. ACR — Practice Parameter for the Performance of Contrast-Enhanced Mammography: agente yodado no iónico de baja osmolaridad, dosis de referencia 1–1,5 mL/kg (máximo 150 mL), inicio de adquisición no más de 2–2,5 min y protocolo local. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=114&ReleaseId=2
+2. EUSOBI — Contrast-enhanced mammography recommendations: variabilidad de protocolos, dosificación por peso, comienzo de adquisición alrededor de 2 min y reporte BI-RADS. https://link.springer.com/article/10.1007/s00330-026-13054-w
+3. Canadian Association of Radiologists — Practice Guidelines on Contrast-Enhanced Mammography: concentración, técnica y seguridad de CEM. https://journals.sagepub.com/doi/10.1177/08465371261451253
+
+#### Galactografía y secreción por el pezón
+
+1. RadiologyInfo/ACR-RSNA — Galactography (Ductography): indicación principal y preparación del estudio. https://www.radiologyinfo.org/en/info/galactogram
+2. ACR — Appropriateness Criteria, Evaluation of Nipple Discharge: selección de imágenes y limitaciones de ductografía. https://www.sciencedirect.com/science/article/pii/S1546144022006548
+3. Canadian Association of Radiologists — Breast Imaging and Interventions: galactografía como alternativa en secreción patológica cuando RM no está disponible o está contraindicada; limitaciones técnicas. https://car.ca/wp-content/uploads/2025/02/Breast-Imaging-Intervention-EN-2025.pdf
+4. European Society of Radiology — Multimodality approach to the nipple-areolar complex: indicación y técnica de canalización del conducto. https://link.springer.com/article/10.1186/s13244-020-00896-1
+
+#### Implantes mamarios
+
+1. RadiologyInfo/ACR-RSNA — Breast Implant Evaluation: RM sin contraste para rotura intracapsular de silicona; mamografía/DBT para cribado según edad y riesgo. https://www.radiologyinfo.org/en/info/acs-breast-implant-evaluation
+2. ACR — Appropriateness Criteria, Breast Implant Evaluation (2025 update): la mamografía no detecta rotura intracapsular de silicona; deben distinguirse evaluación del implante y cribado de cáncer. https://www.sciencedirect.com/science/article/pii/S1546144026000359
+3. American Academy of Family Physicians — Breast Implants: Common Questions and Answers: vistas de desplazamiento Eklund y limitaciones de la mamografía para valorar el implante. https://www.aafp.org/afp/2021/1100/p500
+4. NCBI Bookshelf — Breast Implants: revisión de las modalidades de imagen para integridad y complicaciones del implante. https://www.ncbi.nlm.nih.gov/sites/books/NBK441998/
+
+## Próximas tandas
+
+La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
