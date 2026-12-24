@@ -657,3 +657,24 @@ La búsqueda externa sí encuentra descripciones diferenciadas de Hirtz/submento
 4. Revista Médica Clínica Las Condes — [Manejo del trauma facial: una guía práctica](https://www.sciencedirect.com/science/article/pii/S0716864010705034): distingue Hirtz, Towne y Waters como proyecciones diferentes.
 
 **Decisión:** «Carrasquilla» se trata como denominación no verificable o posible error de transcripción del catálogo heredado. No hay base para afirmar que sea sinónimo de Hirtz, Towne ni otra técnica. Solo podría reactivarse si se aporta un protocolo institucional primario que describa la técnica con precisión.
+
+
+## Tanda 19 — CR: plantillas paraguas que mezclaban procedimientos distintos
+
+**Resultado:** cinco registros se desactivan en el selector. No se eliminan físicamente porque sus UUID pueden estar referenciados por informes históricos. La decisión no significa que los procedimientos individuales carezcan de respaldo: significa que no es clínicamente seguro ofrecer una sola plantilla para procedimientos con técnicas y anatomías diferentes.
+
+| ID | Registro retirado | Motivo y resolución |
+|---|---|---|
+| `2b76eba3-9641-4d6a-a6a7-abd5354259b1` | Artrografía / Discografía / Fistulografía / Sialografía / Broncografía | Cinco procedimientos distintos; no comparten técnica ni criterios de informe. Hay registros específicos separados en el catálogo para varios de ellos. |
+| `19e2fd3c-9a7c-42a9-8f6d-50385a6ec005` | Escaneograma / Scanograma / Survey óseo y articular | La medición de longitud/alineación y el survey esquelético tienen objetivos y coberturas diferentes. Se retira el paraguas; se mantienen los estudios específicos existentes. |
+| `5e241ebf-96d6-4d4c-ae68-0e91dab8fc9a` | Galactografía / Quistografía / Mastografía / Termografía | Procedimientos diferentes; mamografía corresponde a una modalidad y protocolo propios. Se retira la mezcla. |
+| `b7e689f5-f39a-4580-ad50-22a62db7cd59` | Radiografía craneofacial (cráneo, cara, mastoides, órbita, senos, Waters) | Agrupa regiones anatómicas y proyecciones distintas; se deben elegir plantillas específicas por región. |
+| `5119b5a9-1b01-44ae-bca7-dee8f6974d60` | Radiografía simple (pelvis/cadera/fémur) | Agrupa regiones anatómicas distintas; ACR establece vistas mínimas diferenciadas para pelvis, cadera y fémur. |
+
+**Fuentes externas consultadas:**
+1. ACR–SPR–SSR, *Practice Parameter for the Performance of Radiography of the Extremities*, revisado en 2023: [documento oficial ACR](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12). La tabla de vistas mínimas distingue clavícula, articulación AC, hombro, húmero, codo, antebrazo, muñeca, mano, cadera, pelvis, fémur, rodilla, tibia-peroné, tobillo, calcáneo, pie y dedos. También establece que los protocolos deben definir posicionamiento, centrado y colimación por región anatómica.
+2. UC Davis Health, *Fluoroscopy Imaging*: [lista de procedimientos fluoroscópicos](https://health.ucdavis.edu/radiology/mymri/myexam/myxray/FLUOROSCOPY/xrayfluoro.html), que identifica VCUG, UGI, esofagograma, tránsito intestinal, cistograma, enema baritado, RUG y procedimientos GU/GI como exámenes diferenciados.
+3. RadiologyInfo/RSNA-ACR, *Upper GI x-ray*, revisado 2024: [descripción del estudio](https://www.radiologyinfo.org/en/info/uppergi), diferencia esofagograma de serie gastrointestinal superior y describe fluoroscopia, contraste oral y alcance anatómico.
+4. International Society for Clinical Densitometry, *Official Adult Positions 2023*: [posiciones oficiales](https://iscd.org/official-positions-2023/), diferencia DXA central, VFA, TBS y dispositivos no centrales; no respalda tratar DXA y ultrasonido cuantitativo como una misma técnica.
+
+**Límite de esta tanda:** no valida todavía cada plantilla CR activa ni sus placeholders. La auditoría continúa registro por registro. Los procedimientos intervencionistas que aparecen bajo CR se revisarán también por pertinencia de modalidad (fluoroscopia/angiografía/intervencionismo), sin asumir que la clasificación heredada sea correcta.
