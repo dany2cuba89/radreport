@@ -1762,3 +1762,31 @@ La plantilla histórica de acceso de hemodiálisis combinaba fístula nativa e i
 3. Gornik HL, et al. *2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease*. J Am Coll Cardiol. 2024. Recomendaciones de seguimiento postrevascularización: ABI+DUS razonable para bypass infrainguinal autógeno; efectividad incierta para bypass protésico asintomático. DOI: 10.1016/j.jacc.2024.02.013. https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.013
 
 **Límites:** los criterios de velocidad y flujo dependen del laboratorio, anatomía, configuración y contexto clínico; no se fijan puntos de corte universales. La plantilla no diagnostica maduración o fallo a partir de un parámetro aislado ni prescribe intervención. La vigilancia del bypass venoso no se extrapola al protésico, y ninguna de las dos se extrapola a un acceso de hemodiálisis.
+
+
+## Tanda 65 — Separación de TVP, reflujo venoso y mapeo de conducto para bypass
+
+La revisión encontró tres preguntas clínicas que requieren protocolos diferenciados: trombosis/permeabilidad, reflujo crónico para enfermedad varicosa y cartografía preoperatoria de conducto venoso para bypass arterial. Se refinan las dos plantillas existentes y se incorpora una tercera específica de mapeo de safena.
+
+### 1. TVP y permeabilidad
+- `6e78f5f7-81b9-4db9-9ab4-2dfe5ccf7540`: se conserva como estudio de trombosis/permeabilidad profunda y superficial, sin mezclarlo con reflujo crónico.
+- Se amplía la adquisición a venas musculares y superficiales sintomáticas según indicación; se detallan trombosis superficial, vena afectada, extensión y distancia del extremo del trombo a uniones profundas (safenofemoral/safenopoplítea).
+- Se refuerza el Doppler espectral femoral común bilateral en estudios unilaterales y la extensión a territorio ilíaco ante trombo proximal o asimetría espectral. La compresión se documenta solo donde es anatómicamente posible y no está contraindicada.
+
+### 2. Reflujo e insuficiencia venosa crónica
+- `2f998190-8e21-402e-a71d-d4120b7d3403`: se mantiene activa, pero se renombra como **Eco-Doppler Venoso de Miembros Inferiores para Reflujo (Insuficiencia Venosa y Cartografía para Varices)**.
+- Se aclara que su cartografía es para enfermedad varicosa/tratamiento venoso, no para seleccionar conducto de bypass arterial.
+- Se refuerza posición dependiente (de pie si es posible), Valsalva en femoral común/unión safenofemoral y aumento distal en segmentos distales; se exige medir duración de reflujo con calipers y trazar la fuente.
+- Se explicitan umbrales diferenciados de SVS/AVF/AVLS: >1 s en femoral común/femoral/poplítea y >0,5 s en safenas, tibiales, femoral profunda y perforantes. En perforantes en contexto CEAP C2, se considera además flujo hacia afuera >0,5 s y diámetro >3,5 mm; el diámetro aislado no diagnostica reflujo.
+
+### 3. Mapeo preoperatorio de conducto venoso para bypass
+- Se añade `e18d51a6-3b74-4c90-9d62-7f1a5b3c8e20`: **Eco-Doppler de Mapeo Venoso Preoperatorio para Bypass Autólogo de Miembro Inferior**.
+- Cartografía bilateral de safena mayor y menor y conductos alternativos solicitados: permeabilidad/compresibilidad, diámetro interno por niveles, profundidad, longitud continua disponible, trayecto, ramas, duplicación, tortuosidad, trombosis previa/cambios posflebíticos y segmentos no utilizables.
+- La impresión informa disponibilidad anatómica y mediciones, pero no declara idoneidad quirúrgica definitiva por un diámetro aislado. El umbral de 3 mm utilizado en BEST-CLI no se convierte en regla universal.
+
+### Fuentes externas contrastadas
+1. IAC, *Standards and Guidelines for Vascular Testing Accreditation*, publicado abril de 2025, sección 4B: distingue dúplex de TVP/permeabilidad, reflujo y mapeo venoso; requiere compresión cuando sea posible, Doppler espectral, tiempo de reflujo, trazado de la fuente y documentación de diámetro/segmentos según protocolo. https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf
+2. Gloviczki P, et al. *2023 SVS/AVF/AVLS Clinical Practice Guidelines for the Management of Varicose Veins of the Lower Extremities, Part II*. J Vasc Surg Venous Lymphat Disord. 2024;12:101670. DUS como prueba de elección; umbrales de reflujo diferenciados por territorio y posición dependiente/manio bras provocadoras. https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/
+3. Gornik HL, et al. *2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease*. Circulation. 2024;149:e1313–e1410. Recomienda mapeo ecográfico de safena mayor en CLTI candidata a revascularización; el mapeo documenta permeabilidad, diámetro, longitud y ramas/trombosis, y puede incluir safena menor y venas de miembro superior como conductos alternativos. DOI: 10.1161/CIR.0000000000001251. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251
+
+**Límites:** TVP aguda, reflujo crónico y mapeo de conducto son exámenes con indicaciones, posición, maniobras y resultados distintos. No se usa una plantilla de reflujo para excluir TVP, ni el mapeo preoperatorio determina por sí solo la selección final del conducto. No se imponen diámetros mínimos universales ni se recomienda una intervención desde el informe.
