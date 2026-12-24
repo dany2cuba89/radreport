@@ -1296,3 +1296,28 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 5. *Considerations for Imaging the Inferior Vena Cava (IVC) with/without IVC Filters* (2016): técnicas MRV contrastadas/no contrastadas, extensión de trombo, variantes anatómicas y causas extrínsecas. https://pmc.ncbi.nlm.nih.gov/articles/PMC4862858/
 
 **Límites:** la plantilla central/iliocava requiere especificar la cobertura y no asume que todo el eje venoso fue explorado. La plantilla portal/hepática no reemplaza Doppler como estudio inicial en todos los escenarios y no diagnostica isquemia intestinal si el protocolo no la evalúa. La plantilla cerebral continúa separada y no se reutiliza como venografía corporal.
+
+
+## Tanda 46 — Separación de RM pélvica ginecológica por indicación
+
+**Resultado:** se desactiva una plantilla que mezclaba endometriosis, miomas/adenomiosis y estadificación de tres neoplasias distintas. Se crean cinco protocolos independientes. No se eliminan los datos históricos ni se cambia la plantilla urológica pélvica.
+
+### Registro sustituido
+- `093b22e9-cbda-4b5d-b15c-6534ef84b328`: **RMN Pélvica - Ginecológica (Endometriosis / Miomas / Estadificación Cervix/Endometrio/Ovario)**. Desactivada para nuevas solicitudes; se conserva para informes históricos.
+
+### Nuevas plantillas oficiales activas
+- `f1a0c002-0001-4000-8000-000000000009`: **RM Pélvica para Endometriosis (Mapeo de Enfermedad Profunda)**. Mapa por compartimentos anterior, medio y posterior; incluye intestino, vejiga, uréteres, endometriomas, adherencias y extensión extrapelviana solo si está cubierta. No afirma que una RM negativa excluya enfermedad superficial.
+- `f1a0c002-0001-4000-8000-000000000010`: **RM Pélvica para Leiomiomas y Adenomiosis**. Cartografía individual de miomas, dimensiones, relación con endometrio/serosa y FIGO cuando asignable; evalúa zona de unión y signos de adenomiosis. Evita diagnosticar sarcoma por un signo aislado.
+- `f1a0c002-0001-4000-8000-000000000011`: **RM Pélvica para Estadificación de Cáncer Cervical**. Orientación perpendicular al canal cervical; estroma, parametrios, vagina, pared pélvica, vejiga/recto y ganglios. FIGO/TNM solo cuando los datos lo permiten.
+- `f1a0c002-0001-4000-8000-000000000012`: **RM Pélvica para Estadificación de Cáncer Endometrial**. Invasión miometrial, estroma cervical, serosa, anexos, órganos vecinos y ganglios; separa extensión radiológica de estadificación clinicopatológica definitiva.
+- `f1a0c002-0001-4000-8000-000000000013`: **RM Pélvica para Caracterización de Masa Anexial (O-RADS MRI)**. Incluye T2, T1/Dixon, DWI/ADC y realce dinámico; O-RADS MRI solo si el protocolo mínimo y los datos de realce son suficientes. Estudio incompleto no recibe una categoría forzada.
+
+### Fuentes externas contrastadas
+1. ACR Appropriateness Criteria, *Endometriosis* (2024): RM pélvica apropiada para sospecha clínica, caracterización tras ecografía no concluyente y planificación de endometriosis rectosigmoidea; recomienda estructurar el mapa anatómico. https://acsearch.acr.org/docs/3195150/Narrative/
+2. ESUR Female Pelvic Imaging Working Group, *MR Imaging of Leiomyomas* (2018): preparación, planos T2/T1, cartografía, FIGO, degeneración y diferenciales; DWI/DCE según pregunta. https://pmc.ncbi.nlm.nih.gov/articles/PMC6028852/
+3. ACR Appropriateness Criteria, *Pretreatment Evaluation and Follow-up of Invasive Cancer of the Cervix*: RM pélvica con y sin contraste apropiada para extensión local inicial. https://acsearch.acr.org/docs/69461/Narrative/
+4. ACR Appropriateness Criteria, *Pretreatment Evaluation and Follow-Up of Endometrial Cancer*: RM pélvica con y sin contraste apropiada para extensión local inicial. https://acsearch.acr.org/docs/69459/narrative/
+5. ACR O-RADS MRI Risk Stratification System, governing concepts revisados en mayo de 2024: requiere protocolo mínimo, preferencia por DCE con resolución temporal de 15 s o menos y categoría 0 cuando la evaluación es incompleta. https://cs.acr.org/-/media/ACR/Files/RADS/O-RADS/O-RADS-MR-Governing-Concepts-only-2024.pdf
+6. ACR O-RADS MRI Risk Stratification and Management System: criterios de las categorías 0–5 y definición de tejido sólido con realce. https://cs.acr.org/-/media/ACR/Files/RADS/O-RADS/O-RADS-MRI-Risk-Score-Assessment_2020_May-2024.pdf
+
+**Límites:** las categorías FIGO/TNM no se asignan si faltan datos anatómicos; la RM no sustituye histología ni estadificación quirúrgica cuando estas sean necesarias. O-RADS MRI no debe calcularse con adquisiciones incompletas o sin evaluación adecuada del realce. Las recomendaciones de conducta no se automatizan en la plantilla.
