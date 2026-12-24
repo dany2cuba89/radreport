@@ -97,32 +97,6 @@ PDF_TEMPLATE = """
             font-family: 'DejaVu Sans', 'Helvetica', 'Arial', sans-serif;
             line-height: 1.6;
         }
-        .signature-block {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #e2e8f0;
-        }
-        .signature-line {
-            display: flex;
-            align-items: flex-end;
-            gap: 20px;
-        }
-        .signature-item {
-            flex: 1;
-            text-align: center;
-        }
-        .signature-item .line {
-            border-bottom: 1px solid #333;
-            height: 40px;
-        }
-        .signature-item .name {
-            font-weight: bold;
-            margin-top: 4px;
-        }
-        .signature-item .role {
-            font-size: 10px;
-            color: #666;
-        }
         .footer {
             margin-top: 30px;
             padding-top: 10px;
@@ -139,21 +113,48 @@ PDF_TEMPLATE = """
             font-weight: bold;
             text-transform: uppercase;
         }
-        .status-pending { background: #f3f4f6; color: #374151; }
-        .status-in_progress { background: #dbeafe; color: #1e40af; }
-        .status-dictated { background: #fef3c7; color: #92400e; }
-        .status-signed { background: #dcfce7; color: #166534; }
-        .status-delivered { background: #ede9fe; color: #5b21b6; }
+        .status-recibido { background: #e0f2fe; color: #075985; }
+        .status-revisado { background: #fef3c7; color: #92400e; }
+        .status-aprobado { background: #dcfce7; color: #166534; }
         .priority-normal { background: #f3f4f6; color: #374151; }
         .priority-urgent { background: #fef3c7; color: #92400e; }
         .priority-stat { background: #fee2e2; color: #991b1b; }
-    </style>
-</head>
-<body>
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 80px;
+            font-weight: bold;
+            color: rgba(239, 68, 68, 0.15);
+            pointer-events: none;
+            z-index: 1000;
+            white-space: nowrap;
+            user-select: none;
+        }
+        .draft-notice {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-radius: 4px;
+            padding: 8px 12px;
+            margin-bottom: 20px;
+            text-align: center;
+            color: #991b1b;
+            font-weight: 600;
+        }
+        </style>
+        </head>
+        <body>
+        {% if not is_signed %}
+        <div class="watermark">SIN APROBACIÓN — SIN VALIDEZ LEGAL</div>
+        <div class="draft-notice">
+            ⚠️ ESTE DOCUMENTO NO HA SIDO APROBADO Y NO TIENE VALIDEZ LEGAL — Solo para revisión interna
+        </div>
+        {% endif %}
     <div class="header">
         <div class="header-left">
             <h1>Informe Radiológico</h1>
-            <p>Hospital Arnaldo Milián Castro — Servicio de Radiología</p>
+            <p>{{ hospital_name or 'Hospital' }} — Servicio de Radiología</p>
         </div>
         <div class="header-right">
             <div class="accession">{{ study.accession_number }}</div>
@@ -202,7 +203,7 @@ PDF_TEMPLATE = """
             </div>
             <div class="info-item">
                 <span class="info-label">Médico Referente</span>
-                <span class="info-value">{{ study.referring_physician or '—' }}</span>
+                <span class="info-value">{{ study.referring_physician or (study.reviewer.full_name if study.reviewer else '—') or '—' }}</span>
             </div>
             <div class="info-item">
                 <span class="info-label">Fecha / Hora</span>
@@ -228,72 +229,89 @@ PDF_TEMPLATE = """
         <div class="report-content">{{ study.report_text or 'Sin contenido' }}</div>
     </div>
 
-    {% if study.author_signed_at %}
-    <div class="signature-block">
-        <div class="section-title">Firma Digital</div>
-        <div class="signature-line">
-            <div class="signature-item">
-                <div class="line"></div>
-                <div class="name">{{ study.author.full_name if study.author else 'Radiólogo' }}</div>
-                <div class="role">{{ study.author.role.value if study.author else 'Radiólogo' }}</div>
-            </div>
-            <div class="signature-item">
-                <div class="line"></div>
-                <div class="name">Fecha / Hora (Autor)</div>
-                <div class="role">{{ study.author_signed_at.strftime('%d/%m/%Y %H:%M') if study.author_signed_at else '—' }}</div>
-            </div>
-        </div>
-        {% if study.reviewer_signed_at %}
-        <div class="signature-line" style="margin-top: 20px;">
-            <div class="signature-item">
-                <div class="line"></div>
-                <div class="name">{{ study.reviewer.full_name if study.reviewer else 'Revisor' }}</div>
-                <div class="role">{{ study.reviewer.role.value if study.reviewer else 'Revisor' }}</div>
-            </div>
-            <div class="signature-item">
-                <div class="line"></div>
-                <div class="name">Fecha / Hora (Revisor)</div>
-                <div class="role">{{ study.reviewer_signed_at.strftime('%d/%m/%Y %H:%M') if study.reviewer_signed_at else '—' }}</div>
-            </div>
-        </div>
-        {% endif %}
-    </div>
-    {% endif %}
-
     <div class="footer">
         <p>RadReport — Sistema de Reporting Radiológico Offline-first</p>
-        <p>Generado el {{ datetime.now().strftime('%d/%m/%Y %H:%M') }} | Este documento tiene validez legal con firma digital X.509 (ONAT Res. 190/2019)</p>
+        <p>Generado el {{ (study.created_at or datetime.now()).strftime('%d/%m/%Y %H:%M') }}</p>
     </div>
 </body>
 </html>
 """
 
 
-def generate_study_pdf(study: Study) -> bytes:
-    """Generate PDF bytes for a study report"""
+def generate_study_pdf(
+    study: Study,
+    is_signed: bool = False,
+    hospital_name: Optional[str] = None,
+) -> bytes:
+    """Generate PDF bytes for a study report
+
+    Args:
+        study: The Study object with all relationships loaded
+        is_signed: Whether the study is approved (APROBADO)
+        hospital_name: Nombre del hospital (por defecto se lee de system_config)
+    """
+    if hospital_name is None:
+        try:
+            from app.services.license import SystemConfigManager
+            hospital_name = SystemConfigManager.get_config("general.hospital_name", "Hospital")
+        except Exception:
+            hospital_name = "Hospital"
+    # Verify fonts exist, fallback to system defaults
+    import os
+    font_paths = {
+        'regular': '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',
+        'bold': '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',
+    }
+    
+    for name, path in font_paths.items():
+        if not os.path.exists(path):
+            # Try common alternative locations
+            alt_paths = [
+                f'/usr/share/fonts/truetype/dejavu/DejaVuSans{"" if name == "regular" else "-Bold"}.ttf',
+                f'/usr/share/fonts/dejavu/DejaVuSans{"" if name == "regular" else "-Bold"}.ttf',
+                f'/usr/local/share/fonts/dejavu/DejaVuSans{"" if name == "regular" else "-Bold"}.ttf',
+            ]
+            for alt in alt_paths:
+                if os.path.exists(alt):
+                    font_paths[name] = alt
+                    break
+            else:
+                # Font not found, will use system default
+                font_paths[name] = None
+
     # Create Jinja2 environment
     env = Environment(loader=BaseLoader())
     template = env.from_string(PDF_TEMPLATE)
-    
+
     # Render HTML
     html_content = template.render(
         study=study,
         datetime=datetime,
+        is_signed=is_signed,
+        hospital_name=hospital_name,
     )
-    
+
     # Generate PDF with WeasyPrint
     html = HTML(string=html_content)
-    css = CSS(string="""
-        @font-face {
+    
+    # Build CSS with available fonts
+    css_font_faces = []
+    if font_paths['regular']:
+        css_font_faces.append(f"""
+        @font-face {{
             font-family: 'DejaVu Sans';
-            src: url('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf');
-        }
-        @font-face {
+            src: url('{font_paths['regular']}');
+        }}""")
+    if font_paths['bold']:
+        css_font_faces.append(f"""
+        @font-face {{
             font-family: 'DejaVu Sans';
             font-weight: bold;
-            src: url('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf');
-        }
-    """)
+            src: url('{font_paths['bold']}');
+        }}""")
     
+    css_content = "\n".join(css_font_faces) if css_font_faces else ""
+    css = CSS(string=css_content) if css_content else CSS(string="")
+
     pdf_bytes = html.write_pdf(stylesheets=[css])
     return pdf_bytes

@@ -128,7 +128,7 @@ class UnifiedDICOMService:
         study_date_from: str,
         study_date_to: str,
         modality: str = '',
-        max_results: int = 5000,
+        max_results: int = 50000,
         servers: Optional[List[str]] = None,
     ) -> List[Dict[str, Any]]:
         """

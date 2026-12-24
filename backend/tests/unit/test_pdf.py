@@ -28,11 +28,12 @@ def mock_study_with_relations(sample_patient, especialista_user, sample_template
         report_text="Hallazgos: Pulmones claros. Conclusión: Normal.",
         structured_data={"sec-1": "TAC de tórax con contraste.", "sec-2": "Pulmones claros.", "sec-3": "Normal."},
         dictated_at=datetime(2026, 1, 15, 10, 30),
-        author_signed_at=datetime(2026, 1, 15, 10, 45),
-        reviewer_signed_at=datetime(2026, 1, 15, 11, 0),
         created_at=datetime(2026, 1, 15, 10, 0),
         updated_at=datetime(2026, 1, 15, 10, 0),
     )
+    # Set signed_at fields after creation (not in constructor)
+    study.author_signed_at = datetime(2026, 1, 15, 10, 45)
+    study.reviewer_signed_at = datetime(2026, 1, 15, 11, 0)
     # Mock relations
     study.patient = sample_patient
     study.author = especialista_user

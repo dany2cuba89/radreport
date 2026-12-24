@@ -2,7 +2,9 @@ from datetime import datetime
 from typing import Optional, List, Dict, Any
 from uuid import UUID
 from enum import Enum
-from pydantic import BaseModel, Field, EmailStr
+from pydantic import BaseModel, Field, EmailStr, field_validator, computed_field
+
+from app.config import get_settings
 
 
 # Enums (matching DB)
@@ -14,11 +16,9 @@ class UserRole(str, Enum):
 
 
 class StudyStatus(str, Enum):
-    BORRADOR = "borrador"
-    DICTADO = "dictado"
-    EN_REVISION = "en_revision"
-    FIRMADO = "firmado"
-    ENTREGADO = "entregado"
+    RECIBIDO = "recibido"
+    REVISADO = "revisado"
+    APROBADO = "aprobado"
 
 
 class Modality(str, Enum):
@@ -36,11 +36,6 @@ class Modality(str, Enum):
     OT = "OT"
 
 
-class SignatureRole(str, Enum):
-    AUTOR = "autor"
-    REVISOR = "revisor"
-
-
 # User schemas
 class UserBase(BaseModel):
     username: str = Field(..., min_length=3, max_length=64)
@@ -56,19 +51,20 @@ class UserCreate(UserBase):
 class UserUpdate(BaseModel):
     email: Optional[EmailStr] = None
     full_name: Optional[str] = Field(None, min_length=2, max_length=128)
-    role: Optional[UserRole] = None
+    # role removed - role changes require admin endpoint with AdminUserUpdate
     is_active: Optional[bool] = None
-    certificate_dn: Optional[str] = None
-    certificate_pem: Optional[str] = None
-    pkcs12_path: Optional[str] = None
+
+
+class AdminUserUpdate(UserUpdate):
+    """Admin-only user update schema with role field."""
+    role: Optional[UserRole] = None
+    password: Optional[str] = Field(None, min_length=8)
+    current_password: Optional[str] = Field(None, min_length=1)
 
 
 class UserResponse(UserBase):
     id: UUID
     is_active: bool
-    certificate_dn: Optional[str] = None
-    certificate_pem: Optional[str] = None
-    pkcs12_path: Optional[str] = None
     created_at: datetime
     updated_at: datetime
 
@@ -88,7 +84,7 @@ class PatientBase(BaseModel):
     first_name: str = Field(..., min_length=1, max_length=64)
     last_name: str = Field(..., min_length=1, max_length=64)
     birth_date: Optional[datetime] = None
-    sex: Optional[str] = Field(None, pattern="^[MF]$")
+    sex: Optional[str] = Field(None, pattern="^[MFO]$")
     phone: Optional[str] = Field(None, max_length=32)
     address: Optional[str] = None
 
@@ -102,7 +98,7 @@ class PatientUpdate(BaseModel):
     first_name: Optional[str] = Field(None, min_length=1, max_length=64)
     last_name: Optional[str] = Field(None, min_length=1, max_length=64)
     birth_date: Optional[datetime] = None
-    sex: Optional[str] = Field(None, pattern="^[MF]$")
+    sex: Optional[str] = Field(None, pattern="^[MFO]$")
     phone: Optional[str] = Field(None, max_length=32)
     address: Optional[str] = None
 
@@ -127,7 +123,7 @@ class TemplateSection(BaseModel):
 
 
 class TemplateBase(BaseModel):
-    name: str = Field(..., min_length=1, max_length=128)
+    name: str = Field(..., min_length=1, max_length=256)
     modality: Modality
     body_part: Optional[str] = Field(None, max_length=64)
     description: Optional[str] = None
@@ -139,7 +135,7 @@ class TemplateCreate(TemplateBase):
 
 
 class TemplateUpdate(BaseModel):
-    name: Optional[str] = Field(None, min_length=1, max_length=128)
+    name: Optional[str] = Field(None, min_length=1, max_length=256)
     modality: Optional[Modality] = None
     body_part: Optional[str] = Field(None, max_length=64)
     description: Optional[str] = None
@@ -182,6 +178,11 @@ class StudyBase(BaseModel):
 
 class StudyCreate(StudyBase):
     study_instance_uid: Optional[str] = None
+    reviewer_id: Optional[UUID] = None
+    status: Optional[StudyStatus] = None
+    report_text: Optional[str] = None
+    structured_data: Optional[Dict[str, Any]] = None
+    images_refs: Optional[Dict[str, Any]] = None
 
 
 class StudyUpdate(BaseModel):
@@ -190,10 +191,39 @@ class StudyUpdate(BaseModel):
     body_part: Optional[str] = Field(None, max_length=64)
     priority: Optional[int] = Field(None, ge=0, le=2)
     template_id: Optional[UUID] = None
+    reviewer_id: Optional[UUID] = None
+    assignee_id: Optional[UUID] = None
     status: Optional[StudyStatus] = None
     report_text: Optional[str] = None
     structured_data: Optional[Dict[str, Any]] = None
     images_refs: Optional[Dict[str, Any]] = None
+    review_notes: Optional[str] = None
+
+
+class StudyAssignRequest(BaseModel):
+    assignee_id: Optional[UUID] = None
+    radiologist_id: Optional[UUID] = None  # compatibilidad con el cliente previo
+    reason: Optional[str] = Field(None, max_length=500)
+
+
+class StudyCommentCreate(BaseModel):
+    content: str = Field(..., min_length=1, max_length=4000)
+
+
+class BulkPdfRequest(BaseModel):
+    study_ids: List[UUID] = Field(..., min_length=1, max_length=200)
+
+
+class StudyCommentResponse(BaseModel):
+    id: UUID
+    study_id: UUID
+    author_id: UUID
+    content: str
+    created_at: datetime
+    author: Optional[UserResponse] = None
+
+    class Config:
+        from_attributes = True
 
 
 class StudyResponse(StudyBase):
@@ -201,10 +231,12 @@ class StudyResponse(StudyBase):
     study_instance_uid: Optional[str] = None
     author_id: UUID
     reviewer_id: Optional[UUID] = None
+    assignee_id: Optional[UUID] = None
     status: StudyStatus
     report_text: Optional[str] = None
     structured_data: Optional[Dict[str, Any]] = None
     images_refs: Optional[Dict[str, Any]] = None
+    review_notes: Optional[str] = None
     created_at: datetime
     updated_at: datetime
     dictated_at: Optional[datetime] = None
@@ -216,7 +248,14 @@ class StudyResponse(StudyBase):
     patient: Optional[PatientResponse] = None
     author: Optional[UserResponse] = None
     reviewer: Optional[UserResponse] = None
+    assignee: Optional[UserResponse] = None
     template: Optional[TemplateResponse] = None
+
+    @computed_field
+    @property
+    def is_author_system(self) -> bool:
+        """True si el autor es el usuario técnico de sincronización (estudio aún sin autor humano)."""
+        return bool(self.author and self.author.username == get_settings().sync_system_username)
 
     class Config:
         from_attributes = True
@@ -234,31 +273,6 @@ class PatientListResponse(BaseModel):
     total: int
     page: int
     page_size: int
-
-
-# Digital Signature schemas
-class SignatureCreate(BaseModel):
-    study_id: UUID
-    role: SignatureRole = SignatureRole.AUTOR
-    signature_value: str  # Base64 PKCS#7
-    certificate: str  # PEM
-    signed_hash: str  # SHA-256 hex
-
-
-class SignatureResponse(BaseModel):
-    id: UUID
-    study_id: UUID
-    signer_id: UUID
-    role: SignatureRole
-    algorithm: str
-    tsa_timestamp: Optional[datetime] = None
-    is_valid: bool
-    validated_at: Optional[datetime] = None
-    created_at: datetime
-    signer: Optional[UserResponse] = None
-
-    class Config:
-        from_attributes = True
 
 
 # HL7 schemas
@@ -285,21 +299,10 @@ class LoginRequest(BaseModel):
 
 class LoginResponse(BaseModel):
     access_token: str
+    refresh_token: str
     token_type: str = "bearer"
     expires_in: int
     user: UserResponse
-
-
-# Speech-to-Text schemas
-class STTRequest(BaseModel):
-    audio_base64: str
-    language: str = "es"
-
-
-class STTResponse(BaseModel):
-    text: str
-    confidence: float
-    language: str
 
 
 # Offline sync schemas

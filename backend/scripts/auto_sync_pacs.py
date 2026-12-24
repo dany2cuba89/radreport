@@ -12,10 +12,56 @@ sys.path.insert(0, '/media/dany/SALVAS/proyectos/radreport/backend')
 
 from app.services.unified_dicom import get_unified_dicom_service
 from app.database import SessionLocal
-from app.models import Study, Patient, StudyStatus, Modality
+from app.models import Study, Patient, User, StudyStatus, Modality, UserRole
+from app.auth import get_password_hash, get_settings
+from sqlalchemy import select
 from uuid import uuid4
+import re
 
-def sync_recent_days(days_back: int = 2, servers: list = None):
+def infer_modality_from_description(description: str, source_pacs: str) -> str:
+    """Infer modality from study description for XAVIA studies."""
+    if source_pacs != 'XAVIA' or not description:
+        return 'OT'
+    
+    desc = description.lower()
+    # XAVIA study descriptions often contain body part info
+    if any(kw in desc for kw in ['cabeza', 'craneo', 'cráneo', 'skull', 'head']):
+        return 'CT'  # Head CT is common
+    elif any(kw in desc for kw in ['columna', 'cervical', 'dorsal', 'lumbar', 'spine']):
+        return 'CR'  # Spine X-ray
+    elif any(kw in desc for kw in ['torax', 'tórax', 'chest', 'pulmon', 'pulmón']):
+        return 'CR'  # Chest X-ray
+    elif any(kw in desc for kw in ['abdomen', 'abdominal', 'abdomen']):
+        return 'CR'  # Abdominal X-ray
+    elif any(kw in desc for kw in ['mama', 'mamo', 'mamm', 'breast']):
+        return 'MG'  # Mammography
+    elif any(kw in desc for kw in ['extremidad', 'hombro', 'rodilla', 'codo', 'tobillo', 'muneca', 'muñeca']):
+        return 'CR'  # Extremity X-ray
+    elif any(kw in desc for kw in ['senos', 'paranasal', 'paranasales', 'seno']):
+        return 'CR'  # Sinus X-ray
+    return 'OT'
+
+def get_or_create_system_user(db):
+    """Get or create the system user for sync operations."""
+    settings = get_settings()
+    system_user = db.execute(
+        select(User).where(User.username == settings.sync_system_username)
+    ).scalar_one_or_none()
+    if not system_user:
+        system_user = User(
+            username=settings.sync_system_username,
+            full_name="System Sync User",
+            role=UserRole.TECNICO,
+            hashed_password=get_password_hash(""),
+            is_active=True,
+            email="system@radreport.local",
+        )
+        db.add(system_user)
+        db.commit()
+        db.refresh(system_user)
+    return system_user
+
+def sync_recent_days(days_back: int = 30, servers: list = None):
     """Sync studies from the last N days from all configured PACS servers."""
     service = get_unified_dicom_service()
     
@@ -28,7 +74,7 @@ def sync_recent_days(days_back: int = 2, servers: list = None):
     studies = service.find_studies_by_date_range(
         study_date_from=start_date,
         study_date_to=end_date,
-        max_results=5000,
+        max_results=50000,
         servers=server_names,
     )
     
@@ -42,6 +88,10 @@ def sync_recent_days(days_back: int = 2, servers: list = None):
     
     db = SessionLocal()
     try:
+        # Get system user
+        system_user = get_or_create_system_user(db)
+        system_user_id = system_user.id
+        
         created = 0
         updated = 0
         errors = 0
@@ -96,7 +146,15 @@ def sync_recent_days(days_back: int = 2, servers: list = None):
                     continue
                 
                 if not study:
-                    modality_str = pacs_study.get('modalities_in_study', '') or pacs_study.get('modality', '') or 'OT'
+                    modality_str = pacs_study.get('modalities_in_study', '') or pacs_study.get('modality', '')
+                    source_pacs = pacs_study.get('source_pacs', 'UNKNOWN')
+                    if not modality_str and source_pacs == 'XAVIA':
+                        modality_str = infer_modality_from_description(
+                            pacs_study.get('study_description', ''),
+                            source_pacs
+                        )
+                    if not modality_str:
+                        modality_str = 'OT'
                     try:
                         modality_enum = Modality(modality_str)
                     except ValueError:
@@ -105,7 +163,7 @@ def sync_recent_days(days_back: int = 2, servers: list = None):
                     study = Study(
                         accession_number=accession_number or f'PACS-{uuid4().hex[:8]}',
                         patient_id=patient.id,
-                        author_id='3bbaaf73-d0d7-4be6-ad8e-7bf9fdf70cf5',  # Default admin user
+                        author_id=system_user_id,
                         study_instance_uid=study_instance_uid,
                         modality=modality_enum,
                         study_description=pacs_study.get('study_description', ''),
@@ -123,6 +181,18 @@ def sync_recent_days(days_back: int = 2, servers: list = None):
                     study.referring_physician = pacs_study.get('referring_physician', '') or study.referring_physician
                     study.study_date = datetime.strptime(pacs_study['study_date'], '%Y%m%d') if pacs_study.get('study_date') else study.study_date
                     study.study_time = pacs_study.get('study_time', '') or study.study_time
+                    # Update modality if currently OT and we can infer better
+                    if study.modality == Modality.OT:
+                        source_pacs = pacs_study.get('source_pacs', 'UNKNOWN')
+                        inferred = infer_modality_from_description(
+                            pacs_study.get('study_description', ''),
+                            source_pacs
+                        )
+                        if inferred != 'OT':
+                            try:
+                                study.modality = Modality(inferred)
+                            except ValueError:
+                                pass
                     updated += 1
                     
             except Exception as e:
@@ -142,4 +212,4 @@ def sync_recent_days(days_back: int = 2, servers: list = None):
 if __name__ == '__main__':
     # Can pass server names as arguments: python auto_sync_pacs.py XAVIA IMEDIG
     servers = sys.argv[1:] if len(sys.argv) > 1 else None
-    sync_recent_days(2, servers)
+    sync_recent_days(30, servers)

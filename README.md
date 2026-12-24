@@ -1,245 +1,190 @@
-# RadReport — Sistema de Reporting Radiológico
+# RadReport
 
-> **Offline-first · HL7/DICOM Ready · Firma Digital X.509 (ONAT) · PWA**
+Sistema de informes radiológicos para hospitales. Desarrollado para el Hospital Arnaldo Milián Castro (Villa Clara, Cuba).
 
-Sistema de reporting radiológico estructurado para hospitales, diseñado para integrarse con PACS existentes (XAVIA, Carestream, Sectra, Agfa) y reemplazar el dictado manual en Word por un flujo moderno con plantillas RADLEX/BI-RADS, dictado por voz offline, firma digital legal y exportación HL7 ORU/MDM + MINSAP.
+## Características principales
 
----
+- **Gestión de estudios**: CRUD completo, estados (borrador/firmado/archivado), asignación a radiólogos
+- **Plantillas dinámicas**: Editor con variables, secciones, firmas digitales
+- **Pacientes**: Búsqueda en PACS (XAVIA/IMEDIG) vía DICOM Worklist (C-FIND)
+- **Dashboard en tiempo real**: Estadísticas por estado, módulo, radiólogo
+- **Modo offline-first**: IndexedDB + sincronización automática al recuperar conexión
+- **Licenciamiento comercial**: RSA-PSS-SHA256, módulos por hospital, hardware binding opcional
+- **Auditoría completa**: Log inmutable de todas las acciones con diff JSON
+- **Notificaciones SSE**: Tiempo real para asignaciones, revisiones, aprobaciones
+- **Export/Import**: Backup/restore de datos locales (JSON)
+- **PWA instalable**: Service Worker, manifest, icons
 
-## 🎯 Problema que Resuelve
-
-| Flujo Actual (Hospital Arnaldo Milián Castro) | Con RadReport |
-|-----------------------------------------------|---------------|
-| 3 visores DICOM redundantes (XAVIA PACSStation, eFilm, RadiAnt) | Visor web unificado + DICOM web |
-| 100+ plantillas `.doc` sueltas por anatomía (TAC/RX/RMN) | Plantillas estructuradas versionadas (RADLEX/BI-RADS) |
-| Dictado manual copiando/pegando en Word | **Dictado por voz offline** (Vosk) → texto estructurado |
-| Firma: imprimir → firmar papel → escanear | **Firma digital X.509** (cumple ONAT Res. 190/2019) |
-| Entrega: carpeta compartida / acceso directo | **HL7 ORU^R01 / MDM^T02** + DICOM SR |
-| Estadística: conteo manual en Excel | **Generador MINSAP automático** (XML/CSV/PDF) |
-| Sin conexión → trabajo detenido | **PWA Offline-first** (Service Workers + IndexedDB) |
-
----
-
-## 🏗️ Arquitectura
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                        RADREPORT CORE                              │
-│  PostgreSQL │ FastAPI │ React PWA │ HL7/FHIR Bus │ Auditoría     │
-│  Offline-first (SW + IndexedDB) │ Sync diferida                │
-└────────────────────────────────┬────────────────────────────────┘
-                                 │
-        ┌────────────────────────┼────────────────────────┐
-        ▼                        ▼                        ▼
-┌───────────────┐        ┌───────────────┐        ┌───────────────┐
-│ EmpreX UTI    │        │ EmpreX Lab    │        │ EmpreX RadRep │
-│ (Dashboard)   │        │ (LIS Unif.)   │        │ (Reporting)   │
-└───────────────┘        └───────────────┘        └───────────────┘
-        │                        │                        │
-        └────────────────────────┼────────────────────────┘
-                                 ▼
-                    ┌───────────────────────┐
-                    │ Deploy: Docker Compose │
-                    │ en VM Debian aislada   │
-                    │ (sin internet requerida)│
-                    └───────────────────────┘
-```
-
-**Cada módulo se vende INDEPENDIENTEMENTE desde mes 4.**
-
----
-
-## 🚀 Stack Tecnológico
+## Stack tecnológico
 
 | Capa | Tecnología |
 |------|------------|
-| **Backend** | FastAPI 0.115 + SQLAlchemy 2.0 + PostgreSQL 16 + AsyncPG |
-| **Frontend** | React 18 + TypeScript + Vite + Tailwind CSS + Zustand |
-| **Offline** | Service Workers (Workbox) + IndexedDB + Background Sync |
-| **HL7** | hl7apy (parser/generador) + MLLP listener puerto 2575 |
-| **DICOM** | pynetdicom (SCP/SCU) + pydicom — Worklist SCP puerto 104 |
-| **STT** | Vosk (modelo español offline) — sin nube |
-| **Firma** | cryptography (X.509 PKCS#7) + TSA timestamp |
-| **PDF/Doc** | python-docx + reportlab + weasyprint |
-| **Auth** | JWT + bcrypt + RBAC (radiologo/residente/tecnico/admin) |
-| **Deploy** | Docker Compose (backend + frontend + postgres + redis) |
+| Frontend | React 18 + TypeScript + Vite + Tailwind CSS |
+| Estado | TanStack Query + Zustand (persist IndexedDB) |
+| UI | Lucide React + Sonner (toasts) + React Hook Form + Zod |
+| Backend | FastAPI + SQLAlchemy 2.0 (async) + PostgreSQL 16 |
+| Auth | JWT (access/refresh) + bcrypt |
+| Temps real | Server-Sent Events (SSE) |
+| Cache/Colas | Redis 7 |
+| DICOM | pynetdicom (MWL SCP + C-FIND SCU) |
+| HL7 | MLLP listener (ADT/ORM/OML) |
+| Licencias | RSA-PSS-SHA256 (cryptography) |
+| PDF | reportlab |
+| Tests | pytest + httpx (257 tests) |
+| Build | Vite (obfuscation JS) + Docker Compose |
 
----
-
-## 📦 Estructura del Proyecto
+## Arquitectura
 
 ```
 radreport/
-├── backend/                    # FastAPI API
-│   ├── app/
-│   │   ├── api/v1/            # Endpoints REST
-│   │   │   ├── auth.py        # Login/JWT
-│   │   │   ├── users.py       # Usuarios/RBAC
-│   │   │   ├── patients.py    # MPI Pacientes
-│   │   │   ├── studies.py     # Estudios/Worklist
-│   │   │   ├── templates.py   # Plantillas RADLEX/BI-RADS
-│   │   │   ├── signatures.py  # Firma digital X.509
-│   │   │   ├── hl7.py         # MLLP listener + ORU/MDM
-│   │   │   ├── stt.py         # Vosk STT offline
-│   │   │   └── sync.py        # Offline sync queue
-│   │   ├── models.py          # SQLAlchemy models
-│   │   ├── schemas.py         # Pydantic schemas
-│   │   ├── database.py        # Async engine/session
-│   │   ├── auth.py            # JWT/bcrypt
-│   │   ├── config.py          # Settings (pydantic-settings)
-│   │   └── main.py            # FastAPI app + lifespan
-│   ├── requirements.txt
-│   └── Dockerfile
-├── frontend/                   # React PWA
-│   ├── src/
-│   │   ├── components/        # Layout, UI components
-│   │   ├── pages/             # Login, Dashboard, Studies, Editor, Patients, Templates, Settings
-│   │   ├── contexts/          # AuthContext
-│   │   ├── hooks/             # useOfflineStore
-│   │   ├── services/          # API client (axios)
-│   │   ├── types/             # TypeScript interfaces
-│   │   ├── App.tsx            # Routes + AuthProvider
-│   │   └── main.tsx           # Entry point
-│   ├── package.json
-│   ├── vite.config.ts
-│   ├── tailwind.config.js
-│   └── Dockerfile
-├── docker-compose.yml          # Orquestación completa
-└── README.md
+├── frontend/          # React SPA (puerto 3000 dev, 80/443 prod)
+├── backend/           # FastAPI (puerto 8000)
+├── scripts/           # Instalación, backup, licencia, sync
+├── VERSION            # Single source of truth (0.1.0)
+├── docker-compose.yml # Orquestación prod
+└── docs/              # Documentación
 ```
 
----
+## Requisitos
 
-## 🛠️ Instalación y Desarrollo
+- **Servidor**: Ubuntu 22.04+/Debian 12, 4+ GB RAM, 20+ GB disco
+- **Red**: Puerto 80/443 (nginx), 8000 (API interno), 5432 (PostgreSQL), 6379 (Redis), 11112 (DICOM), 2575 (HL7)
+- **Dominio**: Certificado TLS válido (Let's Encrypt o propio)
+- **PACS**: Acceso de red a XAVIA (172.16.1.10:104) e IMEDIG (172.16.1.8:11112)
 
-### Requisitos
-- Node.js 20+ / pnpm
-- Python 3.12+
-- PostgreSQL 16 + Redis 7 (o Docker)
-- Modelo Vosk español: `vosk-model-es-0.42` en `/opt/vosk-model-es-0.42`
-
-### Backend
-```bash
-cd backend
-python -m venv venv && source venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env  # Editar DATABASE_URL, SECRET_KEY, etc.
-alembic upgrade head
-uvicorn app.main:app --reload --port 8000
-```
-
-### Frontend
-```bash
-cd frontend
-pnpm install
-pnpm dev  # http://localhost:3000 (proxy a :8000/api/v1)
-```
-
-### Docker (Producción)
-```bash
-docker compose up -d --build
-# Backend: http://localhost:8000
-# Frontend: http://localhost:3000
-# HL7 MLLP: localhost:2575
-# DICOM: localhost:11112
-```
-
----
-
-## 🔌 Integraciones Hospitalarias
-
-### 1. HL7 Worklist (XAVIA / HIS)
-```bash
-# Captura real en IMGSERVER (172.16.1.10)
-tcpdump -i eth0 -w /tmp/hl7_xavia.pcap port 2575 or port 5000 -s 0 -c 5000
-```
-RadReport expone **MLLP listener en puerto 2575** y genera ACK automático.
-- Inbound: ORM^O01 (worklist), ADT^A01/A08 (pacientes), ORU^R01 (resultados)
-- Outbound: ORU^R01 (informe firmado), MDM^T02 (documento clínico)
-
-### 2. DICOM Worklist / Storage
-- **Worklist SCP** (puerto 104): RadReport responde consultas C-FIND de modalidades (CT/MR/US)
-- **Storage SCP** (puerto 11112): Recibe imágenes DICOM si se requiere
-- Config: `DICOM_WORKLIST_SCP_AE=XAVIA`, `DICOM_WORKLIST_SCP_HOST=172.16.1.10`
-
-### 3. Base de Datos Legada
-Conexión directa a BD de HIS/LIS/PACS para sincronizar MPI (pacientes) y worklist (estudios).
-
----
-
-## 🎙️ Dictado por Voz (Offline)
+## Instalación rápida (producción)
 
 ```bash
-# Descargar modelo Vosk español (~1.2 GB)
-wget https://alphacephei.com/vosk/models/vosk-model-es-0.42.zip
-unzip vosk-model-es-0.42.zip -d /opt/
+# 1. Clonar y configurar
+git clone <repo> /opt/radreport
+cd /opt/radreport
+cp .env.example .env
+# Editar .env con tus valores reales
+
+# 2. Ejecutar instalador (como root)
+chmod +x scripts/install.sh
+sudo ./scripts/install.sh
+
+# 3. Verificar
+curl https://tu-dominio.cu/health
 ```
 
-- Requiere audio **WAV 16kHz mono 16-bit**
-- Frontend graba desde micrófono → Web Audio API → base64 → `/api/v1/stt/transcribe`
-- Backend usa `vosk.Model` + `KaldiRecognizer` (sin GPU, CPU only)
-- Precisión ~90% en terminología radiológica española
+Ver [MANUAL_ADMIN.md](MANUAL_ADMIN.md) para instalación detallada, configuración de PACS, HL7, TLS, backups, etc.
 
----
-
-## ✍️ Firma Digital (ONAT Res. 190/2019)
-
-1. Usuario sube certificado `.pfx/.p12` + contraseña en **Configuración > Firma Digital**
-2. Al firmar informe:
-   - Cliente calcula SHA-256 del reporte final
-   - Envía hash + certificado al backend
-   - Backend firma con clave privada → PKCS#7 detached signature
-   - Opcional: **Timestamp Authority (TSA)** para no repudio temporal
-3. Verificación: cualquier tercero valida certificado + hash + timestamp
-
----
-
-## 📱 PWA Offline-First
-
-- **Service Worker** (Workbox) cachea: shell, assets, API GET críticas
-- **IndexedDB** (idb) cola: `create_study`, `update_report`, `sign`, `create_patient`
-- **Background Sync** al recuperar conexión → `/api/v1/sync`
-- Indicador visual: 🟢 Online / 🟡 Offline + badge pendientes
-
----
-
-## 🧪 Testing
+## Desarrollo local
 
 ```bash
 # Backend
 cd backend
-pytest -v --cov=app
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+# Editar .env
+alembic upgrade head
+uvicorn app.main:app --reload --port 8000
 
-# Frontend
+# Frontend (otra terminal)
 cd frontend
-pnpm test  # vitest + react-testing-library
+pnpm install
+pnpm run dev  # http://localhost:3000 (proxy a :8000/api)
+
+# Tests
+cd backend && pytest -v
+cd frontend && pnpm run build
 ```
 
----
+## Licenciamiento
 
-## 📋 Roadmap MVP (6-8 semanas)
+RadReport es software comercial. Cada hospital requiere una licencia válida generada por el proveedor.
 
-| Semana | Entregable |
-|--------|------------|
-| 1-2 | Auth + MPI Pacientes + CRUD Estudios + Plantillas básicas |
-| 3-4 | Editor estructurado (secciones arrastrables) + Compilación a texto |
-| 5 | Dictado Vosk STT + Integración en editor por sección |
-| 6 | Firma digital X.509 + TSA + Validación |
-| 7 | HL7 ORU^R01 out + MLLP listener in + DICOM Worklist SCP |
-| 8 | PWA Offline (SW + IndexedDB + Sync) + Tests E2E + Deploy Docker |
+```bash
+# Generar licencia (proveedor)
+python scripts/generate_license.py \
+  --hospital "Hospital X" \
+  --code HOSPX \
+  --days 365 \
+  --max-users 50 \
+  --modules core,hl7,dicom,pwa \
+  --output license.json
 
----
+# Importar en hospital (admin)
+# POST /api/v1/licenses con license_key + signature + datos
+# O via UI: Settings → Licencia → Importar
+```
 
-## 📄 Licencia
+Ver [MANUAL_ADMIN.md#licenciamiento](MANUAL_ADMIN.md#licenciamiento) para detalles.
 
-MIT — Uso libre, comercial, modificación, distribución.
+## Documentación
 
----
+| Archivo | Audiencia | Contenido |
+|---------|-----------|-----------|
+| [README.md](README.md) | Todos | Visión general, instalación rápida, links |
+| [MANUAL_USUARIO.md](MANUAL_USUARIO.md) | Radiólogos, técnicos | Uso diario: estudios, plantillas, pacientes, firmas |
+| [MANUAL_ADMIN.md](MANUAL_ADMIN.md) | Admins de sistema | Instalación, config, PACS/HL7, backups, monitoreo, troubleshooting |
+| [API_REFERENCE.md](API_REFERENCE.md) | Desarrolladores | Endpoints, schemas, auth, códigos de error, ejemplos |
+| [CHANGELOG.md](CHANGELOG.md) | Todos | Historial de versiones |
 
-## 🤝 Contacto
+## Comandos útiles
 
-**Daniel (Dany)** — Admin Red Hospital Arnaldo Milián Castro / Dev EmpreX ERP / CM Greys SURL
-- Cuba, GMT-4
-- Proxy: 192.168.1.3:3128 | DNS AD: 192.168.1.5
+```bash
+# Estado servicios
+docker compose ps
 
-> *"No propongas monolito — arquitectura Kernel + módulos plugin. Cada módulo se vende independientemente desde mes 4."*
+# Logs
+docker compose logs -f backend
+docker compose logs -f frontend
+
+# Backup manual
+/opt/radreport/scripts/backup.sh
+
+# Diagnóstico completo
+/opt/radreport/scripts/diagnostico.sh
+
+# Sincronizar PACS (XAVIA)
+python /opt/radreport/app/backend/scripts/auto_sync_xavia.py
+
+# Sincronizar PACS (IMEDIG)
+python /opt/radreport/app/backend/scripts/auto_sync_pacs.py
+
+# Actualizar versión
+echo "0.1.1" > VERSION
+# Rebuild y deploy
+```
+
+## Variables de entorno críticas (.env)
+
+| Variable | Descripción | Requerida |
+|----------|-------------|-----------|
+| `SECRET_KEY` | Clave JWT (64+ chars aleatorios) | ✅ |
+| `DATABASE_URL` | PostgreSQL async URL | ✅ |
+| `REDIS_URL` | Redis URL | ✅ |
+| `LICENSE_PRIVATE_KEY` | RSA PEM privada (prod) | ✅ |
+| `LICENSE_PUBLIC_KEY` | RSA PEM pública (prod) | ✅ |
+| `HL7_API_KEY_HASH` | SHA256 de API key HL7 | ✅ |
+| `CORS_ALLOWED_ORIGINS` | Dominios permitidos | ✅ |
+| `DEBUG` | `false` en producción | ✅ |
+
+## Puertos y servicios
+
+| Puerto | Servicio | Protocolo |
+|--------|----------|-----------|
+| 80/443 | Nginx (frontend + proxy API) | HTTP/HTTPS |
+| 8000 | FastAPI (interno) | HTTP |
+| 5432 | PostgreSQL | TCP |
+| 6379 | Redis | TCP |
+| 11112 | DICOM MWL SCP (modalidades) | DICOM |
+| 104 | DICOM C-FIND SCU (XAVIA) | DICOM |
+| 11112 | DICOM C-FIND SCU (IMEDIG) | DICOM |
+| 2575 | HL7 MLLP Listener | TCP |
+
+## Soporte
+
+- **Desarrollo**: Daniel (Admin Red Hospital / Dev EmpreX)
+- **Comercial**: Greys SURL (café/chocolate/tabaco, La Habana)
+- **Issues**: GitHub Issues del repositorio
+
+## Licencia
+
+Software propietario. Todos los derechos reservados.
+Uso autorizado solo bajo licencia comercial válida.

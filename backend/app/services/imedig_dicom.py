@@ -19,6 +19,8 @@ from pynetdicom.sop_class import (
 from pydicom.dataset import Dataset
 from pydicom.uid import ImplicitVRLittleEndian, ExplicitVRLittleEndian
 
+from app.config import get_settings
+
 logger = logging.getLogger(__name__)
 
 
@@ -28,20 +30,24 @@ class ImedigDICOMClient:
     def __init__(
         self,
         calling_ae: str = "RADREPORT_SCU",
-        called_ae: str = "IMEDIG",
-        host: str = "172.16.1.8",
-        port: int = 104,
+        called_ae: str = None,
+        host: str = None,
+        port: int = None,
     ):
+        settings = get_settings()
         self.calling_ae = calling_ae
-        self.called_ae = called_ae
-        self.host = host
-        self.port = port
+        self.called_ae = called_ae or settings.imedig_ae_title
+        self.host = host or settings.imedig_host
+        self.port = port or settings.imedig_port
         self.ae = self._create_ae()
 
     def _create_ae(self) -> AE:
         """Create and configure the Application Entity."""
         ae = AE(ae_title=self.calling_ae.encode())
         ae.maximum_pdu_size = 16384
+        ae.network_timeout = 30  # 30 second network timeout
+        ae.acse_timeout = 10     # 10 second ACSE timeout
+        ae.dimse_timeout = 30    # 30 second DIMSE timeout
 
         # Add Study Root Q/R Find
         ae.add_requested_context(
@@ -65,7 +71,12 @@ class ImedigDICOMClient:
 
     def _associate(self):
         """Create association with IMEDIG."""
-        return self.ae.associate(self.host, self.port, ae_title=self.called_ae.encode())
+        return self.ae.associate(
+            self.host, 
+            self.port, 
+            ae_title=self.called_ae.encode(),
+            max_pdu=16384
+        )
 
     def verify(self) -> bool:
         """Verify connectivity with C-ECHO."""
@@ -276,7 +287,7 @@ class ImedigDICOMClient:
         study_date_from: str,
         study_date_to: str,
         modality: str = '',
-        max_results: int = 5000,
+        max_results: int = 50000,
     ) -> List[Dict[str, Any]]:
         """
         Query IMEDIG for ALL studies within a date range (no patient filter).

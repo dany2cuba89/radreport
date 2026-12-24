@@ -17,7 +17,7 @@ router = APIRouter()
 @router.get("", response_model=TemplateListResponse)
 async def list_templates(
     skip: int = Query(0, ge=0),
-    limit: int = Query(50, ge=1, le=100),
+    limit: int = Query(50, ge=1, le=1000),
     modality: Optional[Modality] = Query(None),
     body_part: Optional[str] = Query(None),
     is_active: bool = Query(True),

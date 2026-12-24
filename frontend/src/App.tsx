@@ -2,13 +2,15 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import { AuthProvider, useAuth } from "./contexts/AuthContext";
 import { Layout } from "./components/Layout";
 import { LoginPage } from "./pages/LoginPage";
-import { DashboardPage } from "./pages/DashboardPage";
+import { HomePage } from "./pages/HomePage";
 import { StudiesPage } from "./pages/StudiesPage";
 import { StudyEditorPage } from "./pages/StudyEditorPage";
 import { PatientsPage } from "./pages/PatientsPage";
 import { TemplatesPage } from "./pages/TemplatesPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { UsersPage } from "./pages/UsersPage";
+import { AuditLogsPage } from "./pages/AuditLogsPage";
+import { AnalyticsPage } from "./pages/AnalyticsPage";
 
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
@@ -39,8 +41,8 @@ function AppRoutes() {
           </ProtectedRoute>
         }
       >
-        <Route path="/" element={<Navigate to="/dashboard" replace />} />
-        <Route path="/dashboard" element={<DashboardPage />} />
+        <Route path="/" element={<Navigate to="/inicio" replace />} />
+        <Route path="/inicio" element={<HomePage />} />
         <Route path="/studies" element={<StudiesPage />} />
         <Route path="/studies/new" element={<StudyEditorPage />} />
         <Route path="/studies/:id" element={<StudyEditorPage />} />
@@ -48,8 +50,10 @@ function AppRoutes() {
         <Route path="/templates" element={<TemplatesPage />} />
         <Route path="/settings" element={<SettingsPage />} />
         <Route path="/users" element={<UsersPage />} />
+        <Route path="/stats" element={<AnalyticsPage />} />
+        <Route path="/audit-logs" element={<AuditLogsPage />} />
       </Route>
-      <Route path="*" element={<Navigate to="/dashboard" replace />} />
+      <Route path="*" element={<Navigate to="/inicio" replace />} />
     </Routes>
   );
 }

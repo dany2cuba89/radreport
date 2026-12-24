@@ -1,0 +1,191 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    container_name: radreport-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: radreport
+      POSTGRES_USER: radreport
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-radreport_secure_password}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/scripts/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U radreport -d radreport"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - radreport-network
+
+  # Redis Cache & Queue
+  redis:
+    image: redis:7-alpine
+    container_name: radreport-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - radreport-network
+
+  # Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: radreport-backend
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgresql+asyncpg://radreport:${POSTGRES_PASSWORD:-radreport_secure_password}@postgres:5432/radreport
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: ${SECRET_KEY:-change_this_in_production_use_strong_random_key}
+      DEBUG: "false"
+      APP_NAME: "RadReport"
+      APP_VERSION: "0.1.0"
+      MWL_ENABLED: "false"
+      STORAGE_PATH: /var/lib/radreport/storage
+      TEMPLATES_PATH: /var/lib/radreport/templates
+      VOSK_MODEL_PATH: /opt/vosk-model-es-0.42
+      CERT_PATH: /etc/radreport/certs
+      TSA_URL: ${TSA_URL:-http://tsa.example.com}
+      SYNC_INTERVAL_SECONDS: "300"
+      MAX_OFFLINE_QUEUE: "10000"
+    volumes:
+      - backend_storage:/var/lib/radreport/storage
+      - backend_templates:/var/lib/radreport/templates
+      - backend_logs:/var/log/radreport
+      - ./backend/alembic:/app/alembic:ro
+      - ./backend/scripts:/app/scripts:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - radreport-network
+
+  # Celery Worker for background tasks
+  worker:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: radreport-worker
+    restart: unless-stopped
+    command: celery -A app.services.celery_app worker --loglevel=info --concurrency=4
+    environment:
+      DATABASE_URL: postgresql+asyncpg://radreport:${POSTGRES_PASSWORD:-radreport_secure_password}@postgres:5432/radreport
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: ${SECRET_KEY:-change_this_in_production_use_strong_random_key}
+      DEBUG: "false"
+      STORAGE_PATH: /var/lib/radreport/storage
+      TEMPLATES_PATH: /var/lib/radreport/templates
+    volumes:
+      - backend_storage:/var/lib/radreport/storage
+      - backend_templates:/var/lib/radreport/templates
+      - backend_logs:/var/log/radreport
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+    networks:
+      - radreport-network
+
+  # Celery Beat Scheduler for periodic tasks
+  scheduler:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: radreport-scheduler
+    restart: unless-stopped
+    command: celery -A app.services.celery_app beat --loglevel=info --scheduler celery.beat.PersistentScheduler
+    environment:
+      DATABASE_URL: postgresql+asyncpg://radreport:${POSTGRES_PASSWORD:-radreport_secure_password}@postgres:5432/radreport
+      REDIS_URL: redis://redis:6379/0
+      SECRET_KEY: ${SECRET_KEY:-change_this_in_production_use_strong_random_key}
+      DEBUG: "false"
+      SYNC_INTERVAL_SECONDS: "300"
+    volumes:
+      - backend_logs:/var/log/radreport
+      - celery_beat_data:/var/lib/celery
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      backend:
+        condition: service_healthy
+    networks:
+      - radreport-network
+
+  # Frontend (React + Vite build served by nginx)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: radreport-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    networks:
+      - radreport-network
+
+  # Nginx Reverse Proxy (SSL termination, rate limiting, static files)
+  nginx:
+    image: nginx:alpine
+    container_name: radreport-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+      - ./frontend/dist:/usr/share/nginx/html:ro
+      - nginx_logs:/var/log/nginx
+      - nginx_cache:/var/cache/nginx
+    depends_on:
+      - backend
+      - frontend
+    healthcheck:
+      test: ["CMD", "nginx", "-t"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - radreport-network
+
+volumes:
+  postgres_data:
+  redis_data:
+  backend_storage:
+  backend_templates:
+  backend_logs:
+  celery_beat_data:
+  nginx_logs:
+  nginx_cache:
+
+networks:
+  radreport-network:
+    driver: bridge

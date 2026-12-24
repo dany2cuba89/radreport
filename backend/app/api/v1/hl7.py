@@ -8,7 +8,7 @@ from sqlalchemy import select, func
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
-from app.auth import get_current_active_user, require_role
+from app.auth import get_current_active_user, require_role, verify_hl7_api_key
 from app.database import get_db
 from app.models import HL7Message, Study, UserRole
 from app.schemas import HL7MessageResponse
@@ -61,6 +61,7 @@ def parse_hl7_to_dict(raw_bytes: bytes) -> Dict[str, Any]:
 @router.post("/parse", response_model=Dict[str, Any])
 async def parse_hl7_message(
     raw_message: bytes = Body(..., media_type="application/hl7-v2", description="Raw HL7 message to parse"),
+    current_user = Depends(get_current_active_user),
 ):
     """Parse raw HL7 message and return structured JSON. Useful for testing/debugging."""
     try:
@@ -72,7 +73,8 @@ async def parse_hl7_message(
 @router.post("/inbound", status_code=status.HTTP_202_ACCEPTED)
 async def receive_hl7_message(
     request: Request,
-    db: AsyncSession = Depends(get_db)
+    db: AsyncSession = Depends(get_db),
+    api_key: str = Depends(verify_hl7_api_key),
 ):
     """Receive HL7 message from PACS/HIS (e.g., XAVIA worklist, modality results)"""
     raw_message = await request.body()
@@ -143,7 +145,7 @@ async def list_hl7_messages(
 async def get_hl7_message(
     message_id: UUID,
     db: AsyncSession = Depends(get_db),
-    current_user = Depends(require_role("admin", "radiologo"))
+    current_user = Depends(require_role(UserRole.ADMIN, UserRole.ESPECIALISTA, UserRole.RESIDENTE)),
 ):
     result = await db.execute(select(HL7Message).where(HL7Message.id == message_id))
     msg = result.scalar_one_or_none()
@@ -190,7 +192,7 @@ async def send_oru_report(db: AsyncSession, study_id: UUID) -> str:
     pid = f"PID|1||{study.patient.mrn}||{study.patient.last_name}^{study.patient.first_name}||{study.patient.birth_date.strftime('%Y%m%d') if study.patient.birth_date else ''}|{study.patient.sex or ''}"
     pv1 = f"PV1|1|O||||{study.referring_physician or ''}|||||||||||{study.accession_number}"
     orc = f"ORC|RE||{study.accession_number}|||||||{study.referring_physician or ''}"
-    obr = f"OBR|1|{study.accession_number}|{study.accession_number}|{study.study_description or study.modality.value}|||{study.study_date.strftime('%Y%m%d%H%M%S') if study.study_date else now}|||{study.radiologist.full_name if study.radiologist else ''}||||||||||||||||F"
+    obr = f"OBR|1|{study.accession_number}|{study.accession_number}|{study.study_description or study.modality.value}|||{study.study_date.strftime('%Y%m%d%H%M%S') if study.study_date else now}|||{study.author.full_name if study.author else ''}||||||||||||||||F"
     obx = f"OBX|1|TX|||{study.report_text or ''}||||||F"
 
     oru_message = "\r".join([msh, pid, pv1, orc, obr, obx]) + "\r"

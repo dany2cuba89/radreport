@@ -2,7 +2,7 @@
 DICOM Modality Worklist (MWL) SCP Service for RadReport.
 
 Listens on port 104 (configurable) with AE Title RADREPORT_MWL.
-Serves worklist items from RadReport database (studies with status 'borrador' or 'dictado').
+Serves worklist items from RadReport database (studies with status 'recibido' or 'revisado').
 
 DICOM Standard: PS3.4 - Modality Worklist Information Model - FIND (1.2.840.10008.5.1.4.31)
 """
@@ -34,13 +34,15 @@ class MWLSCPService:
         self,
         ae_title: str = "RADREPORT_MWL",
         port: int = 104,
-        bind_address: str = "0.0.0.0",
+        bind_address: str = "127.0.0.1",  # Default to localhost for security
         max_pdu_size: int = 16384,
+        allowed_ae_titles: Optional[List[str]] = None,
     ):
         self.ae_title = ae_title
         self.port = port
         self.bind_address = bind_address
         self.max_pdu_size = max_pdu_size
+        self.allowed_ae_titles = allowed_ae_titles or []
         self.ae = None
         self.server_thread: Optional[threading.Thread] = None
         self.running = False
@@ -80,6 +82,14 @@ class MWLSCPService:
 
     def _handle_c_find(self, event):
         """Handle C-FIND request for Modality Worklist."""
+        # Validate requesting AE title against allowlist
+        if self.allowed_ae_titles:
+            requestor_ae = event.assoc.requestor.ae_title.decode() if isinstance(event.assoc.requestor.ae_title, bytes) else event.assoc.requestor.ae_title
+            if requestor_ae not in self.allowed_ae_titles:
+                logger.warning(f"C-FIND MWL rejected: AE title '{requestor_ae}' not in allowlist")
+                yield (0xC000, Dataset())  # Unable to process
+                return
+        
         logger.info(f"C-FIND MWL received from {event.assoc.requestor.ae_title}")
 
         # Parse the query dataset
@@ -105,16 +115,26 @@ class MWLSCPService:
         """
         with self._get_db() as db:
             # Build query for studies that need to be performed
-            # Status: borrador (draft) or dictado (completed by resident, awaiting review)
-            # These are studies that have been scheduled but not yet acquired/performed
+            # Status: recibido (pending review) or revisado (awaiting specialist approval)
             query = db.query(Study).join(Patient).join(User, Study.author_id == User.id).filter(
-                Study.status.in_([StudyStatus.BORRADOR, StudyStatus.DICTADO])
+                Study.status.in_([StudyStatus.RECIBIDO, StudyStatus.REVISADO])
             )
 
             # Apply filters from query dataset
             patient_name_filter = None
             if hasattr(query_ds, 'PatientName') and query_ds.PatientName:
-                patient_name = str(query_ds.PatientName).replace('*', '%').replace('?', '_')
+                patient_name = str(query_ds.PatientName)
+                # Validate PatientName to prevent wildcard DoS
+                if len(patient_name) > 128:
+                    logger.warning(f"MWL C-FIND rejected: PatientName too long ({len(patient_name)} chars)")
+                    yield (0xC000, Dataset())
+                    return
+                # Limit wildcards to prevent full table scan
+                if patient_name.count('*') + patient_name.count('?') > 2:
+                    logger.warning(f"MWL C-FIND rejected: Too many wildcards in PatientName")
+                    yield (0xC000, Dataset())
+                    return
+                patient_name = patient_name.replace('*', '%').replace('?', '_')
                 patient_name_filter = (Patient.first_name + ' ' + Patient.last_name).ilike(patient_name)
 
             if hasattr(query_ds, 'PatientID') and query_ds.PatientID:
@@ -172,8 +192,9 @@ class MWLSCPService:
         # Patient Identification
         ds.PatientName = f"{patient.last_name}^{patient.first_name}"
         ds.PatientID = patient.mrn
-        if patient.ci:
-            ds.OtherPatientIDs = patient.ci  # Cuban CI
+        # CI (Cuban national ID) removed from MWL response - not required for imaging procedure
+        # if patient.ci:
+        #     ds.OtherPatientIDs = patient.ci  # Cuban CI - REMOVED for privacy
         if patient.birth_date:
             ds.PatientBirthDate = patient.birth_date.strftime('%Y%m%d')
         ds.PatientSex = patient.sex or 'O'
@@ -240,7 +261,7 @@ class MWLSCPService:
         else:
             # Generate one if not set (should be set when study is created)
             import uuid
-            ds.StudyInstanceUID = f"1.2.840.113619.2.55.3.{uuid.uuid4().int & ((1<<64)-1)}"
+            ds.StudyInstanceUID = f"1.2.840.113619.2.55.3.{uuid.uuid4().int}"
 
         # Referenced Study Sequence (optional)
         ds.ReferencedStudySequence = [Dataset()]
@@ -315,12 +336,12 @@ def get_mwl_scp() -> MWLSCPService:
     return _mwl_scp_instance
 
 
-def start_mwl_scp(ae_title: str = "RADREPORT_MWL", port: int = 104, bind_address: str = "0.0.0.0"):
+def start_mwl_scp(ae_title: str = "RADREPORT_MWL", port: int = 104, bind_address: str = "127.0.0.1", allowed_ae_titles: Optional[List[str]] = None):
     """Start the MWL SCP service."""
     global _mwl_scp_instance
     if _mwl_scp_instance is not None:
         _mwl_scp_instance.stop()
-    _mwl_scp_instance = MWLSCPService(ae_title=ae_title, port=port, bind_address=bind_address)
+    _mwl_scp_instance = MWLSCPService(ae_title=ae_title, port=port, bind_address=bind_address, allowed_ae_titles=allowed_ae_titles)
     _mwl_scp_instance.start(background=True)
     return _mwl_scp_instance
 

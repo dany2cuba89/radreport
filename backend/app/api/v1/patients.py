@@ -50,6 +50,93 @@ async def list_patients(
     )
 
 
+@router.get("/duplicates")
+async def list_patient_duplicates(
+    limit: int = Query(30, ge=1, le=100),
+    offset: int = Query(0, ge=0),
+    db: AsyncSession = Depends(get_db),
+    current_user = Depends(get_current_active_user),
+):
+    """Detecta posibles pacientes duplicados por CI, teléfono o nombre + fecha de nacimiento."""
+    import re
+    import unicodedata
+
+    # Ignorar filas corruptas con id no textual (p.ej. importaciones PACS defectuosas)
+    result = await db.execute(select(Patient).where(func.typeof(Patient.id) == "text"))
+    patients = result.scalars().all()
+
+    def norm_text(value: Optional[str]) -> str:
+        if not value:
+            return ""
+        value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode("ascii")
+        value = re.sub(r"[^a-zA-Z0-9 ]", " ", value.lower())
+        return " ".join(value.split())
+
+    groups: dict = {}
+    for patient in patients:
+        # Omitir registros corruptos importados desde PACS que no cumplen el esquema
+        # (id no UUID, MRN excesivamente largo, etc.): no son ficheros operables desde la UI.
+        try:
+            p = PatientResponse.model_validate(patient)
+        except Exception:
+            continue
+
+        keys = []
+        if patient.ci and norm_text(patient.ci):
+            keys.append(("ci", f"CI: {patient.ci.strip()}", norm_text(patient.ci)))
+        phone_digits = re.sub(r"\D", "", patient.phone or "")
+        if len(phone_digits) >= 7:
+            keys.append(("phone", f"Teléfono: {phone_digits[-8:]}", phone_digits[-8:]))
+        name_key = f"{norm_text(patient.last_name)} {norm_text(patient.first_name)}".strip()
+        birth_year = patient.birth_date.year if patient.birth_date else 0
+        placeholder_names = {"desconocido n a", "desconocido", "n a", "sin nombre", "sin datos"}
+        if (
+            name_key
+            and birth_year > 1900
+            and name_key not in placeholder_names
+            and len(name_key) >= 5
+        ):
+            birth_key = patient.birth_date.date().isoformat()
+            keys.append(("name_birth", f"Nombre y fecha de nacimiento: {birth_key}", f"{name_key}|{birth_key}"))
+        for kind, label, key in keys:
+            bucket = groups.setdefault((kind, key), {"reason": kind, "label": label, "patients": {}})
+            bucket["patients"][str(p.id)] = p
+
+    # Una pareja puede coincidir por varios criterios: consolidar por conjunto de IDs
+    merged: dict = {}
+    for (kind, _key), bucket in groups.items():
+        ids = sorted(bucket["patients"].keys())
+        if len(ids) < 2:
+            continue
+        sig = "|".join(ids)
+        if sig not in merged:
+            merged[sig] = {
+                "id": sig,
+                "reasons": [],
+                "labels": [],
+                "patients": [bucket["patients"][i] for i in ids],
+            }
+        merged[sig]["reasons"].append(kind)
+        merged[sig]["labels"].append(bucket["label"])
+
+    priority_reason = {"ci": 0, "phone": 1, "name_birth": 2}
+    ordered = sorted(
+        merged.values(),
+        key=lambda g: (
+            min(priority_reason.get(r, 9) for r in g["reasons"]),
+            -len(g["patients"]),
+        ),
+    )
+    total_groups = len(ordered)
+    page_items = ordered[offset: offset + limit]
+    return {
+        "items": page_items,
+        "total_groups": total_groups,
+        "limit": limit,
+        "offset": offset,
+    }
+
+
 @router.get("/{patient_id}", response_model=PatientResponse)
 async def get_patient(
     patient_id: UUID,

@@ -12,8 +12,29 @@ sys.path.insert(0, '/media/dany/SALVAS/proyectos/radreport/backend')
 
 from app.services.xavia_dicom import get_xavia_client
 from app.database import SessionLocal
-from app.models import Study, Patient, StudyStatus, Modality
+from app.models import Study, Patient, User, StudyStatus, Modality, UserRole
+from app.auth import get_password_hash, get_settings
 from uuid import uuid4
+
+def get_or_create_system_user(db):
+    """Get or create the system user for sync operations."""
+    settings = get_settings()
+    system_user = db.execute(
+        select(User).where(User.username == settings.sync_system_username)
+    ).scalar_one_or_none()
+    if not system_user:
+        system_user = User(
+            username=settings.sync_system_username,
+            full_name="System Sync User",
+            role=UserRole.TECNICO,
+            hashed_password=get_password_hash(""),
+            is_active=True,
+            email="system@radreport.local",
+        )
+        db.add(system_user)
+        db.commit()
+        db.refresh(system_user)
+    return system_user
 
 def sync_recent_days(days_back: int = 2):
     """Sync studies from the last N days."""
@@ -39,6 +60,10 @@ def sync_recent_days(days_back: int = 2):
     
     db = SessionLocal()
     try:
+        # Get system user
+        system_user = get_or_create_system_user(db)
+        system_user_id = system_user.id
+        
         created = 0
         updated = 0
         errors = 0
@@ -101,7 +126,7 @@ def sync_recent_days(days_back: int = 2):
                     study = Study(
                         accession_number=accession_number or f'XAVIA-{uuid4().hex[:8]}',
                         patient_id=patient.id,
-                        author_id='3bbaaf73-d0d7-4be6-ad8e-7bf9fdf70cf5',
+                        author_id=system_user_id,
                         study_instance_uid=study_instance_uid,
                         modality=modality_enum,
                         study_description=xavia_study.get('study_description', ''),

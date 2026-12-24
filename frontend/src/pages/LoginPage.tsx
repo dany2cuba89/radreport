@@ -28,8 +28,8 @@ export function LoginPage() {
   } = useForm<LoginForm>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      username: "admin",
-      password: "admin123",
+      username: "",
+      password: "",
     },
   });
 
@@ -38,7 +38,7 @@ export function LoginPage() {
     try {
       await login(data);
       toast.success("Bienvenido a RadReport");
-      navigate("/dashboard");
+      navigate("/inicio", { replace: true });
     } catch (error: any) {
       toast.error(error.response?.data?.detail || "Credenciales inválidas");
     } finally {
@@ -49,32 +49,32 @@ export function LoginPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 via-white to-medical-light/20 px-4">
       <div className="w-full max-w-md">
-        <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+        <div className="bg-white rounded-2xl shadow-sm p-8 border border-slate-200/80">
           {/* Header */}
           <div className="text-center mb-8">
-            <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-primary-600 mb-4">
+            <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-medical-dark to-primary-700 mb-4 shadow-sm">
               <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
               </svg>
             </div>
-            <h1 className="text-2xl font-bold text-gray-900">RadReport</h1>
-            <p className="text-gray-500 mt-1">Sistema de Reporting Radiológico</p>
+            <h1 className="text-2xl font-bold text-slate-900">RadReport</h1>
+            <p className="text-slate-500 mt-1">Sistema de Reporting Radiológico</p>
           </div>
 
           {/* Form */}
           <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
             <div>
-              <label htmlFor="username" className="block text-sm font-medium text-gray-700 mb-1.5">
+              <label htmlFor="username" className="block text-sm font-medium text-slate-700 mb-1.5">
                 Usuario
               </label>
               <div className="relative">
-                <User className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5" />
+                <User className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5" />
                 <input
                   {...register("username")}
                   id="username"
                   type="text"
-                  className={`w-full pl-10 pr-4 py-2.5 border rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent ${
-                    errors.username ? "border-red-300" : "border-gray-200"
+                  className={`w-full h-11 pl-10 pr-4 rounded-xl border bg-white text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 ${
+                    errors.username ? "border-red-300" : "border-slate-200"
                   }`}
                   placeholder="admin"
                   autoComplete="username"
@@ -89,17 +89,17 @@ export function LoginPage() {
             </div>
 
             <div>
-              <label htmlFor="password" className="block text-sm font-medium text-gray-700 mb-1.5">
+              <label htmlFor="password" className="block text-sm font-medium text-slate-700 mb-1.5">
                 Contraseña
               </label>
               <div className="relative">
-                <Lock className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5" />
+                <Lock className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 w-5 h-5" />
                 <input
                   {...register("password")}
                   id="password"
                   type={showPassword ? "text" : "password"}
-                  className={`w-full pl-10 pr-12 py-2.5 border rounded-lg text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent ${
-                    errors.password ? "border-red-300" : "border-gray-200"
+                  className={`w-full h-11 pl-10 pr-12 rounded-xl border bg-white text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 ${
+                    errors.password ? "border-red-300" : "border-slate-200"
                   }`}
                   placeholder="••••••••"
                   autoComplete="current-password"
@@ -107,7 +107,7 @@ export function LoginPage() {
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-gray-600"
                 >
                   {showPassword ? <EyeOff size={20} /> : <Eye size={20} />}
                 </button>
@@ -123,16 +123,14 @@ export function LoginPage() {
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full py-2.5 bg-primary-600 text-white font-medium rounded-lg hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed transition-colors flex items-center justify-center gap-2"
+              className="btn-primary w-full justify-center h-11 disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isLoading ? <Loader2 size={20} className="animate-spin" /> : "Iniciar sesión"}
             </button>
           </form>
 
           {/* Footer info */}
-          <div className="mt-6 pt-6 border-t border-gray-100 text-center text-sm text-gray-500">
-            <p className="font-medium">Credenciales de prueba:</p>
-            <p className="font-mono text-xs bg-gray-50 px-2 py-1 rounded">admin / admin123</p>
+          <div className="mt-6 pt-6 border-t border-slate-100 text-center text-sm text-slate-500">
             <p className="mt-2 text-xs">Offline-first • HL7/DICOM • Firma digital</p>
           </div>
         </div>

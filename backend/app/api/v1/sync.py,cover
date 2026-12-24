@@ -1,0 +1,173 @@
+> from typing import List, Optional
+> from uuid import UUID
+> from datetime import datetime
+  
+> from fastapi import APIRouter, Depends, HTTPException, status
+> from sqlalchemy import select, func
+> from sqlalchemy.ext.asyncio import AsyncSession
+> from sqlalchemy.orm import selectinload
+  
+> from app.auth import get_current_active_user
+> from app.database import get_db
+> from app.models import Study, Template, Patient, OfflineQueue, User
+> from app.schemas import SyncRequest, SyncResponse, StudyResponse, TemplateResponse, PatientResponse
+  
+> router = APIRouter()
+  
+  
+> @router.post("", response_model=SyncResponse)
+> async def sync_offline_data(
+>     sync_request: SyncRequest,
+>     db: AsyncSession = Depends(get_db),
+>     current_user = Depends(get_current_active_user)
+> ):
+>     """Sync offline actions from client (PWA offline-first)"""
+!     synced = 0
+!     failed = 0
+!     synced_studies = []
+!     synced_templates = []
+!     synced_patients = []
+  
+!     for action in sync_request.actions:
+!         try:
+!             if action.action == "create_study":
+!                 study_data = action.payload
+!                 study = Study(**study_data)
+!                 db.add(study)
+!                 await db.flush()
+!                 synced_studies.append(study)
+  
+!             elif action.action == "update_study":
+!                 study_id = action.payload.get("id")
+!                 result = await db.execute(select(Study).where(Study.id == study_id))
+!                 study = result.scalar_one_or_none()
+!                 if study:
+!                     for k, v in action.payload.items():
+!                         if k != "id":
+!                             setattr(study, k, v)
+!                     synced_studies.append(study)
+  
+!             elif action.action == "create_patient":
+!                 patient_data = action.payload
+!                 patient = Patient(**patient_data)
+!                 db.add(patient)
+!                 await db.flush()
+!                 synced_patients.append(patient)
+  
+!             elif action.action == "update_patient":
+!                 patient_id = action.payload.get("id")
+!                 result = await db.execute(select(Patient).where(Patient.id == patient_id))
+!                 patient = result.scalar_one_or_none()
+!                 if patient:
+!                     for k, v in action.payload.items():
+!                         if k != "id":
+!                             setattr(patient, k, v)
+!                     synced_patients.append(patient)
+  
+!             elif action.action == "create_template":
+!                 template_data = action.payload
+!                 template = Template(**template_data)
+!                 db.add(template)
+!                 await db.flush()
+!                 synced_templates.append(template)
+  
+!             else:
+!                 failed += 1
+!                 continue
+  
+              # Log to offline queue as synced
+!             queue_entry = OfflineQueue(
+!                 user_id=current_user.id,
+!                 action=action.action,
+!                 payload=action.payload,
+!                 status="synced",
+!                 synced_at=datetime.utcnow(),
+!             )
+!             db.add(queue_entry)
+!             synced += 1
+  
+!         except Exception as e:
+!             failed += 1
+              # Log failed action
+!             queue_entry = OfflineQueue(
+!                 user_id=current_user.id,
+!                 action=action.action,
+!                 payload=action.payload,
+!                 status="failed",
+!                 retry_count=1,
+!                 error_message=str(e),
+!             )
+!             db.add(queue_entry)
+  
+!     await db.commit()
+  
+      # Return current server state for client to reconcile
+!     studies_q = select(Study).options(
+!         selectinload(Study.patient),
+!         selectinload(Study.radiologist),
+!         selectinload(Study.template)
+!     ).where(Study.radiologist_id == current_user.id).limit(100)
+!     templates_q = select(Template).where(Template.is_active == True).limit(50)
+!     patients_q = select(Patient).limit(200)
+  
+!     if sync_request.last_sync:
+!         studies_q = studies_q.where(Study.updated_at > sync_request.last_sync)
+!         templates_q = templates_q.where(Template.updated_at > sync_request.last_sync)
+!         patients_q = patients_q.where(Patient.updated_at > sync_request.last_sync)
+  
+!     studies_result = await db.execute(studies_q)
+!     templates_result = await db.execute(templates_q)
+!     patients_result = await db.execute(patients_q)
+  
+!     return SyncResponse(
+!         synced=synced,
+!         failed=failed,
+!         studies=[StudyResponse.model_validate(s) for s in studies_result.scalars().all()],
+!         templates=[TemplateResponse.model_validate(t) for t in templates_result.scalars().all()],
+!         patients=[PatientResponse.model_validate(p) for p in patients_result.scalars().all()],
+!     )
+  
+  
+> @router.get("/pending", response_model=List[dict])
+> async def get_pending_sync(
+>     db: AsyncSession = Depends(get_db),
+>     current_user = Depends(get_current_active_user)
+> ):
+>     """Get pending offline actions for current user"""
+>     result = await db.execute(
+>         select(OfflineQueue)
+>         .where(OfflineQueue.user_id == current_user.id, OfflineQueue.status == "pending")
+>         .order_by(OfflineQueue.created_at)
+>     )
+>     pending = result.scalars().all()
+>     return [
+>         {
+>             "id": str(p.id),
+>             "action": p.action,
+>             "payload": p.payload,
+>             "created_at": p.created_at.isoformat(),
+>         }
+>         for p in pending
+>     ]
+  
+  
+> @router.post("/retry/{queue_id}")
+> async def retry_sync_action(
+>     queue_id: UUID,
+>     db: AsyncSession = Depends(get_db),
+>     current_user = Depends(get_current_active_user)
+> ):
+>     """Retry a failed sync action"""
+>     result = await db.execute(
+>         select(OfflineQueue).where(OfflineQueue.id == queue_id, OfflineQueue.user_id == current_user.id)
+>     )
+>     queue_entry = result.scalar_one_or_none()
+>     if not queue_entry:
+>         raise HTTPException(status_code=404, detail="Acción no encontrada")
+  
+!     queue_entry.status = "pending"
+!     queue_entry.retry_count += 1
+!     queue_entry.error_message = None
+!     await db.commit()
+  
+!     return {"message": "Acción encolada para reintento"}

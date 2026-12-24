@@ -1,6 +1,7 @@
 from typing import List, Optional
 from uuid import UUID
 from datetime import datetime
+from pydantic import BaseModel, field_validator
 
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy import select, func
@@ -9,10 +10,71 @@ from sqlalchemy.orm import selectinload
 
 from app.auth import get_current_active_user
 from app.database import get_db
-from app.models import Study, Template, Patient, OfflineQueue, User
+from app.models import Study, Template, Patient, OfflineQueue, User, StudyStatus, Modality
 from app.schemas import SyncRequest, SyncResponse, StudyResponse, TemplateResponse, PatientResponse
 
 router = APIRouter()
+
+
+# Pydantic models for type coercion in sync actions
+class SyncStudyCreate(BaseModel):
+    accession_number: str
+    patient_id: UUID
+    study_instance_uid: Optional[str] = None
+    modality: str
+    study_description: Optional[str] = None
+    referring_physician: Optional[str] = None
+    study_date: Optional[str] = None
+    study_time: Optional[str] = None
+    body_part: Optional[str] = None
+    priority: int = 0
+    template_id: Optional[UUID] = None
+    author_id: Optional[UUID] = None
+
+    @field_validator('study_date', mode='before')
+    @classmethod
+    def parse_study_date(cls, v):
+        if v is None or v == '':
+            return None
+        if isinstance(v, str):
+            # Try multiple formats
+            for fmt in ('%Y-%m-%d', '%Y%m%d', '%d/%m/%Y'):
+                try:
+                    return datetime.strptime(v, fmt).date()
+                except ValueError:
+                    continue
+            raise ValueError(f"Invalid date format: {v}")
+        return v
+
+
+class SyncPatientCreate(BaseModel):
+    mrn: str
+    first_name: str
+    last_name: str
+    birth_date: Optional[str] = None
+    sex: str = 'O'
+    ci: Optional[str] = None
+
+    @field_validator('birth_date', mode='before')
+    @classmethod
+    def parse_birth_date(cls, v):
+        if v is None or v == '':
+            return None
+        if isinstance(v, str):
+            for fmt in ('%Y-%m-%d', '%Y%m%d', '%d/%m/%Y'):
+                try:
+                    return datetime.strptime(v, fmt).date()
+                except ValueError:
+                    continue
+            raise ValueError(f"Invalid date format: {v}")
+        return v
+
+
+class SyncTemplateCreate(BaseModel):
+    name: str
+    description: Optional[str] = None
+    specialty: Optional[str] = None
+    structure: dict = {}
 
 
 @router.post("", response_model=SyncResponse)
@@ -32,7 +94,13 @@ async def sync_offline_data(
         try:
             if action.action == "create_study":
                 study_data = action.payload
-                study = Study(**study_data)
+                # Validate and coerce types
+                study_validated = SyncStudyCreate(**study_data)
+                study_dict = study_validated.model_dump()
+                # Convert date strings to date objects
+                if study_dict.get('study_date') and isinstance(study_dict['study_date'], str):
+                    study_dict['study_date'] = study_validated.study_date
+                study = Study(**study_dict)
                 db.add(study)
                 await db.flush()
                 synced_studies.append(study)
@@ -49,7 +117,12 @@ async def sync_offline_data(
 
             elif action.action == "create_patient":
                 patient_data = action.payload
-                patient = Patient(**patient_data)
+                # Validate and coerce types
+                patient_validated = SyncPatientCreate(**patient_data)
+                patient_dict = patient_validated.model_dump()
+                if patient_dict.get('birth_date') and isinstance(patient_dict['birth_date'], str):
+                    patient_dict['birth_date'] = patient_validated.birth_date
+                patient = Patient(**patient_dict)
                 db.add(patient)
                 await db.flush()
                 synced_patients.append(patient)
@@ -66,7 +139,9 @@ async def sync_offline_data(
 
             elif action.action == "create_template":
                 template_data = action.payload
-                template = Template(**template_data)
+                # Validate and coerce types
+                template_validated = SyncTemplateCreate(**template_data)
+                template = Template(**template_validated.model_dump())
                 db.add(template)
                 await db.flush()
                 synced_templates.append(template)
@@ -104,9 +179,9 @@ async def sync_offline_data(
     # Return current server state for client to reconcile
     studies_q = select(Study).options(
         selectinload(Study.patient),
-        selectinload(Study.radiologist),
+        selectinload(Study.author),
         selectinload(Study.template)
-    ).where(Study.radiologist_id == current_user.id).limit(100)
+    ).where(Study.author_id == current_user.id).limit(100)
     templates_q = select(Template).where(Template.is_active == True).limit(50)
     patients_q = select(Patient).limit(200)
 

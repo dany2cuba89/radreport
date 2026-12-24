@@ -9,14 +9,14 @@ settings = get_settings()
 
 engine = create_async_engine(
     settings.database_url,
-    echo=settings.debug,
+    echo=settings.sql_echo,
     pool_pre_ping=True,
     pool_size=10,
     max_overflow=20,
 )
 
 # Sync engine for MWL SCP (runs in separate thread)
-sync_database_url = settings.database_url.replace("postgresql+asyncpg://", "postgresql+psycopg2://")
+sync_database_url = settings.database_url.replace("+aiosqlite", "").replace("postgresql+asyncpg://", "postgresql+psycopg2://")
 sync_engine = create_engine(sync_database_url, pool_pre_ping=True, pool_size=5, max_overflow=10)
 
 AsyncSessionLocal = async_sessionmaker(
@@ -54,9 +54,32 @@ def get_sync_db():
         db.close()
 
 
+def _migrate_schema(conn):
+    """Migraciones ligeras e idempotentes para bases de datos existentes."""
+    from sqlalchemy import inspect, text
+
+    inspector = inspect(conn)
+    if "studies" not in inspector.get_table_names():
+        return
+
+    columns = {col["name"] for col in inspector.get_columns("studies")}
+    if "review_notes" not in columns:
+        conn.execute(text("ALTER TABLE studies ADD COLUMN review_notes TEXT"))
+    if "author_signed_at" not in columns:
+        conn.execute(text("ALTER TABLE studies ADD COLUMN author_signed_at DATETIME"))
+    if "assignee_id" not in columns:
+        conn.execute(text("ALTER TABLE studies ADD COLUMN assignee_id CHAR(32)"))
+
+    # Flujo anterior -> flujo de 3 estados (recibido / revisado / aprobado)
+    conn.execute(text("UPDATE studies SET status = 'recibido' WHERE status IN ('borrador', 'dictado', 'devuelto')"))
+    conn.execute(text("UPDATE studies SET status = 'revisado' WHERE status IN ('en_revision')"))
+    conn.execute(text("UPDATE studies SET status = 'aprobado' WHERE status IN ('firmado', 'entregado')"))
+
+
 async def init_db():
     async with engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
+        await conn.run_sync(_migrate_schema)
 
 
 async def close_db():

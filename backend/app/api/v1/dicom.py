@@ -11,9 +11,10 @@ from app.services.mwl_scp import get_mwl_scp, start_mwl_scp, stop_mwl_scp
 from app.services.xavia_dicom import get_xavia_client
 from app.services.imedig_dicom import get_imedig_client
 from app.services.unified_dicom import get_unified_dicom_service
-from app.auth import get_current_active_user
+from app.auth import get_current_active_user, get_sync_system_user
 from app.database import get_db
 from app.models import User, UserRole
+from sqlalchemy import select
 
 logger = logging.getLogger(__name__)
 
@@ -30,7 +31,8 @@ async def get_current_user(current_user: User = Depends(get_current_active_user)
 class MWLConfig(BaseModel):
     ae_title: str = "RADREPORT_MWL"
     port: int = 104
-    bind_address: str = "0.0.0.0"
+    bind_address: str = "127.0.0.1"
+    allowed_ae_titles: List[str] = []
 
 
 class MWLStatusResponse(BaseModel):
@@ -65,6 +67,7 @@ def start_mwl_service(
         ae_title=config.ae_title,
         port=config.port,
         bind_address=config.bind_address,
+        allowed_ae_titles=config.allowed_ae_titles,
     )
     return {
         "message": "MWL SCP started",
@@ -200,6 +203,26 @@ def sync_from_pacs(
 
     db = SessionLocal()
     try:
+        # Get system user for sync operations
+        from app.auth import get_settings
+        settings = get_settings()
+        system_user = db.execute(
+            select(User).where(User.username == settings.sync_system_username)
+        ).scalar_one_or_none()
+        if not system_user:
+            system_user = User(
+                username=settings.sync_system_username,
+                full_name="System Sync User",
+                role=UserRole.TECNICO,
+                hashed_password=get_password_hash(""),
+                is_active=True,
+                email="system@radreport.local",
+            )
+            db.add(system_user)
+            db.commit()
+            db.refresh(system_user)
+        system_user_id = system_user.id
+
         created = 0
         updated = 0
         errors = 0
@@ -278,14 +301,14 @@ def sync_from_pacs(
                     study = Study(
                         accession_number=accession_number or f"PACS-{uuid4().hex[:8]}",
                         patient_id=patient.id,
-                        author_id=current_user.id,
+                        author_id=system_user_id,
                         study_instance_uid=study_instance_uid,
                         modality=modality_enum,
                         study_description=pacs_study.get('study_description', ''),
                         referring_physician=pacs_study.get('referring_physician', ''),
                         study_date=datetime.strptime(pacs_study['study_date'], '%Y%m%d') if pacs_study.get('study_date') else None,
                         study_time=pacs_study.get('study_time', ''),
-                        status=StudyStatus.BORRADOR,
+                        status=StudyStatus.RECIBIDO,
                     )
                     db.add(study)
                     created += 1
@@ -294,7 +317,8 @@ def sync_from_pacs(
                     # Update study info
                     study.patient_id = patient.id
                     study.study_description = pacs_study.get('study_description', '') or study.study_description
-                    study.referring_physician = pacs_study.get('referring_physician', '') or study.referring_physician
+                    if study.status != StudyStatus.APROBADO:
+                        study.referring_physician = pacs_study.get('referring_physician', '') or study.referring_physician
                     study.study_date = datetime.strptime(pacs_study['study_date'], '%Y%m%d') if pacs_study.get('study_date') else study.study_date
                     study.study_time = pacs_study.get('study_time', '') or study.study_time
                     updated += 1
@@ -413,6 +437,26 @@ def sync_from_xavia(
 
     db = SessionLocal()
     try:
+        # Get system user for sync operations
+        from app.auth import get_settings
+        settings = get_settings()
+        system_user = db.execute(
+            select(User).where(User.username == settings.sync_system_username)
+        ).scalar_one_or_none()
+        if not system_user:
+            system_user = User(
+                username=settings.sync_system_username,
+                full_name="System Sync User",
+                role=UserRole.TECNICO,
+                hashed_password=get_password_hash(""),
+                is_active=True,
+                email="system@radreport.local",
+            )
+            db.add(system_user)
+            db.commit()
+            db.refresh(system_user)
+        system_user_id = system_user.id
+
         created = 0
         updated = 0
         errors = 0
@@ -477,14 +521,14 @@ def sync_from_xavia(
                     study = Study(
                         accession_number=accession_number or f"XAVIA-{uuid4().hex[:8]}",
                         patient_id=patient.id,
-                        author_id=current_user.id,
+                        author_id=system_user_id,
                         study_instance_uid=study_instance_uid,
                         modality=modality_enum,
                         study_description=xavia_study.get('study_description', ''),
                         referring_physician=xavia_study.get('referring_physician', ''),
                         study_date=datetime.strptime(xavia_study['study_date'], '%Y%m%d') if xavia_study.get('study_date') else None,
                         study_time=xavia_study.get('study_time', ''),
-                        status=StudyStatus.BORRADOR,
+                        status=StudyStatus.RECIBIDO,
                     )
                     db.add(study)
                     created += 1
@@ -492,7 +536,8 @@ def sync_from_xavia(
                 else:
                     study.patient_id = patient.id
                     study.study_description = xavia_study.get('study_description', '') or study.study_description
-                    study.referring_physician = xavia_study.get('referring_physician', '') or study.referring_physician
+                    if study.status != StudyStatus.APROBADO:
+                        study.referring_physician = xavia_study.get('referring_physician', '') or study.referring_physician
                     study.study_date = datetime.strptime(xavia_study['study_date'], '%Y%m%d') if xavia_study.get('study_date') else study.study_date
                     study.study_time = xavia_study.get('study_time', '') or study.study_time
                     updated += 1
@@ -609,6 +654,26 @@ def sync_from_imedig(
 
     db = SessionLocal()
     try:
+        # Get system user for sync operations
+        from app.auth import get_settings
+        settings = get_settings()
+        system_user = db.execute(
+            select(User).where(User.username == settings.sync_system_username)
+        ).scalar_one_or_none()
+        if not system_user:
+            system_user = User(
+                username=settings.sync_system_username,
+                full_name="System Sync User",
+                role=UserRole.TECNICO,
+                hashed_password=get_password_hash(""),
+                is_active=True,
+                email="system@radreport.local",
+            )
+            db.add(system_user)
+            db.commit()
+            db.refresh(system_user)
+        system_user_id = system_user.id
+
         created = 0
         updated = 0
         errors = 0
@@ -673,14 +738,14 @@ def sync_from_imedig(
                     study = Study(
                         accession_number=accession_number or f"IMEDIG-{uuid4().hex[:8]}",
                         patient_id=patient.id,
-                        author_id=current_user.id,
+                        author_id=system_user_id,
                         study_instance_uid=study_instance_uid,
                         modality=modality_enum,
                         study_description=imedig_study.get('study_description', ''),
                         referring_physician=imedig_study.get('referring_physician', ''),
                         study_date=datetime.strptime(imedig_study['study_date'], '%Y%m%d') if imedig_study.get('study_date') else None,
                         study_time=imedig_study.get('study_time', ''),
-                        status=StudyStatus.BORRADOR,
+                        status=StudyStatus.RECIBIDO,
                     )
                     db.add(study)
                     created += 1
@@ -688,7 +753,8 @@ def sync_from_imedig(
                 else:
                     study.patient_id = patient.id
                     study.study_description = imedig_study.get('study_description', '') or study.study_description
-                    study.referring_physician = imedig_study.get('referring_physician', '') or study.referring_physician
+                    if study.status != StudyStatus.APROBADO:
+                        study.referring_physician = imedig_study.get('referring_physician', '') or study.referring_physician
                     study.study_date = datetime.strptime(imedig_study['study_date'], '%Y%m%d') if imedig_study.get('study_date') else study.study_date
                     study.study_time = imedig_study.get('study_time', '') or study.study_time
                     updated += 1

@@ -12,7 +12,7 @@ from app.database import get_db
 from app.models import AuditLog, User, UserRole
 from app.schemas import AuditLogResponse
 
-router = APIRouter(prefix="/audit", tags=["audit"])
+router = APIRouter(tags=["audit"])
 
 
 @router.get("", response_model=List[AuditLogResponse])

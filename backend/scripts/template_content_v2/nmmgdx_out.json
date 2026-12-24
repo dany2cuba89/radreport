@@ -1,0 +1,272 @@
+{
+ "252520e0810c4b2e913c8b553252751b": {
+  "technique": "Radiografía panorámica dental (ortopantomografía) con equipo rotacional de ranura estrecha; paciente de pie con plano de Frankfurt paralelo al suelo y mordida en bloque posicionador; exposición 70-85 kVp, 8-12 mA, colimación vertical de 0.5 mm y tiempo de barrido 12-16 s, cubriendo maxilar, mandíbula, ATM y tercios medios faciales.",
+  "findings": "Dentición [presente/parcial/ausente] con [n] piezas; terceros molares [incluidos/erupcionados/ausentes] y su relación con seno maxilar y conducto mandibular. Hueso alveolar con altura y densidad [conservada/disminuida] en [ubicación]. Senos maxilares [neumatizados/opacificados]; piso nasal y tabique [sin alteraciones/desviados]. Cóndilos y ATM simétricos con [normalidad/aplanamiento]. No se identifican [lesiones osteolíticas/radiopacidades] en [zona].",
+  "impression": "Hallazgos dentarios y maxilofaciales compatibles con [dentición sana / caries y enfermedad periodontal / terceros molares retenidos / quiste o lesión ósea], sin evidencia de [fractura/lesión agresiva].",
+  "recommendations": "Correlacionar con exploración clínica odontológica; derivar a [odontología/endodoncia/cirugía maxilofacial] para [manejo de caries/extracción de terceros molares]; considerar [TC de haz cónico o periapical] si el hallazgo no es concluyente."
+ },
+ "a318c6000c80422ba85cb1baee8ab841": {
+  "technique": "Radiografía intraoral con sensor digital de 16-18 mm; según región: periapical con técnica del paralelismo o bisectriz y cono de 40 cm (70 kVp, 7-10 mA), interproximal con aleta o posicionador y angulación horizontal de 10-15° para coronas de premolares y molares, u oclusal de maxilar o mandíbula con película de 57x76 mm y haz perpendicular al plano oclusal (65-70 kVp).",
+  "findings": "Coronas y restauraciones [en buen estado/defectuosas]; caries [interproximales/oclusales] en [diente]. Cámaras pulpares y conductos [normales/obturados con material radiopaco] hasta [ápice]. Espacio del ligamento periodontal [uniforme/ensanchado] en [pieza]; lámina dura [íntegra/interrumpida]. Hueso alveolar con pérdida de altura [leve/moderada] en [sector]. Ápices sin [rarefacción periapical/granuloma].",
+  "impression": "Diagnóstico dental compatible con [caries proximal / periodontitis apical crónica / periodontitis leve-moderada / pieza con tratamiento endodóntico correcto]; [sin signos de infección activa / absceso apical crónico].",
+  "recommendations": "Iniciar tratamiento [restaurador/endodóntico] en [diente]; control radiográfico [a los 6-12 meses] del tratamiento endodóntico; valorar [exodoncia/ferulización] según clínica periodontal."
+ },
+ "d99b501b6241453f9736bf059f314ede": {
+  "technique": "Toma intraoral calibrada por pieza: periapical con receptor digital tamaño 2 y guía de angulación individualizada para evitar elongación; interproximal de aleta horizontal para espacio interproximal de premolares y molares; oclusal con proyección axial o de 65° para descartar litiasis salival, fístula o lesión palatina. Mínima distancia y dosis (60-70 kVp, 0.1-0.2 s).",
+  "findings": "Se evalúa pieza [número]: obturación [radiopaca/adaptada] sin caries recurrente. Conducto [único/múltiple] con relleno [homogéneo/heterogéneo] y [extensión/defecto] a [mm] del ápice. Ligamento periodontal y lámina dura [conservados/engrosados]; [sin/con] radiolucidez periapical de [mm]. Nivel óseo interproximal [conservado] con crestas [agudas/redondeadas]. No hay [restos radiculares/estallido cortical].",
+  "impression": "Pieza [número] con [tratamiento endodóntico satisfactorio / periodontitis apical / caries proximal]; [se descarta] [fractura radicular/lesión periapical activa].",
+  "recommendations": "Mantener [control clínico] y radiografía periapical comparativa [en 6-12 meses]; si persiste dolor o radiolucidez, reevaluar con [CBCT de alta resolución]; profilaxis antibiótica según indicación antes de procedimientos."
+ },
+ "5ddfaa18bd4b43c99f15b9a73e43ffd9": {
+  "technique": "Ortopantomografía con paciente en bipedestación, posición de Crickitt o Clark corregida, centrado por plano intercomisural y línea media con láser; foco 0.5 mm, 70-85 kVp, 10-14 mA, tiempo 14-18 s; se solicitan además proyecciones periapical/oclusal si se requiere evaluación de piezas concretas.",
+  "findings": "Patrón eruptivo [mixto/adulto] con [n] gérmenes dentarios y terceros molares [en desarrollo/impactados]. Relación sagital y transversal [clase I/II/III] y línea media [coincidente/desviada] en [mm]. Ramas y cuerpo mandibular [simétricos/asimétricos]; cóndilos [íntegros]. Senos maxilares [libres] y senos [patológicos] no. No se observan [imágenes quísticas/radiopacidades] en [maxilar/mandíbula].",
+  "impression": "Radiografía panorámica compatible con [estadío de dentición mixta/terceros molares impactados/maloclusión]; sin [lesión ósea relevante/fractura].",
+  "recommendations": "Planificar [ortodoncia/exodoncia de terceros molares/cirugía ortognática] con estudio [cefalométrico y modelos digitales]; repetir panorámica [a los 12-18 meses] si se vigila erupción de terceros molares."
+ },
+ "9a5a150a9df7431faa7f80d19dacefed": {
+  "technique": "Estudio de piezas dentarias con interproximales bilateral de aleta para premolares y molares y periapicales de piezas sintomáticas; receptor digital con posicionador Rinn, haz perpendicular al receptor, tiempo de exposición [0.08-0.25 s], 60-70 kVp; revisión sistemática de todas las piezas de la boca.",
+  "findings": "Dentición con [número] piezas y [restauraciones]. Se identifican radiolucideces interproximales compatibles con caries en [pieza/cara] [sin/superando] la unión amelodentinaria; [no] hay compromiso pulpar. Restauraciones [adaptadas/sobreextendidas] en [pieza]. Espacio periodontal [normal] y hueso crestal [sin pérdida significativa/ con pérdida horizontal leve]. No [lesiones periapicales/ radiopacidades sospechosas].",
+  "impression": "Enfermedad odontológica con [caries proximales múltiples / lesión no cavitada] en [piezas]; [sin/sí] signos de pulpitis o compromiso periapical.",
+  "recommendations": "Plan de [restauraciones conservadoras / sellantes / fluoroterapia]; higiene y cepillado; control interproximal [a los 6-12 meses] y verificación clínica de lesiones equívocas antes de restaurar."
+ },
+ "09acd4100fe5430ab53e548a5e32e045": {
+  "technique": "Galactografía (ductografía) bajo fluoroscopía/estereotaxia con cateterización del pezón [lado y orificio], inyección lenta de contraste iodado hidrosoluble 0.2-1.0 mL hasta repleción de un conducto; proyecciones CC, MLO, lateral y magnificación, sin compresión excesiva; imagen post-evacuación si se tolera.",
+  "findings": "Replenización del conducto [único/múltiple] en [cuadrante], con dilatación [leve/moderada] de [mm] de calibre y ramificación [regular/irregular]. Se identifica [defecto de repleción/deformación/fístula] en [localización], sin [extravasación/rotura]. Conducto principal [opacificado] hasta la desembocadura. No se observan [lesión sólida/realce] en [zona].",
+  "impression": "Galactografía compatible con [ectasia ductal / papiloma intraductal / carcinoma in situ / descarte de lesión]; hallazgo [benigno/sospechoso] en [conducto].",
+  "recommendations": "Correlación con [citología de secreción/ecografía/RM mamaria]; si el defecto de repleción persiste, valorar [ductoscopia o exéresis quirúrgica del conducto] y estudio anatomopatológico."
+ },
+ "be1fb0a11d494700b56444318ba4a7bc": {
+  "technique": "Tomosíntesis mamaria bilateral (o unilateral) en incidencias CC y MLO con barrido angular de 15-50°, reconstrucciones de 1 mm y sección sintetizada 2D; compresión moderada, 25-32 kVp con ánodo W/Rh; interpretación multiplanar junto con composición de densidad mamaria.",
+  "findings": "Mamas [simétricas/asimétricas] con densidad [a/b/c/d] y cambios [fibroquísticos]. En [cuadrante] se aprecia [nódulo/distorsión arquitectural] de [mm], márgenes [circunscritos/espiculados], realce [no valorable]; en tomosíntesis se confirma [persistencia/desaparición] de la sumación. Microcalcificaciones [grupo/sector] con morfología [redondas/pleomórficas] y distribución [difusa/segmentaria]. Piel y complejo areola-pezón [normales/retracción].",
+  "impression": "Hallazgo mamario [BI-RADS 0/1/2/3/4A-4C/5]; [distorsión/calcificaciones sospechosas/nódulo] en [mama] que [requiere/descarta] evaluación histológica.",
+  "recommendations": "Si BI-RADS 3, seguimiento con tomosíntesis a los [6 y 12-24 meses]; si BI-RADS 4-5, [biopsia con aguja gruesa asistida por vacío guiada por estereotaxia] y marcador; correlacionar [RM si discordancia]."
+ },
+ "748df0e94e4449f8ad9d1de1f8452923": {
+  "technique": "Mamografía bilateral de tamizaje/diagnóstico en proyecciones craneocaudal (CC) y mediolateral oblicua (MLO) con compresión selectiva, tubo de Mo/Rh (25-30 kVp), colimación al parénquima; adicional [magnificación/spot] en mama [derecha/izquierda] si hallazgo dudoso; comparación con estudio previo.",
+  "findings": "Densidad mamaria [a/b/c/d] (BI-RADS) de distribución [simétrica]. Parénquima con [nódulos circunscritos estables/distribución fibroglandular]. Se identifica [nódulo de mm con márgenes circunscritos / microcalcificaciones agrupadas] en [cuadrante/superior externo] de mama [D/I]; no hay [distorsión arquitectural/retracción cutánea]. Axilas con [adenopatías/lipomas]; piel [íntegra].",
+  "impression": "Mamografía bilateral compatible con [BI-RADS 1: negativa / BI-RADS 2: hallazgos benignos / BI-RADS 0: incompleta] con [nódulo benigno/calcificaciones distróficas] estables.",
+  "recommendations": "Seguimiento con mamografía [anual/bienal] según riesgo y densidad; si BI-RADS 0, completar [proyecciones adicionales y ecografía]; mantener comparación con estudios previos."
+ },
+ "1023854936d6470f9185ffaf011ce44d": {
+  "technique": "Biopsia por aguja fina (BAAF) guiada por estereotaxia digital en mesa prona/sentada, con compresión fenestrada y localización en pares de proyección ±15°; ventana de 5x5 mm, aguja 20-22G, 3-5 pases de aspiración en [mama], clip metálico y radiografía de verificación; control post-procedimiento.",
+  "findings": "Lesión diana en [cuadrante] de mama [D/I], [microcalcificaciones agrupadas / nódulo] de [mm], diana confirmada en [coordenadas x/y/z]. Se obtuvieron muestras [adecuadas/insuficientes], colocándose clip [en la lesión/a 1 mm]. Radiografía de espécimen [confirma/no confirma] representatividad. Sin [hematoma/reacción] relevante.",
+  "impression": "BAAF estereotáctica de [lesión] BI-RADS [4/5] en [mama] completada, con [muestra representativa / discordancia] para estudio citológico; clip localizador [presente].",
+  "recommendations": "Correlacionar resultado citológico con imagen: [benigno concordante → seguimiento a 6 meses]; [discordante/atipia → biopsia con aguja gruesa o quirúrgica]. Cuidados locales [24-48 h]; si masa palpable reevaluar."
+ },
+ "3240b4b37ff74b4db20705443a62fd54": {
+  "technique": "Biopsia asistida por vacío (BAV) guiada por estereotaxia con aguja de 8-11G, compresión y localización en proyecciones oblicuas ±15°, adquisición de múltiples muestras por rotación del dispositivo y aspiración continua; clip metálico post-extracción, radiografía de especímenes por contenedor y control con mamografía.",
+  "findings": "Diana [microcalcificaciones/nódulo] de [mm] en [cuadrante] de mama [D/I], correctamente centrada. Se obtuvieron [n] cilindros con [calcio visible/lesión en espécimen] y clip liberado [en el lecho]. Mamografía de control: [clip bien posicionado/junto a diana]; [sin signos de sangrado significativo/complicación]. Cavidad de biopsia [pequeña].",
+  "impression": "BAV estereotáctica de lesión [BI-RADS 4/5] completada con [representatividad de calcio/lesión] y clip en [localización]; pendiente [anatomía patológica].",
+  "recommendations": "Revisión de resultados a las [24-48 h] y concordancia radiopatológica; seguimiento mamográfico [a los 6 y 12 meses] del sitio de biopsia por clip; [no se requiere] cirugía si benigno concordante."
+ },
+ "0772e1c40d15481bb09fc4409cdb7c27": {
+  "technique": "Mamografía [bilateral/unilateral] con incidencias CC y MLO, tomosíntesis y proyecciones de localización [mama operada] con comparación con estudios seriados; evaluación de lecho quirúrgico, piel, tejido subcutáneo y axila; compresión cautelosa sobre cicatriz y zona radiada.",
+  "findings": "En mama [D/I] cambios post-[cirugía/radioterapia]: cicatriz lineal en [cuadrante], distorsión arquitectural del lecho [estable/aumentada] de [mm], engrosamiento cutáneo y trabecular [leve/moderado], edema [presente/ausente]. Calcificaciones distróficas [benignas] en zona tratada; no se identifica [masa/realce patológico] nueva. Axila [sin adenopatías patológicas] / cambios [post-linfadenectomía]. Mama contralateral [BI-RADS 2].",
+  "impression": "Cambios post-quirúrgicos y post-radioterapia en mama [D/I] compatibles con [BI-RADS 2/3], sin evidencia de [recidiva/local]; [distorsión estable de lecho].",
+  "recommendations": "Seguimiento clínico y mamográfico [cada 6-12 meses durante 2-3 años y luego anual]; si aumenta la distorsión o aparece nódulo, [biopsia guiada]; correlacionar [RM/ecografía] ante sospecha."
+ },
+ "b13072d291424a21b85f617b2d464c1c": {
+  "technique": "Mamografía unilateral dirigida de mama [derecha/izquierda] con proyecciones CC y MLO completas, compresión y foco al cuadrante de interés; se añaden [magnificación/spot] si se requiere; comparación con estudio contralateral previo. Se realizan [proyecciones adicionales] según hallazgo.",
+  "findings": "Mama evaluada [D/I] con densidad [b/c/d]. Hallazgo dominante: [nódulo/mm, cuadrante, márgenes] con [microcalcificaciones] asociadas. [No] hay distorsión arquitectural, retracción ni engrosamiento cutáneo. Se compara con estudio del [fecha]: [estable/aumento de tamaño]. Axila ipsilateral [sin adenopatías sospechosas].",
+  "impression": "Estudio mamario unilateral de mama [D/I] que corresponde a [BI-RADS 1/2/3/4/5]; [nódulo/calcificaciones] en [localización] [de aspecto benigno/sospechoso].",
+  "recommendations": "Manejo según [BI-RADS 3: control a 6 meses]; [BI-RADS 4-5: biopsia guiada por imagen]. Completar [mamografía de mama contralateral] para tamizaje integral."
+ },
+ "91d2591531ab4fbea454c6e96bc172f8": {
+  "technique": "Mamografía con contraste (CEM) con doble energía: adquisición sobrealimentada y de sustracción en CC y MLO a los 2 min tras contraste iodado IV (1.5 mL/kg, 750 mgI/mL); compresión y colimación; mapa de realce y evaluación de fondo parenquimatoso, con comparación con mamografía convencional/tomosíntesis.",
+  "findings": "Mama [D/I] con [realce no masivo / realce masivo] en [cuadrante], de [mm], con morfología [focal/regional/segmentaria] y patrón [homogéneo/heterogéneo]; [no] hay realce en mama contralateral. Fondo parequimal [suprimido correctamente]. Se aprecia [realce en cicatriz / artefacto de sustracción] en [zona]. Axila [sin realce patológico].",
+  "impression": "CEM con [realce sospechoso/benigno] en [localización], [BI-RADS 4/5 / 2/3]; [descarta/confirma] neoplasia oculta en mama densa.",
+  "recommendations": "Si realce [sospechoso], programar [biopsia guiada por CEM o RM] y correlación histológica; si [realce benigno], control [mamográfico a 12 meses]; evitar en [embarazo/insuficiencia renal grave/alergia al yodo]."
+ },
+ "485008db5b8a4f75bd95aa9143dbf645": {
+  "technique": "Proyecciones mamográficas adicionales guiadas por hallazgo: incidencia exagerada CC (XCCL) con rotación del ángulo [15-20°], rollo [medial/lateral] de 20-30°, proyección tangencial, compresión focal (spot) y magnificación [1.5-1.8x] en mama [D/I], con kVp adaptado y colimación.",
+  "findings": "En [cuadrante] de mama [D/I] se estudia [nódulo/asimetría/calcificaciones] de [mm]. Con proyección exagerada se confirma [hallazgo en plano lateral/medial]; con rollo [se desplaza/junto a pezón] indicando [sumación/lesión real]. En compresión focal [persiste/disminuye] la lesión. Calcificaciones [redondas/benignas / pleomórficas] agrupadas [n]. No [distorsión asociada].",
+  "impression": "Proyecciones adicionales que caracterizan [nódulo/asimetría] en [mama] como [BI-RADS 2/3/4]; [sumación descartada/lesión real].",
+  "recommendations": "Si se confirma [BI-RADS 3], control a [6 meses] en proyección adicional; si [BI-RADS 4-5], biopsia guiada; [guardar comparativa] para seguimiento."
+ },
+ "16d138f097734eee914645b87bf8e2e7": {
+  "technique": "Mamografía bilateral con implantes mamarios mediante técnica de Eklund (desplazamiento posterior de la prótesis y compresión del tejido nativo) más proyecciones con implante incluido en CC y MLO (4 por mama), con compresión controlada; evaluación de integridad del implante y del parénquima adyacente.",
+  "findings": "Prótesis [subglandulares/subpectorales] en mama [D/I], con contorno [íntegro/plegado], sin [signos de rotura intracapsular/extracapsular] evidentes. Tejido mamario nativo [sin nódulos/lesión] en [cuadrante]. Calcificaciones capsulares [finas/gruesas] en [zona]. Axilas [sin adenopatías]. Nota: la RM sería más sensible para rotura.",
+  "impression": "Mamografía con implantes sin [nódulo sospechoso/rotura mamográficamente detectable]; [BI-RADS 1/2]; recomendación de [complemento con RM si sospecha de rotura].",
+  "recommendations": "Si sospecha de rotura o dolor, solicitar [RM de mama con secuencias de implante]; continuar tamizaje con [Eklund] anual/bienal y correlacionar con [ecografía]."
+ },
+ "b16f5268a1944e4fa602acb795c78bbd": {
+  "technique": "Vaciamiento gástrico: Tc-99m azufre coloidal o DTPA en comida sólida estandarizada, imágenes en 0, 1, 2 y 4 h en campo gástrico. Tránsito intestinal: Tc-99m coloide con imágenes seriadas. Reflujo: Tc-99m pertecnetato en leche o jugo. Meckel: pertecnetato 5-10 mCi con imágenes dinámicas 60 min y SPECT/TC. Sangrado: eritrocitos marcados 20 mCi en 4-6 h.",
+  "findings": "Vaciamiento gástrico: retención a [1, 2, 4 h] de [%/ %/ %], compatible con [normal/retraso leve/retraso]. Tránsito intestinal: llegada a ciego en [h], sin [obstrucción/estasis]. Reflujo: se observa [ascenso de actividad/ sin reflujo]. Meckel: se identifica [foco ectópico/ ausencia]. Sangrado: [extravasación en asa/ sin sitio]. Mucosa gástrica [sin/ con] ectopia.",
+  "impression": "Estudio GI compatible con [gastroparesia/ vaciamiento normal / obstrucción parcial / reflujo gastroesofágico / divertículo de Meckel / sangrado digestivo activo]; [correlacionar con clínica].",
+  "recommendations": "Si gastroparesia, ajustar [dieta/eritromicina/metoclopramida] y evaluar [diabetes]; si Meckel, [cirugía]; si sangrado, [angiografía/endoscopia] según hemodinamia; repetir [estudio] si la clínica persiste."
+ },
+ "ead8a89ea3b8456caaebf334540bfc61": {
+  "technique": "Perfusión cerebral con Tc-99m ECD o HMPAO 20-30 mCi IV, SPECT en reposo a los 30-60 min. DAT-SPECT con I-123 ioflupano 3-5 mCi IV, imágenes 3-6 h. PET amiloide con F-18 florbetapir 10 mCi IV, adquisición 30-50 min post; reconstrucción y comparación con TC/RM.",
+  "findings": "Perfusión: [hipoperfusión/normoperfusión] cortico-subcortical de predominio [temporoparietal/frontotemporal/occipital], con [preservación/afectación] de ganglios basales y cerebelo. DAT-SPECT: captación estriatal [asimétrica/ausente] con putamen [D/I] [disminuido/normal] y caudado [conservado]. Amiloide PET: [captación cortical difusa positiva/negativa] en [regiones].",
+  "impression": "Hallazgos compatibles con [patrón de enfermedad de Alzheimer / demencia frontotemporal / degeneración nigroestriatal / DaT-SPECT anormal o normal / amiloidosis cerebral negativa o positiva].",
+  "recommendations": "Correlacionar con [neuropsicología/neurología/depresión]; si DaT anormal, evaluar [trastorno parkinsoniano]; si amiloide positivo, considerar [proceso tau/PET o genética]; no modificar tratamiento sin [evaluación especializada]."
+ },
+ "b5de0579d2f34194a538f8b6e6628a81": {
+  "technique": "Evaluación gastrointestinal secuencial: vaciamiento gástrico de sólidos con Tc-99m azufre coloidal 500 µCi en comida; tránsito intestinal con Tc-99m coloide; reflujo gastroesofágico con Tc-99m DTPA/pertecnetato por sonda; hemorragia digestiva con Tc-99m eritrocitos marcados 20-25 mCi e imágenes abdominales 60-90 min + SPECT/TC; Meckel con Tc-99m pertecnetato 5-10 mCi.",
+  "findings": "Retención gástrica a las 4 h de [n]% (normal <10%); t1/2 de vaciamiento [min]. Tránsito: actividad en [íleon/colon] sin [dilatación/obstrucción]. Reflujo: [ascenso de actividad a esófago en reposo/estímulo]. Meckel: [foco hipercaptante en flanco derecho/fosa ilíaca / ausencia]. Sangrado: [extravasación intraluminal en yeyuno/colon/ no visualizado].",
+  "impression": "Resultados que indican [vaciamiento gástrico enlentecido / tránsito intestinal normal / reflujo patológico / divertículo de Meckel / hemorragia digestiva activa en localización].",
+  "recommendations": "Discutir con [gastroenterología]: si vaciamiento lento, [medidas dietéticas y proquinéticos]; si sangrado, [endoscopia/angio-TC]; si Meckel positivo, [resección quirúrgica]; considerar [repetir prueba] con [diuresis/otro radiofármaco]."
+ },
+ "c19e56a8fd604d30a93d41acd662e437": {
+  "technique": "Gammagrafía hepatosplénica con Tc-99m azufre coloidal 3-5 mCi IV (imágenes planares anterior/posterior, SPECT/TC a los 15-20 min) y/o glóbulos rojos marcados con Tc-99m [in vivo/vitro] 20-25 mCi para pool sanguíneo y hemangioma; adquisición dinámica precoz y tardía a 1-2 h.",
+  "findings": "Hígado de tamaño [normal/aumentado], con captación de coloide [homogénea/heterogénea] y [defectos focales/frío] en [segmento]. Bazo con captación [normal/aumentada] y [índice/hiperesplenismo]. Médula ósea [sin captación patológica / aumentada]. En RBC: [lesión con relleno centrípeto / pool sanguíneo] en [segmento], compatible con [hemangioma / hiperplasia nodular focal]. No [ascitis/derrame].",
+  "impression": "Gammagrafía hepatosplénica compatible con [hemangioma hepático / hiperplasia nodular focal / enfermedad difusa / bazo normal o hiperfuncionante]; [clasificación sin hallazgo maligno].",
+  "recommendations": "Correlacionar con [ecografía/TC/RM]; hemangioma típico [no requiere seguimiento] o control [ecográfico a 6-12 meses] si dudas; si hiperesplenismo, evaluar [hematología]."
+ },
+ "6e3a4ca7527245798c7d941e38a576af": {
+  "technique": "Estudio dirigido de hemangioma hepático con glóbulos rojos autólogos marcados con Tc-99m (20-25 mCi IV): fase dinámica de perfusión, imágenes planares [anterior/posterior] y SPECT/TC a los 60-120 min; comparación con estudio morfológico.",
+  "findings": "Lesión focal en segmento [II/IV/VIII] de [mm], hipoatenuante en TC, que en fase de perfusión muestra [hipocaptación/isocaptación] y en fase tardía presenta [relleno centrípeto progresivo hasta hacerse hipercaptante respecto al hígado]. Bazo y médula [sin captación anómala]. No [ascitis/derrame].",
+  "impression": "Patrón gammagráfico típico de [hemangioma hepático] en segmento [zona], sin [signos de malignidad]; [confirma] diagnóstico no invasivo.",
+  "recommendations": "No requiere [seguimiento] si es típico y asintomático; control con [ecografía/TC] en [6-12 meses] si duda o crecimiento; evitar [biopsia percutánea] por riesgo hemorrágico."
+ },
+ "fd6891e2cb0a4500a33a6a79c2fc8055": {
+  "technique": "Leucocitos autólogos marcados con Tc-99m HMPAO (20-30 mCi) o In-111 oxina (0.5 mCi) obtenidos por venopunción y separación; imágenes planares y SPECT/TC a las 2-4 h y 24 h; opcional médula ósea con Tc-99m coloide o antigranulocitos marcados para diferenciar infección de médula activa.",
+  "findings": "En [región/segmento], se observa [captación focal intensa] que [aumenta/persiste] en imágenes tardías, compatible con proceso infeccioso/inflamatorio. No se identifica [acumulación en bacteremia/endocarditis]. Comparado con médula ósea: [captación discordante / concordante]. Tejidos blandos [sin extensión]. Prótesis [sin aflojamiento séptico / con signos dudosos].",
+  "impression": "Estudio con leucocitos marcados [positivo para infección en localización / negativo]; [se descarta] osteomielitis o infección de prótesis.",
+  "recommendations": "Si positivo, correlacionar con [hemocultivos/cultivo/RM] y manejo [antibiótico/cirugía]; si negativo y alta sospecha, considerar [FDG-PET/TC o repetir a las 24 h]."
+ },
+ "cabdcb9a97ee47a2997c25305c27f252": {
+  "technique": "Estudio de infección/inflamación con Tc-99m ciprofloxacina 20-25 mCi IV (imágenes 3-6 h y 24 h), I-123 MIBG 3-5 mCi (imágenes 24 h) o F-18 FDG-PET/TC 5-10 mCi con adquisición 60 min; SPECT/TC de la región de interés y correlación con TC/RM.",
+  "findings": "En [localización, p. ej. columna lumbar/rodilla/prótesis], captación [focal/heterogénea] en [aguja ciprofloxacina/MIBG/FDG], de [intensidad]. Ciprofloxacina [acumula en tejido infectado] con [índice lesión/fondo]; MIBG [que en infección bacteriana puede ser positivo]. FDG: [área hipermetabólica en cuerpo vertebral/disco/partes blandas] con SUVmax [x], compatible con [espondilodiscitis/osteomielitis/prótesis infectada].",
+  "impression": "Hallazgos [positivos] para [infección osteoarticular / espondilodiscitis / fiebre de origen desconocido]; [alternativa: inflamación estéril/postquirúrgica].",
+  "recommendations": "Correlacionar con [PAAF/hemocultivos/RM]; si prótesis infectada, valorar [recambio en dos tiempos]; si FDG difuso, buscar [foco primario/vasculitis]."
+ },
+ "efcd66238bd246378df4ee28222783cf": {
+  "technique": "Linfocintigrafía con Tc-99m nanocoloide de albúmina humana 0.1-0.5 mCi inyectado por vía intradérmica/peritumoral en 4 puntos alrededor de [lesión] o en espacios interdigitales; adquisición dinámica 1 min x 30, estática tardía y SPECT/TC para ganglio centinela/linfadenias; marcación cutánea.",
+  "findings": "Se identifica [n] ganglio(s) centinela [en cadena axilar/inguinal/cervical], con mayor actividad en [localización], apareciendo en [minutos] post-inyección; drenaje linfático [único/múltiple] y [directo/retrógrado]. En linfedema, [ausencia de drenaje/extravasación dérmica] en miembro [D/I]. No [fuga querosa/linfocele].",
+  "impression": "Linfocintigrafía con [ganglio centinela identificado en localización / drenaje linfático normal o alterado]; [adecuado para biopsia selectiva].",
+  "recommendations": "Trasladar la localización [a cirugía] el mismo día; si linfedema, [terapia física descongestiva]; si no se visualiza ganglio, considerar [inyección peritumoral adicional o SPECT/TC tardío]."
+ },
+ "0649002a4cf24c3ba7f5880d3e80bc26": {
+  "technique": "Gammagrafía oncológica con Tc-99m MIBI 20-25 mCi IV: imágenes mamarias en prono/lateral y axilares a los 10-20 min y tardías 2-3 h, SPECT/TC torácica. Alternativas: rastreo corporal total con I-131 2-5 mCi en cáncer de tiroides; I-123/I-131 MIBG para feocromocitoma/neuroblastoma; inmunogammagrafía con anticuerpos CEA/R3/C5 marcados.",
+  "findings": "MIBI mamario: [captación focal/difusa] en [cuadrante] de mama [D/I], con ratio [x], y [ganglio axilar hipercaptante/sin captación]. Rastreo I-131: [captación tiroidea residual / metástasis en cuello/pulmón]. MIBG: [captación en glándula suprarrenal/cadena simpática]. Inmunogammagrafía [depósito en tumor primario/metástasis].",
+  "impression": "Estudio oncológico con [MIBI positivo en mama/axila / restos tiroideos / feocromocitoma MIBG-positivo / metástasis]; [correlacionar con anatomía].",
+  "recommendations": "Confirmar con [PAAF/biopsia/TC/RM]; si MIBI mamario dudoso, [RM/biopsia]; si I-131 positivo, tratar con [I-131 terapéutico]; si MIBG negativo, no excluye [neuroendocrino]."
+ },
+ "fa0d057fb4b143a8a8a7d6d1aef822c3": {
+  "technique": "PET/TC con Ga-68 DOTATATE 5-8 mCi IV (adquisición 60 min, reconstrucción con TC) o Octreoscan In-111 pentetreótido 6 mCi a 4 y 24 h; PET/TC con F-18 FDG 10-12 mCi para tumores glucolíticos; I-123 MIBG 5 mCi en neuroendocrino. SPECT/TC de cuerpo entero o selectivo.",
+  "findings": "Se identifica [lesión primaria/lesiones metastásicas] en [hígado/páncreas/intestino/hueso/ganglios], con captación [intensa/moderada] en DOTATATE (SUVmax [x]) / FDG (SUVmax [x]) / Krenning [2-4]. Hígado [captación homogénea/lesiones focales]; bazo [fisiológico]. No [captación en otros sitios/progresión]. Relación DOTATATE/FDG [sugiere bajo/alto grado].",
+  "impression": "Tumor neuroendocrino [bien diferenciado DOTATATE-positivo / alto grado FDG-positivo], con [enfermedad localizada/metastásica]; Krenning [puntuación] / Deauville [x].",
+  "recommendations": "Si DOTATATE positivo y bien diferenciado, evaluar [terapia con Lu-177 DOTATATE]; vigilancia con [RM/TC y marcadores]; considerar [biopsia si accesible] y terapia [dirigida]."
+ },
+ "5095d0fa109b4c5da8c90a20fc2fcf0f": {
+  "technique": "SPECT/TC de perfusión miocárdica con Tc-99m sestamibi o tetrofosmina: estrés [esfuerzo físico/adenosina/dipiridamol] con 8-12 mCi y reposo 24-36 mCi en protocolo de 2 días, o 1 día; adquisición ECG-gateada 64x64, reconstrucción y cuantificación SSS/SRS/SDS.",
+  "findings": "VI de tamaño [normal/dilatado] y FEVI [n]%. Defecto de perfusión [fijo/parcialmente reversible/reversible] en territorio de [DA/Cx/CD], en [segmentos apical/anterior/inferolateral], con SSS [x], SRS [y], SDS [z]. [No] hay dilatación isquémica transitoria; motilidad regional [hipoquinesia en segmento]. Reposo: [persiste el defecto/relleno completo].",
+  "impression": "Defecto [reversible/fijo/mixto] en territorio de [coronaria], compatible con [isquemia miocárdica en territorio / necrosis previa]; [sin] criterios de alto riesgo.",
+  "recommendations": "Si isquemia extensa (>10% del VI) o SDS alto, derivar a [cardiología/intervencionismo]; optimizar [antiagregación/estatina/betabloqueo]; control con [SPECT/TC o PET] y correlación [coronariografía]."
+ },
+ "f74142f7e8b744e694e19d5f87d597b0": {
+  "technique": "Estudio de viabilidad miocárdica con SPECT/TC de reposo [Tc-99m sestamibi] y/o PET/TC con F-18 FDG 5-10 mCi tras carga oral de glucosa e insulina (o clamp euglicémico); comparación con perfusión reposo-Tl-201; cuantificación de defecto y captación metabólica en segmentos.",
+  "findings": "VI [dilatado/normal] con FEVI [n]% y defecto fijo de perfusión en [segmentos/territorio], de [extensión] con SSS [x]. En FDG-PET, [captación metabólica preservada/ausente] en los mismos segmentos: patrón [perfusión-metabolismo discordante (viable)/concordante (fibrosis)]. No [isquemia inducible residual si se realizó estrés]. Miocardio [sin enfermedad inflamatoria activa/sarcoidosis].",
+  "impression": "Miocardio [viable en segmentos X / no viable en territorio Y], con [discordancia perfusión-FDG] sugestiva de [miocardio hibernado]; [FEVI reducida].",
+  "recommendations": "Evaluar [revascularización] si hay viabilidad extensa y anatomía favorable; [optimizar terapia médica]; seguimiento con [resonancia de realce tardío/eco] si dudas."
+ },
+ "a12ffdc1a2a5465fb48849569ce0474a": {
+  "technique": "SPECT/TC de perfusión miocárdica gatillada con Tc-99m sestamibi 8-12 mCi en estrés y 24-30 mCi en reposo, más ventriculografía nuclear con eritrocitos marcados Tc-99m 20-25 mCi en reposo; cálculo de FEVI, volúmenes y motilidad por ECG-gating; protocolo de 1-2 días.",
+  "findings": "Perfusión: defecto [reversible/fijo] en territorio de [DA/Cx/CD], SSS [x]/SDS [y]. Función: FEVI [n]%, VTD [mL], VTS [mL]; [hipo/aquinesia] de [segmentos] y [discinesia]. Motilidad global [ligeramente/moderadamente] deteriorada. [Sincronía conservada/ disincronía]. No [defecto nuevo/hepatomegalia].",
+  "impression": "Cardiopatía [isquémica con miocardio viable / isquémica con necrosis], FEVI [n]%; [disfunción sistólica leve-moderada].",
+  "recommendations": "Correlación [cardiológica] y [cateterismo si isquemia de alto riesgo]; considerar [revascularización/TRC/DAI] según FEVI y clínica; control con [perfusión + función] en [6-12 meses]."
+ },
+ "e5a34f2dff6b441fa1655b4c4fef095c": {
+  "technique": "Gammagrafía pulmonar de ventilación/perfusión: perfusión con Tc-99m MAA 4-6 mCi IV en decúbito y proyecciones planares [anterior, posterior, oblicuas] + SPECT; ventilación con Tc-99m DTPA aerosol o Technegas 20-30 mCi inhalados, previa a perfusión si es posible; correlación con Rx/TC.",
+  "findings": "Se observan defectos de perfusión [segmentarios/subsegmentarios] en [pulmón D/I, lóbulo], [n] en total, con ventilación [conservada/alterada] en igual territorio: patrón [V/Q mismatch/match]. Perfusión [normal/heterogénea]. Ventilación [uniforme/con defectos]. Pleura [sin derrame]. Correlación con TC [sin infarto/sin EP evidente].",
+  "impression": "Estudio V/Q con [patrón de alta probabilidad de tromboembolismo pulmonar / probabilidad intermedia / baja / no diagnóstica]; defectos [segmentarios discordantes].",
+  "recommendations": "Si probabilidad intermedia o discordancia, realizar [TEP/TC pulmonar] según [Wells/PERC]; si alta y sin contraindicación, iniciar [anticoagulación] y confirmar; si baja, considerar [otras causas]."
+ },
+ "a5fe6c5c422e4c69a00dbd5f7042fb3d": {
+  "technique": "V/Q SPECT/TC de baja dosis: ventilación con Technegas o Tc-99m DTPA 20-30 mCi y perfusión con Tc-99m MAA 4-6 mCi IV; adquisición tomográfica con TC de baja dosis para corrección de atenuación y localización; reconstrucción iterativa y revisión multiplanar según criterios EANM.",
+  "findings": "SPECT de perfusión con [defectos segmentarios] en [lóbulos], [n] territorios, que en ventilación muestran [mismatch/match] y en TC de baja dosis se correlacionan con [parénquima normal/enfisema/consolidación]. [No] hay defectos subsegmentarios aislados. Relación V/Q [adecuada/insuficiente]. Corazón y mediastino [sin datos de HTP].",
+  "impression": "V/Q SPECT/TC [positivo/negativo/no concluyente] para tromboembolismo pulmonar; [mismatch segmentario en territorio de arteria lobar/segmentaria].",
+  "recommendations": "Resultado negativo en paciente de [probabilidad clínica baja/intermedia] permite [descartar TEP]; positivo segmentario [tratar como TEP e iniciar anticoagulación]; si no concluyente, [repetir/angiografía/TEP]."
+ },
+ "276a9c64f2cc4843b186462a3dd806d4": {
+  "technique": "Protocolo urgente de gammagrafía pulmonar: perfusión con Tc-99m MAA 4-5 mCi IV realizada de inmediato, proyecciones [6-8 planares/SPECT]; ventilación diferida con Technegas/Tc-99m DTPA si el paciente coopera; baja dosis y adquisición abreviada; sin TC si no está disponible, evaluación por criterios PISAPED/EANM.",
+  "findings": "Perfusión pulmonar con [n] defectos [segmentarios] en [lóbulos], [bilateral/unilateral], [con/sin] signo de [pleura/fisura]. Ventilación [no realizada/concordante/discordante]. TC de tórax [no disponible/sin consolidación]. Corazón [no aumentado]. Base pulmonar [sin artefacto]. [No] hay signos de [infarto] en Rx.",
+  "impression": "Estudio urgente de perfusión [con alta/intermedia/baja probabilidad] de TEP según [PISAPED/ criterios EANM]; [ventilación pendiente/no contributiva].",
+  "recommendations": "Con alta probabilidad [iniciar anticoagulación empírica] y completar [angio-TC o ventilación]; si [embarazo], considerar [perfusión de baja dosis] y protección [mamaria/fetal]; repetir [estudio] si la clínica persiste."
+ },
+ "3c600ce3e15743ed889e254aaebdeb51": {
+  "technique": "Renograma dinámico con Tc-99m MAG3 3-5 mCi (o DTPA 5-10 mCi) IV en protocolo de [1 día/2 días]; prueba con captopril [50 mg VO 1 h antes o enalaprilato IV] según hipertensión renovascular; adquisición 20-30 min y diuresis con furosemida [0.5-1 mg/kg] si obstrucción; SPECT/TC renal. DMSA Tc-99m 3-5 mCi para corteza.",
+  "findings": "Tamaño y posición renal [normal/asimetría]; función diferencial [D n% / I n%]. Curva [normal/enlentecida] con Tmax [min] y T1/2 [min] tras furosemida; [no] hay retención pelviana. Con captopril, [caída de captación/empeoramiento del aclaramiento] en riñón [D/I], compatible con [estenosis de arteria renal]. DMSA: [defectos corticales/cicatriz] en [polo superior]. Vía urinaria [sin dilatación].",
+  "impression": "Renograma compatible con [función renal conservada y drenaje adecuado / obstrucción de la vía urinaria / riñón no funcionante / prueba de captopril positiva en riñón D o I / cicatrices por DMSA].",
+  "recommendations": "Si captopril positivo, evaluar [arteriografía/RM vascular] y manejo [antiHTA/revascularización]; si obstrucción, [valorar cirugía/control]; DMSA con defectos, seguir [proteinuria y TA] y [gammagrafía a 1-2 años]."
+ },
+ "dade0760afc547c8a0246c5c6f807e04": {
+  "technique": "Gammagrafía tiroidea con Tc-99m pertecnetato 5-10 mCi IV (imágenes 20-30 min), o I-123 0.2-0.4 mCi VO (4-6 h), o I-131 5-10 µCi en rastreo (24 h); colimador pinhole/paralelo y marcador esternal/mandibular; medición de captación porcentual si se solicita; antropometría de la glándula.",
+  "findings": "Glándula tiroides de tamaño [normal/bocio difuso/multinodular], con captación [homogénea/heterogénea] y captación global de [n]%. Se identifica [nódulo caliente/frío/mixto] en lóbulo [D/I], de [mm], con [autonomía funcional/ausencia de captación]. Lóbulo contralateral [normal/involucionado]. No [captación ectópica/tirogloso]. Istmo [normal].",
+  "impression": "Gammagrafía tiroidea compatible con [bocio multinodular / nódulo autónomo tóxico / nódulo frío / tiroiditis / glándula normal]; captación [aumentada/disminuida/normal].",
+  "recommendations": "Correlacionar con [TSH, ecografía tiroidea]; nódulo frío [>1 cm → PAAF ecoguiada] según ATA; si hipertiroidismo, [antitiroideo/yodo/cirugía] según etiología; control con [perfil tiroideo]."
+ },
+ "d962f330da5f4875b04564e925d59345": {
+  "technique": "Estudio doble isótopo tiroides-paratiroides: Tc-99m pertecnetato 5-10 mCi IV para mapa tiroideo y Tc-99m sestamibi 20-25 mCi IV para paratiroides; adquisición planar a los 15-30 min y SPECT/TC cervical en fase tardía (2-3 h); sustracción digital de imágenes y correlación anatómica.",
+  "findings": "Tiroides con [bocio/nódulo] [captante] en lóbulo [D/I] y captación tiroidea [normal]. En sustracción se identifica [foco persistente hipercaptante] en [polo inferior tiroideo derecho/mediastino superior], de [mm], en fase precoz que [persiste/lava] en fase tardía, compatible con [adenoma paratiroideo]. Logia [sin otras glándulas ectópicas].",
+  "impression": "Hallazgo de [adenoma paratiroideo en localización] por doble isótopo; [glándula tiroides sin patología captante dominante o bocio]. Hiperparatiroidismo bioquímico [confirmado/pendiente].",
+  "recommendations": "Correlacionar con [PTH, calcio, vitamina D, ecografía]; si adenoma único, valorar [paratiroidectomía mínimamente invasiva]; si [hiperplasia multiglandular], exploración [bilateral] y [estudio genético MEN]."
+ },
+ "3a2f4e322b7f46218a80f2ce7b3b4162": {
+  "technique": "Gammagrafía paratiroidea con Tc-99m sestamibi 20-25 mCi IV, protocolo bifásico: imagen precoz a los 15-20 min y tardía a las 2-3 h, con SPECT/TC cervical durante la fase tardía; evaluación de [logia]; comparativa con ecografía y [PTH] si está disponible.",
+  "findings": "En cuello se observa [foco de captación sestamibi persistente en fase tardía] localizado en [región tiroidea inferior izquierda/surco traqueoesofágico/mediastino], de [mm], con [lavado lento]. Tiroides [captación homogénea/nódulo con lavado rápido]. No [otro foco ectópico]. Glándulas [suprarrenales] no evaluables. Correlación anatómica [glandular/retroesofágico].",
+  "impression": "SPECT/TC paratiroideo [bifásico positivo en localización], sugestivo de [adenoma paratiroideo / hiperplasia]; [no se identifica] tejido ectópico adicional.",
+  "recommendations": "Proceder a [cirugía dirigida] con correlación de [PTH intraoperatoria y ecografía]; si [tiroides multinodular], valorar [cirugía tiroidea combinada]; control [calcio y PTH] postoperatorio."
+ },
+ "2c37048fc5fd4da78b3c1ec525c1e809": {
+  "technique": "F-18 FDG-PET/TC 5-10 mCi IV con ayuno de 6 h y glicemia <200 mg/dL, adquisición 60 min post-inyección de cuerpo entero; se compara con estudios previos y se evalúa fiebre de origen desconocido, espondilodiscitis, vasculitis de grandes vasos, sarcoidosis; cuantificación SUVmax y escala visual Deauville.",
+  "findings": "Se identifica [foco hipermetabólico] en [región/vaso/columna/prótesis] con SUVmax [x], que aumenta [respecto a estudios previos]. En fiebre de origen desconocido: [lesión inflamatoria/infecciosa en localización]; no [otro foco]. Aorta [engrosamiento y captación parietal sugestiva de vasculitis]. Ganglios [sin adenopatías hipermetabólicas] o [mediastínicos con captación]. Bazo y médula [reactivos/no patológicos].",
+  "impression": "FDG-PET/TC con [hallazgo inflamatorio/infeccioso/neoplásico] en [localización]; [Deauville x], [SUVmax]; [progresión/respuesta metabólica].",
+  "recommendations": "Dirigir [biopsia/cultivo] al sitio hipermetabólico; si [vasculitis], iniciar [corticoides] y control [clínica/PET]; si [prótesis], correlacionar [leucocitos marcados] y [cirugía]."
+ },
+ "6faa847171a64a78912cca2cb23c1fdc": {
+  "technique": "SPECT/TC miocárdico con Tc-99m tetrofosmina en protocolo de 1 día: reposo 8-10 mCi y estrés [farmacológico con regadenosón/dipiridamol o ejercicio] 24-30 mCi; adquisición 15-20 min post, ECG-gateada, corrección por atenuación con TC de baja dosis; reconstrucción y cuantificación automática.",
+  "findings": "Perfusión miocárdica con [defecto moderado-severo] en [territorio de la descendente anterior/circunfleja], en [segmentos anterior y apical], que [mejora en reposo] (reversible). SSS [x], SRS [y], SDS [z], porcentaje de miocardio isquémico [n]%. FEVI post-estrés [n]% con [caída transitoria/sin dilatación isquémica]. Defecto [no/de atenuación] en pared inferior. Motilidad regional [hipoquinesia/normales].",
+  "impression": "Isquemia miocárdica [reversible en territorio de DA / de moderada extensión], sin [infarto transmural extenso]; riesgo [moderado-alto] por SSS [x] y SDS [z].",
+  "recommendations": "Estratificar riesgo con [puntaje SSS/SDS]; derivar a [coronariografía/FFR] si SDS >7 o isquemia >10%; ajustar [estatina, antianginosos]; repetir [perfusión] en [2-3 años] o antes si cambia [síntoma]."
+ },
+ "2fe70a1d4f45421e98321cf7ee297811": {
+  "technique": "Gammagrafía ósea de cuerpo entero con Tc-99m MDP 20-30 mCi IV, hidratación previa, imágenes planares [anterior y posterior] a las 2-4 h con colimador de alta resolución y campo completo; SPECT/TC dirigido a [columna/pelvis/cadera] por hallazgo planar; revisión de [sondas].",
+  "findings": "Distribución ósea fisiológica con captación [normal/aumentada] en [cráneo/esternón/sacroilíacas/rodillas]. Se identifican focos [n] de hipercaptación en [vértebras lumbares/costillas/pelvis/fémur proximal], de [intensidad], compatibles con [metástasis/cambios degenerativos/fracturas]. Tiroides [no visualizada] [signo de tiroides normal]. Riñones [normales]. No [captación en partes blandas].",
+  "impression": "Gammagrafía ósea con [lesiones focales múltiples sugestivas de metástasis óseas / hallazgos degenerativos sin evidencia de diseminación]; [patrón hot spots vs superscan no].",
+  "recommendations": "Correlacionar con [PSA, TC, RM o PET/TC] y tratar según [estadio oncológico]; si foco único, [radiografía/RM] para caracterizar; control con [gammagrafía] en [3-6 meses] si seguimiento de metástasis."
+ },
+ "1bd4ab07d5ff490cb2d61320d90556c8": {
+  "technique": "Gammagrafía ósea regional con Tc-99m MDP 15-25 mCi IV: survey segmentario de [columna/pelvis/extremidades], imágenes planares ortogonales [A/P, laterales], SPECT/TC dirigido a los hallazgos equívocos y reconstrucción axial/coronal/sagital; comparación con [radiografía simple/RM] cuando existe.",
+  "findings": "En la región estudiada, [cuerpo vertebral L4/sacroilíaca/acetábulo], se aprecia foco de hipercaptación [facetario/en pedículo/en cuerpo vertebral] con [afectación del arco posterior/del cuerpo]. SPECT/TC lo ubica en [articulación facetaria/placa terminal], compatible con [artrosis/fractura por insuficiencia/metástasis]. No [captación en otros niveles/placas osteofitarias]. Resto del esqueleto [sin focos patológicos].",
+  "impression": "Estudio óseo regional que identifica [patología degenerativa facetaria / fractura por estrés / metástasis única] en [nivel]; [no se confirma] lesión en otros niveles.",
+  "recommendations": "Si se confirma [metástasis], valorar [PET/TC, RM o biopsia]; si [degenerativa], manejo [rehabilitación/analgesia] y no repetir gammagrafía salvo [cambio clínico]; correlacionar con [RM] si foco equívoco."
+ },
+ "68e5f9b4606f46ada198749f6f3f71c8": {
+  "technique": "Gammagrafía ósea trifásica con Tc-99m MDP 20-25 mCi en bolo: fase de flujo [angiográfica, 2-3 s/frame 60 s], fase tisular precoz [10-15 min] y fase ósea tardía [2-4 h], centrada en [región], con SPECT/TC de la zona y comparación contralateral; [estudio opcional de cuerpo entero].",
+  "findings": "Fase de flujo: [hiperemia/flujo aumentado] en [región] respecto al contralateral. Fase tisular: [aumento precoz de la captación] en partes blandas/hueso. Fase tardía: [foco de hipercaptación intensa/captación difusa] en [región], con [afección articular/prótesis]. [No] hay signos de [osteomielitis/fractura por estrés/celulitis]. Prótesis [sin aflojamiento/con captación periprotésica].",
+  "impression": "Gammagrafía trifásica [positiva] para [osteomielitis/fractura por estrés/artritis/aflojamiento séptico/celulitis]; hallazgo trifásico congruente con [fase positiva en las tres fases].",
+  "recommendations": "Si osteomielitis, [cuantificar con leucocitos marcados/RM] y drenaje [antibiótico/cirugía]; si fractura por estrés, [inmovilización y carga progresiva]; si prótesis, [valorar recambio/aspiración]."
+ },
+ "ac8eeee027bb4004be74bf54146bd467": {
+  "technique": "Renograma dinámico pediátrico/adulto con Tc-99m MAG3 (0.05-0.1 mCi/kg) o DTPA (0.1-0.2 mCi/kg) IV, dosis mínima 1-2 mCi, hidratación y sonda vesical si es necesario; adquisición dinámica 1 s/frame 60 s y 15-30 s/frame 20-30 min; furosemida [1 mg/kg] si hidronefrosis; gammagrafía cortical con Tc-99m DMSA 0.05-0.1 mCi/kg (mín. 1 mCi) en proyecciones [posterior/oblicuas] + SPECT.",
+  "findings": "Riñón [derecho/izquierdo] con función diferencial [n%]; tamaño [normal/hipoplásico] por [mm]. Curva de [MAG3] con [pico/meseta] a [min] y respuesta a furosemida [adecuada (T1/2 <10 min)/parcial/retenida]. Pelvis [dilatada/no dilatada] con [reflujo/estenosis]. DMSA: [defecto cortical/cicatriz] en polo [superior/inferior] de riñón [D/I], con [n]% de función regional.",
+  "impression": "Renograma pediátrico compatible con [función diferencial conservada / hidronefrosis obstructiva / función renal deteriorada / cicatriz renal por reflujo]; [DMSA con defecto cortical].",
+  "recommendations": "Si obstrucción, [derivar a urología pediátrica] o [cirugía]; si reflujo, [profilaxis antibiótica/cistografía]; control [función y TA] y repetir [DMSA] en [1-2 años] si cicatrices."
+ },
+ "f787d7b57b2d4ed5919fbf1ae76b3193": {
+  "technique": "Renograma dinámico cuantitativo con Tc-99m MAG3 5-10 mCi o DTPA 10 mCi IV, con 1-2 días de prueba con captopril [50 mg oral 1 h antes] y sin captopril; adquisición 30 min, renograma con diuresis si retención; procesamiento de regiones de interés, curvas, Tmax, T1/2 y función diferencial; DMSA cortical 5 mCi SPECT/TC.",
+  "findings": "Función diferencial basal: riñón [D] [n%], [I] [n%]; clearance [MAG3/DTPA] [mL/min]. Con captopril: [caída >5-10% de la función diferencial] en riñón [D/I] y [enlentecimiento del Tmax], con [worsening del índice]. DMSA: [defectos de captación cortical] en [polos superiores bilateral], con [porcentaje cortical funcionante]. Reflujo [no visualizado]. Cifras de [TA] durante prueba [n].",
+  "impression": "Prueba de captopril [positiva/negativa] para [estenosis de arteria renal derecha/izquierda]; nefrograma DMSA con [cicatrices corticales bilaterales]; función diferencial [conservada/identificada].",
+  "recommendations": "Si captopril positivo, [angio-RM/angio-TC] y valorar [revascularización/IECA]; si DMSA positivo, seguimiento [nefrológico pediátrico] y carga de [proteinuria]; evitar [deshidratación/AINE]."
+ },
+ "5bd33f7845d64db9b518304903f3b4a1": {
+  "technique": "Terapia metabólica con [I-131 30-150 mCi VO en cáncer diferenciado de tiroides / Lu-177 DOTATATE 7.4 GBq IV x4 ciclos cada 8 semanas / Ra-223 55 kBq/kg IV x6 cada 4 semanas / Y-90 radioembolización]. Premedicación [antiemética; hidratación; antiácidos; bloqueo tiroideo con perclorato]; dosimetría pretratamiento, aislamiento y manejo de desechos según normas de radioprotección.",
+  "findings": "Distribución del radiofármaco: [captación tiroidea residual/lesiones metastásicas en cuello, pulmón y hueso] con [actividad/dosis absorbida estimada]. No se identifica [captación fuera del objetivo]. Función renal [n]; médula ósea [recuentos pretratamiento]. Tumor [estable/progresivo]. Dosis absorbida a [riñón/médula] de [Gy], dentro de límites.",
+  "impression": "Administración de [radiofármaco terapéutico] sin [incidencias agudas]; [indicación confirmada] de [tratamiento de cáncer de tiroides / tumores neuroendocrinos / metástasis óseas / hepatocarcinoma].",
+  "recommendations": "Reevaluar con [perfil tiroideo, tiroglobulina/gammagrafía postratamiento/TC] a las [6-12 semanas]; vigilar [citopenias/nefrotoxicidad]; [evitar embarazo 6-12 meses]; seguimiento por [endocrinología/oncología/medicina nuclear]."
+ },
+ "b9d8ded0c91645ed896c7772a8bde803": {
+  "technique": "Ventriculografía nuclear (MUGA) con glóbulos rojos autólogos marcados con Tc-99m [in vivo/in vitro] 20-30 mCi IV; adquisición ECG-gateada en reposo y en [esfuerzo físico en bicicleta/estrés farmacológico], 16-32 frames/ciclo, colimador LEHR y proyección LAO 40-50°; cálculo de FEVI, VTD, VTS y motilidad.",
+  "findings": "FEVI en reposo [n]%, con VTD [mL] y VTS [mL]; en estrés [n]%, [aumento/caída] de [n] puntos porcentuales. Motilidad regional [normal/hipoquinesia inferolateral], sin [aneurisma/trombo]. Volumen auricular [normal]. Respuesta [frecuencia/TA] [adecuada/hipertensiva]. Al paciente le fue posible [alcanzar FC objetivo/el esfuerzo]. Variabilidad interadquisición [baja].",
+  "impression": "Ventriculografía nuclear con FEVI [conservada/levemente reducida/moderadamente reducida (n%)]; [respuesta contráctil normal / disfunción sistólica global / isquemia inducible con caída de FEVI].",
+  "recommendations": "Si FEVI <50%, [optimizar tratamiento por IC] y considerar [DAI si <35% tras optimización]; si caída con estrés, [SPECT de perfusión/coronariografía]; seguimiento [funcional] en [3-12 meses]."
+ },
+ "96105748052c4a3196a004267577b17a": {
+  "technique": "Ventriculografía nuclear seriada con eritrocitos marcados Tc-99m 20-25 mCi en proyección LAO óptima con 16-24 frames, adquirida en reposo y repetida en forma basal y post-[quimioterapia con antraciclinas/trastuzumab] o con [ejercicio submáximo]; control de FEVI y comparación con estudios previos; adquisición de [3] réplicas para valorar variabilidad.",
+  "findings": "FEVI actual [n]% (estudio previo [fecha]: [n]%), con diferencia de [n] puntos porcentuales; [por encima/por debajo] del límite de [10 puntos/FEVI 50%]. VTD [mL], VTS [mL]; motilidad regional [conservada/hipoquinesia septal]. No [trombo intracavitario/dilatación aneurismática]. Función diastólica [no evaluable]. Dosis acumulada de [antraciclina] [mg/m2]. Respuesta [adecuada al protocolo].",
+  "impression": "Ventriculografía de seguimiento con FEVI [n]%, [sin caída significativa / descenso ≥10 puntos a valorar / disfunción sistólica subclínica]; [apto para continuar / suspender y reevaluar] tratamiento cardiotóxico.",
+  "recommendations": "Continuar [quimioterapia] si FEVI ≥50% y caída <10 puntos; si caída ≥10 puntos con FEVI <50%, [suspender y valorar cardio-oncología/IECA-betabloqueo]; repetir MUGA antes de cada [ciclo/dosis acumulada]."
+ }
+}

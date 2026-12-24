@@ -1,5 +1,5 @@
 export type UserRole = "admin" | "especialista" | "residente" | "tecnico";
-export type StudyStatus = "borrador" | "dictado" | "en_revision" | "firmado" | "entregado";
+export type StudyStatus = "recibido" | "revisado" | "aprobado";
 export type Modality = "CT" | "MR" | "CR" | "DX" | "MG" | "US" | "XA" | "RF" | "NM" | "PT" | "RT" | "OT";
 
 export interface UserResponse {
@@ -9,9 +9,6 @@ export interface UserResponse {
   full_name: string;
   role: UserRole;
   is_active: boolean;
-  certificate_dn: string | null;
-  certificate_pem: string | null;
-  pkcs12_path: string | null;
   created_at: string;
   updated_at: string;
 }
@@ -23,6 +20,7 @@ export interface LoginRequest {
 
 export interface LoginResponse {
   access_token: string;
+  refresh_token: string;
   token_type: string;
   expires_in: number;
   user: UserResponse;
@@ -91,6 +89,8 @@ export interface StudyResponse {
   patient_id: string;
   author_id: string;
   reviewer_id: string | null;
+  assignee_id: string | null;
+  assignee?: UserResponse | null;
   referring_physician: string | null;
   modality: Modality;
   study_description: string | null;
@@ -103,6 +103,8 @@ export interface StudyResponse {
   report_text: string | null;
   structured_data: Record<string, any> | null;
   images_refs: Record<string, any> | null;
+  review_notes: string | null;
+  is_author_system: boolean;
   created_at: string;
   updated_at: string;
   dictated_at: string | null;
@@ -135,10 +137,13 @@ export interface StudyUpdate {
   body_part?: string;
   priority?: number;
   template_id?: string;
+  reviewer_id?: string | null;
+  assignee_id?: string | null;
   status?: StudyStatus;
   report_text?: string;
   structured_data?: Record<string, any>;
   images_refs?: Record<string, any>;
+  review_notes?: string;
 }
 
 export interface StudyListResponse {
@@ -146,27 +151,6 @@ export interface StudyListResponse {
   total: number;
   page: number;
   page_size: number;
-}
-
-export interface SignatureResponse {
-  id: string;
-  study_id: string;
-  signer_id: string;
-  role: "autor" | "revisor";
-  algorithm: string;
-  tsa_timestamp: string | null;
-  is_valid: boolean;
-  validated_at: string | null;
-  created_at: string;
-  signer?: UserResponse;
-}
-
-export interface SignatureCreate {
-  study_id: string;
-  role: "autor" | "revisor";
-  signature_value: string;
-  certificate: string;
-  signed_hash: string;
 }
 
 export interface HL7MessageResponse {
@@ -179,17 +163,6 @@ export interface HL7MessageResponse {
   error_message: string | null;
   received_at: string;
   processed_at: string | null;
-}
-
-export interface STTRequest {
-  audio_base64: string;
-  language: string;
-}
-
-export interface STTResponse {
-  text: string;
-  confidence: number;
-  language: string;
 }
 
 export interface OfflineAction {
@@ -220,4 +193,134 @@ export interface OfflineQueueItem {
   error_message: string | null;
   created_at: string;
   synced_at: string | null;
+}
+
+export type LicenseStatus = "active" | "expired" | "revoked" | "pending";
+
+export interface LicenseResponse {
+  id: string;
+  hospital_name: string;
+  hospital_code: string;
+  contact_email: string | null;
+  contact_phone: string | null;
+  license_key: string;
+  issued_at: string;
+  expires_at: string;
+  status: LicenseStatus;
+  max_users: number;
+  max_studies_per_month: number;
+  modules_enabled: string[] | null;
+  hardware_id: string | null;
+  signature: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface LicenseStatusResponse {
+  valid: boolean;
+  status: string;
+  message: string;
+  days_remaining: number;
+  id?: string;
+  hospital_name?: string;
+  hospital_code?: string;
+  expires_at?: string;
+  issued_at?: string;
+  max_users?: number;
+  max_studies_per_month?: number;
+  modules_enabled?: string[];
+  hardware_id?: string;
+  license_key?: string;
+}
+
+export interface LicenseCreate {
+  hospital_name: string;
+  hospital_code: string;
+  contact_email?: string;
+  contact_phone?: string;
+  expires_in_days: number;
+  max_users: number;
+  max_studies_per_month: number;
+  modules_enabled?: string[];
+  hardware_id?: string;
+}
+
+export interface SystemConfigValue {
+  value: any;
+  type: string;
+  description: string | null;
+  editable: boolean;
+  is_sensitive: boolean;
+}
+
+export interface SystemConfigCategory {
+  category: string;
+  configs: Record<string, SystemConfigValue>;
+}
+
+export interface XaviaConfig {
+  host: string;
+  port: number;
+  ae_title: string;
+  calling_ae: string;
+}
+
+export interface ImedigConfig {
+  host: string;
+  port: number;
+  ae_title: string;
+  calling_ae: string;
+}
+
+export interface HL7Config {
+  host: string;
+  port: number;
+  ack_timeout: number;
+}
+
+export interface DicomStorageConfig {
+  host: string;
+  port: number;
+  ae_title: string;
+}
+
+export interface DicomMwlConfig {
+  host: string;
+  port: number;
+  ae_title: string;
+}
+
+export interface StudyCommentResponse {
+  id: string;
+  study_id: string;
+  author_id: string;
+  content: string;
+  created_at: string;
+  author?: UserResponse | null;
+}
+
+export interface StudyAnalytics {
+  date_from: string;
+  date_to: string;
+  total: number;
+  by_status: Record<StudyStatus, number>;
+  by_modality: { modality: string; count: number }[];
+  by_day: { date: string; created: number; approved: number }[];
+  by_specialist: { user_id: string; name: string; approved: number; avg_tat_hours: number | null }[];
+  approved: number;
+  returned: number;
+  avg_tat_hours: number | null;
+  approval_rate: number;
+}
+
+export interface PatientDuplicateGroup {
+  id: string;
+  reasons: string[];
+  labels: string[];
+  patients: PatientResponse[];
+}
+
+export interface GlobalSearchResponse {
+  studies: StudyResponse[];
+  patients: PatientResponse[];
 }

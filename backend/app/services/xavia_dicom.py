@@ -45,6 +45,9 @@ class XaviaDICOMClient:
         """Create and configure the Application Entity."""
         ae = AE(ae_title=self.calling_ae.encode())
         ae.maximum_pdu_size = 16384
+        ae.network_timeout = 30  # 30 second network timeout
+        ae.acse_timeout = 10     # 10 second ACSE timeout
+        ae.dimse_timeout = 30    # 30 second DIMSE timeout
 
         # Add Study Root Q/R Find
         ae.add_requested_context(
@@ -68,7 +71,12 @@ class XaviaDICOMClient:
 
     def _associate(self):
         """Create association with XAVIA."""
-        return self.ae.associate(self.host, self.port, ae_title=self.called_ae.encode())
+        return self.ae.associate(
+            self.host, 
+            self.port, 
+            ae_title=self.called_ae.encode(),
+            max_pdu=16384
+        )
 
     def verify(self) -> bool:
         """Verify connectivity with C-ECHO."""
@@ -280,7 +288,7 @@ class XaviaDICOMClient:
         study_date_from: str,
         study_date_to: str,
         modality: str = '',
-        max_results: int = 5000,
+        max_results: int = 50000,
     ) -> List[Dict[str, Any]]:
         """
         Query XAVIA for ALL studies within a date range (no patient filter).

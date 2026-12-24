@@ -40,6 +40,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     } catch {
       setUser(null);
       localStorage.removeItem("access_token");
+      localStorage.removeItem("refresh_token");
     } finally {
       setLoading(false);
     }
@@ -57,11 +58,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const login = async (credentials: LoginRequest) => {
     const response: LoginResponse = await authService.login(credentials);
     localStorage.setItem("access_token", response.access_token);
+    if (response.refresh_token) {
+      localStorage.setItem("refresh_token", response.refresh_token);
+    }
     setUser(response.user);
   };
 
   const logout = () => {
     localStorage.removeItem("access_token");
+    localStorage.removeItem("refresh_token");
     setUser(null);
   };
 
