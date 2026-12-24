@@ -1439,3 +1439,33 @@ Se revisan cuatro registros activos y se corrige una agrupación anatómica que 
 6. ACR/ESUR/AdMeTech, *PI-RADS v2.1*: sistema prostático independiente para adquisición, interpretación y reporte; se conserva fuera de la plantilla vesical. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS
 
 **Límites:** VI-RADS estima probabilidad de invasión de muscular propia y no sustituye histología ni debe aplicarse si el protocolo/calidad no lo permite. La RM uretral no reemplaza RUG/VCUG o endoscopia en la evaluación habitual. La RM orbitaria debe responder a una pregunta clínica definida; no se fijan controles universales ni indicaciones automáticas de biopsia.
+
+
+
+## Tanda 52 — Ecocardiografía adulta, estrés y fetal
+
+Se revisaron siete plantillas activas de ecocardiografía. El objetivo fue eliminar ejemplos numéricos que podían interpretarse como valores normales por defecto, precisar qué mediciones dependen de adquisición/calidad y separar protocolos con preguntas clínicas distintas.
+
+### 1. Ecocardiograma transtorácico completo del adulto
+- `7cbc398a-4274-494a-add9-01db9e6a9ade`: se estructura el informe en función VI (FEVI y método), función diastólica integrada, VD, aurículas, válvulas, presión pulmonar solo si estimable, aorta, VCI y pericardio.
+- GLS, Doppler tisular y 3D quedan condicionados a adquisición y calidad; se elimina la apariencia de que todas las técnicas avanzadas son obligatorias. Se exige consignar método de FEVI, indexación cuando corresponde, calidad y comparación.
+
+### 2. TEE diagnóstico frente a TEE 3D estructural
+- `f3c85d00-52ef-4217-8b2b-3677c05e6e67`: TEE diagnóstico 2D/Doppler para válvulas, prótesis, endocarditis, orejuela, septo y aorta; añade indicación, seguridad/contraindicaciones esofágicas, sedación y monitorización. No presupone 3D.
+- `a3145cbf-86a7-43a4-b4b6-2238c1017e59`: se delimita a anatomía 3D/4D y planificación estructural. Se corrige un error conceptual: microburbujas en TEE se describen para shunt/pregunta específica, no como estudio de perfusión miocárdica. Las dimensiones 3D solo se informan si son técnicamente adecuadas.
+
+### 3. Ecocardiografía de estrés: ejercicio frente a dobutamina
+- `29d6a746-0be2-425e-8c2b-ef2bc93c2179`: queda como estrés con ejercicio (cinta/bicicleta), con carga, METs, síntomas, ECG/PA e imágenes de pico/recuperación; la evaluación diastólica se añade solo si es la pregunta.
+- `c92a3070-ee81-486d-a58d-49cdc9bec784`: queda como estrés farmacológico con dobutamina, distinguiendo protocolo de isquemia de etapas de dosis bajas para reserva contráctil/viabilidad. Se retiran los vasodilatadores del protocolo genérico y la meta rígida de 85% de FC como criterio universal. La conclusión debe indicar si el estudio fue adecuado y sus limitaciones.
+
+### 4. Ecocardiografía fetal: anatomía frente a ritmo/hemodinamia
+- `cd424f41-fecb-4f75-84da-4d256d85ba8a`: se define como evaluación anatómica segmentaria de cardiopatía congénita, con retorno venoso, conexiones AV/VA, cuatro cámaras, tractos de salida, grandes vasos y arcos; se aplica ALARA y se documentan vistas no obtenidas.
+- `30cb31e0-b47d-4581-ae3e-57d6c0e6cd4e`: se redefine como estudio dirigido a arritmia, conducción y repercusión hemodinámica, con M-mode/Doppler y relación A:V; no sustituye la evaluación anatómica cuando esta está indicada.
+
+### Fuentes externas contrastadas
+1. ASE, *Guidelines for the Standardization of Adult Echocardiography Reporting* (2025): componentes esenciales y terminología estandarizada para informes TTE, TEE y estrés; comparación longitudinal y comunicación de hallazgos críticos. https://www.asecho.org/guideline/guidelines-for-the-standardization-of-adult-echocardiography-reporting/
+2. ASE, *Guidelines for Performing a Comprehensive Transthoracic Echocardiographic Examination in Adults*: contenido del TTE completo, técnica, integración de modalidades y mediciones. https://www.asecho.org/guideline/comprehensive-tte-in-adults/
+3. ASE, *Guidelines for Performance, Interpretation, and Application of Stress Echocardiography in Ischemic Heart Disease* (2020): selección de ejercicio frente a dobutamina, protocolos, adquisición en reposo/pico/recuperación, contraste cuando la visualización es insuficiente y evaluación de viabilidad con dosis bajas. https://www.asecho.org/guideline/stress-echocardiography-in-ischemic-heart-disease/
+4. ASE, *Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update* (2023): indicaciones, examen segmentario, seguridad ALARA, vistas estándar y evaluación específica de arritmias y función fetal. https://www.asecho.org/guideline/fetal-echo-2/
+
+**Límites:** los valores de referencia y la cuantificación dependen de edad, tamaño corporal, ritmo, método, equipo y calidad. No deben rellenarse mediciones no adquiridas ni extrapolar severidad desde un parámetro aislado. El TEE 3D no es obligatorio en todo TEE; el estudio fetal dirigido a ritmo no reemplaza el estudio estructural completo. La selección de tratamiento, intervención y seguimiento corresponde al equipo clínico.
