@@ -1,0 +1,67 @@
+# RadReport — catálogo de plantillas versionado
+
+## Fuente oficial
+
+Las plantillas oficiales se distribuyen con el código en
+`backend/app/data/radiology_templates/`, separadas por modalidad:
+
+- `cr.json`
+- `ct.json`
+- `dx.json`
+- `mg.json`
+- `mr.json`
+- `nm.json`
+- `us.json`
+
+El catálogo contiene 410 identificadores estables. 377 están activos para selección;
+33 registros duplicados o paraguas están conservados en los archivos como inactivos.
+La aplicación carga estos archivos al iniciar y no consulta SQL para obtener el catálogo
+oficial. El Dockerfile copia `app/` completo, por lo que los JSON viajan dentro de la imagen.
+
+## Plantillas personalizadas
+
+La tabla SQL `templates` queda reservada a plantillas adicionales creadas por
+especialistas o administradores. Se identifican mediante `created_by`. El API combina
+el catálogo versionado con esas plantillas personalizadas. Las plantillas oficiales son
+de solo lectura; se pueden duplicar para crear una variante propia.
+
+Al desactivar una plantilla personalizada, la fila se conserva para que los estudios
+históricos que la referencian sigan pudiendo recuperar su definición.
+
+## Referencias desde los estudios
+
+`studies.template_id` conserva el UUID de la plantilla, pero ya no tiene una clave
+foránea hacia `templates`. Así, un estudio puede referenciar una plantilla oficial
+que solo existe en el paquete de la aplicación. Los estudios existentes conservan sus
+UUID y sus informes; la migración elimina únicamente las 410 filas oficiales antiguas
+de SQL y deja las plantillas personalizadas.
+
+La migración está en
+`backend/alembic/versions/7d8a9b0c1e2f_hardcode_official_template_catalog.py`.
+Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`).
+
+## Edición y seguridad clínica
+
+- `default_text` permanece vacío en las plantillas oficiales: ningún hallazgo normal se
+  introduce automáticamente en un informe.
+- `placeholder` contiene la guía de redacción y se muestra solo como ayuda.
+- Para personalizar una plantilla oficial, duplicarla; no editar el catálogo en producción.
+- Las plantillas archivadas o retiradas siguen resolviéndose por UUID al abrir informes
+  antiguos.
+- Los contenidos marcados como heredados del export no se consideran validados por el
+  mero hecho de estar incluidos en el catálogo.
+
+## Estado de cobertura del contenido
+
+En esta primera importación, 263 plantillas reutilizan contenido del conjunto
+`template_content_v2`; las otras 147 conservan los textos heredados del documento de
+exportación como guía/placeholder, nunca como contenido precargado del informe. Esto
+garantiza que las 410 definiciones estén integradas en la aplicación, pero no significa
+que las 410 hayan superado una revisión clínica individual contra tres fuentes.
+Esa auditoría debe completarse por modalidad y estudio, con las variantes agrupadas
+separadas cuando representan protocolos distintos.
+
+Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
+correspondiente, conservar el UUID y mantener cuatro secciones (`technique`,
+`findings`, `impression`, `recommendations`). El servicio comprueba al iniciar
+que existen exactamente 410 IDs únicos y cuatro secciones por registro.
