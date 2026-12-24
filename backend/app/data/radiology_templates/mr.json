@@ -3770,28 +3770,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Pélvica - Urológica (Vejiga / Uretra / Próstata)",
+    "name": "RM Multiparamétrica de Vejiga (VI-RADS)",
     "modality": "MR",
     "id": "b02c677a-1a08-4248-b73d-53f6461e355c",
-    "body_part": "UROLÓGICA",
+    "body_part": "VEJIGA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Pélvica - Urológica (Vejía / Uretra / Próstata)",
+    "description": "RM multiparamétrica dedicada a la evaluación local de tumor vesical y probabilidad de invasión de muscular propia mediante VI-RADS cuando esté indicada y se disponga de protocolo adecuado. No sustituye cistoscopia ni confirmación histológica; no incluye protocolos prostáticos ni uretrales.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de pelvis con secuencias T1/T2/STIR, difusión y contraste, planos axial/sagital/coronal."
+        "text": "RM pélvica dedicada a vejiga con T2 de alta resolución en planos ortogonales, DWI/ADC y DCE si está indicado y es factible. Documentar distensión vesical, calidad, movimiento, contraste y si se realizó antes o después de TURBT/biopsia. Aplicar protocolo local compatible con VI-RADS."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vejiga de pared fina, sin masas ni engrosamiento; próstata/uretra sin alteraciones significativas. Tejido perivesical limpio. Sin adenopatías pélvicas ni líquido libre. [Si lesión vesical: tamaño, grado, invasión muscular]."
+        "text": "Vejiga: distensión y calidad [ ]; lesión(es) [número], localización por pared/trígono/cuello, tamaño en tres ejes, morfología y relación con orificios ureterales. Base de implantación y continuidad de muscular propia; extensión perivesical, órganos adyacentes, ureterohidronefrosis y ganglios regionales incluidos. VI-RADS por lesión [1-5] solo si protocolo y calidad lo permiten. Cambios postinstrumentación [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN pelvis urológica: [Normal / Tumor vesical T X / HBP / Estenosis uretral / Divertículo / Adenopatías]."
+        "text": "Lesión vesical [localización/tamaño], categoría VI-RADS [1-5] y estimación de probabilidad de invasión muscular [ ], con limitaciones [ ]. Hallazgos extravesicales/adenopatías [ ]. No asignar estadio patológico definitivo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Urología. Cistoscopia/biopsia si lesión; estadificación con TAC/PET si cáncer."
+        "text": "Correlación con cistoscopia y anatomía patológica. Si se realiza para estadificación local primaria, considerar adquisición antes de TURBT cuando sea factible; consignar intervención previa por sus efectos sobre interpretación. La RM no sustituye evaluación endoscópica ni histológica."
       }
     },
     "sections": [
@@ -3800,7 +3800,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN urológica pélvica: T2 axial/sagital/coronal de alta resolución, T1 axial, DWI/ADC con b alta y DCE dinámico; protocolo de vejiga VI-RADS (T2, DWI, DCE); evaluación de uretra y próstata con DWI y contraste; cobertura de vejiga, uretra membranosa/prostática, pene y uréteres distales; opción de distensión vesical fisiológica.",
+        "placeholder": "Indicación [caracterización / estadificación local pretratamiento / respuesta / otra]. RM de vejiga con T2 alta resolución multiplanar, DWI/ADC y DCE [adquirida/no adquirida]; protocolo VI-RADS [sí/no]. Distensión vesical, antiperistáltico si utilizado, contraste, calidad y artefactos [ ]. TURBT/biopsia/cistoscopia previa y fecha [ ].",
         "order": 0
       },
       {
@@ -3808,7 +3808,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga con distensión [mL]: lesión [pared anterior/lateral/trígono], tamaño [mm], [papilar/nodular/plana], muscular propia (capa hipointensa) [intacta/interrumpida], invasión extravesical [sí/no], divertículos [sí/no]; VI-RADS [1-5] por T2/DWI/DCE. Uretra prostática/membranosa con estenosis [mm, longitud], realce mural [sí/no], absceso periuretral [sí/no], cuerpo cavernoso [tumoral] [...]. Próstata: BPH [grado], lesión focal [PI-RADS]. Cambios post-RT/postcirugía [sí/no]. Ureterohidronefrosis [sí/no]; ganglios [n]; huesos [metástasis no/sí].",
+        "placeholder": "Número, localización y tamaño de lesiones [ ]. Morfología/base [ ]. T2: continuidad de muscular propia [ ]. DWI/ADC [ ]. DCE [ ]. VI-RADS por lesión [1-5] si evaluable; indicar componente limitante. Extensión perivesical, órganos adyacentes, cuello, orificios ureterales, hidroureteronefrosis y ganglios regionales incluidos [ ]. Cambios post-TURBT/biopsia/inflamación [ ].",
         "order": 1
       },
       {
@@ -3816,7 +3816,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor vesical [VI-RADS 1-5] con [invasión muscular no/sí] y [extensión extravesical]; estenosis uretral [mm, longitud]; BPH [grado]; sin adenopatías [confirmado]; cistitis/engrosamiento mural difuso [no].",
+        "placeholder": "Lesión [ ], localización [ ], tamaño [ ], VI-RADS [ ] y probabilidad de invasión muscular [ ], limitaciones [ ]. Extensión local/ganglios [ ]. Sin convertir VI-RADS en estadio histopatológico.",
         "order": 2
       },
       {
@@ -3824,15 +3824,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cistoscopia y RTU/biopsia para confirmar VI-RADS ≥3; URO-TAC/urografía para vías urinarias superiores; uretroplastia o endoscopia según estenosis; seguimiento cistoscópico según riesgo de recurrencia.",
+        "placeholder": "Correlacionar con cistoscopia e histología. Si estadificación local primaria por RM, registrar si fue antes de TURBT; interpretar con cautela tras resección/instrumentación. No sustituye cistoscopia, TURBT ni estadificación sistémica apropiada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "content_v2"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   },
   {
     "name": "Angio-RM multiterritorial (retirada del selector)",
@@ -4485,28 +4485,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Órbitas / Vías Ópticas",
+    "name": "RM de Órbitas y Vías Ópticas",
     "modality": "MR",
     "id": "df349bd7-629d-492a-b625-094ed43e031e",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Órbitas / Vías Ópticas",
+    "description": "Evaluación dedicada del globo ocular, contenido orbitario, nervios ópticos y vías ópticas anteriores según indicación. Distingue enfermedad intraocular, del nervio, del ápice y de tejidos orbitarios; el contraste se adapta a la sospecha clínica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de órbitas y vías ópticas con secuencias T1/T2/STIR y contraste, cortes finos axial/coronal/sagital."
+        "text": "RM de órbitas con T1/T2 y secuencias con supresión grasa, planos finos axial/coronal y oblicuos alineados con nervios ópticos; DWI y T1 postcontraste con supresión grasa cuando la indicación lo requiera. Añadir cobertura cerebral/quiasmática según sospecha. Documentar lateralidad, contraste, calidad y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Globos oculares simétricos, de tamaño y señal normales. Nervios ópticos y quiasma sin lesiones ni engrosamiento. Músculos extraoculares y grasa orbitaria normales. Senos paranasales adyacentes aerados."
+        "text": "Globos y contenido intraocular [ ]; nervios ópticos por segmentos intraorbitario, canalicular y prequiasmático [calibre/señal/realce]; vainas y grasa perineural [ ]; quiasma y vías ópticas incluidas [ ]; músculos extraoculares [vientres/tendones], grasa intraconal/extraconal, ápice, glándula lagrimal, paredes orbitarias y senos adyacentes. Lesión: localización, dimensiones, señal, realce, difusión y relación con estructuras [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN órbitas: [Normal / Neuritis óptica / Tumor orbitario / Desmielinización / Proptosis / Lesión de quiasma]."
+        "text": "Hallazgo principal [ ], lado y compartimento [ ], extensión [ ], efecto sobre nervio/globo/ápice/quiasma [ ], características y limitaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Oftalmología/neurología. RMN de control; biopsia si masa."
+        "text": "Correlación neurooftalmológica/oftalmológica y con exploración visual. Ampliar a RM cerebral, angio-RM o TC según sospecha específica; no recomendar seguimiento universal ni biopsia sin caracterización y contexto multidisciplinario."
       }
     },
     "sections": [
@@ -4515,7 +4515,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN orbitaria: axial y coronal T1 con y sin saturación grasa, T2 FS en planos oblicuos paralelos y perpendiculares al nervio óptico, STIR, DWI/ADC y T1 con contraste y supresión grasa en tres planos; cobertura de globos oculares, retrobulbar, quiasma y vías ópticas; secuencia 3D CISS de cisterna quiasmática y opcional angio-RM.",
+        "placeholder": "Indicación y lateralidad [pérdida visual / neuritis / proptosis / masa / orbitopatía / infección / otra]. Secuencias T1/T2 con supresión grasa, STIR, DWI/ADC y T1 postcontraste [según indicación]; planos finos y oblicuos del nervio óptico. Cobertura de quiasma/vías ópticas [ ]. Contraste y calidad [ ].",
         "order": 0
       },
       {
@@ -4523,7 +4523,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Globo ocular [derecho/izquierdo]: tamaño, realce uveal/escleral [sí/no], desprendimiento de retina/coroides [no/sí], melanoma [mm, T1 hiperintenso/T2 hipointenso, realce], hemangioma [mm] [...]. Nervio óptico: calibre [mm], realce [intraorbitario/canalicular/prequiasmático] [sí/no], tumor/neuritis [sí/no]; quiasma [normal/engrosado], vías ópticas y radiaciones [señal T2/realce]. Músculos extraoculares [engrosados/enfermedad tiroidea] y grasa orbitaria [limpia/estrías]; apex orbitario [sin lesión]; glándula lagrimal y saco [dacriocistitis no/sí]; senos etmoidales/esfenoidales [libres]; fosa craneal anterior e hipófisis [normal].",
+        "placeholder": "Globos: tamaño, pared, úvea, retina/coroides y contenido [ ]. Nervios ópticos por segmentos intraorbitario, canalicular y prequiasmático: calibre, señal, realce y vaina [ ]. Quiasma/vías ópticas incluidas [ ]. Músculos extraoculares (vientre/tendón), grasa intra/extraconal, ápice, glándula lagrimal, saco lagrimal y senos adyacentes [ ]. Lesión: compartimento, dimensiones, señal T1/T2, difusión, realce y relaciones [ ].",
         "order": 1
       },
       {
@@ -4531,7 +4531,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Neuritis óptica [derecha/izquierda] con realce [segmento] y [no] lesión desmielinizante asociada; tumor [nervio óptico/melanoma/hemangioma] [mm]; orbitopatía tiroidea [grado] activa [sí/no]; sin lesión retrobulbar [descartado]; quiasma [normal/comprimido].",
+        "placeholder": "Proceso [inflamatorio / desmielinizante / tumoral / vascular / infeccioso / otro], lado [ ], localización [ ], extensión y estructuras comprometidas [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -4539,15 +4539,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN de neuroeje y LCR con bandas oligoclonales si neuritis óptica; derivación a neuroftalmología y oncología oftálmica según tumor; control con RMN orbitaria a 3-6 meses; correlación con campimetría.",
+        "placeholder": "Correlacionar con agudeza/campo visual y examen oftalmológico. RM cerebral o TC complementaria solo si la pregunta clínica lo requiere (p. ej., extensión intracraneal, hueso/calcificación o trauma).",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "content_v2"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
   },
   {
     "id": "f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819",
@@ -5919,6 +5919,71 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comparación con estudios previos con técnica comparable. Si sospecha de síndrome aórtico agudo o complicación, comunicación urgente y modalidad confirmatoria según disponibilidad/protocolo; seguimiento individualizado por equipo vascular/cardiovascular.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "name": "RM Uretrográfica (Uretra y Lesiones Periuretrales)",
+    "modality": "MR",
+    "id": "f1a0c002-0003-4000-8000-000000000002",
+    "body_part": "URETRA",
+    "version": "1.0",
+    "description": "Protocolo complementario para anatomía uretral compleja, lesión traumática posterior, estenosis posterior seleccionada, divertículo, fístula, tumor o complicación periuretral. No es estudio inicial rutinario de toda estenosis; RUG/VCUG, endoscopia o ecografía tienen indicaciones de primera línea según el escenario.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "RM pélvica/uretrográfica de alta resolución con T2 multiplanar y secuencias sensibles a líquido, T1 y DWI; contraste si se sospecha tumor, inflamación activa, absceso o fístula y no está contraindicado. Adaptar cobertura y preparación a anatomía y pregunta clínica; documentar si se utilizó distensión/gel uretral."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Segmento uretral evaluado [anterior/bulbar/peniana/membranosa/prostática]; sitio, longitud y calibre de estenosis [ ]; obliteración [ ]; espongiofibrosis/señal periuretral [ ]; falsa vía, divertículo, litiasis, fístula, extravasación, absceso o masa [ ]; relación con cuello vesical, próstata, cuerpos cavernosos, pubis y esfínter [ ]. En trauma, describir brecha y extremos uretrales/hematoma [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Alteración uretral [ ], segmento [ ], extensión/longitud [ ], complicaciones asociadas [ ]. Indicar si la evaluación es limitada y qué segmentos no se visualizan."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con urología y estudio endoscópico/uretrográfico. RUG ± VCUG continúa siendo referencia habitual para definir localización y longitud de estenosis masculina; RM como complemento en estenosis posterior compleja, trauma pélvico o patología periuretral asociada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [trauma pélvico/PFUI / estenosis posterior compleja / divertículo / fístula / tumor / absceso / otra]. Cobertura y protocolo de alta resolución [ ]. T2 multiplanar, T1, DWI/ADC y contraste [si indicado]; distensión uretral/gel [sí/no/no aplicable]. Calidad y limitaciones [ ]. Estudios previos RUG/VCUG/cistoscopia [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Uretra y segmento evaluado [ ]. Estenosis: sitio, longitud, calibre mínimo y extensión [ ]; obliteración [ ]. Señal de cuerpo esponjoso/espongiofibrosis [ ]. Trauma: discontinuidad, brecha, extremos, hematoma y relación con pubis/esfínter [ ]. Divertículo, falsa vía, fístula, absceso, litiasis o masa [ ]. Relaciones con próstata, cuello vesical y cuerpos cavernosos [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Alteración [ ], segmento [ ], longitud/extensión [ ], complicaciones [ ]. Segmentos no valorables [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación urológica. Uretrografía retrógrada y/o cistouretrografía miccional según anatomía y sospecha; RM como complemento en casos complejos, no como sustituto universal de RUG/cistoscopia.",
         "order": 3
       }
     ],
