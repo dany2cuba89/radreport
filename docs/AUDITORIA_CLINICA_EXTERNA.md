@@ -1602,3 +1602,22 @@ Se añadieron dos protocolos dirigidos tras revisar el catálogo activo. La ecog
 5. Starship Children's Hospital, protocolo de ecografía para sospecha de estenosis pilórica (2023; revisión periódica vencida en 2025): referencia técnica institucional para preparación, posición, ventana, evaluación dinámica y mediciones. Se usa como apoyo técnico, no como guía normativa vigente. https://media.starship.org.nz/ultrasound-pyloric-stenosis/US_1165_US_Assessment_for_Suspected_Pyloric_Stenosis.pdf
 
 **Límites:** no se creó un Doppler renal pediátrico dentro de esta tanda: el estudio vascular renal es una pregunta hemodinámica específica y permanece separado. No se asignan automáticamente grados de hidronefrosis, reflujo, profilaxis ni calendarios de seguimiento sin sistema de clasificación, contexto clínico y protocolo local.
+
+
+## Tanda 58 — Escroto agudo frente a Doppler escrotal no urgente
+
+La plantilla escrotal activa anterior agrupaba varicocele, patología epididimaria, lesiones y torsión, mezclando un estudio no urgente con una emergencia tiempo-dependiente. Se separa el protocolo urgente y se limita la plantilla previa a indicaciones no urgentes. No se interpreta un Doppler con flujo conservado como exclusión de torsión.
+
+### 1. Escroto agudo / sospecha de torsión
+- `b8c9d012-4e3f-4a61-9b20-000000000001`: nueva plantilla urgente bilateral comparativa. Incluye posición y eje testicular, perfusión con ajustes de bajo flujo, evaluación espectral cuando sea posible, epidídimos y cordones hasta región inguinal, búsqueda del signo del remolino y signos secundarios. Exige comunicar hallazgos sospechosos y explicita que el estudio no debe retrasar valoración/intervención quirúrgica; flujo arterial conservado no excluye torsión parcial, intermitente o precoz.
+
+### 2. Doppler escrotal no urgente
+- `82d7daa2-f751-4fce-a535-7d7c9e6ca697`: se redefine el alcance como estudio no urgente de varicocele, epidídimo, hidrocele y lesiones. Se retiran la torsión y las frases que podían inducir a descartar una urgencia con un estudio rutinario. Se conserva el UUID para referencias históricas.
+
+### Fuentes externas contrastadas
+1. ACR, *Appropriateness Criteria: Acute Onset of Scrotal Pain—Without Trauma, Without Antecedent Mass*, revisión 2024: ecografía escrotal y Doppler dúplex son estudios iniciales usualmente apropiados en adulto o niño cuando la imagen está indicada. https://acsearch.acr.org/docs/69363/Narrative
+2. AIUM, *Practice Parameter for the Performance of Scrotal Ultrasound Examinations*, revisión 2025, DOI 10.1002/jum.70127: evaluación bilateral, epidídimo y cordón según indicación; Doppler color/power y espectral requerido ante dolor escrotal agudo, con ajustes comparables y documentación del flujo arterial y venoso. https://onlinelibrary.wiley.com/doi/10.1002/jum.70127
+3. European Association of Urology, *Guidelines on Paediatric Urology — Acute Scrotum*: el Doppler es dependiente del operador y puede mostrar flujo arterial engañosamente conservado en torsión parcial/intermitente; la sospecha clínica alta requiere tratamiento urgente y la ecografía no debe retrasarlo. https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum
+4. Royal Children's Hospital Melbourne, *Clinical Practice Guideline: Acute scrotal pain or swelling*: valoración quirúrgica no debe retrasarse por investigaciones; una ecografía negativa no elimina por completo la posibilidad de torsión. https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/
+
+**Límites:** ACR contempla adultos y niños en el escenario de dolor escrotal agudo; la separación aquí es por urgencia y objetivo clínico, no porque exista un protocolo pediátrico universal distinto. En pacientes con sospecha clínica alta, la conducta quirúrgica prima sobre la obtención de imágenes. El estudio ecográfico no debe utilizarse como autorización para demorar exploración cuando esté indicada.
