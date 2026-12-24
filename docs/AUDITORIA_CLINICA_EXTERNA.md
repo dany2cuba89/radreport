@@ -1277,3 +1277,22 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 3. Hess et al., *EANM consensus document on the use of [18F]FDG PET/CT in fever and inflammation of unknown origin* (2024). Ayuno, preparación especial en sospecha cardíaca, limitaciones por glucocorticoides, cobertura mínima, papel de CT y lectura visual contextual. https://link.springer.com/article/10.1007/s00259-024-06732-8
 
 **Límites:** la plantilla oncológica no asigna automáticamente sistemas de estadio/respuesta y exige comparar estudios técnicamente equivalentes. La plantilla infeccioso-inflamatoria no usa puntos de corte universales de SUV ni convierte captación en diagnóstico etiológico; un estudio focal no excluye enfermedad fuera de su cobertura.
+
+
+## Tanda 45 — Separación de venografía-RM por territorio anatómico
+
+**Resultado:** se desactiva una plantilla paraguas y se incorporan dos plantillas oficiales activas. La venografía de senos venosos cerebrales ya dispone de plantilla propia (`82e2ac30-ed18-4414-8c90-f41848348dfa`) y permanece independiente.
+
+### Registros
+- `57c44457-6bfd-49aa-95de-03d21fed8f09`: **Venografía-RM (Senos Venosos Cerebrales / Vena Cava / Porta)**. Desactivada para nuevas solicitudes; se conserva el registro histórico. Agrupaba tres territorios con técnicas, cobertura y criterios de lectura distintos.
+- `f1a0c002-0001-4000-8000-000000000005`: **Venografía-RM del Sistema Venoso Central e Iliocavo**. Plantilla dedicada a venas braquiocefálicas/SVC y/o IVC/ejes ilíacos, con obligación de declarar territorio realmente cubierto, técnica contrastada/no contrastada, acceso y lado de inyección, dispositivos, extensión segmentaria, colaterales y artefactos de mezcla/flujo. No extrapola permeabilidad fuera del campo.
+- `f1a0c002-0001-4000-8000-000000000006`: **RM del Sistema Venoso Portal y Hepático**. Plantilla separada para porta y ramas, esplénica, mesentérica y venas hepáticas; caracteriza grado/extensión de trombosis, cavernomatosis, trombo tumoral, hipertensión portal y Budd-Chiari. Reconoce Doppler como evaluación inicial frecuente y RM como caracterización/estudio complementario; evita confundir flujo lento con trombo y no prescribe anticoagulación/TIPS desde el informe.
+
+### Fuentes externas contrastadas
+1. ACR Appropriateness Criteria, *Thoracic Venous Occlusions—Suspected Superior Vena Cava Syndrome* (nuevo 2025): MRV/MRA torácica con y sin contraste como opciones apropiadas para obstrucción de SVC/braquiocefálicas; CT/CTV suele ser alternativa importante. https://acsearch.acr.org/docs/3196043/Narrative
+2. ACR Appropriateness Criteria, *Cerebrovascular Disease*: MRV cerebral contrastada preferida en sospecha de trombosis de senos venosos; TOF puede presentar artefactos por flujo lento/turbulento y requiere correlación con MRI parenquimatosa. https://acsearch.acr.org/docs/69478/Narrative
+3. EASL, *Clinical Practice Guidelines on vascular diseases of the liver* (2025): Doppler US y técnicas contrastadas para diagnóstico/caracterización de trombosis portal; TC/RM contrastadas para extensión vascular y complicaciones. https://www.sciencedirect.com/science/article/abs/pii/S0168827825024067
+4. *The Role of Imaging in Portal Vein Thrombosis: From the Diagnosis to the Interventional Radiological Management* (2022): extensión a vena esplénica/mesentérica, cavernomatosis, colaterales, trombo tumoral y signos secundarios de hipertensión portal. https://pmc.ncbi.nlm.nih.gov/articles/PMC9689990/
+5. *Considerations for Imaging the Inferior Vena Cava (IVC) with/without IVC Filters* (2016): técnicas MRV contrastadas/no contrastadas, extensión de trombo, variantes anatómicas y causas extrínsecas. https://pmc.ncbi.nlm.nih.gov/articles/PMC4862858/
+
+**Límites:** la plantilla central/iliocava requiere especificar la cobertura y no asume que todo el eje venoso fue explorado. La plantilla portal/hepática no reemplaza Doppler como estudio inicial en todos los escenarios y no diagnostica isquemia intestinal si el protocolo no la evalúa. La plantilla cerebral continúa separada y no se reutiliza como venografía corporal.
