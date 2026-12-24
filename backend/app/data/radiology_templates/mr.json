@@ -325,28 +325,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Mandíbula / ATM",
+    "name": "RM de Mandíbula (lesión ósea / partes blandas)",
     "modality": "MR",
     "id": "f10c7325-3fb9-4035-8797-bca34b975100",
-    "body_part": "ATM",
+    "body_part": "MANDÍBULA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Mandíbula / ATM",
+    "description": "Evaluación dedicada de mandíbula, médula ósea, cortical, espacio masticador y extensión a partes blandas. La ATM se informa en su plantilla específica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN maxilofacial con secuencias T1/T2/STIR y contraste si se requiere, planos axial/coronal/sagital."
+        "text": "RM de mandíbula con T1, T2/STIR o T2 FS, DWI/ADC y T1 FS postcontraste cuando esté indicado; planos axial, coronal y sagital, cobertura del cuerpo, ramas, cóndilos y espacios adyacentes. No incluir secuencias dinámicas de apertura-cierre de ATM salvo solicitud específica."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Mandíbula, ramas y cóndilos sin lesiones focales. Médula ósea de señal normal. ATM alineadas sin derrame ni desplazamiento discal. Partes blandas adyacentes sin masas."
+        "text": "Cuerpo, ramas y cóndilos mandibulares: señal medular, lesión focal (localización, dimensiones, patrón lítico/esclerótico/mixto), integridad cortical, reacción perióstica y extensión a partes blandas. Espacio masticador, músculos, glándulas y estructuras neurovasculares adyacentes. Realce y difusión cuando adquiridos. Describir artefactos dentales y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN mandíbula/ATM: [Normal / Lesión ósea / Osteomielitis / Tumor / Desplazamiento discal / Artritis]."
+        "text": "Hallazgos mandibulares [sin lesión focal / lesión ...] con extensión [ ]; características [ ]; sin/con compromiso cortical o de partes blandas. La articulación temporomandibular no se caracteriza en este protocolo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cirugía maxilofacial/odontología. TAC si se requiere detalle óseo; biopsia si lesión sospechosa."
+        "text": "Correlación odontológica/maxilofacial; TC/CBCT si se requiere detalle óseo."
       }
     },
     "sections": [
@@ -355,7 +355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN maxilofacial dirigida a mandíbula y ATM: planos axial, sagital y coronal T1, T2 FS y STIR, DWI/ADC y T1 con contraste y supresión grasa; para ATM, cine sagital oblicuo en apertura-cierre y T1/T2 axial; cobertura de cóndilo, rama, cuerpo mandibular, espacio masticador y senos; opción de RMN dental para nervio alveolar inferior.",
+        "placeholder": "RM de mandíbula con T1, T2/STIR o T2 FS, DWI/ADC y T1 FS postcontraste cuando esté indicado; planos axial, coronal y sagital, cobertura del cuerpo, ramas, cóndilos y espacios adyacentes. No incluir secuencias dinámicas de apertura-cierre de ATM salvo solicitud específica.",
         "order": 0
       },
       {
@@ -363,7 +363,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpo/rama/cóndilo mandibular: lesión ósea [mm] [expansiva/osteolítica/mixta] con cortical [íntegra/rota], extensión a partes blandas [mm] y realce [sí/no], adenopatías [n]; músculo pterigoideo con inflamación [sí/no]. Cóndilo con osteonecrosis [sí/no], osteoartrosis [sí/no], displasia [sí/no]; ATM con disco [normal/desplazado] y líquido articular [sí/no]. Hueso subcondral y [seudoartrosis postraumática no/sí]. Plexo alveolar inferior con engrosamiento/realce [sí/no]. Espacio masticador, senos maxilares y fosa infratemporal [limpios/abiertos por la lesión]. Implante dental [artefacto metálico] [...].",
+        "placeholder": "Cuerpo, ramas y cóndilos mandibulares: señal medular, lesión focal (localización, dimensiones, patrón lítico/esclerótico/mixto), integridad cortical, reacción perióstica y extensión a partes blandas. Espacio masticador, músculos, glándulas y estructuras neurovasculares adyacentes. Realce y difusión cuando adquiridos. Describir artefactos dentales y limitaciones.",
         "order": 1
       },
       {
@@ -371,7 +371,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión mandibular [mm] [sugestiva de quiste odontogénico/osteomielitis/odontoma/tumor (ameloblastoma, carcinoma)]; osteonecrosis de cóndilo [estadio] [sí/no]; ATM [disfunción con desplazamiento] [lado]; sin invasión de partes blandas significativa [confirmado].",
+        "placeholder": "Hallazgos mandibulares [sin lesión focal / lesión ...] con extensión [ ]; características [ ]; sin/con compromiso cortical o de partes blandas. La articulación temporomandibular no se caracteriza en este protocolo.",
         "order": 2
       },
       {
@@ -379,7 +379,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Biopsia/toma de muestra para patología; ortopantomografía/TAC para delimitar cortical y raíces dentales; manejo odontológico-maxilofacial; control con RMN tras resección o descompresión; valorar PET-TC si sospecha de malignidad.",
+        "placeholder": "Correlación odontológica/maxilofacial. TC/CBCT para detalle cortical y dental; biopsia solo según valoración clínica y radiológica.",
         "order": 3
       }
     ],
@@ -390,16 +390,16 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Cadera (Simple / Contraste / Artro-RMN)",
+    "name": "RM de Cadera (sin artrografía)",
     "modality": "MR",
     "id": "4485e17c-dbcc-4cf4-aa77-f9428ba73f7d",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Cadera (Simple / Contraste / Artro-RMN)",
+    "description": "RM de cadera nativa para evaluación ósea, articular, labral y periarticular. La artro-RM requiere una plantilla/procedimiento separado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de cadera con secuencias T1/T2/PD/STIR en planos axial, coronal y oblicuo; artro-RMN o contraste si indicado."
+        "text": "RM de cadera nativa con secuencias T1/T2/PD/STIR en planos axial, coronal y oblicuo. Contraste intravenoso solo si indicado; no incluye artrografía."
       },
       "Hallazgos": {
         "required": true,
@@ -420,7 +420,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de cadera unilateral con bobina de superficie: coronal T1 y T2 FS/STIR, axial oblicuo T2/DP FS, sagital oblicuo T1 y T2; T1 con contraste y supresión grasa si sospecha de sinovitis o tumor. Protocolo artro-RMN con inyección intraarticular de gadolinio diluido y distensión, adquisición axial oblicua y coronal en T1 FS y T2 FS.",
+        "placeholder": "RM de cadera unilateral con bobina de superficie: coronal T1 y T2 FS/STIR, axial oblicuo T2/DP FS y sagital oblicuo T1/T2. Contraste intravenoso solo si está indicado para infección, tumor o sinovitis; no incluye inyección intraarticular.",
         "order": 0
       },
       {
@@ -650,12 +650,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Cardíaca - Angio-RM Coronaria / Aorta / Pulmonar",
+    "name": "Angio-RM cardiovascular multiterritorial (retirada del selector)",
     "modality": "MR",
     "id": "fd574132-ab3e-4fc0-a9df-57c27d82c55c",
     "body_part": "CARDIO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cardíaca - Angio-RM Coronaria / Aorta / Pulmonar",
+    "description": "Registro histórico retirado: mezclaba angiografía coronaria, aórtica y pulmonar en un solo informe, con conclusiones que no pueden extrapolarse entre territorios. La evaluación coronaria por RM no sustituye CTA/coronariografía y la Angio-RM no es protocolo estándar para excluir TEP.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -708,7 +708,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -2080,12 +2080,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Espectroscopía RMN (Cerebral / Prostática / Mamaria / Hepática / 1H-MRS)",
+    "name": "Espectroscopía RM multiorgánica (retirada del selector)",
     "modality": "MR",
     "id": "4843231f-b4fa-41b7-afcc-adf7ece07673",
     "body_part": "ESPECTROSCOPÍA",
     "version": "1.0",
-    "description": "Espectroscopía de protones para metabolismo tisular",
+    "description": "Plantilla genérica retirada: combinaba espectros cerebrales, prostáticos, mamarios y hepáticos con metabolitos, voxels y criterios no intercambiables. Se conserva el protocolo cerebral específico; no se generan protocolos de órganos sin validación independiente.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2138,19 +2138,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Espectroscopía por RMN (Cerebral / Prostática / Mamaria / Hepática)",
+    "name": "Espectroscopía RM multiorgánica (duplicado retirado)",
     "modality": "MR",
     "id": "c33c8ed3-5a46-4b95-859b-c3837eb404c7",
     "body_part": "ESPECTROSCOPÍA",
     "version": "1.0",
-    "description": "Espectroscopía de protones (1H-MRS) para metabolismo tisular",
+    "description": "Duplicado de plantilla multiorgánica de espectroscopía; procedimientos y metabolitos dependen del órgano y la indicación.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2203,7 +2203,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -3835,12 +3835,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-RM (Aorta / Carótidas / Renales / Miembros / Venosa)",
+    "name": "Angio-RM multiterritorial (retirada del selector)",
     "modality": "MR",
     "id": "f9ce7a81-0351-4d16-823f-6202c2923cfa",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angiografía por resonancia magnética (TOF / Contraste / Fase contraste)",
+    "description": "Plantilla paraguas retirada: combinaba aorta, carótidas, arterias renales, miembros y sistema venoso, con fases y criterios diferentes. Usar protocolo territorial específico.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3893,19 +3893,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-RM (Aorta / Carótidas / Vertebrales / Renales / Mesentéricas / Miembros / Venosa / Fase Contraste)",
+    "name": "Angio-RM multiterritorial dinámica (retirada del selector)",
     "modality": "MR",
     "id": "700f5460-5213-4c49-88be-9113e9a80d25",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angiografía por RM territorial TOF/Contraste/Fase",
+    "description": "Plantilla paraguas redundante retirada: mezclaba múltiples territorios arteriales y venosos y medidas de fase-contraste que no corresponden a todos los estudios.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3958,7 +3958,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -4420,12 +4420,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-RM Renales / Mesentéricas / Viscerales",
+    "name": "Angio-RM renal / mesentérica combinada (retirada del selector)",
     "modality": "MR",
     "id": "7ed2664c-b7e1-43a7-b69b-4fdd4bd8941a",
     "body_part": "VASCULAR VISCERAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-RM Renales / Mesentéricas / Viscerales",
+    "description": "Registro histórico retirado: aunque ambos territorios pueden incluirse en una adquisición abdominal, deben documentarse por separado según la indicación y la cobertura real. Sustituida por protocolos renal y mesentérico independientes.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4478,7 +4478,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -5009,6 +5009,201 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlación con historia quirúrgica y ecocardiografía. Discusión en equipo de cardiopatías congénitas cuando proceda; no inferir indicación quirúrgica automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0002-4000-8000-000000000001",
+    "name": "Angio-RM de Arterias Renales",
+    "modality": "MR",
+    "body_part": "VASCULAR RENAL",
+    "version": "1.0",
+    "description": "Evaluación de arterias renales para sospecha de estenosis, displasia fibromuscular, aneurisma o planificación vascular; no incluye arterias mesentéricas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Angio-RM abdominal con secuencias 3D angiográficas (con o sin gadolinio según indicación y función renal), cobertura de aorta abdominal y arterias renales principales/accesorias. Documentar técnica, fases, contraste, calidad y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Número, origen, trayecto y calibre de arterias renales principales y accesorias; estenosis con localización y estimación porcentual si es fiable; aneurisma, disección, displasia fibromuscular, trombosis y variantes. Riñones: tamaño, perfusión/asimetría y hallazgos incidentales. No incluir criterios mesentéricos."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "[Sin alteración significativa / estenosis de arteria renal ... / aneurisma / variante anatómica], con grado y limitaciones. No inferir gradiente hemodinámico directo de una imagen estática."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con presión arterial, función renal y Doppler. Confirmación invasiva solo cuando esté clínicamente indicada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angio-RM abdominal con secuencias 3D angiográficas (con o sin gadolinio según indicación y función renal), cobertura de aorta abdominal y arterias renales principales/accesorias. Documentar técnica, fases, contraste, calidad y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Número, origen, trayecto y calibre de arterias renales principales y accesorias; estenosis con localización y estimación porcentual si es fiable; aneurisma, disección, displasia fibromuscular, trombosis y variantes. Riñones: tamaño, perfusión/asimetría y hallazgos incidentales. No incluir criterios mesentéricos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Sin alteración significativa / estenosis de arteria renal ... / aneurisma / variante anatómica], con grado y limitaciones. No inferir gradiente hemodinámico directo de una imagen estática.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación con presión arterial, función renal y Doppler. Confirmación invasiva solo cuando esté clínicamente indicada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0002-4000-8000-000000000002",
+    "name": "Angio-RM Mesentérica (Tronco Celíaco y Arterias Mesentéricas)",
+    "modality": "MR",
+    "body_part": "VASCULAR MESENTÉRICA",
+    "version": "1.0",
+    "description": "Evaluación de tronco celíaco y arterias mesentéricas en sospecha de enfermedad vascular mesentérica; independiente de la angiografía renal.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Angio-RM abdominal con cobertura del tronco celíaco, arteria mesentérica superior e inferior cuando técnicamente posible; adquisición arterial y venosa según indicación, con o sin contraste conforme a protocolo local. Registrar fase, calidad y limitaciones respiratorias/movimiento."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Origen, trayecto, calibre y permeabilidad de tronco celíaco, mesentérica superior e inferior; estenosis, oclusión, aneurisma, disección y circulación colateral. Describir variantes anatómicas y venas mesentéricas/porta solo si incluidas en cobertura. No incluir arterias renales como objeto principal."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "[Sin alteración significativa / estenosis u oclusión de ... / aneurisma / hallazgos indeterminados], especificando vaso, segmento y limitaciones."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con síntomas, laboratorio y CTA/Doppler cuando proceda. No recomendar revascularización automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angio-RM abdominal con cobertura del tronco celíaco, arteria mesentérica superior e inferior cuando técnicamente posible; adquisición arterial y venosa según indicación, con o sin contraste conforme a protocolo local. Registrar fase, calidad y limitaciones respiratorias/movimiento.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Origen, trayecto, calibre y permeabilidad de tronco celíaco, mesentérica superior e inferior; estenosis, oclusión, aneurisma, disección y circulación colateral. Describir variantes anatómicas y venas mesentéricas/porta solo si incluidas en cobertura. No incluir arterias renales como objeto principal.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Sin alteración significativa / estenosis u oclusión de ... / aneurisma / hallazgos indeterminados], especificando vaso, segmento y limitaciones.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, laboratorio y CTA/Doppler cuando proceda. No recomendar revascularización automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0002-4000-8000-000000000003",
+    "name": "Artro-RM de Cadera",
+    "modality": "MR",
+    "body_part": "CADERA",
+    "version": "1.0",
+    "description": "Evaluación intraarticular de labrum, cartílago y estructuras articulares mediante distensión con contraste intraarticular diluido; distinta de RM nativa.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Tras procedimiento de artrografía bajo guía de imagen, adquisición de RM con contraste intraarticular diluido. Secuencias T1 FS en planos axial oblicuo, coronal y sagital, y secuencias sensibles a líquido según protocolo. Documentar abordaje, volumen/tipo de contraste y complicaciones si conocidas."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución intraarticular del contraste y distensión capsular; labrum por cuadrantes y presencia de rotura/desinserción; cartílago acetabular y femoral; cuerpos libres, ligamento redondo, cápsula y recesos. Hallazgos óseos y periarticulares incluidos en cobertura. Describir extravasación o limitaciones."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "[Labrum y cartílago sin lesión / lesión labral ... / defecto condral ... / cuerpo libre ...], con lateralidad y localización. Precisar limitaciones por distribución del contraste."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con clínica y radiografías. La indicación de artroscopia corresponde a valoración clínica multidisciplinaria."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Tras procedimiento de artrografía bajo guía de imagen, adquisición de RM con contraste intraarticular diluido. Secuencias T1 FS en planos axial oblicuo, coronal y sagital, y secuencias sensibles a líquido según protocolo. Documentar abordaje, volumen/tipo de contraste y complicaciones si conocidas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución intraarticular del contraste y distensión capsular; labrum por cuadrantes y presencia de rotura/desinserción; cartílago acetabular y femoral; cuerpos libres, ligamento redondo, cápsula y recesos. Hallazgos óseos y periarticulares incluidos en cobertura. Describir extravasación o limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Labrum y cartílago sin lesión / lesión labral ... / defecto condral ... / cuerpo libre ...], con lateralidad y localización. Precisar limitaciones por distribución del contraste.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación con clínica y radiografías. La indicación de artroscopia corresponde a valoración clínica multidisciplinaria.",
         "order": 3
       }
     ],
