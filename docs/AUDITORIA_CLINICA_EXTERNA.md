@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 134 identificadores con revisión individual documentada, de un catálogo de 427 definiciones; quedan 293 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 143 identificadores con revisión individual documentada, de un catálogo de 436 definiciones; quedan 293 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -748,3 +748,31 @@ Las plantillas nuevas no presuponen que todos los protocolos incluyan furosemida
 5. SNMMI/EANM, *Meckel Diverticulum Scintigraphy 2.0* (PDF de guía): confirma la indicación y la distinción frente a sangrado activo. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2014/SNMMI%20and%20EANM%20Practice%20Guideline%20for%20Meckel%20Diverticulum%20Scintigraphy%202.0.pdf
 
 **Límite de validación:** estas fuentes respaldan la separación de los procedimientos y sus objetivos, pero no establecen una receta universal de actividad, dosis, tiempos ni valores normales para todos los equipos y pacientes. Los parámetros se dejan condicionados al protocolo local validado. La gammagrafía cortical DMSA queda separada del renograma dinámico; la revisión de este lote no certifica todavía todos los protocolos renales existentes.
+
+
+## Tanda 23 — Desagrupación de RM cardíaca, pelvis ginecológica y Doppler visceral (MR / US)
+
+**RM cardíaca (MR):** se retiraron del selector tres plantillas paraguas que mezclaban viabilidad, perfusión de estrés, miocardiopatías, valvulopatías, pericardio y cardiopatías congénitas. Se añadieron cinco informes con objetivos delimitados:
+- RM cardíaca de cardiopatía isquémica y viabilidad.
+- RM cardíaca de perfusión miocárdica de estrés.
+- RM cardíaca de miocarditis e inflamación miocárdica.
+- RM cardíaca de miocardiopatías (fenotipo y caracterización tisular).
+- RM cardíaca de cardiopatía congénita y cuantificación de flujos.
+
+Los placeholders distinguen LGE/transmuralidad, perfusión de primer paso, criterios tisulares T1/T2, función/volúmenes y flujos/Qp:Qs. No se presupone que una adquisición se haya realizado si no consta en técnica.
+
+**RM pélvica (MR):** se retiró la plantilla multiorgánica que agrupaba ginecología, recto y próstata, pues ya existen protocolos independientes para pelvis ginecológica, estadificación rectal, próstata y pelvis urológica. Se conserva como registro histórico.
+
+**Ecografía (US):** se retiró la plantilla que mezclaba transvaginal ginecológica, embarazo temprano y cervicometría. Se añadieron plantillas independientes de ecografía transvaginal ginecológica y de embarazo temprano. También se sustituyó el agrupador de Doppler renal/suprarrenal/mesentérico por Doppler de arterias renales y Doppler mesentérico. No se creó un «Doppler suprarrenal» rutinario: la evaluación de una lesión suprarrenal no equivale a un estudio dúplex vascular renal o mesentérico.
+
+**Fuentes externas contrastadas:**
+
+1. SCMR, *Guidelines for reporting cardiovascular magnetic resonance examinations*. Define elementos de informe por escenario clínico y categorías anatómicas, funcionales, perfusionales y de caracterización tisular. https://www.journalofcmr.com/article/S1097-6647%2823%2901171-7/fulltext
+2. SCMR, *Standardized cardiovascular magnetic resonance imaging (CMR) protocols*. Distingue módulos y protocolos para enfermedad valvular y cardiopatía congénita, con adquisición individualizada. https://www.journalofcmr.com/article/S1097-6647%2823%2901252-8/fulltext
+3. AIUM/ACR/ACOG/SPR/SRU, *Practice Parameter for the Performance of Ultrasound of the Female Pelvis*, revisión 2024. Diferencia abordajes y documentación pélvica ginecológica; incluye embarazo de localización desconocida/ectópico como indicación, pero exige describir las estructuras y hallazgos realmente evaluados. https://onlinelibrary.wiley.com/doi/10.1002/jum.16556
+4. NICE NG126, actualizado el 17-06-2026, diagnóstico de embarazo intrauterino viable y ectópico: recomienda ecografía transvaginal para localizar embarazo y evaluar polo fetal/actividad cardiaca cuando corresponda; distingue la vía transabdominal cuando se requiere. https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy
+5. AIUM, *Practice Parameter for the Performance of Duplex Sonography of Native Renal Vessels* (2023). Define indicaciones y documentación de arterias renales como examen vascular específico, con corrección angular y evaluación de arterias intrarrenales. https://onlinelibrary.wiley.com/doi/10.1002/jum.16353
+6. IAC, *Standards for Vascular Testing Accreditation* (2025), secciones de circulación visceral: identifica los sistemas mesentérico, hepatoportal y renal como exámenes distintos y exige documentación vascular específica. https://intersocietal.org/wp-content/uploads/2025/04/IACVascularTestingStandards2025.pdf
+7. ACR Appropriateness Criteria, *Imaging of Mesenteric Ischemia*: Doppler dúplex abdominal puede utilizarse como estudio inicial en isquemia mesentérica crónica; la exploración es dependiente de ayuno, ventana y experiencia. https://acsearch.acr.org/docs/70909/Narrative/
+
+**Límites:** los criterios de velocidades Doppler mesentéricas varían entre estudios y laboratorios; las plantillas no fijan umbrales universales ni diagnostican estenosis solo con un número. La interpretación debe utilizar criterios validados localmente y considerar respiración, ayuno, colaterales y limitaciones técnicas. Los protocolos CMR dependen de indicación y secuencias realmente adquiridas; no se deben completar criterios de Lake Louise, perfusión, LGE ni Qp/Qs si faltan las adquisiciones necesarias.
