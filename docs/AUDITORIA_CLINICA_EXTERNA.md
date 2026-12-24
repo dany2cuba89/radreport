@@ -495,7 +495,7 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 4. Siemens Healthineers / ESGAR protocol resource — High Resolution Rectal Cancer Protocols: cortes T2 finos, FOV reducido y DWI para estadificación/restadificación. https://www.magnetomworld.siemens-healthineers.com/clinical-corner/protocols/body-pelvis/esgar
 5. SAR — User Guide to the Rectal MR Synoptic Report: documentación de MRF, EMVI, ganglios y depósitos tumorales. https://abdominalradiology.org/wp-content/uploads/2024/05/s00261-022-03578-2-2.pdf
 
-**Nota de alcance:** quedan pendientes 62 definiciones MR adicionales, incluyendo RM cerebral, columna, articulaciones, cardíaca, mama, pelvis ginecológica/MSK, espectroscopía, vascular, órbitas, glándulas salivales, ATM y otros protocolos.
+**Nota de alcance:** quedan pendientes 53 definiciones MR adicionales, incluyendo RM cerebral, columna, articulaciones, cardíaca, mama, pelvis ginecológica/MSK, espectroscopía, vascular, órbitas, glándulas salivales, ATM y otros protocolos.
 
 
 ## Tanda 14 — RM cerebral: rutina, ictus, epilepsia, EM, tumor, demencia y LCR (MR)
