@@ -338,3 +338,52 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 3. ACR — Appropriateness Criteria, Major Blunt Trauma: distingue CTA de abdomen/pelvis frente a CT venosa rutinaria según sospecha vascular/traumática. https://acsearch.acr.org/docs/3102405/Narrative/
 
 **Nota de alcance:** siguen pendientes otros protocolos CT de extremidades, mediastino, pared torácica y CBCT, además de los registros CT inactivos que aún requieren decidir si deben conservarse o sustituirse.
+
+
+## Tanda 10 — Extremidades, CBCT dental/ATM, mediastino y pared torácica (CT)
+
+**Resultado:** 7 definiciones revisadas. Se añadieron tres protocolos CBCT separados y se retiraron dos plantillas paraguas.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `c7b627cb-ef1a-444a-a263-c77d642c49c1` | TAC de extremidad/articulación por trauma | Se limita a fractura/luxación y planificación ósea; RM/US se reservan para tejidos blandos. |
+| `ae3bbcc1-ec01-4775-a696-892037160dd9` | TAC articular preoperatoria/evaluación de prótesis | Se centra en stock óseo, componentes, osteólisis y artefactos; se eliminan Kellgren-Lawrence como clasificación CT y controles/tratamientos automáticos. |
+| `c6b2a1d4-5e7f-4a8b-9c0d-1e2f3a4b5c6d` | CBCT dentoalveolar (implantología/endodoncia) | Nueva plantilla: FOV mínimo, parámetros específicos del equipo, medidas dentoalveolares y relación con estructuras de riesgo; no declara automáticamente «apto para implante». |
+| `d7c3b2e5-6f80-4b9c-a1d2-2f3a4b5c6d7e` | CBCT de senos maxilares/piso nasal (planificación dentoalveolar) | Nueva plantilla: limitada a anatomía ósea y relación dento-sinusal; no se usa como sustituto de CT convencional para sinusitis, masas o complicaciones. |
+| `e8d4c3f6-7a91-4cad-b2e3-3a4b5c6d7e8f` | CBCT de ATM | Nueva plantilla: evaluación ósea; se aclara que disco y tejidos blandos requieren RM. |
+| `41744b66-d5f1-4152-a7b0-2b18bcdcf5a8` | TAC de mediastino (masa/adenopatías) | Se elimina simple + contraste de rutina; se ordena por compartimento y se evita inferir histología o indicar biopsia/PET automáticamente. |
+| `cae16721-e990-4cd9-9c44-996634bbf8aa` | TAC de pared torácica/malla/quirúrgico | Se adapta contraste y reconstrucción a la pregunta (fractura/hardware vs colección) y se eliminan recomendaciones terapéuticas automáticas. |
+| `65115462-0ad4-486b-a03a-f1f8ff61ee3c` | Plantilla articular multirregional | Desactivada: agrupaba múltiples articulaciones, tomografía lineal y reconstrucciones 3D en un solo protocolo. |
+| `bc2c0e00-d516-41fc-b6d8-87d5b9356afb` | CBCT multirregional dental/maxilofacial/ATM | Desactivada: mezclaba implantología, senos y ATM; se sustituyó por tres protocolos independientes. |
+
+### Fuentes externas contrastadas
+
+#### Extremidad y prótesis
+
+1. ACR — Appropriateness Criteria, Acute Shoulder Pain (2024 update): CT sin contraste para caracterización ósea de fracturas complejas/ocultas; MRI para tejidos blandos. https://acsearch.acr.org/docs/69433/Narrative/
+2. ACR — Appropriateness Criteria, Imaging After Total Hip Arthroplasty: CT sin contraste en escenarios seleccionados de fractura periprotésica, osteólisis o planificación, no como seguimiento rutinario asintomático. https://acsearch.acr.org/docs/3094200/Narrative/
+3. ACR — Appropriateness Criteria, Imaging After Total Knee Arthroplasty: radiografía inicial; CT sin contraste en sospecha de fractura periprotésica o complicación ósea seleccionada. https://acsearch.acr.org/docs/69430/Narrative/
+4. RadiologyInfo/ACR-RSNA — Imaging After Total Knee Arthroplasty: selección de CT, MRI y radiografía según complicación. https://www.radiologyinfo.org/en/info/acs-imaging-total-knee-arthroplasty
+
+#### CBCT dental, endodoncia y ATM
+
+1. AAOMR — Position Statement on Selection Criteria for Dental Implantology with Emphasis on CBCT: CBCT para evaluación transversal preimplantológica, FOV mínimo y evitar CBCT rutinario en implantes asintomáticos. https://aaomr.org/common/Uploaded%20files/Position%20Papers/aaomr_implants_position_paper.pdf
+2. AAE/AAOMR — Joint Position Statement: Use of Cone-Beam Computed Tomography in Endodontics, 2025 Update: CBCT solo si la pregunta no puede resolverse con radiografía 2D de menor dosis; FOV y voxel según tarea. https://www.oooojournal.net/article/S2212-4403(25)01213-1/fulltext
+3. European Commission — Radiation Protection 172: Cone Beam CT for Dental and Maxillofacial Radiology: justificación, optimización, FOV y protección radiológica. https://www.nvdmfr.nl/bestanden/european-guidelines-on-cbct-radiation-protection-172.pdf
+4. American College of Prosthodontists — Position Statement on Diagnostic Imaging in Implant Dentistry: CBCT para evaluación preoperatoria selectiva, no como cribado inicial ni seguimiento rutinario asintomático. https://www.prosthodontics.org/about-acp/position-statement-diagnostic-imaging-treatment-planning-surgical-prosthodontic-aspects-implant-dentistry/
+5. ADA/AAOMR — Patient Selection for Dental Radiography and CBCT (2025/2026): CBCT de ATM para componentes óseos; RM para disco y patología de tejidos blandos. https://www.sciencedirect.com/science/article/pii/S2212440325013252
+6. ITI — Consensus Statement: Accuracy of Linear Measurements on CBCT for Presurgical Implant Planning: selección de voxel/FOV y márgenes de seguridad; evitar sobredimensionar resolución/dosis. https://network.iti.org/academy/consensus-database/consensus-statement/-/consensus/accuracy-of-linear-measurements-on-cbct-images-related-to-presurgical-implant-treatment-planning/1819
+
+#### Mediastino
+
+1. ACR — Appropriateness Criteria, Imaging of Mediastinal Masses: CT con o sin contraste o RM según pregunta; CT sin y con contraste no suele ser apropiada de rutina. https://acsearch.acr.org/docs/3157912/Narrative/
+2. ACR/RSNA — RadiologyInfo, Mediastinal Masses: selección de CT/RM y evaluación de masas por compartimento. https://www.radiologyinfo.org/en/info/acs-mediastinal-mass
+3. RSNA — Imaging of Mediastinal Masses: compartimentos, características de atenuación y rol de CT/RM en caracterización. https://pubs.rsna.org/doi/10.1148/rg.2021200127
+
+#### Pared torácica y reconstrucción
+
+1. American College of Surgeons — TQIP Best Practices Guidelines: Chest Wall Injury (2025): seguimiento de fracturas/hardware y uso de CT con reconstrucción 3D cuando persisten síntomas o se evalúa consolidación. https://www.facs.org/media/qdgliayt/2025_tr_bestpracticesguidelines_chest-wall.pdf
+2. ACR — Practice Parameter for the Performance of Thoracic CT: cobertura y técnica de CT torácica según pregunta clínica. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=13
+3. Radiology Clinics / RSNA — Imaging of Chest Wall Trauma and Reconstruction: evaluación de fracturas, fijación, mallas y complicaciones posquirúrgicas. https://pubs.rsna.org/doi/10.1148/rg.2021200122
+
+**Nota de alcance:** con esta tanda queda revisado el grupo CT activo. Los 10 registros CT inactivos deben conservarse solo como historial/paraguas; no se presentan como protocolos clínicamente validados.
