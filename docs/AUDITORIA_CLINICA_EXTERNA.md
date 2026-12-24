@@ -1243,3 +1243,21 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 4. JACC: Heart Failure, *Management of Ischemic Heart Disease in Patients With Heart Failure: Position Statement* (2025): la viabilidad no debe emplearse aisladamente para decidir revascularización; su uso es selectivo e integrado con riesgo, anatomía y contexto clínico. https://www.jacc.org/doi/10.1016/j.jchf.2025.102731
 
 **Límites:** el umbral H/CL solo es interpretable con adquisición y ROI apropiadas y captación miocárdica confirmada; no sustituye el cribado monoclonal. En viabilidad, los patrones metabólicos requieren perfusión correlativa y preparación FDG adecuada; no constituyen una predicción individual garantizada de recuperación ni de beneficio clínico tras revascularización.
+
+
+## Tanda 43 — Mapeo de ganglio centinela y linfocintigrafía de extremidades
+
+**Resultado:** dos plantillas activas refinadas, sin altas ni bajas. Se precisan la documentación de drenaje centinela preoperatorio y la evaluación funcional del transporte linfático en extremidades, evitando umbrales universales no comparables entre protocolos.
+
+### Registros revisados
+- `f1a0c009-0001-4000-8000-000000000003`: **Linfocintigrafía para localización de ganglio centinela**. Se amplía el registro de tumor, sitio, número, profundidad y vía de inyección, volumen/actividad, posición y tiempos. Se exige describir trayectos, ganglios de primer escalón por cuenca, lateralidad, profundidad/distancia a referencias cutáneas, ganglios ectópicos/en tránsito y estaciones de segundo/tercer escalón por separado. Se refuerza la comunicación preoperatoria al cirujano y se aclara que la captación no determina metástasis ni estado histológico.
+- `f1a0c009-0001-4000-8000-000000000004`: **Linfocintigrafía de extremidades para linfedema**. Se incorporan comparación bilateral, trazador y tamaño de partícula, profundidad de inyección, secuencias tempranas/tardías, ejercicio, vías superficiales frente a profundas, cuencas ganglionares, colaterales, ganglios en tránsito, reflujo dérmico y posibles errores por inyección intravascular. La cuantificación debe identificar método, corrección y referencia local; los tiempos/umbrales no se extrapolan entre trazadores o protocolos. Se aclara que la imagen no distingue por sí sola linfedema primario de secundario.
+
+### Fuentes externas contrastadas
+1. Panel experto italiano, *Lymphoscintigraphy for the evaluation of limb lymphatic flow disorders: technical procedural standards* (2019): administración subcutánea, sitios interdigitales, ejercicio, imágenes tempranas/tardías, SPECT/CT en territorios centrales, análisis cualitativo y semicuantitativo y fuentes de error. https://pubmed.ncbi.nlm.nih.gov/31196709/
+2. EANM/EORTC, *General recommendations for sentinel node diagnostics in melanoma*: adquisición dinámica y tardía según región, cuencas de drenaje, identificación/etiquetado de ganglios, profundidad y comunicación al equipo quirúrgico. https://www.melanoma.sundata.dk/assets/files/Artikel%20gl_onco_eanm_eortc.pdf
+3. British Nuclear Medicine Society, *Lymphoscintigraphy guideline*: adquisición bilateral de extremidades, tiempos seriados, evaluación del sitio de inyección, vías, ganglios y reflujo dérmico. https://www.bnms.org.uk/resource/resmgr/guidelines/new_lymphoscintigraphy_2016_.pdf
+4. *Procedural Recommendations for Lymphoscintigraphy in the Diagnosis of Peripheral Lymphedema: the Genoa Protocol*: interpretación cinética, canales, estaciones ganglionares, colaterales, ganglios en tránsito y análisis cuantitativo. https://pmc.ncbi.nlm.nih.gov/articles/PMC6377575/
+5. Revisión pictórica de 2026 sobre linfocintigrafía de extremidades: influencia del trazador, tamaño de partícula, técnica de inyección, ejercicio y tiempos; interpretación integrada y límites para diferenciar etiología. https://link.springer.com/article/10.1007/s13139-026-01097-2
+
+**Límites:** la técnica de ganglio centinela depende del tumor, localización y protocolo quirúrgico; no se universalizan trazador, dosis ni vía de inyección. En linfedema, tránsito y captación dependen del trazador, tamaño de partícula, profundidad, ejercicio y tiempos; no se asigna etiología primaria/secundaria ni se indica cirugía solo por gammagrafía.
