@@ -551,3 +551,31 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 4. Practical Neurology — Spontaneous Intracranial Hypotension: brain MRI signs, whole-spine MRI and limitations for leak localization. https://pn.bmj.com/content/early/2023/12/22/pn-2023-003986
 
 **Nota de alcance:** siguen pendientes 62 definiciones MR adicionales (columna, articulaciones, cardíaca, mama, pelvis ginecológica, vascular, espectroscopía, órbitas y otros).
+
+
+## Tanda 15 — RM de columna segmentaria, postoperatoria y neuroeje (MR)
+
+**Resultado:** 6 plantillas activas revisadas y una plantilla paraguas desactivada.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6` | RM de columna postquirúrgica | Se especifica contraste pre/post solo si hay sospecha de infección/recurrencia; se retira el control universal a 6–8 semanas y el drenaje automático. |
+| `cf0ff502-8a6a-4421-ab12-ba65e32dd63d` | RM de columna para mielopatía/compresión medular | Se adapta cobertura y contraste a la sospecha; DWI se añade ante posible isquemia; se eliminan recomendaciones automáticas de descompresión/PL. |
+| `3500d979-8299-4d00-bbd4-cddf25566354` | RM de neuroeje completo (metástasis/compresión medular) | Se limita a sospecha de enfermedad multisegmentaria o compresión; se añade ESCC/Bilsky y SINS solo cuando se pueden aplicar; se exige comunicación urgente. |
+| `52e0d7da-27c5-43b8-9ed9-395056a332ef` | RM cervical | Se separa del protocolo de columna completo; MRI sin contraste como estudio habitual de radiculopatía crónica sin banderas rojas; MRA/flexión-extensión no son rutina. |
+| `64df8672-1a2c-4441-a342-42b5a4f08da2` | RM dorsal | Se limita a evaluación degenerativa/estructural por segmento; contraste solo para tumor/infección/inflamación seleccionados. |
+| `c7c9ef86-891f-43f3-8bc7-16cf83ceb66a` | RM lumbar/lumbosacra | Se centra en disco, canal, recesos y forámenes; se eliminan recomendaciones de fisioterapia, infiltración, cirugía y control fijo. |
+| `a8bdc8a0-5348-4e38-ace6-b64f8fcd16e1` | RM de columna multisegmentaria | Desactivada: mezclaba cervical, dorsal y lumbar; se mantienen protocolos segmentarios separados. |
+
+### Fuentes externas contrastadas
+
+1. ACR — Appropriateness Criteria, Cervical Pain or Cervical Radiculopathy (2024): MRI cervical sin contraste para radiculopatía crónica; no se recomienda MRI con contraste ni MRA de rutina sin banderas rojas. https://acsearch.acr.org/docs/69426/Narrative/
+2. ACR — Appropriateness Criteria, Low Back Pain (2024): MRI lumbar sin contraste suele ser apropiada en síntomas persistentes/progresivos y candidatos a intervención; no se recomienda MRI de rutina en dolor agudo sin banderas rojas. https://acsearch.acr.org/docs/69483/Narrative/
+3. ACR — Appropriateness Criteria, Myelopathy (2026): MRI del segmento de interés sin o con contraste según sospecha; CT-mielografía si MRI no es posible o está limitada por hardware. https://acsearch.acr.org/docs/69484/Narrative/
+4. ACR — Appropriateness Criteria, Suspected Spine Infection: MRI sin y con contraste o sin contraste como alternativas apropiadas, incluso en postoperatorio; el contraste debe compararse con precontraste. https://acsearch.acr.org/docs/3148734/Narrative/
+5. NICE — Spinal Metastases and Metastatic Spinal Cord Compression (NG234): MRI de columna completa con T1/STIR/T2 y axiales dirigidos ante sospecha de compresión medular metastásica, urgente según síntomas. https://www.nice.org.uk/guidance/ng234/chapter/Recommendations
+6. ACR — Appropriateness Criteria, Low Back Pain / Postoperative Spine: MRI sin y con contraste puede ayudar a diferenciar fibrosis epidural de hernia recurrente y valorar infección/colección; el intervalo depende de síntomas y cirugía. https://acsearch.acr.org/docs/69483/Narrative/
+7. AJNR — Imaging of Lumbar Spinal Surgery Complications: contraste, secuencias de reducción de artefacto metálico y diferenciación de tejido cicatricial frente a fragmento discal recurrente. https://www.ajnr.org/content/early/2021/05/20/ajnr.A7115
+8. ACR — Appropriateness Criteria, Cervical Pain or Radiculopathy: MRI evalúa canal, forámenes y médula; CT complementa para estructuras óseas. https://acsearch.acr.org/docs/69426/Narrative/
+
+**Nota de alcance:** quedan pendientes 47 definiciones MR adicionales; las próximas tandas abarcarán articulaciones, mama, pelvis ginecológica, cardíaca, vascular, órbitas, cuello y espectroscopía.
