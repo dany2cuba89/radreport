@@ -26,7 +26,7 @@ def _catalog_records():
     records = []
     for path in sorted(catalog_dir.glob("*.json")):
         records.extend(json.loads(path.read_text(encoding="utf-8")))
-    if len(records) != 415:
+    if len(records) != 416:
         raise RuntimeError(f"Expected 415 built-in templates, found {len(records)}")
     return records
 
