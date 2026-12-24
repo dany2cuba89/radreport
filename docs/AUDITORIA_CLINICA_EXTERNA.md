@@ -637,4 +637,4 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 8. Canadian Association of Radiologists — Breast Imaging and Intervention Practice Guidelines (2025): biopsia MRI-guided con vacío, clip postbiopsia, mamografía de confirmación y localización prequirúrgica cuando corresponde. https://car.ca/wp-content/uploads/2025/03/Breast-Imaging-and-Intervention-2025-EN.pdf
 9. UCLA Health — MRI-Guided Breast Biopsy: secuencia práctica de targeting, vacuum-assisted biopsy, clip y mamografía postprocedimiento. https://www.uclahealth.org/departments/radiology/education/breast-imaging-teaching-resources/procedures/how-perform-mri-guided-breast-biopsy
 
-**Nota de alcance:** quedan pendientes 34 definiciones MR adicionales, incluidas cardíaca, pelvis ginecológica/MSK, vascular, espectroscopía, órbitas, cuello, glándulas salivales y otras.
+**Nota de alcance:** quedan pendientes 35 definiciones MR adicionales, incluidas cardíaca, pelvis ginecológica/MSK, vascular, espectroscopía, órbitas, cuello, glándulas salivales y otras.
