@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-El catálogo contiene 410 identificadores estables. 372 están activos para selección;
+El catálogo contiene 413 identificadores estables (410 del export original + 3 protocolos CBCT nuevos). 372 están activos para selección;
 41 registros duplicados o paraguas están conservados en los archivos como inactivos.
 La aplicación carga estos archivos al iniciar y no consulta SQL para obtener el catálogo
 oficial. El Dockerfile copia `app/` completo, por lo que los JSON viajan dentro de la imagen.
@@ -34,7 +34,7 @@ históricos que la referencian sigan pudiendo recuperar su definición.
 `studies.template_id` conserva el UUID de la plantilla, pero ya no tiene una clave
 foránea hacia `templates`. Así, un estudio puede referenciar una plantilla oficial
 que solo existe en el paquete de la aplicación. Los estudios existentes conservan sus
-UUID y sus informes; la migración elimina únicamente las 410 filas oficiales antiguas
+UUID y sus informes; la migración elimina únicamente las filas de los 413 UUID oficiales
 de SQL y deja las plantillas personalizadas.
 
 La migración está en
@@ -54,18 +54,18 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 
 ## Estado de cobertura del contenido
 
-En esta primera importación, 263 plantillas reutilizan contenido del conjunto
+De las 410 definiciones originales del export, 263 reutilizan contenido del conjunto
 `template_content_v2`; las otras 147 conservan los textos heredados del documento de
 exportación como guía/placeholder, nunca como contenido precargado del informe. Esto
-garantiza que las 410 definiciones estén integradas en la aplicación, pero no significa
-que las 410 hayan superado una revisión clínica individual contra tres fuentes.
+El catálogo final contiene 413 definiciones (410 originales y 3 CBCT añadidas durante la auditoría), pero la integración no significa
+que las 413 hayan superado una revisión clínica individual contra tres fuentes.
 Esa auditoría debe completarse por modalidad y estudio, con las variantes agrupadas
 separadas cuando representan protocolos distintos.
 
 Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
 correspondiente, conservar el UUID y mantener cuatro secciones (`technique`,
 `findings`, `impression`, `recommendations`). El servicio comprueba al iniciar
-que existen exactamente 410 IDs únicos y cuatro secciones por registro.
+que existen exactamente 413 IDs únicos y cuatro secciones por registro.
 
 ## Auditoría clínica externa
 
