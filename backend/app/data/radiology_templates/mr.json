@@ -3055,28 +3055,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Pélvica - Partes Blandas / MSK Pélvico",
+    "name": "RM de Partes Blandas de Pelvis y Cintura Pelviana",
     "modality": "MR",
     "id": "6830aa74-b57d-4c58-a4a5-61936531dfb2",
-    "body_part": "PELVIS",
+    "body_part": "PARTES BLANDAS PÉLVICAS",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Pélvica - Partes Blandas / MSK Pélvico",
+    "description": "Caracterización local de masas profundas de partes blandas de pelvis/cintura pelviana, extensión a compartimentos musculares, hueso y paquetes neurovasculares. No sustituye RM de cadera/articulación sacroilíaca ni protocolos de recto, ginecológicos o urológicos.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RM dirigida a la región de interés con T1 y T2 multiplanares, secuencias sensibles a líquido con supresión grasa/STIR, DWI/ADC y T1 con supresión grasa antes/después de gadolinio cuando esté indicado. Cobertura que incluya lesión completa y relaciones anatómicas; extender según sospecha. Registrar estudios previos, crecimiento, cirugía, biopsia y tratamiento. Para masas superficiales, considerar ecografía/radiografía como estudio inicial según contexto; la RM caracteriza masas profundas o indeterminadas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "[Ginecológica]: Útero [tamaño, miomas FIGO, adenomiosis, endometrio]. Ovarios: [quiste simple / endometrioma / tumor complejo - O-RADS]. Endometriosis: [peritoneal / ovárica / profunda DIE: septum rectovaginal/ureteres/vejiga/intestino]. [Rectal]: Tumor [distancia MRF / T3a/b/c / T4 / EMVI+ / N1-2 / MRF+/-]. Ganglios: [normales / sospechosos]. [Próstata]: ver mpMRI."
+        "text": "Lesión: compartimento anatómico y músculo de origen, profundidad respecto a fascia, dimensiones en tres ejes, márgenes, señal T1/T2, grasa, sangre, matriz mixoide, calcificación (mejor caracterizada con radiografía/TC), necrosis, realce, restricción y edema. Describir relación con hueso (médula/cortical), articulaciones, nervios y vasos, desplazamiento/invasión, planos fasciales y satélites. Ganglios solo si incluidos y relevantes. Diferenciar hallazgos de tumor, inflamación, hematoma y colección; señalar limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN pélvica: [Endometriosis DIE / Miomas / Estadificación FIGO/TNM Cervix/Endometrio/Ovario/Recto / Próstata]"
+        "text": "Caracterización de masa profunda [sitio, dimensiones, compartimento y relación fascial], rasgos [ ], extensión local [ ], relación neurovascular/ósea [ ]. Diagnóstico específico solo cuando patrón característico; en caso contrario, diferencial y grado de sospecha sin asignar histología."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cirugía laparoscópica/robótica (endometriosis/miomas/histerectomía). QRT neoadyuvante recto. Cirugía TME rectal. Histerectomía/linfadenectomía ginecológico."
+        "text": "Si sospecha de sarcoma, completar evaluación local y derivar a equipo especializado antes de biopsia o cirugía; la trayectoria de biopsia debe planificarse con el equipo que realizará el tratamiento definitivo. No recomendar biopsia percutánea indiscriminada ni resección no planificada. Correlacionar con radiografía/TC si matriz mineralizada."
       }
     },
     "sections": [
@@ -3085,7 +3085,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de partes blandas pélvicas y cintura pelviana: T1 axial y coronal, T2/DP FS en axial, coronal y sagital, STIR, DWI/ADC y T1 con contraste y supresión grasa en la lesión; cobertura de cintura pélvica, glúteos, aductores, isquiotibiales, sacroilíacas y musculatura pelviana; evaluación neurovascular y ósea; opción de marcaje para biopsia.",
+        "placeholder": "Indicación [masa profunda / dolor / crecimiento / extensión local / planificación]. Región y lateralidad [ ]. Estudios previos [ ]. Cirugía/biopsia/tratamiento [ ]. T1/T2, STIR o T2 FS, DWI/ADC, T1 FS pre/postcontraste [ ]. Cobertura [ ]. Calidad/limitaciones [ ].",
         "order": 0
       },
       {
@@ -3093,7 +3093,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión de partes blandas en [glúteo/aductor/obturador/rector/musculatura pélvica] de [mm], [intramuscular/intermuscular/subcutánea], T1 [isointensa/hipointensa], T2 [hiperintensa], componentes [grasa/mixoides/hemáticos/calcificados], septos [sí/no], realce [periférico/nodular/homogéneo], restricción [sí/no, ADC], planos musculares [respetados/infiltrados], hueso adyacente [íntegro/erosión], paquete neurovascular [contacto/desplazamiento]. Adenopatías inguinales [n, mm]; edema muscular y flemón [sí/no]; colección [absceso/hematoma] [sí/no]; bursitis [sí/no].",
+        "placeholder": "Lesión [músculo/compartimento], profundidad fascial [ ], dimensiones [ ], márgenes [ ], T1/T2 [ ], grasa/sangre/matriz [ ], necrosis [ ], realce [ ], DWI/ADC [ ], edema [ ]. Hueso/cortical/médula [ ]. Articulación [ ]. Nervios/vasos [ ]. Planos fasciales/satélites [ ]. Ganglios si valorables [ ].",
         "order": 1
       },
       {
@@ -3101,7 +3101,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión de partes blandas [localización, mm] compatible con [sarcoma de partes blandas/neurinoma/miositis osificante/hematoma/absceso]; [infiltrativa/bien delimitada]; sospecha [alta/intermedia/baja] según tamaño, profundidad, necrosis y realce; sin adenopatías [confirmado].",
+        "placeholder": "Masa [ ], diferencial [ ], rasgos de agresividad [ ], extensión [ ], limitaciones [ ]. No afirmar sarcoma/histología solo por imagen.",
         "order": 2
       },
       {
@@ -3109,14 +3109,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Biopsia tru-cut dirigida por imagen antes de cirugía, evitando contaminar compartimentos; RMN de control postratamiento; derivación a cirugía oncológica si sospecha de sarcoma (>5 cm, profundo, realce heterogéneo); antibióticos si absceso.",
+        "placeholder": "Derivación a equipo de tumores musculoesqueléticos antes de biopsia/intervención si sospecha. Planificar trayecto de biopsia con equipo tratante. Complementar con radiografía/TC si calcificación o matriz ósea.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -3575,28 +3575,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Hipófisis / Silla Turca (Dinámica)",
+    "name": "RM de Hipófisis y Silla Turca (Protocolo Dedicado)",
     "modality": "MR",
     "id": "0782d1bd-cde7-412f-8db1-62e2b879c630",
-    "body_part": "SELLA TÚRCICA",
+    "body_part": "HIPÓFISIS / SILLA TURCA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Hipófisis / Silla Turca (Dinámica)",
+    "description": "Evaluación de hipófisis, región selar y paraselar en sospecha de adenoma, lesión quística, hipofisitis, alteración del tallo o seguimiento. Protocolo dinámico según pregunta clínica; no impone fases ni dosis universales.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de silla turca con secuencias T1/T2 finas y estudio dinámico con contraste gadolinio, planos sagital y coronal."
+        "text": "RM dedicada de silla turca con cortes finos T1 y T2 sagitales/coronales, antes y después de gadolinio. Añadir adquisición dinámica T1 coronal poscontraste cuando se sospeche microadenoma o la pregunta lo requiera; documentar resolución temporal y cobertura. DWI y secuencias 3D de alta resolución según lesión. Incluir cerebro si la indicación lo requiere. Registrar cirugía, radioterapia, tratamiento médico, laboratorio y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Hipófisis de tamaño y señal normales; sin microadenoma ni macroadenoma. Tallo hipofisario centrado. Quiasma óptico sin compresión. Silla turca y senos esfenoidales normales."
+        "text": "Describir dimensiones glandulares y altura, contorno, señal, realce homogéneo/heterogéneo y lesión focal con lado, dimensiones y patrón temporal de realce. Tallo: posición, grosor y realce. Neurohipófisis: foco T1 hiperintenso cuando evaluable, sin usar su ausencia aislada como diagnóstico. Evaluar suelo selar, seno cavernoso e invasión con relación a carótidas, extensión supraselar, quiasma, clivus y seno esfenoidal. Para macroadenoma, describir extensión y grado de contacto/encasamiento vascular; Knosp si aplicable y técnicamente evaluable. Diferenciar quiste de Rathke, silla vacía, hipofisitis y otras lesiones según patrón."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN hipófisis: [Normal / Microadenoma / Macroadenoma / Quiste de Rathke / Silla turca vacía / Hipofisitis]."
+        "text": "Lesión selar [tipo probable, lado, dimensiones], extensión [supraselar/paraselar/infraselar], relación con quiasma y senos cavernosos [ ]. Hallazgos [compatibles/sugestivos/indeterminados] para [ ]. No inferir secreción hormonal ni diagnóstico etiológico definitivo por RM aislada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Endocrinología. Perfil hormonal; control si incidentaloma <1 cm. Neurocirugía si macroadenoma con compresión o hipersecreción."
+        "text": "Correlación con perfil endocrino dirigido a la sospecha clínica y evaluación visual si contacto/compresión quiasmática. Frecuencia de seguimiento según tamaño, función, tratamiento y guías endocrinológicas; no aplicar intervalo único ni umbral automático por tamaño. Derivación multidisciplinaria si compromiso visual, apoplejía o lesión invasiva."
       }
     },
     "sections": [
@@ -3605,7 +3605,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de silla turca: cortes sagital y coronal T1 de 2-3 mm y T2, coronales finos centrados en hipófisis; secuencia dinámica T1 coronal/sagital tras gadolinio (bolo 0,1 mmol/kg, 30 s) con 6-8 fases durante 3 min; supresión grasa y opcional T2 3D CISS para quiasma; evaluación de seno esfenoidal, senos cavernosos y tallo hipofisario.",
+        "placeholder": "Indicación [hiperprolactinemia / alteración hormonal / defecto campimétrico / lesión selar / seguimiento]. Datos hormonales disponibles [ ]. Cirugía/radioterapia/tratamiento [ ]. T1/T2 finos, dinámica poscontraste [sí/no; resolución temporal], T1 poscontraste, 3D/DWI [ ]. Cobertura [ ]. Calidad [ ].",
         "order": 0
       },
       {
@@ -3613,7 +3613,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hipófisis de tamaño [mm], altura [mm] y señal T1/T2 [homogénea/heterogénea]; microadenoma [mm] en [alas/porción anterior/polo] con realce [menor que parénquima/diferido en dinámico] [sí/no]; macroadenoma [mm] con extensión supraselar [sí/no] y compresión del quiasma [sí/no], erosión del clivus [sí/no]. Tallo hipofisario [centrado/desviado], grosor [mm], realce [normal/sí]. Quiasma óptico [sin/sí compresión], senos cavernosos [invasión no/sí, Knosp grado], carótida interna [sin/con estenosis]; hipófisis posterior con punto brillante T1 [presente/ausente] (diabetes insípida). Silla vacía [parcial/total] o quiste de Rathke [mm] [...].",
+        "placeholder": "Glándula [alto/ancho/AP], contorno/señal [ ], lesión [lado, dimensiones, T1/T2, realce dinámico y tardío]. Tallo [posición/grosor/realce]. Neurohipófisis [ ]. Seno cavernoso [ ], carótidas [ ], Knosp [si evaluable]. Extensión supraselar y quiasma [ ]. Suelo selar/clivus/seno esfenoidal [ ].",
         "order": 1
       },
       {
@@ -3621,7 +3621,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Microadenoma hipofisario [lado, mm] con realce hipointenso en fase dinámica [sugerente]; macroadenoma [mm] con extensión [supraselar, Knosp] y compresión quiasmática; hipófisis posterior [normal/ausente]; quiste de Rathke [mm].",
+        "placeholder": "Lesión selar [ ], extensión [ ], relación con estructuras críticas [ ], diagnóstico diferencial [ ], limitaciones [ ].",
         "order": 2
       },
       {
@@ -3629,39 +3629,39 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación hormonal (prolactina, eje GH, ACTH, TSH, ADH); campo visual si compresión quiasmática; comité neuroquirúrgico para cirugía transesfenoidal en macroadenoma o apoplejía; RMN de control a 3-6 meses postcirugía o tratamiento médico.",
+        "placeholder": "Correlación endocrinológica y campimetría según hallazgos. Seguimiento individualizado; valoración neuroendocrina/neuroquirúrgica según clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Senos Paranasales",
+    "name": "RM de Cavidad Nasosinusal para Masa y Complicaciones",
     "modality": "MR",
     "id": "5864373d-9b66-4fa4-8bf1-ac021cb7d168",
-    "body_part": "SENOS PARANASALES",
+    "body_part": "CAVIDAD NASOSINUSAL",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Senos Paranasales",
+    "description": "RM dirigida a masa nasosinusal, sospecha de neoplasia, extensión perineural/orbitaria/intracraneal o complicación infecciosa. No es el estudio rutinario de primera línea para rinosinusitis no complicada ni sustituye TC para detalle óseo y planificación quirúrgica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de senos paranasales con secuencias T1/T2/STIR y contraste si indicado, planos axial/coronal/sagital."
+        "text": "RM de órbitas/cara/cuello o encéfalo según extensión sospechada. T1, T2 con y sin supresión grasa, DWI/ADC y T1 posgadolinio con supresión grasa en planos finos; cobertura de cavidad nasal, senos afectados, órbitas, base de cráneo y trayectos perineurales pertinentes. Añadir encéfalo si sospecha de complicación intracraneal. Registrar endoscopia, biopsia, cirugía, inmunosupresión y antibióticos. TC complementaria para hueso, erosión y anatomía prequirúrgica cuando proceda."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Senos paranasales aerados, sin engrosamiento mucoso, niveles líquidos ni masas. Complejo ostio-meatal permeable. Órbitas y fosa craneal anterior sin alteraciones. Cornetes y nariz normales."
+        "text": "Contenido sinusal: señal T1/T2, susceptibilidad, difusión y realce mucoso; distinguir secreciones retenidas de tejido sólido realzante. Masa: origen, dimensiones, extensión a cavidad nasal, órbita, base de cráneo, duramadre, espacios profundos y trayectos perineurales; describir remodelación/invasión ósea solo si valorable y recomendar correlación TC. Complicación infecciosa: celulitis/flemón, absceso orbitario/subperióstico, osteomielitis, trombosis venosa o extensión intracraneal según cobertura. No usar DWI aislada para clasificar toda secreción."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN senos paranasales: [Normal / Sinusitis / Pólipo / Mucocele / Tumor / Invasión orbitaria o intracraneal]."
+        "text": "Lesión nasosinusal [sitio y dimensiones], componente sólido [ ], extensión [ ], compromiso orbitario/perineural/intracraneal [ ]; o complicación infecciosa [ ]. Diferenciar tumor de secreción retenida cuando el realce y la difusión lo permitan. Limitaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "ORL. Tratamiento médico/quirúrgico; TAC de senos para planificación quirúrgica."
+        "text": "Para enfermedad inflamatoria no complicada, correlación clínica/ORL; TC suele ser preferible para anatomía ósea y planificación endoscópica. Ante masa sospechosa, evaluación endoscópica y biopsia según equipo ORL. Si se sospecha extensión orbitaria/intracraneal o infección complicada, comunicar hallazgos urgentes y correlacionar con TC/estudio cerebral según el caso."
       }
     },
     "sections": [
@@ -3670,7 +3670,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de senos paranasales y cavidad nasal: axial y coronal T2, T1 sin grasa, T2 FS/STIR para mucosa y contenido, DWI/ADC para diferenciar moco espesado de tumor, y T1 con contraste y supresión grasa para extensión perineural o intracraneal; cobertura de senos maxilares, etmoidales, frontales y esfenoidal, fosas nasales, órbita y fosa craneal anterior.",
+        "placeholder": "Indicación [masa / sospecha tumoral / extensión perineural / complicación orbitaria-intracraneal / infección complicada]. Endoscopia/biopsia [ ]. Cirugía/tratamiento/inmunosupresión [ ]. T1/T2, T2 FS, DWI/ADC, T1 FS poscontraste [ ]. Cobertura [ ]. Calidad/limitaciones [ ].",
         "order": 0
       },
       {
@@ -3678,7 +3678,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos maxilares/etmoidales/frontales/esfenoidal con ocupación [parcial/total] por contenido T2 [hiperintenso/hipointenso] y realce mucosa [sí/no]; nivel hidroaéreo [sí/no]; engrosamiento mucoso [mm]; quiste de retención [mm]; pólipos [n] y remodelación ósea [sí/no]; DWI [no restringe/restringe]. Complejo osteomeatal [permeable/obstruido] y cornete medio [normal/concha bullosa]. Fosa nasal y tabique [desviación, espolón]; coanas [permeables]. Órbita [sin extensión/complicación orbitaria], lámina papirácea [íntegra/adelgazada], base craneal y duramadre [extensión intracraneal no/sí]; mucocele [mm]; tumor nasosinusal [sí/no, localización].",
+        "placeholder": "Senos y cavidad nasal [ ]. Contenido [T1/T2, difusión, realce]. Masa [origen, dimensiones, componente sólido, realce, ADC]. Órbita [ ], base de cráneo/duramadre [ ], extensión perineural [ ], espacios profundos [ ]. Hueso [correlación TC]. Complicaciones infecciosas [flemón/absceso, localización, difusión, trombosis, extensión].",
         "order": 1
       },
       {
@@ -3686,7 +3686,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rinosinusitis [aguda/crónica] [maxilar/etmoidal/frontal/esfenoidal] bilateral con obstrucción osteomeatal; pólipos [n] o sinusitis fúngica [sospecha por T2 hipointenso]; mucocele [seno]; sin extensión orbitaria ni intracraneal [confirmado]; tumor nasosinusal [sí/no].",
+        "placeholder": "Hallazgo principal [ ], extensión [ ], complicación [ ], diagnóstico diferencial [ ], limitaciones [ ].",
         "order": 2
       },
       {
@@ -3694,14 +3694,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Tratamiento médico con lavados y corticoides; cirugía endoscópica funcional si enfermedad crónica refractaria o pólipos; biopsia endoscópica si sospecha tumoral; control con TC/RMN según recidiva.",
+        "placeholder": "Correlación ORL/endoscópica y TC para hueso. Biopsia según equipo tratante si masa. Comunicar de inmediato complicaciones orbitarias/intracraneales.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
