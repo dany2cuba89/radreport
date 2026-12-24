@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-El catálogo contiene 421 identificadores estables (410 del export original + 11 protocolos añadidos durante la auditoría). Hay 369 activos para selección y 52 inactivos que se conservan como duplicados, plantillas paraguas sustituidas o registros históricos. Las plantillas paraguas se sustituyen por definiciones específicas; no se consideran una reducción del catálogo clínico.
+El catálogo contiene 422 identificadores estables (410 del export original + 12 protocolos añadidos durante la auditoría). Hay 370 activos para selección y 52 inactivos que se conservan como duplicados, plantillas paraguas sustituidas o registros históricos. Las plantillas paraguas se sustituyen por definiciones específicas; no se consideran una reducción del catálogo clínico.
 La aplicación carga estos archivos al iniciar y no consulta SQL para obtener el catálogo
 oficial. El Dockerfile copia `app/` completo, por lo que los JSON viajan dentro de la imagen.
 
