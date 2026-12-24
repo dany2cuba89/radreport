@@ -30,7 +30,6 @@ async def global_search(
             selectinload(Study.author),
             selectinload(Study.reviewer),
             selectinload(Study.assignee),
-            selectinload(Study.template),
         )
         .where(
             or_(
