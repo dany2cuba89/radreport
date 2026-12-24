@@ -1755,12 +1755,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen - Enterotac (Intestino Delgado / Enfermedad Inflamatoria)",
+    "name": "Enterografía por TAC (Intestino Delgado / EII)",
     "modality": "CT",
     "id": "60b0d76f-a042-483c-96aa-90f7e269768b",
     "body_part": "INTESTINO",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Abdomen - Enterotac (Intestino Delgado / Enfermedad Inflamatoria)",
+    "description": "CT enterography para intestino delgado, especialmente enfermedad inflamatoria; protocolo distinto de CT abdomen rutinaria.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2015,12 +2015,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC Pelvis (Simple / Contraste / Angio-TAC Ilíacas / Colono-TAC Colonoscopía Virtual)",
+    "name": "TAC de Pelvis Multimodal (plantilla paraguas retirada)",
     "modality": "CT",
     "id": "7d9f84cc-1435-4c78-917a-cd711f4ed024",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "TAC pélvico ginecológico/rectal/urológico / colonoscopía virtual",
+    "description": "Registro histórico inactivo: mezclaba CT pélvica simple/contrastada, angio-TAC ilíaca y colonografía, que requieren protocolos separados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2073,19 +2073,19 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Pelvis (Simple / Contraste)",
+    "name": "TAC de Pelvis con Contraste IV (Fase Única)",
     "modality": "CT",
     "id": "2b51055a-5838-486c-9e23-359e9ae2beec",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "TAC pélvico para patología ginecológica, urológica, rectal, traumática",
+    "description": "CT pélvica contrastada en una fase seleccionada según indicación; no combina fase simple, angiografía ni colonografía.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2405,12 +2405,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen - Urotac (Tracto Urinario / Cálculos)",
+    "name": "Uro-TAC con Contraste (Hematuria / Urotelio)",
     "modality": "CT",
     "id": "658b78f9-395a-4595-a163-0a7a557fa2bd",
     "body_part": "TRACTO URINARIO",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Abdomen - Urotac (Tracto Urinario / Cálculos)",
+    "description": "Urografía por CT para evaluación de riñones, uréteres y vejiga, especialmente hematuria y sospecha urotelial; no es el protocolo simple de litiasis.",
     "defaults": {
       "Técnica": {
         "required": true,
