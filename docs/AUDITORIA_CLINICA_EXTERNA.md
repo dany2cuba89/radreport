@@ -785,3 +785,42 @@ Los placeholders distinguen LGE/transmuralidad, perfusión de primer paso, crite
 - Ecografía pélvica/transvaginal paraguas retirada: `418a381f-28b8-4f77-8089-faf1fc675be8`.
 - Doppler visceral paraguas retirado: `7259b488-c31a-4de2-bb9c-6c377e3733a9`.
 - Nuevas ecografías: `f1a0c001-0001-4000-8000-000000000001` a `f1a0c001-0001-4000-8000-000000000004`.
+
+
+## Tanda 24 — Angio-RM, espectroscopía, artro-RM y ecografía mamaria (MR / US)
+
+### Resonancia magnética
+Se retiraron del selector seis plantillas paraguas:
+- Angio-RM cardiovascular que mezclaba coronarias, aorta y arterias pulmonares; además sugería excluir TEP con una técnica que no es el protocolo estándar para esa pregunta.
+- Dos Angio-RM multiterritoriales que combinaban aorta, troncos supraaórticos, renales, mesentéricas, miembros y venas.
+- Una Angio-RM renal/mesentérica combinada.
+- Dos espectroscopías multiorgánicas duplicadas (cerebro, próstata, mama e hígado), cuyos metabolitos, localización de voxel y criterios no son intercambiables.
+
+Se añadieron:
+- `f1a0c002-0002-4000-8000-000000000001` — Angio-RM de arterias renales.
+- `f1a0c002-0002-4000-8000-000000000002` — Angio-RM mesentérica.
+- `f1a0c002-0002-4000-8000-000000000003` — Artro-RM de cadera, separada de RM nativa.
+
+Se mantuvo la espectroscopía cerebral específica ya existente. No se crearon plantillas de MRS prostática, mamaria o hepática por el mero hecho de aparecer en un agrupador: requieren indicación y validación propias; la RM prostática diagnóstica debe seguir PI-RADS y no una plantilla espectroscópica genérica.
+
+Se corrigió además la RM de mandíbula para que no incluya evaluación dinámica de ATM, que dispone de plantilla separada; y la RM nativa de cadera ya no afirma que incluye artrografía.
+
+### Ecografía
+Se retiraron del selector:
+- Ecografía mamaria diagnóstica combinada con BAAF; el procedimiento de punción tiene plantilla independiente.
+- Una plantilla bilateral redundante que mezclaba descriptores de densidad mamográfica con ecografía.
+- Ecografía transvaginal ginecológica/obstétrica combinada, sustituida por las plantillas específicas creadas en la tanda anterior.
+
+Se corrigió la plantilla bilateral de mama: alcance (dirigida/completa), localización, medidas, morfología, vascularidad y BI-RADS; elastografía como dato complementario, nunca como sustituto de la morfología ni como motivo aislado para cambiar la categoría. La plantilla MSK de cadera se delimitó a adultos y dejó de incluir Graf infantil, que tiene protocolos propios.
+
+**Fuentes externas:**
+1. SCMR, *Guidelines for reporting cardiovascular magnetic resonance examinations*: para cada territorio de Angio-RM se documentan dimensiones, localización de placa/estenosis y flujo solo cuando se adquirió; la guía estructura la evaluación por escenario clínico. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+2. SCMR, *Guidelines and protocols for cardiovascular magnetic resonance in congenital heart disease*: protocolos y elementos de informe específicos por lesión, no una plantilla multiterritorial genérica. https://www.journalofcmr.com/article/S1097-6647%2823%2900767-6/fulltext
+3. ACR, *Practice Parameter for the Performance of a Diagnostic Breast Ultrasound Examination*: BI-RADS US, descripción de lesiones, mediciones, localización y correlación; la elastografía no debe anular los rasgos morfológicos. https://cs.acr.org/-/media/ACR/Files/Practice-Parameters/Breast-US.pdf
+4. ACR, *Practice Parameter for the Performance of Whole-Breast Ultrasound for Screening and Staging*: distinguir exploración de screening y diagnóstica, áreas escaneadas, localización y descriptores BI-RADS. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=61
+5. ACR, BI-RADS v2025: terminología y estructura estandarizada para mamografía, ecografía y RM mamaria. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS
+6. ACR/SABI/SAR, *Practice Parameter for MRI of the Prostate*: PI-RADS y sector map para estudios diagnósticos prostáticos; no avala una plantilla espectroscópica multiorgánica. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=40
+
+**Límites:** la Angio-RM debe limitarse al territorio realmente cubierto y a las secuencias adquiridas; no es válido informar tromboembolismo pulmonar central como si fuera una Angio-TC pulmonar. La MRS no debe interpretar metabolitos de un órgano con parámetros de otro. La elastografía mamaria es complementaria y no sustituye los criterios morfológicos BI-RADS. La artro-RM de cadera presupone un procedimiento intraarticular y no debe mezclarse con RM nativa.
+
+**UUID afectados:** `fd574132-ab3e-4fc0-a9df-57c27d82c55c`, `f9ce7a81-0351-4d16-823f-6202c2923cfa`, `700f5460-5213-4c49-88be-9113e9a80d25`, `7ed2664c-b7e1-43a7-b69b-4fdd4bd8941a`, `4843231f-b4fa-41b7-afcc-adf7ece07673`, `c33c8ed3-5a46-4b95-859b-c3837eb404c7`, `f10c7325-3fb9-4035-8797-bca34b975100`, `4485e17c-dbcc-4cf4-aa77-f9428ba73f7d`, `f1a0c002-0002-4000-8000-000000000001`, `f1a0c002-0002-4000-8000-000000000002`, `f1a0c002-0002-4000-8000-000000000003`, `1c621cb4-b070-469f-bc31-f24230bdd908`, `4f2dd023-4341-499f-bc2b-d7ffb17dc65c`, `6deb22a7-509f-4a20-bb68-496405fac28d`, `2fe10fa7-13fe-4518-afbf-6d521b0b84e9`, `3ba683fb-3c1d-4f14-b453-2d8e95d2fb03`.
