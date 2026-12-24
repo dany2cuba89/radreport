@@ -3640,28 +3640,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Angio-TAC Mesentérica (Isquemia Aguda/Crónica)",
+    "name": "Angio-TAC Mesentérica (Tronco Celíaco y Arterias Mesentéricas)",
     "modality": "CT",
     "id": "9c0f877a-9b6c-440e-8889-319f6777ac59",
     "body_part": "VASCULAR VISCERAL",
     "version": "1.0",
-    "description": "CTA de arterias mesentéricas para sospecha de isquemia; no agrupa protocolos renales, suprarrenales ni aneurismas viscerales.",
+    "description": "Angio-TAC dirigida a circulación celíaca y mesentérica para sospecha de isquemia, estenosis, trombosis, aneurisma o sangrado. La evaluación de arterias renales corresponde a plantilla/protocolo renal independiente.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angio-TAC de abdomen con contraste IV en fase arterial y venosa, reconstrucciones MPR/3D."
+        "text": "Angio-TAC de abdomen y pelvis con contraste IV, adquisición sincronizada con realce arterial y fase venosa portal según indicación clínica. Registrar cobertura, fases realmente adquiridas, calidad del realce y reconstrucciones MPR/MIP/3D. No asumir evaluación renal dedicada si no fue incluida."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arterias renales, mesentérica superior, tronco celíaco y suprarrenales de calibre y flujo normales. Sin estenosis, aneurisma, disección, fístula ni malformación vascular. Parénquima visceral sin lesiones hipervasculares. Venas renales permeables."
+        "text": "Describir tronco celíaco y ramas principales (hepática, esplénica y gástrica izquierda), arteria mesentérica superior e inferior, ostia, calibre, permeabilidad, estenosis, oclusión, trombo, disección, aneurisma y circulación colateral. Valorar además pared y realce intestinal, neumatosis, gas portal/mesentérico, edema, líquido libre y signos de infarto. En fase venosa, describir vena porta, vena mesentérica superior y esplénica cuando sean evaluables. No incluir arterias renales/suprarrenales salvo que estén dentro de la cobertura y sean parte explícita de la indicación."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angio-TAC visceral: [Normal / Estenosis renal / Aneurisma / Malformación vascular / Isquemia mesentérica / Tumor hipervascular / Sangrado activo]."
+        "text": "Responder a la indicación: [sin alteración vascular mesentérica significativa / estenosis u oclusión de ... / trombosis venosa mesentérica / signos de isquemia intestinal / aneurisma o disección ...]. Precisar extensión y signos de complicación cuando estén presentes."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Según hallazgo: nefrología/vascular/intervencionismo. Valorar angioplastia, embolización o cirugía."
+        "text": "No automatizar tratamiento ni seguimiento. Recomendar valoración urgente/interdisciplinaria únicamente cuando los hallazgos y el contexto clínico lo justifiquen."
       }
     },
     "sections": [
@@ -3670,7 +3670,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC visceral dirigido a troncos celíaco, mesentérico superior e inferior, arterias renales y suprarrenales, con contraste yodado en fase arterial (bolus tracking en aorta abdominal) y fase portal opcional; cortes finos de 0,625 mm, MPR sagitales y coronales, MIP y 3D VR.",
+        "placeholder": "Angio-TAC de abdomen y pelvis con contraste IV, adquisición sincronizada con realce arterial y fase venosa portal según indicación clínica. Registrar cobertura, fases realmente adquiridas, calidad del realce y reconstrucciones MPR/MIP/3D. No asumir evaluación renal dedicada si no fue incluida.",
         "order": 0
       },
       {
@@ -3678,7 +3678,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tronco celíaco, esplénica, hepática común y propia, gástrica izquierda, mesentérica superior, mesentérica inferior, renales derecha e izquierda y suprarrenales medias con repleción y calibre habituales. [Estenosis ostial de arteria renal ...% con atrofia renal / disección de mesentérica superior con luz verdadera permeable / aneurisma esplénico ... mm con trombosis mural / extravasación activa de contraste en ...]. No fístulas ni malformaciones.",
+        "placeholder": "Describir tronco celíaco y ramas principales (hepática, esplénica y gástrica izquierda), arteria mesentérica superior e inferior, ostia, calibre, permeabilidad, estenosis, oclusión, trombo, disección, aneurisma y circulación colateral. Valorar además pared y realce intestinal, neumatosis, gas portal/mesentérico, edema, líquido libre y signos de infarto. En fase venosa, describir vena porta, vena mesentérica superior y esplénica cuando sean evaluables. No incluir arterias renales/suprarrenales salvo que estén dentro de la cobertura y sean parte explícita de la indicación.",
         "order": 1
       },
       {
@@ -3686,7 +3686,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Angio-TAC visceral sin estenosis ni aneurismas hemodinámicamente significativos / Estenosis de arteria renal ...% compatible con enfermedad renovascular / Hemorragia digestiva activa de ...]. [Síndrome de ...].",
+        "placeholder": "Responder a la indicación: [sin alteración vascular mesentérica significativa / estenosis u oclusión de ... / trombosis venosa mesentérica / signos de isquemia intestinal / aneurisma o disección ...]. Precisar extensión y signos de complicación cuando estén presentes.",
         "order": 2
       },
       {
@@ -3694,7 +3694,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Control con angio-RMN a los 6-12 meses si disección o aneurisma esplénico <2 cm / revascularización y manejo antihipertensivo si estenosis renal significativa / arteriografía urgente si sangrado activo]. Evaluación por nefrología y medicina interna.",
+        "placeholder": "No automatizar tratamiento ni seguimiento. Recomendar valoración urgente/interdisciplinaria únicamente cuando los hallazgos y el contexto clínico lo justifiquen.",
         "order": 3
       }
     ],
@@ -3847,5 +3847,70 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_audit"
+  },
+  {
+    "name": "Angio-TAC de Arterias Renales",
+    "modality": "CT",
+    "id": "d8a4b6c2-1f30-4e7a-9b51-6c2d8e0f4a71",
+    "body_part": "VASCULAR RENAL",
+    "version": "1.0",
+    "description": "Angio-TAC abdominal dirigida a arterias renales y anatomía vascular renal en sospecha de enfermedad renovascular o para planificación/seguimiento cuando esté indicada.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Angio-TAC de abdomen con contraste IV, adquisición sincronizada con realce arterial renal y reconstrucciones MPR/MIP/3D. Registrar cobertura, fases realmente adquiridas, calidad del realce y limitaciones; adaptar el protocolo a función renal, indicación y protocolo institucional."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir arterias renales principales y accesorias, origen, trayecto, calibre, permeabilidad, placas, estenosis (localización y extensión), oclusión, disección, aneurisma o displasia fibromuscular si visible. Evaluar perfusión y tamaño renal, infartos, asimetría, cicatrices, parénquima y estructuras perirrenales; describir vena renal si está incluida. No asumir que una CTA renal caracteriza masas renales; usar protocolo renal dedicado si esa es la pregunta."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Responder a la indicación: [sin estenosis significativa / estenosis de arteria renal derecha/izquierda con localización y grado estimado / oclusión / aneurisma / disección / alteración perfusional]. Indicar limitaciones técnicas y variantes anatómicas relevantes."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "No establecer conducta terapéutica ni umbrales automáticos. Sugerir correlación clínica y valoración especializada solo si la alteración descrita lo amerita."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angio-TAC de abdomen con contraste IV, adquisición sincronizada con realce arterial renal y reconstrucciones MPR/MIP/3D. Registrar cobertura, fases realmente adquiridas, calidad del realce y limitaciones; adaptar el protocolo a función renal, indicación y protocolo institucional.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir arterias renales principales y accesorias, origen, trayecto, calibre, permeabilidad, placas, estenosis (localización y extensión), oclusión, disección, aneurisma o displasia fibromuscular si visible. Evaluar perfusión y tamaño renal, infartos, asimetría, cicatrices, parénquima y estructuras perirrenales; describir vena renal si está incluida. No asumir que una CTA renal caracteriza masas renales; usar protocolo renal dedicado si esa es la pregunta.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Responder a la indicación: [sin estenosis significativa / estenosis de arteria renal derecha/izquierda con localización y grado estimado / oclusión / aneurisma / disección / alteración perfusional]. Indicar limitaciones técnicas y variantes anatómicas relevantes.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "No establecer conducta terapéutica ni umbrales automáticos. Sugerir correlación clínica y valoración especializada solo si la alteración descrita lo amerita.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
   }
 ]
