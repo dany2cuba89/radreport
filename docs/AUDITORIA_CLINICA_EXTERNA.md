@@ -1176,3 +1176,19 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 6. ASE/EACVI, *Expert Consensus for Multimodality Imaging Evaluation of Adult Patients during and after Cancer Therapy*: MUGA no es primera línea universal; ecocardiografía y CMR tienen papel preferente según disponibilidad/calidad y el seguimiento debe interpretarse en contexto multimodal. https://pmc.ncbi.nlm.nih.gov/articles/PMC4402366/
 
 **Límites:** las actividades, secuencias y criterios de estrés deben seguir el protocolo local validado y las características del equipo. ERNA/MUGA no es una prueba de perfusión coronaria. El seguimiento cardio-oncológico no debe decidir suspensión o continuidad de tratamiento por una plantilla o un único valor; requiere integración clínica y del equipo tratante.
+
+
+## Tanda 39 — Gammagrafía ósea: cuerpo entero, regional y trifásica
+
+**Resultado:** tres plantillas activas refinadas, sin altas ni bajas. Se formaliza la diferencia entre survey corporal, estudio regional limitado y adquisición multifásica.
+
+### Registros revisados
+- `2fe70a1d-4f45-421e-9832-1cf7ee297811`: renombrada **Gammagrafía Ósea de Cuerpo Entero (Planar ± SPECT/TC Dirigido)**. Se elimina la falsa normalidad tiroidea, la dosis rígida, la atribución automática de focos a metástasis y las recomendaciones genéricas de marcadores/biopsia. Se documentan cobertura, calidad, distribución axial/apendicular, hallazgos y limitación para metástasis predominantemente líticas.
+- `1bd4ab07-d5ff-490c-b2d6-1320d90556c8`: renombrada **Gammagrafía Ósea Regional (Vistas Focales ± SPECT/TC)**. Se explicita que solo se concluye sobre el campo adquirido; se retira la afirmación injustificada sobre el resto del esqueleto y se diferencia estudio regional inicial de vistas focales adicionales tras survey.
+- `f1a0c009-0001-4000-8000-000000000005`: refinada **Gammagrafía Ósea Trifásica**. Se describen por separado flujo durante inyección, pool precoz (dentro de 10 min) y fase ósea tardía (habitualmente 2–4 h). Se insiste en que el patrón es inespecífico y no confirma por sí solo osteomielitis ni infección protésica.
+
+### Fuentes externas contrastadas
+1. SNMMI, *Procedure Standard/Practice Guideline for Bone Scintigraphy 4.0*: define por separado survey planar de cuerpo entero, vistas focales/regionales, estudio multifásico y SPECT/SPECT-CT complementario; describe fases y limitaciones, incluida menor sensibilidad en metástasis osteolíticas. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf
+2. SNMMI, *Bone Scintigraphy 4.0*, definiciones y fases: la fase de flujo se adquiere durante la inyección, pool inmediatamente después y fase ósea habitualmente a las 2–4 h; SPECT/CT es tomografía tardía focal adicional. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf
+
+**Límites:** la gammagrafía ósea representa flujo y actividad osteoblástica/remodelación, no etiología específica. La interpretación de metástasis depende del tumor y de su fenotipo óseo; las lesiones predominantemente líticas pueden no ser bien detectadas. La plantilla regional no debe utilizarse para declarar negativo el esqueleto no explorado.
