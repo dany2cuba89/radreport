@@ -463,3 +463,36 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 4. NCBI — Adrenal Incidentaloma: revisión de limitaciones de señal T2 y utilidad de chemical-shift MRI. https://www.ncbi.nlm.nih.gov/sites/books/NBK279021/
 
 **Nota de alcance:** quedan pendientes las otras 66 definiciones MR, incluidas cerebro, columna, articulaciones, cardíaca, mama, pelvis, próstata, vascular y espectroscopía.
+
+
+## Tanda 13 — RM prostática y rectal (MR)
+
+**Resultado:** 4 plantillas revisadas y diferenciadas por indicación.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `c98e4348-63e0-4360-b932-505b838aa283` | RM multiparamétrica de próstata diagnóstica (PI-RADS v2.1) | Se limita a próstata sin tratamiento radical previo; PI-RADS no se aplica tras prostatectomía/radioterapia/ablación. Se separan hallazgos anatómicos de PSA density y estadio clínico. |
+| `91b5fb30-208d-430c-88ca-8ba82807d71c` | RM de próstata para biopsia dirigida (mapeo) | Se aclara que la biopsia es un procedimiento independiente; se enfatiza localización sectorial y lesión índice para fusión RM-US. |
+| `3f084798-38a3-44a8-8009-1abb77f4136b` | RM de próstata en vigilancia activa (PI-RADS/PRECISE) | Se incorpora comparación longitudinal y PRECISE; se evita confundirlo con PI-RADS o decidir tratamiento solo por MRI. |
+| `4bf1d297-3d74-4e36-aa08-f9c8b053c79f` | RM rectal (estadificación/restadificación) | Se actualiza al consenso ESGAR 2026: localización respecto a reflexión peritoneal/sigmoid take-off, MRF+ ≤1 mm y EMVI; se elimina categoría «MRF amenazada 1–2 mm» y se evita indicar TME/watch-and-wait automáticamente. |
+
+### Fuentes externas contrastadas
+
+#### RM prostática
+
+1. ACR — PI-RADS v2.1: sistema de adquisición, interpretación y reporte para próstata sin tratamiento previo; mapa sectorial, secuencias dominantes por zona y categorías. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS
+2. ACR–SABI–SAR — Practice Parameter for MRI of the Prostate: criterios técnicos, requisitos de reporte y distinción de PI-RADS en pacientes tratados; recomienda usar PI-RR para recurrencia tras tratamiento radical. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=40
+3. EAU — Guidelines on Prostate Cancer, Diagnostic Evaluation: no usar MRI como screening poblacional; MRI antes de biopsia cuando está indicada y selección de biopsia dirigida/perilesional según contexto. https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation
+4. ESUR/ESR — ESR Essentials: Using the Right Scoring System in Prostate MRI: PI-RADS para glándula no tratada y PI-RR para recurrencia local tras terapia radical; DWI dominante en zona periférica y T2 en zona transicional. https://link.springer.com/article/10.1007/s00330-024-10792-7
+5. PI-RADS v2.1: What Has Changed and How to Report: parámetros de DWI, T2, DCE, medición y mapa sectorial. https://pmc.ncbi.nlm.nih.gov/articles/PMC8252188/
+6. EAU — Guidelines on Prostate Cancer, Active Surveillance: vigilancia integra PSA, DRE, biopsias y MRI; no basar cambio de tratamiento únicamente en MRI. https://uroweb.org/guidelines/prostate-cancer/chapter/treatment
+
+#### RM rectal
+
+1. ESGAR — MRI to Guide Clinical Management of Rectal Cancer: Updated Consensus Recommendations, Part I (2026): plantilla estructurada, localización, reflexión peritoneal, sigmoid take-off, MRF y EMVI. https://pmc.ncbi.nlm.nih.gov/articles/PMC13212678/
+2. Society of Abdominal Radiology — Rectal Cancer Lexicon 2023: high-resolution T2, DWI/ADC, EMVI, MRF y nomenclatura actualizada. https://pmc.ncbi.nlm.nih.gov/articles/PMC10444656/
+3. ESGAR Rectal Imaging Guideline Group — Structured MRI Reporting Template for Primary Staging (2026): campos y categorías de reporte actualizadas. https://pure.amsterdamumc.nl/ws/files/213154972/Mri-to-guide-clinical-management-of-rectal-cancer.pdf
+4. Siemens Healthineers / ESGAR protocol resource — High Resolution Rectal Cancer Protocols: cortes T2 finos, FOV reducido y DWI para estadificación/restadificación. https://www.magnetomworld.siemens-healthineers.com/clinical-corner/protocols/body-pelvis/esgar
+5. SAR — User Guide to the Rectal MR Synoptic Report: documentación de MRF, EMVI, ganglios y depósitos tumorales. https://abdominalradiology.org/wp-content/uploads/2024/05/s00261-022-03578-2-2.pdf
+
+**Nota de alcance:** quedan pendientes 61 definiciones MR adicionales, incluyendo RM cerebral, columna, articulaciones, cardíaca, mama, pelvis ginecológica/MSK, espectroscopía, vascular, órbitas, glándulas salivales, ATM y otros protocolos.
