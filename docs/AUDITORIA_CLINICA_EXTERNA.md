@@ -1502,3 +1502,36 @@ Se revisan ocho protocolos activos de ultrasonido vascular y se añade un noveno
 7. IAC, *Standards & Guidelines for Vascular Testing Accreditation* (2026), secciones de venoso periférico y documentación: distingue explícitamente patencia/TVP, reflujo, mapeo venoso y acceso AVF/injerto como componentes con requisitos propios. https://intersocietal.org/programs/vascular-testing/standards/
 
 **Límites:** los criterios numéricos de velocidad, relación de velocidades, reflujo, maduración de acceso y disfunción de TIPS deben corresponder al protocolo y validación del laboratorio y al escenario clínico. Las plantillas no sustituyen esa validación ni deben sugerir tratamiento/intervención o seguimiento automático. El Doppler transcraneal es hemodinámico y no reemplaza la imagen anatómica vascular.
+
+## Tanda 54 — Ecografía obstétrica: datación, anatomía, crecimiento y gestación múltiple
+
+Se revisan seis plantillas obstétricas activas. El objetivo es evitar que un informe de rutina convierta marcadores aislados en diagnósticos, aplique Doppler o perfil biofísico de forma universal, o confunda una evaluación incompleta con una anatomía normal.
+
+### 1. Cervicometría
+- `998ec3da-c8e2-42b2-92ac-7b9a03f03cff`: estandarizada como medición transvaginal con vejiga vacía, visualización de ambos orificios y canal completo, sin presión excesiva, al menos tres mediciones técnicamente correctas y reporte de la menor válida. Se documentan edad gestacional, gestación única/múltiple y antecedentes. El umbral de ≤25 mm queda contextualizado para gestación única asintomática sin antecedente de parto pretérmino antes de 24 semanas; no se transforma en recomendación terapéutica automática.
+
+### 2. Primer trimestre
+- `5e70af6b-c85b-40b2-9b62-be876608eb45`: CRL/LCC para datación con posición fetal neutra y medición estandarizada; la ventana para TN se vincula al CRL válido de 45–84 mm. Hueso nasal, ductus venoso y regurgitación tricuspídea quedan como elementos de protocolos de cribado específicos, no como obligación universal. Se elimina el cálculo de riesgo de aneuploidía o aborto a partir de TN aislada.
+
+### 3. Segundo trimestre
+- `a6ab571f-e8c7-4447-8831-4cd7226161cb`: se centra en anatomía fetal sistemática, biometría, placenta y líquido. Doppler uterino/umbilical y cervicometría se incorporan solo por indicación o protocolo definido. La impresión distingue vistas completas de estructuras no visualizadas y evita afirmar ausencia global de malformaciones cuando el examen es incompleto.
+
+### 4. Tercer trimestre
+- `de6f2224-be06-4047-b0a8-bd59d8a9d1d1`: se retira la obligación implícita de Doppler multivaso y perfil biofísico en todos los casos. Se documentan fórmula de PFE, curva/percentil, edad gestacional basada en datación previa, método de medición de líquido y Doppler/perfil biofísico solo cuando se realizaron. No se diagnostica restricción del crecimiento por una cifra aislada ni se automatiza conducta obstétrica.
+
+### 5. Gestación múltiple
+- `299f7fb7-e82f-4815-9f4a-b481f881c2cd`: exige etiquetado fetal reproducible, corionicidad/amnionicidad con evidencia ecográfica archivada (idealmente antes de 13+6 semanas), líquido por saco, biometría/PFE y Doppler por feto. Añade la fórmula explícita de discordancia ponderal y vigilancia de ACM-PSV para TAPS en monocoriales desde 20 semanas cuando corresponde. Quintero se reserva a TTTS en gestación monocorial con criterios documentados; se diferencia la vigilancia de dicoriales y monocoriales.
+
+### 6. 3D/4D
+- `e94df098-40a3-4898-8982-45daf1b7d6d8`: se define como complemento de superficie fetal. La reconstrucción 3D/4D no sustituye el examen anatómico 2D ni permite excluir o confirmar por sí sola malformaciones; las sospechas deben verificarse con planos diagnósticos.
+
+### Fuentes externas contrastadas
+1. ISUOG, *Practice Guidelines (updated): performance of 11–14-week ultrasound scan* (2023): datación mediante CRL, ventana técnica de 45–84 mm, evaluación temprana y límites del cribado. https://www.isuog.org/static/f465db45-655c-42eb-96a196bcd2d34547/ISUOG-Practice-Guidelines-Updated-performance-of-11-14-week-ultrasound-scan.pdf
+2. ISUOG, *Practice Guidelines (updated): performance of the routine mid-trimester fetal ultrasound scan* (2022): anatomía sistemática y falta de evidencia para Doppler pulsado uterino/umbilical universal en gestaciones de bajo riesgo. https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.24888
+3. ISUOG, *Practice Guidelines: performance of third-trimester obstetric ultrasound scan* (2024): indicaciones, biometría, líquido, placenta y Doppler dirigido. https://www.isuog.org/static/47b32c42-6727-4888-b4fe349005111180/Ultrasound-in-Obstet-Gyne-2024-Khalil-ISUOG-Practice-Guidelines-performance-of-thirdtrimester-obstetric.pdf
+4. ISUOG, *Practice Guidelines (updated): role of ultrasound in twin pregnancy* (2025): determinación de corionicidad antes de 13+6 semanas, archivo de imagen, identificación fetal y vigilancia de TTTS/TAPS. https://pmc.ncbi.nlm.nih.gov/articles/PMC11788470/
+5. SMFM Consult Series #70 (2024), *Management of short cervix in individuals without a history of spontaneous preterm birth*: medición transvaginal estandarizada, umbral de ≤25 mm en gestación única asintomática sin antecedente y límites de extrapolación a gestaciones múltiples. https://www.smfm.org/professionals/publications-clinical-guidelines/2024/society-for-maternal-fetal-medicine-consult-series-70-management-short-cervix-individuals-without
+6. ISUOG, *Practice Guidelines: role of ultrasound in the prediction of spontaneous preterm birth*: uso de la menor medición técnicamente correcta de al menos tres mediciones transvaginales. https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.26020
+
+**Límites:** las plantillas estandarizan la documentación y no sustituyen la capacitación del operador, la validación de curvas/algoritmos de cribado, la valoración de medicina materno-fetal ni las guías obstétricas locales. No se deben inferir aneuploidía, inviabilidad, restricción de crecimiento, TTTS o TAPS sin criterios completos.
+
