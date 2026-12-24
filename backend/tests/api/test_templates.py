@@ -212,6 +212,12 @@ class TestBuiltinTemplateCatalog:
         assert len(data["items"]) == 377
         assert all(item["is_builtin"] is True for item in data["items"])
         assert len({item["id"] for item in data["items"]}) == 377
+        assert all(len(item["sections"]) == 4 for item in data["items"])
+        assert all(
+            not (section.get("default_text") or "").strip() and (section.get("placeholder") or "").strip()
+            for item in data["items"]
+            for section in item["sections"]
+        )
 
     @pytest.mark.asyncio
     async def test_builtin_template_is_readable_but_immutable(self, async_client, admin_headers):
