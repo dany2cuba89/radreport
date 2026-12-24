@@ -83,3 +83,29 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 4. SNMMI — Procedure Guideline for Tumor Imaging with 18F-FDG PET/CT: fundamentos de preparación y adquisición (referencia histórica; se usa como apoyo, no por encima de guías actuales). https://sites.snmmi.org/common/Uploaded%20files/Web/Centers/PET%20Center%20of%20Excellence/SNM%20Procedure%20Guideline%20for%20Tumor%20Imaging%20with%2018F-FDG%20PETCT%201.0%202006.pdf
 
 **Pendiente:** no se han creado todavía plantillas individuales para PSMA, SSTR/DOTATATE, FAPI, FLT o colina. Las dos plantillas paraguas inactivas se mantienen como registros históricos, no como protocolos utilizables. Las fuentes de PSMA y SSTR se recopilarán en la tanda específica antes de activar plantillas separadas.
+
+
+## Tanda 2 — TAC abdominal por órgano y fase (CT)
+
+**Resultado:** 5 plantillas abdominales revisadas y corregidas.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `2b33af14-a9ad-49d5-84a3-b1126b2cfa38` | TAC de abdomen simple | Se limita a adquisición sin contraste y se explicitan las limitaciones para caracterizar masas y vasos; se eliminan hallazgos normales precargados. |
+| `6daa2090-f5b8-4e97-9f62-d2b6dfadf55a` | TAC de abdomen con contraste IV (fase única) | Se corrige la idea de que todo estudio abdominal requiere fase simple + contraste; se documenta la fase efectivamente adquirida. |
+| `88d5ce51-211d-4a48-8543-c471f875b6c7` | TAC hepático multifásico | Se restringe a caracterización hepática; se eliminan protocolos pancreáticos y renales del mismo registro; LI-RADS solo en población elegible y estudio adecuado. |
+| `526d38a7-aef1-41ff-ab28-1436dd9a002a` | TAC pancreático multifásico | Se separa de hígado y riñón; se centra en lesión pancreática y relaciones vasculares. No se presenta como protocolo inicial genérico de pancreatitis. |
+| `6cfd1027-fa6d-4674-aacc-01c3269bd83a` | TAC renal multifásico (masa renal) | Se separa del protocolo hepático/pancreático y de litiasis/uro-TAC; se describen fases renal y limitaciones de caracterización. |
+
+### Fuentes externas contrastadas
+
+1. ACR–SABI–SAR–SPR — Practice Parameter for CT of the Abdomen and Pelvis: la mayoría de las preguntas clínicas pueden resolverse con una sola fase; las fases múltiples se reservan para indicaciones concretas como caracterización de lesiones o sangrado. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=168&ReleaseId=2
+2. ACR — Appropriateness Criteria, Liver Lesion–Initial Characterization: define cuándo es apropiada la CT multifásica para lesiones hepáticas y cuándo se prefieren alternativas. https://acsearch.acr.org/docs/69472/Narrative
+3. ACR Accreditation Support — CT Adult Abdomen Module (revisado 2026): diferencia estudios unifásicos de protocolos específicos hepáticos, pancreáticos y renales; incluye requisitos de fase y cobertura. https://accreditationsupport.acr.org/support/solutions/articles/11000049638-technique-parameters-and-anatomic-coverage-ct-adult-abdomen-module-revised-11-10-2022-
+4. Society of Abdominal Radiology / American Pancreatic Association — Pancreatic Ductal Adenocarcinoma Radiology Reporting Template: protocolo pancreático dedicado y reporte de relación con vasos, fase pancreática y portal. https://www.gastrojournal.org/article/S0016508513015886/pdf
+5. Skagit Radiology — Body CT Protocols: ejemplo institucional de fases y cobertura para protocolo pancreático, con advertencia de que no es el protocolo inicial de pancreatitis. https://skagitradiology.com/wp-content/uploads/2024/01/Protocols-Body-CT-1.23.24.pdf
+6. ACR — Appropriateness Criteria, Indeterminate Renal Mass: CT sin y con contraste es una opción apropiada para caracterizar una masa renal indeterminada; alternativas según contraindicación. https://acsearch.acr.org/docs/69367/Narrative
+7. RadiologyInfo/ACR-RSNA — Indeterminate Renal Mass: resume las modalidades apropiadas y cuándo usar CT, RM o ecografía con contraste. https://www.radiologyinfo.org/en/info/acs-indeterminate-renal-mass
+8. ACR Manual on Contrast Media: cribado individual de antecedentes y factores de riesgo; evita restricciones o premedicación por alergias no relacionadas sin indicación. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual
+
+**Nota de alcance:** esta tanda no valida aún las otras plantillas CT de tórax, cráneo, columna, pelvis, vascular, colonografía, cuello, corazón ni extremidades.
