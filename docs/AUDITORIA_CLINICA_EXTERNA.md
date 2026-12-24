@@ -1343,3 +1343,35 @@ Se desactiva el registro combinado `4f7fcbc0-53de-4d8d-9109-8076cd77cf5a`, que m
 **Fuentes:** ACR Appropriateness Criteria, *Neck Mass/Adenopathy* (RM con y sin contraste suele ser apropiada en masa no parotídea/no tiroidea; el contraste ayuda a evaluar necrosis ganglionar, abscesos y espacios profundos): https://acsearch.acr.org/docs/69504/Narrative/ ; ASCO, *Management of Salivary Gland Malignancy* (RM con contraste y difusión cuando preocupa invasión perineural/base de cráneo; cobertura de glándulas y cuello para adenopatías): https://ascopubs.org/doi/10.1200/JCO.21.00449
 
 **Límites:** la MRS es complementaria y dependiente de la calidad, voxel, campo y secuencia; los cocientes no tienen umbrales universales aplicables a todos los equipos. La RM de cuello no sustituye ecografía/protocolo tiroideo ni protocolos dedicados de plexo o glándulas salivales. La imagen salival no establece histología definitiva.
+
+
+## Tanda 48 — RM de partes blandas pélvicas, hipófisis y cavidad nasosinusal
+
+Se revisan tres plantillas activas que contenían recomendaciones o protocolos demasiado genéricos y campos mezclados.
+
+### 1. RM de Partes Blandas de Pelvis y Cintura Pelviana
+- UUID `6830aa74-b57d-4c58-a4a5-61936531dfb2`.
+- Se elimina del contenido la mezcla con endometriosis, miomas, estadificación de recto/próstata y recomendaciones ginecológicas/uro-oncológicas.
+- Se limita a masas profundas de partes blandas: compartimento y músculo de origen, profundidad fascial, dimensiones, matriz, necrosis, realce, difusión, relación con hueso, articulaciones y paquetes neurovasculares.
+- Se corrige la secuencia de actuación: caracterización por imagen antes de biopsia; si sospecha sarcoma, derivación y planificación del trayecto con el equipo de tumores antes de biopsia o resección. No se indica biopsia indiscriminada ni cirugía directa.
+
+**Fuente:** ACR Appropriateness Criteria, *Soft Tissue Masses* (revisión 2022): imagen inicial según superficial/profundo; RM con y sin contraste suele ser apropiada tras radiografía/ecografía no diagnósticas; la biopsia no es el estudio inicial. https://acsearch.acr.org/docs/69434/Narrative/ ; AAFP, *Soft Tissue Masses: Evaluation and Treatment* (2022), planificación de biopsia por el equipo que tratará la lesión: https://www.aafp.org/afp/2022/0600/p602
+
+### 2. RM de Hipófisis y Silla Turca
+- UUID `0782d1bd-cde7-412f-8db1-62e2b879c630`.
+- Se eliminan tiempos y número de fases dinámicas rígidos, dosis universal de gadolinio, perfil hormonal indiscriminado y regla automática de control para todo incidentaloma menor de 1 cm.
+- Se documentan dimensiones, realce dinámico cuando la pregunta lo requiere, tallo, neurohipófisis, quiasma, seno cavernoso y extensión paraselar/supraselar. Knosp solo si aplica y es evaluable.
+- Seguimiento y recomendaciones quedan individualizados según clínica, función, tamaño, tratamiento y contacto con estructuras críticas.
+
+**Fuente:** Pituitary Society International Consensus Statement, *Diagnosis and management of prolactin-secreting pituitary adenomas* (2023): RM en contexto de hiperprolactinemia confirmada, importancia del realce dinámico para diagnóstico inicial y uso juicioso de contraste en seguimiento. https://www.nature.com/articles/s41574-023-00886-5
+
+### 3. RM de Cavidad Nasosinusal para Masa y Complicaciones
+- UUID `5864373d-9b66-4fa4-8bf1-ac021cb7d168`.
+- Se retira la afirmación genérica de senos normales y el tratamiento médico/quirúrgico automático.
+- Se limita la indicación a masa, sospecha tumoral, extensión perineural/orbitaria/intracraneal o infección complicada.
+- Se explicita que TC es preferible para detalle óseo, variantes anatómicas y planificación endoscópica; RM aporta caracterización de tejidos blandos, diferencia masa de secreciones y evalúa extensión orbitaria, intracraneal y perineural.
+- Se describen por separado tumor, secreción retenida y complicaciones infecciosas.
+
+**Fuentes:** ACR Appropriateness Criteria, *Sinonasal Disease* (2021 update): https://acsearch.acr.org/docs/69502/Narrative/ ; ACR Appropriateness Criteria, *Sinonasal Disease*, variante de masa nasosinusal: https://acsearch.acr.org/docs/69502/Narrative/
+
+**Límites:** estas plantillas no sustituyen protocolos específicos de recto, próstata, ginecología, articulaciones ni TC ósea. Las decisiones de biopsia, cirugía, tratamiento endocrino y seguimiento se mantienen bajo evaluación clínica especializada.
