@@ -1155,3 +1155,24 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 7. AGA, *Clinical Practice Guideline on Management of Gastroparesis* (2025): medición directa a 4 h, sin extrapolar matemáticamente desde tiempos anteriores. https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S0016-5085%2825%2905857-3/fulltext
 
 **Límites:** los criterios de perfusión-only dependen de técnica y correlación radiográfica; no intercambiar con criterios V/Q. Las referencias de captación tiroidea dependen del trazador, tiempo y método. La interpretación renal no se reduce a un valor de T½; el vaciamiento gástrico requiere referencias validadas para el alimento realmente administrado.
+
+
+## Tanda 38 — Medicina Nuclear cardíaca: perfusión SPECT y ventriculografía ERNA/MUGA
+
+**Resultado:** cuatro plantillas cardíacas activas refinadas; sin altas ni bajas. Se conservan separadas las modalidades y preguntas clínicas: perfusión miocárdica de 2 días, perfusión de 1 día, ERNA/MUGA reposo/estrés y ERNA/MUGA de seguimiento cardio-oncológico.
+
+### Registros revisados
+- `5095d0fa-109b-4c5d-a8c9-0a20fc2fcf0f`: delimitada a perfusión miocárdica SPECT/TC de **dos días**. Se retiró la mezcla de viabilidad metabólica FDG y se exige documentar secuencia, estrés, actividades reales, calidad, gating, corrección de atenuación, scores y función.
+- `6faa8471-71a6-4a78-912c-ca2cb23c1fdc`: delimitada a perfusión SPECT/TC de **un día**, con opción stress-first/estrés-only y reposo cuando esté indicado. Se eliminaron dosis fijas universales, el umbral automático SDS>7 y recomendaciones automáticas de coronariografía/revascularización.
+- `b9d8ded0-c916-45ed-896c-7772a8bde803`: corregida como ventriculografía ERNA/MUGA en reposo y, selectivamente, estrés por ejercicio. Se retiraron textos de perfusión/isquemia que no corresponden a esta técnica y se añadieron control de ritmo, gating, proyección, calidad de marcaje y limitaciones.
+- `96105748-052c-4a31-96a0-04267577b17a`: delimitada a seguimiento cardio-oncológico. Se eliminó el mandato de suspender/continuar quimioterapia basado en umbrales rígidos, el calendario universal y la comparación acrítica entre modalidades. Se exige comparar método/modalidad, informar cambio absoluto de FEVI y contextualizar con cardio-oncología.
+
+### Fuentes externas contrastadas
+1. ASNC, *2026 Guideline for Stress Testing in SPECT and PET Myocardial Perfusion Imaging* (publicada el 8 de septiembre de 2026): preparación, selección de estrés, seguridad, protocolos específicos por modalidad, interpretación y reporte. https://www.asnc.org/news/asnc-releases-new-guideline-for-stress-testing-in-spect-and-pet-myocardial-perfusion-imaging/
+2. ASNC/SNMMI, *SPECT Myocardial Perfusion Imaging Guidelines: Instrumentation, Acquisition, Processing, and Interpretation*: adquisición adaptada a cámara/paciente/pregunta clínica, gating, corrección de atenuación, cuantificación e integración con datos del estrés. https://www.journalofnuclearcardiology.org/article/S1071-3581%2823%2902418-2/fulltext
+3. ASNC, *Practice Point: Reporting of Myocardial Perfusion Imaging Studies*: indicación, tipo de estrés, calidad, localización/extensión/severidad y reversibilidad de defectos, scores y función ventricular. https://www.asnc.org/wp-content/uploads/2024/05/Reporting-of-Myocardial-Perfusion-Imaging-Tests.pdf
+4. SNMMI/EANM, *Procedure Standard for Gated Equilibrium Radionuclide Angiography*: técnica ERNA, indicaciones, adquisición ECG-gateada, reproducibilidad y seguimiento seriado de FEVI durante quimioterapia. https://tech.snmjournals.org/content/jnmt/48/2/126.full.pdf
+5. ACR, *Practice Parameter for Gated/Multigated Acquisition (MUGA) Cardiac Blood-Pool Imaging*: requisitos técnicos de adquisición y seguridad para estudios de reposo/estrés. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=35&ReleaseId=2
+6. ASE/EACVI, *Expert Consensus for Multimodality Imaging Evaluation of Adult Patients during and after Cancer Therapy*: MUGA no es primera línea universal; ecocardiografía y CMR tienen papel preferente según disponibilidad/calidad y el seguimiento debe interpretarse en contexto multimodal. https://pmc.ncbi.nlm.nih.gov/articles/PMC4402366/
+
+**Límites:** las actividades, secuencias y criterios de estrés deben seguir el protocolo local validado y las características del equipo. ERNA/MUGA no es una prueba de perfusión coronaria. El seguimiento cardio-oncológico no debe decidir suspensión o continuidad de tratamiento por una plantilla o un único valor; requiere integración clínica y del equipo tratante.
