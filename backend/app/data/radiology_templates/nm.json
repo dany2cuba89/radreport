@@ -3334,23 +3334,23 @@
     "id": "f1a0c009-0001-4000-8000-000000000001",
     "body_part": "CORAZÓN",
     "version": "1.0",
-    "description": "Imagen planar y SPECT para evaluación de amiloidosis cardíaca ATTR",
+    "description": "Gammagrafía planar y SPECT/TC con 99mTc-PYP, DPD o HMDP para evaluación de amiloidosis cardíaca por transtiretina; la interpretación no sustituye el cribado de proteína monoclonal para excluir amiloidosis AL.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Registrar trazador [99mTc-PYP / 99mTc-DPD / 99mTc-HMDP], actividad, vía, hora de administración, intervalo de adquisición [2-3 h preferido / 1 h según protocolo], proyecciones planares y SPECT cardíaco obligatorio. Documentar calidad, estudios previos y si se adquirió SPECT/TC."
+        "text": "Registrar trazador [99mTc-PYP / 99mTc-DPD / 99mTc-HMDP], actividad, vía, hora de administración, intervalo y protocolo. Adquirir imágenes planares y SPECT cardíaco (SPECT/TC cuando disponible); el protocolo de 2–3 h es preferido en recomendaciones estandarizadas, mientras 1 h puede utilizarse en centros con experiencia y protocolo validado. Si hay actividad persistente en pool sanguíneo, obtener imágenes tardías (habitualmente 3 h). Documentar equipo, colimación, reconstrucción, corrección de atenuación, calidad, estudios previos y posibles interferencias."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir captación miocárdica en SPECT, distribución [difusa / focal], relación con costillas (grado visual 0-3), actividad residual en pool sanguíneo, captación ósea superpuesta y artefactos. H/CL [si se calcula, valor, tiempo y método]. Indicar si la captación corresponde realmente a miocardio."
+        "text": "Describir calidad y captación en SPECT: ausente/presente, difusa/focal/mixta y grado visual 0–3 respecto a costillas; confirmar que la actividad es intramiocárdica y no pool sanguíneo, superposición costal/esternal o actividad extracardíaca. Documentar pool residual, infarto reciente u otras causas de captación focal, fracturas costales y limitaciones. H/CL [valor, hora y método] solo si se calcula y es técnicamente válido; es un dato complementario, nunca diagnóstico aislado. Si se informa H/CL, indicar umbral contextual (PYP ≥1,5 a 1 h o ≥1,3 a 3 h) y confirmar captación miocárdica en SPECT."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Resultado [no sugestivo / equívoco / sugestivo de ATTR] según captación miocárdica confirmada en SPECT y grado visual. La imagen no distingue ATTR de AL por sí sola; correlacionar obligatoriamente con evaluación de componente monoclonal."
+        "text": "Clasificar como [no sugestivo / equívoco / sugestivo de ATTR] según captación miocárdica confirmada en SPECT y grado visual. Grado 2–3 puede apoyar diagnóstico no invasivo de ATTR únicamente cuando el cribado monoclonal es negativo. La gammagrafía no distingue ATTR de AL y puede mostrar captación en AL; no concluir ATTR si existe proteína monoclonal. Grado 0–1 no excluye AL ni ATTR en todos los contextos. Considerar otras causas de captación, especialmente infarto reciente."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "En sospecha clínica, completar cadenas ligeras libres séricas e inmunofijación sérica y urinaria. Si existe componente monoclonal, no establecer ATTR no invasivamente solo por gammagrafía; valoración hematológica/cardiológica y confirmación adicional según contexto."
+        "text": "Documentar si se dispone de cadenas ligeras libres séricas e inmunofijación sérica y urinaria (no basta electroforesis simple). Si cualquier componente monoclonal es positivo o el resultado es discordante/equívoco, no establecer ATTR no invasivamente solo por gammagrafía: recomendar evaluación hematológica/cardiológica y confirmación tisular u otras pruebas según contexto. Si el cribado es negativo y la imagen cumple criterios, integrar con evaluación clínica y considerar tipificación genética de TTR por el equipo tratante."
       }
     },
     "sections": [
@@ -3359,7 +3359,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "99mTc-PYP/DPD/HMDP IV. Registrar actividad, hora y protocolo. Adquirir imágenes planares y SPECT cardíaco; SPECT es necesario para diferenciar captación miocárdica verdadera de pool sanguíneo o superposición ósea. Si persiste pool, documentar adquisición tardía/repetición según protocolo.",
+        "placeholder": "Indicación clínica y sospecha de amiloidosis cardíaca. Trazador [99mTc-PYP / 99mTc-DPD / 99mTc-HMDP], actividad, vía, hora de administración y tiempo hasta adquisición. Protocolo [2–3 h preferido / 1 h según experiencia y protocolo validado]; si hay pool sanguíneo persistente, imágenes tardías a 3 h. Adquirir planar y SPECT cardíaco obligatorio (SPECT/TC si disponible). Documentar equipo, colimador, reconstrucción, corrección de atenuación, calidad y estudios previos.",
         "order": 0
       },
       {
@@ -3367,7 +3367,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad [adecuada/limitada]. Captación miocárdica en SPECT [ausente / presente], distribución [difusa/focal], grado visual [0/1/2/3] respecto a costillas. Pool sanguíneo residual [ausente/presente]. H/CL [ ] a [ ] h, si se calculó; no usarlo aislado. Hallazgos extracardíacos [ ].",
+        "placeholder": "Calidad [adecuada/limitada]. En SPECT: captación miocárdica [ausente/presente], patrón [difuso/focal/mixto], grado visual 0–3 respecto a costillas. Confirmar localización miocárdica y excluir pool sanguíneo, superposición costal/esternal y actividad extracardíaca. Pool residual [ ], captación focal compatible con lesión miocárdica/infarto reciente [ ], fracturas costales u otros artefactos [ ]. H/CL [ ] a [1 h/3 h], si calculado con ROI válida; indicar método y limitaciones.",
         "order": 1
       },
       {
@@ -3375,7 +3375,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio [no sugestivo / equívoco / sugestivo] de amiloidosis cardíaca ATTR por [criterios]. La clasificación como ATTR requiere excluir AL mediante estudio monoclonal; la gammagrafía no diagnostica AL.",
+        "placeholder": "Resultado [no sugestivo / equívoco / sugestivo] de ATTR según captación miocárdica confirmada en SPECT y grado visual [ ]. Grado 2–3 solo permite diagnóstico no invasivo de ATTR si se ha excluido proteína monoclonal. La gammagrafía no distingue ATTR de AL; si existe componente monoclonal, no clasificar como ATTR por imagen aislada. Considerar captación focal por infarto reciente u otras causas.",
         "order": 2
       },
       {
@@ -3383,7 +3383,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con cadenas ligeras libres e inmunofijación sérica y urinaria. En caso de componente monoclonal o discordancia clínica, recomendar evaluación especializada y considerar biopsia/otras pruebas.",
+        "placeholder": "Verificar cadenas ligeras libres séricas e inmunofijación sérica y urinaria; la electroforesis simple no sustituye la inmunofijación. Si cualquier prueba monoclonal es positiva, o existe discordancia/equivocidad, recomendar evaluación hematológica/cardiológica y confirmación adicional (incluida biopsia con tipificación cuando proceda). Si cribado monoclonal negativo y criterios de imagen cumplidos, integrar con contexto clínico y considerar estudio genético de TTR por el equipo tratante.",
         "order": 3
       }
     ],
@@ -3399,23 +3399,23 @@
     "id": "f1a0c009-0001-4000-8000-000000000002",
     "body_part": "CORAZÓN",
     "version": "1.0",
-    "description": "Estudio de viabilidad mediante comparación perfusión-metabolismo",
+    "description": "Evaluación de viabilidad/hibernación miocárdica mediante comparación regional de perfusión en reposo y metabolismo con 18F-FDG; no determina por sí sola el beneficio clínico de revascularización.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Documentar pregunta clínica, modalidad de perfusión [PET / SPECT / Tl-201], trazador, actividad, protocolo de reposo y preparación metabólica para 18F-FDG [carga de glucosa/insulina o clamp], glucemia, actividad FDG e intervalo. Registrar función regional y estudios comparativos."
+        "text": "Documentar indicación y pregunta clínica, modalidad y trazador de perfusión en reposo [PET 82Rb/13N-amoníaco / SPECT con trazador Tc-99m / Tl-201 según protocolo], actividad y adquisición. La perfusión en reposo es necesaria para interpretar FDG; si perfusión y metabolismo se adquieren en sesiones separadas, documentar intervalo y estabilidad clínica/terapéutica. Preparar metabolismo para favorecer captación miocárdica de glucosa: ayuno habitualmente 6–12 h, carga oral/IV de glucosa con insulina suplementaria según glucemia o clamp euglucémico-hiperinsulinémico en casos seleccionados. Registrar diabetes, glucemia seriada, insulina administrada, método de preparación, actividad FDG, intervalo (habitualmente 45–90 min), equipo y ECG-gating si disponible. La preparación para viabilidad es distinta de la supresión miocárdica usada en estudios de inflamación."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir por segmentos el defecto de perfusión en reposo (localización, extensión, severidad), captación FDG correspondiente, calidad de preparación metabólica, artefactos de atenuación y motilidad/engrosamiento regional. Cuantificar extensión de mismatch/match si el software y método están validados."
+        "text": "Por segmentos/modelo de 17 segmentos, describir perfusión en reposo y captación FDG, extensión y severidad de defectos, patrón concordante (match), discordante (mismatch) o inverso, y calidad de preparación. Registrar motilidad/engrosamiento regional y FEVI si adquiridos, artefactos de atenuación y diferencias de corrección/reconstrucción entre SPECT y PET. Cuantificar extensión solo con método/software validado y especificar denominador (% VI). Si no hay perfusión correlativa, no clasificar viabilidad de forma definitiva."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Patrón [mismatch perfusión reducida-FDG preservado compatible con viabilidad / match con reducción concordante compatible con cicatriz / indeterminado]. No inferir beneficio de revascularización únicamente por imagen."
+        "text": "Patrón [mismatch: perfusión reducida con FDG preservada/aumentada, compatible con miocardio viable/hibernado; match: reducción concordante de perfusión y FDG, compatible con cicatriz; patrón inverso; mixto; indeterminado]. La interpretación depende de perfusión, metabolismo, función regional y calidad técnica. La presencia de viabilidad no predice por sí sola beneficio de revascularización ni sustituye evaluación clínica/anatómica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Integrar con anatomía coronaria, función ventricular, síntomas y riesgo. Si no se dispone de perfusión adecuada o la preparación metabólica es subóptima, declarar limitación y evitar conclusión categórica."
+        "text": "Integrar con anatomía coronaria, FEVI, síntomas, comorbilidades, riesgo del procedimiento y alternativas terapéuticas en discusión multidisciplinaria. No recomendar revascularización automáticamente por extensión de mismatch ni descartarla solo por un resultado aislado de viabilidad. Si la preparación metabólica es subóptima, perfusión ausente/no comparable o existen artefactos, declarar limitación y considerar repetición u otra modalidad según criterio especializado."
       }
     },
     "sections": [
@@ -3424,7 +3424,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio de perfusión miocárdica en reposo con [trazador/modalidad] y metabolismo con 18F-FDG. Documentar dieta, carga de glucosa/insulina o clamp, glucemia, actividad y tiempos. La FDG debe interpretarse junto con perfusión y función regional.",
+        "placeholder": "Indicación/pregunta clínica y modalidad de perfusión en reposo [PET / SPECT / Tl-201], trazador, actividad, adquisición y corrección de atenuación. La perfusión en reposo es necesaria para comparar metabolismo; si se realizó en otra fecha, documentar intervalo y estabilidad clínica/terapéutica. Preparación FDG para viabilidad: ayuno [ ], carga oral/IV de glucosa [ ], insulina [tipo/dosis/tiempos], glucemia basal y seriada [ ], o clamp euglucémico-hiperinsulinémico [ ]. Registrar diabetes, actividad FDG, intervalo hasta imagen (habitualmente 45–90 min), equipo, reconstrucción y ECG-gating si disponible. No utilizar preparación de supresión miocárdica de inflamación.",
         "order": 0
       },
       {
@@ -3432,7 +3432,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por segmentos: perfusión [normal/reducida/ausente] y FDG [preservada/reducida/ausente]; patrón match/mismatch, extensión (% VI) y severidad. FEVI y motilidad regional [ ]. Calidad de preparación [adecuada/subóptima]. Artefactos/limitaciones [ ].",
+        "placeholder": "Por segmentos (modelo de 17 segmentos): perfusión en reposo [normal/reducida/ausente] y FDG [normal/preservada/aumentada/reducida/ausente]; patrón [mismatch / match / inverso / normal / indeterminado], extensión [ ]% del VI si cuantificación validada. Describir severidad, motilidad/engrosamiento regional, FEVI si disponible, calidad de preparación y glucemia, movimiento, atenuación y artefactos. Si SPECT perfusión no corregida se compara con PET corregido, revisar especialmente posibles defectos falsos por atenuación.",
         "order": 1
       },
       {
@@ -3440,7 +3440,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Viabilidad [preservada / cicatriz predominante / mixta / indeterminada] en [segmentos], basada en correspondencia perfusión-metabolismo. Si falta perfusión correlativa, no emitir clasificación definitiva de viabilidad.",
+        "placeholder": "Patrón [mismatch con perfusión reducida y FDG preservada/aumentada, compatible con viabilidad/hibernación / match con reducción concordante, compatible con cicatriz / patrón inverso / mixto / indeterminado] en [segmentos]. La conclusión requiere perfusión en reposo correlativa y preparación FDG adecuada. No equiparar viabilidad demostrada con recuperación funcional garantizada ni con beneficio demostrado de revascularización.",
         "order": 2
       },
       {
@@ -3448,7 +3448,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con función ventricular, anatomía coronaria y contexto clínico para decisiones de revascularización.",
+        "placeholder": "Integrar con anatomía coronaria, función ventricular, síntomas, comorbilidades, riesgo de revascularización y opciones terapéuticas en equipo multidisciplinario. La prueba puede ayudar en casos seleccionados con decisión incierta, pero no debe usarse aisladamente para indicar o negar revascularización. Si perfusión no está disponible/no es comparable o la preparación FDG es inadecuada, declarar estudio limitado y valorar repetición u otra modalidad.",
         "order": 3
       }
     ],
