@@ -2213,7 +2213,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax para seguimiento de nódulo pulmonar, sin contraste, cortes finos de 1-1,5 mm y reconstrucciones MIP y volumétricas comparadas con estudio previo; adquisición en inspiración completa, parámetros de dosis moderada y ventana pulmonar y mediastínica. Se compara tamaño bidimensional y volumen del nódulo índice.",
+        "placeholder": "TAC de alta resolución pulmonar para enfermedad intersticial difusa o de pequeña vía aérea. Registrar adquisición volumétrica inspiratoria en decúbito supino, grosor/reconstrucción de alta resolución, cobertura, dosis y algoritmo. Añadir imágenes espiratorias para sospecha de atrapamiento aéreo/enfermedad de pequeña vía aérea y series en prono cuando se necesite diferenciar opacidades dependientes de alteración intersticial. Documentar qué series se realizaron realmente; contraste IV no suele ser necesario para HRCT parenquimatosa, salvo indicación adicional específica.",
         "order": 0
       },
       {
@@ -2221,7 +2221,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulo pulmonar índice localizado en [segmento ...], previamente de ... mm y ahora de ... mm [sin cambios / crecimiento de ... mm / aumento del doble diámetro / reducción o desaparición]. Volumen ... mm3 frente a ... mm3 previo; tiempo de duplicación estimado ... días. Características: [sólido o subsólido, bordes lisos o espiculados, calcificación benigna, cavitación]. No nuevos nódulos [o nuevo nódulo ... mm]. Resto del parénquima sin cambios significativos; mediastino sin adenopatías nuevas; pleura sin derrame.",
+        "placeholder": "Describir patrón y distribución del parénquima: vidrio deslustrado, reticulación, distorsión arquitectural, bronquiectasias/bronquiolectasias de tracción, panalización, consolidación, nódulos, quistes y enfisema. Precisar predominio (superior/inferior, central/periférico, peribroncovascular/subpleural) y extensión. En series espiratorias, describir atrapamiento aéreo/mosaico; en prono, persistencia o resolución de opacidades dependientes. Describir vía aérea, pleura, mediastino y hallazgos extrapulmonares relevantes. No informar series no adquiridas ni asumir patrón UIP sin aplicar criterios vigentes.",
         "order": 1
       },
       {
@@ -2229,7 +2229,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Nódulo pulmonar estable sin crecimiento en seguimiento (probable benignidad) / crecimiento del nódulo con sospecha de malignidad / nódulo subsólido persistente / resolución del nódulo]. Según Fleischner 2017: [seguimiento / suspender].",
+        "placeholder": "Resumir patrón tomográfico, distribución y extensión de la enfermedad pulmonar difusa o de pequeña vía aérea. Clasificar como patrón UIP/probable UIP/indeterminado/alternativo solo cuando se cumplan los criterios radiológicos vigentes y el contexto multidisciplinario lo permita. Señalar limitaciones y comparación temporal. Esta plantilla no es para seguimiento aislado de nódulos pulmonares.",
         "order": 2
       },
       {
@@ -2535,7 +2535,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC dirigido a sector aortoilíaco y femoropoplíteo con contraste yodado en bolo rápido y fase arterial pura, cortes de 0,625 mm desde diafragma hasta tercio distal de muslos; MPR sagitales, coronales y MIP de ambos ejes. Ventana vascular, sin fase venosa.",
+        "placeholder": "Angio-TAC arterial del territorio aortoilíaco y femoropoplíteo. Registrar cobertura proximal/distal real, fase y sincronización del bolo, calidad de opacificación, reconstrucciones multiplanares/curvas/MIP/3D y dosis. Si la pregunta incluye vasos infrapoplíteos/pie, ampliar cobertura y ajustar el bolo para runoff distal; no asumir evaluación de esos segmentos con un estudio limitado a muslos.",
         "order": 0
       },
       {
@@ -2543,7 +2543,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta infrarrenal, bifurcación aórtica, ilíacas comunes, externas e internas, femorales comunes, profundas, superficiales y poplíteas proximales valoradas. Se observa [placas ateromatosas calcificadas con estenosis leve <50% / estenosis moderada 50-69% en ... / oclusión crónica de ... con recanalización por colaterales]. Calibre aórtico ... mm. No aneurisma roto ni hematoma retroperitoneal.",
+        "placeholder": "Describir aorta infrarrenal, bifurcación, ilíacas, femorales comunes/profundas/superficiales y poplíteas únicamente en los segmentos incluidos. Por lesión: lado, segmento, longitud, estenosis aproximada, oclusión, calcificación, trombo, aneurisma, colaterales y reconstitución distal. Indicar calidad de opacificación y segmentos no evaluables. No asignar Rutherford por imagen: es una clasificación clínica. No inferir runoff tibial/pedal si no está incluido.",
         "order": 1
       },
       {
@@ -2551,7 +2551,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Ateromatosis aortoilíaca y femoropoplítea leve, TASC A / Lesión compleja TASC C-D con oclusión de ... / Aneurisma sacular ...]. [Rutherford: claudicación / isquemia crítica].",
+        "placeholder": "Resumir distribución y extensión anatómica de la enfermedad arterial, segmentos con estenosis/oclusión y reconstitución distal. Puede consignarse clasificación anatómica (p. ej., TASC) solo si la cobertura y los criterios del territorio correspondiente están completos. No asignar Rutherford ni etiquetar isquemia crítica sin datos clínicos.",
         "order": 2
       },
       {
@@ -2583,7 +2583,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de aorta abdominal con contraste yodado y fase arterial (bolus tracking en aorta visceral, 100-120 UH), cortes de 0,6-1 mm desde diafragma hasta bifurcación ilíaca; MPR, MIP y 3D VR. En endoprótesis se añade fase portal o tardía para detectar endofuga; en sospecha de rotura se añade fase simple.",
+        "placeholder": "Angio-TAC de aorta abdominal para aneurisma, síndrome aórtico, planificación o seguimiento de endoprótesis según indicación. Registrar cobertura (incluyendo ramas y accesos cuando se planifique intervención), fase(s) realmente adquiridas, sincronización/retardo, contraste, reconstrucciones centerline/doble oblicuas y 3D, dosis y limitaciones. En vigilancia de endoprótesis, seleccionar fases sin contraste, arterial y/o tardía conforme a pregunta clínica y protocolo validado; no asumir que una sola fase arterial excluye endofuga.",
         "order": 0
       },
       {
@@ -2591,7 +2591,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta abdominal con diámetro máximo de ... mm en sector [suprarrenal/yuxtarrenal/infrarrenal], [sin aneurisma / aneurisma fusiforme con trombo mural / sacular / disección con flap intimal y luz falsa permeable]. Bifurcación aórtica e ilíacas comunes de calibre ... mm. [Endoprótesis aortoilíaca bien posicionada, con sellado proximal y distal y sin endofuga tipo I-IV / fuga activa tipo II en ...]. Troncos viscerales y renales permeables sin estenosis. Sin sangrado retroperitoneal. Sin trombosis venosa.",
+        "placeholder": "Medir diámetros aórticos máximos en planos ortogonales al eje central y consignar nivel anatómico, extensión y morfología del aneurisma; describir trombo mural, ramas viscerales/renales, ilíacas y signos de rotura o malperfusión según cobertura. Si existe endoprótesis: posición, fijación, sellado, componentes, permeabilidad de ramas/miembros, diámetro del saco comparado con previos y signos de endofuga; indicar fase en la que se identifica y limitaciones. No afirmar permeabilidad de ramas no cubiertas ni ausencia de endofuga si no se adquirieron fases adecuadas.",
         "order": 1
       },
       {
@@ -2599,7 +2599,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Aorta abdominal de calibre ... mm, aneurisma infrarrenal no complicado / Aneurisma con rotura contenida / Disección aórtica tipo B con afectación ... / Endoprótesis sin endofuga]. [Clasificación de Crawford si aplica].",
+        "placeholder": "Resumir diámetro máximo, localización y extensión del aneurisma o síndrome aórtico. En endoprótesis, informar integridad/posición, permeabilidad, evolución del saco y presencia/ausencia de endofuga en las fases disponibles; si la fase no permite excluirla, declararlo. Usar clasificación anatómica pertinente solo cuando los datos estén disponibles. Crawford se reserva para aneurismas toracoabdominales y no se aplica a aneurisma abdominal aislado.",
         "order": 2
       },
       {
@@ -2631,7 +2631,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de aorta torácica con contraste yodado, fase arterial sincronizada con ECG si se sospecha patología de raíz aórtica, cortes de 0,6-1 mm desde vértice hasta diafragma; MPR sagitales y en doble oblicua, MIP y 3D VR. Fase simple si trauma o sospecha de hematoma intramural.",
+        "placeholder": "Angio-TAC de aorta torácica para sospecha de síndrome aórtico agudo, aneurisma, planificación/seguimiento o trauma. Registrar cobertura según indicación (aorta torácica aislada o extensión a abdomen/pelvis), fase(s), sincronización ECG cuando sea necesaria para raíz/aorta ascendente, contraste, reconstrucciones doble oblicuas/centerline y 3D, dosis y limitaciones. La fase sin contraste puede ser útil ante sospecha de hematoma intramural o hemorragia; documentar si se realizó.",
         "order": 0
       },
       {
@@ -2639,7 +2639,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta ascendente de ... mm (<40 mm), cayado ... mm y descendente ... mm (<35 mm). Se observa [disección tipo A con flap intimal y dilatación de la raíz / disección tipo B con flap desde subclavia izquierda / hematoma intramural / úlcera penetrante / aneurisma sacular / traumatismo con pseudoaneurisma en istmo]. Luz verdadera permeable, luz falsa [trombosada/permeable]. Derrame pericárdico [no/leve]. Troncos supraaórticos sin compromiso o [estenosis ...]. Aorta abdominal proximal sin extensión.",
+        "placeholder": "Medir raíz, aorta ascendente, cayado y descendente en planos ortogonales al eje central y en niveles anatómicos reproducibles; describir extensión, morfología y signos de aneurisma, disección (puertas de entrada/salida, luz verdadera/falsa, ramas afectadas), hematoma intramural, úlcera penetrante o lesión traumática. Evaluar derrame pericárdico/pleural, malperfusión y ramas supraaórticas cuando estén incluidas. No aplicar límites únicos de normalidad (<40/<35 mm) sin contexto de segmento, sexo, edad y constitución.",
         "order": 1
       },
       {
@@ -2647,7 +2647,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Aorta torácica sin disección, aneurisma ni rotura / Disección aórtica tipo Stanford A o B / Hematoma intramural / Pseudoaneurisma postraumático]. [Diámetros máximos y extensión].",
+        "placeholder": "Resumir diagnóstico, diámetro máximo, extensión longitudinal y ramas/órganos afectados. Para disección, indicar Stanford A/B y extensión anatómica demostrada; describir signos de complicación. Si la cobertura no incluye abdomen/pelvis, declarar que la extensión distal no fue evaluada. No asumir ausencia de malperfusión fuera de la cobertura.",
         "order": 2
       },
       {
@@ -2679,7 +2679,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de arco aórtico, troncos supraaórticos, carótidas y vertebrales con contraste yodado, fase arterial precoz (bolus tracking en aorta ascendente) y cortes axiales de 0,6 mm con cobertura desde cayado hasta ángulo mandibular; MPR y MIP curvas longitudinales de ambos ejes.",
+        "placeholder": "Angio-TAC de arco aórtico y vasos supraaórticos (troncos braquiocefálicos, carótidas y vertebrales), con cobertura desde el arco hasta el vértex cuando la indicación requiere evaluación completa cervical e intracraneal. Registrar fase/retardo, calidad de opacificación, reconstrucciones MPR, MIP curvas y 3D, dosis y limitaciones. Ajustar la cobertura a la pregunta clínica; si solo se adquirió cuello, no afirmar evaluación intracraneal.",
         "order": 0
       },
       {
@@ -2687,7 +2687,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cayado aórtico de morfología y calibre normal; tronco braquiocefálico, carótida común, subclavia, carótidas interna y externa y vertebrales permeables. Se observa [placa blanda/calcificada en bulbo carotídeo con estenosis NASCET del ...% / oclusión de carótida interna con flujo colateral / estenosis vertebral V1 ...%]. Diámetros distales de referencia ... mm. No disección ni aneurismas.",
+        "placeholder": "Describir arco y variantes, orígenes y trayectos de troncos supraaórticos, carótidas comunes/internas/externas y vertebrales por segmentos incluidos. Para estenosis carotídea, medir con método NASCET usando diámetro distal normal de referencia; describir placa, ulceración, calcificación, near-occlusion/oclusión y colaterales. En vertebrales, indicar lado, segmento, estenosis/oclusión y dominancia si es relevante. Informar disección, aneurisma y lesiones traumáticas. Identificar segmentos no evaluables por artefacto o cobertura.",
         "order": 1
       },
       {
@@ -2695,7 +2695,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Estenosis carotídea <50% no significativa (NASCET ...%) / Estenosis carotídea severa ≥70% de ... / Oclusión crónica de carótida interna con circuitos colaterales]. Vertebrales sin estenosis hemodinámicamente relevante.",
+        "placeholder": "Informar lado y grado de estenosis carotídea mediante NASCET cuando sea medible (sin estenosis, <50%, 50–69%, 70–99%, near-occlusion u oclusión), además de localización y características relevantes de placa. Resumir enfermedad vertebral y variantes/lesiones supraaórticas. No usar «hemodinámicamente significativa» como conclusión aislada de CTA ni informar territorios no cubiertos.",
         "order": 2
       },
       {
@@ -2735,7 +2735,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Polígono de Willis completo; carótidas internas supraclinoideas, cerebrales medias M1-M4, cerebrales anteriores A1-A2, cerebrales posteriores P1-P2, comunicantes, basilar y vertebrales intradurales con calibre y repleción homogéneos. [Aneurisma sacular de ... mm en comunicante posterior/bifurcación de MCA / malformación arteriovenosa con nido y vena de drenaje / oclusión de M1 con colaterales / vasoespasmo]. No trombosis de senos durales.",
+        "placeholder": "Describir los segmentos arteriales intracraneales efectivamente visualizados: carótidas internas, cerebrales anteriores y medias, vertebrales, basilar y cerebrales posteriores, comunicantes y variantes del polígono. Informar aneurisma (localización, dimensiones en ejes, cuello y morfología), oclusión/estenosis, disección, vasoconstricción/vasoespasmo o malformación vascular, con calidad y limitaciones. No asumir que el polígono es completo ni que todas las ramas distales son evaluables. La trombosis venosa dural requiere CTV/MRV; no excluirla con CTA arterial.",
         "order": 1
       },
       {
@@ -2743,7 +2743,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Angio-TAC cerebral sin aneurismas ni malformaciones vasculares / Aneurisma ... de ... mm, se sugiere angiografía digital / Oclusión de gran vaso con ASPECTS ...]. Sin hemorragia subaracnoidea evidente.",
+        "placeholder": "Resumir aneurismas, estenosis/oclusiones, malformaciones y variantes relevantes, indicando dimensiones/localización y limitaciones. ASPECTS corresponde a evaluación del parénquima en TAC simple (o protocolo de ictus apropiado), no se calcula a partir de la angiografía aislada. No afirmar ausencia de hemorragia subaracnoidea si la CTA no incluye una evaluación parenquimatosa adecuada.",
         "order": 2
       },
       {
@@ -2775,7 +2775,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC pulmonar (CTPA) con contraste yodado a 4-5 mL/s y bolus tracking en tronco pulmonar (umbral 100 UH), fase arterial pura, cortes de 0,625 mm de vértice a diafragma; reconstrucciones axiales, MIP, MPR y ventana mediastínica y pulmonar. Valoración de arterias pulmonares y relación VD/VI.",
+        "placeholder": "Angio-TAC pulmonar (CTPA) con contraste yodado y adquisición sincronizada con el bolo para opacificación adecuada de arterias pulmonares. Registrar volumen/concentración/velocidad de inyección, acceso, método y umbral de bolus tracking, cobertura, calidad de opacificación, artefactos respiratorios, reconstrucciones y dosis. Ajustar parámetros al equipo, gasto cardíaco y protocolo institucional; no tratar 4–5 mL/s ni un umbral fijo como universales.",
         "order": 0
       },
       {
@@ -2783,7 +2783,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tronco pulmonar de ... mm; arterias pulmonares principales, lobares, segmentarias y subsegmentarias con repleción homogénea [defecto de repleción intraluminal en ... compatible con tromboembolia aguda / crónica web-like o excéntrica]. Relación VD/VI ... (<1,0) sin dilatación del ventrículo derecho ni desplazamiento septal; contraste en VCI. Parénquima pulmonar sin infartos [o consolidación en cuña en ...], sin neumotórax ni derrame pleural. Aorta sin disección.",
+        "placeholder": "Describir opacificación y calibre de arterias pulmonares principales, lobares, segmentarias y subsegmentarias; presencia, localización y extensión de defectos de repleción agudos o signos crónicos. Indicar explícitamente los niveles diagnósticos y segmentos limitados/no evaluables. Cuando sea pertinente, medir relación VD/VI y describir septo interventricular, reflujo de contraste y otros signos de sobrecarga derecha. Valorar infarto pulmonar, pleura y hallazgos alternativos. No excluir TEP en segmentos no evaluables.",
         "order": 1
       },
       {
@@ -2791,7 +2791,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Angio-TAC pulmonar negativa para tromboembolia pulmonar / TEP aguda bilateral con trombo en ... de carga ... / TEP crónica]. [Escala de Qanadli ...% / sin signos de sobrecarga ventricular derecha].",
+        "placeholder": "Concluir presencia o ausencia de TEP únicamente en el árbol arterial pulmonar adecuadamente evaluado; especificar distribución y nivel más proximal. Si la calidad limita el diagnóstico, declararlo y señalar los segmentos afectados. Informar signos de sobrecarga ventricular derecha cuando estén presentes y sustentados. Qanadli es opcional y solo si se calcula de forma explícita; no convertirlo en requisito.",
         "order": 2
       },
       {
