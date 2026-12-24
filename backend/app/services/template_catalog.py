@@ -31,9 +31,9 @@ def _load_catalog() -> dict[str, dict[str, Any]]:
             record["is_builtin"] = True
             catalog[template_id] = record
 
-    if len(catalog) != 416:
+    if len(catalog) != 439:
         raise RuntimeError(
-            f"Expected 416 built-in radiology templates, found {len(catalog)}"
+            f"Expected 439 built-in radiology templates, found {len(catalog)}"
         )
     return catalog
 
