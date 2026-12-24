@@ -959,3 +959,26 @@ La cuantificación de calcio valvular sin contraste queda como componente opcion
 3. ACR, *Imaging After Shoulder Arthroplasty* (actualización 2026): CT con reducción de artefacto metálico puede caracterizar componentes, stock óseo, líneas radiolúcidas, osteólisis, migración y fracturas periprotésicas; el contraste IV no suele mejorar la evaluación del aflojamiento. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=224
 
 **Límite:** la plantilla preoperatoria solicita mediciones específicas según articulación, pero no prescribe un único método universal de planificación ni calcula automáticamente el tamaño de implantes. La revisión no certifica parámetros de adquisición de un equipo concreto.
+
+
+## Tanda 30 — Medicina Nuclear: separación de protocolos funcionales
+
+**Resultado:** se retiraron cuatro plantillas paraguas del selector (conservadas inactivas para informes históricos) y se añadieron tres protocolos oficiales independientes. El cambio neto de esta tanda es **+3 definiciones y −1 plantilla activa**.
+
+### Plantillas desactivadas del selector
+- `ead8a89e-a3b8-456c-aaeb-f334540bfc61`: mezclaba perfusión cerebral, DAT-SPECT y PET de amiloide. Son técnicas moleculares distintas; DAT-SPECT y perfusión cerebral quedan ahora separadas. PET de amiloide corresponde a PET, no a esta plantilla NM mixta.
+- `d962f330-da5f-4875-b045-64e925d59345` y `3a2f4e32-2b7f-4621-8a80-f2ce7b3b4162`: mezclaban gammagrafía tiroidea y paratiroidea; la gammagrafía tiroidea ya tiene plantilla propia y se añadió una plantilla paratiroidea específica.
+- `ac8eeee0-27bb-4004-be74-bf54146bd467`: mezclaba renograma dinámico MAG3/DTPA con gammagrafía cortical DMSA. Ya existen plantillas independientes para renograma dinámico y DMSA cortical.
+
+### Plantillas oficiales nuevas
+- **SPECT de Perfusión Cerebral (Tc-99m HMPAO / ECD)** — `f1a0c004-0001-4000-8000-000000000001`.
+- **SPECT de Transportador Dopaminérgico (DaT-SPECT, I-123 Ioflupano)** — `f1a0c004-0001-4000-8000-000000000002`. Se aclara que un resultado anormal apoya déficit dopaminérgico presináptico, pero no diferencia por sí solo Parkinson, PSP y atrofia multisistémica.
+- **Gammagrafía Paratiroidea (Sestamibi, planar / SPECT-CT)** — `f1a0c004-0001-4000-8000-000000000003`. Se limita a localización preoperatoria en hiperparatiroidismo bioquímicamente establecido; no diagnostica hiperparatiroidismo por imagen aislada.
+
+### Fuentes externas contrastadas
+1. ACR–ACNM–SNMMI, *Practice Parameter for DaT SPECT Imaging for Movement Disorders*: indicaciones, radiofármaco y limitaciones diagnósticas de I-123 ioflupano. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=134&ReleaseId=2
+2. SNMMI, *Brain Perfusion SPECT Using 99mTc Radiopharmaceuticals 3.0*: guía separada para perfusión cerebral. https://snmmi.org/Web/Clinical-Practice/Procedure-Standards/Standards/Brain-Perfusion-Single-Photon-Emission-Computed-Tomography--SPECT--Using-99mTc-Radiopharmaceuticals-.aspx
+3. ACR–ACNM–SNMMI–SPR, *Practice Parameter for Parathyroid Scintigraphy*: indicación en hiperparatiroidismo bioquímicamente establecido y uso de SPECT/SPECT-CT para localización. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=52&ReleaseId=2
+4. ACR–ACNM–SNMMI–SPR, *Practice Parameter for Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy*: protocolos separados para sangrado digestivo y Meckel, así como técnicas digestivas específicas. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
+
+**Límite:** esta tanda no valida todavía las plantillas de infección/inflamación, hígado/bazo, oncología ni terapias metabólicas. Se mantienen en revisión; no se consideran aprobadas por haber permanecido activas.
