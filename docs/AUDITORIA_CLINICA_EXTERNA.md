@@ -1393,3 +1393,28 @@ Se cotejan y refinan cuatro protocolos de RM cardíaca que estaban activos. Se c
 4. SCMR expert consensus statement on quantitative myocardial perfusion CMR (2025): adquisición, cobertura espacial y parámetros para cuantificación de perfusión. https://www.journalofcmr.com/article/S1097-6647%2825%2900102-4/fulltext
 
 **Límites:** los valores de mapping, flujo y perfusión cuantitativa dependen de campo, fabricante, secuencia, corrección y referencias locales. Los criterios diagnósticos no deben extrapolarse si faltan secuencias o calidad. Las decisiones terapéuticas requieren integración cardiológica.
+
+
+## Tanda 50 — Separación de angio-RM por territorio arterial
+
+Se revisan cuatro registros activos y se corrige una agrupación anatómica que mezclaba aorta, circulación cervical, circulación intracraneal y runoff periférico. Se conserva el UUID histórico de cada registro; los protocolos sustituidos o paraguas permanecen inactivos cuando corresponde.
+
+### 1. Aorta frente a runoff de miembros inferiores
+- `21d2bc17-7cd7-446f-890e-211b2ed24179`: se retira del selector la plantilla paraguas **Angio-RM Aorta Torácica / Abdominal / Ilíacas / Runoff**. Conserva el UUID como registro histórico inactivo.
+- `f1a0c002-0003-4000-8000-000000000001`: nueva **Angio-RM de Aorta Torácica y/o Abdominal**. Define cobertura según indicación; exige medidas por segmentos y en plano perpendicular al eje central, ECG-gating cuando es relevante para raíz/ascendente y descripción de pared, flap, luces, ramas y limitaciones. No incluye runoff.
+- `eab5c02a-fe2a-4762-854e-48c97791cd8b`: se conserva activa y se redefine como **Angio-RM Arterial de Miembros Inferiores (Runoff)**. La cobertura aortoilíaca se declara solo si fue adquirida; el informe se estructura por segmentos y lados, con calidad por estación y runoff distal. Se eliminan recomendaciones automáticas de intervención y clasificación si faltan datos.
+
+### 2. Troncos supraaórticos frente a circulación intracraneal
+- `389df291-578c-4c56-b4d2-2af63faabe43`: se redefine como **Angio-RM de Troncos Supraaórticos (Carótidas y Vertebrales)**, limitada a arterias cervicales extracraneales desde el arco/orígenes incluidos hasta la base del cráneo. Se retira el polígono de Willis y se exige revisión de imágenes fuente; la estimación de estenosis se consigna con método y limitaciones.
+- `b02c50d0-b0a1-4183-ac18-f1aa33d05b66`: se redefine como **Angio-RM Intracraneal (Polígono de Willis y Circulación Cerebral)**. Se limita a carótidas intracraneales, ACA, ACM, vertebrales intracraneales, basilar, ACP y comunicantes. Se eliminan las bifurcaciones carotídeas cervicales, la falsa extrapolación a troncos supraaórticos y los intervalos/tamaños automáticos para seguimiento o derivación.
+- La venografía cerebral `82e2ac30-ed18-4414-8c90-f41848348dfa` permanece independiente: no se mezcla circulación arterial con senos venosos.
+
+### Fuentes externas contrastadas
+1. ACR Appropriateness Criteria, *Cerebrovascular Diseases—Stroke and Stroke-Related Conditions*: diferencia la evaluación de cabeza y cuello; en AIT, MRA head y MRA neck aparecen como procedimientos separados y con categorías de adecuación propias. https://acsearch.acr.org/docs/3149012/Narrative/
+2. ACR Appropriateness Criteria, *Cerebrovascular Diseases—Aneurysm, Vascular Malformation, and Subarachnoid Hemorrhage*: evalúa específicamente MRA intracraneal en escenarios de aneurisma/hemorragia, distinta de la MRA cervical. https://acsearch.acr.org/docs/3149013/Narrative/
+3. ACR Appropriateness Criteria, *Lower Extremity Arterial Claudication—Imaging Assessment for Revascularization*: considera MRA abdomen/pelvis con runoff bilateral una opción apropiada para cartografía arterial de miembros inferiores cuando se evalúa revascularización; el protocolo debe describir las estaciones y el territorio adquirido. https://acsearch.acr.org/docs/69411/Narrative/
+4. ACC/AHA et al., *2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease*: CTA, MRA, Doppler o angiografía por catéter pueden definir anatomía y gravedad cuando se considera revascularización; la imagen no decide por sí sola el tratamiento. https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013
+5. ACR Appropriateness Criteria, *Nontraumatic Aortic Disease*: MRA de tórax y abdomen es apropiada en varios escenarios de enfermedad aórtica; ECG-gating es importante para raíz y aorta ascendente por artefactos de movimiento. https://acsearch.acr.org/docs/3082597/Narrative/
+6. ACR Appropriateness Criteria, *Thoracic Aortic Aneurysm or Dissection—Treatment Planning and Follow-Up*: contempla MRA de tórax o de tórax-abdomen-pelvis según extensión conocida; no obliga a incluir runoff periférico. https://acsearch.acr.org/docs/3099659/Narrative/
+
+**Límites:** MRA TOF puede sobreestimar estenosis o simular oclusión por flujo lento/turbulento; deben revisarse las imágenes fuente y usar CTA/angiografía cuando la duda sea clínicamente decisiva. Las mediciones y clasificaciones dependen de cobertura y calidad. No se fijan umbrales universales de intervención, seguimiento de aneurisma ni revascularización en el texto de plantilla. Los protocolos renal (`f1a0c002-0001-4000-8000-000000000001`) y mesentérico (`f1a0c002-0002-4000-8000-000000000002`) continúan separados.
