@@ -3312,19 +3312,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Eco-Doppler Vena Cava",
+    "name": "Eco-Doppler de Vena Cava Inferior (Permeabilidad y Obstrucción)",
     "modality": "US",
     "id": "46b4e3b1-18b4-47d9-b812-f9489d667b24",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Eco-Doppler de vena cava inferior/superior",
+    "description": "Evaluación dirigida de permeabilidad, trombosis u obstrucción de la vena cava inferior y extensión venosa visible. No es un protocolo para estimar presión auricular derecha ni congestión sistémica.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda convexa 2-5 MHz, abordaje transabdominal/subcostal y decúbito supino; vía subxifoidea y lateral derecha, modo B, Doppler color y espectral de vena cava inferior (IVC), venas hepáticas y suprarrenal; se mide diámetro con maniobra respiratoria y colapso inspiratorio (sniff), y se valora reflujo hepático.",
+        "placeholder": "Sonda convexa de baja frecuencia, abordaje subcostal y transabdominal en decúbito supino y posiciones alternativas según ventana. Modo B, Doppler color y espectral de la VCI desde el segmento intrahepático hasta la confluencia ilíaca, incluyendo segmentos renal y suprarrenal cuando sean visibles; evaluar venas hepáticas, renales e ilíacas si la pregunta clínica requiere definir extensión. Documentar permeabilidad, material intraluminal, calibre, continuidad, flujo, colaterales y segmentos no visualizados. Maniobras respiratorias solo como dato descriptivo, sin inferir presión o congestión de forma aislada.",
         "order": 0
       },
       {
@@ -3332,7 +3332,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vena cava inferior permeable, calibre [1,8 cm] en tercio proximal, colapso inspiratorio [>50% / <50%], sin trombosis [ni masa intraluminal]. Venas hepáticas con flujo [trifásico / monofásico], sin reflujo [o reflujo hepatofugal]. [IVC dilatada >2,1 cm con colapso <50% sugestiva de congestión / trombosis parcial desde iliacas]. Relación IVC/aorta [>1 / normal]. Sin trombos en segmentos visibles.",
+        "placeholder": "VCI: segmentos evaluados [intrahepático / suprahepático / suprarrenal / renal / infrarrenal / confluencia ilíaca], calibre y morfología [ ]; permeabilidad [conservada / parcial / oclusión]; material intraluminal [ausente / presente / indeterminado], localización y longitud [ ]; extensión a venas renales/hepáticas/ilíacas [ ]; flujo color y espectral [ ], dirección y variación respiratoria descriptiva [ ]; colaterales [ ]; compresión extrínseca o masa [ ]; segmentos no valorables y causa [ ].",
         "order": 1
       },
       {
@@ -3340,7 +3340,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vena cava inferior permeable con dinámica respiratoria [conservada / alterada]; [sin trombosis / trombosis parcial o completa; congestión venosa sistémica con índice de colapso reducido].",
+        "placeholder": "VCI [permeable / con trombosis parcial / oclusión / estenosis u obstrucción extrínseca], con localización y extensión [ ]. Compromiso de tributarias [ ]. Limitaciones [ ]. No inferir presión auricular derecha ni congestión venosa sistémica a partir del diámetro o colapso aislados.",
         "order": 2
       },
       {
@@ -3348,7 +3348,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si existe sospecha clínica persistente y el estudio es limitado o no define la extensión, considerar TC/RM venosa u otra prueba según función renal, contexto y valoración clínica. Comunicar hallazgo de trombosis extensa/oclusión o compromiso agudo según circuito institucional. No asignar tratamiento ni calendario de seguimiento automáticamente.",
         "order": 3
       }
     ],
@@ -3450,19 +3450,19 @@
     "updated_at": "2026-12-24T00:00:00"
   },
   {
-    "name": "Ecografía de Aorta Abdominal / IVC (Aneurisma / Trombosis)",
+    "name": "Ecografía de Aorta Abdominal (Cribado y Vigilancia de Aneurisma)",
     "modality": "US",
     "id": "27197223-6aeb-49b9-8484-5723e14129a7",
-    "body_part": "VASCULAR ABDOMINAL",
+    "body_part": "AORTA ABDOMINAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía de Aorta Abdominal / IVC (Aneurisma / Trombosis)",
+    "description": "Ecografía dirigida de aorta abdominal para cribado diagnóstico y vigilancia de dilatación/aneurisma. No incluye estudio de trombosis de vena cava ni vigilancia post-EVAR.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de aorta y cava con sonda convexa 2-5 MHz en ayuno; se estudia la aorta desde el hiato diafragmático hasta la bifurcación, en transversal y longitudinal, con diámetro máximo externo-externo perpendicular al eje en tercio proximal, medio, distal e ilíacas; se valora la cava inferior (diámetro, colapso respiratorio), con Doppler si hay aneurisma o sospecha de trombosis.",
+        "placeholder": "Sonda convexa 2-5 MHz, decúbito supino y abordajes alternativos según ventana. Barrido longitudinal y transversal de aorta abdominal desde el hiato diafragmático hasta la bifurcación; intentar documentar segmentos proximal, medio y distal. Medir diámetro máximo anteroposterior y transversal con convención externa-externa, perpendicular al eje del vaso, indicando nivel anatómico; si el contorno es oval/asimétrico, registrar ambos ejes. Evaluar extensión longitudinal, morfología, pared/ateroma y arterias ilíacas comunes cuando sean visibles. Registrar calidad y segmentos no visualizados.",
         "order": 0
       },
       {
@@ -3470,7 +3470,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta de [ ] cm en porción suprarrenal y [ ] cm infrarrenal, con paredes [calcificadas/ateromatosas]; diámetro máximo de [ ] cm; longitud de aneurisma de [ ] cm; [trombo mural/adventicia]; flujo [ ]. Ilíacas de [ ] mm. Cava inferior de [ ] mm, [colapsable/no colapsable], [permeable/trombo]. Sin/sí signos de rotura o sangre periaórtica.",
+        "placeholder": "Aorta suprarrenal [ ] cm; yuxtarrenal [ ] cm si evaluable; infrarrenal proximal [ ], medio [ ] y distal [ ] cm; diámetro máximo externo-externo [ ] × [ ] cm en nivel [ ]; longitud/extensión [ ]; morfología [fusiforme / sacular / ectasia sin criterios de aneurisma]; pared/ateroma/calcificación [ ]; trombo mural [ ]; relación con ramas renales y bifurcación [ ]; arterias ilíacas comunes [ ] cm; flujo y limitaciones [ ]. Buscar signos indirectos de complicación solo si son visibles; la ecografía no excluye rotura.",
         "order": 1
       },
       {
@@ -3478,7 +3478,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta [normal <3 cm / ectasia 3-4 cm / aneurisma de aorta abdominal de ] cm, de localización [ ]]. Vena cava inferior [permeable/trombosis]. Sin/con signos de inestabilidad o hematoma retroperitoneal.",
+        "placeholder": "Aorta abdominal [sin aneurisma, diámetro máximo <3,0 cm / dilatación subaneurismática, 2,5–2,9 cm / aneurisma ≥3,0 cm], diámetro máximo [ ] cm, nivel [ ], morfología [ ] y extensión [ ]. Trombo mural [ ]. Ilíacas [ ]. Comparación con estudio previo [fecha y cambio medible / no disponible]. Limitaciones [ ]. No clasificar como «ectasia 3–4 cm»: ≥3,0 cm cumple criterio ecográfico de AAA.",
         "order": 2
       },
       {
@@ -3486,7 +3486,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Para vigilancia de AAA conocido, consignar recomendación individualizada según diámetro, sexo, crecimiento, síntomas y guía/protocolo local; como referencia ACC/AHA 2022: 3,0–3,9 cm cada 3 años; varones 4,0–4,9 cm y mujeres 4,0–4,4 cm anual; varones ≥5,0 cm y mujeres ≥4,5 cm cada 6 meses. Si ecografía no define adecuadamente la anatomía o hay sospecha de complicación/síntomas atribuibles, recomendar valoración urgente y TC/angio-TC según contexto. No aplicar intervalos automáticamente ni usar ecografía para descartar rotura.",
         "order": 3
       }
     ],
