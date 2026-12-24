@@ -1105,3 +1105,29 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembolization*. La guía distingue evaluación pretratamiento con MAA, administración terapéutica y verificación postratamiento; advierte que la distribución de MAA no reproduce necesariamente la distribución final de microesferas y que la dosimetría cuantitativa requiere adquisición/reconstrucción adecuadas. https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/
 
 **Límite:** la plantilla registra el procedimiento y los datos disponibles; no sustituye dosimetría institucional validada, selección de pacientes ni protocolos de radioprotección.
+
+
+## Tanda 36 — Medicina Nuclear: protocolos cardíacos, linfáticos y óseos
+
+**Resultado:** se retiraron del selector tres plantillas mixtas y se añadieron cinco protocolos independientes. Total NM: **57 definiciones, 37 activas y 20 inactivas**. Los registros retirados se conservan para referencias históricas.
+
+### Registros retirados del selector
+- `efcd6623-8bd2-4637-8df4-ee28222783cf`: combinaba mapeo de ganglio centinela y evaluación de linfedema; ahora son procedimientos independientes.
+- `f74142f7-e8b7-44e6-94e1-9d5f87d597b0`: mezclaba perfusión de estrés/reposo con evaluación metabólica de viabilidad mediante FDG; se separa la pregunta de viabilidad.
+- `68e5f9b4-606f-46ad-a198-749f6f3f71c8`: mezclaba gammagrafía ósea trifásica, survey corporal y SPECT/CT en una sola plantilla.
+
+### Cinco plantillas nuevas
+1. `f1a0c009-0001-4000-8000-000000000001` — **Gammagrafía cardíaca para amiloidosis ATTR (99mTc-PYP/DPD/HMDP)**. Exige SPECT para confirmar captación miocárdica y distinguirla de pool sanguíneo/superposición ósea; H/CL queda como dato complementario, nunca criterio aislado. La impresión no declara ATTR sin evaluación de componente monoclonal que descarte AL.
+2. `f1a0c009-0001-4000-8000-000000000002` — **Evaluación de viabilidad miocárdica (perfusión/18F-FDG PET)**. Separa el estudio metabólico de la perfusión de estrés y exige correlación segmentaria, preparación metabólica, calidad y patrón match/mismatch.
+3. `f1a0c009-0001-4000-8000-000000000003` — **Linfocintigrafía para localización de ganglio centinela**. Registra sitio/técnica de inyección, tiempo, número y localización de ganglios; aclara que la captación no determina estado histológico.
+4. `f1a0c009-0001-4000-8000-000000000004` — **Linfocintigrafía de extremidades para linfedema**. Documenta transporte, simetría, estaciones ganglionares, reflujo dérmico, colaterales y cuantificación cuando exista.
+5. `f1a0c009-0001-4000-8000-000000000005` — **Gammagrafía ósea trifásica**. Separa flujo, pool sanguíneo y fase ósea; evita atribuir etiología infecciosa o séptica a captación inespecífica aislada.
+
+### Fuentes externas contrastadas
+1. ASNC, *Cardiac Amyloidosis Practice Points*: adquisición planar/SPECT, interpretación visual, H/CL complementario y necesidad de excluir proceso monoclonal. https://member.asnc.org/Files/Practice%20Resources/Practice%20Points/ASNC%20Amyloid%20Practice%20Points%20FINALfeb26.pdf
+2. ASNC/SNMMI, *Addendum to multimodality imaging recommendations in cardiac amyloidosis*: SPECT obligatorio para distinguir señal miocárdica de pool sanguíneo y superposición ósea; adquisición tardía cuando persiste actividad sanguínea. https://www.journalofnuclearcardiology.org/article/S1071-3581%2823%2901519-2/fulltext
+3. ASNC, *PET Assessment of Myocardial Viability* y guía PET de cardiología nuclear: patrones perfusión-metabolismo, preparación glucémica, mismatch/match y límites de interpretación. https://www.asnc.org/wp-content/uploads/2024/05/Positron-Emission-Tomography-Assessment-of-Myocardial-ViabilityaE%E2%80%B9.pdf ; https://www.journalofnuclearcardiology.org/article/S1071-3581%2823%2906946-5/fulltext
+4. Guía técnica de linfocintigrafía de extremidades inferiores: trayectos, cadenas ganglionares, reflujo dérmico, tránsito y elementos de informe. https://www.richtlijnendatabase.nl/gerelateerde_documenten/f/17260/Lymphoscintigraphy%20of%20the%20Lower%20Extremities.pdf
+5. SNMMI, *Practice Guideline for Bone Scintigraphy 4.0*: distingue survey planar, estudios regionales y trifásicos; recomienda describir fases, distribución, comparación y hallazgos SPECT/CT. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf
+
+**Límites:** las plantillas no establecen diagnóstico etiológico automático ni sustituyen protocolos institucionales. Para PYP/DPD/HMDP, la imagen no distingue ATTR de AL; la evaluación monoclonal es indispensable. La gammagrafía ósea tiene sensibilidad limitada para lesiones predominantemente líticas y la captación trifásica no es específica de infección. La cuantificación linfática depende del protocolo y de la validación local.
