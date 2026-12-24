@@ -110,7 +110,7 @@ class Study(Base):
     # Workflow
     status = Column(Enum(StudyStatus, native_enum=False, values_callable=lambda x: [e.value for e in x]), default=StudyStatus.RECIBIDO, nullable=False, index=True)
     priority = Column(Integer, default=0)  # 0=normal, 1=urgente, 2=stat
-    template_id = Column(UUID(as_uuid=True), ForeignKey("templates.id"), nullable=True)
+    template_id = Column(UUID(as_uuid=True), nullable=True)
 
     # Content
     report_text = Column(Text, nullable=True)
@@ -131,7 +131,6 @@ class Study(Base):
     author = relationship("User", foreign_keys=[author_id], back_populates="studies_authored")
     reviewer = relationship("User", foreign_keys=[reviewer_id], back_populates="studies_reviewed")
     assignee = relationship("User", foreign_keys=[assignee_id], back_populates="studies_assigned")
-    template = relationship("Template", back_populates="studies")
     hl7_messages = relationship("HL7Message", back_populates="study")
     comments = relationship("StudyComment", back_populates="study", cascade="all, delete-orphan", order_by="StudyComment.created_at")
 
@@ -169,7 +168,6 @@ class Template(Base):
     created_at = Column(DateTime, default=datetime.utcnow)
     updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 
-    studies = relationship("Study", back_populates="template")
 
 
 class HL7Message(Base):
