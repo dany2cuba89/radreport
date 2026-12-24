@@ -1560,12 +1560,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Columna (Cervical / Dorsal / Lumbar / Lumbosacra)",
+    "name": "RM columna multisegmentaria (plantilla paraguas retirada)",
     "modality": "MR",
     "id": "a8bdc8a0-5348-4e38-ace6-b64f8fcd16e1",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "RMN de columna para patología discal, medular, infecciosa, tumoral",
+    "description": "Registro histórico inactivo: agrupaba cervical, dorsal y lumbar en una plantilla genérica; existen protocolos segmentarios dedicados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1618,7 +1618,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -1755,12 +1755,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Columna Total / Segmentaria (Craneocervical / Dorsolumbar)",
+    "name": "RM de Neuroeje Completo (Metástasis / Compresión Medular)",
     "modality": "MR",
     "id": "3500d979-8299-4d00-bbd4-cddf25566354",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Columna Total / Segmentaria (Craneocervical / Dorsolumbar)",
+    "description": "RM de columna completa cuando se sospecha enfermedad multisegmentaria, metástasis o compresión medular; no es protocolo de cribado rutinario.",
     "defaults": {
       "Técnica": {
         "required": true,
