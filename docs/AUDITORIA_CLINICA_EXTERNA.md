@@ -875,3 +875,26 @@ La cuantificación de calcio valvular sin contraste queda como componente opcion
 3. SCCT, *2022 use of coronary CTA for patients presenting with acute chest pain*: el CAC no sustituye CCTA ni excluye síndrome coronario agudo/estenosis por placa no calcificada. https://www.journalofcardiovascularct.com/article/S1934592522002787/pdf
 
 **Límite de esta tanda:** la corrección alinea los campos del informe con los elementos de adquisición e interpretación descritos por el consenso; no certifica parámetros técnicos para todos los escáneres ni sustituye el protocolo del centro o la discusión del Heart Team.
+
+
+## Tanda 26 — CT torácica, coronaria, enterografía y uro-TAC
+
+**Resultado:** cinco protocolos activos revisados individualmente y corregidos en `backend/app/data/radiology_templates/ct.json`.
+
+| ID | Plantilla | Corrección |
+|---|---|---|
+| `53b6386f-6f3c-47db-ade4-6a5abae6a824` | Angio-TAC coronaria (CCTA) | Se restringe a evaluación coronaria. Se eliminan el score de calcio como si fuera parte obligatoria, la caracterización valvular/auricular extensa y los elementos TAVI. Se documentan segmentos, placa, estenosis, segmentos no evaluables y CAD-RADS cuando corresponda. |
+| `af7826a3-bdcb-4386-8167-d1956bbcc918` | TAC de tórax con contraste IV | Se elimina la falsa adquisición rutinaria simple + contrastada y los parámetros universales de dosis/retardo. Se aclara que la evaluación de TEP exige protocolo de angio-TAC pulmonar y opacificación adecuados. |
+| `9141f885-5762-4b37-84a4-e1e9aef25a50` | TAC de tórax oncológico | Se separa de angio-TAC pulmonar; se eliminan TEP y Deauville como elementos del informe anatómico rutinario. RECIST 1.1 queda condicionado a evaluación formal de respuesta. |
+| `60b0d76f-a042-483c-96aa-90f7e269768b` | Enterografía por TAC | Se corrige el tiempo de adquisición: ACR describe inicio aproximado 45–70 min después de comenzar la ingesta, no 60–80 min después de terminarla. Se deja volumen y agente sujetos al protocolo; se refuerzan distensión, segmentos evaluables y complicaciones. |
+| `658b78f9-395a-4595-a163-0a7a557fa2bd` | Uro-TAC | Se eliminan tiempos/fases obligatorios universales y la afirmación de que todo uréter quedó evaluado. Se exige registrar fases reales, opacificación por segmentos y limitaciones. |
+
+### Fuentes externas contrastadas
+
+1. ACR–SABI–SAR–SPR — *Practice Parameter for the Performance of CT Enterography*. Describe contraste oral neutro, ingesta distribuida durante 30–60 min y adquisición generalmente 45–70 min después de iniciar la ingesta (con ajustes según anatomía). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=75&ReleaseId=2
+2. SCCT — *Interpretation and Reporting of Coronary CT Angiography (2026 update)*. Establece componentes de reporte CCTA, calidad, datos de adquisición, evaluación coronaria estructurada y uso de CAD-RADS 2.0. https://www.journalofcardiovascularct.com/article/S1934-5925%2826%2900480-6/fulltext
+3. SCCT — *Guidelines and Scientific Documents*. Identifica documentos distintos para CCTA, calcium scoring y evaluación cardíaca estructural; apoya no fusionar sus objetivos en una sola plantilla. https://scct.org/page/Guidelines
+4. ACR — *Clinical Image Testing: CT (Revised 2026)*. Los protocolos deben reflejar indicación, cobertura, fase/retardo de contraste, sincronización ECG y parámetros/reconstrucciones del centro; no establece un único protocolo universal. https://accreditationsupport.acr.org/support/solutions/articles/11000049635-clinical-image-testing-ct-revised-7-29-2026-
+5. ACR — *Manual on Contrast Media*, apartado de contraste enteral neutro. Explica su función para distensión luminal y evaluación del realce mural en enterografía. https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf
+
+**Alcance pendiente:** esta tanda no valida el resto de plantillas CT ni equivale a una auditoría completa de la modalidad. Continúa pendiente revisar los protocolos vasculares, neuro-CT, musculoesqueléticos, colonografía y las plantillas obstétricas/vasculares de US. Las referencias de consenso no sustituyen la revisión de cada plantilla y del protocolo local.
