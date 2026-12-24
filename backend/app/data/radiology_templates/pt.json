@@ -160,7 +160,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "PET-CT oncológico con 18F-FDG (4-5 MBq/kg) y adquisición de cabeza a tercio proximal de muslos, 60 minutos postingesta, TAC helicoidal con contraste intravenoso opcional y corrección de atenuación; reconstrucciones PET, CT y fusionadas. Alternativa con 68Ga para tumores neuroendocrinos.",
+        "placeholder": "PET/CT con 18F-FDG. Registrar indicación clínica concreta, peso y talla, glucemia previa, radiofármaco, actividad neta administrada, hora de inyección e intervalo de captación. Preparación habitual: ayuno de al menos 4 h (idealmente 6 h), hidratación con agua y reposo durante la captación; adaptar en diabetes y a protocolos especiales. La adquisición suele iniciarse alrededor de 60 min tras la inyección. Indicar cobertura anatómica y si la CT es de baja dosis para corrección/localización o diagnóstica con contraste. La actividad, glucemia aceptable y parámetros de adquisición dependen del equipo, paciente, indicación y protocolo; no fijar MBq/kg ni umbral de glucosa universal.",
         "order": 0
       },
       {
@@ -168,7 +168,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ausencia de focos hipermetabólicos anormales fuera de la distribución fisiológica. Se identifica [masa hipermetabólica en ... con SUVmax ... / ganglios mediastínicos hipercaptantes / lesión hepática ...]. TAC correlaciona [diámetros ... mm / compromiso local / sin adenopatías ...]. No evidencia de derrame pleural, peritoneal ni lesiones óseas líticas. Médula ósea sin captación anormal. Cerebro sin hallazgos relevantes, limitado por actividad glucolítica.",
+        "placeholder": "Describir distribución fisiológica y focos de captación anómala por región, indicando localización, tamaño/correlato morfológico en CT, intensidad y SUV/SUL cuando proceda. Comparar con estudios previos y documentar limitaciones, artefactos y posibles focos inflamatorios o infecciosos. La captación de FDG no es específica de neoplasia; integrar historia, tratamiento reciente y otras imágenes.",
         "order": 1
       },
       {
@@ -176,7 +176,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[PET-CT de estadificación con enfermedad metabólicamente activa localizada en ... correlato con TAC, compatible con ... (TNM) / Sin evidencia de enfermedad neoplásica activa / Respuesta metabólica completa según Deauville ...] en control postratamiento.",
+        "placeholder": "Conclusión integrada con la indicación: distribución metabólica [sin hallazgos sospechosos / hallazgos descritos], localización y extensión. Si se evalúa respuesta, identificar el criterio utilizado (p. ej. PERCIST o Deauville solo en el contexto apropiado) y comparar con el estudio basal. No inferir histología ni excluir enfermedad en regiones con limitaciones propias de FDG.",
         "order": 2
       },
       {
@@ -184,7 +184,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Presentar en comité oncológico; [PET-CT de control en 3-6 meses o a las 12 semanas post-TEP si linfoma con Deauville 1-3 / repetir si marcadores ascienden o síntomas nuevos]. No suspender tratamiento sin correlación multidisciplinaria.",
+        "placeholder": "Recomendar correlación, estudio adicional o control solo si los hallazgos y la pregunta clínica lo justifican. Especificar la lesión diana y la modalidad sugerida cuando proceda. No fijar un intervalo universal de repetición ni indicar suspensión o modificación del tratamiento desde el informe.",
         "order": 3
       }
     ],
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "PET-CT con 18F-FDG optimizado para patología inflamatoria o infecciosa: ayuno de 6 h, glicemia <150 mg/dL, captación de 60 min, adquisición de vértice a pies según sospecha; TAC de baja dosis o diagnóstico según región y reconstrucciones fusionadas. Si DOTATATE, preparación con antieméticos y ayuno específico.",
+        "placeholder": "PET/CT con 18F-FDG para sospecha o evaluación de infección/inflamación. Registrar pregunta clínica, localización sospechada, antecedentes, tratamiento antibiótico/glucocorticoide/inmunomodulador y fechas, estudios previos, glucemia, actividad neta administrada, hora de inyección e intervalo de captación. Ayuno, hidratación, reposo y cobertura anatómica se adaptan a la indicación y al protocolo específico; algunos estudios focales pueden requerir preparación distinta. Describir CT de baja dosis o diagnóstica y si se administró contraste. No incluir instrucciones para DOTATATE u otros trazadores en esta plantilla.",
         "order": 0
       },
       {
@@ -233,7 +233,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos inflamatorios con [captación hipermetabólica difusa de pared vascular en aorta torácica y ramas / foco hipermetabólico en hueso con edema medular en ... / engrosamiento de íleon distal con SUVmax ... / adenopatías mediastínicas simétricas y bronquiolitis / foco en asa intestinal / prótesis vascular]. TAC muestra [trombosis, adenopatías, derrame o consolidación]. Captación fisiológica esperada en cerebro, corazón, hígado, bazo, riñón, vejiga y médula ósea. Sin lesión tumoral hipermetabólica dominante.",
+        "placeholder": "Describir distribución de FDG y focos de captación, localización, extensión, intensidad y correlato anatómico en CT; consignar SUV/SUL si se utiliza, cambios estructurales, prótesis/dispositivos, colecciones, engrosamiento vascular o tejidos afectados. Comparar con imágenes y tratamientos previos. Considerar que infección, inflamación, reparación tisular y neoplasia pueden mostrar captación; no etiquetar etiología solo por SUV.",
         "order": 1
       },
       {
@@ -241,7 +241,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[PET-CT inflamatorio/infeccioso con foco ... compatible con vasculitis de grandes vasos / infección protésica / fiebre de origen desconocido sin hallazgo / enfermedad inflamatoria intestinal activa / sarcoidosis activa]. [SUVmax ...]. No evidencia neoplasia oculta.",
+        "placeholder": "Resumen de los focos de captación y su correlato anatómico, indicando si el patrón favorece proceso infeccioso/inflamatorio, neoplásico o permanece indeterminado, siempre en contexto clínico. Explicitar limitaciones y diagnósticos diferenciales pertinentes; no concluir «sin neoplasia oculta» si el estudio no fue diseñado para excluirla.",
         "order": 2
       },
       {
@@ -249,7 +249,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Tratar el foco infeccioso o inflamatorio y repetir PET-CT a las 8-12 semanas para valorar respuesta / PET-CT de control en fiebre de origen desconocido sin diagnóstico / correlación con cultivos y biopsia si es accesible]. Ajustar premedicación según radiofármaco.",
+        "placeholder": "Sugerir correlación con microbiología, laboratorio, exploración y estudios anatómicos o toma de muestra cuando el hallazgo sea accesible y la pregunta clínica lo requiera. El momento de un PET/CT de control depende de la enfermedad, tratamiento y pregunta clínica; no recomendar de forma automática repetirlo a las 8–12 semanas ni prescribir tratamiento.",
         "order": 3
       }
     ],
