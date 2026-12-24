@@ -66,3 +66,11 @@ Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
 correspondiente, conservar el UUID y mantener cuatro secciones (`technique`,
 `findings`, `impression`, `recommendations`). El servicio comprueba al iniciar
 que existen exactamente 410 IDs únicos y cuatro secciones por registro.
+
+## Auditoría clínica externa
+
+La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+A fecha de esta revisión se han trabajado 17 registros: 10 MG, 2 PT-FDG y 5 CT abdominales.
+Los 393 registros restantes aún requieren cotejo individual; los protocolos paraguas inactivos
+también requieren revisión para decidir si se eliminan, conservan como históricos o se sustituyen
+por protocolos separados. La integración en código no equivale a validación clínica.
