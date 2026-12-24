@@ -782,19 +782,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía MSK Codo (Epicóndilos, Nervio Cubital, Ligamentos, Bursa Olecranon)",
+    "name": "Ecografía MSK de Codo (Tendones, Ligamentos y Bursa)",
     "modality": "US",
     "id": "6020281f-2216-46ed-bded-c7fe7d13e288",
     "body_part": "CODO",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Codo (Epicóndilos, Nervio Cubital, Ligamentos, Bursa Olecranon)",
+    "description": "Evaluación musculoesquelética del codo. La visualización del nervio cubital puede ser complementaria; ante sospecha primaria de neuropatía cubital o inestabilidad dinámica, utilizar el protocolo dedicado de nervio cubital en el codo.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino o sentado con codo en semiextensión; evaluación del epicóndilo lateral (extensor radial corto, extensor común, supinador) y medial (pronador redondo, flexor común, cubital anterior); nervio cubital en túnel cubital con flexión (transposición dinámica), nervio radial; bursa olecraniana; ligamentos colaterales con estrés en valgo/varo.",
+        "placeholder": "Sonda lineal de alta frecuencia, en decúbito supino o sentado; evaluación del epicóndilo lateral (extensor radial corto, extensor común, supinador) y medial (pronador redondo, flexor común, cubital anterior); tendón distal del bíceps, tríceps, bursa olecraniana, recesos y ligamentos colaterales con estrés en valgo/varo cuando esté indicado. Puede identificarse el nervio cubital como estructura adyacente, pero la evaluación diagnóstica de neuropatía requiere protocolo dedicado.",
         "order": 0
       },
       {
@@ -802,7 +802,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Epicóndilo lateral: tendón del extensor radial corto [fibrilar, sin engrosamiento / tendinosis con desgarro parcial de 4 mm y neovascularización], sin calcificaciones. Epicóndilo medial: pronador y flexor [normales / tendinosis con signo del túnel]. Nervio cubital [calibre 3 mm, sin atrapamiento / engrosado 5 mm en codo, con edema y subluxación dinámica en flexión]. Bursa olecraniana [sin líquido / bursitis de 2 mm]. Ligamento colateral cubital [intacto / engrosamiento con avulsión]. Tríceps [normal]. Articulación sin derrame.",
+        "placeholder": "Epicóndilo lateral: tendones extensores [ ]. Epicóndilo medial: pronador/flexor común [ ]. Bíceps distal y tríceps [ ]. Bursa olecraniana y recesos [ ]. Ligamentos colaterales [ ]. Estructuras óseas/articulares accesibles [ ]. Si se observa incidentalmente el nervio cubital, describir solo hallazgo evidente y no clasificar neuropatía sin estudio dirigido.",
         "order": 1
       },
       {
@@ -810,7 +810,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Codo con [epicondilitis lateral (codo de tenista) sin rotura / epitrocleitis; neuropatía cubital por atrapamiento en el túnel cubital; bursitis olecraniana; lesión del ligamento colateral cubital]. Sin derrame articular.",
+        "placeholder": "Hallazgos musculotendinosos, ligamentarios, bursales y articulares del codo [ ]. Hallazgo incidental del nervio cubital, si existe [ ], sin sustituir evaluación neuromuscular dedicada.",
         "order": 2
       },
       {
@@ -825,22 +825,22 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-24T00:00:00"
   },
   {
-    "name": "Ecografía MSK Cuello (Esternocleidomastoideo, Escalenos, Ganglios, Raíces Nerviosas)",
+    "name": "Ecografía Musculoesquelética de Cuello (Músculos Cervicales)",
     "modality": "US",
     "id": "80f19aea-cc0e-4a47-a61d-1aac15272a55",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Cuello (Esternocleidomastoideo, Escalenos, Ganglios, Raíces Nerviosas)",
+    "description": "Evaluación ecográfica dirigida de músculos y tejidos blandos musculoesqueléticos cervicales. No incluye plexo braquial, ganglios linfáticos ni evaluación vascular; usar protocolos específicos para esas preguntas.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz (convexa 2-5 MHz para raíces profundas) en decúbito supino con cuello neutro y rotado; se exploran esternocleidomastoideo, escaleno anterior y medio, trapecio, ganglios cervicales por niveles I-VI, nervio accesorio y plexo braquial (raíces C5-T1) en plano interestelar y supraclavicular; maniobras dinámicas (flexión lateral, abducción) y Valsalva.",
+        "placeholder": "Indicación y región sintomática [ ]. Sonda lineal de alta frecuencia y transductor de menor frecuencia si la profundidad lo exige. Evaluar bilateralmente, según indicación, esternocleidomastoideo, escalenos anterior/medio/posterior, trapecio, elevador de la escápula y músculos superficiales accesibles. Cortes transversal y longitudinal, comparación contralateral, maniobras dinámicas solo si están indicadas (contracción, rotación/flexión cervical) y Doppler color si se sospecha lesión vascular o masa hipervascular. Registrar planos no evaluables y limitaciones.",
         "order": 0
       },
       {
@@ -848,7 +848,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Músculo esternocleidomastoideo [simétrico, fibrilar], escalenos [normales / hipertrofia], trapecio [normal]. Plexo braquial: raíces C5-T1 [calibre 2-4 mm, sin engrosamiento / edema y engrosamiento del tronco superior], sin compresión por banda fibrosa ni costilla cervical; [nódulo en ganglio nivel III de 1,8 cm, hilio conservado / ganglios cervicales reactivos]. [Neoplasia tiroidea adyacente]. Nervio accesorio [identificado]. Sin colecciones, hematomas ni masas musculares.",
+        "placeholder": "Por músculo y lado: espesor/volumen si medido, arquitectura fibrilar, ecogenicidad, continuidad, desgarro, hematoma, calcificación, atrofia, edema, colección o masa [ ]. Relación con fascia y estructuras adyacentes [ ]. Durante maniobra indicada: movilidad, contracción, dolor reproducido o alteración dinámica [ ]. No atribuir síntomas neurológicos a una alteración muscular inespecífica.",
         "order": 1
       },
       {
@@ -856,7 +856,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuello musculoesquelético [sin alteraciones / adenopatías reactivas niveles II-III / hipertrofia muscular; neuropatía del plexo braquial / síndrome del desfiladero torácico por banda anómala].",
+        "placeholder": "Hallazgos musculares/partes blandas [normales / alteración descrita], músculo y lado [ ], extensión [ ], signos de lesión aguda/crónica [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -864,14 +864,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con mecanismo de lesión, exploración física y evolución. Si la pregunta clínica es plexopatía, ganglios cervicales o enfermedad vascular, utilizar el protocolo específico correspondiente; esta plantilla no evalúa esas estructuras.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-24T00:00:00"
   },
   {
     "name": "Ecografía Transfontanelar (Neonatal)",
@@ -1472,19 +1472,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía MSK Muñeca/Mano (Tendones Extensores/Flexores, Nervio Mediano/Cubital, Gangliones, Articulaciones)",
+    "name": "Ecografía MSK de Muñeca y Mano (Tendones, Articulaciones y Partes Blandas)",
     "modality": "US",
     "id": "a8ecebd3-e1d0-41c1-b4d9-d6fb16dd96a9",
     "body_part": "MUÑECA/MANO",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Muñeca/Mano (Tendones Extensores/Flexores, Nervio Mediano/Cubital, Gangliones, Articulaciones)",
+    "description": "Evaluación musculoesquelética de muñeca y mano. La valoración de nervios mediano y cubital puede ser complementaria; ante sospecha de túnel carpiano, neuropatía cubital en canal de Guyon u otra mononeuropatía, utilizar un protocolo neuromuscular dedicado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 10-18 MHz en superficies palmar y dorsal, con la mano en pronosupinación según el compartimento; se exploran tendones extensores (compartimentos I-VI) y flexores con maniobras dinámicas de flexoextensión, nervios mediano y cubital (túnel carpiano y Guyon), articulaciones radiocarpiana, intercarpianas y metacarpofalángicas, y gangliones; comparación contralateral.",
+        "placeholder": "Sonda lineal de alta frecuencia en superficies palmar y dorsal, con pronosupinación según compartimento; explorar tendones extensores (compartimentos I-VI), flexores, articulaciones radiocarpiana/intercarpianas/metacarpofalángicas, ligamentos accesibles y masas/gangliones. Maniobras dinámicas de flexoextensión según indicación. Puede identificarse incidentalmente el nervio mediano y cubital, pero no sustituye estudio dedicado de neuropatía.",
         "order": 0
       },
       {
@@ -1492,7 +1492,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendones extensores [fibrilares, sin tenosinovitis / engrosamiento y líquido en primer compartimento (De Quervain), con Finkelstein ecográfico positivo]; flexores [normales]. Nervio mediano [área 9 mm², sin aplanamiento / área 16 mm² con aplanamiento en túnel carpiano]; nervio cubital [normal, sin atrapamiento en Guyon]. [Ganglión dorsal de 1,2 cm laminar, sin componente sólido]. Articulaciones [sin sinovitis / sinovitis metacarpofalángica con erosión]. Ligamento escafolunar [íntegro]. Placa volar [normal].",
+        "placeholder": "Tendones extensores [fibrilares / tendinosis / tenosinovitis / rotura]; flexores [ ]. Articulaciones [derrame/sinovitis/erosión]. Ganglión o masa [localización, dimensiones, contenido, vascularidad y relación]. Ligamentos accesibles [ ]. Si se visualiza nervio mediano/cubital, describir hallazgo incidental sin emitir clasificación de atrapamiento sin mediciones y protocolo dirigido.",
         "order": 1
       },
       {
@@ -1500,7 +1500,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Muñeca y mano con [tendinopatía estenosante del primer compartimento (De Quervain); síndrome del túnel carpiano con nervio mediano engrosado; ganglión dorsal simple; sinovitis metacarpofalángica; tenosinovitis de flexores]. [Sin lesión traumática aguda].",
+        "placeholder": "Hallazgos musculotendinosos, articulares y de partes blandas [ ]. Hallazgo neural incidental, si existe [ ]; para sospecha de neuropatía focal, correlacionar con estudio neuromuscular específico.",
         "order": 2
       },
       {
@@ -1515,7 +1515,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-24T00:00:00"
   },
   {
     "name": "Ecografía Cervicometría (Longitud Cervical, Prematuridad)",
@@ -5112,6 +5112,144 @@
         "required": false,
         "default_text": "",
         "placeholder": "Ante trombosis axilosubclavia aguda o sospecha de trombosis por esfuerzo, comunicar oportunamente y recomendar valoración clínica/vascular urgente según contexto. Si la sospecha persiste y la ecografía es limitada o se requiere definir anatomía central, considerar venografía por TC/RM o venografía convencional según pregunta clínica y planificación. La ausencia de trombo en segmentos visibles no excluye obstrucción central ni compresión dinámica. La pérdida de flujo con abducción puede ocurrir sin TOS sintomático; interpretar junto con síntomas y hallazgos anatómicos. No indicar anticoagulación, trombólisis o cirugía automáticamente desde el informe.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Plexo Braquial",
+    "modality": "US",
+    "id": "6a8f2d0c-7b43-4f1d-9a21-3c5e7b8d0f42",
+    "body_part": "PLEXO BRAQUIAL",
+    "version": "1.0",
+    "description": "Evaluación ecográfica dirigida del plexo braquial como complemento de la evaluación clínica y electrodiagnóstica, realizada por operador con experiencia en neurosonología. No sustituye RM dedicada en plexopatía traumática, sospecha tumoral o afectación preganglionar; no es una ecografía cervical genérica.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, lado, distribución de dolor/sensibilidad/debilidad, inicio, trauma, cirugía, radioterapia, neoplasia, sospecha inflamatoria/neuralgia amiotrófica y resultados electrodiagnósticos previos [ ]. Sonda lineal de alta frecuencia (>12 MHz si profundidad lo permite), usando menor frecuencia si anatomía profunda. Posición supina o semisentada, cuello ligeramente extendido y rotado al lado opuesto, brazo relajado; minimizar presión del transductor. Evaluación sistemática bilateral comparativa desde ramos ventrales C5-T1 extraforaminales, intervalo interescalénico y troncos, región supraclavicular (divisiones cuando visibles), región infraclavicular/cordones y axila/ramas terminales según accesibilidad e indicación. Usar arteria subclavia/axilar, escalenos y referencias óseas como hitos; cortes transversales y longitudinales cuando sea posible. Registrar segmentos no visualizados; no afirmar evaluación de raíces intraforaminales/intraspinales ni del corto segmento retroclavicular no accesible.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por lado y nivel (raíz extraforaminal, tronco, división, cordón y rama identificable): continuidad, calibre/área transversal cuando sea medible, contorno, ecotextura fascicular, ecogenicidad, vascularidad Doppler, desplazamiento, engrosamiento focal/difuso, edema, neuroma, discontinuidad, fibrosis, masa intrínseca/extrínseca o compresión [ ]. Comparación contralateral en niveles homólogos [ ]. Describir relación con escalenos, vasos subclavios/axilares, costilla/clavícula y masas adyacentes. Valorar nervios extraplexales (supraescapular, dorsal escapular, torácico largo u otros) solo si la indicación y la experiencia lo permiten. Registrar ventanas deficientes y limitaciones por clavícula, profundidad, edema o movilidad.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Plexo braquial [sin alteraciones ecográficas visibles / alteración focal o difusa] en [lado, nivel y segmento], con [continuidad/calibre/ecotextura/lesión] descritos. Hallazgo extrínseco asociado [ ]. Comparación contralateral [ ]. Limitaciones [ ]. Los hallazgos ecográficos no evalúan raíces intraforaminales/intraspinales ni excluyen por sí solos toda plexopatía; correlacionar con clínica y electrodiagnóstico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con exploración neurológica y estudios electrodiagnósticos. En traumatismo con sospecha de avulsión/lesión preganglionar, masa, neoplasia o plexopatía compleja, la RM dedicada del plexo (y estudio complementario según escenario) suele ser necesaria; la ecografía es un complemento focal del componente postganglionar accesible. No diagnosticar radiculopatía cervical con esta exploración. Si el motivo es TOS, utilizar protocolo TOS correspondiente y no inferir compresión neural solo por hallazgos vasculares posicionales.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Mediano en Túnel Carpiano",
+    "modality": "US",
+    "id": "7b9e3c14-8d52-4a60-b1f7-2e9c6d0a5f83",
+    "body_part": "NERVIO MEDIANO / MUÑECA",
+    "version": "1.0",
+    "description": "Estudio dirigido del nervio mediano para sospecha de neuropatía en túnel carpiano y búsqueda de causas estructurales. Diferente de la ecografía musculoesquelética general de muñeca/mano; la ecografía complementa, pero no reemplaza automáticamente, la evaluación clínica y electrodiagnóstica.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Síntomas, lateralidad, distribución sensitiva/motora, duración, mano dominante, antecedentes de diabetes/neuropatía, cirugía o tratamiento previo y resultados electrodiagnósticos [ ]. Sonda lineal de alta frecuencia; muñeca en posición neutra y mano relajada, mínima presión. Identificar nervio mediano en eje corto en entrada del túnel a nivel del pisiforme/escaf oide y medir área transversal trazando dentro del borde hiperecogénico del epineuro; registrar método y sitio exacto. Explorar en eje corto desde antebrazo distal hasta túnel y palma, con imágenes longitudinales del segmento anormal. Medir sitio proximal de referencia en antebrazo y calcular relación muñeca/antebrazo solo si el laboratorio dispone de método validado. Evaluar canal carpiano y estructuras adyacentes; Doppler color para variantes vasculares.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio mediano: área transversal en entrada del túnel [ ] mm², sitio y método de trazado [ ]; medida proximal de antebrazo [ ] mm²; relación muñeca/antebrazo [ ] si calculada; calibre, aplanamiento, abombamiento del retináculo flexor, ecogenicidad y patrón fascicular [ ]. Distribución del engrosamiento y cambio focal [ ]. Variantes: nervio bífido, arteria mediana persistente, rama motora recurrente si visible, músculo accesorio, tenosinovitis, ganglión, tumor, anomalía vascular u otra causa de ocupación [ ]. Comparación contralateral [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [sin alteración estructural / engrosamiento del nervio mediano / signos de neuropatía en túnel carpiano / causa estructural secundaria] en [lado], con medidas [ ]. Variantes o lesión ocupante [ ]. No asignar severidad electrofisiológica ni diagnóstico clínico exclusivamente por un umbral de área transversal; interpretar con síntomas y referencias validadas localmente.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica y, cuando esté indicado, estudios de conducción nerviosa/electromiografía; la ecografía aporta estructura y puede identificar variantes o causas secundarias, pero no reemplaza automáticamente electrodiagnóstico. Utilizar valores de referencia y técnica de medición validados por el laboratorio; no aplicar un punto de corte universal aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Cubital en el Codo",
+    "modality": "US",
+    "id": "8c2f4d15-9e63-4b71-a2f8-3d0e7c1b6a94",
+    "body_part": "NERVIO CUBITAL / CODO",
+    "version": "1.0",
+    "description": "Estudio dirigido del nervio cubital para sospecha de neuropatía cubital en el codo, localización de engrosamiento y evaluación dinámica de subluxación/dislocación. Diferente de la ecografía musculoesquelética general del codo.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Síntomas y lateralidad, distribución sensitiva/motora, duración, debilidad/atrofia, trauma, cirugía, deformidad, actividad repetitiva y resultados electrodiagnósticos [ ]. Sonda lineal de alta frecuencia; codo inicialmente en extensión o flexión leve. Identificar nervio cubital proximal al túnel, surco retroepicondíleo y segmento distal entre cabezas del flexor cubital del carpo. Seguir en eje corto proximal-distal y obtener eje largo del segmento patológico. Medir área transversal/diámetro en puntos reproducibles (incluido nivel del epicóndilo medial) y documentar método. Realizar flexión-extensión dinámica gradual para evaluar estabilidad y relación con epicóndilo; comparar lado contralateral cuando sea útil. Evitar presión excesiva y registrar posición angular.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio cubital por segmento: área transversal [ ] mm² y/o diámetro [ ], nivel exacto y método; calibre proximal y distal, relación focal si se utiliza, ecogenicidad, patrón fascicular, hiperemia, aplanamiento y desplazamiento [ ]. Sitio de máximo engrosamiento [ ]. Durante flexión: permanece en surco / subluxación sobre epicóndilo / dislocación anterior al epicóndilo; grado, ángulo y reproducibilidad [ ]. Estructuras asociadas: retináculo, osteofitos, deformidad, engrosamiento del flexor cubital del carpo, músculo accesorio, masa, ganglión o anomalía vascular [ ]. Comparación contralateral [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [sin alteración / engrosamiento focal del nervio cubital / signos ecográficos de neuropatía / subluxación / dislocación dinámica] en [lado y nivel], con medidas [ ]. Factor anatómico asociado [ ]. No establecer neuropatía clínica únicamente por subluxación o medida aislada; correlacionar con síntomas y electrodiagnóstico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración neurológica y estudios de conducción nerviosa/electromiografía según contexto. La medición ecográfica del área transversal o diámetro puede confirmar y localizar neuropatía cubital (guía AANEM nivel B); utilizar técnica y referencias del laboratorio. No usar un umbral universal sin contexto clínico.",
         "order": 3
       }
     ],
