@@ -14,8 +14,8 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-El catálogo contiene 410 identificadores estables. 374 están activos para selección;
-36 registros duplicados o paraguas están conservados en los archivos como inactivos.
+El catálogo contiene 410 identificadores estables. 373 están activos para selección;
+37 registros duplicados o paraguas están conservados en los archivos como inactivos.
 La aplicación carga estos archivos al iniciar y no consulta SQL para obtener el catálogo
 oficial. El Dockerfile copia `app/` completo, por lo que los JSON viajan dentro de la imagen.
 
@@ -70,7 +70,7 @@ que existen exactamente 410 IDs únicos y cuatro secciones por registro.
 ## Auditoría clínica externa
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-A fecha de esta revisión se han trabajado 46 registros: 10 MG, 2 PT-FDG, 5 CT abdominales, 7 CT torácicos, 3 CT cardíacos, 10 CT craneales/orbitarios, 3 CT de columna y 6 CT de colonografía/enterografía/uro-TAC/pelvis.
-Los 364 registros restantes aún requieren cotejo individual; los protocolos paraguas inactivos
+A fecha de esta revisión se han trabajado 47 registros: 10 MG, 2 PT-FDG, 5 CT abdominales, 7 CT torácicos, 3 CT cardíacos, 10 CT craneales/orbitarios, 3 CT de columna, 6 CT de colonografía/enterografía/uro-TAC/pelvis y 1 CT de cuello.
+Los 363 registros restantes aún requieren cotejo individual; los protocolos paraguas inactivos
 también requieren revisión para decidir si se eliminan, conservan como históricos o se sustituyen
 por protocolos separados. La integración en código no equivale a validación clínica.
