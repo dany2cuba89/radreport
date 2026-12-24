@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 124 identificadores con revisión individual documentada, de un catálogo de 421 definiciones; quedan 297 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 125 identificadores con revisión individual documentada, de un catálogo de 422 definiciones; quedan 297 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -703,3 +703,21 @@ Cada plantilla separa la documentación de la inyección guiada de los hallazgos
 3. European Society of Radiology, ECR 2023. *Fluoroscopic arthrography of the peripheral joints: a practical approach*. Describe la opacificación intraarticular y la variación de técnica según articulación. https://epos.myesr.org/poster/esr/ecr2023/C-11910/background
 
 **Límite de validación:** estas fuentes respaldan la separación anatómica y los principios técnicos de la artrografía; no sustituyen el protocolo institucional ni constituyen validación de cada posible hallazgo patológico. Las plantillas se mantienen como guías editables, no como informes automáticos ni listas cerradas de diagnósticos.
+
+
+## Tanda 21 — Separación de Angio-TAC renal y mesentérica (CT)
+
+**Problema detectado:** la plantilla `Angio-TAC Mesentérica` incluía en técnica y hallazgos las arterias renales y suprarrenales, aunque el objetivo principal declarado era isquemia mesentérica. Esto mezclaba dos preguntas vasculares distintas y podía sugerir que el estudio mesentérico evaluaba de forma dedicada todos esos territorios.
+
+**Corrección aplicada:**
+- Se creó `Angio-TAC de Arterias Renales` (ID `d8a4b6c2-1f30-4e7a-9b51-6c2d8e0f4a71`) como plantilla activa independiente, con evaluación de arterias principales/accesorias, ostia, estenosis, oclusión, disección, aneurisma, variantes y perfusión renal.
+- Se renombró y reescribió la plantilla mesentérica para limitarla al tronco celíaco, sus ramas y las arterias mesentéricas, con evaluación intestinal y venosa cuando las fases adquiridas lo permitan.
+- Se retiraron de la plantilla mesentérica las referencias rutinarias a arterias renales y suprarrenales. No se inventó una plantilla independiente de «Angio-TAC suprarrenal»: la revisión no encontró base suficiente para convertir ese término ambiguo en un protocolo vascular estándar. Si la indicación es una lesión suprarrenal, debe seleccionarse un protocolo suprarrenal/abdominal específico, no asumir una angiografía suprarrenal.
+
+**Fuentes externas contrastadas:**
+
+1. ACR Appropriateness Criteria — *Imaging of Mesenteric Ischemia*. CTA abdomen/pelvis con contraste IV es usualmente apropiada en sospecha de isquemia mesentérica aguda y crónica; describe fases arteriales/venosas, reconstrucciones y hallazgos intestinales/vasculares. https://acsearch.acr.org/docs/70909/Narrative/
+2. ACR Appropriateness Criteria — *Renovascular Hypertension* (revisión 2026). CTA abdominal con contraste IV es una opción usualmente apropiada en adultos con sospecha de hipertensión renovascular y función renal normal; la selección cambia con función renal y escenario clínico. https://acsearch.acr.org/docs/69374/Narrative/
+3. ACR AC Portal — *Imaging of Mesenteric Ischemia*. Resume escenarios clínicos y adecuación de CTA/MRA/Doppler. https://gravitas.acr.org/ACPortal/GetDataForOneTopic?topicId=178
+
+**Límite de validación:** las recomendaciones ACR apoyan la separación por territorio e indicación, pero no prescriben una única técnica universal. La plantilla exige registrar fases/cobertura realmente adquiridas y no atribuir al estudio territorios no evaluados.
