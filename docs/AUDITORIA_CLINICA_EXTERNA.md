@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 125 identificadores con revisión individual documentada, de un catálogo de 422 definiciones; quedan 297 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 134 identificadores con revisión individual documentada, de un catálogo de 427 definiciones; quedan 293 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -721,3 +721,30 @@ Cada plantilla separa la documentación de la inyección guiada de los hallazgos
 3. ACR AC Portal — *Imaging of Mesenteric Ischemia*. Resume escenarios clínicos y adecuación de CTA/MRA/Doppler. https://gravitas.acr.org/ACPortal/GetDataForOneTopic?topicId=178
 
 **Límite de validación:** las recomendaciones ACR apoyan la separación por territorio e indicación, pero no prescriben una única técnica universal. La plantilla exige registrar fases/cobertura realmente adquiridas y no atribuir al estudio territorios no evaluados.
+
+
+## Tanda 22 — Medicina Nuclear: separación de estudios gastrointestinales y renales (NM)
+
+**Problema detectado:** dos plantillas GI agrupaban vaciamiento gástrico, tránsito intestinal, reflujo, sangrado digestivo y Meckel en un solo informe. La plantilla renal mezclaba renograma dinámico MAG3/DTPA, prueba con captopril y gammagrafía cortical DMSA. Además, los placeholders incluían parámetros y conclusiones de varios procedimientos a la vez.
+
+**Corrección aplicada:** se retiraron cuatro registros combinados del selector y se añadieron cinco protocolos independientes:
+
+| ID | Plantilla nueva | Pregunta principal |
+|---|---|---|
+| `e21a6a10-9c3d-4a5b-8f21-001000000001` | Gammagrafía de Vaciamiento Gástrico | Retención gástrica según comida y protocolo estandarizados. |
+| `e21a6a10-9c3d-4a5b-8f21-001000000002` | Gammagrafía para Divertículo de Meckel | Detección de mucosa gástrica ectópica funcionante con pertecnetato. |
+| `e21a6a10-9c3d-4a5b-8f21-001000000003` | Gammagrafía de Sangrado Digestivo | Localización de sangrado activo/intermitente con eritrocitos marcados. |
+| `e21a6a10-9c3d-4a5b-8f21-001000000004` | Renograma Dinámico (MAG3 / DTPA) | Perfusión, captación y drenaje renal; diurético/captopril solo si se administraron. |
+| `e21a6a10-9c3d-4a5b-8f21-001000000005` | Gammagrafía Renal Cortical (DMSA) | Morfología cortical y función diferencial; no evalúa drenaje. |
+
+Las plantillas nuevas no presuponen que todos los protocolos incluyan furosemida, captopril, SPECT/CT o una fase concreta. Exigen registrar el radiofármaco, preparación y adquisición realmente utilizados. Se eliminaron recomendaciones terapéuticas automáticas y umbrales universales no justificados por el protocolo.
+
+**Fuentes externas contrastadas:**
+
+1. SNMMI, *Gastrointestinal Bleeding Scintigraphy 2.0*: procedimiento específico con eritrocitos marcados y monitorización prolongada; distinto de la gammagrafía de Meckel. https://snmmi.org/Web/Clinical-Practice/Procedure-Standards/Standards/Gastrointestinal-Bleeding-Scintigraphy-2-0.aspx
+2. SNMMI, *Meckel Diverticulum Scintigraphy 2.0*: Tc-99m pertecnetato para localizar mucosa gástrica ectópica funcionante; indica que el sangrado activo se estudia con eritrocitos marcados. https://snmmi.org/Web/Web/Clinical-Practice/Procedure-Standards/Standards/Meckel-Diverticulum-Scintigraphy-2.0.aspx
+3. ACR–ACNM–SNMMI–SPR, *Practice Parameter for the Performance of Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy*: describe la comida radiomarcada y adquisición seriada hasta 4 horas para vaciamiento gástrico, con referencias dependientes de la comida/protocolo. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
+4. SNMMI/EANM, *Practice Guideline for Diuretic Renal Scintigraphy in Adults With Suspected Upper Urinary Tract Obstruction*: procedimiento dinámico para perfusión y drenaje; advierte que ningún parámetro aislado determina por sí solo obstrucción. https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/
+5. SNMMI/EANM, *Meckel Diverticulum Scintigraphy 2.0* (PDF de guía): confirma la indicación y la distinción frente a sangrado activo. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2014/SNMMI%20and%20EANM%20Practice%20Guideline%20for%20Meckel%20Diverticulum%20Scintigraphy%202.0.pdf
+
+**Límite de validación:** estas fuentes respaldan la separación de los procedimientos y sus objetivos, pero no establecen una receta universal de actividad, dosis, tiempos ni valores normales para todos los equipos y pacientes. Los parámetros se dejan condicionados al protocolo local validado. La gammagrafía cortical DMSA queda separada del renograma dinámico; la revisión de este lote no certifica todavía todos los protocolos renales existentes.
