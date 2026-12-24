@@ -419,7 +419,17 @@ export function StudyEditorPage() {
             templateService.getAllTemplates({ is_active: true }),
           ]);
           setSpecialists(specs);
-          const availableTemplates = templateResult.items || [];
+          let availableTemplates = templateResult.items || [];
+          if (study.template_id && !availableTemplates.some((template) => template.id === study.template_id)) {
+            try {
+              // También resolver plantillas oficiales retiradas y plantillas personalizadas archivadas
+              // que siguen referenciadas por informes históricos.
+              const historicalTemplate = await templateService.getTemplate(study.template_id);
+              availableTemplates = [...availableTemplates, historicalTemplate];
+            } catch {
+              // El informe conserva sus datos estructurados aunque la plantilla ya no exista.
+            }
+          }
           setTemplates(availableTemplates);
           applyStudyData(study, availableTemplates);
 
