@@ -410,3 +410,56 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 5. AAE/AAOMR — 2025 Update on CBCT in Endodontics: la radiografía periapical sigue siendo parte esencial de evaluación; CBCT limitado solo ante signos/síntomas contradictorios o pregunta compleja no resuelta. https://www.oooojournal.net/article/S2212-4403(25)01213-1/fulltext
 
 **Nota de alcance:** esta tanda cubre DX completo. La panorámica y las intraorales no deben usarse como sustituto de CBCT/CT cuando la pregunta tridimensional lo requiera, ni CBCT para caries rutinaria.
+
+
+## Tanda 12 — RM abdominal, MRCP, hígado, páncreas, riñón y suprarrenal (MR)
+
+**Resultado:** 5 plantillas revisadas; se añadió un protocolo suprarrenal independiente y se desactivó una plantilla vascular abdominal paraguas.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `c907427e-eb5f-49a6-af4a-13470ca39e1b` | Colangio-RM (MRCP) de vías biliares | Se separa del protocolo hepático/pancreático dinámico; MRCP fuertemente T2 suele bastar para litiasis/obstrucción y el contraste se añade solo si la pregunta lo requiere. |
+| `5f57416d-2c33-475f-a855-a62a735ced24` | RM hepática multifásica (LI-RADS CT/MRI) | Se corrige «Primovial» y se condiciona LI-RADS a población de riesgo y técnica adecuada; se eliminan recomendaciones de trasplante/tratamiento y AFP como diagnóstico. |
+| `657d1962-d0af-4d71-8eab-a8f96bfd49a9` | RM pancreática/MRCP (quistes/IPMN/ductos) | Se separa de hígado y colédoco; se elimina CPRE por diámetro aislado y vigilancia universal a 6–12 meses. |
+| `17d55fff-a8a9-451e-bfc4-781fe0308f97` | RM renal (masa sólida/quística) | Se separa de suprarrenal; Bosniak v2019 se limita a masas quísticas y estudio técnicamente adecuado; se eliminan diagnósticos histológicos y cirugía automática. |
+| `f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819` | RM suprarrenal (masa/incidentaloma) | Nueva plantilla dedicada a chemical-shift; se evita considerar T2 hiperintenso o caída heterogénea de señal como diagnóstico específico y se exige correlación endocrina. |
+| `5766f468-d443-4b82-8659-faeba9559d06` | RM vascular abdominal multiterritorial | Desactivada: mezclaba sistema porta, venas hepáticas, arterias renales y mesentéricas en un solo protocolo. No se considera validada. |
+
+### Fuentes externas contrastadas
+
+#### MRCP y vía biliar
+
+1. ACR — Appropriateness Criteria, Jaundice: MRI con y sin gadolinio y MRCP como opción apropiada en ictericia/obstrucción sospechada; MRCP sin contraste puede ser suficiente para litiasis. https://acsearch.acr.org/docs/69497/Narrative/
+2. ESGE — Endoscopic Management of Common Bile Duct Stones: recomienda EUS o MRCP para confirmar coledocolitiasis cuando US no es concluyente y la sospecha persiste. https://www.esge.com/endoscopic-management-of-common-bile-duct-stones-esge-guideline
+3. ACR–SAR–SPR — Practice Parameter for MRI of the Abdomen (excluding liver): MRCP utiliza secuencias 2D/3D fuertemente T2; contraste hepatobiliar debe adquirirse después de MRCP para evitar opacificación ductal prematura. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=87&ReleaseId=2
+4. European Society of Gastrointestinal Endoscopy — Guideline on Diagnosis of Bile Duct Strictures (2024): MRI/MRCP como primera línea en estenosis biliar sospechosa. https://www.esge.com/assets/downloads/pdfs/guidelines/2024_biliary-stricture-esge-guidelines.pdf
+
+#### RM hepática y LI-RADS
+
+1. ACR — LI-RADS CT/MRI v2018 / Current Releases: terminología y categorías solo para pacientes en riesgo de HCC; protocolo técnico según agente y calidad. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS
+2. ACR–SAR–SPR — Practice Parameter for MRI of the Liver: fases dinámicas, agentes extracelulares/hepatobiliares, adquisición de fase hepatobiliar y artefactos. https://cs.acr.org/-/media/ACR/Files/Practice-Parameters/MR-Liver.pdf
+3. AASLD — Practice Guidance on Prevention, Diagnosis, and Treatment of Hepatocellular Carcinoma: LI-RADS se aplica a población de riesgo; AFP aislada no diagnostica HCC; conducta LR-3/LR-4/LR-M se individualiza. https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/
+4. EASL — Clinical Practice Guidelines on the Management of Hepatocellular Carcinoma (2024): LI-RADS para estandarizar adquisición, descripción e informe y criterios de diagnóstico no invasivo. https://www.journal-of-hepatology.eu/article/S0168-8278(24)02508-X/fulltext
+
+#### RM pancreática/MRCP
+
+1. ACR — Appropriateness Criteria, Pancreatic Cyst: MRI/MRCP sin y con contraste es generalmente apropiada para evaluación inicial de quistes incidentales; EUS complementa en hallazgos de riesgo. https://acsearch.acr.org/docs/3127236/Narrative/
+2. International Evidence-Based Kyoto Guidelines for the Management of IPMN (2024): criterios de riesgo y vigilancia individualizada para IPMN, no un intervalo único para todos. https://pubmed.ncbi.nlm.nih.gov/38182527/
+3. RadiologyInfo/ACR-RSNA — Pancreatic Cyst: explica elección de MRCP y cuándo considerar EUS/CT según características. https://www.radiologyinfo.org/en/info/acs-pancreatic-cyst
+4. AJR Expert Panel — Secretin-Enhanced MRCP: How and Why: secuencias fuertemente T2, indicaciones seleccionadas y evaluación del conducto pancreático. https://pmc.ncbi.nlm.nih.gov/articles/PMC8068672/
+
+#### RM renal
+
+1. ACR — Appropriateness Criteria, Indeterminate Renal Mass: RM sin y con contraste como alternativa apropiada para masa renal indeterminada y cuando CT yodada está contraindicada. https://acsearch.acr.org/docs/69367/Narrative/
+2. Bosniak et al. — Bosniak Classification of Cystic Renal Masses, Version 2019: actualización que incorpora MRI y exige realce para categorías quísticas superiores. https://pubs.rsna.org/doi/10.1148/radiol.2019182646
+3. Canadian Urological Association — 2023 Guideline: Management of Cystic Renal Lesions: recomienda clasificar quistes con Bosniak v2019 y discutir casos dudosos multidisciplinariamente. https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/
+4. Silverman et al. — Update on MRI of Cystic Renal Masses Including Bosniak v2019: secuencias, realce, limitaciones por movimiento y clasificación MRI. https://pmc.ncbi.nlm.nih.gov/articles/PMC8017011/
+
+#### RM suprarrenal
+
+1. ACR — Appropriateness Criteria, Adrenal Mass Evaluation: selección de CT/RM según tamaño, antecedentes oncológicos y características de la lesión. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=30
+2. European Society of Endocrinology/ENSAT — Clinical Practice Guideline on Adrenal Incidentalomas (2023): chemical-shift MRI y criterios para lesiones benignas; la caída de señal debe interpretarse en contexto. https://academic.oup.com/ejendo/article/189/1/G1/7198474
+3. Canadian Urological Association/AUA — Diagnosis, Management and Follow-Up of the Incidentally Discovered Adrenal Mass: chemical-shift MRI como alternativa a washout CT en lesiones indeterminadas. https://www.auajournals.org/doi/full/10.1097/JU.0000000000003644
+4. NCBI — Adrenal Incidentaloma: revisión de limitaciones de señal T2 y utilidad de chemical-shift MRI. https://www.ncbi.nlm.nih.gov/sites/books/NBK279021/
+
+**Nota de alcance:** quedan pendientes las otras 66 definiciones MR, incluidas cerebro, columna, articulaciones, cardíaca, mama, pelvis, próstata, vascular y espectroscopía.
