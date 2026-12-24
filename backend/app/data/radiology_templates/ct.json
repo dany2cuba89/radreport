@@ -95,7 +95,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de abdomen simple, sin contraste intravenoso ni oral, cortes axiales de 1-3 mm desde diafragma hasta sínfisis pubiana con reconstrucciones coronales y sagitales. Ventana de partes blandas, pulmón y hueso; útil para litiasis, calcificaciones, gas y sangrado agudo.",
+        "placeholder": "TAC de abdomen sin contraste intravenoso. Registrar indicación, cobertura anatómica, protocolo de adquisición, reconstrucciones y limitaciones. Precisar si se administró contraste oral. La técnica y el rango se adaptan a la pregunta clínica y al protocolo local; no asumir que este estudio caracteriza adecuadamente masas o lesiones vasculares.",
         "order": 0
       },
       {
@@ -103,7 +103,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado de tamaño normal, densidad homogénea, sin lesiones focales hipodensas; vesícula biliar sin litiasis calcificada ni pared engrosada. Páncreas y bazo de aspecto habitual. Riñones sin nefrolitiasis, hidronefrosis ni masas; uréteres no dilatados. Aorta abdominal con [calcificaciones parietales / diámetro máximo ... mm sin rotura]. Asas intestinales sin distensión patológica ni engrosamiento; no neumoperitoneo ni líquido libre. [Cálculo biliar o renal ... / hallazgo incidental ...]. Retroperitoneo y pelvis sin adenopatías significativas.",
+        "placeholder": "Describir de forma sistemática hígado, vía biliar/vesícula, páncreas, bazo, suprarrenales, riñones y vías urinarias visibles, tubo digestivo, peritoneo/retroperitoneo, vasos y estructuras óseas. Para cada hallazgo, consignar localización, dimensiones, atenuación y signos asociados. Indicar expresamente las limitaciones de la evaluación sin contraste. No dejar afirmaciones normales precargadas.",
         "order": 1
       },
       {
@@ -111,7 +111,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de abdomen simple sin hallazgos agudos / litiasis renal ... sin obstrucción / calcificación vascular ...]; no signos de perforación ni hemorragia retroperitoneal.",
+        "placeholder": "Enumerar los hallazgos relevantes y responder a la indicación. Si la ausencia de contraste limita la caracterización de una lesión, decirlo explícitamente y sugerir modalidad/fase adicional solo si está justificado.",
         "order": 2
       },
       {
@@ -119,7 +119,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Seguimiento clínico; TAC con contraste si dolor persistente o sospecha de lesión focal / urología si litiasis sintomática / vigilancia de aneurisma aórtico con eco o angio-TAC si >30 mm].",
+        "placeholder": "Indicar estudio complementario únicamente cuando el hallazgo no pueda caracterizarse con el protocolo realizado y la pregunta clínica lo requiera. No recomendar tratamiento, cirugía o seguimiento vascular basándose en umbrales genéricos de esta plantilla.",
         "order": 3
       }
     ],
@@ -130,12 +130,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen Simple + Contraste (Completo)",
+    "name": "TAC de Abdomen con Contraste IV (Fase Única)",
     "modality": "CT",
     "id": "6daa2090-f5b8-4e97-9f62-d2b6dfadf55a",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Abdomen Simple + Contraste (Completo)",
+    "description": "TAC abdominal contrastada de fase única seleccionada según indicación clínica; no implica protocolo trifásico.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -160,7 +160,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de abdomen completo con fase simple sin contraste y fase portal a los 60-70 s tras 80-100 mL de contraste yodado a 3 mL/s; fase arterial y tardía opcionales según indicación. Cortes de 1-2 mm desde cúpulas diafragmáticas hasta sínfisis pubiana, reconstrucciones MPR, MIP y ventana hepática.",
+        "placeholder": "TAC de abdomen con contraste yodado intravenoso en una fase seleccionada según la pregunta clínica (habitualmente portovenosa para muchas indicaciones). Registrar fase/tiempo, agente, volumen, concentración, velocidad, cobertura, CTDIvol/DLP y si se utilizó contraste oral. No añadir fase simple, arterial o tardía de rutina: las adquisiciones multifásicas se reservan para indicaciones específicas.",
         "order": 0
       },
       {
@@ -168,7 +168,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase simple: [litiasis ... / densidad de lesión ... UH / hidronefrosis]. Fase con contraste: hígado con realce portal homogéneo y [lesión hipocaptante de ... mm en segmento ... / nódulo hipervascular / vía biliar no dilatada]. Páncreas, bazo y adrenales sin masas; riñones con nefrograma simétrico y [quiste / tumor]. Aorta y vena cava permeables; [adenopatías retroperitoneales ... / apendicitis ... / diverticulitis ... / colección]. Asas sin signos de obstrucción. Sin líquido libre ni neumoperitoneo.",
+        "placeholder": "Describir órganos sólidos, vía biliar, tubo digestivo, vasos, ganglios, peritoneo y retroperitoneo, indicando localización y dimensiones de lesiones y su comportamiento en la fase adquirida. No inferir lavado, realce arterial o excreción si esas fases no se obtuvieron. Documentar limitaciones y hallazgos incidentales relevantes.",
         "order": 1
       },
       {
@@ -176,7 +176,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de abdomen simple y con contraste sin lesión focal ni proceso agudo / Lesión hepática ... por caracterizar / Apendicitis aguda no complicada / Absceso ... / Adenopatías retroperitoneales sospechosas].",
+        "placeholder": "Síntesis de los hallazgos demostrables en la fase adquirida. Si se identifica lesión que requiere caracterización multifásica, precisar qué órgano y qué pregunta no resuelta; no asignar clasificación que requiera fases no realizadas.",
         "order": 2
       },
       {
@@ -184,7 +184,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Correlacionar con clínica y laboratorio; RMN hepática con contraste hepatobiliar si lesión hepática indeterminada / cirugía si apendicitis o abdomen agudo / TAC de control en 4-6 semanas postratamiento antibiótico o quirúrgico].",
+        "placeholder": "Sugerir caracterización adicional (RM, ecografía con contraste o TAC multifásica) solo si corresponde al hallazgo y a los criterios de adecuación. No indicar procedimientos o tratamiento clínico desde una plantilla genérica.",
         "order": 3
       }
     ],
@@ -195,12 +195,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen Trifásico (Hepático / Pancreático / Nefrónico)",
+    "name": "TAC Hepático Multifásico (Caracterización de Lesión / HCC)",
     "modality": "CT",
     "id": "88d5ce51-211d-4a48-8543-c471f875b6c7",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Abdomen Trifásico (Hepático / Pancreático / Nefrónico)",
+    "description": "Protocolo hepático multifásico para caracterización de lesiones; no agrupa protocolos pancreáticos ni renales.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC abdominal trifásico con contraste yodado: fase arterial temprana (20-35 s), portal (60-70 s) y tardía de equilibrio (180 s); bolo de 100-120 mL a 4 mL/s, cortes de 0,8-1,5 mm, MPR y reconstrucciones vasculares. En protocolo pancreático se añade fase pancreática y en nefrónico fase corticomedular, nefrográfica y excretora.",
+        "placeholder": "TAC hepático multifásico cuando la indicación requiere caracterización de lesión hepática o evaluación específica del hígado. Registrar fase sin contraste si se obtuvo, fase arterial, portal y tardía según protocolo, tiempos reales, contraste yodado, cobertura de todo el hígado, reconstrucciones y dosis. No aplicar el mismo esquema a estudios pancreáticos o renales.",
         "order": 0
       },
       {
@@ -233,7 +233,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado: en fase arterial [realce nodular periférico / lesión hipervascular ...]; en portal [lavado / cápsula / realce homogéneo]; en tardía [isointensidad / retracción capsular]. [Lesión de ... mm en segmento ... con comportamiento ... / multifocal / trombosis portal]. Páncreas con [masa hipodensa ... / ducto dilatado / sin lesión]. Bazo y adrenales normales. Riñones con [realce corticomedular conservado / lesión sólida exofítica / quiste]. Aorta y vasos mesentéricos permeables. Sin líquido libre ni adenopatías.",
+        "placeholder": "Describir hígado (morfología, contorno, esteatosis/cirrosis si visible), número, segmento y tamaño de las lesiones; atenuación sin contraste si disponible; patrón de realce arterial, fase portal y tardía, lavado, cápsula, grasa, necrosis y relación vascular. Describir vena porta, venas hepáticas, vía biliar, bazo, ascitis y signos de hipertensión portal. Aplicar LI-RADS solo si el paciente cumple criterios de población de riesgo y el protocolo es técnicamente adecuado.",
         "order": 1
       },
       {
@@ -241,7 +241,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Lesión hepática con realce arterial y lavado portal-tardío, LI-RADS ... / Tumor neuroendocrino ... / Adenocarcinoma pancreático ... / Tumor renal ... / TAC trifásico sin lesión hipervascular]. [Grado de fibrosis o estadio].",
+        "placeholder": "Caracterizar cada lesión con localización, tamaño y patrón por fases. Si procede, asignar categoría LI-RADS conforme a la versión vigente y a los criterios de elegibilidad; de lo contrario, utilizar una descripción no categórica y señalar incertidumbre.",
         "order": 2
       },
       {
@@ -249,7 +249,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[RMN hepática con gadoxetato o biopsia si lesión indeterminada / derivación a hepatología y comité de tumores; TAC trifásico de control cada 3-6 meses si tratamiento / estudio de extensión y tratamiento quirúrgico si hepatocarcinoma o tumor renal resecable].",
+        "placeholder": "Recomendar RM hepática, ecografía con contraste, comparación previa o evaluación multidisciplinaria solo cuando la caracterización sea indeterminada o la indicación lo requiera. No recomendar biopsia, tratamiento oncológico ni intervalos de control de forma automática.",
         "order": 3
       }
     ],
@@ -260,12 +260,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen con Contraste (Portovenoso / Trifásico Hepático)",
+    "name": "TAC de Páncreas (Protocolo Pancreático Multifásico)",
     "modality": "CT",
     "id": "526d38a7-aef1-41ff-ab28-1436dd9a002a",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Abdomen con Contraste (Portovenoso / Trifásico Hepático)",
+    "description": "Protocolo dedicado a masa pancreática y estadificación locorregional; distinto de TAC abdominal rutinaria y de protocolos hepáticos/renales.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -290,7 +290,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de abdomen con contraste yodado en fase portovenosa (60-70 s, 80-100 mL a 3 mL/s) o protocolo trifásico hepático con fase arterial, portal y tardía según sospecha de lesión hipervascular; cortes de 1-2 mm, reconstrucciones coronales, sagitales y MIP vascular; se detalla el número de fases.",
+        "placeholder": "TAC pancreática dedicada cuando existe indicación (p. ej., sospecha o caracterización de neoplasia pancreática). Protocolo helicoidal con contraste yodado, fase pancreática/parénquimatosa y fase portal; registrar tiempos, agente, concentración, volumen, velocidad, cobertura, reconstrucciones finas/MPR y dosis. Los parámetros exactos se ajustan al equipo y protocolo local. No utilizar esta plantilla como protocolo inicial genérico de pancreatitis.",
         "order": 0
       },
       {
@@ -298,7 +298,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado de morfología y tamaño [normales / hepatomegalia]; en fase portal se observa [parénquima homogéneo / lesión hipodensa de ... mm en segmento ... con realce periférico / nódulo hipervascular con lavado tardío]. Vena porta y sus ramas permeables [trombosis ...]; venas hepáticas sin trombosis. Vía biliar no dilatada. Páncreas, bazo, adrenales y riñones [sin hallazgos / incidentalomas]. Aorta y cava de calibre normal. [Adenopatías / líquido libre / engrosamiento intestinal]. Sin signos de hipertensión portal.",
+        "placeholder": "Describir páncreas por segmentos: localización, tamaño y características de la lesión; relación con arteria mesentérica superior, tronco celíaco, arteria hepática, vena porta y vena mesentérica superior; contacto/encasamiento, estrechamiento, trombosis o variantes vasculares. Describir conducto pancreático, vía biliar, atrofia distal, ganglios, hígado y peritoneo. Indicar limitaciones de fase o artefactos.",
         "order": 1
       },
       {
@@ -306,7 +306,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC abdominal con contraste portovenoso sin lesión focal ni signos de enfermedad aguda / Lesión hepática ... que se completa con fase trifásica / Trombosis portal ... / Metástasis hepáticas ...]. [LI-RADS / RECIST si aplica].",
+        "placeholder": "Resumir lesión pancreática, localización, tamaño, signos de extensión local y relación vascular. Describir resecabilidad radiológica solo con criterios y nomenclatura adoptados por el equipo; no asignar histología por imagen.",
         "order": 2
       },
       {
@@ -314,7 +314,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Completar con fase arterial y tardía si lesión hepática no caracterizada / RMN con hepatobiliar; seguimiento oncológico con TAC cada 8-12 semanas según RECIST si enfermedad metastásica / control de factores de riesgo y hepatología si enfermedad hepática crónica].",
+        "placeholder": "Sugerir correlación con RM/MRCP, ecoendoscopia o evaluación multidisciplinaria si la caracterización o estadificación lo requiere. No indicar cirugía, quimioterapia o seguimiento automático.",
         "order": 3
       }
     ],
@@ -325,12 +325,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen con Contraste (Trifásico / Portovenoso)",
+    "name": "TAC Renal Multifásico (Masa Renal)",
     "modality": "CT",
     "id": "6cfd1027-fa6d-4674-aacc-01c3269bd83a",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "TAC abdominal multiphasico (arterial, portovenoso, tardío/equilibrio)",
+    "description": "Protocolo renal dedicado a caracterización de masa; no es un estudio abdominal trifásico genérico ni protocolo hepático.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -355,7 +355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC abdominal con contraste yodado en protocolo bifásico portovenoso o trifásico (arterial, portal y tardía) adaptado a patología hepática, pancreática o renal; inyección de 80-100 mL a 3-4 mL/s con bolus tracking o tiempo fijo, cortes de 1 mm y MPR coronales y sagitales. Se consigna la fase y la dosis.",
+        "placeholder": "TAC renal multifásico para caracterización de masa renal cuando esté indicado. Registrar fase sin contraste y fase corticomedular tras contraste; fase nefrográfica y/o excretora según pregunta clínica y protocolo. Cobertura que incluya ambos riñones y estructuras relevantes, con cortes/reconstrucciones finas comparables entre fases. No confundir con TAC para litiasis ni con urotac.",
         "order": 0
       },
       {
@@ -363,7 +363,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase arterial: [no se observa realce patológico / lesión hipervascular ...]; fase portal: parénquima hepático homogéneo, vena porta permeable, [lesión hipodensa ... / colección / pancreatitis con realce heterogéneo]; fase tardía: [lavado / isointensidad / retención de contraste]. Bazo, adrenales y páncreas sin masas. Riñones con [quiste Bosniak I / lesión sólida]. Retroperitoneo sin adenopatías. Asas intestinales y mesenterio sin inflamación. No ascitis.",
+        "placeholder": "Para cada lesión renal, describir lateralidad, polo/segmento, tamaño en tres ejes, componente sólido/quístico, atenuación sin contraste y cambio de atenuación tras contraste si ambas fases están disponibles, realce, grasa, calcificación, relación con seno/vasos/sistema colector. Describir vena renal, cava, riñón contralateral, suprarrenales, ganglios y metástasis visibles. Aplicar Bosniak solo a lesiones quísticas y conforme a versión vigente/estudio técnicamente adecuado.",
         "order": 1
       },
       {
@@ -371,7 +371,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC abdominal contrastado sin lesión focal ni proceso inflamatorio / Lesión hipervascular hepática compatible con ... / Pancreatitis aguda ... sin necrosis / Lesión renal ... Bosniak ...]. [LI-RADS o estadificación].",
+        "placeholder": "Caracterización de la lesión renal con tamaño, localización, patrón de realce y categoría Bosniak cuando sea aplicable. Si no puede determinarse realce o composición por falta de fases, indicar estudio indeterminado y limitación.",
         "order": 2
       },
       {
@@ -379,7 +379,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "[Control con RMN hepática o nueva TAC en 3-6 meses si lesión indeterminada / tratamiento específico y seguimiento por gastroenterología u oncología / TAC de control si pancreatitis complicada o colección].",
+        "placeholder": "Si la lesión permanece indeterminada o existe contraindicación al contraste, sugerir modalidad alternativa según criterios de adecuación (RM o ecografía con contraste cuando esté disponible). No indicar cirugía, ablación, biopsia o vigilancia sin contexto clínico y urológico.",
         "order": 3
       }
     ],
