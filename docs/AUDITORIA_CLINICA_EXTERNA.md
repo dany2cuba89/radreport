@@ -1469,3 +1469,36 @@ Se revisaron siete plantillas activas de ecocardiografía. El objetivo fue elimi
 4. ASE, *Guidelines and Recommendations for Performance of the Fetal Echocardiogram: An Update* (2023): indicaciones, examen segmentario, seguridad ALARA, vistas estándar y evaluación específica de arritmias y función fetal. https://www.asecho.org/guideline/fetal-echo-2/
 
 **Límites:** los valores de referencia y la cuantificación dependen de edad, tamaño corporal, ritmo, método, equipo y calidad. No deben rellenarse mediciones no adquiridas ni extrapolar severidad desde un parámetro aislado. El TEE 3D no es obligatorio en todo TEE; el estudio fetal dirigido a ritmo no reemplaza el estudio estructural completo. La selección de tratamiento, intervención y seguimiento corresponde al equipo clínico.
+
+
+## Tanda 51 — Eco-Doppler vascular: territorios y preguntas clínicas
+
+Se revisan ocho protocolos activos de ultrasonido vascular y se añade un noveno dedicado al acceso de hemodiálisis. La corrección principal es separar permeabilidad/trombosis, reflujo crónico, enfermedad arterial nativa y acceso arteriovenoso; no deben compartir criterios ni conclusiones automáticas.
+
+### 1. Troncos supraaórticos y Doppler transcraneal
+- `616e8add-6a03-4aa1-a8fe-6f2dece5cbaa`: redefinido como Doppler extracraneal de carótidas, vertebrales y subclavias cuando indicadas. Se retiran velocidades “normales” universales y el uso del grosor íntima-media como criterio de estenosis. Se exigen PSV/EDV, relación ICA/CCA solo si el laboratorio la valida, morfología de placa y clasificación basada en criterios documentados del laboratorio.
+- `ec84a895-f0d1-4ceb-bb37-3718b4faa763`: Doppler transcraneal ahora exige indicar el protocolo (vasoespasmo, estenosis, embolias, shunt, anemia falciforme, etc.), documentar ventanas, profundidad, vasos y parámetros; una velocidad aislada o una ventana ausente no diagnostica estenosis/oclusión. El cribado de anemia falciforme requiere su protocolo pediátrico específico.
+
+### 2. Enfermedad arterial periférica
+- `f8bbe9ba-d552-450f-9a75-6af4fc2bdc99`: Doppler arterial de miembros inferiores, separado conceptualmente de ABI/ITB. Se exigen descripción segmentaria, parámetros de estenosis validados, injertos/stents y limitaciones. ABI se informa con presiones y técnica; si hay arterias no compresibles, no se fuerza una categoría y se considera presión digital/TBI según protocolo. Se retiran categorías clínicas Fontaine/Rutherford/WIfI automáticas sin los datos requeridos.
+- `3019a003-6583-41cf-bf65-4e3e8bf189de`: Doppler arterial de miembros superiores limitado a arterias nativas e isquemia/robo; se retiran de este protocolo la maduración de fístula y la evaluación de acceso de diálisis.
+
+### 3. Sistema venoso de miembros
+- `6e78f5f7-81b9-4db9-9ab4-2dfe5ccf7540`: limitado a TVP/permeabilidad. Incluye compresión seriada, femoral común y comparación bilateral espectral cuando proceda, extensión y segmentos no valorables. Se retiran reflujo crónico y CEAP.
+- `2f998190-8e21-402e-a71d-d4120b7d3403`: limitado a reflujo y mapeo, con posición dependiente, maniobras provocadoras, tiempo de reflujo, diámetro, fuente y trayecto. Se evita combinarlo con TVP aguda; si existe TVP, se difiere el estudio de reflujo.
+- `00375965-157a-4ffb-a546-b9316f947640`: limitado a TVP/permeabilidad de miembros superiores. Se retiran mapeo de acceso y criterios de maduración de FAV.
+
+### 4. Sistema portal y acceso de hemodiálisis
+- `31c80c09-b910-4217-8cf0-022388912062`: redefinido como Doppler portal/hepático y evaluación de TIPS. La cava queda como contexto/estructura de salida y mantiene su protocolo separado. Se exige descripción por segmentos del TIPS y comparación; no se infiere gradiente portosistémico invasivo ni disfunción a partir de un umbral Doppler aislado.
+- `f1a0c001-0001-4000-0000-000000000004`: nueva plantilla dedicada a fístula/injerto de hemodiálisis, con inflow, anastomosis, outflow, flujo volumétrico, diámetro/profundidad, estenosis, trombosis y complicaciones. La conclusión de maduración o aptitud para canulación queda subordinada a criterios del centro y contexto clínico.
+
+### Fuentes externas contrastadas
+1. IAC, *Standards & Guidelines for Vascular Testing Accreditation*, versión vigente publicada el 3 de agosto de 2026. Se cotejaron los apartados de diagnóstico extracraneal e intracraneal, arterial periférico, venoso periférico, visceral y acceso de hemodiálisis; exige criterios diagnósticos escritos y validados por laboratorio y documentación anatómica/hemodinámica suficiente. https://intersocietal.org/document/vascular-testing-accreditation-standards/ (página oficial de versión vigente; documento y checklist 2026).
+2. IAC, *Updated Recommendations for Carotid Stenosis Interpretation Criteria* (2023): recomienda criterios estandarizados y validados para graduación de estenosis ICA, evitando la variabilidad de umbrales. https://intersocietal.org/vascular-testing/updated-recommendations-for-carotid-stenosis-interpretation-criteria-nov-2023/
+3. AIUM, *Practice Parameter for Extracranial Cerebrovascular Ultrasound* (2026): parámetro de práctica para evaluación extracraneal. https://www.aium.org/resources/practice-parameters/extracranial-cerebrovascular
+4. AIUM, *Transcranial Doppler* (2023): criterios mínimos de realización y registro del estudio transcraneal. https://www.aium.org/resources/practice-parameters/transcranial-doppler
+5. AIUM, *Practice Parameter for the Performance of a Peripheral Venous Ultrasound Examination*, revisión 2024: el reflujo requiere Doppler espectral y maniobras provocadoras; la posición de pie/dependiente es importante para su evaluación. https://onlinelibrary.wiley.com/doi/10.1002/jum.70049
+6. SVS/AVF/AVLS, guías de manejo de varices de miembros inferiores (2023): definen el contenido de un dúplex completo de reflujo, mediciones y rastreo de la fuente del reflujo. https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/
+7. IAC, *Standards & Guidelines for Vascular Testing Accreditation* (2026), secciones de venoso periférico y documentación: distingue explícitamente patencia/TVP, reflujo, mapeo venoso y acceso AVF/injerto como componentes con requisitos propios. https://intersocietal.org/programs/vascular-testing/standards/
+
+**Límites:** los criterios numéricos de velocidad, relación de velocidades, reflujo, maduración de acceso y disfunción de TIPS deben corresponder al protocolo y validación del laboratorio y al escenario clínico. Las plantillas no sustituyen esa validación ni deben sugerir tratamiento/intervención o seguimiento automático. El Doppler transcraneal es hemodinámico y no reemplaza la imagen anatómica vascular.
