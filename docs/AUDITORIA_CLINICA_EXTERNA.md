@@ -1009,3 +1009,25 @@ No se desactivaron por coincidencia de texto las exploraciones que representan p
 Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Radiography*. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=163&ReleaseId=2
 
 **Pendiente:** los grupos con placeholders idénticos pero nombres que representan alcances diferentes (p. ej., mano vs. mano/muñeca, rodilla con diferentes proyecciones, tórax especial, densitometría y procedimientos intervencionistas) no se desactivaron automáticamente; requieren cotejo de indicación y protocolo.
+
+
+## Tanda 32 — Medicina Nuclear: separación de infección e inflamación
+
+**Resultado:** se retiraron tres plantillas paraguas del selector y se añadieron dos protocolos independientes. Cambio neto: **+2 definiciones y −1 plantilla activa**. Los UUID anteriores se conservan inactivos para informes históricos.
+
+### Plantillas retiradas
+- `cabdcb9a-97ee-47a2-997c-25305c27f252`: mezclaba leucocitos marcados, anti-granulocitos, ciprofloxacina, MIBG y FDG-PET.
+- `fd6891e2-cb0a-4500-a33a-6a79c2fc8055`: mezclaba leucocitos/anti-granulocitos con FDG-PET y múltiples indicaciones.
+- `2c37048f-c5fd-4da7-8b3c-1ec525c1e809`: mezclaba gammagrafía con leucocitos y FDG-PET.
+
+### Plantillas nuevas
+- **Gammagrafía con Leucocitos Autólogos Marcados (In-111 / Tc-99m HMPAO)** — `f1a0c005-0001-4000-8000-000000000001`. Se documentan trazador, marcaje, control de calidad, tiempos de adquisición y, cuando corresponda, comparación con médula ósea. La interpretación no diagnostica infección protésica por captación inespecífica aislada.
+- **PET/TC con 18F-FDG para Infección e Inflamación** — `f1a0c005-0001-4000-8000-000000000002`. Se documentan glucemia, preparación, actividad, intervalo, cobertura, SUV cuando proceda y correlación anatómica. Se advierte sobre captación posquirúrgica y alrededor de material protésico.
+
+### Fuentes externas contrastadas
+1. ACR–ACNM–SNMMI–SPR, *Practice Parameter for the Performance of Nuclear Medicine Imaging of Infection and Inflammation*: utilidad de leucocitos marcados, indicaciones y limitaciones. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=19&ReleaseId=2
+2. EANM, *Clinical indications, image acquisition and data interpretation for white blood cells and anti-granulocyte monoclonal antibody scintigraphy*: tiempos, adquisición y análisis de leucocitos marcados. https://pmc.ncbi.nlm.nih.gov/articles/PMC6097781/
+3. EANM/SNMMI, *Guideline/procedure standard for [18F]FDG hybrid PET use in infection and inflammation in adults v2.0*: adquisición, interpretación y limitaciones en infección musculoesquelética y prótesis. https://link.springer.com/article/10.1007/s00259-024-06915-3
+4. SNMMI, *Appropriate Use Criteria for the Use of Nuclear Medicine in Musculoskeletal Infection Imaging*: selección de modalidades en osteomielitis complicada e infección de material ortopédico. https://pmc.ncbi.nlm.nih.gov/articles/PMC8612196/
+
+**Límite:** esta tanda no valida todavía los protocolos de gammagrafía hepatoesplénica, oncología ni terapia metabólica; permanecen pendientes de cotejo.
