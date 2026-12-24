@@ -414,19 +414,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma Fetal",
+    "name": "Ecocardiograma Fetal para Evaluación Anatómica de Cardiopatía Congénita",
     "modality": "US",
     "id": "cd424f41-fecb-4f75-84da-4d256d85ba8a",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Ecocardiograma fetal para cardiopatía congénita",
+    "description": "Estudio fetal estructural completo ante sospecha de cardiopatía congénita o indicación materno-fetal validada; no es un cribado obstétrico rutinario ni reemplaza el ultrasonido anatómico de screening.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma fetal con sonda convexa 4-8 MHz, abordaje transabdominal (transvaginal en primer trimestre); planos de cribado de cuatro cámaras, salida de grandes arterias, tres vasos y tráquea, eje corto y arco ductal/aórtico; Doppler color y espectral de flujos, con corrección angular y según edad gestacional [semanas].",
+        "placeholder": "Indicación y factor de riesgo [ ]; hallazgo de cribado [ ]; edad gestacional [ ]; posición fetal y condiciones maternas [ ]. Equipo/transductor y vía [transabdominal/transvaginal según edad y factibilidad]. Evaluación segmentaria: situs, retorno venoso sistémico/pulmonar, conexiones AV y VA, cuatro cámaras, tractos de salida, grandes vasos, arcos aórtico/ductal y vista de tres vasos-tráquea. 2D y Doppler color/espectral con ajustes fetales y principio ALARA. Registrar vistas no obtenidas y limitaciones.",
         "order": 0
       },
       {
@@ -434,7 +434,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Feto en [presentación], [EG 26+2 semanas]. Situs solitus, levocardia. Cuatro cámaras simétricas, septum interventricular íntegro, foramen oval con flujo derecho-izquierdo [normal]. Cruce de grandes arterias conservado; aorta [más pequeña que la pulmonar, normal]; arco ductal y aórtico [normales]. Válvulas competentes con flujo laminar; frecuencia cardíaca [145 lpm] en ritmo [sinusal] sin bloqueos. [Válvula pulmonar estenótica con gradiente X mmHg / comunicación interventricular muscular de 2 mm]. Derrame [ausente].",
+        "placeholder": "Situs y posición cardíaca [ ]; retorno venoso [ ]; conexiones AV/VA [ ]; cámaras y septos [ ]; válvulas [ ]; tractos de salida y relación de grandes arterias [ ]; arcos [ ]; venas pulmonares [ ]; frecuencia/ritmo observado [ ]; función y derrame/hidrops [ ]. Biometría cardíaca y Doppler solo cuando medidos y pertinentes. Describir anomalías y vistas limitadas; no declarar anatomía normal si faltan vistas esenciales.",
         "order": 1
       },
       {
@@ -442,7 +442,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Corazón fetal estructural y funcionalmente normal para la edad gestacional [o cardiopatía congénita: CIV muscular / estenosis pulmonar leve]. Ritmo [sinusal regular].",
+        "placeholder": "Anatomía cardíaca fetal [sin anomalía identificada en las estructuras evaluables / anomalía sospechada o definida], con descripción y nivel de certeza [ ]. Función, ritmo y signos asociados [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -450,7 +450,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Valoración por cardiología fetal/pediátrica y planificación perinatal según lesión y riesgo. Seguimiento según diagnóstico, evolución gestacional y equipo especializado; no establecer intervalos ni conducta universales.",
         "order": 3
       }
     ],
@@ -460,19 +460,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma Transesofágico (Bidimensional, Doppler, Color)",
+    "name": "Ecocardiograma Transesofágico Diagnóstico (2D y Doppler)",
     "modality": "US",
     "id": "f3c85d00-52ef-4217-8b2b-3677c05e6e67",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Ecocardiograma transesofágico para válvulas/prótesis/fuente embólica",
+    "description": "TEE diagnóstico para evaluación detallada de válvulas, prótesis, endocarditis, orejuela izquierda, septo y aorta torácica; no presupone adquisición 3D.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma transesofágico con sonda multiplanar 5-7 MHz bajo sedación y monitorización, previa exploración orofaríngea; planos esofágicos medio y transgástricos, 0-130°: cuatro cámaras, orejuela izquierda, válvula mitral, aórtica, aorta torácica, aurícula derecha y foramen oval; Doppler color, pulsado y continuo.",
+        "placeholder": "Indicación/pregunta clínica [ ]. Consentimiento y evaluación de riesgos/contraindicaciones esofágicas [ ]. Ayuno según protocolo local [ ]. Sedación/anestesia y monitorización [ ]. Sonda multiplanar; vistas esofágicas y transgástricas adaptadas a la pregunta. 2D, Doppler color, pulsado y continuo; contraste con microburbujas solo si se investiga shunt u otra indicación validada. Registrar tolerancia, calidad y segmentos no visualizados.",
         "order": 0
       },
       {
@@ -480,7 +480,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aurícula izquierda [sin trombos ni ecocontraste espontáneo en orejuela], orejuela izquierda [vacía con velocidad de vaciamiento 55 cm/s]. Válvula mitral [sin estenosis; regurgitación leve central] y aórtica [trivalva, sin gradiente significativo]. Septo interauricular [sin shunt residual]. Raíz aórtica [34 mm]. Aurícula derecha y tabique [normales]. [Trombo móvil en orejuela izquierda de 1,2 cm / endocarditis: vegetación en velo anterior mitral de 8 mm]. Aorta descendente [sin placas complicadas]. Derrame [no].",
+        "placeholder": "Válvulas nativas/protésicas: morfología, movilidad, vegetaciones, abscesos, dehiscencia, regurgitación/estenosis y parámetros disponibles [ ]. Orejuela izquierda: trombo [sí/no/no concluyente], ecocontraste espontáneo y velocidad de vaciamiento si medida [ ]. Septo interauricular y shunt [ ]. Aorta torácica visualizada y placas [ ]. Cavidades, función global y pericardio [ ]. Dispositivos, fugas y complicaciones [ ]. Hallazgos negativos solo en estructuras adecuadamente visualizadas. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -488,7 +488,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio transesofágico [sin trombo en orejuela ni vegetaciones; valvulopatía degenerativa leve]. [Trombo auricular en paciente anticoagulado; endocarditis con vegetación; CIA con shunt residual].",
+        "placeholder": "Hallazgo principal y respuesta a la pregunta clínica [ ]. Válvula/prótesis [ ], endocarditis/complicación [ ], orejuela [ ], shunt [ ], aorta [ ]. Grado de certeza y limitaciones [ ].",
         "order": 2
       },
       {
@@ -496,7 +496,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Comunicar sospecha de endocarditis complicada, trombo u otra condición crítica según protocolo. Integrar con hemocultivos, clínica y otras imágenes; decisiones terapéuticas o intervencionistas corresponden al equipo tratante.",
         "order": 3
       }
     ],
@@ -506,19 +506,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma Transesofágico (Bidimensional, Doppler, Color, 3D, Contraste)",
+    "name": "Ecocardiograma Transesofágico 3D para Anatomía Valvular y Planificación Estructural",
     "modality": "US",
     "id": "a3145cbf-86a7-43a4-b4b6-2238c1017e59",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecocardiograma Transesofágico (Bidimensional, Doppler, Color, 3D, Contraste)",
+    "description": "TEE con adquisición 3D cuando se requiere caracterización espacial de válvulas, prótesis, dispositivos, orejuela o planificación de intervención estructural. El 3D y el contraste se utilizan solo si están indicados y son técnicamente adecuados.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiografía transesofágica con sonda matricial 3D/4D (2-7 MHz) bajo sedación, con reconstrucción multiplanar y en-face 3D de válvula mitral/aórtica, orejuela y septo; contraste con microburbujas para descartar shunt o foramen oval y estudiar perfusión; Doppler color y espectral; adquisición de volúmenes para planificación quirúrgica.",
+        "placeholder": "Indicación y procedimiento potencial [reparación mitral / intervención aórtica / cierre de orejuela / defecto septal / prótesis / otro]. Consentimiento, riesgo esofágico, ayuno, sedación/anestesia y monitorización [ ]. Adquisición 2D multiplanar y Doppler; volúmenes 3D/4D y reconstrucción multiplanar/en-face cuando sean factibles. Contraste de microburbujas solo para shunt o pregunta específica; no describirlo como perfusión miocárdica. Calidad, artefactos y limitaciones [ ].",
         "order": 0
       },
       {
@@ -526,7 +526,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Volumen 3D de orejuela izquierda [sin trombos, 150 mL]; válvula mitral 3D con [prolapso P2 y segmento flail, área de regurgitación 0,45 cm², vena contracta 7 mm]; válvula aórtica 3D [área 1,2 cm², moderada, bicúspide tipo 1]. Septo interauricular: con microburbujas [shunt derecha-izquierda en reposo/Valsalva / cierre percutáneo sin fuga residual]. Aorta [sin placas ulceradas]. [Trombo adherido a dispositivo de cierre o fuga periprotésica].",
+        "placeholder": "Anatomía por segmentos y mecanismo de lesión [ ]. Válvula mitral: scallops, coaptación, flail/prolapso, anillo, calcificación, área y regurgitación con parámetros integrados [ ]. Válvula aórtica: número de valvas, mecanismo, dimensiones y parámetros [ ]. Prótesis/dispositivos: movilidad, fugas, trombo, dehiscencia [ ]. Orejuela: morfología, lóbulos, dimensiones en planos/ángulos relevantes y trombo [ ]. Septo/shunt [ ]. Aorta y otras estructuras [ ]. Mediciones 3D solo si calidad suficiente; limitaciones [ ].",
         "order": 1
       },
       {
@@ -534,7 +534,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TEE 3D con [insuficiencia mitral severa degenerativa (prolapso P2) con anatomía favorable para reparación; foramen oval permeable con shunt significativo; bioprótesis mitral con fuga paravalvular]. [Sin trombo auricular].",
+        "placeholder": "Hallazgo anatómico y mecanismo [ ]; severidad sustentada [ ]; dimensiones relevantes para planificación [ ]; factibilidad anatómica [solo descriptiva, no decisión aislada]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -542,7 +542,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Integrar con evaluación clínica y equipo estructural/cardiovascular. La selección de dispositivo, indicación y decisión de intervención no se establecen por una medida aislada; completar con TC u otra modalidad si la planificación lo requiere.",
         "order": 3
       }
     ],
@@ -552,19 +552,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma Transtorácico (Bidimensional, M-Mode, Doppler Color/Espectral, Tejidos, Strain, 3D)",
+    "name": "Ecocardiograma Transtorácico Completo del Adulto (2D, Doppler y Técnicas Avanzadas según indicación)",
     "modality": "US",
     "id": "7cbc398a-4274-494a-add9-01db9e6a9ade",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecocardiograma Transtorácico (Bidimensional, M-Mode, Doppler Color/Espectral, Tejidos, Strain, 3D)",
+    "description": "Evaluación transtorácica integral de estructura y función cardíaca en adultos. Strain, Doppler tisular y 3D se consignan solo cuando se adquieren y son técnicamente válidos.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma transtorácico avanzado con sonda sectorial 1-5 MHz y matriz 3D en decúbito lateral izquierdo; planos y medidas según ASE/EACVI; modo M, bidimensional, Doppler color/espectral, Doppler tisular (TDI) en anillo mitral lateral y septal, strain longitudinal global por speckle-tracking y adquisición 3D de VI, aurícula y valvas.",
+        "placeholder": "Indicación [ ]. Ritmo/FC/PA [ ]. Calidad y ventanas [ ]. TTE 2D desde ventanas paraesternal, apical, subcostal y supraesternal según factibilidad; modo M cuando aporte. Doppler color, pulsado y continuo; TDI. GLS por speckle-tracking y volúmenes 3D solo si adquiridos con calidad adecuada. Comparación [fecha/estudio]. Registrar limitaciones y segmentos no evaluables.",
         "order": 0
       },
       {
@@ -572,7 +572,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VI no dilatado [DTD 46 mm, VTS 30 mm], FEVI biplano [58%], strain longitudinal global [-19%] sin deterioro regional [o GLPS -13% con afectación basal]. TDI: e' septal [9 cm/s], E/e' [8]. Aurícula izquierda volumen indexado [32 mL/m²]. VD [TAPSE 22 mm, S' 12 cm/s]. Válvula aórtica trivalva con gradiente medio [5 mmHg]; mitral con [insuficiencia leve] y PSAP [28 mmHg]. 3D: área de orificio mitral [4,5 cm²]. Sin masas; derrame [ausente/mínimo].",
+        "placeholder": "VI: diámetros/volúmenes indexados [ ], geometría y masa [ ], FEVI por método [Simpson biplano/3D/visual] [ ], motilidad segmentaria [ ]. Función diastólica integrada [ ], e' septal/lateral, E/e' y volumen AI indexado cuando medibles. VD: dimensiones, TAPSE, S', FAC/strain si adquiridos [ ]. Aurículas [ ]. Válvulas: morfología, estenosis/regurgitación con parámetros cuantitativos concordantes [ ]. Aorta por segmentos visualizados [ ]. VCI y estimación de presión AD [método/limitaciones]. PSAP solo si señal TR y estimación válidas [ ]. Pericardio, masas, shunts y otros hallazgos [ ]. GLS [ ] y 3D [ ] solo si disponibles. Calidad/limitaciones [ ].",
         "order": 1
       },
       {
@@ -580,7 +580,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma avanzado con [función sistólica preservada, FEVI 58%, GLPS normal; sin valvulopatía significativa]. [Miocardiopatía infiltrativa en estudio: GLPS reducido con patrón apical preservado y E/e' elevada].",
+        "placeholder": "Conclusión estructurada: función sistólica VI [ ], FEVI [método/valor]; función diastólica [ ]; función VD [ ]; valvulopatía [lesión y severidad sustentada]; presión pulmonar estimada [si evaluable]; aorta/pericardio/otros [ ]. Hallazgos significativos y comparación [ ]. No inferir etiología solo por un parámetro aislado.",
         "order": 2
       },
       {
@@ -588,7 +588,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Comparar con estudios previos cuando existan y señalar cambios relevantes. Comunicar hallazgos críticos/urgentes según circuito institucional. Estudios adicionales o seguimiento solo según pregunta clínica, calidad y hallazgos; no fijar intervalos ni tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -598,19 +598,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma de Estrés (Ejercicio / Farmacológico - Dipiridamol/Dobutamina ± Contraste / Strain)",
+    "name": "Ecocardiograma de Estrés con Ejercicio (Cinta o Ergómetro)",
     "modality": "US",
     "id": "29d6a746-0be2-425e-8c2b-ef2bc93c2179",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecocardiograma de Estrés (Ejercicio / Farmacológico - Dipiridamol/Dobutamina ± Contraste / Strain)",
+    "description": "Ecocardiografía de estrés fisiológico para isquemia inducible y/o respuesta hemodinámica al ejercicio. No agrupa protocolos farmacológicos.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma de estrés con sonda sectorial 1-5 MHz; protocolo en cinta rodante/ergómetro (objetivo 85% FC máxima) o farmacológico con dipiridamol 0,84 mg/kg o dobutamina hasta 40 µg/kg/min ± atropina; adquisición de ciclos apicales en reposo, cada etapa, pico y recuperación, con análisis de los 17 segmentos y, si se usa, contraste/strain.",
+        "placeholder": "Indicación [isquemia / disnea / respuesta hemodinámica / diástole / otra]. Modalidad [cinta / bicicleta supina o erguida], protocolo y etapas [ ]. ECG y PA basales y seriados; síntomas y motivo de terminación [ ]. Imágenes 2D en reposo y en pico/recuperación inmediata; en bicicleta, durante etapas si procede. Registrar frecuencia, carga/METs, duración y porcentaje de carga prevista; contraste ecográfico si segmentos contiguos o territorio coronario no se visualizan adecuadamente. Doppler diastólico/hemodinámico si la pregunta lo requiere.",
         "order": 0
       },
       {
@@ -618,7 +618,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Reposo: FEVI [60%], sin alteraciones de motilidad. Esfuerzo: alcanza [7,2 METS / 85% FCmáx, 10 min]; PA [145/85], respuesta cronotrópica adecuada, sin angina [o angina leve]. Apicales: [sin trastornos de motilidad inducidos; contractilidad normal]. [Hipocinesia inducida en territorios medio-apical anterior e inferolateral con disfunción transitoria]. Recuperación: FEVI [62%] con resolución [o normalización en 5 min].",
+        "placeholder": "Reposo: FEVI y motilidad segmentaria [ ]. Carga alcanzada [ ], duración [ ], FC/PA [ ], síntomas [ ], arritmias/ECG [ ]. Respuesta de motilidad por segmentos/territorios en pico y recuperación [ ]. Cambios de FEVI/cavidad [ ]. Si evaluación hemodinámica: E/e', insuficiencia mitral, velocidad TR/PSAP y respuesta VD [solo si adquiridos]. Calidad de imágenes y rapidez de adquisición pos ejercicio [ ].",
         "order": 1
       },
       {
@@ -626,7 +626,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma de estrés [negativo para isquemia inducible; adecuado esfuerzo]. [Positivo: isquemia inducible de moderada extensión en territorio descendente anterior/TCI; o afectación de dos territorios].",
+        "placeholder": "Resultado [negativo / positivo / no diagnóstico] para isquemia inducible; territorio y extensión [ ]. Adecuación del esfuerzo y factores que limitan sensibilidad [ ]. Respuesta funcional/hemodinámica [si evaluada]. No declarar negativo si carga/imagen insuficiente.",
         "order": 2
       },
       {
@@ -634,7 +634,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con síntomas, ECG y riesgo clínico. Estudios adicionales según probabilidad pretest y resultado; no indicar coronariografía ni tratamiento de forma automática.",
         "order": 3
       }
     ],
@@ -644,19 +644,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma de Stress (Ejercicio / Farmacológico) ± Contraste / Strain",
+    "name": "Ecocardiograma de Estrés Farmacológico con Dobutamina (Isquemia o Viabilidad)",
     "modality": "US",
     "id": "c92a3070-ee81-486d-a58d-49cdc9bec784",
     "body_part": "CARDÍACA",
     "version": "1.0",
-    "description": "Ecocardiograma de estrés para isquemia/viabilidad",
+    "description": "Estudio farmacológico con dobutamina para evaluación de isquemia inducible o reserva contráctil/viabilidad. No mezcla ejercicio ni protocolos vasodilatadores.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Prueba de estrés ecográfico con sonda 1-5 MHz en paciente monitorizado; se elige ejercicio (protocolo Bruce modificado) o farmacológico (dobutamina en dosis crecientes con atropina de rescate, o dipiridamol/adenosina con antagonización si efectos adversos); análisis segmentario en 17 segmentos y strain por speckle en reposo, pico y recuperación; contraste solo si mala ventana.",
+        "placeholder": "Indicación [isquemia cuando no puede ejercitarse / viabilidad / reserva contráctil / otra]. Contraindicaciones y evaluación basal [ ]. Dobutamina en etapas según protocolo institucional, con dosis, duración y respuesta registradas; atropina solo si indicada. ECG, PA, FC, síntomas y eventos continuamente. Imágenes 2D en reposo y cada etapa, dosis pico y recuperación; contraste ecográfico si la ventana impide valorar segmentos. Para viabilidad, incluir etapas de dosis bajas y describir respuesta bifásica cuando corresponda; no aplicar protocolo de dosis altas como sustituto de la pregunta de viabilidad.",
         "order": 0
       },
       {
@@ -664,7 +664,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventana acústica [adecuada/límite, se usa contraste]. Línea base: [sin hipoquinesias, FEVI 62%]. Respuesta farmacológica: FC [128 lpm], PA [140/80], síntomas [ninguno]; dosis máxima [dobutamina 40 µg/kg/min]. Segmentos: [todas las cuerdas con engrosamiento y desplazamiento normales, sin disinergia; o hipoquinesia inferior con dosis bajas de 10-20 µg y respuesta bifásica]. [Dilatación cavitaria transitoria]; strain [sin caída / caída >15% en territorio X]. Arritmias [no / extrasístoles aisladas].",
+        "placeholder": "FC/PA basal y por etapa [ ]; dosis máxima y motivo de terminación [ ]; síntomas/ECG/arritmias [ ]. Motilidad de los 17 segmentos en reposo, dosis baja, intermedia, pico y recuperación [ ]. Isquemia: aparición/progresión de alteraciones segmentarias [ ]. Viabilidad: mejoría de engrosamiento con dosis bajas y posible deterioro a dosis altas (respuesta bifásica) [ ]. FEVI, respuesta de cavidad y calidad/limitaciones [ ].",
         "order": 1
       },
       {
@@ -672,7 +672,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio de estrés farmacológico [negativo para isquemia / no concluyente]. [Isquemia inducible en territorio de coronaria derecha con respuesta bifásica]; [viabilidad en segmentos acinéticos con dosis bajas].",
+        "placeholder": "Conclusión [negativo / positivo / no concluyente] para isquemia inducible, con territorios [ ]; o respuesta compatible con [viabilidad / ausencia de reserva contráctil / respuesta bifásica] en segmentos [ ]. Adecuación y limitaciones [ ].",
         "order": 2
       },
       {
@@ -680,7 +680,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Comunicar eventos o hallazgos de alto riesgo según protocolo. Integrar con función ventricular, anatomía coronaria, clínica y otras pruebas; no inferir viabilidad de un único segmento ni indicar revascularización automáticamente.",
         "order": 3
       }
     ],
@@ -690,19 +690,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma Fetal (Anatomía Cardíaca, Arritmias, Hemodinamia)",
+    "name": "Ecocardiograma Fetal Dirigido a Arritmias y Hemodinamia",
     "modality": "US",
     "id": "30cb31e0-b47d-4581-ae3e-57d6c0e6cd4e",
     "body_part": "CARDÍACA FETAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecocardiograma Fetal (Anatomía Cardíaca, Arritmias, Hemodinamia)",
+    "description": "Evaluación focal de ritmo, conducción y repercusión hemodinámica fetal; puede complementar el estudio anatómico fetal, pero no lo sustituye cuando se sospecha cardiopatía estructural.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiografía fetal avanzada con sonda convexa 2-6 MHz por vía transabdominal (transvaginal complementaria en primer trimestre); protocolo segmentario completo: situs, retorno venoso, cuatro cámaras, septos, tractos de salida, arcos y venas pulmonares; Doppler color, pulsado y continuo; modo M y Doppler de flujo para ritmo y función; evaluación de IT y ductus.",
+        "placeholder": "Indicación [bradicardia / taquicardia / ritmo irregular / sospecha de bloqueo / disfunción / hidrops / seguimiento]. Edad gestacional [ ], estudios previos y tratamiento materno [ ]. Modo M y Doppler pulsado/color simultáneo en vasos/cavidades para relación auriculoventricular y ventriculoarterial; Doppler tisular u otras técnicas solo si disponibles y validadas. Registrar FC fetal, regularidad, relación A-V, intervalos medidos, calidad y limitaciones.",
         "order": 0
       },
       {
@@ -710,7 +710,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs solitus, conexión atrioventricular y ventriculoarterial concordante [o discordante / corazón univentricular]. Cuatro cámaras con aurículas y ventrículos de tamaño [normal], foramen oval permeable; septos [íntegros / CIV muscular apical 3 mm]; válvulas tricúspide/mitral [normales / regurgitación leve]. Grandes arterias de calibre [normal, sin discrepancia]; aorta ascendente Z-score [0]. Flujos: ductus [VV, PI 1,4], arteria umbilical [VI]; IT [ausente]. Ritmo [sinusal 140-150 lpm / taquicardia supraventricular a 220 lpm 1:1 / bloqueo AV de 2.º grado]. Función biventricular [normal, fracción de acortamiento 32%].",
+        "placeholder": "Frecuencia y patrón [ ]; regularidad [ ]; relación A:V [ ]; mecanismo probable [taquicardia supraventricular / flutter / ectopia / bloqueo AV / no clasificable]. Intervalos mecánicos AV/VA solo con método y trazados adecuados [ ]. Función ventricular, dimensiones, regurgitación valvular, Doppler venoso/arterial pertinente, derrame, hidrops y signos de insuficiencia cardíaca [ ]. Anatomía estructural relevante conocida [ ]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -718,7 +718,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Anatomía cardíaca fetal [normal / CIV muscular / transposición de grandes arterias]; [arritmia: taquicardia supraventricular paroxística; bloqueo AV completo con bradicardia 55 lpm]; sin hidropesía [o derrame pericárdico y ascitis].",
+        "placeholder": "Alteración del ritmo [ ], mecanismo probable y certeza [ ]; repercusión hemodinámica [ausente/presente, hallazgos]; función y signos de hidrops [ ]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -726,7 +726,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlación y coordinación con medicina materno-fetal/cardiología fetal. Decisiones de tratamiento transplacentario, vigilancia y momento/lugar del parto dependen del mecanismo, repercusión y evaluación especializada; no indicar fármacos ni intervalos automáticos.",
         "order": 3
       }
     ],
