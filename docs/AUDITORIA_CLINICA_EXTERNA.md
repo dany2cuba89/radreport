@@ -63,3 +63,23 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
+
+
+## Triage estructural — PET/CT (PT)
+
+Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo de CT convencional. Se trasladaron a `pt.json` y se cambió su modalidad a `PT` (valor admitido por el modelo). Dos plantillas paraguas que mezclaban FDG, PSMA, DOTATATE, FAPI, FLT y colina quedaron inactivas. Se mantienen dos plantillas FDG activas, diferenciadas por indicación general y por infección/inflamación.
+
+**Revisión de las dos plantillas FDG activas:**
+- Se eliminó el error «60 minutos postingesta»: el intervalo de captación se cuenta desde la administración del radiofármaco.
+- Se eliminó la actividad fija universal de 4–5 MBq/kg y el umbral glucémico rígido. Se registran actividad neta, glucemia, hora de inyección e intervalo de captación; la actividad y los límites dependen del protocolo y equipo.
+- Se separó la preparación de FDG de las instrucciones incorrectas de DOTATATE.
+- Se añadió la cautela de que FDG no es específico de neoplasia: infección, inflamación y reparación tisular también pueden captar.
+- Se retiraron intervalos de repetición y recomendaciones terapéuticas automáticas.
+
+**Fuentes externas:**
+1. EANM — [18F]FDG PET/CT: Procedure Guidelines for Tumour Imaging, version 3.0 (2025): preparación, ayuno, glucemia, actividad, tiempo de captación, adquisición e interpretación. https://www.sciencedirect.com/science/article/pii/S3051292125000065
+2. EANM — Technologist Guide 2023, Oncological Studies (SPECT & PET): actividad y tiempo de captación, control glucémico, adquisición y cobertura. https://eanm.org/wp-content/uploads/2024/06/EANM_2023_TechGuide.pdf
+3. EANM/SNMMI — Joint practice guideline/procedure standard for [18F]FDG PET/CT in infection and inflammation (2024): datos clínicos previos, tratamientos, preparación y descripción de hallazgos inflamatorios. https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2024/EANM%20SNMMI%20Guideline%20FDG%20Infection%20and%20Inflammation_SNMMI%20BOD%20FINAL.pdf
+4. SNMMI — Procedure Guideline for Tumor Imaging with 18F-FDG PET/CT: fundamentos de preparación y adquisición (referencia histórica; se usa como apoyo, no por encima de guías actuales). https://sites.snmmi.org/common/Uploaded%20files/Web/Centers/PET%20Center%20of%20Excellence/SNM%20Procedure%20Guideline%20for%20Tumor%20Imaging%20with%2018F-FDG%20PETCT%201.0%202006.pdf
+
+**Pendiente:** no se han creado todavía plantillas individuales para PSMA, SSTR/DOTATATE, FAPI, FLT o colina. Las dos plantillas paraguas inactivas se mantienen como registros históricos, no como protocolos utilizables. Las fuentes de PSMA y SSTR se recopilarán en la tanda específica antes de activar plantillas separadas.
