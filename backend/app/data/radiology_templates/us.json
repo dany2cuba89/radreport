@@ -3409,14 +3409,14 @@
     "id": "31c80c09-b910-4217-8cf0-022388912062",
     "body_part": "VASCULAR ABDOMINAL",
     "version": "1.0",
-    "description": "Evaluación dúplex del sistema portal y venoso hepático, incluida permeabilidad y hemodinámica de TIPS cuando esté presente. La vena cava se evalúa solo como estructura de salida/contexto; existe protocolo separado de cava.",
+    "description": "Evaluación dúplex del sistema hepatoportal nativo en hipertensión portal, hepatopatía, trombosis portal y colaterales. La vigilancia de derivación portosistémica intrahepática transyugular (TIPS) dispone de plantilla independiente; el Doppler de cava se documenta según alcance del estudio.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [hipertensión portal / trombosis portal / hepatopatía / TIPS / trasplante / otra]. Modo B, color y Doppler espectral con ayuno si posible. Documentar porta principal y ramas, venas esplénica y mesentérica si visibles, venas hepáticas, arteria hepática y TIPS cuando exista. Registrar ángulo, respiración, posición, calidad y limitaciones.",
+        "placeholder": "Indicación [hipertensión portal / trombosis portal / hepatopatía crónica / sospecha de Budd-Chiari / evaluación vascular hepática / otra]. Documentar ayuno si posible, posición, respiración, calidad y limitaciones. Modo B, color y espectral. Evaluar parénquima hepático adyacente; vena porta extrahepática y ramas intrahepáticas derecha/izquierda; vena esplénica y vena mesentérica superior cuando visibles; venas hepáticas derecha, media e izquierda; vena cava inferior; arteria hepática si indicada; colaterales y shunts portosistémicos espontáneos cuando presentes. Registrar sitio de muestra, ángulo y dirección de flujo; espectros de porta principal y ramas, venas esplénica/mesentérica cuando accesibles, venas hepáticas y cava.",
         "order": 0
       },
       {
@@ -3424,7 +3424,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Porta: calibre, permeabilidad, dirección y velocidad con sitio de muestra especificado; trombo/cavernomatosis y colaterales. Venas hepáticas: permeabilidad y patrón espectral. Bazo, ascitis y signos indirectos de hipertensión portal. TIPS: flujo intrastent por segmentos (portal, medio, hepático), velocidades y extremos, vena porta aferente y vena hepática de salida; comparar con basal y estudios previos. No usar un único umbral universal para disfunción.",
+        "placeholder": "Hígado: morfología/ecotextura y signos de hepatopatía [ ]; ascitis [ ]; bazo [dimensiones]. Porta extrahepática: calibre, permeabilidad, dirección, velocidad y sitio de muestra [ ]; ramas derecha/izquierda: permeabilidad y dirección [ ]. Vena esplénica [ ]; vena mesentérica superior [ ]. Venas hepáticas derecha/media/izquierda: permeabilidad y patrón espectral [ ]. Cava inferior: permeabilidad y espectro [ ]. Colaterales/shunts espontáneos: localización y dirección [ ]. Trombosis: extensión, grado de oclusión y cavernomatosis [ ]. Arteria hepática si evaluada [ ]. No estimar gradiente portosistémico invasivo mediante Doppler.",
         "order": 1
       },
       {
@@ -3432,7 +3432,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos del sistema portal/hepático [ ]; trombosis [localización/extensión]; signos de hipertensión portal [ ]; TIPS [permeable/alteración sospechosa/no valorable] con parámetros comparativos [ ]. No concluir gradiente portosistémico invasivo a partir de Doppler.",
+        "placeholder": "Sistema hepatoportal [permeable / con trombosis parcial o completa en ... / con alteración de dirección o patrón de flujo]. Hallazgos que apoyan hipertensión portal [ ]; colaterales [ ]; ascitis/esplenomegalia [ ]. Venas hepáticas/cava [ ]. Integrar hallazgos con clínica y contexto hepático; la velocidad portal aislada no cuantifica de forma directa la presión portal ni establece por sí sola la gravedad.",
         "order": 2
       },
       {
@@ -3440,7 +3440,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, laboratorio y estudios previos. Si sospecha disfunción de TIPS o trombosis con repercusión, comunicar y sugerir evaluación especializada/confirmatoria conforme al protocolo local.",
+        "placeholder": "Comunicar oportunamente trombosis portal reciente, extensión mesentérica, signos de compromiso vascular hepático u otros hallazgos urgentes. Si la anatomía vascular no es concluyente o se requiere mapa anatómico para intervención, sugerir TC/RM con contraste o evaluación especializada según función renal, urgencia y protocolo local. No aplicar seguimiento automático ni inferir gradiente portosistémico.",
         "order": 3
       }
     ],
@@ -4151,7 +4151,7 @@
     "modality": "US",
     "body_part": "VASCULAR MESENTÉRICA",
     "version": "1.0",
-    "description": "Evaluación dúplex dirigida a tronco celíaco y arteria mesentérica superior en sospecha de enfermedad vascular mesentérica; no incluye Doppler renal ni evaluación suprarrenal.",
+    "description": "Evaluación dúplex del sistema arterial mesentérico (tronco celíaco, arterias mesentéricas superior e inferior) en sospecha de isquemia mesentérica crónica, estenosis/oclusión o compresión dinámica del tronco celíaco. Incluye evaluación de stents cuando estén presentes; no sustituye angio-TC/angio-RM ni angiografía.",
     "defaults": {},
     "sections": [
       {
@@ -4159,7 +4159,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía dúplex abdominal con preparación y ayuno según protocolo del laboratorio. Identificar aorta, origen y trayecto accesible del tronco celíaco y arteria mesentérica superior. Registrar Doppler color y espectral, ángulo de insonación y condiciones respiratorias; evaluar variación inspiratoria/espiratoria si se investiga compresión del tronco celíaco.",
+        "placeholder": "Indicación [sospecha de isquemia mesentérica crónica / enfermedad oclusiva conocida / seguimiento de stent / sospecha de compresión extrínseca del tronco celíaco / otra]. Preparación y ayuno según protocolo validado del laboratorio; documentar duración real del ayuno y limitaciones por gas/biotipo. Modo B, color y espectral. Identificar aorta abdominal adyacente, origen y segmentos accesibles del tronco celíaco, arteria mesentérica superior (AMS) y arteria mesentérica inferior (AMI); incluir arteria hepática como referencia anatómica/color cuando proceda. Documentar ángulo Doppler ≤60° y corrección paralela al eje del vaso; obtener PSV y EDV en aorta y sitios protocolizados, además de espectros proximales y distales a lesiones. Si hay stent, documentar arteria nativa proximal, extremo proximal, segmento medio, extremo distal y arteria nativa distal. Ante sospecha de compresión del tronco celíaco, obtener espectros y velocidades durante inspiración y espiración y, si el protocolo local lo contempla, en posición supina y erecta; documentar maniobra/posición. No aplicar criterios de estenosis fija a una alteración exclusivamente dinámica.",
         "order": 0
       },
       {
@@ -4167,7 +4167,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tronco celíaco y arteria mesentérica superior: permeabilidad, dirección del flujo, velocidades pico sistólicas y diastólicas, morfología espectral y variación respiratoria cuando se evalúe. Describir aliasing, turbulencia, estenosis u oclusión. Arteria mesentérica inferior solo si se visualiza y forma parte de la indicación. Registrar segmentos no valorables y limitaciones técnicas.",
+        "placeholder": "Aorta adyacente: calibre, permeabilidad y PSV [ ]. Tronco celíaco: permeabilidad, origen/trayecto, placa, calcificación, aliasing, turbulencia, PSV/EDV y morfología espectral [ ]; cambio con inspiración/espiración y posición [ ]. AMS: origen y segmentos proximal/medio accesibles, permeabilidad, placa/estenosis/oclusión, PSV/EDV y espectro distal [ ]. AMI: visualización, permeabilidad y espectro/velocidad si medidos [ ]. Arteria hepática: permeabilidad/color cuando sea relevante [ ]. Stent(s): localización, permeabilidad y espectros/velocidades en vaso nativo proximal, stent proximal/medio/distal y vaso nativo distal [ ]. Colaterales, flujo retrógrado u otros signos indirectos [ ]. Registrar segmentos no visualizados, calidad técnica, ayuno y limitaciones.",
         "order": 1
       },
       {
@@ -4175,7 +4175,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin hallazgos Doppler sugestivos de estenosis hemodinámicamente significativa / hallazgos sugestivos de estenosis en ... / patrón dinámico dependiente de respiración / estudio no diagnóstico]. Interpretar con criterios validados por el laboratorio.",
+        "placeholder": "Sistema arterial mesentérico [sin alteración Doppler significativa / hallazgos sugestivos de estenosis u oclusión en ... / estudio limitado]. Diferenciar enfermedad fija aterosclerótica de patrón dinámico del tronco celíaco dependiente de respiración/posición cuando los hallazgos lo permitan. En stent, describir alteración intrastent o en bordes y comparación con estudios previos. Interpretar PSV/EDV y relaciones solo con criterios validados por el laboratorio y la técnica empleada; no asignar grado a partir de una cifra aislada.",
         "order": 2
       },
       {
@@ -4183,7 +4183,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si hay sospecha clínica persistente de isquemia mesentérica y el Doppler es limitado/no concluyente, sugerir correlación clínica y angio-TC o angio-RM según contexto. Hallazgos compatibles con isquemia aguda, oclusión significativa o complicación de stent requieren comunicación urgente. Para patrón dinámico del tronco celíaco, correlacionar con clínica y protocolo multidisciplinario; el hallazgo Doppler aislado no establece síndrome de compresión del ligamento arcuato.",
         "order": 3
       }
     ],
@@ -4606,6 +4606,52 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar inmediatamente hallazgos que sugieran compromiso vascular agudo del injerto (ausencia/disminución crítica de perfusión, trombosis arterial o venosa, complicación anastomótica) al equipo de trasplante según protocolo institucional y dejar constancia de la comunicación. Si el estudio es técnicamente limitado o indeterminado y persiste sospecha clínica, sugerir correlación con función renal y valoración por equipo de trasplante; considerar angio-TC/angio-RM u otra modalidad según función renal, urgencia y criterio especializado. No aplicar umbrales universales de PSV/RI ni recomendar intervención a partir de un parámetro aislado; utilizar criterios validados localmente y comparación con línea basal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "id": "c6d4e2a2-9f73-4b85-a2c1-6e8f0d3b7a91",
+    "name": "Eco-Doppler de TIPS (Vigilancia de Derivación Portosistémica Intrahepática)",
+    "modality": "US",
+    "body_part": "SISTEMA PORTOSISTÉMICO / HÍGADO",
+    "version": "1.0",
+    "description": "Protocolo dirigido a evaluación basal y vigilancia de TIPS, con Doppler del flujo de entrada portal, stent por segmentos y salida venosa. No sustituye la angiografía con medición invasiva del gradiente portosistémico cuando está indicada.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [basal posprocedimiento / control programado / sospecha de disfunción / recurrencia de ascitis o sangrado / otra]. Fecha del procedimiento, tipo de stent y estudios Doppler previos disponibles [ ]. Documentar síntomas/indicación clínica y tiempo desde creación/revisión. Modo B, color y Doppler espectral con ajustes adecuados. Identificar vena porta principal de entrada, ramas derecha e izquierda, extremo portal del stent, segmento medio, extremo hepático, vena hepática de salida y cava inferior. Obtener espectros y velocidades con corrección angular ≤60° y paralela al flujo en cada segmento intrastent y vasos de entrada/salida; registrar posición, respiración, ángulo, calidad y limitaciones. Comparar con basal y estudios previos utilizando sitios de muestra equivalentes. Evaluar también parénquima hepático, ascitis, trombosis portal y colaterales relevantes.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TIPS: visualización [completa/parcial/no valorable], permeabilidad [ ]; defectos de llenado, aliasing, turbulencia o cambios focales [ ]. Flujo y PSV en extremo portal [ ], segmento medio [ ], extremo hepático [ ]; gradientes de velocidad entre segmentos [solo si calculados y comparables]. Vena porta aferente: permeabilidad, dirección y velocidad [ ]; ramas derecha/izquierda: dirección de flujo [ ]. Vena hepática de salida y cava: permeabilidad y espectro [ ]. Trombosis portal asociada, extensión a ramas/vena esplénica/mesentérica [ ]; colaterales [ ]; ascitis [ ]; parénquima hepático [ ]. Comparación con estudio basal/anterior: cambios de velocidad, dirección o morfología [ ]. Documentar limitaciones técnicas y segmentos no interrogables.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TIPS [permeable sin cambio Doppler significativo / hallazgos sospechosos de disfunción / oclusión probable / no concluyente]. Describir localización de alteración y correlación con cambio de velocidad, turbulencia, dirección de flujo portal y comparación temporal. Flujo portal aferente [ ]. Trombosis portal asociada [ ]. No diagnosticar gradiente portosistémico ni presión portal invasiva mediante Doppler; un estudio sin alteraciones no excluye disfunción si persiste sospecha clínica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Ante Doppler sospechoso de disfunción, o recurrencia/persistencia de complicaciones de hipertensión portal (sangrado variceal, ascitis), comunicar al equipo de hepatología/radiología intervencionista y considerar venografía/angiografía con medición del gradiente portosistémico según criterio especializado. No indicar revisión del TIPS por una sola velocidad aislada. El calendario de vigilancia debe seguir el protocolo del equipo tratante; EASL 2025 recomienda Doppler a las 4–6 semanas y luego cada 6 meses o ante sospecha clínica, con individualización según indicación y evolución.",
         "order": 3
       }
     ],
