@@ -33,7 +33,7 @@ def _load_catalog() -> dict[str, dict[str, Any]]:
 
     if len(catalog) != 415:
         raise RuntimeError(
-            f"Expected 414 built-in radiology templates, found {len(catalog)}"
+            f"Expected 415 built-in radiology templates, found {len(catalog)}"
         )
     return catalog
 
