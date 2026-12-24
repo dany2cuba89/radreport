@@ -4381,5 +4381,99 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "hardcoded"
+  },
+  {
+    "id": "f1a0c007-0001-4000-8000-000000000001",
+    "name": "Ecografía del Píloro (Sospecha de Estenosis Hipertrófica)",
+    "modality": "US",
+    "body_part": "PÍLORO / ANTRO GÁSTRICO",
+    "version": "1.0",
+    "description": "Estudio dinámico dirigido a lactantes con sospecha de estenosis hipertrófica del píloro. Evalúa morfología, grosor muscular, longitud del canal y paso del contenido gástrico; no debe confundirse con ecografía abdominal completa ni diagnosticar por una medición aislada.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda lineal de alta frecuencia; microconvexa si la profundidad lo exige. Identificar vesícula biliar, antro y canal pilórico en planos longitudinal y transversal. Posición supina y decúbito lateral derecho/oblicuo según ventana. Observar en tiempo real peristalsis, apertura del canal y paso de líquido; repetir barridos durante tiempo suficiente para diferenciar contracción transitoria/pilorospasmo de obstrucción fija. Registrar edad, peso, última toma, hidratación, distensión gástrica y limitaciones. Medir grosor de una sola capa muscular excluyendo mucosa y canal, y longitud del canal con orientación correcta; consignar técnica y valores en mm.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Grosor muscular máximo [ ] mm (medición de capa muscular simple, sin mucosa), longitud del canal [ ] mm, diámetro transversal [ ] mm si se obtiene. Morfología [ ], elongación [ ], canal [abre / apertura intermitente / permanece cerrado] durante observación. Paso de contenido gástrico [presente/ausente/no concluyente]. Peristalsis [ ]. Distensión/retención gástrica [ ]. Pilorospasmo transitorio [ ]. Antro, duodeno proximal y relación AMS/VMS si se evalúan por indicación/diferencial [ ]. Limitaciones técnicas [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Hallazgos compatibles con estenosis hipertrófica del píloro / sin evidencia ecográfica de estenosis en el examen dinámico / estudio indeterminado]. Integrar grosor, longitud, morfología y apertura dinámica; no concluir únicamente por un umbral aislado, especialmente en prematuros, neonatos pequeños o estudios técnicamente limitados.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si el estudio es indeterminado y la sospecha clínica persiste, recomendar reevaluación clínica y ecografía dinámica repetida según evolución/protocolo; considerar serie gastrointestinal alta cuando persista incertidumbre o se sospeche diagnóstico alternativo. Comunicar hallazgo positivo de forma oportuna al equipo pediátrico/quirúrgico. La ecografía no indica por sí sola tratamiento ni sustituye corrección hidroelectrolítica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "hardcoded"
+  },
+  {
+    "id": "f1a0c007-0001-4000-8000-000000000002",
+    "name": "Ecografía Renal y de Vías Urinarias Pediátrica (Congénita, ITU e Hidronefrosis)",
+    "modality": "US",
+    "body_part": "RIÑONES / URÉTERES / VEJIGA",
+    "version": "1.0",
+    "description": "Estudio pediátrico del tracto urinario para anomalías prenatales, dilatación pielocalicial, infección urinaria febril/atípica, sospecha de obstrucción, anomalías congénitas o alteraciones vesicales. Adaptar protocolo a edad, indicación, hidratación y llenado vesical; no es un Doppler renal ni una ecografía abdominal general.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda convexa/microconvexa o lineal de alta frecuencia según edad y tamaño. Explorar ambos riñones en planos longitudinal y transverso; medir longitud bipolar en eje verdadero, valorar posición, rotación, forma, parénquima, grosor cortical, ecogenicidad y diferenciación corticomedular. Evaluar pelvis renal en plano estandarizado, cálices centrales/periféricos, uréteres visibles y regiones ureterovesicales. Vejiga antes y, si está indicado y el niño puede orinar, después de micción; documentar grado de distensión y volumen. Evaluar uretra posterior/periné si sospecha de obstrucción baja y ventana adecuada. Registrar edad gestacional/cronológica, antecedentes prenatales, lateralidad, fiebre/ITU, creatinina si disponible, hidratación y hora desde nacimiento. Doppler solo si pregunta vascular concreta.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Riñón derecho: localización/rotación [ ], longitud [ ] mm, parénquima/corteza [ ] mm, ecogenicidad y diferenciación corticomedular [ ], quistes/displasia/lesiones [ ]. Riñón izquierdo: [mismos campos]. Sistema pielocalicial: diámetro anteroposterior de pelvis [ ] mm, cálices [sin dilatación / centrales / periféricos], grado según sistema estandarizado adoptado [ ], sin asignar grado si técnica/posición no comparable. Uréteres [no visibles / visibles], calibre y trayecto [ ], ureterocele [ ]. Vejiga: distensión/volumen pre-miccional [ ] mL, pared [ ], contorno/trabeculación/divertículos [ ], contenido [ ], ureteroceles [ ]. Residuo postmiccional [ ] mL si medible. Uretra posterior [ ]. Líquido/masas/otros hallazgos [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Tracto urinario [sin anomalías ecográficas significativas / hallazgo descrito]. Dilatación pielocalicial [lado, patrón y mediciones], parénquima [ ], uréter [ ], vejiga [ ]. Hallazgos sugestivos de obstrucción baja o anomalía congénita [ ]. Comparación con estudio prenatal/previo [ ]. La ecografía no confirma ni excluye por sí sola reflujo vesicoureteral ni determina función diferencial u obstrucción funcional.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "En dilatación prenatal no urgente, el momento del primer estudio posnatal debe considerar que la deshidratación fisiológica temprana puede subestimar la dilatación; evitar estudio demasiado precoz cuando el contexto permita, habitualmente después de las primeras 48–72 h. No retrasar evaluación en sospecha de obstrucción baja, dilatación bilateral grave, riñón único afectado o deterioro clínico. Considerar cistouretrografía miccional ante sospecha de reflujo/obstrucción baja y renograma funcional u otras técnicas solo según riesgo y protocolo. No indicar profilaxis antibiótica ni intervalos automáticos desde el informe.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "hardcoded"
   }
 ]
