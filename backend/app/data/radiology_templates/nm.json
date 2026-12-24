@@ -1235,28 +1235,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Pulmonar (Ventilación / Perfusión - V/Q)",
+    "name": "Gammagrafía Pulmonar V/Q (Planar y/o SPECT)",
     "modality": "NM",
     "id": "e5a34f2d-ff6b-441f-a165-5b4c4fef095c",
     "body_part": "PULMONAR",
     "version": "1.0",
-    "description": "V/Q SPECT para tromboembolismo pulmonar",
+    "description": "Evaluación de ventilación y perfusión pulmonar mediante imágenes planares y/o SPECT; informar según patrón y extensión de discordancia, no con categorías de probabilidad obsoletas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Ventilación con [Technegas / 99mTc-DTPA aerosol / Xe-133] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, tiempos, proyecciones planares y/o SPECT, cobertura, calidad, radiografía/TC correlativa y limitaciones. No llamar V/Q completo si una fase no se realizó."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventilación (Tc-99m Technegas / Xe-133 / DTPA aerosol): [homogénea / defectos]. Perfusión (Tc-99m MAA): [homogénea / defectos de perfusión]. Concordancia V/Q: [normal / mismatched (PE) / matched (EPOC/asma) / reverse mismatch]. Probabilidad TEP: [alta / intermedia / baja / normal] (criterios PIOPED II / EANM). Score cuantitativo: [X]% pulmón con mismatch."
+        "text": "Describir por pulmón, lóbulo y segmento la distribución de ventilación y perfusión. Defectos de perfusión [localización, forma, extensión] con ventilación [conservada/alterada]: mismatch [sí/no]. Defectos concordantes y reverse mismatch [localización]. Correlación con Rx/TC [ ]. Calidad y limitaciones [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "V/Q SPECT: [Normal / Alta probabilidad TEP / Baja probabilidad / Intermedia]"
+        "text": "Según modalidad: [V/Q SPECT positivo / negativo / no diagnóstico para TEP según criterios tricotómicos] o [estudio planar con patrón de probabilidad según criterio validado]. En SPECT, mismatch segmentario o de dos subsegmentos con morfología vascular [presente/ausente]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Angio-TAC torácica si probabilidad intermedia/alta. Anticoagulación si TEP confirmado."
+        "text": "Integrar con probabilidad clínica y modalidad. Si no diagnóstico o discordante, considerar otra prueba según contexto. No indicar anticoagulación ni tratamiento automáticamente desde la plantilla."
       }
     },
     "sections": [
@@ -1265,7 +1265,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gammagrafía pulmonar de ventilación/perfusión: perfusión con Tc-99m MAA 4-6 mCi IV en decúbito y proyecciones planares [anterior, posterior, oblicuas] + SPECT; ventilación con Tc-99m DTPA aerosol o Technegas 20-30 mCi inhalados, previa a perfusión si es posible; correlación con Rx/TC.",
+        "placeholder": "Ventilación con [Technegas / 99mTc-DTPA aerosol / Xe-133] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, tiempos, proyecciones planares y/o SPECT, cobertura, calidad, radiografía/TC correlativa y limitaciones. No llamar V/Q completo si una fase no se realizó.",
         "order": 0
       },
       {
@@ -1273,7 +1273,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Se observan defectos de perfusión [segmentarios/subsegmentarios] en [pulmón D/I, lóbulo], [n] en total, con ventilación [conservada/alterada] en igual territorio: patrón [V/Q mismatch/match]. Perfusión [normal/heterogénea]. Ventilación [uniforme/con defectos]. Pleura [sin derrame]. Correlación con TC [sin infarto/sin EP evidente].",
+        "placeholder": "Describir por pulmón, lóbulo y segmento la distribución de ventilación y perfusión. Defectos de perfusión [localización, forma, extensión] con ventilación [conservada/alterada]: mismatch [sí/no]. Defectos concordantes y reverse mismatch [localización]. Correlación con Rx/TC [ ]. Calidad y limitaciones [ ].",
         "order": 1
       },
       {
@@ -1281,7 +1281,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio V/Q con [patrón de alta probabilidad de tromboembolismo pulmonar / probabilidad intermedia / baja / no diagnóstica]; defectos [segmentarios discordantes].",
+        "placeholder": "Según modalidad: [V/Q SPECT positivo / negativo / no diagnóstico para TEP según criterios tricotómicos] o [estudio planar con patrón de probabilidad según criterio validado]. En SPECT, mismatch segmentario o de dos subsegmentos con morfología vascular [presente/ausente].",
         "order": 2
       },
       {
@@ -1289,7 +1289,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si probabilidad intermedia o discordancia, realizar [TEP/TC pulmonar] según [Wells/PERC]; si alta y sin contraindicación, iniciar [anticoagulación] y confirmar; si baja, considerar [otras causas].",
+        "placeholder": "Integrar con probabilidad clínica y modalidad. Si no diagnóstico o discordante, considerar otra prueba según contexto. No indicar anticoagulación ni tratamiento automáticamente desde la plantilla.",
         "order": 3
       }
     ],
@@ -1300,28 +1300,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Pulmonar V/Q (Ventilación/Perfusión SPECT - TEP)",
+    "name": "Gammagrafía Pulmonar V/Q SPECT/TC (TEP)",
     "modality": "NM",
     "id": "a5fe6c5c-422e-4c69-a00d-bd5f7042fb3d",
     "body_part": "PULMONAR",
     "version": "1.0",
-    "description": "Plantilla estándar para Gammagrafía Pulmonar V/Q (Ventilación/Perfusión SPECT - TEP)",
+    "description": "V/Q SPECT/TC con clasificación tricotómica basada en discordancia segmentaria; TC de baja dosis como correlación anatómica, no angio-TC.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Ventilación con [Technegas / 99mTc-DTPA aerosol] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, intervalo, SPECT y TC de baja dosis, cobertura, reconstrucción, calidad y estudios anatómicos correlativos. Diferenciar TC de baja dosis de angiografía pulmonar por TC."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventilación (Tc-99m Technegas / Xe-133 / DTPA aerosol): [homogénea / defectos]. Perfusión (Tc-99m MAA): [homogénea / defectos de perfusión]. Concordancia V/Q: [normal / mismatched (PE) / matched (EPOC/asma) / reverse mismatch]. Probabilidad TEP: [alta / intermedia / baja / normal] (criterios PIOPED II / EANM). Score cuantitativo: [X]% pulmón con mismatch."
+        "text": "En SPECT, describir defectos de perfusión por segmento y su correspondencia con ventilación: mismatch, match o reverse mismatch. Precisar forma periférica en cuña y distribución vascular; número de segmentos/subsegmentos. TC de baja dosis: [correlato pulmonar/pleural/óseo]. Artefactos y limitaciones [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "V/Q SPECT: [Normal / Alta probabilidad TEP / Baja probabilidad / Intermedia]"
+        "text": "TEP [positivo / negativo / no diagnóstico] según criterios EANM: positivo si mismatch de al menos un segmento o dos subsegmentos con distribución vascular; negativo si perfusión normal, defectos match/reverse mismatch o mismatch no vascular; no diagnóstico si alteraciones extensas no específicas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Angio-TAC torácica si probabilidad intermedia/alta. Anticoagulación si TEP confirmado."
+        "text": "Correlacionar con probabilidad clínica y evolución. Si resultado no diagnóstico, seleccionar prueba complementaria según contexto; la TC de baja dosis no sustituye CTPA."
       }
     },
     "sections": [
@@ -1330,7 +1330,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "V/Q SPECT/TC de baja dosis: ventilación con Technegas o Tc-99m DTPA 20-30 mCi y perfusión con Tc-99m MAA 4-6 mCi IV; adquisición tomográfica con TC de baja dosis para corrección de atenuación y localización; reconstrucción iterativa y revisión multiplanar según criterios EANM.",
+        "placeholder": "Ventilación con [Technegas / 99mTc-DTPA aerosol] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, intervalo, SPECT y TC de baja dosis, cobertura, reconstrucción, calidad y estudios anatómicos correlativos. Diferenciar TC de baja dosis de angiografía pulmonar por TC.",
         "order": 0
       },
       {
@@ -1338,7 +1338,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "SPECT de perfusión con [defectos segmentarios] en [lóbulos], [n] territorios, que en ventilación muestran [mismatch/match] y en TC de baja dosis se correlacionan con [parénquima normal/enfisema/consolidación]. [No] hay defectos subsegmentarios aislados. Relación V/Q [adecuada/insuficiente]. Corazón y mediastino [sin datos de HTP].",
+        "placeholder": "En SPECT, describir defectos de perfusión por segmento y su correspondencia con ventilación: mismatch, match o reverse mismatch. Precisar forma periférica en cuña y distribución vascular; número de segmentos/subsegmentos. TC de baja dosis: [correlato pulmonar/pleural/óseo]. Artefactos y limitaciones [ ].",
         "order": 1
       },
       {
@@ -1346,7 +1346,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "V/Q SPECT/TC [positivo/negativo/no concluyente] para tromboembolismo pulmonar; [mismatch segmentario en territorio de arteria lobar/segmentaria].",
+        "placeholder": "TEP [positivo / negativo / no diagnóstico] según criterios EANM: positivo si mismatch de al menos un segmento o dos subsegmentos con distribución vascular; negativo si perfusión normal, defectos match/reverse mismatch o mismatch no vascular; no diagnóstico si alteraciones extensas no específicas.",
         "order": 2
       },
       {
@@ -1354,7 +1354,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Resultado negativo en paciente de [probabilidad clínica baja/intermedia] permite [descartar TEP]; positivo segmentario [tratar como TEP e iniciar anticoagulación]; si no concluyente, [repetir/angiografía/TEP].",
+        "placeholder": "Correlacionar con probabilidad clínica y evolución. Si resultado no diagnóstico, seleccionar prueba complementaria según contexto; la TC de baja dosis no sustituye CTPA.",
         "order": 3
       }
     ],
@@ -1365,28 +1365,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Pulmonar V/Q (Ventilación/Perfusión SPECT) / Ventilación Urgente",
+    "name": "Perfusión Pulmonar Urgente (Q-only; Ventilación Diferida si Procede)",
     "modality": "NM",
     "id": "276a9c64-f2cc-4843-b186-462a3dd806d4",
     "body_part": "PULMONAR",
     "version": "1.0",
-    "description": "V/Q SPECT para TEP",
+    "description": "Protocolo de perfusión sin ventilación inicial; no equiparar automáticamente a V/Q completo. Aplicar criterios de perfusión-only validados y documentar Rx correlativa.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Perfusión pulmonar con 99mTc-MAA IV, actividad [ ], adquisición [planar/SPECT], proyecciones y cobertura [ ]. Ventilación [no realizada / diferida / realizada posteriormente]. Documentar radiografía de tórax reciente o TC, indicación, embarazo si relevante y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventilación (Technegas/Xe-133/DTPA aerosol): [homogénea / defectos]. Perfusión (MAA): [homogénea / defectos]. Concordancia V/Q: [normal / mismatched (TEP) / matched (EPOC/asma) / reverse mismatch]. Probabilidad TEP: [alta / intermedia / baja / normal] (PIOPED II/EANM). Score cuantitativo: [X]% pulmón mismatch."
+        "text": "Distribución de perfusión [normal/defectos], describiendo número, localización segmentaria, morfología y relación con límites pleurales. Correlación con radiografía [normal/anormal y hallazgos] o TC [ ]. Ventilación [no disponible/realizada y resultado]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "V/Q SPECT: [Normal / Alta probabilidad TEP / Baja probabilidad / Intermedia]"
+        "text": "Perfusión-only [normal / anormal según criterios PISAPED u otro protocolo validado / no diagnóstica]. No clasificar como mismatch ni aplicar criterios V/Q si no se adquirió ventilación. Si no se cumplen criterios de perfusión-only, declarar indeterminado y recomendar completar evaluación."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Angio-TAC torácica probabilidad intermedia/alta. Anticoagulación TEP confirmado."
+        "text": "Si es posible, completar ventilación o prueba alternativa según probabilidad clínica. No extrapolar resultado de perfusión aislada a V/Q SPECT; integrar con Rx/TC y contexto."
       }
     },
     "sections": [
@@ -1395,7 +1395,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Protocolo urgente de gammagrafía pulmonar: perfusión con Tc-99m MAA 4-5 mCi IV realizada de inmediato, proyecciones [6-8 planares/SPECT]; ventilación diferida con Technegas/Tc-99m DTPA si el paciente coopera; baja dosis y adquisición abreviada; sin TC si no está disponible, evaluación por criterios PISAPED/EANM.",
+        "placeholder": "Perfusión pulmonar con 99mTc-MAA IV, actividad [ ], adquisición [planar/SPECT], proyecciones y cobertura [ ]. Ventilación [no realizada / diferida / realizada posteriormente]. Documentar radiografía de tórax reciente o TC, indicación, embarazo si relevante y limitaciones.",
         "order": 0
       },
       {
@@ -1403,7 +1403,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión pulmonar con [n] defectos [segmentarios] en [lóbulos], [bilateral/unilateral], [con/sin] signo de [pleura/fisura]. Ventilación [no realizada/concordante/discordante]. TC de tórax [no disponible/sin consolidación]. Corazón [no aumentado]. Base pulmonar [sin artefacto]. [No] hay signos de [infarto] en Rx.",
+        "placeholder": "Distribución de perfusión [normal/defectos], describiendo número, localización segmentaria, morfología y relación con límites pleurales. Correlación con radiografía [normal/anormal y hallazgos] o TC [ ]. Ventilación [no disponible/realizada y resultado].",
         "order": 1
       },
       {
@@ -1411,7 +1411,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio urgente de perfusión [con alta/intermedia/baja probabilidad] de TEP según [PISAPED/ criterios EANM]; [ventilación pendiente/no contributiva].",
+        "placeholder": "Perfusión-only [normal / anormal según criterios PISAPED u otro protocolo validado / no diagnóstica]. No clasificar como mismatch ni aplicar criterios V/Q si no se adquirió ventilación. Si no se cumplen criterios de perfusión-only, declarar indeterminado y recomendar completar evaluación.",
         "order": 2
       },
       {
@@ -1419,7 +1419,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Con alta probabilidad [iniciar anticoagulación empírica] y completar [angio-TC o ventilación]; si [embarazo], considerar [perfusión de baja dosis] y protección [mamaria/fetal]; repetir [estudio] si la clínica persiste.",
+        "placeholder": "Si es posible, completar ventilación o prueba alternativa según probabilidad clínica. No extrapolar resultado de perfusión aislada a V/Q SPECT; integrar con Rx/TC y contexto.",
         "order": 3
       }
     ],
@@ -1690,28 +1690,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía Tiroidea (Tc-99m / I-123 / I-131)",
+    "name": "Gammagrafía Tiroidea (99mTc-Pertecnetato / 123I)",
     "modality": "NM",
     "id": "dade0760-afc5-47c8-a024-6c5c6f807e04",
     "body_part": "TIROIDES",
     "version": "1.0",
-    "description": "Gammagrafía tiroidea para nódulos, hipertiroidismo, cáncer diferenciado",
+    "description": "Evaluación funcional tiroidea con Tc-99m pertecnetato o I-123; no combinar con rastreo corporal oncológico ni terapia I-131. El pertecnetato no mide organificación del yodo.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Gammagrafía con 99mTc-pertecnetato IV (adquisición habitualmente 15-20 min) o 123I oral (imágenes según protocolo, típicamente 2-6 h y/o 24 h). Registrar trazador, actividad, tiempos, captación cuantitativa solo si se midió con método apropiado, medicación/contraste y preparación. I-131 no es trazador genérico de imagen benigna."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tiroides: tamaño, forma, posición [normales / aumentada / ectópica]. Captación: [homogénea / heterogénea / nódulo frío / nódulo caliente / autonómopo / suprimida]. Nódulo: [frío (sospechoso) / tibio / caliente (benigno)]. Captación radioyodo 24h: [X]% (normal 10-30%). Cuerpo entero (post-yodoterapia): [restos tiroideos / metástasis ganglionares/pulmonares/óseas]."
+        "text": "Tamaño, posición y morfología; distribución [homogénea/heterogénea], patrón difuso o nodular, focos de mayor/menor captación y supresión del parénquima. Captación porcentual [valor, trazador, tiempo, método y referencia local] solo cuando se midió. Describir tejido ectópico si existe. Correlación ecográfica [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Gammagrafía tiroidea: [Normal / Nódulo frío / Hipertiroidismo / Metástasis yodoterapia]"
+        "text": "Patrón funcional [difuso aumentado / autónomo focal / multinodular / disminuido / sin alteración focal], según trazador y contexto. Un foco hipocaptante no determina malignidad y requiere caracterización ecográfica según indicación."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "PAAF si nódulo frío > 1cm. Yodoterapia si hipertiroidismo / cáncer diferenciado. Levotiroxina supresiva."
+        "text": "Correlacionar con TSH, hormonas tiroideas, medicación y ecografía. PAAF según patrón ecográfico y criterios clínicos, no por el carácter frío aislado. No recomendar I-131 terapéutico desde este informe."
       }
     },
     "sections": [
@@ -1720,7 +1720,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gammagrafía tiroidea con Tc-99m pertecnetato 5-10 mCi IV (imágenes 20-30 min), o I-123 0.2-0.4 mCi VO (4-6 h), o I-131 5-10 µCi en rastreo (24 h); colimador pinhole/paralelo y marcador esternal/mandibular; medición de captación porcentual si se solicita; antropometría de la glándula.",
+        "placeholder": "Gammagrafía con 99mTc-pertecnetato IV (adquisición habitualmente 15-20 min) o 123I oral (imágenes según protocolo, típicamente 2-6 h y/o 24 h). Registrar trazador, actividad, tiempos, captación cuantitativa solo si se midió con método apropiado, medicación/contraste y preparación. I-131 no es trazador genérico de imagen benigna.",
         "order": 0
       },
       {
@@ -1728,7 +1728,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándula tiroides de tamaño [normal/bocio difuso/multinodular], con captación [homogénea/heterogénea] y captación global de [n]%. Se identifica [nódulo caliente/frío/mixto] en lóbulo [D/I], de [mm], con [autonomía funcional/ausencia de captación]. Lóbulo contralateral [normal/involucionado]. No [captación ectópica/tirogloso]. Istmo [normal].",
+        "placeholder": "Tamaño, posición y morfología; distribución [homogénea/heterogénea], patrón difuso o nodular, focos de mayor/menor captación y supresión del parénquima. Captación porcentual [valor, trazador, tiempo, método y referencia local] solo cuando se midió. Describir tejido ectópico si existe. Correlación ecográfica [ ].",
         "order": 1
       },
       {
@@ -1736,7 +1736,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gammagrafía tiroidea compatible con [bocio multinodular / nódulo autónomo tóxico / nódulo frío / tiroiditis / glándula normal]; captación [aumentada/disminuida/normal].",
+        "placeholder": "Patrón funcional [difuso aumentado / autónomo focal / multinodular / disminuido / sin alteración focal], según trazador y contexto. Un foco hipocaptante no determina malignidad y requiere caracterización ecográfica según indicación.",
         "order": 2
       },
       {
@@ -1744,7 +1744,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con [TSH, ecografía tiroidea]; nódulo frío [>1 cm → PAAF ecoguiada] según ATA; si hipertiroidismo, [antitiroideo/yodo/cirugía] según etiología; control con [perfil tiroideo].",
+        "placeholder": "Correlacionar con TSH, hormonas tiroideas, medicación y ecografía. PAAF según patrón ecográfico y criterios clínicos, no por el carácter frío aislado. No recomendar I-131 terapéutico desde este informe.",
         "order": 3
       }
     ],
@@ -1951,27 +1951,27 @@
   },
   {
     "id": "e21a6a10-9c3d-4a5b-8f21-001000000001",
-    "name": "Gammagrafía de Vaciamiento Gástrico",
+    "name": "Gammagrafía de Vaciamiento Gástrico (Comida Sólida Estandarizada / Líquidos)",
     "modality": "NM",
     "body_part": "ESTÓMAGO",
     "version": "1.0",
-    "description": "Estudio funcional del vaciamiento gástrico de fase sólida y/o líquida; consignar el alimento y protocolo realmente administrados.",
+    "description": "Estudio funcional con comida sólida o fase líquida; documentar la comida exacta y usar exclusivamente sus valores de referencia. En adultos, protocolo sólido estandarizado con medición directa a 4 h cuando se aplica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiofármaco [Tc-99m azufre coloidal u otro validado] incorporado a comida estandarizada [describir composición y porcentaje ingerido]. Imágenes seriadas hasta 4 h según protocolo; registrar glucemia, medicación relevante y factores que alteren el vaciamiento."
+        "text": "Ayuno [≥4-6 h según protocolo], glucemia preprueba [ ], fármacos que afectan motilidad [suspendidos/no suspendidos y tiempo], comida [composición exacta y trazador], porcentaje ingerido y tiempo de ingesta. Imágenes en 0, 1, 2, 3 y 4 h para comida sólida estandarizada; registrar posición, vómitos y si se completó. Fase líquida se informa por separado con protocolo y referencias propios."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Retención gástrica [%] a [1/2/3/4 h] con curva de vaciamiento. Documentar si se completó la comida, vómitos, movimiento o interrupción. Comparar exclusivamente con valores de referencia del alimento/protocolo utilizado; no aplicar umbrales de sólido a líquido ni viceversa."
+        "text": "Retención gástrica [%] medida directamente en 1, 2, 3 y 4 h; curva y método de corrección [ ]. Comida y porcentaje ingerido [ ]. Glucemia [ ], vómitos [ ], medicación [ ], movimiento/interrupciones [ ]. Comparar solo con valores normales validados para esa comida y protocolo; no extrapolar fase líquida ni otros alimentos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Vaciamiento gástrico [normal / retrasado / acelerado / indeterminado] según protocolo y referencias utilizadas. Limitaciones: [ ]."
+        "text": "Vaciamiento gástrico [normal / retrasado / acelerado / indeterminado] para [comida y protocolo], según valores de referencia correspondientes. Si no se obtuvo medición directa a 4 h o la comida no se completó, indicar limitación y evitar extrapolación no validada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con síntomas, glucemia y fármacos que modifican motilidad. No recomendar procinéticos ni cambios terapéuticos automáticamente."
+        "text": "Correlacionar con síntomas, glucemia y fármacos. En pacientes con hiperglucemia significativa, ingesta incompleta o protocolo no estandarizado, advertir posible alteración de validez. No emitir recomendaciones terapéuticas automáticas."
       }
     },
     "sections": [
@@ -1980,7 +1980,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiofármaco [Tc-99m azufre coloidal u otro validado] incorporado a comida estandarizada [describir composición y porcentaje ingerido]. Imágenes seriadas hasta 4 h según protocolo; registrar glucemia, medicación relevante y factores que alteren el vaciamiento.",
+        "placeholder": "Ayuno [≥4-6 h según protocolo], glucemia preprueba [ ], fármacos que afectan motilidad [suspendidos/no suspendidos y tiempo], comida [composición exacta y trazador], porcentaje ingerido y tiempo de ingesta. Imágenes en 0, 1, 2, 3 y 4 h para comida sólida estandarizada; registrar posición, vómitos y si se completó. Fase líquida se informa por separado con protocolo y referencias propios.",
         "order": 0
       },
       {
@@ -1988,7 +1988,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Retención gástrica [%] a [1/2/3/4 h] con curva de vaciamiento. Documentar si se completó la comida, vómitos, movimiento o interrupción. Comparar exclusivamente con valores de referencia del alimento/protocolo utilizado; no aplicar umbrales de sólido a líquido ni viceversa.",
+        "placeholder": "Retención gástrica [%] medida directamente en 1, 2, 3 y 4 h; curva y método de corrección [ ]. Comida y porcentaje ingerido [ ]. Glucemia [ ], vómitos [ ], medicación [ ], movimiento/interrupciones [ ]. Comparar solo con valores normales validados para esa comida y protocolo; no extrapolar fase líquida ni otros alimentos.",
         "order": 1
       },
       {
@@ -1996,7 +1996,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vaciamiento gástrico [normal / retrasado / acelerado / indeterminado] según protocolo y referencias utilizadas. Limitaciones: [ ].",
+        "placeholder": "Vaciamiento gástrico [normal / retrasado / acelerado / indeterminado] para [comida y protocolo], según valores de referencia correspondientes. Si no se obtuvo medición directa a 4 h o la comida no se completó, indicar limitación y evitar extrapolación no validada.",
         "order": 2
       },
       {
@@ -2004,7 +2004,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas, glucemia y fármacos que modifican motilidad. No recomendar procinéticos ni cambios terapéuticos automáticamente.",
+        "placeholder": "Correlacionar con síntomas, glucemia y fármacos. En pacientes con hiperglucemia significativa, ingesta incompleta o protocolo no estandarizado, advertir posible alteración de validez. No emitir recomendaciones terapéuticas automáticas.",
         "order": 3
       }
     ],
@@ -2146,27 +2146,27 @@
   },
   {
     "id": "e21a6a10-9c3d-4a5b-8f21-001000000004",
-    "name": "Renograma Dinámico (MAG3 / DTPA)",
+    "name": "Renograma Dinámico (Preferente 99mTc-MAG3; 99mTc-DTPA según función)",
     "modality": "NM",
     "body_part": "RIÑONES Y VÍAS URINARIAS",
     "version": "1.0",
-    "description": "Evaluación de perfusión, captación y drenaje renal; incluir diurético o captopril solo si fueron administrados y la indicación/protocolo lo requiere.",
+    "description": "Evaluación de perfusión, captación y drenaje. MAG3 es preferible para renografía diurética, especialmente con función renal reducida; DTPA puede usarse para filtración glomerular con extracción adecuada.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiofármaco [Tc-99m MAG3 / Tc-99m DTPA], actividad [ ], hidratación, adquisición dinámica y posición [ ]. Furosemida [dosis/hora/no administrada] y/o captopril [protocolo/no administrado]. Registrar función renal y condiciones que afectan interpretación."
+        "text": "99mTc-MAG3 preferente para evaluación de drenaje/obstrucción, especialmente si función renal reducida; 99mTc-DTPA puede utilizarse según pregunta y función. Registrar actividad, hidratación, micción previa, posición, adquisición dinámica, función renal, diurético [dosis/hora] y protocolo captopril solo si se realizó."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Perfusión, captación, función diferencial, curvas renográficas, tiempo al pico y drenaje por cada riñón. Si se realizó prueba diurética, describir respuesta y limitaciones. Si se realizó protocolo con captopril, analizarlo por separado. No incluir evaluación cortical DMSA en este informe."
+        "text": "Por riñón: perfusión, captación, función diferencial, calidad de curvas, tiempo al pico, tránsito cortical si evaluable, respuesta al diurético y drenaje. Documentar hidratación, vejiga llena/vacía, micción y/upright postvoid si se adquirieron. Considerar función reducida, pelvis muy dilatada y efecto reservorio (bathtub effect). No usar T½ aislado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Función y drenaje bilaterales conservados / patrón obstructivo / función reducida / indeterminado], especificando riñón y fundamento. No diagnosticar obstrucción con un único parámetro aislado."
+        "text": "Función diferencial [ ]/[ ]%. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado], integrando curvas, respuesta al diurético, función renal, tamaño de pelvis, vaciamiento vesical e imágenes postmicción. No concluir obstrucción con un único parámetro."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con ecografía, función renal y clínica. Recomendar evaluación adicional solo según los hallazgos y la pregunta clínica."
+        "text": "Correlacionar con ecografía/TC, creatinina, síntomas y evolución. Si el estudio es indeterminado por función reducida, dilatación marcada, hidratación o vaciamiento vesical, explicitarlo y considerar reevaluación adecuada."
       }
     },
     "sections": [
@@ -2175,7 +2175,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiofármaco [Tc-99m MAG3 / Tc-99m DTPA], actividad [ ], hidratación, adquisición dinámica y posición [ ]. Furosemida [dosis/hora/no administrada] y/o captopril [protocolo/no administrado]. Registrar función renal y condiciones que afectan interpretación.",
+        "placeholder": "99mTc-MAG3 preferente para evaluación de drenaje/obstrucción, especialmente si función renal reducida; 99mTc-DTPA puede utilizarse según pregunta y función. Registrar actividad, hidratación, micción previa, posición, adquisición dinámica, función renal, diurético [dosis/hora] y protocolo captopril solo si se realizó.",
         "order": 0
       },
       {
@@ -2183,7 +2183,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión, captación, función diferencial, curvas renográficas, tiempo al pico y drenaje por cada riñón. Si se realizó prueba diurética, describir respuesta y limitaciones. Si se realizó protocolo con captopril, analizarlo por separado. No incluir evaluación cortical DMSA en este informe.",
+        "placeholder": "Por riñón: perfusión, captación, función diferencial, calidad de curvas, tiempo al pico, tránsito cortical si evaluable, respuesta al diurético y drenaje. Documentar hidratación, vejiga llena/vacía, micción y/upright postvoid si se adquirieron. Considerar función reducida, pelvis muy dilatada y efecto reservorio (bathtub effect). No usar T½ aislado.",
         "order": 1
       },
       {
@@ -2191,7 +2191,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Función y drenaje bilaterales conservados / patrón obstructivo / función reducida / indeterminado], especificando riñón y fundamento. No diagnosticar obstrucción con un único parámetro aislado.",
+        "placeholder": "Función diferencial [ ]/[ ]%. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado], integrando curvas, respuesta al diurético, función renal, tamaño de pelvis, vaciamiento vesical e imágenes postmicción. No concluir obstrucción con un único parámetro.",
         "order": 2
       },
       {
@@ -2199,7 +2199,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con ecografía, función renal y clínica. Recomendar evaluación adicional solo según los hallazgos y la pregunta clínica.",
+        "placeholder": "Correlacionar con ecografía/TC, creatinina, síntomas y evolución. Si el estudio es indeterminado por función reducida, dilatación marcada, hidratación o vaciamiento vesical, explicitarlo y considerar reevaluación adecuada.",
         "order": 3
       }
     ],
