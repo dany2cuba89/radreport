@@ -588,12 +588,12 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 | ID | Plantilla tras la revisión | Resultado |
 |---|---|---|
 | `9e3b1235-d09d-46e4-9794-30543d9a45e7` | RM de hombro | Se ordenan manguito, labrum, bíceps y articulación; artro-RM solo para indicaciones seleccionadas; no se prescriben cirugías/infiltraciones. |
-| `7128d087-e578-4489-9503-2c182bfe2b6a` | RM de codo | Se describen tendones, ligamentos, nervio cubital y lesiones osteocondrales por región; se retiran recomendaciones automáticas. |
+| `506e9c61-9356-4a92-8028-69f13c9499b3` | RM de codo | Se describen tendones, ligamentos, nervio cubital y lesiones osteocondrales por región; se retiran recomendaciones automáticas. |
 | `ce49695b-391b-4e0d-89d6-5700d0d99170` | RM de muñeca | Se separa evaluación estática de inestabilidad dinámica; artro-RM solo si la pregunta lo justifica. |
 | `4485e17c-dbcc-4cf4-aa77-f9428ba73f7d` | RM de cadera | Se diferencia morfología FAI de síndrome clínico y se reserva artro-RM a sospecha labral seleccionada. |
-| `b969d09d-d5e5-42f0-bc5a-be309edcc857` | RM de rodilla | Se precisa lectura de meniscos/raíces, ligamentos, cartílago y osteocondral; se evita inferir rotura por degeneración intrasustancia. |
-| `506e9c61-9356-4a92-8028-69f13c9499b3` | RM de tobillo/pie | Se separan ligamentos, tendones, lesión osteocondral y fractura por estrés; contraste no es rutina. |
-| `e08dc2c9-200d-4794-b859-f09685cc8548` | RM de ATM | Se especifican boca cerrada/abierta y posición discal; CT/CBCT para hueso y RM para disco/tejidos blandos. |
+| `7128d087-e578-4489-9503-2c182bfe2b6a` | RM de rodilla | Se precisa lectura de meniscos/raíces, ligamentos, cartílago y osteocondral; se evita inferir rotura por degeneración intrasustancia. |
+| `e08dc2c9-200d-4794-b859-f09685cc8548` | RM de tobillo/pie | Se separan ligamentos, tendones, lesión osteocondral y fractura por estrés; contraste no es rutina. |
+| `b969d09d-d5e5-42f0-bc5a-be309edcc857` | RM de ATM | Se especifican boca cerrada/abierta y posición discal; CT/CBCT para hueso y RM para disco/tejidos blandos. |
 | `84fe74ff-e648-4914-8816-521b9e90f2c0` | RM articular multirregional | Desactivada: mezclaba seis articulaciones con protocolos anatómicos y FOV distintos. |
 
 ### Fuentes externas contrastadas
