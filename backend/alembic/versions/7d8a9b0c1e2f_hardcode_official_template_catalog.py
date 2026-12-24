@@ -40,7 +40,7 @@ def upgrade() -> None:
         "ALTER TABLE studies DROP CONSTRAINT IF EXISTS studies_template_id_fkey"
     ))
 
-    # Delete only the 415 known built-in rows. User-created templates have different
+    # Delete only the 416 known built-in rows. User-created templates have different
     # UUIDs and remain in the templates table. Existing study.template_id values survive.
     for record in _catalog_records():
         bind.execute(
