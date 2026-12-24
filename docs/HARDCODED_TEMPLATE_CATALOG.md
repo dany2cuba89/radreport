@@ -70,7 +70,7 @@ que existen exactamente 410 IDs únicos y cuatro secciones por registro.
 ## Auditoría clínica externa
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-A fecha de esta revisión se han trabajado 24 registros: 10 MG, 2 PT-FDG, 5 CT abdominales y 7 CT torácicos.
-Los 386 registros restantes aún requieren cotejo individual; los protocolos paraguas inactivos
+A fecha de esta revisión se han trabajado 27 registros: 10 MG, 2 PT-FDG, 5 CT abdominales, 7 CT torácicos y 3 CT cardíacos.
+Los 383 registros restantes aún requieren cotejo individual; los protocolos paraguas inactivos
 también requieren revisión para decidir si se eliminan, conservan como históricos o se sustituyen
 por protocolos separados. La integración en código no equivale a validación clínica.
