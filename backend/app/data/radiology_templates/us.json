@@ -276,19 +276,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía de Cadera Infantil (Graf)",
+    "name": "Ecografía de Cadera Infantil (Displasia del Desarrollo — Graf y Estabilidad Dinámica)",
     "modality": "US",
     "id": "dbbf2b80-3554-4ece-b2b6-2418af1fa90a",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Ecografía de caderas en lactantes (detección DDH)",
+    "description": "Evaluación ecográfica de displasia del desarrollo de la cadera en lactantes. Diferencia la clasificación morfológica estática de Graf de la evaluación dinámica de estabilidad; la edad, osificación y calidad del plano condicionan la interpretación.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de cadera infantil con sonda lineal 7-12 MHz, en decúbito supino o lateral con cadera en flexión y rotación neutra. Plano coronal estándar (porción media del acetábulo, con labrum, ilíaca recta y trípode cartilaginoso visibles); se miden ángulos alfa y beta y se evalúan cobertura femoral y estabilidad con Barlow y Ortolani; ambas caderas en menores de 6 meses.",
+        "placeholder": "Registrar edad cronológica y corregida, sexo, presentación podálica, antecedentes familiares, examen físico e indicación; consignar tratamiento ortopédico si existe. Para Graf, paciente en decúbito lateral, cadera en posición neutra y plano coronal estándar reproducible con ilion recto, techo acetabular, labrum y punto de transición cartilaginoso identificables. Obtener imágenes independientes de ambas caderas, medir ángulo alfa y beta sobre plano técnicamente válido y clasificar según edad y criterios Graf. Añadir evaluación dinámica en plano apropiado con maniobra de estrés suave y documentada si está indicada; no confundir maniobras clínicas de Barlow/Ortolani con medición estática Graf. En lactantes mayores con osificación avanzada, valorar si la ecografía sigue siendo adecuada o si corresponde radiografía.",
         "order": 0
       },
       {
@@ -296,7 +296,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cadera [derecha/izquierda]: ángulo alfa de [ ]°, ángulo beta de [ ]°, cobertura femoral de [ ]%, [ ] de la porción acetabular cartilaginosa. [ ] signos de desplazamiento dinámico con Barlow/Ortolani. Clasificación Graf [I/IIa/IIb/IIc/IId/III/IV]. Cadera contralateral [ ] con alfa de [ ]° y beta de [ ]° (Graf [ ]). Núcleo epifisario [presente/ausente].",
+        "placeholder": "Cadera derecha: calidad/plano [ ], alfa [ ]°, beta [ ]° si medible, tipo Graf [ ], subgrupo IIa+/IIa− según edad [ ], centrado de cabeza [ ], labrum [ ], techo óseo/cartilaginoso [ ]. Cadera izquierda: mismos parámetros [ ]. Evaluación dinámica [no realizada/estable/inestabilidad con estrés suave], dirección del desplazamiento [ ], reproducibilidad [ ]. Cobertura femoral [ ] solo si se midió mediante método definido, sin mezclarla con los ángulos Graf. Edad al examen [ ], edad corregida [ ], factores de riesgo [ ], limitaciones [ ].",
         "order": 1
       },
       {
@@ -304,7 +304,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cadera [ ] clasificada como Graf [ ] [normal/inmadura/displasia leve/displasia grave/luxación]. Cadera contralateral Graf [ ]. Estabilidad [conservada/alterada].",
+        "placeholder": "Clasificación morfológica Graf por lado [ ]. Estabilidad dinámica [ ]. Diferenciar inmadurez fisiológica dependiente de edad de displasia persistente; no asignar tipo Graf si el plano no cumple criterios técnicos o la edad/ossificación limita la clasificación. No concluir estabilidad solo por una medición estática ni displasia solo por maniobra clínica.",
         "order": 2
       },
       {
@@ -312,7 +312,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "El cribado ecográfico suele diferirse hasta alrededor de las 6 semanas para reducir falsos positivos por inmadurez fisiológica, salvo examen físico anormal u otra indicación clínica. La elección entre control ecográfico, radiografía y valoración ortopédica depende de edad, clasificación completa, estabilidad y protocolo local. No indicar arnés, tratamiento ni intervalos automáticos desde el informe; derivar con prontitud si hay luxación o inestabilidad significativa.",
         "order": 3
       }
     ],
@@ -736,19 +736,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecocardiograma Neonatal / Pediátrico (Cardiopatías Congénitas, Shunts, Hipertensión Pulmonar)",
+    "name": "Ecocardiograma Transtorácico Completo Pediátrico y de Cardiopatías Congénitas",
     "modality": "US",
     "id": "99b4d620-11ba-45f8-94b9-4bd64935b63c",
     "body_part": "CARDÍACA PEDIÁTRICA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecocardiograma Neonatal / Pediátrico (Cardiopatías Congénitas, Shunts, Hipertensión Pulmonar)",
+    "description": "Evaluación anatómica y hemodinámica integral mediante abordaje segmentario secuencial en neonatos, lactantes, niños y adolescentes. No sustituye ni debe confundirse con ecocardiografía neonatal dirigida (TNE) o POCUS limitado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma pediátrico con sonda sectorial de 5-8 MHz (neonatos) o 3-8 MHz (niños) en decúbito supino/lateral; ventanas subcostal, paraesternal, apical y suprasternal adaptadas a la edad; modo M, bidimensional, Doppler color y espectral; evaluación de shunts con Doppler pulsado/color y cálculo de presiones pulmonares.",
+        "placeholder": "Indicación y pregunta clínica [ ]. Edad cronológica/gestacional, edad corregida en prematuro, peso [ ], talla [ ], superficie corporal [ ], FC, PA, saturación y soporte respiratorio/hemodinámico [ ]. Transductores adaptados al tamaño y ventanas subcostal, paraesternal, apical, suprasternal y derechas según anatomía. Registrar imágenes y barridos completos 2D, M-mode cuando útil, Doppler color, pulsado y continuo; TDI, strain o 3D solo si indicados. Aplicar análisis segmentario secuencial: situs visceral/atrial, posición y eje cardíaco, retorno venoso sistémico y pulmonar, conexiones AV y VA, morfología y tamaño de cámaras, septos, válvulas, tractos de salida, grandes arterias, arco aórtico, coronarias cuando la pregunta lo requiera y pericardio. Usar referencias y puntuaciones Z pediátricas validadas para edad/tamaño; documentar método y nomograma.",
         "order": 0
       },
       {
@@ -756,7 +756,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs solitus. Aurículas y ventrículos de tamaño [normal para edad], FEVI [65%]. Foramen oval [permeable con shunt izquierda-derecha mínimo / cerrado]. Septo interventricular [íntegro / CIV perimembranosa 4 mm con shunt restrictivo Vmax 4 m/s]. Ductus arterioso [permeable con shunt izquierdo-derecho / constricto]. Válvulas [normales]; gradiente pulmonar [normal]. PSAP estimada [25 mmHg] por regurgitación tricúspide [sin HTP / presiones sistémicas]. Coartación [ausente].",
+        "placeholder": "Situs/posición [ ]; conexiones venosas sistémicas [ ] y pulmonares [ ]; concordancia/discordancia AV [ ] y VA [ ]; relaciones ventriculoarteriales [ ]. Aurículas y septo interauricular: foramen oval permeable vs defecto septal [ ], dirección/velocidad del shunt [ ]. Ventrículos: dimensiones, Z-scores, geometría y función sistólica/diastólica [ ]; FEVI por método [ ] solo si aplicable. Septo interventricular [integridad/defecto, localización, dimensiones, gradiente y dirección del shunt]. Válvulas AV y semilunares: morfología, estenosis/insuficiencia, gradientes y regurgitación [ ]. Tractos de salida [ ]; aorta y arco [ ]; ductus arterioso [diámetro, dirección/velocidad, contexto de transición neonatal]; arterias pulmonares [ ]; coronarias [si evaluadas]. Presión pulmonar estimada: método, señal TR, presión auricular derecha asumida/estimada, gradientes y limitaciones [ ]; no estimable si señal insuficiente. Función VD/VI, TAPSE/otros índices con referencias pediátricas [ ]. Pericardio/pleura [ ]. Estudios previos y cambios [ ].",
         "order": 1
       },
       {
@@ -764,7 +764,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Corazón pediátrico [normal / CIV restrictiva / persistencia de ductus arterioso con shunt izquierda-derecha]; función biventricular conservada; sin hipertensión pulmonar significativa.",
+        "placeholder": "Ecocardiograma pediátrico [normal / anomalías segmentarias descritas]. Resumen secuencial de situs, conexiones, anatomía septal, válvulas, tractos de salida, grandes vasos y función ventricular [ ]. Lesiones/shunts con repercusión hemodinámica [ ]. Presión pulmonar [estimada por método y limitaciones/no estimable]. Las dimensiones se interpretan con Z-scores y referencias apropiadas; no aplicar umbrales adultos ni valores normales fijos a todas las edades.",
         "order": 2
       },
       {
@@ -772,7 +772,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si se sospecha cardiopatía congénita compleja, hipertensión pulmonar o lesión crítica, asegurar revisión por cardiología pediátrica. TNE se reserva a evaluación fisiológica/hemodinámica neonatal especializada y cPOCUS es limitado: no usarlo como cribado ni como sustituto de ecocardiograma diagnóstico completo. No inferir hipertensión pulmonar solo por una cifra aislada ni generar tratamiento o seguimiento automático.",
         "order": 3
       }
     ],
@@ -879,7 +879,7 @@
     "id": "06fcea36-5c5e-44f7-84b4-76bf63980d95",
     "body_part": "FONTANELA",
     "version": "1.0",
-    "description": "Ecografía cerebral neonatal por fontanela anterior",
+    "description": "Plantilla histórica general de ecografía transfontanelar, retirada del selector por solapamiento con el protocolo completo de neurosonografía neonatal e infantil. Se conserva su UUID para informes previos.",
     "sections": [
       {
         "id": "technique",
@@ -902,7 +902,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transfontanelar neonatal [normal, sin evidencia de hemorragia, leucomalacia ni dilatación ventricular] o [hemorragia intraventricular grado Papile I-IV / leucomalacia periventricular / hidrocefalia con índice de Levene de [ ]].",
+        "placeholder": "Plantilla histórica retirada del selector. Para nuevos estudios utilizar Neurosonografía neonatal e infantil (protocolo completo y seguimiento).",
         "order": 2
       },
       {
@@ -914,25 +914,25 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Transfontanelar Neonatal (Hemorragia Intraventricular, Leucomalacia, Hidrocefalia)",
+    "name": "Neurosonografía Neonatal e Infantil (Hemorragia, Ventriculomegalia, Sustancia Blanca y Fosa Posterior)",
     "modality": "US",
     "id": "ed0d12de-922e-410f-ac8f-3b741cea0bcd",
     "body_part": "FONTANELA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Transfontanelar Neonatal (Hemorragia Intraventricular, Leucomalacia, Hidrocefalia)",
+    "description": "Estudio craneal por fontanelas en neonatos y lactantes para evaluación anatómica, hemorragia, tamaño ventricular, lesión de sustancia blanca y fosa posterior; permite seguimiento seriado según edad gestacional y cronológica. El Doppler se reserva para indicaciones definidas.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio transfontanelar en prematuro con sonda sectorial 8-12 MHz en fontanela anterior y, si es permeable, mastoidea; planos coronales seriados (Monro, tálamo-caudado, frontal, occipital) y sagitales de línea media y parasagitales; se clasifica la hemorragia intraventricular según Papile y se buscan leucomalacia periventricular y dilatación ventricular (índice de Levene).",
+        "placeholder": "Ecografía craneal con transductor sectorial/microconvexo de frecuencia apropiada y lineal de alta frecuencia para estructuras superficiales. Ventana anterior: barridos coronales completos anterior-posterior y sagitales medios/parasagitales bilaterales; añadir ventanas mastoideas para fosa posterior/cerebelo y posterior para astas occipitales cuando estén disponibles e indicadas. Documentar edad gestacional al nacer, edad posmenstrual/cronológica, peso, indicación, estudios previos y ventanas obtenidas. Evaluar matriz germinal, surcos caudotalámicos, ventrículos, plexos coroideos, línea media, parénquima, sustancia blanca periventricular, ganglios basales, tálamos, cuerpo calloso visible y fosa posterior. Doppler color/espectral solo con pregunta clínica concreta; registrar vaso, sitio y parámetros.",
         "order": 0
       },
       {
@@ -940,7 +940,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Surcos germinales [ ] y plexos coroideos [ ]. Hemorragia intraventricular: [grado Papile I-II-III-IV con contenido ecogénico en asta occipital/coágulo/dilatación ], con [ ] mm de dilatación. Leucomalacia periventricular: [focos hiperecogénicos o hiperecogénicos-quísticos en región [ ]] de [ ] mm. Índice de Levene de [ ] mm. Fosa posterior [ ].",
+        "placeholder": "Calidad/ventanas [ ]. Línea media y anatomía [ ]. Matriz germinal y hemorragia: localización [ ], lado [ ], extensión intraventricular [ ], dilatación ventricular [ ]; clasificar con sistema acordado y distinguir hemorragia intraventricular de infarto hemorrágico periventricular (PVHI), sin denominar este último simplemente grado IV. Ventrículos: índice de Levene [ ] mm por lado, ancho del asta anterior [ ] mm, distancia tálamo-occipital [ ] mm y percentiles/umbrales según edad gestacional y protocolo [ ]. Sustancia blanca: ecogenicidad focal/difusa, simetría, persistencia y evolución; quistes periventriculares [ ]. Fosa posterior/cerebelo [ ]. Doppler [no realizado/vaso, PSV, EDV, IR y contexto]. Comparación con fecha/estudio previo [ ]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -948,7 +948,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hemorragia intraventricular grado [Papile ] [sin/con dilatación ventricular poshemorrágica]. [Leucomalacia periventricular quística / en evolución / ausente]. [Hidrocefalia poshemorrágica con índice de Levene de [ ]].",
+        "placeholder": "Neurosonografía [sin anomalías detectables en ventanas evaluadas / hallazgos descritos]. Hemorragia [localización y extensión], con/sin dilatación ventricular. Tamaño ventricular [mediciones y tendencia]. Alteración de sustancia blanca [descripción]; no diagnosticar leucomalacia periventricular únicamente por hiperecogenicidad aislada en un examen temprano. Fosa posterior [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -956,7 +956,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "El seguimiento de prematuros debe ajustarse a edad gestacional, factores de riesgo, cronología y protocolo neonatal; no generar calendario automático para todos. Si hay ventriculomegalia progresiva, hemorragia significativa o lesión parenquimatosa, comunicar oportunamente al equipo neonatal y considerar evaluación seriada/neuroespecializada. La ecografía no excluye lesiones corticales o de sustancia blanca sutiles; RM se considera según indicación clínica. Minimizar exposición acústica y usar Doppler solo si aporta información clínica.",
         "order": 3
       }
     ],
