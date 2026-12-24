@@ -982,3 +982,30 @@ La cuantificación de calcio valvular sin contraste queda como componente opcion
 4. ACR–ACNM–SNMMI–SPR, *Practice Parameter for Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy*: protocolos separados para sangrado digestivo y Meckel, así como técnicas digestivas específicas. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
 
 **Límite:** esta tanda no valida todavía las plantillas de infección/inflamación, hígado/bazo, oncología ni terapias metabólicas. Se mantienen en revisión; no se consideran aprobadas por haber permanecido activas.
+
+
+## Tanda 31 — CR: retirada de duplicados exactos
+
+**Resultado:** 14 registros CR duplicados exactos se marcaron inactivos para nuevos estudios. No se eliminaron ni se fusionaron UUID: cada registro histórico permanece disponible para compatibilidad. El contenido de las secciones de cada par se comparó campo por campo; solo se desactivó el duplicado cuando las cuatro secciones y sus placeholders eran idénticos y el nombre correspondía al mismo examen.
+
+### Duplicados retirados
+- Columna cervical: `d692de32-60d5-476b-96b8-bd2a71a70943` → `a33d93bb-071f-4b6d-8eff-664c4a616cee`.
+- Columna dorsal: `bc5a8eb9-9e5e-416d-b86b-e2bcf2cbff71` → `a181ce5d-6d27-41c5-8ed7-b95aba359fbf`.
+- Columna lumbar: `add65634-de09-4417-afc1-bbdc476b488e` → `8abc3ff0-6958-4866-bcde-fccdd2f7c825`.
+- Columna lumbosacra: `6cda0380-b15b-49e0-a57d-31c41b49c746` → `ee08946c-9d41-4c1e-a3ce-ffc64ddb46d8`.
+- Costillas: `1d8a7550-69b3-418b-965b-e10b12315b52` → `b47e3489-0a69-4e42-8573-ea5677b91db5`.
+- Mastoides: `ea00cfe1-f6e4-441e-86f6-7d7130b0a22e` → `2c6e5d2c-a0ed-45fe-99b7-fe5ae6a61ca9`.
+- Pelvis AP: `5d5cfd5a-8163-432a-a328-ecf054508cac` → `26fda4b0-73b4-45be-a0f7-ab87847abe5c`.
+- Hombro: `d9b5afb0-5fe8-4ad6-b418-40636802902e` → `fba69f10-3f15-4a06-820d-fe12433d3819`.
+- Pie: `ed89197b-1104-4e10-b446-dd5c47a9dc06` → `fe22a51e-7ad6-4e52-a79f-55f0b8df9410`.
+- Tobillo: `773171fd-c17f-4e61-8791-258721c01b70` → `5ca1e76b-86a2-40a0-b1b8-ab856a4dd474`.
+- Angiografía aorto-ilio-fémoro-poplítea: `16870860-78d1-48b4-9fe6-1413d662d32b` → `61e51638-b257-455e-8424-a521504e0296`.
+- Cavernosografía/cavernosometría: `192e4dc7-d4bf-4f9a-940c-e7e91cc08ebb` → `de928483-be4b-4be0-a667-39589f5b3306`.
+- Faloarteriografía: `39e76511-238c-401e-8083-c9449f91a544` → `2e8635f3-37d3-4166-ab8d-a64e3cf4e83e`.
+- Linfangiografía: `97156fe8-1d1a-4305-82ce-b4fa5719337d` → `02b045b8-e65e-4b27-911d-e9a3d72727df`.
+
+### Criterio de control
+No se desactivaron por coincidencia de texto las exploraciones que representan proyecciones o preguntas clínicas diferentes (por ejemplo, abdomen supino, abdomen erecto, serie abdominal, KUB y serie obstructiva pediátrica). El parámetro ACR–SAR–SPR confirma que el estudio abdominal puede ser una proyección supina, una proyección de haz horizontal o combinaciones según la indicación; no deben colapsarse en un único protocolo genérico.
+Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Radiography*. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=163&ReleaseId=2
+
+**Pendiente:** los grupos con placeholders idénticos pero nombres que representan alcances diferentes (p. ej., mano vs. mano/muñeca, rodilla con diferentes proyecciones, tórax especial, densitometría y procedimientos intervencionistas) no se desactivaron automáticamente; requieren cotejo de indicación y protocolo.
