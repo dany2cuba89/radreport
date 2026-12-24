@@ -2016,27 +2016,27 @@
   },
   {
     "id": "e21a6a10-9c3d-4a5b-8f21-001000000002",
-    "name": "Gammagrafía para Divertículo de Meckel",
+    "name": "Gammagrafía para Divertículo de Meckel (Mucosa Gástrica Ectópica)",
     "modality": "NM",
     "body_part": "INTESTINO DELGADO",
     "version": "1.0",
-    "description": "Detección de mucosa gástrica ectópica funcionante mediante Tc-99m pertecnetato; no es un estudio de localización de sangrado activo.",
+    "description": "Detección de mucosa gástrica ectópica funcionante mediante 99mTc-pertecnetato. No localiza por sí misma un episodio de sangrado activo; la gammagrafía con eritrocitos marcados responde a esa pregunta.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Tc-99m pertecnetato IV con imágenes dinámicas abdominales, habitualmente durante 30–60 min según protocolo; registrar preparación, fármacos y maniobras complementarias utilizadas."
+        "text": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo. Documentar ayuno (habitualmente 3–4 h si es posible), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón) y su justificación; no es obligatorio ni universal. Adquisición dinámica inmediata: fase de flujo inicial y después imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min solo si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. No usar perclorato antes del trazador."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir aparición, localización, intensidad y evolución temporal de foco de captación ectópica respecto al estómago; documentar actividad urinaria/intestinal y limitaciones. No llamar Meckel positivo a cualquier foco sin patrón temporal/anatómico compatible."
+        "text": "Describir la aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o dentro de los primeros 5–10 min), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa pequeña o factores técnicos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Hallazgos compatibles / no compatibles / estudio indeterminado] con mucosa gástrica ectópica funcionante. Un estudio negativo no excluye todo divertículo de Meckel."
+        "text": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica. Si existe sangrado activo, considerar que la gammagrafía con eritrocitos marcados responde a una pregunta distinta."
+        "text": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar vistas adicionales, vaciamiento vesical o SPECT/CT según protocolo."
       }
     },
     "sections": [
@@ -2045,7 +2045,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tc-99m pertecnetato IV con imágenes dinámicas abdominales, habitualmente durante 30–60 min según protocolo; registrar preparación, fármacos y maniobras complementarias utilizadas.",
+        "placeholder": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo. Documentar ayuno (habitualmente 3–4 h si es posible), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón) y su justificación; no es obligatorio ni universal. Adquisición dinámica inmediata: fase de flujo inicial y después imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min solo si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. No usar perclorato antes del trazador.",
         "order": 0
       },
       {
@@ -2053,7 +2053,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir aparición, localización, intensidad y evolución temporal de foco de captación ectópica respecto al estómago; documentar actividad urinaria/intestinal y limitaciones. No llamar Meckel positivo a cualquier foco sin patrón temporal/anatómico compatible.",
+        "placeholder": "Describir la aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o dentro de los primeros 5–10 min), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa pequeña o factores técnicos.",
         "order": 1
       },
       {
@@ -2061,7 +2061,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Hallazgos compatibles / no compatibles / estudio indeterminado] con mucosa gástrica ectópica funcionante. Un estudio negativo no excluye todo divertículo de Meckel.",
+        "placeholder": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor.",
         "order": 2
       },
       {
@@ -2069,7 +2069,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Si existe sangrado activo, considerar que la gammagrafía con eritrocitos marcados responde a una pregunta distinta.",
+        "placeholder": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar vistas adicionales, vaciamiento vesical o SPECT/CT según protocolo.",
         "order": 3
       }
     ],
@@ -2081,27 +2081,27 @@
   },
   {
     "id": "e21a6a10-9c3d-4a5b-8f21-001000000003",
-    "name": "Gammagrafía de Sangrado Digestivo",
+    "name": "Gammagrafía de Sangrado Digestivo (Eritrocitos Autólogos Marcados con 99mTc)",
     "modality": "NM",
     "body_part": "GASTROINTESTINAL",
     "version": "1.0",
-    "description": "Localización de hemorragia digestiva activa/intermitente con eritrocitos autólogos marcados; independiente de la gammagrafía de Meckel.",
+    "description": "Detección y localización de sangrado gastrointestinal activo/intermitente mediante eritrocitos autólogos marcados con 99mTc. No identifica mucosa gástrica ectópica; la gammagrafía de Meckel es un estudio distinto.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Marcaje de eritrocitos autólogos con Tc-99m por método [in vivo / in vitro / modificado], actividad administrada [ ], imágenes dinámicas iniciales y seguimiento estático/continuo según protocolo. Registrar duración total y calidad del marcaje."
+        "text": "Revisar presentación y actividad del sangrado, estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación que pueda afectar el marcaje. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, calidad/eficiencia del marcaje y cualquier incidencia. El marcaje in vitro suele ofrecer la mayor eficiencia y es el método preferido cuando está disponible. Adquirir imágenes dinámicas iniciales y continuar de forma continua el mayor tiempo práctico; si no se detecta sangrado, realizar al menos 60 min de adquisición inicial. Si persiste sospecha de sangrado intermitente, imágenes adicionales pueden prolongarse hasta 24 h según protocolo y situación clínica. Documentar duración, intervalos sin adquisición, vistas y cobertura completa de abdomen y pelvis."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir primer sitio de aparición de actividad extravascular, progresión temporal y desplazamiento intraluminal; distinguir actividad vascular, urinaria y contaminación. Registrar si no se identifica sangrado durante el período de adquisición."
+        "text": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Evidencia de sangrado activo en ... / no se demuestra sangrado durante el estudio / indeterminado]. Precisar intervalo de adquisición y limitación temporal; un estudio negativo no excluye sangrado intermitente fuera del período observado."
+        "text": "[Evidencia de sangrado activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observó actividad en imágenes tardías sin documentar extravasación dinámica, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con estado hemodinámico y otros estudios. No inferir tasa de sangrado ni recomendar intervención basándose solo en la gammagrafía."
+        "text": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante. La gammagrafía localiza funcionalmente y no proporciona por sí sola una anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, tasa/patrón, disponibilidad y contexto. Si se planifican imágenes tardías, indicar claramente el intervalo y sus limitaciones."
       }
     },
     "sections": [
@@ -2110,7 +2110,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Marcaje de eritrocitos autólogos con Tc-99m por método [in vivo / in vitro / modificado], actividad administrada [ ], imágenes dinámicas iniciales y seguimiento estático/continuo según protocolo. Registrar duración total y calidad del marcaje.",
+        "placeholder": "Revisar presentación y actividad del sangrado, estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación que pueda afectar el marcaje. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, calidad/eficiencia del marcaje y cualquier incidencia. El marcaje in vitro suele ofrecer la mayor eficiencia y es el método preferido cuando está disponible. Adquirir imágenes dinámicas iniciales y continuar de forma continua el mayor tiempo práctico; si no se detecta sangrado, realizar al menos 60 min de adquisición inicial. Si persiste sospecha de sangrado intermitente, imágenes adicionales pueden prolongarse hasta 24 h según protocolo y situación clínica. Documentar duración, intervalos sin adquisición, vistas y cobertura completa de abdomen y pelvis.",
         "order": 0
       },
       {
@@ -2118,7 +2118,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir primer sitio de aparición de actividad extravascular, progresión temporal y desplazamiento intraluminal; distinguir actividad vascular, urinaria y contaminación. Registrar si no se identifica sangrado durante el período de adquisición.",
+        "placeholder": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador.",
         "order": 1
       },
       {
@@ -2126,7 +2126,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Evidencia de sangrado activo en ... / no se demuestra sangrado durante el estudio / indeterminado]. Precisar intervalo de adquisición y limitación temporal; un estudio negativo no excluye sangrado intermitente fuera del período observado.",
+        "placeholder": "[Evidencia de sangrado activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observó actividad en imágenes tardías sin documentar extravasación dinámica, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición.",
         "order": 2
       },
       {
@@ -2134,7 +2134,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con estado hemodinámico y otros estudios. No inferir tasa de sangrado ni recomendar intervención basándose solo en la gammagrafía.",
+        "placeholder": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante. La gammagrafía localiza funcionalmente y no proporciona por sí sola una anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, tasa/patrón, disponibilidad y contexto. Si se planifican imágenes tardías, indicar claramente el intervalo y sus limitaciones.",
         "order": 3
       }
     ],
@@ -2211,27 +2211,27 @@
   },
   {
     "id": "e21a6a10-9c3d-4a5b-8f21-001000000005",
-    "name": "Gammagrafía Renal Cortical (DMSA)",
+    "name": "Gammagrafía Renal Cortical (99mTc-DMSA)",
     "modality": "NM",
     "body_part": "CORTEZA RENAL",
     "version": "1.0",
-    "description": "Evaluación morfológica cortical y función renal diferencial mediante Tc-99m DMSA; no sustituye al renograma dinámico para valorar drenaje.",
+    "description": "Evaluación de distribución cortical, morfología funcional y función renal relativa mediante 99mTc-DMSA. No evalúa drenaje urinario ni sustituye al renograma dinámico.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Tc-99m DMSA IV, actividad [ ], imágenes planares y/o SPECT/CT tras el intervalo de captación definido por el protocolo local. Registrar edad, función renal y motivo del estudio."
+        "text": "Administración IV de 99mTc-DMSA; registrar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, función renal, indicación y antecedentes de infección urinaria/trauma/anomalía congénita. Adquirir imágenes planares corticales tras el intervalo de captación establecido por protocolo (habitualmente varias horas después), con proyecciones posterior y oblicuas; utilizar colimador de alta o ultra-alta resolución y pinhole cuando esté disponible. SPECT o SPECT/CT si aporta información adicional ante defectos dudosos, anatomía compleja o localización incierta, con CT de baja dosis cuando corresponda. Registrar movimiento, calidad, cobertura y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tamaño, contorno y localización de ambos riñones; distribución cortical, defectos focales de captación, cicatrices, alteraciones congénitas y función cortical diferencial. Describir si los defectos son focales o difusos y limitaciones técnicas."
+        "text": "Describir tamaño, posición, contorno y morfología renal; captación cortical global y distribución; defectos focales (número, tamaño, localización, forma y márgenes), deformidad/retracción del contorno o pérdida de volumen, heterogeneidad difusa y variantes anatómicas. Informar función cortical diferencial derecha/izquierda si el método y calidad permiten calcularla, indicando método/ROI. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz cortical madura (defecto bien delimitado asociado a adelgazamiento, pérdida de volumen o retracción). Correlacionar con ecografía para variantes como lobulación fetal o defecto de unión. No interpretar un defecto aislado como cicatriz definitiva durante infección aguda."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Distribución cortical conservada / defecto(s) cortical(es) en ... / asimetría funcional], con función diferencial derecha [ ]% e izquierda [ ]% cuando sea calculable."
+        "text": "[Distribución cortical conservada / defecto(s) cortical(es) en ... / asimetría o reducción funcional relativa], con función diferencial derecha [ ]% e izquierda [ ]% si es calculable. En contexto de infección urinaria aguda, describir defectos compatibles con afectación cortical aguda sin etiquetarlos automáticamente como cicatrices permanentes. Si se evalúan secuelas, la persistencia de defectos al menos 6 meses después de la infección apoya cicatriz; indicar incertidumbre si el intervalo es menor o no se conoce."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con antecedentes de infección urinaria, ecografía y función renal. No inferir drenaje u obstrucción a partir de DMSA."
+        "text": "Correlacionar con antecedentes y fecha de infección urinaria, clínica, ecografía y función renal. Para valorar cicatriz permanente después de pielonefritis, realizar/interpretar el estudio de seguimiento al menos 6 meses tras el episodio agudo; si el estudio se hizo durante la infección y muestra defectos, considerar control según indicación clínica para valorar resolución. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para función de drenaje utilizar renograma dinámico apropiado y para reflujo la prueba anatómica/funcional correspondiente."
       }
     },
     "sections": [
@@ -2240,7 +2240,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tc-99m DMSA IV, actividad [ ], imágenes planares y/o SPECT/CT tras el intervalo de captación definido por el protocolo local. Registrar edad, función renal y motivo del estudio.",
+        "placeholder": "Administración IV de 99mTc-DMSA; registrar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, función renal, indicación y antecedentes de infección urinaria/trauma/anomalía congénita. Adquirir imágenes planares corticales tras el intervalo de captación establecido por protocolo (habitualmente varias horas después), con proyecciones posterior y oblicuas; utilizar colimador de alta o ultra-alta resolución y pinhole cuando esté disponible. SPECT o SPECT/CT si aporta información adicional ante defectos dudosos, anatomía compleja o localización incierta, con CT de baja dosis cuando corresponda. Registrar movimiento, calidad, cobertura y limitaciones.",
         "order": 0
       },
       {
@@ -2248,7 +2248,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tamaño, contorno y localización de ambos riñones; distribución cortical, defectos focales de captación, cicatrices, alteraciones congénitas y función cortical diferencial. Describir si los defectos son focales o difusos y limitaciones técnicas.",
+        "placeholder": "Describir tamaño, posición, contorno y morfología renal; captación cortical global y distribución; defectos focales (número, tamaño, localización, forma y márgenes), deformidad/retracción del contorno o pérdida de volumen, heterogeneidad difusa y variantes anatómicas. Informar función cortical diferencial derecha/izquierda si el método y calidad permiten calcularla, indicando método/ROI. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz cortical madura (defecto bien delimitado asociado a adelgazamiento, pérdida de volumen o retracción). Correlacionar con ecografía para variantes como lobulación fetal o defecto de unión. No interpretar un defecto aislado como cicatriz definitiva durante infección aguda.",
         "order": 1
       },
       {
@@ -2256,7 +2256,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) en ... / asimetría funcional], con función diferencial derecha [ ]% e izquierda [ ]% cuando sea calculable.",
+        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) en ... / asimetría o reducción funcional relativa], con función diferencial derecha [ ]% e izquierda [ ]% si es calculable. En contexto de infección urinaria aguda, describir defectos compatibles con afectación cortical aguda sin etiquetarlos automáticamente como cicatrices permanentes. Si se evalúan secuelas, la persistencia de defectos al menos 6 meses después de la infección apoya cicatriz; indicar incertidumbre si el intervalo es menor o no se conoce.",
         "order": 2
       },
       {
@@ -2264,7 +2264,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con antecedentes de infección urinaria, ecografía y función renal. No inferir drenaje u obstrucción a partir de DMSA.",
+        "placeholder": "Correlacionar con antecedentes y fecha de infección urinaria, clínica, ecografía y función renal. Para valorar cicatriz permanente después de pielonefritis, realizar/interpretar el estudio de seguimiento al menos 6 meses tras el episodio agudo; si el estudio se hizo durante la infección y muestra defectos, considerar control según indicación clínica para valorar resolución. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para función de drenaje utilizar renograma dinámico apropiado y para reflujo la prueba anatómica/funcional correspondiente.",
         "order": 3
       }
     ],
