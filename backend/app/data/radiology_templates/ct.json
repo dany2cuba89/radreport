@@ -767,7 +767,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de perfusión cerebral (CTP) con contraste yodado en bolo (40-50 mL) a 5 mL/s, adquisición dinámica repetida durante 50-60 s sobre 3-5 cm de cráneo, postprocesado con mapas de CBF, CBV, MTT, TTP y Tmax; asociado a TAC simple y angio-TAC de polígono de Willis en el mismo estudio de ictus.",
+        "placeholder": "TAC de perfusión cerebral dinámica tras administración intravenosa de contraste yodado. Registrar equipo, cobertura anatómica en eje Z, modo de adquisición (cobertura amplia o shuttle), duración y frecuencia de muestreo, acceso/contraste/volumen/velocidad y calidad de la curva arterial/venosa según protocolo local. Documentar software y versión de posprocesamiento, mapas generados (p. ej., CBF, CBV, MTT, TTP, Tmax), método/umbrales utilizados para estimación de core e hipoperfusión y cualquier limitación. No imponer volumen, velocidad, cobertura ni umbrales universales: dependen del equipo, software validado y protocolo institucional. La TAC simple y la angio-TAC son adquisiciones complementarias y deben describirse solo si se realizaron.",
         "order": 0
       },
       {
@@ -775,7 +775,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Mapas de perfusión: [área de tejido hipoperfundido con Tmax >6 s y MTT prolongado de ... mL en territorio de ACM derecha / área de núcleo con CBF <30% y CBV reducido de ... mL / core ... mL y penumbra ... mL, mismatch ratio ... / perfusión simétrica sin defecto]. ASPECTS en TAC simple ... . Angio-TAC: [oclusión de M1 derecha / sin oclusión de gran vaso]. Parénquima sin hemorragia. No efecto de masa significativo.",
+        "placeholder": "Calidad técnica: [diagnóstica / limitada por movimiento, bolo, bajo gasto, cobertura incompleta u otra causa]. Cobertura: [...]. Posprocesamiento: [software/versión]. Mapas disponibles: [...]. Describir alteraciones de CBF, CBV, MTT/TTP/Tmax y su distribución territorial. Si el software proporciona segmentación, consignar volumen estimado de core, tejido hipoperfundido, mismatch y umbrales exactos empleados; indicar método/software y advertir limitaciones. Valorar simetría, retraso de llegada del bolo, artefactos y posible truncamiento de curvas. No trasladar ASPECTS desde CTP: si se realizó TAC simple, su evaluación parenquimatosa se informa por separado. No asumir que CTA oclusiva forma parte de esta adquisición.",
         "order": 1
       },
       {
@@ -783,7 +783,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Ictus isquémico agudo con oclusión de ACM ...; core ... mL y penumbra ... mL, favorable para reperfusión (mismatch >1,8) / perfusión cerebral sin déficit significativo / ictus establecido sin penumbra]. ASPECTS ...",
+        "placeholder": "Resumir si existe defecto de perfusión, territorio y extensión; consignar volúmenes y mismatch únicamente cuando el posprocesamiento sea técnicamente válido, con umbrales/software identificados. Expresar limitaciones por movimiento, bajo gasto, retraso del bolo, cobertura o artefactos. No convertir los mapas en una decisión terapéutica automática ni calificar por sí solos al paciente como candidato/no candidato a reperfusión. ASPECTS corresponde a la TAC simple y debe informarse por separado.",
         "order": 2
       },
       {
@@ -911,7 +911,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de cráneo con contraste yodado intravenoso (80-100 mL a 2-3 mL/s, adquisición a los 60-90 s) sin fase simple previa cuando ya se dispone de TAC basal, cortes de 0,625-1 mm, reconstrucciones MPR y ventana cerebral y ósea; se evalúan lesiones captantes, meninges, senos durales y órbitas.",
+        "placeholder": "TAC de cráneo con contraste yodado intravenoso para una pregunta clínica seleccionada. Registrar si existe TAC simple previa o si se adquirió fase sin contraste adicional, dosis/volumen y concentración del contraste, fase/retardo real, cobertura y reconstrucciones. No asumir que una adquisición venosa optimizada se realizó: ante sospecha de trombosis de senos venosos, solicitar/protocolizar CTV dedicada o venografía-RM. No imponer volumen, velocidad ni retardo universales.",
         "order": 0
       },
       {
@@ -919,7 +919,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Se identifica [lesión intraaxial con realce heterogéneo de ... mm en ... / realce anular con necrosis central / lesión extraaxial con cola dural / engrosamiento y realce meníngeo difuso / realce nodular ependimario / trombosis de seno sagital superior con defecto de repleción]. Edema vasogénico perilesional [leve/moderado/severo] con desviación de línea media ... mm. Ventrículos [simétricos / comprimidos]. No se observa captación fuera de ... . Órbitas y senos paranasales sin extensión. [No hemorragia aguda].",
+        "placeholder": "Describir parénquima, espacios extraaxiales, sistema ventricular, meninges, lesiones y patrón de realce, con localización, dimensiones y efecto de masa. Señalar fase adquirida y limitaciones. Evaluar órbitas, senos paranasales y calota solo en la cobertura incluida. No afirmar permeabilidad ni excluir trombosis de senos durales con una TAC craneal contrastada convencional; la valoración venosa requiere CTV/MRV dedicada. No dejar hallazgos normales precargados.",
         "order": 1
       },
       {
@@ -927,7 +927,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC con contraste con lesión captante ... compatible con tumor primario / metástasis / meningioma / meningitis / trombosis de seno ...]. [Diagnóstico diferencial y necesidad de RMN].",
+        "placeholder": "Síntesis de los hallazgos demostrables en la fase adquirida, con localización, dimensiones, realce y complicaciones. Si la pregunta clínica es trombosis venosa cerebral, indicar que una TAC contrastada convencional no sustituye la CTV/MRV y describir solo signos indirectos efectivamente visibles.",
         "order": 2
       },
       {
@@ -3096,5 +3096,53 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "name": "Venografía-TAC intracraneal (CTV de senos venosos)",
+    "modality": "CT",
+    "id": "f1a0c003-0001-4000-8000-000000000001",
+    "body_part": "VASCULAR VENOSA CEREBRAL",
+    "version": "1.0",
+    "description": "Estudio venoso intracraneal dedicado para sospecha de trombosis de senos durales o venas cerebrales; distinto de TAC craneal contrastada convencional y de Angio-TAC arterial.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Venografía-TAC intracraneal tras contraste yodado IV, con adquisición temporizada para opacificación venosa. Registrar cobertura (desde vértex hasta base de cráneo y bulbos yugulares; extensión cervical si se incluyó), fase/retardo real, agente/volumen/velocidad, parámetros de adquisición, reconstrucciones MPR/MIP/VR y calidad de opacificación. Puede asociarse a TAC simple para valorar hemorragia, infarto o signos indirectos; consignar si se realizó. No usar una fase arterial de CTA como sustituto de CTV.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Valorar opacificación y calibre del seno sagital superior, senos recto y transversos, sigmoideos, confluencia, bulbos yugulares y sistema venoso profundo; describir venas corticales cuando sean evaluables y estén incluidas. Identificar defectos de repleción, ausencia/asimetría de opacificación, extensión, oclusión parcial/completa y circulación colateral. Diferenciar variantes anatómicas (p. ej., hipoplasia/aplasia de seno transverso), granulaciones aracnoideas y artefactos de mezcla/temporización. Describir edema, infarto venoso, hemorragia o congestión si la TAC simple/parénquima está incluido. Indicar segmentos no evaluables y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Concluir presencia/ausencia de hallazgos de trombosis venosa en los segmentos técnicamente evaluables; especificar seno/vena, extensión y grado de oclusión. Señalar variantes anatómicas y limitaciones que impidan excluir trombosis. Describir complicaciones parenquimatosas demostradas sin inferir etiología no confirmada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
   }
 ]
