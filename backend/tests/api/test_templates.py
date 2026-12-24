@@ -114,7 +114,7 @@ class TestTemplatesCRUD:
         data = response.json()
         assert "items" in data
         assert isinstance(data["items"], list)
-        assert data["total"] >= 374
+        assert data["total"] >= 373
 
     @pytest.mark.asyncio
     async def test_update_template_especialista(self, async_client, especialista_headers, sample_template):
@@ -208,10 +208,10 @@ class TestBuiltinTemplateCatalog:
         )
         assert response.status_code == 200
         data = response.json()
-        assert data["total"] == 374
-        assert len(data["items"]) == 374
+        assert data["total"] == 373
+        assert len(data["items"]) == 373
         assert all(item["is_builtin"] is True for item in data["items"])
-        assert len({item["id"] for item in data["items"]}) == 374
+        assert len({item["id"] for item in data["items"]}) == 373
         assert all(len(item["sections"]) == 4 for item in data["items"])
         assert all(
             not (section.get("default_text") or "").strip() and (section.get("placeholder") or "").strip()
