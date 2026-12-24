@@ -2419,28 +2419,28 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Gammagrafía con Leucocitos Autólogos Marcados (In-111 / Tc-99m HMPAO)",
+    "name": "Gammagrafía con Leucocitos Autólogos Marcados (111In-Oxina o 99mTc-HMPAO)",
     "modality": "NM",
     "id": "f1a0c005-0001-4000-8000-000000000001",
     "body_part": "INFECCIÓN / INFLAMACIÓN",
     "version": "1.0",
-    "description": "Localización de infección mediante leucocitos autólogos marcados; protocolo y tiempos dependen del trazador y la indicación.",
+    "description": "Localización de infección/inflamación con leucocitos autólogos. El trazador determina la biodistribución, las ventanas de adquisición y las limitaciones; In-111 y Tc-99m-HMPAO no son protocolos intercambiables.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Leucocitos autólogos marcados con [In-111 oxina / Tc-99m HMPAO]. Documentar método de marcaje, actividad administrada, control de calidad, hora de inyección y adquisiciones realizadas [tempranas / intermedias / tardías, según trazador y protocolo]. Imágenes planares y SPECT/TC de [región]; comparación con estudio medular solo si se realizó."
+        "text": "Indicación y localización sospechada [ ]. Hemograma/recuento leucocitario [ ] (un recuento bajo puede impedir marcaje adecuado); antibióticos y tratamientos recientes [ ]. Obtener sangre del propio paciente, realizar separación y marcaje celular bajo procedimiento validado y control de calidad; documentar trazador [111In-oxina / 99mTc-HMPAO], actividad, viabilidad/eficiencia si se dispone, hora de marcaje y reinyección, incidencias y verificación inequívoca de identidad del producto autólogo. Reinfundir según límites temporales validados del método; para 99mTc-HMPAO, hacerlo lo antes posible (habitualmente dentro de 1 h tras marcaje). Adquisición según trazador: 111In, imágenes tardías habitualmente 18–30 h; imágenes tempranas 1–3 h si la indicación lo requiere (p. ej. enfermedad inflamatoria intestinal). 99mTc-HMPAO, imágenes tempranas alrededor de 30–60 min, tardías 2–4 h y, cuando la indicación lo requiera, tardías 20–24 h (no extrapolar más allá de la ventana útil del Tc-99m). Registrar tiempos exactos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT si se realizó. Comparación con gammagrafía medular con coloide solo si la pregunta clínica lo justifica, especialmente para diferenciar infección ósea de médula expandida."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución fisiológica en [órganos]. Foco(s) de captación en [localización], patrón [focal / multifocal / difuso] y evolución temporal [aumenta / persiste / disminuye] entre adquisiciones. Correlación SPECT/TC: [hallazgos anatómicos]. Si se realizó estudio medular comparativo: [concordante / discordante] en [localización]."
+        "text": "Describir biodistribución fisiológica esperada según trazador, actividad vascular y medular, y focos sospechosos con localización anatómica. Comparar adquisiciones seriadas usando escala/normalización apropiada y corrección por decaimiento; indicar si existe incremento real de captación en el foco respecto a fondo y médula. Para 99mTc-HMPAO, considerar elución del trazador y excreción hepatobiliar con actividad intestinal fisiológica, que puede dificultar la valoración abdominal en imágenes tardías; para procesos abdominales/intestinales, In-111 puede ser preferible según indicación. Documentar actividad pulmonar anómala por daño celular/alteración del marcaje, distribución hepatoesplénica y calidad. En estudio osteomuscular, describir discordancia con médula si se adquirió estudio medular comparativo. Precisar limitaciones por leucopenia, marcaje deficiente, antibióticos, artefactos, contaminación de heridas o cobertura incompleta."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos [positivos / negativos / indeterminados] para infección activa en [localización]. La interpretación considera distribución, evolución temporal y correlación anatómica; no atribuir infección protésica únicamente por captación inespecífica."
+        "text": "Hallazgos [positivos / negativos / indeterminados] para acumulación de leucocitos compatible con infección/inflamación activa en [localización], basados en distribución, evolución temporal, comparación con médula cuando proceda y correlación anatómica. Explicitar trazador y ventana de adquisición. Un resultado negativo o indeterminado debe interpretarse considerando recuento leucocitario, calidad de marcaje, tratamiento y sensibilidad para la localización concreta. La captación no identifica por sí sola microorganismo ni confirma infección protésica sin criterios específicos."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica, cultivos y estudios anatómicos. Considerar aspiración/biopsia cuando esté indicada y sea factible. Si el resultado es indeterminado, recomendar modalidad complementaria según localización y contexto."
+        "text": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular o prótesis, considerar estudio medular comparativo y SPECT/CT según pregunta. En infección vascular protésica temprana, los leucocitos marcados pueden ser preferibles a FDG-PET/CT según guía/localización; no extrapolar un intervalo posquirúrgico universal a todas las prótesis. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía."
       }
     },
     "sections": [
@@ -2449,7 +2449,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Leucocitos autólogos marcados con [In-111 oxina / Tc-99m HMPAO]. Documentar método de marcaje, actividad administrada, control de calidad, hora de inyección y adquisiciones realizadas [tempranas / intermedias / tardías, según trazador y protocolo]. Imágenes planares y SPECT/TC de [región]; comparación con estudio medular solo si se realizó.",
+        "placeholder": "Indicación y localización sospechada [ ]. Hemograma/recuento leucocitario [ ] (un recuento bajo puede impedir marcaje adecuado); antibióticos y tratamientos recientes [ ]. Obtener sangre del propio paciente, realizar separación y marcaje celular bajo procedimiento validado y control de calidad; documentar trazador [111In-oxina / 99mTc-HMPAO], actividad, viabilidad/eficiencia si se dispone, hora de marcaje y reinyección, incidencias y verificación inequívoca de identidad del producto autólogo. Reinfundir según límites temporales validados del método; para 99mTc-HMPAO, hacerlo lo antes posible (habitualmente dentro de 1 h tras marcaje). Adquisición según trazador: 111In, imágenes tardías habitualmente 18–30 h; imágenes tempranas 1–3 h si la indicación lo requiere (p. ej. enfermedad inflamatoria intestinal). 99mTc-HMPAO, imágenes tempranas alrededor de 30–60 min, tardías 2–4 h y, cuando la indicación lo requiera, tardías 20–24 h (no extrapolar más allá de la ventana útil del Tc-99m). Registrar tiempos exactos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT si se realizó. Comparación con gammagrafía medular con coloide solo si la pregunta clínica lo justifica, especialmente para diferenciar infección ósea de médula expandida.",
         "order": 0
       },
       {
@@ -2457,7 +2457,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución fisiológica en [órganos]. Foco(s) de captación en [localización], patrón [focal / multifocal / difuso] y evolución temporal [aumenta / persiste / disminuye] entre adquisiciones. Correlación SPECT/TC: [hallazgos anatómicos]. Si se realizó estudio medular comparativo: [concordante / discordante] en [localización].",
+        "placeholder": "Describir biodistribución fisiológica esperada según trazador, actividad vascular y medular, y focos sospechosos con localización anatómica. Comparar adquisiciones seriadas usando escala/normalización apropiada y corrección por decaimiento; indicar si existe incremento real de captación en el foco respecto a fondo y médula. Para 99mTc-HMPAO, considerar elución del trazador y excreción hepatobiliar con actividad intestinal fisiológica, que puede dificultar la valoración abdominal en imágenes tardías; para procesos abdominales/intestinales, In-111 puede ser preferible según indicación. Documentar actividad pulmonar anómala por daño celular/alteración del marcaje, distribución hepatoesplénica y calidad. En estudio osteomuscular, describir discordancia con médula si se adquirió estudio medular comparativo. Precisar limitaciones por leucopenia, marcaje deficiente, antibióticos, artefactos, contaminación de heridas o cobertura incompleta.",
         "order": 1
       },
       {
@@ -2465,7 +2465,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [positivos / negativos / indeterminados] para infección activa en [localización]. La interpretación considera distribución, evolución temporal y correlación anatómica; no atribuir infección protésica únicamente por captación inespecífica.",
+        "placeholder": "Hallazgos [positivos / negativos / indeterminados] para acumulación de leucocitos compatible con infección/inflamación activa en [localización], basados en distribución, evolución temporal, comparación con médula cuando proceda y correlación anatómica. Explicitar trazador y ventana de adquisición. Un resultado negativo o indeterminado debe interpretarse considerando recuento leucocitario, calidad de marcaje, tratamiento y sensibilidad para la localización concreta. La captación no identifica por sí sola microorganismo ni confirma infección protésica sin criterios específicos.",
         "order": 2
       },
       {
@@ -2473,7 +2473,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, cultivos y estudios anatómicos. Considerar aspiración/biopsia cuando esté indicada y sea factible. Si el resultado es indeterminado, recomendar modalidad complementaria según localización y contexto.",
+        "placeholder": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular o prótesis, considerar estudio medular comparativo y SPECT/CT según pregunta. En infección vascular protésica temprana, los leucocitos marcados pueden ser preferibles a FDG-PET/CT según guía/localización; no extrapolar un intervalo posquirúrgico universal a todas las prótesis. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía.",
         "order": 3
       }
     ],
@@ -2489,23 +2489,23 @@
     "id": "f1a0c005-0001-4000-8000-000000000002",
     "body_part": "INFECCIÓN / INFLAMACIÓN",
     "version": "1.0",
-    "description": "Evaluación metabólica de infección o inflamación; plantilla distinta de la gammagrafía con leucocitos marcados y de PET oncológico.",
+    "description": "Evaluación metabólica de infección/inflamación. Requiere preparación y contexto clínico específicos; no equivale a PET oncológico ni confirma infección por hipermetabolismo aislado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "PET/TC con [18F]-FDG. Documentar indicación, glucemia, ayuno/preparación, actividad administrada, intervalo inyección-adquisición, cobertura anatómica y uso de contraste. Adquisición [estática / protocolo específico] con reconstrucción y corrección de atenuación; registrar estudios previos y tratamientos recientes relevantes."
+        "text": "Indicación clínica y localización sospechada [ ]. Registrar fiebre, PCR/VSG u otros marcadores, glucemia/diabetes y tratamiento, ayuno y preparación, actividad administrada, hora de inyección y comienzo de adquisición (intervalo mínimo habitual ≥60 min; preferido según protocolo, con tiempos consistentes en estudios seriados), cobertura anatómica, equipo, reconstrucción y tipo de TC [baja dosis para corrección/localización / TC diagnóstica con o sin contraste]. Documentar antibióticos y glucocorticoides (fármaco, dosis y fecha de inicio), inmunosupresión, neoplasia, quimioterapia/radioterapia, trauma, fractura, cirugía o procedimiento invasivo reciente (especialmente en las últimas 4 semanas), vacunación reciente y sitio de inyección. Si se sospecha infección/inflamación cardíaca, documentar régimen de supresión miocárdica, duración y adherencia; la preparación oncológica estándar puede ser inadecuada para esa pregunta."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución fisiológica y focos de captación [localización, patrón, intensidad/SUV cuando proceda]. Correlación con TC: [alteración anatómica, colección, erosión, material protésico, cambios posquirúrgicos]. Precisar relación temporal con cirugía, fractura o procedimiento. Diferenciar captación en partes blandas y hueso cuando sea posible."
+        "text": "Describir distribución fisiológica y focos de captación con patrón (focal, multifocal, difuso o lineal), intensidad visual y SUV solo como dato complementario, sin umbral universal. Correlacionar con TC y localizar respecto a tejidos blandos, hueso, articulaciones, prótesis, injertos, vasos, colecciones y trayectos fistulosos. Registrar captación en interfaces protésicas, heterogeneidad, extensión y signos anatómicos acompañantes; revisar imágenes PET no corregidas por atenuación si existe material metálico/artefacto. Considerar médula ósea y bazo difusamente hipermetabólicos como hallazgos indirectos inespecíficos. Distinguir inflamación estéril posquirúrgica, reparación, fractura, reacción a cuerpo extraño, vacunación y cambios por tratamiento. No equiparar SUV elevado o captación periprotésica aislada con infección."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos [compatibles / no concluyentes / no sugestivos] de proceso infeccioso/inflamatorio en [localización]. Considerar cambios posquirúrgicos, reparación tisular y otras causas de captación; no equiparar hipermetabolismo aislado con infección confirmada."
+        "text": "[Hallazgos compatibles / sospechosos pero no específicos / indeterminados / no sugestivos] de proceso infeccioso-inflamatorio en [localización]. Fundamentar en patrón y correlato anatómico, contexto temporal posquirúrgico/protésico y limitaciones. La FDG refleja metabolismo glucídico y no es específica de infección; un resultado negativo tampoco excluye enfermedad cuando la preparación, tratamiento o sensibilidad de la localización limitan el estudio."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica, laboratorio y microbiología. Dirigir muestreo al foco cuando esté indicado. En prótesis o cirugía reciente, interpretar con cautela y conforme al protocolo específico de la localización."
+        "text": "Correlacionar con microbiología, laboratorio, evolución y criterios diagnósticos específicos de la localización (p. ej. prótesis articular o injerto vascular). En cirugía reciente, interpretar con cautela y utilizar criterios/ventanas propios de la indicación; para infección de injerto vascular, la FDG-PET/CT se interpreta con especial cautela en fase posoperatoria temprana y los leucocitos marcados pueden ser preferibles durante los primeros meses según guía. Dirigir muestreo a un foco accesible cuando esté clínicamente indicado. No recomendar antibióticos, cirugía ni biopsia de forma automática por captación aislada."
       }
     },
     "sections": [
@@ -2514,7 +2514,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "PET/TC con [18F]-FDG. Documentar indicación, glucemia, ayuno/preparación, actividad administrada, intervalo inyección-adquisición, cobertura anatómica y uso de contraste. Adquisición [estática / protocolo específico] con reconstrucción y corrección de atenuación; registrar estudios previos y tratamientos recientes relevantes.",
+        "placeholder": "Indicación clínica y localización sospechada [ ]. Registrar fiebre, PCR/VSG u otros marcadores, glucemia/diabetes y tratamiento, ayuno y preparación, actividad administrada, hora de inyección y comienzo de adquisición (intervalo mínimo habitual ≥60 min; preferido según protocolo, con tiempos consistentes en estudios seriados), cobertura anatómica, equipo, reconstrucción y tipo de TC [baja dosis para corrección/localización / TC diagnóstica con o sin contraste]. Documentar antibióticos y glucocorticoides (fármaco, dosis y fecha de inicio), inmunosupresión, neoplasia, quimioterapia/radioterapia, trauma, fractura, cirugía o procedimiento invasivo reciente (especialmente en las últimas 4 semanas), vacunación reciente y sitio de inyección. Si se sospecha infección/inflamación cardíaca, documentar régimen de supresión miocárdica, duración y adherencia; la preparación oncológica estándar puede ser inadecuada para esa pregunta.",
         "order": 0
       },
       {
@@ -2522,7 +2522,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución fisiológica y focos de captación [localización, patrón, intensidad/SUV cuando proceda]. Correlación con TC: [alteración anatómica, colección, erosión, material protésico, cambios posquirúrgicos]. Precisar relación temporal con cirugía, fractura o procedimiento. Diferenciar captación en partes blandas y hueso cuando sea posible.",
+        "placeholder": "Describir distribución fisiológica y focos de captación con patrón (focal, multifocal, difuso o lineal), intensidad visual y SUV solo como dato complementario, sin umbral universal. Correlacionar con TC y localizar respecto a tejidos blandos, hueso, articulaciones, prótesis, injertos, vasos, colecciones y trayectos fistulosos. Registrar captación en interfaces protésicas, heterogeneidad, extensión y signos anatómicos acompañantes; revisar imágenes PET no corregidas por atenuación si existe material metálico/artefacto. Considerar médula ósea y bazo difusamente hipermetabólicos como hallazgos indirectos inespecíficos. Distinguir inflamación estéril posquirúrgica, reparación, fractura, reacción a cuerpo extraño, vacunación y cambios por tratamiento. No equiparar SUV elevado o captación periprotésica aislada con infección.",
         "order": 1
       },
       {
@@ -2530,7 +2530,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [compatibles / no concluyentes / no sugestivos] de proceso infeccioso/inflamatorio en [localización]. Considerar cambios posquirúrgicos, reparación tisular y otras causas de captación; no equiparar hipermetabolismo aislado con infección confirmada.",
+        "placeholder": "[Hallazgos compatibles / sospechosos pero no específicos / indeterminados / no sugestivos] de proceso infeccioso-inflamatorio en [localización]. Fundamentar en patrón y correlato anatómico, contexto temporal posquirúrgico/protésico y limitaciones. La FDG refleja metabolismo glucídico y no es específica de infección; un resultado negativo tampoco excluye enfermedad cuando la preparación, tratamiento o sensibilidad de la localización limitan el estudio.",
         "order": 2
       },
       {
@@ -2538,7 +2538,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, laboratorio y microbiología. Dirigir muestreo al foco cuando esté indicado. En prótesis o cirugía reciente, interpretar con cautela y conforme al protocolo específico de la localización.",
+        "placeholder": "Correlacionar con microbiología, laboratorio, evolución y criterios diagnósticos específicos de la localización (p. ej. prótesis articular o injerto vascular). En cirugía reciente, interpretar con cautela y utilizar criterios/ventanas propios de la indicación; para infección de injerto vascular, la FDG-PET/CT se interpreta con especial cautela en fase posoperatoria temprana y los leucocitos marcados pueden ser preferibles durante los primeros meses según guía. Dirigir muestreo a un foco accesible cuando esté clínicamente indicado. No recomendar antibióticos, cirugía ni biopsia de forma automática por captación aislada.",
         "order": 3
       }
     ],
