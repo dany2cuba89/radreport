@@ -496,3 +496,58 @@ Se detectó que cuatro definiciones PET/CT estaban guardadas dentro del archivo 
 5. SAR — User Guide to the Rectal MR Synoptic Report: documentación de MRF, EMVI, ganglios y depósitos tumorales. https://abdominalradiology.org/wp-content/uploads/2024/05/s00261-022-03578-2-2.pdf
 
 **Nota de alcance:** quedan pendientes 62 definiciones MR adicionales, incluyendo RM cerebral, columna, articulaciones, cardíaca, mama, pelvis ginecológica/MSK, espectroscopía, vascular, órbitas, glándulas salivales, ATM y otros protocolos.
+
+
+## Tanda 14 — RM cerebral: rutina, ictus, epilepsia, EM, tumor, demencia y LCR (MR)
+
+**Resultado:** 9 plantillas activas revisadas, una cisternografía nueva añadida y una plantilla paraguas desactivada.
+
+| ID | Plantilla tras la revisión | Resultado |
+|---|---|---|
+| `036d461f-e063-4b59-9619-caf09aacc9a3` | RM cerebral simple de rutina | Se eliminan hallazgos normales precargados, afirmaciones de permeabilidad venosa y seguimientos genéricos. |
+| `44c0ec85-c107-45bd-b0b4-030b11fee599` | RM cerebral con contraste (meninges/pares craneales/lesión) | Se exige secuencia pre y postcontraste y se separa de MRA/MRV; no se atribuye histología por realce. |
+| `8fa79cf2-1624-4aba-84e2-4bf3b6c28d95` | RM cerebral sin y con contraste (lesión/infección/tumor) | Se limita a caracterización anatómica; perfusión/MRS y angiografía solo cuando se soliciten; se retiran biopsia/antibióticos/controles automáticos. |
+| `3aaa2fdb-814a-4f75-a02c-efb7ce465870` | RM cerebral de ictus (DWI/FLAIR/SWI) | Se separa de protocolos generales; se indica que MRI avanzada no debe retrasar reperfusión y que DWI negativa no excluye todos los ictus. |
+| `51c52205-3e95-4d0d-a329-d997d128b8b5` | RM cerebral de epilepsia (HARNESS-ILAE) | Se alinea con HARNESS-MRI: T1 3D, FLAIR 3D y T2 coronal oblicuo hipocampal; se evita recomendar cirugía por imagen aislada. |
+| `b04a19ef-8738-423f-a416-57b2ff9d0938` | RM cerebral/médula para esclerosis múltiple | Se actualiza a consenso MAGNIMS–CMSC–NAIMS 2024 y criterios McDonald 2024; se elimina McDonald 2017 como versión vigente y controles automáticos. |
+| `a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1` | RM cerebral para tumor | Se limita RANO 2.0 a gliomas adultos y cuando se dispone de datos; perfusión/MRS opcionales; se retira biopsia automática al mayor rCBV. |
+| `c1554187-3913-4a39-8cd6-8e7b2e15c213` | RM cerebral para demencia/atrofia | Se aclara que MRI sin contraste suele bastar inicialmente; volumetría solo con referencia validada; no diagnosticar Alzheimer por atrofia ni indicar RM anual. |
+| `bb399104-2010-442b-9989-c0a3625a9996` | RM cine de flujo de LCR (fase-contraste) | Se separa de cisternografía de fuga; se exige documentar VENC/plano/software y no inferir flujo de todas las salidas con un plano acueductal. |
+| `f5b6c7d8-e9f0-4a12-b3c4-d5e6f708192a` | RM cisternografía (fuga de LCR/base de cráneo) | Nueva plantilla no invasiva 3D T2; MRI negativa no excluye fuga intermitente; no se recomienda gadolinio intratecal/radionúclidos como primera línea. |
+| `39bcd97c-48a1-4c93-bd1d-451bbfecbbd6` | RM cerebral multidiagnóstico | Desactivada: mezclaba epilepsia, demencia y EM en un único protocolo incompleto. |
+
+### Fuentes externas contrastadas
+
+#### Rutina, ictus y lesión cerebral
+
+1. ACR — Appropriateness Criteria, Headache/Brain Tumors/Cerebrovascular Disease: selección de MRI sin y con contraste según la pregunta clínica; secuencias de difusión y vascular cuando corresponda. https://acsearch.acr.org/list
+2. AHA/ASA — 2026 Guideline for the Early Management of Acute Ischemic Stroke: MRI DWI-FLAIR/PWI en escenarios seleccionados; CT/CTA suele ser más eficiente y MRI no debe retrasar reperfusión. https://www.ahajournals.org/doi/10.1161/STR.0000000000000513
+3. ASNR/ACR/SNIS — Imaging Recommendations for Acute Stroke and TIA Patients: secuencias DWI/ADC, FLAIR, GRE/SWI y evaluación vascular. https://www.asnr.org/wp-content/uploads/2021/08/Acute-Stroke.pdf
+4. RANO — RANO 2.0: Update to Response Assessment in Neuro-Oncology Criteria: medición y respuesta de gliomas, con comparación basal y criterios específicos; no extrapolar a todos los tumores. https://pmc.ncbi.nlm.nih.gov/articles/PMC10860967/
+
+#### Epilepsia
+
+1. ILAE — Recommendations for the Use of Structural MRI in the Care of Patients With Epilepsy (HARNESS-MRI): T1 3D, FLAIR 3D y T2 coronal hipocampal de alta resolución. https://www.ilae.org/files/ilaeGuideline/RecommendationsForUseOf-StructuralMRI-Bernasconi_et_al-2019-Epilepsia.pdf
+2. ACR — Appropriateness Criteria, Seizures and Epilepsy: MRI cerebral sin contraste generalmente apropiada en evaluación no urgente de nueva crisis; CT en emergencia/trauma. https://acsearch.acr.org/docs/69479/Narrative/
+3. NCBI — Imaging the Patient with Epilepsy or Seizures: descripción de HARNESS, indicaciones y secuencias complementarias. https://www.ncbi.nlm.nih.gov/books/NBK608615/
+
+#### Esclerosis múltiple
+
+1. MAGNIMS–CMSC–NAIMS — 2024 Consensus Recommendations on MRI for Diagnosis of MS: cerebro y médula, nervio óptico, susceptibilidad, protocolo estandarizado y criterios 2024. https://www.sciencedirect.com/science/article/pii/S1474442225003047
+2. Lancet Neurology — Diagnosis of Multiple Sclerosis: 2024 Revisions of the McDonald Criteria (publicado 2025): cinco localizaciones anatómicas y biomarcadores de apoyo (central vein sign, PRL, kappa free light chains). https://www.sciencedirect.com/science/article/pii/S1474442225002704
+3. ECTRIMS — McDonald Diagnostic Criteria: confirma que la revisión 2024 es la actualización vigente publicada en 2025. https://ectrims.eu/mcdonald-diagnostic-criteria
+
+#### Demencia
+
+1. ACR — Appropriateness Criteria, Dementia (2024): MRI cerebral sin contraste suele ser apropiada como estudio inicial de deterioro cognitivo; MRI con contraste solo en escenarios seleccionados. https://acsearch.acr.org/docs/3111292/Narrative
+2. Alzheimer's Association — DETeCD-ADRD Clinical Practice Guideline: evaluación diagnóstica integra historia, examen, pruebas cognitivas y neuroimagen; no diagnosticar etiología por atrofia aislada. https://www.alz.org/professionals/professional-providers/deteCD-ADRD
+3. RadiologyInfo/ACR-RSNA — Dementia: rol de MRI/CT y limitaciones de imagen estructural. https://www.radiologyinfo.org/en/info/acs-dementia
+
+#### Flujo de LCR y cisternografía
+
+1. ACR — Appropriateness Criteria, CSF Leak: MRI con 3D T2 fuertemente ponderada puede demostrar trayecto de LCR y encefalocele; CT de alta resolución complementa el defecto óseo. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=160
+2. Multidisciplinary Consensus Guideline for Spontaneous Intracranial Hypotension (2023): MRI de cerebro/columna como primera evaluación; CTM/DSM dinámicas para localización, gadolinio intratecal off-label no es primera/segunda línea. https://pmc.ncbi.nlm.nih.gov/articles/PMC10511987/
+3. Canadian Consensus Guidelines for Spontaneous Intracranial Hypotension: MRI cerebral contrastada y secuencias 3D T2; MRI no suele localizar con precisión el punto de fuga. https://www.cambridge.org/core/journals/canadian-journal-of-neurological-sciences/article/canadian-consensus-guidelines-for-the-diagnosis-and-management-of-spontaneous-intracranial-hypotension/FBADBE741C610C17D922762189E73B28
+4. Practical Neurology — Spontaneous Intracranial Hypotension: brain MRI signs, whole-spine MRI and limitations for leak localization. https://pn.bmj.com/content/early/2023/12/22/pn-2023-003986
+
+**Nota de alcance:** siguen pendientes 62 definiciones MR adicionales (columna, articulaciones, cardíaca, mama, pelvis ginecológica, vascular, espectroscopía, órbitas y otros).
