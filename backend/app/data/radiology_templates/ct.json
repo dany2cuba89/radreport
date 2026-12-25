@@ -965,7 +965,7 @@
     "id": "ae3bbcc1-ec01-4775-a696-892037160dd9",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "CT de una articulación concreta para planificación quirúrgica ósea; las mediciones y reconstrucciones se seleccionan según la articulación y la pregunta del cirujano. No es plantilla de evaluación de prótesis implantada.",
+    "description": "TC articular dedicada para planificación preoperatoria ósea. Región, cobertura, posición, reconstrucciones y mediciones deben seleccionarse para la articulación e intervención concretas; no existe un paquete universal de mediciones aplicable a todas las articulaciones. No es una plantilla de evaluación de prótesis implantada.",
     "defaults": {},
     "sections": [
       {
@@ -973,7 +973,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de la articulación [especificar] para planificación preoperatoria, habitualmente sin contraste IV. Registrar lateralidad, cobertura, posición, grosor/reconstrucción, algoritmo óseo y disponibilidad de reconstrucciones 3D/segmentación. Consignar solo las mediciones solicitadas y validadas para esa articulación (p. ej., versión/inclinación glenoidea, cobertura y stock óseo; ejes, versión o deformidad en otras articulaciones). No aplicar un único conjunto de mediciones a hombro, cadera, rodilla y tobillo. No asumir protocolo de reducción de artefacto metálico si no hay implantes.",
+        "placeholder": "TC de articulación [ ], lateralidad [ ], para planificación preoperatoria. Habitualmente sin contraste IV. Registrar posición, cobertura, espesor de adquisición/reconstrucción, FOV, algoritmo óseo, MPR y si se generaron reconstrucciones 3D/segmentación. Indicar intervención prevista y mediciones solicitadas (p. ej., glenoides: versión/inclinación y pérdida ósea; cadera: versión acetabular/femoral según protocolo; otras articulaciones: ejes/ángulos específicos). Los métodos y referencias dependen de la articulación y software; no aplicar valores ni mediciones universales. No asumir reducción de artefacto metálico.",
         "order": 0
       },
       {
@@ -981,7 +981,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir articulación y lateralidad, alineación, superficies articulares, deformidad, pérdida/defecto óseo, osteofitos, geodas y relación con referencias anatómicas. Informar las mediciones preoperatorias específicas de la articulación solicitada, con método/plano de referencia y unidades. Describir estructuras extraarticulares solo si son evaluables. No incluir afirmaciones sobre prótesis, aflojamiento o integridad de componentes implantados.",
+        "placeholder": "Articulación/lateralidad [ ]; alineación y orientación [ ]; superficies y congruencia [ ]; deformidad [ ]; defecto/pérdida ósea (localización, dimensiones, patrón) [ ]; osteofitos/geodas [ ]; referencias anatómicas para medición [ ]; mediciones solicitadas [valor, unidades, método/plano de referencia]; estructuras extraarticulares solo si evaluables. Distinguir medidas reproducibles de estimaciones y describir limitaciones. No describir aflojamiento ni integridad de prótesis si no es un estudio de implante.",
         "order": 1
       },
       {
@@ -989,7 +989,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir la anatomía ósea relevante para la planificación, deformidad y defectos óseos, junto con las mediciones solicitadas. Indicar limitaciones técnicas o mediciones no reproducibles. No recomendar modelo/tamaño de implante ni técnica quirúrgica automáticamente.",
+        "placeholder": "Resumir anatomía ósea y mediciones pertinentes a la intervención/articulación concreta, con método y limitaciones. No convertir una medición aislada en recomendación de tamaño/modelo de implante, posición definitiva o técnica quirúrgica.",
         "order": 2
       },
       {
@@ -997,14 +997,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con indicación y planificación del equipo quirúrgico. Si se requiere evaluación de partes blandas, cartílago, labrum, tendones o médula ósea, considerar modalidad complementaria apropiada. No generar indicación quirúrgica ni seguimiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1013,7 +1013,7 @@
     "id": "60b0d76f-a042-483c-96aa-90f7e269768b",
     "body_part": "INTESTINO",
     "version": "1.0",
-    "description": "CT enterography para intestino delgado, especialmente enfermedad inflamatoria; protocolo distinto de CT abdomen rutinaria.",
+    "description": "CT enterography (CTE) con contraste oral neutro y contraste IV para distensión y evaluación mural del intestino delgado, especialmente en sospecha/seguimiento seleccionado de enfermedad de Crohn. No es TC abdomen-pelvis rutinaria ni CT enteroclysis.",
     "defaults": {},
     "sections": [
       {
@@ -1021,7 +1021,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enterografía por TAC con ayuno y contraste oral neutro para lograr distensión uniforme del intestino delgado. Registrar agente, volumen administrado, duración de ingesta, tolerancia y calidad de distensión. Los regímenes varían por institución; como referencia ACR, la ingesta suele distribuirse durante 30–60 min y la adquisición comenzar aproximadamente 45–70 min después de iniciar la ingesta (ajustar en anatomía gastrointestinal modificada). Administrar contraste IV y seleccionar fase según protocolo local e indicación. Registrar reconstrucciones y limitaciones; no usar un retardo fijo universal.",
+        "placeholder": "Enterografía por TC: ayuno según protocolo, contraste oral neutro/bifásico en volumen suficiente para distender intestino delgado, administrado habitualmente durante 30–60 min; volumen y tiempo de adquisición adaptados a tolerancia, anatomía y protocolo local (ACR describe 1300–1800 mL y adquisición alrededor de 60 min). Registrar agente, volumen realmente ingerido, duración, tolerancia, distensión alcanzada, contraste IV/fase, cobertura y reconstrucciones finas multiplanares. No convertir esos tiempos/volúmenes en requisito universal. Si no tolera el volumen, documentar pérdida de sensibilidad y considerar alternativa apropiada.",
         "order": 0
       },
       {
@@ -1029,7 +1029,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Valorar distensión y segmentos efectivamente visualizados. Describir por segmento la pared (grosor, realce, estratificación), extensión longitudinal, hiperemia/hipervascularidad mesentérica, grasa mesentérica, úlceras, estenosis y dilatación preestenótica, fístulas, abscesos, obstrucción y complicaciones. Registrar hallazgos extraintestinales y limitaciones por distensión o movimiento. No afirmar normalidad de segmentos no adecuadamente distendidos.",
+        "placeholder": "Calidad/distensión por segmentos y limitaciones [ ]; pared por segmento [grosor, realce, estratificación, úlceras]; extensión longitudinal [ ]; hiperemia/vasos mesentéricos [ ]; grasa mesentérica [ ]; estenosis [localización, longitud, calibre] y dilatación preestenótica [ ]; fístulas/senos [ ]; abscesos [ ]; obstrucción [ ]; hallazgos extraintestinales [ ]. Diferenciar inflamación activa de cambios crónicos/fibroestenóticos cuando sea posible, sin sobreafirmar. No declarar normalidad de segmentos colapsados/no distendidos.",
         "order": 1
       },
       {
@@ -1037,7 +1037,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir localización, extensión y actividad de los hallazgos inflamatorios, estenosis o complicaciones penetrantes. Usar índices (p. ej., MaRIA) únicamente si se dispone de los elementos necesarios y el método está validado para el contexto; no asignar puntuaciones automáticamente.",
+        "placeholder": "Resumir localización, extensión y actividad probable de enfermedad, estenosis y complicaciones penetrantes/obstructivas. Usar índices (MaRIA u otros) solo si se cumplen todos los requisitos técnicos y el índice está validado para CTE y contexto; no puntuar automáticamente. Señalar limitaciones por distensión/tolerancia.",
         "order": 2
       },
       {
@@ -1045,14 +1045,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "En pacientes estables con enfermedad de Crohn conocida, considerar MR enterography o US intestinal para reducir radiación acumulada cuando sean alternativas adecuadas; CTE puede ser útil en evaluación inicial, urgencia o cuando RM no está disponible/contraindicada. No sustituir evaluación endoscópica ni generar tratamiento/seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1061,7 +1061,7 @@
     "id": "92639c7e-0464-4faf-9590-9a062f546ce9",
     "body_part": "MASTOIDES",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Mastoides / Roca Petrousa (Alta Resolución)",
+    "description": "TC de alta resolución de huesos temporales/peñascos para anatomía ósea del oído, hipoacusia conductiva, erosión osicular, colesteatoma y planificación otológica. Habitualmente sin contraste; contraste IV reservado para mastoiditis coalescente complicada, sospecha de absceso/trombosis venosa, neoplasia o lesión vascular.",
     "defaults": {},
     "sections": [
       {
@@ -1069,7 +1069,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de oído y peñasco de alta resolución (HRCT) con cortes ultrafinos de 0,5-0,625 mm, FOV pequeño, reconstrucciones axiales y coronales en ventanas óseas de alto contraste y algoritmos de borde; sin contraste. Se evalúan oído externo, medio, interno, mastoides y laberinto óseo.",
+        "placeholder": "TC de ambos peñascos de alta resolución, habitualmente sin contraste IV, con adquisición axial fina y reconstrucciones óseas multiplanares axial/coronal y oblicuas dirigidas según pregunta (Pöschl/Stenvers para canales semicirculares cuando corresponda). Espesor reconstruido ≤1 mm, FOV pequeño, algoritmo óseo; reconstrucción de fosa posterior en partes blandas si procede. Cobertura desde celdillas mastoideas superiores hasta punta mastoidea. Registrar lateralidad, indicación, dosis y artefactos. Contraste IV solo si sospecha de mastoiditis coalescente complicada, absceso, trombosis, neoplasia o patología vascular.",
         "order": 0
       },
       {
@@ -1077,7 +1077,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Conducto auditivo externo [permeable / tapón / erosión]. Oído medio y ático [aireados / opacificados por tejido de partes blandas con erosión de cadena osicular y scutum / colesteatoma ...]. Cadena osicular [íntegra / discontinua]. Celdas mastoideas [neumatizadas / esclerosis / coalescentes / pared lateral erosionada]. Laberinto y acueductos [normales / dehiscencia del canal semicircular lateral / malformación]. Tegmen tympani [íntegro / dehiscente]. Nervio facial en su recorrido intratemporal sin erosión visible. Cóclea y canal auditivo interno simétricos.",
+        "placeholder": "Por lado: conducto auditivo externo [ ]; membrana timpánica si valorable [ ]; oído medio/ático [ocupación, erosión del scutum]; cadena osicular [continuidad/posición]; tegmen [ ]; pared del seno sigmoideo [ ]; celdillas mastoideas [neumatización, esclerosis, ocupación, coalescencia/erosión septal]; cóclea/vestíbulo/canales semicirculares [ ]; canal facial [ ]; ventana oval/redonda [ ]; conducto auditivo interno [ ]; dehiscencias [solo si confirmadas en planos adecuados]. Describir complicaciones extraóseas solo si la cobertura y técnica las evalúan. No precargar 'sin complicaciones intracraneanas'.",
         "order": 1
       },
       {
@@ -1085,7 +1085,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[HRCT de peñasco sin hallazgos significativos / otitis media crónica con opacificación y erosión osicular / colesteatoma de oído medio con erosión del scutum y cadena / mastoiditis coalescente / dehiscencia del canal semicircular lateral]. [Sin complicaciones intracraneanas]",
+        "placeholder": "Hallazgo principal por lado [ ]; alteración osicular/erosiva [ ]; ocupación mastoidea y signos de coalescencia [ ]; anomalía del laberinto/canal semicircular [ ]; complicación demostrada [ ]. Distinguir ocupación inespecífica de tejido compatible con colesteatoma: la TC muestra erosión/anatomía, pero no caracteriza siempre tejido; RM con difusión puede ser complementaria.",
         "order": 2
       },
       {
@@ -1093,14 +1093,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con otoscopia y audiometría. Considerar RM con difusión para caracterización/recidiva de colesteatoma o RM/TC contrastada según sospecha de complicación. Ante mastoiditis coalescente complicada, absceso, trombosis venosa, neoplasia o sospecha vascular, protocolo contrastado/vascular dedicado según pregunta. No afirmar ausencia de complicaciones intracraneales si no fueron adecuadamente evaluadas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1109,7 +1109,7 @@
     "id": "41744b66-d5f1-4152-a7b0-2b18bcdcf5a8",
     "body_part": "MEDIASTINO",
     "version": "1.0",
-    "description": "TC torácica dirigida a masa mediastínica, adenopatías o lesión mediastinal; describir compartimento, relación vascular y extensión pleuropulmonar realmente evaluada.",
+    "description": "TC torácica dirigida a masa o adenopatías mediastínicas, para localización por compartimento, composición, realce y relación con estructuras vecinas. CT con IV o sin IV pueden ser apropiadas según la pregunta; evitar adquisición rutinaria sin y con contraste. MRI complementa lesiones indeterminadas y caracterización tisular.",
     "defaults": {},
     "sections": [
       {
@@ -1117,7 +1117,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cobertura [ ]; contraste IV [sí/no], fase [ ]; espesor/reconstrucciones [ ]; ventanas [ ]; indicación [ ]; comparación [ ].",
+        "placeholder": "TC de tórax para masa/adenopatías mediastínicas. Seleccionar con contraste IV (fase venosa/mediastínica) o sin contraste según pregunta y estudios previos; ACR considera ambas opciones iniciales apropiadas en escenarios seleccionados, pero TC sin y con contraste no es rutinaria. Registrar cobertura torácica, contraste/fase, espesor y reconstrucciones multiplanares, ventanas pulmón/mediastino/hueso y comparación. Si se sospecha lesión vascular, planificar CTA dedicada.",
         "order": 0
       },
       {
@@ -1125,7 +1125,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Compartimentos mediastínicos [prevascular/anterior, visceral/medio, paravertebral/posterior] y lesión [origen, dimensiones, atenuación, realce, componente quístico/graso/calcificado]; ganglios por estación [ ]; relación/invasión/compresión de grandes vasos [ ]; tráquea y bronquios [ ]; pericardio [ ]; pleura/pulmón [solo si incluidos]; timo [si visible]; extensión a pared/columna [ ]; limitaciones [ ].",
+        "placeholder": "Localizar según compartimentos mediastínicos (prevascular, visceral, paravertebral; describir estación ganglionar cuando aplique). Lesión: origen, tres dimensiones, atenuación, grasa, calcio, componente quístico/sólido, realce si contraste, márgenes y extensión. Ganglios: estación, eje corto, morfología y conglomerados. Relación/compresión/invasión de grandes vasos, tráquea/bronquios, pericardio, pleura, pulmón y pared torácica solo según campo. Describir signos de invasión con cautela; no equiparar contacto con invasión. Señalar limitaciones.",
         "order": 1
       },
       {
@@ -1133,7 +1133,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa/adenopatías [compartimento, tamaño, características y extensión]; diagnósticos diferenciales según patrón [ ]; hallazgos asociados [ ].",
+        "placeholder": "Masa/adenopatías [compartimento, tamaño, composición, realce, extensión]; hallazgos asociados [ ]; diagnóstico diferencial orientado por compartimento y composición, sin asignar histología. Si indeterminada en TC, consignar necesidad potencial de caracterización por RM, seguimiento o muestreo según contexto.",
         "order": 2
       },
       {
@@ -1141,7 +1141,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con antecedentes, pruebas de laboratorio y estudios previos. Sugerir caracterización adicional o muestreo solo cuando la lesión y el contexto lo justifiquen; no asignar histología por TC.",
+        "placeholder": "Correlacionar con antecedentes oncológicos, clínica y estudios previos. Para masa indeterminada en TC, MRI torácica puede ser apropiada para caracterización; PET/CT o biopsia dependen de contexto y no son automáticos. CTA solo si pregunta vascular específica. No inferir diagnóstico histológico ni recomendar biopsia/seguimiento de forma automática.",
         "order": 3
       }
     ],
@@ -1157,7 +1157,7 @@
     "id": "2b51055a-5838-486c-9e23-359e9ae2beec",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "CT pélvica contrastada en una fase seleccionada según indicación; no combina fase simple, angiografía ni colonografía.",
+    "description": "TC de pelvis con contraste IV en una fase única seleccionada para indicación pélvica definida. No incluye abdomen salvo que la cobertura se amplíe; no sustituye CTA/CTV, uro-TC, colonografía ni protocolos multifásicos.",
     "defaults": {},
     "sections": [
       {
@@ -1165,7 +1165,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de pelvis con contraste yodado IV en una única fase postcontraste seleccionada según la pregunta clínica; documentar temporización y cobertura real. Reconstrucciones multiplanares y ventanas de partes blandas/ósea. No asumir fase sin contraste, fases nefrográfica/excretora ni cobertura abdominal; extender a abdomen-pelvis cuando la indicación requiera estadificación o evaluación abdominopélvica.",
+        "placeholder": "TC de pelvis con contraste yodado IV en una única fase postcontraste seleccionada según pregunta clínica (habitualmente fase venosa/tejidos blandos). Registrar indicación, contraste/volumen/flujo/retardo, límites anatómicos reales, reconstrucciones multiplanares y comparación. Añadir contraste oral solo si está indicado. No asumir fase simple, excretora, arterial ni cobertura abdominal. Para estadificación abdominopélvica, solicitar cobertura abdomen-pelvis; para pregunta vascular, CTA/CTV dedicada.",
         "order": 0
       },
       {
@@ -1173,7 +1173,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Huesos pélvicos: [sin fracturas / fractura / lesión focal]. Vejiga [distensión, pared, contenido]; próstata y vesículas seminales o útero/anexos según anatomía y pregunta clínica; recto y tejidos perirrectales; cadenas ganglionares pélvicas; líquido libre, hematoma, colección o masa dentro del campo. Vasos ilíacos solo en la medida en que estén opacificados en la fase adquirida. Describir límites de cobertura y no extrapolar hallazgos al abdomen no incluido.",
+        "placeholder": "Dentro de la cobertura: vejiga [distensión, pared, contenido]; órganos reproductores según anatomía [ ]; recto/colon distal y tejidos perirrectales [ ]; intestino incluido [ ]; ganglios pélvicos por cadenas/niveles [ ]; peritoneo/líquido [ ]; colecciones/abscesos [ ]; hematoma/extravasación solo si la fase permite valorarlo [ ]; huesos [ ]; vasos ilíacos según opacificación y fase, sin inferir permeabilidad si no es protocolo vascular. Describir masas por origen, dimensiones, extensión y relaciones. No extrapolar hallazgos al abdomen no incluido.",
         "order": 1
       },
       {
@@ -1181,7 +1181,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de pelvis sin hallazgos agudos / fractura pélvica estable / hematoma extraperitoneal / adenopatías pélvicas / enfermedad pélvica inflamatoria / quiste anexial]. [Clasificación de Tile si fractura]",
+        "placeholder": "Conclusión centrada en la indicación: hallazgo pélvico principal [localización, tamaño, extensión]; adenopatías [ ]; colección/inflamación [ ]; trauma/hematoma [ ]; limitaciones de fase/cobertura [ ]. Evitar etiquetas diagnósticas no sustentadas y no asignar clasificación de fractura (p. ej. Tile) sin patrón y criterios completos.",
         "order": 2
       },
       {
@@ -1189,14 +1189,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con clínica, laboratorio y estudios previos. Si la pregunta primaria es ginecológica, considerar US transvaginal/pélvico o RM según contexto; si sospecha vascular, CTA/CTV; si estadificación requiere abdomen, ampliar cobertura. No recomendar fases adicionales o seguimiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
