@@ -482,3 +482,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Torsión anexial urgente vs TVUS ginecológica/embarazo temprano:** mantener separada la plantilla urgente por la prioridad de pedículo, perfusión comparativa, límites del Doppler y comunicación inmediata. No fusionar con evaluación ginecológica electiva ni con embarazo temprano.
 - **Doppler de injerto renal vs Doppler de arterias renales nativas:** mantener separados por anatomía quirúrgica, anastomosis, vasos receptores, arterias múltiples y complicaciones periinjerto.
 - No se detecta una agrupación interna que requiera crear nuevos registros en estas cinco plantillas; las variantes por edad, indicación o técnica se recogen en campos contextuales sin generar duplicados.
+
+
+## Triage de agrupaciones y duplicados — Tanda 234
+
+- **Píloro vs ecografía abdominal pediátrica general:** mantener estudio dinámico dedicado por mediciones de muscular/canal y observación de apertura/paso; no fusionar con abdomen completo.
+- **UTD pediátrico vs renal/vesical adulto:** mantener separado por criterios APD/cálices/uréter/parénquima/vejiga y estratificación P1–P3 dependiente de edad/tiempo posnatal.
+- **Escroto agudo/torsión vs escrotal no urgente:** mantener separados por urgencia, perfusión, cordón/whirlpool y riesgo de demora; la plantilla no urgente no se usa para descartar torsión.
+- **Torsión anexial vs TVUS ginecológica no urgente:** mantener separadas por pregunta urgente, protocolo Doppler de bajo flujo/pedículo y comunicación quirúrgica inmediata.
+- **Injerto renal vs Doppler de arterias renales nativas:** mantener separados por anatomía de anastomosis/vasos receptores, múltiples arterias, vena del injerto y complicaciones periinjerto.
+- No se justifican splits ni fusiones adicionales.
