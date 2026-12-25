@@ -1535,7 +1535,7 @@ def test_tanda_160_brain_perfusion_dat_and_parathyroid_scintigraphy_are_procedur
     assert "10–30 min" in para_tech and "90–180 min" in para_tech
     assert "base cardíaca" in para_tech and "doble trazador" in para_tech
     assert "no diagnostica hiperparatiroidismo" in parathyroid["sections"][2]["placeholder"].lower()
-    assert "no es cribado" in parathyroid["description"].lower() or "no es cribado" in para_tech
+    assert "no es una prueba de cribado" in para_tech
 
     for item in (brain, dat, parathyroid):
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
