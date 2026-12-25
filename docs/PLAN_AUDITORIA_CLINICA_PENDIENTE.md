@@ -2,15 +2,15 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 100 (separación de angio-TC aórtica nativa y post-EVAR).
+Última actualización: Tanda 101 (separación de angio-TC aórtica nativa y trauma).
 
 ## Estado global verificado desde los ocho JSON
 
-- Definiciones hardcoded: **554**.
-- Activas: **403**.
+- Definiciones hardcoded: **555**.
+- Activas: **404**.
 - Inactivas/históricas: **151**.
-- UUID únicos: **554**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **554**.
+- UUID únicos: **555**; duplicados: **0**.
+- UUID del catálogo con revisión individual documentada: **555**.
 - Pendientes de revisión individual por UUID: **0**.
 
 El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
@@ -19,7 +19,8 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–100 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–101 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 101: se separa la angio-TC de aorta torácica nativa (aneurisma/síndrome aórtico agudo) de la angio-TC de trauma con sospecha de lesión aórtica, con fuente ACR Major Blunt Trauma 2025.
 - Tanda 100: se separa la angio-TC aórtica abdominal nativa de la vigilancia post-EVAR, que requiere campos específicos para dispositivo, saco y endofugas por fase; fuentes ACR 2026 y prueba de no regresión.
 - Tanda 99: se retira del uso activo la plantilla CT genérica de extremidad/articulación y se crean ocho protocolos anatómicos separados (hombro, codo, muñeca, mano, cadera, rodilla, tobillo y pie), con fuentes ACR y pruebas específicas.
 - Tanda 98: se separan TC maxilofacial y TC de órbitas, tanto sin contraste para trauma como con contraste para infección/masa; cuatro protocolos dedicados y prueba de no regresión con fuentes ACR.
@@ -52,8 +53,8 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 - **CI #31 aprobado** únicamente para el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`; no valida los cambios posteriores.
 - Las ejecuciones #32 y #33 fueron canceladas en el job backend; no se consideran validación completa.
-- Los cambios de las Tandas 97–100 están pendientes de una ejecución completa de CI sobre el HEAD actual.
-- Catálogo en la rama actual: 554 definiciones (403 activas, 151 inactivas), ocho modalidades, UUID únicos y secciones válidas.
+- Los cambios de las Tandas 97–101 están pendientes de una ejecución completa de CI sobre el HEAD actual.
+- Catálogo en la rama actual: 555 definiciones (404 activas, 151 inactivas), ocho modalidades, UUID únicos y secciones válidas.
 - Python compileall: correcto; los controles adicionales del workflow no forman parte del alcance de la auditoría de plantillas.
 - Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
