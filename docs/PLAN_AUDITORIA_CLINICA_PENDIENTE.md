@@ -2,16 +2,16 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 83.
+Última actualización: Tanda 84.
 
 ## Estado global
 
 - Definiciones hardcoded: **525**.
-- Activas: **381**.
-- Inactivas/históricas: **144**.
+- Activas: **378**.
+- Inactivas/históricas: **147**.
 - UUID únicos: **525**.
-- UUID del catálogo con revisión individual documentada: **442**.
-- Pendientes de revisión individual: **80**.
+- UUID del catálogo con revisión individual documentada: **459**.
+- Pendientes de revisión individual: **66**.
 
 «Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
@@ -19,7 +19,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–83 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–84 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
 - Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
 - Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
@@ -29,7 +29,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Tanda 80: VCUG, cistografía retrógrada y RUG separadas; fistulografía/sinografía delimitadas; escaneogramas corregidos.
 - Tanda 81: retiradas plantillas genéricas/obsoletas; corregidas arteriografía pulmonar, discografía, cráneo y tórax.
 - Tanda 82: 16 paraguas históricos CT/MR/NM/PET revisados como inactivos sustituidos.
-- Tanda 83: PET SSTR y 123I-MIBG revisados; protocolos ya correctos.
+- Tanda 83: PET SSTR y 123I-MIBG revisados.
+- Tanda 84: ecografía escrotal, peneana, prostática y de cuello separadas; correcciones de riñón/vejiga, abdomen, rodilla y suprarrenales.
 
 ## Pendientes por UUID
 
@@ -88,15 +89,13 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 ### PT — 0 pendientes
 - Ninguna
 
-### US — 44 pendientes
+### US — 31 pendientes
 - `ac761238-6a22-4943-9069-2ec61bcf9110` — Ecografía Abdominal (Completa, Superior, Inferior, Próstata, VB, Hígado-Páncreas-Bazo, Renal, Vejiga, Aorta) (inactiva/histórica)
-- `79fe2c44-0d74-4436-ada6-882a2c77bd3a` — Ecografía Abdominal Completa
 - `b4707649-dbb5-4bfe-867c-23ec649e0f6b` — Ecografía Abdominal Superior (Hígado, VB, Páncreas, Bazo)
 - `8bca37ec-18d5-4d9c-bbb4-0a02240886d3` — Ecocardiograma (Bidimensional, Doppler, Color) ± Impresión Color/CD (inactiva/histórica)
 - `84095270-71de-4483-82dc-c165e1c63f9c` — Ecografía Glándulas Salivales (Parótida, Submandibular, Sublingual ± Sialografía US)
 - `4f65a005-efd0-4006-bdd2-7600ce6f91cd` — Ecografía MSK Hombro (Manguito Rotador, Bíceps, Articulación Acromioclavicular, Bursa, Dinámica)
 - `5f8fd408-2cda-44d2-a4dd-80222dd39c5f` — Ecografía Mamaria (Bilateral/Unilateral) (inactiva/histórica)
-- `01c43271-0f58-49cd-bf9e-c5cc17600e79` — Ecografía Mamaria - BAAF / BAGB Guiada (Biopsia / Marcaje)
 - `69cf8295-d09a-4cfd-9ddc-672197ab93c9` — Ecografía Mamaria - Post-Quirúrgica / Post-Radioterapia / Prótesis
 - `5d7ac432-ba7f-43fa-95c7-10f03d0237d7` — Ecografía Mamaria Unilateral (Problema Focal, Seguimiento)
 - `5a73e602-5130-496b-957f-ea1d3e7a1b90` — Ecografía Obstétrica (1er/2do/3er Trimestre) (inactiva/histórica)
@@ -105,31 +104,20 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `16f968de-bd6c-406f-bbdf-763b91136571` — Ecografía Paratiroides (Adenoma / Hiperplasia)
 - `1689107a-26fd-4b6d-abc1-a6831392527a` — Ecografía Partes Blandas Genérica (Masa, Absceso, Hematoma, Cuerpo Extraño, Lipoma, Hernia, Ganglión)
 - `27450fa5-f446-486f-bda2-d98c8141d96b` — Ecografía de Partes Blandas (Región [Especificar])
-- `d73d55b1-bad1-4723-8999-5876b372e71f` — Ecografía Partes Blandas Cuello (Ganglios, Quistes, Masas, Vascular Cervical)
 - `00b5c1aa-480a-4c1e-96df-ea4e676014d8` — Ecografía MSK/Pediátrica (Hombro, Codo, Muñeca, Cadera, Rodilla, Tobillo, Pie, Cuello, Cadera Graf, Fontanela, Prenatal) (inactiva/histórica)
 - `4dca4de3-5dad-43d6-b06a-2a6358ee117c` — Ecografía Pélvica (Vía Abdominal y/o Transvaginal) (inactiva/histórica)
 - `e723ff39-e244-4b19-923b-99636dc22ed3` — Ecografía Pélvica Vía Abdominal (Útero, Ovario, Vejiga, Douglas)
 - `be92e619-ea8d-4157-bcc0-b6b4afa6f1a0` — Ecografía Pélvica/Obstétrica (Abdominal, Transvaginal, Transrectal, Cervicometría, 3D-4D, Perfil Biofísico, Marcadores, Piloteo) (inactiva/histórica)
-- `e2d330c4-2919-43f0-a576-03de3da4e291` — Ecografía Pene (Doppler Cavernoso, Prostaglandina, Índice Rigidez, Fotopletismografía)
 - `195d715b-1c96-4b6c-b00a-c877dd8ee2eb` — Ecografía Renal y Vejiga
-- `c5f35fbc-1ee4-46df-993e-e437a8662b21` — Ecografía Renal y Vejiga (Riñones, Vejiga, Próstata en varón)
 - `e65e1b44-24c0-45ef-934e-206277ccb083` — Ecografía Urológica/Vascular (Renal, Vejiga, Próstata, Transrectal, Testicular, Pene Doppler, Vascular Miembros/Abdominal) (inactiva/histórica)
-- `00793d08-412b-4528-be20-1e672a85e2b8` — Ecografía MSK Rodilla (Cuádriceps, Rotuliano, Colaterales, Cruzados, Meniscos, Quiste Baker, Bursas)
-- `353d9b48-7efc-4ec7-adcc-8b256e2e11c3` — Ecografía de Glándulas Suprarrenales
-- `8dc117a3-b85d-4b8e-b666-177ae7d4d125` — Ecografía Escrotal / Testicular (Tumor, Varicocele, Hidrocele, Epididimitis, Doppler Testicular)
-- `df8d2b94-3b87-49b6-909a-f223b26e5ae8` — Ecografía Escrotal/Testicular
 - `5f0ff94a-dd84-45f9-b714-7ddd6343d569` — Ecografía Tiroides y Cuello
 - `7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee` — Ecografía Tiroides y Cuello (Ganglios Cervicales Niveles II-VI)
 - `9b54072b-0c93-41be-8a81-d78efa33a3b2` — Ecografía Tiroides y Cuello (Lóbulos, Istmo, Ganglios Cervicales Niveles II-VI ± Elastografía)
-- `91d23331-5076-4b8a-b273-6ae745dcf265` — Ecografía Transrectal Próstata (Volumen, Zonas, Lesiones, Biopsia Guiada)
-- `2dc050af-b66f-48b8-a3c8-75ffc51b4aad` — Ecografía Transrectal de Próstata (+/- Biopsia)
-- `c3348bc9-73ad-4552-a65f-29f01da3e03d` — Eco-Doppler Urológico (Pene: Prostaglandina/Cavernosos/Índice, Fotopletismografía, Testicular Espermático)
 - `c829b4d0-fc8f-4fbe-9760-0c1379baef6f` — Eco-Doppler Arterial Miembros (Inferiores/Superiores) (inactiva/histórica)
 - `1d2290a5-f179-4ecc-87fa-348de5e35497` — Eco-Doppler Vascular (Carótidas / Miembros / Abdominal) (inactiva/histórica)
 - `d890fa99-e3ab-431c-ae38-e4cd8566b349` — Doppler Transcraneal Espectral (hasta 3 territorios / adicionales)
 - `9d0ac14e-7ceb-450c-8d09-120976e097f0` — Eco-Doppler Carotídeo / Vertebral (Intima-Media, Placas, Estenosis, Flujo)
 - `b7feaa49-9be1-4c14-b635-90ebec3f25bd` — Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO)
-- `9da8c6d1-d64d-4b83-bd20-229d96b1ce4d` — Eco-Doppler Pene (Prostaglandina, Cavernoso, Índice Rigidez, Fotopletismografía, Enfermedad Peyronie)
 - `8f6409d9-4998-4ffc-b395-36458bb727af` — Ecografía de Vías Biliares / Vesícula Biliar (Ayuno)
 - `f1a0c001-0001-4000-8000-000000000002` — Ecografía Transvaginal de Embarazo Temprano
 - `f1a0c001-0001-4000-8000-000000000003` — Eco-Doppler de Arterias Renales
@@ -139,10 +127,3 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Ejecutar pytest, build y pruebas de integración del selector.
 - Verificar migración Alembic en entorno de prueba.
 - No se ha ejecutado merge ni despliegue.
-
-
-## Estado tras Tanda 82
-
-- Total: **525** definiciones; **381** activas; **144** inactivas.
-- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
-- Auditoría individual: **428 UUID del catálogo** documentados; **97 pendientes**. Inventario por UUID/modalidad: este archivo.
