@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 130 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
+Última actualización: Tanda 130 (separación de RM posquirúrgica, infección espinal y fuga de LCR).
 
 ## Estado global verificado desde los ocho JSON
 
