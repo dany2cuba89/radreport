@@ -1915,3 +1915,37 @@ def test_tanda_174_humerus_biopsy_drainage_tips_and_vertebroplasty():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_175_small_bowel_mandible_hand_wrist_and_cervical_myelography():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    small_bowel = by_id["6c457c6c-d2ec-44d6-9cbf-a6224573e839"]
+    mandible = by_id["fdb6d6da-f951-4a1c-a931-9ffb0de3de5a"]
+    hand = by_id["42744721-14fd-4c0b-bb54-d1f8246eaa91"]
+    wrist = by_id["3f3c1ff2-3ae4-4825-99ff-831c71d2ea94"]
+    myelography = by_id["ecc301a3-d6b9-451b-b0f0-46c83411ea1d"]
+
+    small_bowel_text = " ".join(s["placeholder"] for s in small_bowel["sections"]).lower()
+    assert "hora individual" in small_bowel_text and "íleon terminal" in small_bowel_text
+    assert "desafío de contraste" in small_bowel_text and "sin un umbral temporal universal" in small_bowel_text
+    assert "enterografía seccional" in small_bowel["sections"][3]["placeholder"].lower()
+    mandible_text = " ".join(s["placeholder"] for s in mandible["sections"]).lower()
+    assert "tc maxilofacial sin contraste" in mandible_text and "trauma complejo" in mandible_text
+    assert "proyecciones realmente obtenidas" in mandible["sections"][0]["placeholder"].lower()
+    assert "no sustituye una serie específica de muñeca" in hand["description"].lower()
+    assert "10–14 días" in hand["sections"][3]["placeholder"]
+    assert "arcos de gilula" in wrist["sections"][1]["placeholder"].lower()
+    assert "fractura oculta" in wrist["sections"][3]["placeholder"].lower()
+    myelo_text = " ".join(s["placeholder"] for s in myelography["sections"]).lower()
+    assert "c1–c2" in myelo_text and "aprobado para uso intratecal" in myelo_text
+    assert "anticoagulantes/antiagregantes" in myelography["sections"][0]["placeholder"].lower()
+    assert "tc-mielografía" in myelography["sections"][1]["placeholder"].lower()
+    for item in (small_bowel, mandible, hand, wrist, myelography):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
