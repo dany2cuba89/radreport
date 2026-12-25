@@ -6,17 +6,18 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **420**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 76; NM 40; PT 2; US 106.
+- Plantillas oficiales distribuidas: **418**, todas activas.
+- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 76; NM 37; PT 3; US 106.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **420**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **420**.
+- UUID únicos: **418**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **418**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 420 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 418 plantillas sigue en curso.
 
 ## Corregido / revisado
 
+- Tanda 140: se retiran dos duplicados FDG-PET/CT clasificados en NM y ya definidos en PT; SSTR-DOTATATE PET se reclasifica a PT. Totales: NM 37, PT 3, 418 plantillas activas. Se amplía el registro de intervalo de captación y cautelas de FDG infeccioso.
 - Tanda 139: se diferencian explícitamente TC craneal sin contraste, postcontraste IV de fase única y adquisición simple+postcontraste. Se renombra la plantilla postcontraste para evitar que se interprete como doble fase. Las dos variantes contrastadas quedan limitadas a indicaciones seleccionadas; no se presentan como estudio rutinario inicial de trauma/ictus. Cotejo con ACR–ASNR–SPR CT Head Practice Parameter y ACR Appropriateness Criteria. Sin cambio de conteo.
 
 
@@ -149,9 +150,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 420 definiciones, 420 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 418 definiciones, 418 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 420 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 418 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
