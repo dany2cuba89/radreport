@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 92.
+Última actualización: Tanda 93.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -19,7 +19,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–92 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–93 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 84A: drenaje de absceso/colección separado de nefrostomía, drenaje pleural y colecistostomía.
 - Tanda 84B: ecografía escrotal, peneana, prostática y cervical delimitadas; correcciones de abdomen, riñón/vejiga, rodilla y suprarrenales.
 - Tanda 85: radiografías musculoesqueléticas y tórax portátil delimitados.
@@ -30,6 +30,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Tanda 90: se separan vertebroplastia/cifoplastia, colocación/recambio de nefrostomía, RM convencional/artro-RM de hombro, RM de muñeca/mano y ecografía MSK de muñeca/mano y tobillo/pie; se desactiva radiografía combinada de mano/muñeca.
 - Tanda 91: se separan creación/revisión de TIPS, mielografía cervical/torácica/lumbar y RM de tobillo/pie.
 - Tanda 92: se corrigen nomenclatura y alcance de DXA central y DXA con VFA/TBS conforme a ISCD 2023; se añade prueba de guardarraíles clínicos.
+- Tanda 93: se reemplazan técnica genérica y hallazgos normales preescritos en 11 plantillas CR (columna, costillas, HSG, hombro, pelvis, pie, tobillo y KUB), con pruebas de regresión.
 
 ## Revisión crítica posterior al inventario
 
