@@ -1305,23 +1305,23 @@
     "id": "ee08946c-9d41-4c1e-a3ce-ffc64ddb46d8",
     "body_part": "COLUMNA LUMBOSACRA",
     "version": "1.0",
-    "description": "Estudio dirigido de columna lumbar baja, unión lumbosacra y sacro; no asumir evaluación completa de sacroilíacas o pelvis.",
+    "description": "Radiografía lumbosacra dirigida a la unión L5-S1 y sacro proximal. No sustituye el estudio lumbar completo ni es imagen inicial rutinaria para dolor lumbar agudo no complicado. La numeración debe reconocer vértebras transicionales y evitar asignar niveles con referencias anatómicas aisladas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías AP y lateral de región lumbosacra; documentar niveles incluidos, unión L5-S1, sacro visible, numeración y vértebra transicional si existe. Vistas focales/oblicuas [solo si realizadas]. Registrar limitaciones por gas, rotación y superposición."
+        "text": "Radiografías AP y lateral centradas en región lumbosacra; documentar cobertura real de L4-S1, unión L5-S1 y sacro proximal, rotación y limitaciones. Indicar si se obtuvieron vistas adicionales y su justificación. Si hay vértebra transicional o numeración incierta, consignarlo y recomendar correlación con imagen de columna completa/localizador adecuado antes de procedimiento o cirugía."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación lumbar baja y lumbosacra [ ]; altura/corticales de L4-S1 [ ]; espacio L5-S1 [ ]; articulaciones facetarias inferiores [ ]; pars [si evaluable]; sacro y articulaciones sacroilíacas [solo segmentos visibles]; fractura, listesis, lesión focal o cambios degenerativos [ ]; limitaciones [ ]."
+        "text": "Numeración y morfología vertebral [ ]; vértebra transicional lumbosacra [ausente/presente, morfología y lado]; alineación y listesis [ ]; alturas/corticales de cuerpos vertebrales incluidos [ ]; espacios discales L4-L5 y L5-S1 [ ]; facetas [ ]; pars interarticularis solo si evaluable [ ]; sacro/alas y articulaciones sacroilíacas solo en segmentos incluidos [ ]; fractura o lesión focal [ ]; limitaciones [ ]. No asignar nivel absoluto con marcadores vasculares o renales."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos de la unión lumbosacra [ ], con nivel y grado [ ]. Aclarar estructuras no incluidas o no evaluables."
+        "text": "Hallazgos lumbosacros [ ], con nivel descrito y grado cuando corresponda. Si existe vértebra transicional o numeración no inequívoca, declarar expresamente la limitación y el método de conteo utilizado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica. Si se sospecha fractura sacra, lesión neural, infección o tumor, considerar modalidad avanzada según escenario; no declarar sacroilíacas normales si no se muestran."
+        "text": "No recomendar radiografía de rutina para dolor lumbar agudo no complicado. Ante trauma/osteoporosis, sospecha de fractura, cáncer, infección o déficit neurológico progresivo, seleccionar TC/RM según la pregunta clínica. En sospecha de cauda equina, RM urgente. Antes de intervención, confirmar numeración contando desde C2 en imagen de columna completa cuando sea necesario."
       }
     },
     "sections": [
@@ -1330,7 +1330,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías AP y lateral de región lumbosacra; documentar niveles incluidos, unión L5-S1, sacro visible, numeración y vértebra transicional si existe. Vistas focales/oblicuas [solo si realizadas]. Registrar limitaciones por gas, rotación y superposición.",
+        "placeholder": "Radiografías AP y lateral centradas en región lumbosacra; documentar cobertura real de L4-S1, unión L5-S1 y sacro proximal, rotación y limitaciones. Indicar si se obtuvieron vistas adicionales y su justificación. Si hay vértebra transicional o numeración incierta, consignarlo y recomendar correlación con imagen de columna completa/localizador adecuado antes de procedimiento o cirugía.",
         "order": 0
       },
       {
@@ -1338,7 +1338,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación lumbar baja y lumbosacra [ ]; altura/corticales de L4-S1 [ ]; espacio L5-S1 [ ]; articulaciones facetarias inferiores [ ]; pars [si evaluable]; sacro y articulaciones sacroilíacas [solo segmentos visibles]; fractura, listesis, lesión focal o cambios degenerativos [ ]; limitaciones [ ].",
+        "placeholder": "Numeración y morfología vertebral [ ]; vértebra transicional lumbosacra [ausente/presente, morfología y lado]; alineación y listesis [ ]; alturas/corticales de cuerpos vertebrales incluidos [ ]; espacios discales L4-L5 y L5-S1 [ ]; facetas [ ]; pars interarticularis solo si evaluable [ ]; sacro/alas y articulaciones sacroilíacas solo en segmentos incluidos [ ]; fractura o lesión focal [ ]; limitaciones [ ]. No asignar nivel absoluto con marcadores vasculares o renales.",
         "order": 1
       },
       {
@@ -1346,7 +1346,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos de la unión lumbosacra [ ], con nivel y grado [ ]. Aclarar estructuras no incluidas o no evaluables.",
+        "placeholder": "Hallazgos lumbosacros [ ], con nivel descrito y grado cuando corresponda. Si existe vértebra transicional o numeración no inequívoca, declarar expresamente la limitación y el método de conteo utilizado.",
         "order": 2
       },
       {
@@ -1354,7 +1354,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica. Si se sospecha fractura sacra, lesión neural, infección o tumor, considerar modalidad avanzada según escenario; no declarar sacroilíacas normales si no se muestran.",
+        "placeholder": "No recomendar radiografía de rutina para dolor lumbar agudo no complicado. Ante trauma/osteoporosis, sospecha de fractura, cáncer, infección o déficit neurológico progresivo, seleccionar TC/RM según la pregunta clínica. En sospecha de cauda equina, RM urgente. Antes de intervención, confirmar numeración contando desde C2 en imagen de columna completa cuando sea necesario.",
         "order": 3
       }
     ],
@@ -1370,23 +1370,23 @@
     "id": "b47e3489-0a69-4e42-8573-ea5677b91db5",
     "body_part": "COSTILLAS",
     "version": "1.0",
-    "description": "Serie radiográfica dirigida al hemitórax y arcos costales sintomáticos. No equivale a una serie ósea bilateral completa ni excluye lesión intratorácica.",
+    "description": "Radiografía dirigida de arcos costales. En trauma menor aislado, la radiografía de tórax suele ser el estudio inicial apropiado; las vistas costales pueden aportar poco si no cambian el manejo. La prioridad es detectar complicaciones intratorácicas, no contabilizar cada fractura.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Lado [derecho/izquierdo/bilateral]; región de dolor marcada; proyecciones oblicuas dirigidas [ ]; radiografía de tórax PA/AP asociada [sí/no]. Registrar número de vistas, inspiración, limitaciones y si se incluyó el área sintomática."
+        "text": "Lado [derecho/izquierdo/bilateral] y región dolorosa marcada; proyecciones costales [ ]; radiografía de tórax PA/AP asociada [sí/no]. Documentar si se incluyó el área sintomática, inspiración, número de vistas y limitaciones. Evitar vistas bilaterales o adicionales sin justificación clínica."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arcos costales del lado estudiado [números/segmentos]: cortical, fractura aguda o consolidada, desplazamiento y callo [ ]; unión costocondral [si visible]; pleura y pulmón subyacentes [solo si incluidos]; neumotórax/derrame [solo si evaluables]; marcador cutáneo y correlación [ ]. No describir lado no estudiado."
+        "text": "Arcos costales incluidos del lado estudiado [números/segmentos]: cortical, fractura aguda o consolidada, desplazamiento y callo [ ]; unión costocondral solo si visible [ ]; marcador cutáneo [ ]; pleura, pulmón y partes blandas solo si están incluidos y evaluables; neumotórax/derrame/contusión visibles [ ]. No inferir ausencia de lesión intratorácica a partir de vistas costales limitadas ni describir el lado no estudiado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Fractura costal [lado, número, segmento y desplazamiento] / sin fractura identificada en los segmentos incluidos / estudio limitado [ ]. Hallazgos pleuropulmonares visibles [ ]."
+        "text": "Fractura costal [lado, número/segmento y desplazamiento] / sin fractura visible en los segmentos evaluados / estudio limitado [ ]. Hallazgos pleuropulmonares visibles [ ]. Aclarar que una radiografía negativa no excluye fractura no desplazada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "La radiografía puede no detectar fracturas no desplazadas ni lesiones intratorácicas. Si la clínica sugiere complicación torácica, valorar imagen adicional según gravedad; no recomendar TC de rutina."
+        "text": "En trauma menor confinado a la pared torácica, no indicar TC de rutina solo para contar fracturas; la radiografía de tórax suele bastar para evaluación inicial. Considerar TC si mecanismo, exploración o hallazgos sugieren lesión intratorácica significativa o si el resultado cambia manejo. En sospecha de fractura patológica, ampliar estudio según contexto."
       }
     },
     "sections": [
@@ -1395,7 +1395,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado [derecho/izquierdo/bilateral]; región de dolor marcada; proyecciones oblicuas dirigidas [ ]; radiografía de tórax PA/AP asociada [sí/no]. Registrar número de vistas, inspiración, limitaciones y si se incluyó el área sintomática.",
+        "placeholder": "Lado [derecho/izquierdo/bilateral] y región dolorosa marcada; proyecciones costales [ ]; radiografía de tórax PA/AP asociada [sí/no]. Documentar si se incluyó el área sintomática, inspiración, número de vistas y limitaciones. Evitar vistas bilaterales o adicionales sin justificación clínica.",
         "order": 0
       },
       {
@@ -1403,7 +1403,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arcos costales del lado estudiado [números/segmentos]: cortical, fractura aguda o consolidada, desplazamiento y callo [ ]; unión costocondral [si visible]; pleura y pulmón subyacentes [solo si incluidos]; neumotórax/derrame [solo si evaluables]; marcador cutáneo y correlación [ ]. No describir lado no estudiado.",
+        "placeholder": "Arcos costales incluidos del lado estudiado [números/segmentos]: cortical, fractura aguda o consolidada, desplazamiento y callo [ ]; unión costocondral solo si visible [ ]; marcador cutáneo [ ]; pleura, pulmón y partes blandas solo si están incluidos y evaluables; neumotórax/derrame/contusión visibles [ ]. No inferir ausencia de lesión intratorácica a partir de vistas costales limitadas ni describir el lado no estudiado.",
         "order": 1
       },
       {
@@ -1411,7 +1411,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fractura costal [lado, número, segmento y desplazamiento] / sin fractura identificada en los segmentos incluidos / estudio limitado [ ]. Hallazgos pleuropulmonares visibles [ ].",
+        "placeholder": "Fractura costal [lado, número/segmento y desplazamiento] / sin fractura visible en los segmentos evaluados / estudio limitado [ ]. Hallazgos pleuropulmonares visibles [ ]. Aclarar que una radiografía negativa no excluye fractura no desplazada.",
         "order": 2
       },
       {
@@ -1419,7 +1419,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La radiografía puede no detectar fracturas no desplazadas ni lesiones intratorácicas. Si la clínica sugiere complicación torácica, valorar imagen adicional según gravedad; no recomendar TC de rutina.",
+        "placeholder": "En trauma menor confinado a la pared torácica, no indicar TC de rutina solo para contar fracturas; la radiografía de tórax suele bastar para evaluación inicial. Considerar TC si mecanismo, exploración o hallazgos sugieren lesión intratorácica significativa o si el resultado cambia manejo. En sospecha de fractura patológica, ampliar estudio según contexto.",
         "order": 3
       }
     ],
@@ -1435,23 +1435,23 @@
     "id": "9afcc4d7-bf5c-43de-8301-e0bf47b0444b",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Estudio radiográfico simple de cráneo en proyecciones anteroposterior y lateral",
+    "description": "Radiografía simple de cráneo para preguntas óseas focales seleccionadas. No es estudio de elección para traumatismo craneoencefálico ni permite evaluar hemorragia, parénquima o lesión intracraneal; la indicación debe quedar explícita.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de cráneo [AP/lateral/otras] para indicación ósea específica [lesión focal/forma craneal/otra]; proyecciones obtenidas [ ]; limitaciones [ ]. No utilizar como estudio de elección para traumatismo craneoencefálico agudo."
+        "text": "Proyecciones de cráneo [AP/PA/lateral/dirigidas] realizadas para pregunta ósea específica [ ]; posición y cobertura [ ]; limitaciones por superposición, movimiento o material externo [ ]. No utilizar ni presentar como protocolo de evaluación de trauma craneal agudo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Bóveda, base y calota según proyección; corticales, suturas, lesiones líticas/escleróticas, deformidad o alteración de mineralización. Senos paranasales solo si incluidos y evaluables. No informar «impresión vascular normal» como descriptor rutinario ni excluir lesión intracraneal."
+        "text": "Bóveda y calota en las proyecciones obtenidas [integridad/cortical/trabeculación]; suturas y fontanelas cuando sean pertinentes por edad [ ]; base craneal solo si adecuadamente visualizada [ ]; lesión lítica/esclerótica, deformidad, remodelación o fractura visible [ ]; tejidos blandos/senos solo si incluidos y evaluables. Describir localización y proyección; no inferir estado intracraneal."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía de cráneo: [sin lesión ósea visible / hallazgo focal / alteración de sutura o forma / estudio limitado]."
+        "text": "Radiografía de cráneo: [sin alteración ósea identificable en las proyecciones obtenidas / hallazgo óseo focal descrito / estudio limitado]. La ausencia de hallazgos óseos no excluye lesión intracraneal."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Para trauma craneal, CT según criterios clínicos; para patología intracraneal, RM/CT. La radiografía simple no excluye hemorragia ni lesión cerebral."
+        "text": "Para trauma craneal, aplicar reglas clínicas de decisión y realizar TC sin contraste cuando esté indicada; la radiografía de cráneo no es sustituto. Para sospecha de lesión intracraneal, infección o patología de tejidos blandos, seleccionar TC/RM según la pregunta. Mantener esta plantilla solo para indicaciones óseas específicas justificadas."
       }
     },
     "sections": [
@@ -1460,7 +1460,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de cráneo [AP/lateral/otras] para indicación ósea específica [lesión focal/forma craneal/otra]; proyecciones obtenidas [ ]; limitaciones [ ]. No utilizar como estudio de elección para traumatismo craneoencefálico agudo.",
+        "placeholder": "Proyecciones de cráneo [AP/PA/lateral/dirigidas] realizadas para pregunta ósea específica [ ]; posición y cobertura [ ]; limitaciones por superposición, movimiento o material externo [ ]. No utilizar ni presentar como protocolo de evaluación de trauma craneal agudo.",
         "order": 0
       },
       {
@@ -1468,7 +1468,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Bóveda, base y calota según proyección; corticales, suturas, lesiones líticas/escleróticas, deformidad o alteración de mineralización. Senos paranasales solo si incluidos y evaluables. No informar «impresión vascular normal» como descriptor rutinario ni excluir lesión intracraneal.",
+        "placeholder": "Bóveda y calota en las proyecciones obtenidas [integridad/cortical/trabeculación]; suturas y fontanelas cuando sean pertinentes por edad [ ]; base craneal solo si adecuadamente visualizada [ ]; lesión lítica/esclerótica, deformidad, remodelación o fractura visible [ ]; tejidos blandos/senos solo si incluidos y evaluables. Describir localización y proyección; no inferir estado intracraneal.",
         "order": 1
       },
       {
@@ -1476,7 +1476,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de cráneo: [sin lesión ósea visible / hallazgo focal / alteración de sutura o forma / estudio limitado].",
+        "placeholder": "Radiografía de cráneo: [sin alteración ósea identificable en las proyecciones obtenidas / hallazgo óseo focal descrito / estudio limitado]. La ausencia de hallazgos óseos no excluye lesión intracraneal.",
         "order": 2
       },
       {
@@ -1484,7 +1484,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Para trauma craneal, CT según criterios clínicos; para patología intracraneal, RM/CT. La radiografía simple no excluye hemorragia ni lesión cerebral.",
+        "placeholder": "Para trauma craneal, aplicar reglas clínicas de decisión y realizar TC sin contraste cuando esté indicada; la radiografía de cráneo no es sustituto. Para sospecha de lesión intracraneal, infección o patología de tejidos blandos, seleccionar TC/RM según la pregunta. Mantener esta plantilla solo para indicaciones óseas específicas justificadas.",
         "order": 3
       }
     ],
@@ -1500,15 +1500,32 @@
     "id": "a8d26dd9-61cb-4d75-8252-dca508094df5",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Proyección lateral cefalométrica para análisis sagital y vertical dentoesquelético en casos con indicación ortodóncica/ortognática; no combina la proyección PA.",
-    "defaults": {},
+    "description": "Telerradiografía cefalométrica lateral para análisis dentoesquelético/ortodóncico seleccionado. Puede ayudar a valorar discrepancias sagitales y desarrollo dentofacial; no es estudio universal de cribado ni predice por sí sola el crecimiento futuro.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Telerradiografía lateral en cefalostato; posición natural de cabeza y plano de referencia [ ]; oclusión [ ]; labios [reposo/posición solicitada]; escala/calibración y magnificación [ ]; distancia foco-receptor/protocolo del equipo si relevante [ ]; motivo clínico [ ]. Registrar rotación, inclinación, movimiento y limitaciones. No asumir trazado si no se realizó."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Relación maxilomandibular sagital [SNA/SNB/ANB/Wits solo si medidos]; patrón vertical [medidas/planos solo si trazados]; relación dentoalveolar e inclinación incisiva [ ]; tejidos blandos/perfil [si evaluados]; estructuras y puntos cefalométricos no identificables [ ]; magnificación y limitaciones [ ]. No consignar valores no calculados ni extrapolar crecimiento futuro."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Cefalometría lateral: [relación dentoesquelética sagital / componente vertical / perfil de tejidos blandos], según mediciones efectivamente realizadas. Señalar si la interpretación es limitada por posicionamiento o trazado."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Solicitar solo cuando la pregunta ortodóncica/ortognática pueda modificar diagnóstico o planificación; puede utilizarse para valorar discrepancia Clase II/III seleccionada. No realizar de rutina para predecir crecimiento ni repetir sin cambio clínico/terapéutico relevante. Correlacionar con examen clínico y otras imágenes justificadas; no sustituir con CBCT de campo amplio sin indicación individual."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telerradiografía cefalométrica lateral en cefalostato; posición natural de cabeza [ ]; dientes en oclusión céntrica [sí/no]; labios [reposo/posición solicitada]; magnificación/calibración [ ]; método de trazado [ ]. No incluir proyección PA en esta plantilla.",
+        "placeholder": "Telerradiografía lateral en cefalostato; posición natural de cabeza y plano de referencia [ ]; oclusión [ ]; labios [reposo/posición solicitada]; escala/calibración y magnificación [ ]; distancia foco-receptor/protocolo del equipo si relevante [ ]; motivo clínico [ ]. Registrar rotación, inclinación, movimiento y limitaciones. No asumir trazado si no se realizó.",
         "order": 0
       },
       {
@@ -1516,7 +1533,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Relación maxilomandibular sagital y base craneal: maxila [SNA si medido], mandíbula [SNB si medido], discrepancia [ANB/Wits si medidos]; patrón vertical [ángulos/planos si medidos]; relación e inclinación incisiva [ ]; tejidos blandos/perfil [si evaluados]. Registrar puntos no definibles, superposición y limitaciones. No informar medidas no trazadas.",
+        "placeholder": "Relación maxilomandibular sagital [SNA/SNB/ANB/Wits solo si medidos]; patrón vertical [medidas/planos solo si trazados]; relación dentoalveolar e inclinación incisiva [ ]; tejidos blandos/perfil [si evaluados]; estructuras y puntos cefalométricos no identificables [ ]; magnificación y limitaciones [ ]. No consignar valores no calculados ni extrapolar crecimiento futuro.",
         "order": 1
       },
       {
@@ -1524,7 +1541,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cefalometría lateral: [relación sagital y patrón vertical dentoesquelético / perfil de tejidos blandos], según las mediciones realmente efectuadas.",
+        "placeholder": "Cefalometría lateral: [relación dentoesquelética sagital / componente vertical / perfil de tejidos blandos], según mediciones efectivamente realizadas. Señalar si la interpretación es limitada por posicionamiento o trazado.",
         "order": 2
       },
       {
@@ -1532,7 +1549,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Interpretar con examen clínico y plan ortodóncico/maxilofacial. No inferir crecimiento futuro ni indicar tratamiento a partir de una radiografía aislada; no solicitar ni asumir PA salvo indicación específica.",
+        "placeholder": "Solicitar solo cuando la pregunta ortodóncica/ortognática pueda modificar diagnóstico o planificación; puede utilizarse para valorar discrepancia Clase II/III seleccionada. No realizar de rutina para predecir crecimiento ni repetir sin cambio clínico/terapéutico relevante. Correlacionar con examen clínico y otras imágenes justificadas; no sustituir con CBCT de campo amplio sin indicación individual.",
         "order": 3
       }
     ],
@@ -1548,15 +1565,32 @@
     "id": "64e71b27-0f8a-4c4b-bf8b-396440500975",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Proyección cefalométrica posteroanterior para evaluación transversal y de asimetría dentofacial en indicaciones seleccionadas; complementa, no sustituye, la lateral.",
-    "defaults": {},
+    "description": "Telerradiografía cefalométrica posteroanterior para evaluación transversal o asimetría facial seleccionada. No es equivalente a la lateral; para asimetría, las recomendaciones actuales favorecen CBCT de baja dosis cuando esté justificada y la PA puede ser alternativa cuando CBCT no está disponible.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Telerradiografía PA en cefalostato; plano medio sagital alineado, posición natural de cabeza y oclusión [ ]; calibración/magnificación [ ]; indicación clínica concreta [asimetría/discrepancia transversal/otra]. Documentar rotación, inclinación, movimiento y limitaciones. No incluir ni inferir análisis lateral."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Simetría derecha-izquierda de estructuras faciales visibles [ ]; anchura/posición transversal maxilar y mandibular [ ]; altura de ramas y cuerpo mandibular por lado [ ]; líneas medias dentales/esqueléticas y plano oclusal [ ]; órbitas/cavidad nasal solo si evaluables [ ]; mediciones y método de trazado solo si realizados [ ]. No aplicar SNA/SNB/ANB ni inferir relación sagital desde una PA."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Cefalometría PA: [simetría transversal / asimetría facial / discrepancia transversal / inclinación oclusal], con lado y mediciones únicamente si se trazaron. Declarar limitaciones por rotación, superposición o estructuras no evaluables."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Reservar para pregunta transversal/asimetría que pueda modificar manejo; no usar como cribado rutinario. Para evaluación tridimensional de asimetría, considerar CBCT de baja dosis si está clínicamente justificada; PA puede ser alternativa cuando CBCT no está disponible. Individualizar exposición y correlacionar con examen clínico; no añadir CBCT automáticamente."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telerradiografía cefalométrica PA en cefalostato; posición natural de cabeza y plano medio sagital alineado [ ]; oclusión céntrica [ ]; calibración/magnificación [ ]; motivo de evaluación transversal/asimetría [ ]. Registrar rotación, inclinación y limitaciones. No incluir proyección lateral en esta plantilla.",
+        "placeholder": "Telerradiografía PA en cefalostato; plano medio sagital alineado, posición natural de cabeza y oclusión [ ]; calibración/magnificación [ ]; indicación clínica concreta [asimetría/discrepancia transversal/otra]. Documentar rotación, inclinación, movimiento y limitaciones. No incluir ni inferir análisis lateral.",
         "order": 0
       },
       {
@@ -1564,7 +1598,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Simetría facial y ósea derecha/izquierda; anchura y posición transversal de maxila y mandíbula; altura de ramas y cuerpo mandibular por lado; líneas medias dentales/esqueléticas; inclinación del plano oclusal; anchura de cavidad nasal y estructuras orbitarias solo si evaluables. Medidas solo si se trazaron con método validado. No aplicar SNA/SNB/ANB ni inferir relación sagital a partir de PA.",
+        "placeholder": "Simetría derecha-izquierda de estructuras faciales visibles [ ]; anchura/posición transversal maxilar y mandibular [ ]; altura de ramas y cuerpo mandibular por lado [ ]; líneas medias dentales/esqueléticas y plano oclusal [ ]; órbitas/cavidad nasal solo si evaluables [ ]; mediciones y método de trazado solo si realizados [ ]. No aplicar SNA/SNB/ANB ni inferir relación sagital desde una PA.",
         "order": 1
       },
       {
@@ -1572,7 +1606,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cefalometría PA: [simetría transversal conservada / discrepancia transversal / asimetría dentofacial derecha-izquierda / inclinación oclusal / estudio limitado], según análisis realmente realizado.",
+        "placeholder": "Cefalometría PA: [simetría transversal / asimetría facial / discrepancia transversal / inclinación oclusal], con lado y mediciones únicamente si se trazaron. Declarar limitaciones por rotación, superposición o estructuras no evaluables.",
         "order": 2
       },
       {
@@ -1580,7 +1614,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen clínico y evaluación ortodóncica/maxilofacial. La PA se reserva para asimetría/discrepancia transversal seleccionada; no es cribado rutinario. Considerar CBCT solo si la pregunta tridimensional puede cambiar el manejo.",
+        "placeholder": "Reservar para pregunta transversal/asimetría que pueda modificar manejo; no usar como cribado rutinario. Para evaluación tridimensional de asimetría, considerar CBCT de baja dosis si está clínicamente justificada; PA puede ser alternativa cuando CBCT no está disponible. Individualizar exposición y correlacionar con examen clínico; no añadir CBCT automáticamente.",
         "order": 3
       }
     ],
