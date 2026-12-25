@@ -85,7 +85,7 @@ class TestStudiesPDF:
     """Test PDF generation for studies."""
 
     @pytest.mark.asyncio
-    async def test_generate_pdf_firmado_study(self, async_client, especialista_headers, signed_study):
+    async def test_generate_pdf_approved_study(self, async_client, especialista_headers, signed_study):
         """Test PDF generation for signed study."""
         response = await async_client.get(
             f"/api/v1/studies/{signed_study.id}/pdf",
@@ -96,7 +96,7 @@ class TestStudiesPDF:
         assert len(response.content) > 0
 
     @pytest.mark.asyncio
-    async def test_generate_pdf_entregado_study(self, async_client, especialista_headers, delivered_study):
+    async def test_generate_pdf_approved_with_delivery_metadata(self, async_client, especialista_headers, delivered_study):
         """Test PDF generation for delivered study."""
         response = await async_client.get(
             f"/api/v1/studies/{delivered_study.id}/pdf",
@@ -106,8 +106,8 @@ class TestStudiesPDF:
         assert response.headers["content-type"] == "application/pdf"
 
     @pytest.mark.asyncio
-    async def test_generate_pdf_borrador_study_forbidden(self, async_client, especialista_headers, sample_study):
-        """Test PDF generation for borrador study is forbidden for download (only firmado/entregado). Preview allowed."""
+    async def test_generate_pdf_received_study_forbidden(self, async_client, especialista_headers, sample_study):
+        """Test PDF generation is forbidden until the study is approved."""
         # Current policy: reports are available only after specialist approval,
         # including inline preview and forced download.
         for suffix in ("", "?download=true"):
