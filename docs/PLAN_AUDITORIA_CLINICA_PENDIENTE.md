@@ -1,8 +1,8 @@
 # Inventario de auditoría clínica del catálogo RadReport
 
-Rama de continuación: `feat/hardcoded-radiology-catalog-followup`  
-PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 180 (2026-12-25). Segunda pasada semántica: 125/425; pendientes: 300/425. CR: 80/117 completadas; 37/117 pendientes. PR #2 fusionado en `main` mediante merge commit `7e827754d2ad5752c25a6f3ceed674f8b003ff98`. El CI del HEAD del PR registró 35 fallos, 299 aprobaciones y 44 pruebas omitidas; la corrección y validación continúan en esta rama auxiliar.
+Rama de continuación: `feat/hardcoded-radiology-catalog`  
+PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98`).
+Última actualización: Tanda 181 (2026-12-25). Segunda pasada semántica: **130/425**; pendientes: **295/425**. CR: **85/117** completadas; **32/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,8 +11,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **120/425** (PT: 3; DX: 5; NM: 37; CR: 75).
-- Pendientes de segunda pasada semántica: **305/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **130/425** (PT: 3; DX: 5; NM: 37; CR: 85).
+- Pendientes de segunda pasada semántica: **295/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
@@ -399,7 +399,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ### Actualización tras Tanda 179 (2026-12-25)
 - Segunda pasada semántica completa: **120/425**; pendientes: **305/425**.
-- CR: **75/117** completadas; **42/117** pendientes.
+- CR: **85/117** completadas; **32/117** pendientes.
 - Uretrografía retrógrada: se especifica técnica masculina, oblicua aproximada de 30°, volumen adulto típico según protocolo, contraste no forzado y RUG antes de instrumentación ciega; se distingue de VCUG y de evaluación endoscópica femenina.
 - Urografía intravenosa: se documenta que ha sido casi completamente sustituida por TC-urografía en adultos y uro-RM en niños; se limita a escenarios seleccionados y se explicitan indicaciones/limitaciones y seguridad del contraste.
 - DICC: se separan cavernosometría funcional y cavernosografía anatómica; se reconoce su uso infrecuente, se evita umbral universal y se desaconseja inferir fuga o indicar tratamiento por parámetro aislado.
@@ -418,3 +418,15 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Órbitas: radiografía se limita a cribado seleccionado de material metálico antes de RM; CT sin contraste es preferida en trauma y una placa negativa no excluye materiales radiolúcidos ni autoriza automáticamente RM ante historia de alto riesgo.
 - Fuentes: ACR–ASNR–SIR–SNIS *Practice Parameter for Diagnostic Cervicocerebral Catheter Angiography in Adults* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=167&ReleaseId=2); ACR–ASNR–SIR–SNIS *Practice Parameter for Diagnostic Cervicocerebral Catheter Angiography* (https://www.asnr.org/wp-content/uploads/2019/06/CervicoCerebralCathAngio.pdf); IAC *Carotid Stenting Standards* (https://intersocietal.org/wp-content/uploads/2023/07/IACCarotidStentingStandards2022B.pdf); *Spinal Angiogram: A Treacherous Criterion Standard* (https://pmc.ncbi.nlm.nih.gov/articles/PMC7655303/); *Analysis of 30 Spinal Angiograms Falsely Reported as Normal* (https://pmc.ncbi.nlm.nih.gov/articles/PMC7963703/); ISHLT CTEPH consensus (https://www.ishlt.org/docs/default-source/standards-guidelines/2021_consensusdocument_ishlt_ctephmanagement.pdf); Canadian Thoracic Society CTEPH guideline (https://cts-sct.ca/wp-content/uploads/2020/11/Diagnosis-of-chronic-thromboembolic-pulmonary-hypertension_A-CTS-clinical-practice-guideline-update.pdf); *Dacryocystography: From theory to current practice* (https://pubmed.ncbi.nlm.nih.gov/30954539/); ICRI Head and Neck Imaging Guidelines, CT dacryocystography (https://icri.iria.org.in/wp-content/uploads/2022/03/ICRI_HEAD_AND_NECK_IMAGING_GUIDELINES_2020.pdf); AAO *Management of Intraorbital Foreign Bodies* (https://www.aao.org/eyenet/article/management-of-intraorbital-foreign-bodies); *Imaging of Ocular Trauma* (https://www.ncbi.nlm.nih.gov/sites/books/NBK572102/).
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T180; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T180 se añade, no se declara ejecutado. La revisión documental no sustituye validación institucional.
+
+
+### Actualización tras Tanda 181 (2026-12-25)
+- Segunda pasada semántica completa: **130/425**; pendientes: **295/425**.
+- CR: **85/117** completadas; **32/117** pendientes. DX 5/5, NM 37/37 y PT 3/3 completas; CT 0/64, MG 0/10, MR 0/83 y US 0/106 pendientes.
+- Hombro: artrografía directa selectiva para labrum/inestabilidad y escenarios posoperatorios; no se considera prueba rutinaria. Se separa la inyección de artro-RM/TC, se documentan estructuras realmente evaluadas y se advierte que la artrografía convencional no excluye desgarro parcial del manguito.
+- Cadera: radiografía como imagen inicial; artro-RM selectiva ante sospecha labral/FAI según contexto, sin asumir que sea superior a RM convencional en todos los casos. Se limita su valor con artrosis moderada-avanzada y se evita diagnosticar CAM/pincer sin imágenes/mediciones apropiadas.
+- Rodilla: no se propone artro-RM como estudio inicial o rutinario; se reserva para escenarios seleccionados, especialmente cambios posquirúrgicos meniscales o lesión condral indeterminada si cambia la conducta.
+- Tobillo: se evita el uso rutinario; RM/TC sin contraste son preferidas para la mayoría de lesiones osteocondrales, artrosis e impingement. Se exige diferenciar extravasación por trayecto de aguja de comunicación patológica y limitar interpretación a articulación opacificada.
+- Muñeca: se documentan compartimentos radiocarpiano, mediocarpiano y radiocubital distal realmente inyectados. La indicación se restringe a sospecha de lesión de ligamentos intrínsecos/CFCT/cartílago; la elección entre RM convencional y artro-RM considera campo magnético (3 T frente a 1,5 T o inferior). Una comunicación intercompartimental aislada no equivale automáticamente a rotura clínicamente significativa.
+- Fuentes: SSR, *Guidelines for utilization and performance of direct MR arthrography* (https://pmc.ncbi.nlm.nih.gov/articles/PMC10730654/; https://pubmed.ncbi.nlm.nih.gov/37566148/); ACR *Chronic Shoulder Pain* (https://acsearch.acr.org/docs/3101482/narrative/); ACR *Chronic Hip Pain* (https://acsearch.acr.org/docs/69425/Narrative/); ACR *Chronic Knee Pain* 2026 (https://acsearch.acr.org/docs/69432/Narrative/); ACR *Chronic Ankle Pain* 2026 (https://acsearch.acr.org/docs/69422/Narrative/); ACR *Chronic Hand and Wrist Pain* (https://acsearch.acr.org/docs/69427/Narrative/); RSNA/ACR/ASRT RadiologyInfo *Direct Arthrography* (https://www.radiologyinfo.org/en/info/arthrog).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T181; estructura y defaults sincronizados. Validación independiente final y aprobación clínica permanecen en **0/425**. El test T181 se añade, no se declara ejecutado; la revisión documental no sustituye validación institucional.
