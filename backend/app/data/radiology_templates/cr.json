@@ -5530,23 +5530,23 @@
     "id": "d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23",
     "body_part": "ARTERIAS DE MIEMBRO SUPERIOR",
     "version": "1.0",
-    "description": "Arteriografía por catéter del miembro superior. Registrar solo los segmentos y territorios efectivamente cateterizados y opacificados; no asumir estudio completo del arco aórtico ni del miembro contralateral.",
+    "description": "Arteriografía por catéter del miembro superior para caracterización selectiva y/o tratamiento endovascular cuando la imagen no invasiva es insuficiente o se planifica intervención. No asumir que es la prueba inicial ni que se estudió todo el arco y la mano.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Cateterismo arterial selectivo y angiografía por sustracción digital del miembro superior [derecho/izquierdo/bilateral]. Registrar acceso, vaso(s) cateterizados, proyecciones, fases y extensión real del estudio; indicar si se incluyó arco aórtico, subclavia, axilar, braquial, radial, cubital y/o arco palmar."
+        "text": "Indicación, urgencia y pregunta vascular [ ]. Lado [derecho/izquierdo/bilateral]. Acceso arterial [sitio/lado], catéteres y vasos realmente cateterizados [ ]. Registrar si se estudió arco aórtico, subclavia, axilar, braquial, radial, cubital, arcos palmares y digitales; proyecciones, fases, sustracción digital, bolus/flujo y contraste administrado. Si se realiza como parte de intervención, consignar las adquisiciones diagnósticas y terapéuticas por separado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Subclavia y axilar: [permeabilidad, estenosis, oclusión, aneurisma, lesión]. Braquial y bifurcación: [ ]. Radial y cubital hasta muñeca/mano: [ ]. Arcos palmares y arterias digitales: [si visualizados]. Describir colaterales, embolias, extravasación, fístula o malformación, y territorios no evaluados."
+        "text": "Describir inflow y cada segmento efectivamente opacificado: subclavia/axilar, braquial y bifurcación, radial/cubital, arcos palmares y digitales. Para cada lesión: nivel, longitud, grado/estimación de estenosis, oclusión, trombo/émbolo, disección, pseudoaneurisma, extravasación, fístula, colaterales y perfusión distal. Registrar variantes, espasmo, retraso de flujo, llenado incompleto y territorios no visualizados; no llamar normal a un segmento no opacificado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angiografía de miembro superior [lado]: [sin lesión significativa / estenosis / oclusión / embolia / aneurisma / lesión traumática / fístula / malformación], con segmento y extensión. Delimitar la cobertura real."
+        "text": "Arteriografía de miembro superior [lado]: [lesión/estenosis/oclusión/embolia/trauma/aneurisma/fístula], con localización y extensión. Precisar segmentos distales y mano evaluados, calidad del runoff y limitaciones. Si hubo intervención, describir resultado angiográfico inmediato sin equipararlo automáticamente a éxito clínico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar de inmediato isquemia aguda, extravasación activa, lesión arterial traumática u otro hallazgo urgente. La indicación de angioplastia, trombectomía, embolización o cirugía corresponde al equipo vascular/intervencionista según contexto clínico."
+        "text": "El dúplex y CTA/MRA suelen preceder al cateterismo según el escenario. Reservar angiografía invasiva para casos seleccionados cuando la definición anatómica vaya a modificar manejo o se contemple tratamiento endovascular/híbrido. En isquemia aguda amenazante, no retrasar reperfusión por estudios que no cambien la estrategia; integrar examen clínico y Doppler. Comunicar de inmediato oclusión aguda, extravasación o lesión traumática."
       }
     },
     "sections": [
@@ -5555,7 +5555,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cateterismo arterial selectivo y angiografía por sustracción digital del miembro superior [derecho/izquierdo/bilateral]. Registrar acceso, vaso(s) cateterizados, proyecciones, fases y extensión real del estudio; indicar si se incluyó arco aórtico, subclavia, axilar, braquial, radial, cubital y/o arco palmar.",
+        "placeholder": "Indicación, urgencia y pregunta vascular [ ]. Lado [derecho/izquierdo/bilateral]. Acceso arterial [sitio/lado], catéteres y vasos realmente cateterizados [ ]. Registrar si se estudió arco aórtico, subclavia, axilar, braquial, radial, cubital, arcos palmares y digitales; proyecciones, fases, sustracción digital, bolus/flujo y contraste administrado. Si se realiza como parte de intervención, consignar las adquisiciones diagnósticas y terapéuticas por separado.",
         "order": 0
       },
       {
@@ -5563,7 +5563,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Subclavia y axilar: [permeabilidad, estenosis, oclusión, aneurisma, lesión]. Braquial y bifurcación: [ ]. Radial y cubital hasta muñeca/mano: [ ]. Arcos palmares y arterias digitales: [si visualizados]. Describir colaterales, embolias, extravasación, fístula o malformación, y territorios no evaluados.",
+        "placeholder": "Describir inflow y cada segmento efectivamente opacificado: subclavia/axilar, braquial y bifurcación, radial/cubital, arcos palmares y digitales. Para cada lesión: nivel, longitud, grado/estimación de estenosis, oclusión, trombo/émbolo, disección, pseudoaneurisma, extravasación, fístula, colaterales y perfusión distal. Registrar variantes, espasmo, retraso de flujo, llenado incompleto y territorios no visualizados; no llamar normal a un segmento no opacificado.",
         "order": 1
       },
       {
@@ -5571,7 +5571,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía de miembro superior [lado]: [sin lesión significativa / estenosis / oclusión / embolia / aneurisma / lesión traumática / fístula / malformación], con segmento y extensión. Delimitar la cobertura real.",
+        "placeholder": "Arteriografía de miembro superior [lado]: [lesión/estenosis/oclusión/embolia/trauma/aneurisma/fístula], con localización y extensión. Precisar segmentos distales y mano evaluados, calidad del runoff y limitaciones. Si hubo intervención, describir resultado angiográfico inmediato sin equipararlo automáticamente a éxito clínico.",
         "order": 2
       },
       {
@@ -5579,7 +5579,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar de inmediato isquemia aguda, extravasación activa, lesión arterial traumática u otro hallazgo urgente. La indicación de angioplastia, trombectomía, embolización o cirugía corresponde al equipo vascular/intervencionista según contexto clínico.",
+        "placeholder": "El dúplex y CTA/MRA suelen preceder al cateterismo según el escenario. Reservar angiografía invasiva para casos seleccionados cuando la definición anatómica vaya a modificar manejo o se contemple tratamiento endovascular/híbrido. En isquemia aguda amenazante, no retrasar reperfusión por estudios que no cambien la estrategia; integrar examen clínico y Doppler. Comunicar de inmediato oclusión aguda, extravasación o lesión traumática.",
         "order": 3
       }
     ],
@@ -5595,23 +5595,23 @@
     "id": "d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34",
     "body_part": "ARTERIAS DE MIEMBRO INFERIOR",
     "version": "1.0",
-    "description": "Arteriografía por catéter de miembro inferior para caracterización anatómica y planificación de revascularización cuando esté indicada. Documentar el inflow, runoff y límites de adquisición; no asumir evaluación bilateral.",
+    "description": "Arteriografía por catéter de miembro inferior con evaluación de inflow y runoff para planificación o ejecución de revascularización. Registrar el territorio realmente adquirido; no asumir cobertura bilateral ni desde aorta hasta pie.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angiografía por catéter con sustracción digital del miembro [derecho/izquierdo/bilateral]. Registrar acceso, catéteres, vasos selectivamente estudiados, proyecciones, bolus/runoff y cobertura desde aorta/ilíacas hasta pie según adquisición. Documentar limitaciones y contraste."
+        "text": "Indicación, lateralidad y estrategia prevista [diagnóstica/intervencionista]. Acceso [femoral/radial/pedal/otro], sitio y lado; catéteres/guías, vasos selectivamente cateterizados, proyecciones y fases. Documentar extensión real [aorta/ilíacas/femoropoplíteo/infrapoplíteo/pie], concentración y volumen de contraste, tasa/tiempo de inyección y sincronización del bolus. Indicar si el estudio es unilateral o bilateral y cualquier segmento omitido."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Aorta distal e ilíacas [si incluidas]. Femoral común, profunda y superficial: [ ]. Poplítea y segmentos infrapoplíteos (tibial anterior, tronco tibioperoneo, tibial posterior y peronea): [ ]. Arterias del pie y arco plantar: [si visualizados]. Para cada lesión, consignar segmento, longitud, estenosis/oclusión, calcificación, colaterales y flujo distal. Describir embolia, aneurisma o extravasación si presentes."
+        "text": "Describir inflow aortoilíaco [si incluido], femoral común/profunda/superficial, poplítea, tronco tibioperoneo, tibial anterior, tibial posterior, peronea y vasos del pie/arco plantar solo si visualizados. Para cada lesión: segmento, longitud, estenosis/oclusión, calcificación, trombo/émbolo, colaterales, reconstitución y flujo distal. Valorar runoff por vasos realmente permeables hasta tobillo/pie; declarar limitación por calcificación, movimiento, bajo gasto o llenado tardío. No extrapolar a segmentos no adquiridos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Arteriografía de miembro inferior [lado]: [sin lesión significativa / enfermedad estenótica / oclusión / embolia / aneurisma / lesión traumática], con niveles y vasos de runoff permeables. Precisar si la visualización distal fue limitada."
+        "text": "Arteriografía de miembro inferior [lado]: [enfermedad estenótica/oclusión/embolia/aneurisma/lesión traumática], con niveles y extensión. Inflow [ ], runoff [vasos permeables realmente visualizados], arco pedal [si evaluado]. Delimitar calidad y segmentos no valorables."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "La angiografía invasiva debe vincularse a una pregunta clínica y estrategia de revascularización; no recomendarla como evaluación anatómica aislada cuando no se contempla revascularización. Comunicar isquemia aguda o hallazgo urgente al equipo vascular."
+        "text": "En PAD, la imagen anatómica invasiva se realiza principalmente cuando se considera revascularización; no solicitarla solo para cartografiar anatomía si no se contempla intervención. Dúplex/CTA/MRA son alternativas según contexto. En isquemia aguda, la evaluación urgente de viabilidad y el tratamiento no deben retrasarse por imagen; escoger modalidad con el equipo vascular según urgencia y plan."
       }
     },
     "sections": [
@@ -5620,7 +5620,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía por catéter con sustracción digital del miembro [derecho/izquierdo/bilateral]. Registrar acceso, catéteres, vasos selectivamente estudiados, proyecciones, bolus/runoff y cobertura desde aorta/ilíacas hasta pie según adquisición. Documentar limitaciones y contraste.",
+        "placeholder": "Indicación, lateralidad y estrategia prevista [diagnóstica/intervencionista]. Acceso [femoral/radial/pedal/otro], sitio y lado; catéteres/guías, vasos selectivamente cateterizados, proyecciones y fases. Documentar extensión real [aorta/ilíacas/femoropoplíteo/infrapoplíteo/pie], concentración y volumen de contraste, tasa/tiempo de inyección y sincronización del bolus. Indicar si el estudio es unilateral o bilateral y cualquier segmento omitido.",
         "order": 0
       },
       {
@@ -5628,7 +5628,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta distal e ilíacas [si incluidas]. Femoral común, profunda y superficial: [ ]. Poplítea y segmentos infrapoplíteos (tibial anterior, tronco tibioperoneo, tibial posterior y peronea): [ ]. Arterias del pie y arco plantar: [si visualizados]. Para cada lesión, consignar segmento, longitud, estenosis/oclusión, calcificación, colaterales y flujo distal. Describir embolia, aneurisma o extravasación si presentes.",
+        "placeholder": "Describir inflow aortoilíaco [si incluido], femoral común/profunda/superficial, poplítea, tronco tibioperoneo, tibial anterior, tibial posterior, peronea y vasos del pie/arco plantar solo si visualizados. Para cada lesión: segmento, longitud, estenosis/oclusión, calcificación, trombo/émbolo, colaterales, reconstitución y flujo distal. Valorar runoff por vasos realmente permeables hasta tobillo/pie; declarar limitación por calcificación, movimiento, bajo gasto o llenado tardío. No extrapolar a segmentos no adquiridos.",
         "order": 1
       },
       {
@@ -5636,7 +5636,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía de miembro inferior [lado]: [sin lesión significativa / enfermedad estenótica / oclusión / embolia / aneurisma / lesión traumática], con niveles y vasos de runoff permeables. Precisar si la visualización distal fue limitada.",
+        "placeholder": "Arteriografía de miembro inferior [lado]: [enfermedad estenótica/oclusión/embolia/aneurisma/lesión traumática], con niveles y extensión. Inflow [ ], runoff [vasos permeables realmente visualizados], arco pedal [si evaluado]. Delimitar calidad y segmentos no valorables.",
         "order": 2
       },
       {
@@ -5644,7 +5644,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La angiografía invasiva debe vincularse a una pregunta clínica y estrategia de revascularización; no recomendarla como evaluación anatómica aislada cuando no se contempla revascularización. Comunicar isquemia aguda o hallazgo urgente al equipo vascular.",
+        "placeholder": "En PAD, la imagen anatómica invasiva se realiza principalmente cuando se considera revascularización; no solicitarla solo para cartografiar anatomía si no se contempla intervención. Dúplex/CTA/MRA son alternativas según contexto. En isquemia aguda, la evaluación urgente de viabilidad y el tratamiento no deben retrasarse por imagen; escoger modalidad con el equipo vascular según urgencia y plan.",
         "order": 3
       }
     ],
@@ -5660,23 +5660,23 @@
     "id": "e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45",
     "body_part": "VENAS DE MIEMBRO SUPERIOR",
     "version": "1.0",
-    "description": "Flebografía por contraste del miembro superior, incluida la evaluación de drenaje central solo cuando se opacifique. Distinguir venografía periférica de venografía central selectiva y de procedimientos terapéuticos.",
+    "description": "Venografía por catéter del miembro superior para delinear obstrucción venosa, anatomía central o planificación/intervención en casos seleccionados. Distinguir venografía periférica, central y maniobras dinámicas; no usar como prueba inicial rutinaria de TVP.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [mano/antebrazo/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición del miembro, maniobras, proyecciones, territorio opacificado y si se realizó venografía selectiva central."
+        "text": "Indicación y pregunta [TVP/obstrucción central/síndrome de salida torácica/acceso vascular/planificación terapéutica]. Acceso venoso [mano/antebrazo/otro], lado, sitio y territorio de inyección. Registrar contraste, volumen/tasa, posición del miembro, proyecciones y fases; maniobras dinámicas [reposo/abducción/otra] y si se realizó venografía central selectiva. Documentar segmentos desde periferia hasta VCS/aurícula derecha solo si opacificados."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Venas superficiales y profundas opacificadas (cefálica, basílica, braquiales, axilar, subclavia y braquiocefálica): [permeabilidad, calibre, defectos de repleción, estenosis/oclusión, colaterales]. VCS/aurícula derecha solo si incluidas. Relación con catéter/electrodo y compresión posicional solo si evaluadas. No inferir normalidad de segmentos no opacificados."
+        "text": "Describir venas realmente opacificadas: cefálica, basílica, braquiales, axilar, subclavia, braquiocefálica y VCS. Defectos de repleción, corte abrupto, estenosis/oclusión, trombo agudo o cambios crónicos, colaterales y drenaje. Relación con catéter/electrodo, compresión extrínseca y cambios posicionales solo si evaluados. La compresión con abducción aislada puede existir en sujetos asintomáticos; correlacionar con síntomas y hemodinámica. No inferir normalidad de segmentos no opacificados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Flebografía de miembro superior [lado]: [sin obstrucción demostrable en segmentos opacificados / trombosis / estenosis / oclusión / compresión / circulación colateral], con localización y extensión."
+        "text": "Venografía de miembro superior [lado]: [sin obstrucción demostrable en segmentos opacificados/trombosis/estenosis/oclusión/compresión/circulación colateral], con localización, extensión y drenaje central si estudiado. Diferenciar hallazgo dinámico posicional de obstrucción fija."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "La flebografía invasiva se reserva para casos seleccionados cuando la ecografía es limitada/no diagnóstica, existe sospecha persistente o se planifica intervención; comunicar obstrucción central relevante al equipo tratante."
+        "text": "El dúplex es inicial para TVP periférica; CTV/MRV ayudan a valorar venas centrales o extensión completa. Reservar venografía por catéter para sospecha persistente con estudios no invasivos no diagnósticos o cuando se planifica intervención. No diagnosticar síndrome de salida torácica ni indicar stent por compresión posicional aislada sin correlación clínica."
       }
     },
     "sections": [
@@ -5685,7 +5685,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [mano/antebrazo/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición del miembro, maniobras, proyecciones, territorio opacificado y si se realizó venografía selectiva central.",
+        "placeholder": "Indicación y pregunta [TVP/obstrucción central/síndrome de salida torácica/acceso vascular/planificación terapéutica]. Acceso venoso [mano/antebrazo/otro], lado, sitio y territorio de inyección. Registrar contraste, volumen/tasa, posición del miembro, proyecciones y fases; maniobras dinámicas [reposo/abducción/otra] y si se realizó venografía central selectiva. Documentar segmentos desde periferia hasta VCS/aurícula derecha solo si opacificados.",
         "order": 0
       },
       {
@@ -5693,7 +5693,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Venas superficiales y profundas opacificadas (cefálica, basílica, braquiales, axilar, subclavia y braquiocefálica): [permeabilidad, calibre, defectos de repleción, estenosis/oclusión, colaterales]. VCS/aurícula derecha solo si incluidas. Relación con catéter/electrodo y compresión posicional solo si evaluadas. No inferir normalidad de segmentos no opacificados.",
+        "placeholder": "Describir venas realmente opacificadas: cefálica, basílica, braquiales, axilar, subclavia, braquiocefálica y VCS. Defectos de repleción, corte abrupto, estenosis/oclusión, trombo agudo o cambios crónicos, colaterales y drenaje. Relación con catéter/electrodo, compresión extrínseca y cambios posicionales solo si evaluados. La compresión con abducción aislada puede existir en sujetos asintomáticos; correlacionar con síntomas y hemodinámica. No inferir normalidad de segmentos no opacificados.",
         "order": 1
       },
       {
@@ -5701,7 +5701,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Flebografía de miembro superior [lado]: [sin obstrucción demostrable en segmentos opacificados / trombosis / estenosis / oclusión / compresión / circulación colateral], con localización y extensión.",
+        "placeholder": "Venografía de miembro superior [lado]: [sin obstrucción demostrable en segmentos opacificados/trombosis/estenosis/oclusión/compresión/circulación colateral], con localización, extensión y drenaje central si estudiado. Diferenciar hallazgo dinámico posicional de obstrucción fija.",
         "order": 2
       },
       {
@@ -5709,7 +5709,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La flebografía invasiva se reserva para casos seleccionados cuando la ecografía es limitada/no diagnóstica, existe sospecha persistente o se planifica intervención; comunicar obstrucción central relevante al equipo tratante.",
+        "placeholder": "El dúplex es inicial para TVP periférica; CTV/MRV ayudan a valorar venas centrales o extensión completa. Reservar venografía por catéter para sospecha persistente con estudios no invasivos no diagnósticos o cuando se planifica intervención. No diagnosticar síndrome de salida torácica ni indicar stent por compresión posicional aislada sin correlación clínica.",
         "order": 3
       }
     ],
@@ -5725,23 +5725,23 @@
     "id": "f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56",
     "body_part": "VENAS DE MIEMBRO INFERIOR",
     "version": "1.0",
-    "description": "Flebografía de miembro inferior mediante contraste. No confundir con venografía por TC/RM, dúplex venoso, mapeo de reflujo ni venografía central selectiva.",
+    "description": "Venografía por catéter del miembro inferior, reservada para caracterización anatómica seleccionada o planificación/intervención venosa. No confundir con dúplex de TVP/reflujo ni usar como estudio inicial rutinario.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [dorsal del pie/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición, compresión/maniobras, proyecciones, segmentos opacificados y si se estudió el sistema profundo, superficial o ambos."
+        "text": "Indicación y pregunta [obstrucción iliofemoral/recurrencia/planificación de intervención/otra]. Acceso [dorsal del pie/poplíteo/femoral/otro], lado, sitio, sistema inyectado [profundo/superficial], contraste, volumen/tasa, posición y maniobras [Valsalva/compresión/tiempo de vaciamiento si protocolo]. Registrar proyecciones, segmentos opacificados y si se incluyeron ilíacas/VCI. Diferenciar estudio ascendente periférico de venografía central/selectiva."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Venas profundas opacificadas (tibiales, poplítea, femoral, femoral común e ilíacas si incluidas): [permeabilidad, defectos de repleción, estenosis/oclusión, colaterales, cambios postrombóticos]. Sistema superficial [si estudiado]. Reflujo solo si el protocolo dinámico lo evaluó; no inferir incompetencia valvular por una flebografía convencional sin maniobras adecuadas. VCI solo si incluida."
+        "text": "Describir venas realmente opacificadas: tibiales, poplítea, femoral, femoral común, ilíacas y VCI solo si incluidas. Defectos de repleción, trombo, estenosis/oclusión, cambios postrombóticos, colaterales, compresión extrínseca y drenaje. Reflujo solo si el protocolo fue diseñado para evaluarlo con maniobras/posición adecuadas; no inferir incompetencia valvular de una venografía convencional estática. Documentar llenado incompleto y segmentos no evaluados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Flebografía de miembro inferior [lado]: [sin obstrucción demostrable / trombosis / estenosis / oclusión / cambios postrombóticos / anomalía venosa], con extensión y segmentos opacificados. Delimitar limitaciones."
+        "text": "Venografía de miembro inferior [lado]: [sin obstrucción demostrable en segmentos opacificados/trombosis/estenosis/oclusión/cambios postrombóticos/anomalía], con nivel y extensión. Precisar si se estudió sistema superficial/profundo, ilíacas y VCI; indicar limitaciones."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "La flebografía invasiva no es prueba inicial rutinaria: considerar cuando el dúplex es limitado/no diagnóstico, persiste alta sospecha o se planifica intervención. No indicar anticoagulación, ablación o cirugía automáticamente desde la plantilla."
+        "text": "El dúplex es la prueba inicial habitual ante sospecha de TVP; la venografía por catéter no es apropiada como estudio inicial rutinario. Considerar CTV/MRV o venografía invasiva según sospecha de obstrucción central, discordancia diagnóstica o planificación de intervención. No indicar anticoagulación, ablación, stent o cirugía automáticamente desde el informe."
       }
     },
     "sections": [
@@ -5750,7 +5750,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [dorsal del pie/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición, compresión/maniobras, proyecciones, segmentos opacificados y si se estudió el sistema profundo, superficial o ambos.",
+        "placeholder": "Indicación y pregunta [obstrucción iliofemoral/recurrencia/planificación de intervención/otra]. Acceso [dorsal del pie/poplíteo/femoral/otro], lado, sitio, sistema inyectado [profundo/superficial], contraste, volumen/tasa, posición y maniobras [Valsalva/compresión/tiempo de vaciamiento si protocolo]. Registrar proyecciones, segmentos opacificados y si se incluyeron ilíacas/VCI. Diferenciar estudio ascendente periférico de venografía central/selectiva.",
         "order": 0
       },
       {
@@ -5758,7 +5758,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Venas profundas opacificadas (tibiales, poplítea, femoral, femoral común e ilíacas si incluidas): [permeabilidad, defectos de repleción, estenosis/oclusión, colaterales, cambios postrombóticos]. Sistema superficial [si estudiado]. Reflujo solo si el protocolo dinámico lo evaluó; no inferir incompetencia valvular por una flebografía convencional sin maniobras adecuadas. VCI solo si incluida.",
+        "placeholder": "Describir venas realmente opacificadas: tibiales, poplítea, femoral, femoral común, ilíacas y VCI solo si incluidas. Defectos de repleción, trombo, estenosis/oclusión, cambios postrombóticos, colaterales, compresión extrínseca y drenaje. Reflujo solo si el protocolo fue diseñado para evaluarlo con maniobras/posición adecuadas; no inferir incompetencia valvular de una venografía convencional estática. Documentar llenado incompleto y segmentos no evaluados.",
         "order": 1
       },
       {
@@ -5766,7 +5766,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Flebografía de miembro inferior [lado]: [sin obstrucción demostrable / trombosis / estenosis / oclusión / cambios postrombóticos / anomalía venosa], con extensión y segmentos opacificados. Delimitar limitaciones.",
+        "placeholder": "Venografía de miembro inferior [lado]: [sin obstrucción demostrable en segmentos opacificados/trombosis/estenosis/oclusión/cambios postrombóticos/anomalía], con nivel y extensión. Precisar si se estudió sistema superficial/profundo, ilíacas y VCI; indicar limitaciones.",
         "order": 2
       },
       {
@@ -5774,7 +5774,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La flebografía invasiva no es prueba inicial rutinaria: considerar cuando el dúplex es limitado/no diagnóstico, persiste alta sospecha o se planifica intervención. No indicar anticoagulación, ablación o cirugía automáticamente desde la plantilla.",
+        "placeholder": "El dúplex es la prueba inicial habitual ante sospecha de TVP; la venografía por catéter no es apropiada como estudio inicial rutinario. Considerar CTV/MRV o venografía invasiva según sospecha de obstrucción central, discordancia diagnóstica o planificación de intervención. No indicar anticoagulación, ablación, stent o cirugía automáticamente desde el informe.",
         "order": 3
       }
     ],
@@ -5790,23 +5790,23 @@
     "id": "7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45",
     "body_part": "VÍAS BILIARES Y PANCREÁTICAS",
     "version": "1.0",
-    "description": "Procedimiento endoscópico con canulación e inyección retrógrada de contraste bajo fluoroscopia.",
+    "description": "Procedimiento endoscópico terapéutico/diagnóstico pancreatobiliar con canulación papilar, contraste fluoroscópico selectivo e intervenciones. Registrar por separado canulación, conductos realmente opacificados, maniobras y drenaje final; no confundir con MRCP/EUS.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Endoscopio hasta segunda porción duodenal; papila [nativa/postesfinterotomía/alterada]. Canulación [selectiva/difícil]; conducto opacificado [colédoco/hepático/pancreático]. Contraste [tipo/volumen si registrado]; fluoroscopia y proyecciones [ ]. Intervenciones asociadas [esfinterotomía/dilatación/extracción de cálculos/biopsia o cepillado/stent/drenaje]."
+        "text": "Indicación y objetivo [terapéutico/diagnóstico excepcional]; anatomía y cirugía previa [ ]; papila [nativa/alterada/postesfinterotomía]; posición endoscópica y hallazgos duodenales. Canulación biliar/pancreática [selectiva/dificultosa/no lograda], técnica [guía hidrofílica/contraste], número de intentos y contactos, paso inadvertido/opacificación del conducto pancreático, precorte/esfinterotomía y contraste [tipo/volumen si registrado]. Documentar fluoroscopia, radiación si disponible, muestras y cada intervención [extracción/dilatación/cepillado/biopsia/stent/drenaje]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Árbol biliar opacificado [segmentos]; calibre y contorno; defectos de repleción [número/tamaño/localización]; estenosis [nivel/longitud]; fuga [sitio]; drenaje hacia duodeno. Conducto pancreático solo si fue canulado/opacificado. Documentar llenado incompleto y segmentos no visualizados."
+        "text": "Colangiograma: segmentos intra/extrahepáticos realmente opacificados, calibre, defectos de repleción, estenosis [nivel/longitud], fuga y drenaje. Pancreatograma solo si se canuló/opacificó; describir extensión y hallazgos relevantes. Documentar llenado incompleto, opacificación de ramas, extravasación, contraste retenido, drenaje final y segmentos no visualizados. Para stents: tipo/material/diámetro/longitud, localización y posición final. No inferir permeabilidad completa de conductos no opacificados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "CPRE: [colangiograma sin alteraciones / coledocolitiasis / estenosis / fuga / otra]. Intervención efectuada [ ]. Drenaje final [adecuado/limitado/no logrado]."
+        "text": "CPRE: [canulación selectiva lograda/no lograda]; hallazgo pancreatobiliar [ ]; intervención [ ]; drenaje final [completo/parcial/no logrado]. Precisar conducto y segmentos evaluados, muestras obtenidas y limitaciones. Si se interrumpió el procedimiento, indicar motivo y objetivo no alcanzado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vigilancia pos-CPRE según protocolo por pancreatitis, sangrado, perforación o colangitis. Correlacionar con resultados de muestras. No asumir éxito terapéutico por la sola opacificación."
+        "text": "CPRE conlleva riesgo de pancreatitis, hemorragia, perforación y colangitis; documentar factores/procedimientos relevantes y vigilancia posprocedimiento según protocolo. ASGE recomienda estrategias preventivas de pancreatitis (AINE rectal si no contraindicado, canulación con guía y stent pancreático profiláctico en pacientes seleccionados de alto riesgo); no convertirlas en órdenes automáticas del informe. Para diagnóstico de coledocolitiasis, EUS/MRCP pueden evitar CPRE cuando no se prevé tratamiento. No asumir éxito terapéutico por la sola opacificación."
       }
     },
     "sections": [
@@ -5815,7 +5815,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Endoscopio hasta segunda porción duodenal; papila [nativa/postesfinterotomía/alterada]. Canulación [selectiva/difícil]; conducto opacificado [colédoco/hepático/pancreático]. Contraste [tipo/volumen si registrado]; fluoroscopia y proyecciones [ ]. Intervenciones asociadas [esfinterotomía/dilatación/extracción de cálculos/biopsia o cepillado/stent/drenaje].",
+        "placeholder": "Indicación y objetivo [terapéutico/diagnóstico excepcional]; anatomía y cirugía previa [ ]; papila [nativa/alterada/postesfinterotomía]; posición endoscópica y hallazgos duodenales. Canulación biliar/pancreática [selectiva/dificultosa/no lograda], técnica [guía hidrofílica/contraste], número de intentos y contactos, paso inadvertido/opacificación del conducto pancreático, precorte/esfinterotomía y contraste [tipo/volumen si registrado]. Documentar fluoroscopia, radiación si disponible, muestras y cada intervención [extracción/dilatación/cepillado/biopsia/stent/drenaje].",
         "order": 0
       },
       {
@@ -5823,7 +5823,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Árbol biliar opacificado [segmentos]; calibre y contorno; defectos de repleción [número/tamaño/localización]; estenosis [nivel/longitud]; fuga [sitio]; drenaje hacia duodeno. Conducto pancreático solo si fue canulado/opacificado. Documentar llenado incompleto y segmentos no visualizados.",
+        "placeholder": "Colangiograma: segmentos intra/extrahepáticos realmente opacificados, calibre, defectos de repleción, estenosis [nivel/longitud], fuga y drenaje. Pancreatograma solo si se canuló/opacificó; describir extensión y hallazgos relevantes. Documentar llenado incompleto, opacificación de ramas, extravasación, contraste retenido, drenaje final y segmentos no visualizados. Para stents: tipo/material/diámetro/longitud, localización y posición final. No inferir permeabilidad completa de conductos no opacificados.",
         "order": 1
       },
       {
@@ -5831,7 +5831,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "CPRE: [colangiograma sin alteraciones / coledocolitiasis / estenosis / fuga / otra]. Intervención efectuada [ ]. Drenaje final [adecuado/limitado/no logrado].",
+        "placeholder": "CPRE: [canulación selectiva lograda/no lograda]; hallazgo pancreatobiliar [ ]; intervención [ ]; drenaje final [completo/parcial/no logrado]. Precisar conducto y segmentos evaluados, muestras obtenidas y limitaciones. Si se interrumpió el procedimiento, indicar motivo y objetivo no alcanzado.",
         "order": 2
       },
       {
@@ -5839,7 +5839,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia pos-CPRE según protocolo por pancreatitis, sangrado, perforación o colangitis. Correlacionar con resultados de muestras. No asumir éxito terapéutico por la sola opacificación.",
+        "placeholder": "CPRE conlleva riesgo de pancreatitis, hemorragia, perforación y colangitis; documentar factores/procedimientos relevantes y vigilancia posprocedimiento según protocolo. ASGE recomienda estrategias preventivas de pancreatitis (AINE rectal si no contraindicado, canulación con guía y stent pancreático profiláctico en pacientes seleccionados de alto riesgo); no convertirlas en órdenes automáticas del informe. Para diagnóstico de coledocolitiasis, EUS/MRCP pueden evitar CPRE cuando no se prevé tratamiento. No asumir éxito terapéutico por la sola opacificación.",
         "order": 3
       }
     ],
