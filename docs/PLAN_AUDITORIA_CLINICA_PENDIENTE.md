@@ -3,7 +3,7 @@
 Rama de continuación: `feat/hardcoded-radiology-catalog`  
 PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98`).  
 PR de seguimiento #3: https://github.com/dany2cuba89/radreport/pull/3 (abierto como borrador; no fusionar hasta resolver CI).
-Última actualización: Tanda 184 (2026-12-25). Segunda pasada semántica: **145/425**; pendientes: **280/425**. CR: **100/117** completadas; **17/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
+Última actualización: Tanda 185 (2026-12-25). Segunda pasada semántica: **150/425**; pendientes: **275/425**. CR: **105/117** completadas; **12/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -12,8 +12,8 @@ PR de seguimiento #3: https://github.com/dany2cuba89/radreport/pull/3 (abierto c
 - Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **145/425** (PT: 3; DX: 5; NM: 37; CR: 100).
-- Pendientes de segunda pasada semántica: **280/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **150/425** (PT: 3; DX: 5; NM: 37; CR: 105).
+- Pendientes de segunda pasada semántica: **275/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
@@ -480,3 +480,15 @@ La rama original `feat/hardcoded-radiology-catalog` sigue siendo la única rama 
 - Nefrostomía inicial: preevaluación hemorrágica/infecciosa, acceso ecoguiado y cáliz objetivo, trayecto seguro, posición/calibre, muestra y drenaje; urgencia de descompresión en obstrucción infectada, sin fecha universal de retirada.
 - Fuentes: ACR/SIR renal artery angiography parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=184&ReleaseId=2); ACR renovascular hypertension criteria (https://acsearch.acr.org/docs/69374/Narrative/); WSES acute mesenteric ischemia 2022 (https://link.springer.com/article/10.1186/s13017-022-00443-x); CIRSE acute/chronic arterial mesenteric ischemia 2025 (https://link.springer.com/article/10.1007/s00270-025-04080-0); AUA Urotrauma Guideline (https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Urotrauma.PDF); EAU Urological Trauma (https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines); ACR cystography/urethrography practice parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=78&ReleaseId=2); CIRSE nephrostomy and ureteric stent 2025 (https://link.springer.com/article/10.1007/s00270-025-04328-9).
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T184; defaults sincronizados y prueba T184 añadida. Validación independiente final y aprobación clínica siguen en **0/425**.
+
+\n## Tanda 185 — drenaje pleural, colecistostomía, cifoplastia, recambio de nefrostomía y revisión de TIPS (2026-12-25)
+
+- **Drenaje pleural percutáneo**: BTS 2023 exige ecografía para procedimientos sobre derrame (salvo emergencia), diferencia aspiración de drenaje continuo, orienta calibres por indicación, fijación del tubo, control radiográfico y vigilancia de dolor/tos por riesgo de edema de reexpansión. Se explicita que el límite orientativo de 1,5 L por intento de aspiración no debe extrapolarse automáticamente a drenaje continuo.
+- **Colecistostomía percutánea**: se diferencia de colecistectomía y drenaje biliar. Se documentan ruta transhepática/transperitoneal, anatomía y complicaciones. El consenso JAMA Network Open 2026 favorece mantener el drenaje generalmente 4–6 semanas, colangiografía antes de retirada y 6 semanas o más para trayecto transperitoneal; se marca como consenso contextual, no plazo universal.
+- **Cifoplastia con balón**: ACR–ASNR–ASSR–SIR–SNIS incluye indicaciones y contraindicaciones absolutas/relativas; se registran presión/volumen del balón y control fluoroscópico de cemento, con detención ante fuga.
+- **Recambio de nefrostomía**: CIRSE 2025 describe intercambio sobre guía, precauciones para evitar hipertensión intrarrenal en pyonefrosis, signos de urgencia y frecuencias orientativas (6–8 semanas iniciales, 8–12 si no hay incrustación; 4–6 en embarazo).
+- **Revisión de TIPS**: EASL 2025 y recomendaciones norteamericanas distinguen indicación por Doppler/clínica de revisión rutinaria, exigen venografía y manometría y evitan un umbral único para todas las indicaciones; PPG <12 mmHg se reserva como objetivo de sangrado variceal, y gradientes <8 mmHg se asocian con encefalopatía.
+
+Fuentes: BTS Clinical Statement on Pleural Procedures 2023 (https://thorax.bmj.com/content/78/Suppl_3/s43); JAMA Network Open, Management of Percutaneous Cholecystostomy Drains: A Consensus Statement, 2026 (https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2849946); ACR–ASNR–ASSR–SIR–SNIS Practice Parameter for Vertebral Augmentation (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=161); CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange 2025 (https://link.springer.com/article/10.1007/s00270-025-04328-9); EASL Clinical Practice Guidelines on TIPS 2025 (https://easlcampus.eu/sites/default/files/2025-04/EASL_CPG_on_TIPS.pdf); North American Practice-Based Recommendations for TIPS (https://www.cghjournal.org/article/S1542-3565%2821%2900749-7/fulltext).
+
+Se incorporó regresión T185 para las cinco plantillas, separación de protocolos y sincronización de defaults. Estado tras T185: **150/425** segunda pasada semántica; **275/425** pendientes. Validación independiente/aprobación institucional: **0/425**.
