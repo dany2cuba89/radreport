@@ -742,3 +742,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Defaults eliminados en las cinco; cuatro secciones conservadas y placeholders completos.
 - Fuentes: ACR Headache (https://acsearch.acr.org/docs/69482/Narrative/); ACR Cranial Neuropathy (https://acsearch.acr.org/docs/ pages/69509/Narrative/); ACR Acute Elbow and Forearm Pain 2024 (https://acsearch.acr.org/docs/3195154/Narrative/); ACR Chronic Elbow Pain (https://acsearch.acr.org/docs/69423/Narrative/); ACR Low Back Pain, variante 5 (https://acsearch.acr.org/docs/69483/Narrative/); RSNA MRI after Lumbar Spine Decompression and Fusion Surgery (https://pubs.rsna.org/doi/10.1148/radiol.222732); revisión de imagen posoperatoria (https://pmc.ncbi.nlm.nih.gov/articles/PMC8154286/); guía 2025 de dolor persistente posquirúrgico (https://link.springer.com/article/10.1186/s13244-025-02065-8).
 - Validación independiente final y aprobación institucional permanecen 0/425.
+
+
+### Actualización tras Tanda 207 (2026-12-25)
+- Segunda pasada: **256/425**; pendientes **169/425**. MR: 25/83 revisadas; 58 pendientes.
+- Mielopatía: plantilla ahora focal a región/segmentos indicados; contraste individualizado según etiología. Se retiró protocolo obligatorio de columna completa, DWI universal y diagnóstico etiológico por imagen aislada. ACR Myelopathy 2026 distingue compresión degenerativa (sin contraste) de sospecha inflamatoria/neoplásica (sin y con contraste).
+- Neuroeje completo: plantilla enfocada a metástasis vertebrales/MSCC; sagital T1/STIR de toda la columna, sagital T2 y axiales en anomalías significativas. NICE recomienda RM urgente, siempre dentro de 24 h en sospecha MSCC con signos neurológicos. No es cribado rutinario asintomático.
+- Cervical: protocolo anatómico estándar; gadolinio, ARM y flexión/extensión no son rutinarios. Se elimina prescripción automática de fisioterapia/ergonomía, control radiográfico y diagnósticos prellenados.
+- Dorsal: protocolo segmentario; contraste solo ante sospecha específica. Se eliminan controles de fractura 6–12 semanas, vertebroplastia y cribado oncológico automáticos.
+- Lumbar: se elimina normalidad por defecto, cuantificaciones arbitrarias y evaluación sacroilíaca no garantizada por cobertura. Contraste y mielografía-RM selectivos; no recomendar tratamientos ni intervalos fijos.
+- Se vaciaron defaults y default_text de las cinco plantillas; cuatro secciones completas y placeholders actualizados.
+- Fuentes: ACR Myelopathy 2026 update (https://www.sciencedirect.com/science/article/pii/S1546144026002930); NICE NG234, recomendaciones 1.5.2–1.5.6 (https://www.nice.org.uk/guidance/ng234/chapter/Recommendations); ACR Cervical Pain/Radiculopathy revised 2024 (https://acsearch.acr.org/docs/69426/Narrative/); ACR Thoracic Back Pain 2024 (https://acsearch.acr.org/docs/3195158/Narrative); ACR Low Back Pain (https://acsearch.acr.org/docs/69483/Narrative/).
+- Validación independiente final y aprobación institucional siguen **0/425**.
