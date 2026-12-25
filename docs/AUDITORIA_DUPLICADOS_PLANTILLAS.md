@@ -472,3 +472,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Apendicitis vs invaginación pediátrica:** mantener separadas por anatomía/criterios y urgencia; apéndice base-punta/compresión frente a invaginación ileocólica/enteroentérica, perfusión y punto guía.
 - **Invaginación diagnóstica vs reducción neumática/hidrostática:** mantener separadas. La ecografía diagnostica y caracteriza; la reducción es procedimiento terapéutico con consentimiento, contraindicaciones, presión/medio, fluoroscopia/US, éxito/complicaciones y verificación posterior.
 - No se justifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 234
+
+- **Ecografía del píloro vs ecografía abdominal pediátrica:** mantener protocolo focal dinámico; no fusionar con survey abdominal. Piloroespasmo y estenosis fija exigen observación dirigida y medición específica.
+- **US renal/vesical pediátrica por UTD, ITU o anomalía congénita:** mantener una sola plantilla renal-vesical parametrizada por indicación. El protocolo comparte órganos y mediciones; UTD, infección y sospecha de obstrucción se diferencian con contexto y campos condicionales. No se justifica duplicar un examen por etiqueta de indicación.
+- **Escroto agudo/torsión vs escrotal no urgente:** mantener separados. La urgencia, evaluación del cordón, límites del Doppler y comunicación inmediata son críticos y no deben quedar diluidos en la plantilla electiva.
+- **Torsión anexial urgente vs TVUS ginecológica/embarazo temprano:** mantener separada la plantilla urgente por la prioridad de pedículo, perfusión comparativa, límites del Doppler y comunicación inmediata. No fusionar con evaluación ginecológica electiva ni con embarazo temprano.
+- **Doppler de injerto renal vs Doppler de arterias renales nativas:** mantener separados por anatomía quirúrgica, anastomosis, vasos receptores, arterias múltiples y complicaciones periinjerto.
+- No se detecta una agrupación interna que requiera crear nuevos registros en estas cinco plantillas; las variantes por edad, indicación o técnica se recogen en campos contextuales sin generar duplicados.
