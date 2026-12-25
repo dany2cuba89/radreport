@@ -1634,19 +1634,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografías cervicales laterales en flexión y extensión activa [bajo indicación clínica]; grado de excursión y cooperación [ ]; proyecciones neutrales comparativas [si realizadas]. No forzar movimiento ante contraindicación clínica."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cuerpos vertebrales conservan altura y alineación. Espacios intervertebrales preservados. Apófisis odontoides centrada. Sin fracturas ni luxaciones. Lordosis fisiológica conservada."
+        "text": "Comparar alineación vertebral y traslación/angulación segmentaria entre flexión y extensión; listesis dinámica, apertura facetaria, cambios de espacios, osteofitos y limitaciones por movilidad insuficiente. Indicar niveles y mediciones solo si son reproducibles."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Columna cervical: [Normal / Rectificación de lordosis / Artrosis / Hernia discal / Fractura / Listesis]."
+        "text": "Flexión-extensión cervical: [sin movilidad anómala demostrada / traslación o angulación dinámica en nivel... / estudio no diagnóstico por excursión limitada]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con síntomas clínicos."
+        "text": "Estas vistas se reservan para sospecha seleccionada de inestabilidad; una exploración limitada no la excluye. TC/RM según trauma, déficit neurológico o sospecha ligamentaria."
       }
     },
     "sections": [
@@ -1655,7 +1655,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías cervicales laterales en flexión y extensión activa [bajo indicación clínica]; grado de excursión y cooperación [ ]; proyecciones neutrales comparativas [si realizadas]. No forzar movimiento ante contraindicación clínica.",
         "order": 0
       },
       {
@@ -1663,7 +1663,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos vertebrales conservan altura y alineación. Espacios intervertebrales preservados. Apófisis odontoides centrada. Sin fracturas ni luxaciones. Lordosis fisiológica conservada.",
+        "placeholder": "Comparar alineación vertebral y traslación/angulación segmentaria entre flexión y extensión; listesis dinámica, apertura facetaria, cambios de espacios, osteofitos y limitaciones por movilidad insuficiente. Indicar niveles y mediciones solo si son reproducibles.",
         "order": 1
       },
       {
@@ -1671,7 +1671,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna cervical: [Normal / Rectificación de lordosis / Artrosis / Hernia discal / Fractura / Listesis].",
+        "placeholder": "Flexión-extensión cervical: [sin movilidad anómala demostrada / traslación o angulación dinámica en nivel... / estudio no diagnóstico por excursión limitada].",
         "order": 2
       },
       {
@@ -1679,7 +1679,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas clínicos.",
+        "placeholder": "Estas vistas se reservan para sospecha seleccionada de inestabilidad; una exploración limitada no la excluye. TC/RM según trauma, déficit neurológico o sospecha ligamentaria.",
         "order": 3
       }
     ],
@@ -2800,23 +2800,23 @@
     "id": "7477c241-938f-4ccc-a60b-dfbd0161036f",
     "body_part": "DENSITOMETRÍA",
     "version": "1.0",
-    "description": "Densitometría ósea por absorciometría de rayos X de doble energía",
+    "description": "DXA central de columna lumbar y cadera, con clasificación densitométrica conforme a ISCD.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "DXA central [columna PA L1-L4 y cadera total/cuello femoral]; equipo/modelo/software [ ]; indicación [ ]; calidad y artefactos/exclusiones [ ]; comparación previa y LSC local [si disponible]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Región(es) medida(s): [Columna lumbar L1-L4 / Cadera total / Cuello femoral / Radio distal / Cuerpo total]. BMD: [X] g/cm². T-score: [X] DE. Z-score: [Y] DE. Clasificación OMS: [Normal (T ≥ -1) / Osteopenia (-2.5 < T < -1) / Osteoporosis (T ≤ -2.5) / Osteoporosis establecida (T ≤ -2.5 + fractura)]. FRAX (si > 40 años): Riesgo 10 años fractura mayor [X]%, cadera [Y]%. Cambio vs estudio previo: [estable / pérdida significativa (> LSC) / ganancia]."
+        "text": "Por sitio/ROI: BMD g/cm², T-score o Z-score según edad/estado menopáusico; base de referencia; vértebras excluidas y motivo; cadera [lado]; FRAX si indicado y calculado. No incluir VFA/TBS si no se realizaron."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "DEXA: [Normal / Osteopenia / Osteoporosis] - T-score [X]"
+        "text": "DXA central: [clasificación densitométrica apropiada / baja masa ósea / osteoporosis según criterios aplicables]. Diagnóstico global basado en sitio válido más bajo, con contexto clínico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Suplementación Ca/Vit D. Bifosfonatos / Denosumab / Teriparatida / Romosozumab si osteoporosis. Control 1-2 años."
+        "text": "Repetición según riesgo y si puede cambiar manejo; documentar intervalo individualizado y LSC. No recomendar fármacos automáticamente."
       }
     },
     "sections": [
@@ -2825,7 +2825,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "DXA central [columna PA L1-L4 y cadera total/cuello femoral]; equipo/modelo/software [ ]; indicación [ ]; calidad y artefactos/exclusiones [ ]; comparación previa y LSC local [si disponible].",
         "order": 0
       },
       {
@@ -2833,7 +2833,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Región(es) medida(s): [Columna lumbar L1-L4 / Cadera total / Cuello femoral / Radio distal / Cuerpo total]. BMD: [X] g/cm². T-score: [X] DE. Z-score: [Y] DE. Clasificación OMS: [Normal (T ≥ -1) / Osteopenia (-2.5 < T < -1) / Osteoporosis (T ≤ -2.5) / Osteoporosis establecida (T ≤ -2.5 + fractura)]. FRAX (si > 40 años): Riesgo 10 años fractura mayor [X]%, cadera [Y]%. Cambio vs estudio previo: [estable / pérdida significativa (> LSC) / ganancia].",
+        "placeholder": "Por sitio/ROI: BMD g/cm², T-score o Z-score según edad/estado menopáusico; base de referencia; vértebras excluidas y motivo; cadera [lado]; FRAX si indicado y calculado. No incluir VFA/TBS si no se realizaron.",
         "order": 1
       },
       {
@@ -2841,7 +2841,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DEXA: [Normal / Osteopenia / Osteoporosis] - T-score [X]",
+        "placeholder": "DXA central: [clasificación densitométrica apropiada / baja masa ósea / osteoporosis según criterios aplicables]. Diagnóstico global basado en sitio válido más bajo, con contexto clínico.",
         "order": 2
       },
       {
@@ -2849,7 +2849,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Suplementación Ca/Vit D. Bifosfonatos / Denosumab / Teriparatida / Romosozumab si osteoporosis. Control 1-2 años.",
+        "placeholder": "Repetición según riesgo y si puede cambiar manejo; documentar intervalo individualizado y LSC. No recomendar fármacos automáticamente.",
         "order": 3
       }
     ],
@@ -2934,19 +2934,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "DXA [columna PA L1-L4/cadera/cuello femoral/33% radio] [ ]; VFA [sí/no]; TBS [sí/no, software]; equipo/modelo/software [ ]; calidad, artefactos y exclusiones [ ]; comparación previa/LSC [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Región(es) medida(s): [Columna lumbar L1-L4 / Cadera total / Cuello femoral / Radio distal / Cuerpo total]. BMD: [X] g/cm². T-score: [X] DE. Z-score: [Y] DE. Clasificación OMS: [Normal (T ≥ -1) / Osteopenia (-2.5 < T < -1) / Osteoporosis (T ≤ -2.5) / Osteoporosis establecida (T ≤ -2.5 + fractura)]. FRAX (si > 40 años): Riesgo 10 años fractura mayor [X]%, cadera [Y]%. Cambio vs estudio previo: [estable / pérdida significativa (> LSC) / ganancia]."
+        "text": "Por ROI: BMD g/cm², T-score/Z-score según edad y estado menopáusico, base de referencia y vértebras excluidas. VFA: niveles evaluables, deformidad vertebral y grado semicuantitativo si valorable. TBS: valor y validez técnica; no reportar ante artefacto estructural severo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "DEXA: [Normal / Osteopenia / Osteoporosis] - T-score [X]"
+        "text": "DXA con VFA/TBS: [clasificación densitométrica basada en sitios válidos / fractura vertebral identificada o no identificada / TBS dentro o fuera de referencia del software]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Suplementación Ca/Vit D. Bifosfonatos / Denosumab / Teriparatida / Romosozumab si osteoporosis. Control 1-2 años."
+        "text": "Correlacionar VFA con radiografía/TC si hallazgo dudoso o atípico. TBS complementa riesgo y no debe determinar tratamiento de forma aislada; seguimiento según contexto."
       }
     },
     "sections": [
@@ -2955,7 +2955,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "DXA [columna PA L1-L4/cadera/cuello femoral/33% radio] [ ]; VFA [sí/no]; TBS [sí/no, software]; equipo/modelo/software [ ]; calidad, artefactos y exclusiones [ ]; comparación previa/LSC [ ].",
         "order": 0
       },
       {
@@ -2963,7 +2963,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Región(es) medida(s): [Columna lumbar L1-L4 / Cadera total / Cuello femoral / Radio distal / Cuerpo total]. BMD: [X] g/cm². T-score: [X] DE. Z-score: [Y] DE. Clasificación OMS: [Normal (T ≥ -1) / Osteopenia (-2.5 < T < -1) / Osteoporosis (T ≤ -2.5) / Osteoporosis establecida (T ≤ -2.5 + fractura)]. FRAX (si > 40 años): Riesgo 10 años fractura mayor [X]%, cadera [Y]%. Cambio vs estudio previo: [estable / pérdida significativa (> LSC) / ganancia].",
+        "placeholder": "Por ROI: BMD g/cm², T-score/Z-score según edad y estado menopáusico, base de referencia y vértebras excluidas. VFA: niveles evaluables, deformidad vertebral y grado semicuantitativo si valorable. TBS: valor y validez técnica; no reportar ante artefacto estructural severo.",
         "order": 1
       },
       {
@@ -2971,7 +2971,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DEXA: [Normal / Osteopenia / Osteoporosis] - T-score [X]",
+        "placeholder": "DXA con VFA/TBS: [clasificación densitométrica basada en sitios válidos / fractura vertebral identificada o no identificada / TBS dentro o fuera de referencia del software].",
         "order": 2
       },
       {
@@ -2979,7 +2979,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Suplementación Ca/Vit D. Bifosfonatos / Denosumab / Teriparatida / Romosozumab si osteoporosis. Control 1-2 años.",
+        "placeholder": "Correlacionar VFA con radiografía/TC si hallazgo dudoso o atípico. TBS complementa riesgo y no debe determinar tratamiento de forma aislada; seguimiento según contexto.",
         "order": 3
       }
     ],
@@ -4295,23 +4295,23 @@
     "id": "b02eeb2d-7d3f-4b7c-ad83-6aaf43389064",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Articulación Acromioclavicular (Zanca / Serendipidad)",
+    "description": "Radiografía dirigida de articulaciones acromioclaviculares con proyección Zanca y vistas complementarias según indicación.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de articulaciones acromioclaviculares con proyección AP y Zanca [10–15° cefálica]; comparación bilateral [sí/no]; axilar/Alexander/estrés con carga [si realizado]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cabeza humeral centrada en cavidad glenoidea. Espacio acromiohumeral conservado. Acromion tipo I/II. Sin calcificaciones en manguito rotador. Escápula y clavícula sin fracturas."
+        "text": "Articulación acromioclavicular: alineación, anchura, desplazamiento superior/posterior, distancia coracoclavicular, edema de partes blandas, fractura distal de clavícula/acromion; comparación contralateral. Registrar si se realizó vista con carga y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hombro: [Normal / Fractura / Luxación / Lesión del manguito rotador / Artrosis / Lesión lítica]."
+        "text": "Articulación acromioclavicular: [alineación conservada / ensanchamiento / desplazamiento / lesión compatible con separación AC / artrosis / fractura]. Clasificación Rockwood solo si el protocolo y las vistas permiten evaluarla."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente."
+        "text": "TC si trauma complejo o sospecha de fractura; RM/US si pregunta sobre ligamentos o tejidos blandos. No inferir estabilidad horizontal sin vista apropiada."
       }
     },
     "sections": [
@@ -4320,7 +4320,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de articulaciones acromioclaviculares con proyección AP y Zanca [10–15° cefálica]; comparación bilateral [sí/no]; axilar/Alexander/estrés con carga [si realizado].",
         "order": 0
       },
       {
@@ -4328,7 +4328,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cabeza humeral centrada en cavidad glenoidea. Espacio acromiohumeral conservado. Acromion tipo I/II. Sin calcificaciones en manguito rotador. Escápula y clavícula sin fracturas.",
+        "placeholder": "Articulación acromioclavicular: alineación, anchura, desplazamiento superior/posterior, distancia coracoclavicular, edema de partes blandas, fractura distal de clavícula/acromion; comparación contralateral. Registrar si se realizó vista con carga y limitaciones.",
         "order": 1
       },
       {
@@ -4336,7 +4336,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hombro: [Normal / Fractura / Luxación / Lesión del manguito rotador / Artrosis / Lesión lítica].",
+        "placeholder": "Articulación acromioclavicular: [alineación conservada / ensanchamiento / desplazamiento / lesión compatible con separación AC / artrosis / fractura]. Clasificación Rockwood solo si el protocolo y las vistas permiten evaluarla.",
         "order": 2
       },
       {
@@ -4344,7 +4344,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "TC si trauma complejo o sospecha de fractura; RM/US si pregunta sobre ligamentos o tejidos blandos. No inferir estabilidad horizontal sin vista apropiada.",
         "order": 3
       }
     ],
@@ -5599,19 +5599,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de mano [derecha/izquierda] en proyecciones PA, oblicua y lateral [si obtenida]; incluir dedos y metacarpianos; marcador del sitio de dolor [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación carpometacarpiana y metacarpofalángica conservada. Espacios articulares preservados. Huesos del carpo con morfología y densidad normales. Falanges sin fracturas. Tejidos blandos normales. Edad ósea acorde (si pediátrico)."
+        "text": "Falanges, metacarpianos y articulaciones interfalángicas/metacarpofalángicas/carpometacarpianas: alineación, corticales, espacios articulares, erosiones, lesiones focales, cuerpos extraños y partes blandas. No asumir evaluación diagnóstica completa del carpo o radio distal."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mano/muñeca: [Normal / Fractura / Luxación / Artrosis / Artritis reumatoide / Lesión lítica]."
+        "text": "Mano: [sin lesión ósea aguda / fractura en... / luxación / artropatía / lesión focal / cuerpo extraño]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Edad ósea: acorde a edad cronológica (si aplica)."
+        "text": "Si se sospecha lesión de muñeca o carpo, solicitar serie de muñeca específica; TC/RM según hallazgo y pregunta clínica."
       }
     },
     "sections": [
@@ -5620,7 +5620,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de mano [derecha/izquierda] en proyecciones PA, oblicua y lateral [si obtenida]; incluir dedos y metacarpianos; marcador del sitio de dolor [ ].",
         "order": 0
       },
       {
@@ -5628,7 +5628,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación carpometacarpiana y metacarpofalángica conservada. Espacios articulares preservados. Huesos del carpo con morfología y densidad normales. Falanges sin fracturas. Tejidos blandos normales. Edad ósea acorde (si pediátrico).",
+        "placeholder": "Falanges, metacarpianos y articulaciones interfalángicas/metacarpofalángicas/carpometacarpianas: alineación, corticales, espacios articulares, erosiones, lesiones focales, cuerpos extraños y partes blandas. No asumir evaluación diagnóstica completa del carpo o radio distal.",
         "order": 1
       },
       {
@@ -5636,7 +5636,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mano/muñeca: [Normal / Fractura / Luxación / Artrosis / Artritis reumatoide / Lesión lítica].",
+        "placeholder": "Mano: [sin lesión ósea aguda / fractura en... / luxación / artropatía / lesión focal / cuerpo extraño].",
         "order": 2
       },
       {
@@ -5644,7 +5644,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Edad ósea: acorde a edad cronológica (si aplica).",
+        "placeholder": "Si se sospecha lesión de muñeca o carpo, solicitar serie de muñeca específica; TC/RM según hallazgo y pregunta clínica.",
         "order": 3
       }
     ],
@@ -5664,19 +5664,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografías independientes de mano y muñeca [derecha/izquierda], con proyecciones PA/AP, lateral y oblicua de cada región; indicar si alguna serie no se obtuvo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación carpometacarpiana y metacarpofalángica conservada. Espacios articulares preservados. Huesos del carpo con morfología y densidad normales. Falanges sin fracturas. Tejidos blandos normales. Edad ósea acorde (si pediátrico)."
+        "text": "Mano: falanges/metacarpianos y articulaciones. Muñeca: radio/ulna distales, filas carpianas, arcos de Gilula, alineación radiocarpiana/mediocarpiana y articulaciones; tejidos blandos. Documentar región no incluida y hallazgos por separado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mano/muñeca: [Normal / Fractura / Luxación / Artrosis / Artritis reumatoide / Lesión lítica]."
+        "text": "Mano y muñeca: [hallazgos de mano...] / [hallazgos de muñeca...]. No agrupar lesiones de ambas regiones sin localizar."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Edad ósea: acorde a edad cronológica (si aplica)."
+        "text": "TC/RM según sospecha de fractura oculta, lesión ligamentaria o patología del carpo. Si solo se realizó una serie, informar únicamente esa región."
       }
     },
     "sections": [
@@ -5685,7 +5685,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías independientes de mano y muñeca [derecha/izquierda], con proyecciones PA/AP, lateral y oblicua de cada región; indicar si alguna serie no se obtuvo.",
         "order": 0
       },
       {
@@ -5693,7 +5693,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación carpometacarpiana y metacarpofalángica conservada. Espacios articulares preservados. Huesos del carpo con morfología y densidad normales. Falanges sin fracturas. Tejidos blandos normales. Edad ósea acorde (si pediátrico).",
+        "placeholder": "Mano: falanges/metacarpianos y articulaciones. Muñeca: radio/ulna distales, filas carpianas, arcos de Gilula, alineación radiocarpiana/mediocarpiana y articulaciones; tejidos blandos. Documentar región no incluida y hallazgos por separado.",
         "order": 1
       },
       {
@@ -5701,7 +5701,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mano/muñeca: [Normal / Fractura / Luxación / Artrosis / Artritis reumatoide / Lesión lítica].",
+        "placeholder": "Mano y muñeca: [hallazgos de mano...] / [hallazgos de muñeca...]. No agrupar lesiones de ambas regiones sin localizar.",
         "order": 2
       },
       {
@@ -5709,7 +5709,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Edad ósea: acorde a edad cronológica (si aplica).",
+        "placeholder": "TC/RM según sospecha de fractura oculta, lesión ligamentaria o patología del carpo. Si solo se realizó una serie, informar únicamente esa región.",
         "order": 3
       }
     ],
@@ -6240,7 +6240,7 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Rodilla (AP, Lateral, Axilar y Túnel)",
+    "name": "Radiografía de Rodilla (AP, Lateral, Axial Patelofemoral y Túnel)",
     "modality": "CR",
     "id": "8f2c1810-1204-47c2-a6c6-44ee74b31515",
     "body_part": "RODILLA",
@@ -6249,19 +6249,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de rodilla [derecha/izquierda] en AP, lateral, axial patelofemoral [Merchant/Skyline] y túnel intercondíleo [Rosenberg/notch] según indicación; carga [sí/no]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Rotula centrada. Espacios articulares femorotibiales medial y lateral preservados. Espacio femororrotuliano normal. Eminencias intercondíleas conservadas. Sin osteofitos marginales significativos. Fabella no visualizada. Tejidos blandos sin calcificaciones."
+        "text": "Compartimentos femorotibiales medial/lateral y patelofemoral; alineación, espacios, osteofitos, esclerosis, corticales, cóndilos, eminencias, rótula, derrame y partes blandas. Evaluar túnel intercondíleo y patela solo si proyección obtenida."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Rodilla: [Normal / Fractura / Lesión meniscal / Rotura ligamentosa / Artrosis / Derrame articular]."
+        "text": "Rodilla: [sin alteración ósea aguda / fractura / artrosis por compartimento / lesión osteocondral / derrame / hallazgo patelofemoral]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con inestabilidad ligamentaria si sospecha clínica."
+        "text": "TC/RM según sospecha de fractura oculta, lesión meniscal/ligamentaria o cartílago; correlacionar con clínica."
       }
     },
     "sections": [
@@ -6270,7 +6270,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP, lateral, axial patelofemoral [Merchant/Skyline] y túnel intercondíleo [Rosenberg/notch] según indicación; carga [sí/no].",
         "order": 0
       },
       {
@@ -6278,7 +6278,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Rotula centrada. Espacios articulares femorotibiales medial y lateral preservados. Espacio femororrotuliano normal. Eminencias intercondíleas conservadas. Sin osteofitos marginales significativos. Fabella no visualizada. Tejidos blandos sin calcificaciones.",
+        "placeholder": "Compartimentos femorotibiales medial/lateral y patelofemoral; alineación, espacios, osteofitos, esclerosis, corticales, cóndilos, eminencias, rótula, derrame y partes blandas. Evaluar túnel intercondíleo y patela solo si proyección obtenida.",
         "order": 1
       },
       {
@@ -6286,7 +6286,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rodilla: [Normal / Fractura / Lesión meniscal / Rotura ligamentosa / Artrosis / Derrame articular].",
+        "placeholder": "Rodilla: [sin alteración ósea aguda / fractura / artrosis por compartimento / lesión osteocondral / derrame / hallazgo patelofemoral].",
         "order": 2
       },
       {
@@ -6294,7 +6294,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con inestabilidad ligamentaria si sospecha clínica.",
+        "placeholder": "TC/RM según sospecha de fractura oculta, lesión meniscal/ligamentaria o cartílago; correlacionar con clínica.",
         "order": 3
       }
     ],
@@ -6310,7 +6310,7 @@
     "id": "333a79de-cb75-4aaa-befe-5508b1fe8ec9",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Rodilla (AP, Lateral, Axilar/Skyline, Túnel)",
+    "description": "Plantilla estándar para Radiografía de Rodilla (AP, Lateral, Axilar/Skyline, Túnel) Retirada del selector en Tanda 78: duplicado de la serie de rodilla con proyección axial patelofemoral (Skyline/axilar) equivalente. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6363,7 +6363,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -6440,7 +6440,7 @@
     "id": "bc0f2589-7fad-4ec5-8204-1874a11cdca1",
     "body_part": "SENOS PARANASALES",
     "version": "1.0",
-    "description": "Estudio de senos paranasales en proyecciones de Waters y lateral",
+    "description": "Estudio de senos paranasales en proyecciones de Waters y lateral Retirada del selector en Tanda 78: duplicado parcial de radiografía de senos paranasales; se conserva el protocolo con Waters, Caldwell y lateral. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6493,7 +6493,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -6509,19 +6509,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de senos paranasales en Waters, Caldwell y lateral; posición erecta [sí/no]; calidad y superposición [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Senos maxilares, frontales, etmoidales y esfenoidales aerados. Tabiques nasales en eje. Sin niveles hidroaéreos."
+        "text": "Senos maxilares, frontales, etmoidales y esfenoidales según visualización; niveles hidroaéreos, opacificación, engrosamiento mucoso, expansión/remodelación ósea y asimetría. Documentar senos no valorables; radiografía simple tiene sensibilidad limitada para enfermedad sinonasal."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Senos paranasales: [Normales / Sinusitis / Poliposis / Nivel hidroaéreo / Mucocele / Lesión ósea]."
+        "text": "Senos paranasales: [sin opacidad/nivel evidente / opacificación / nivel hidroaéreo / lesión ósea / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente."
+        "text": "TC de senos paranasales para evaluación anatómica, enfermedad crónica, complicaciones o planificación quirúrgica. No usar radiografía simple como sustituto de TC cuando esta esté indicada."
       }
     },
     "sections": [
@@ -6530,7 +6530,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de senos paranasales en Waters, Caldwell y lateral; posición erecta [sí/no]; calidad y superposición [ ].",
         "order": 0
       },
       {
@@ -6538,7 +6538,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos maxilares, frontales, etmoidales y esfenoidales aerados. Tabiques nasales en eje. Sin niveles hidroaéreos.",
+        "placeholder": "Senos maxilares, frontales, etmoidales y esfenoidales según visualización; niveles hidroaéreos, opacificación, engrosamiento mucoso, expansión/remodelación ósea y asimetría. Documentar senos no valorables; radiografía simple tiene sensibilidad limitada para enfermedad sinonasal.",
         "order": 1
       },
       {
@@ -6546,7 +6546,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos paranasales: [Normales / Sinusitis / Poliposis / Nivel hidroaéreo / Mucocele / Lesión ósea].",
+        "placeholder": "Senos paranasales: [sin opacidad/nivel evidente / opacificación / nivel hidroaéreo / lesión ósea / estudio limitado].",
         "order": 2
       },
       {
@@ -6554,7 +6554,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "TC de senos paranasales para evaluación anatómica, enfermedad crónica, complicaciones o planificación quirúrgica. No usar radiografía simple como sustituto de TC cuando esta esté indicada.",
         "order": 3
       }
     ],
