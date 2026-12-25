@@ -808,7 +808,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "aneurisma apical" in hcm_text and "no atribuir etiología" in hcm_text
     assert "miocardiopatía arritmogénica" in arvc["name"].lower()
     arvc_text = " ".join(s["placeholder"] for s in arvc["sections"]).lower()
-    assert "acinesia/discinesia/abombamiento" in arvc_text
+    assert "acinesia, discinesia o abombamiento" in arvc_text
     assert "tracto de entrada, cuerpo, infundíbulo, ápex" in arvc_text
     assert "grasa miocárdica" in arvc_text and "no es criterio aislado" in arvc_text
     assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
