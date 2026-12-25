@@ -2423,3 +2423,26 @@ def test_tanda_190_cardiac_ct_tavi_colonography_and_ct_myelography_are_distinct(
     assert "plano anular" in tavi and "diámetros mínimos" in tavi
     assert "c-rads" in colon and "segmentos no evaluables" in colon
     assert "cortes finos" in myelo and "no es una tc simple de columna" in myelo
+
+
+def test_tanda_191_spine_and_head_ct_protocols_preserve_distinct_scope():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["c8d53135-230d-415d-99cd-4069e4f03986","10e7264a-c7b5-4995-8e98-a5a655ad8dd5","d0ece97e-97e6-4cf3-955e-6a87189c67d8","759e759d-c52a-4048-92ca-3cf1e7d5c075","cf8d1d77-42b2-4917-ac71-f12888030d39"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    degenerative = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    spectral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    perfusion = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    head = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "sin contraste" in trauma and "no excluye lesión ligamentosa" in trauma
+    assert "no imponer grosor fijo" in degenerative and "la rm es preferible" in degenerative
+    assert "vnc equivale" in spectral and "mapa aislado" in spectral
+    assert "sin retrasar el tratamiento" in perfusion and "curvas truncadas" in perfusion
+    assert "tc simple" in head and "cta/ctv" in head
