@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 419 UUID únicos y activos; los 419 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 419 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 420 UUID únicos y activos; los 420 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 420 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -339,6 +339,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 4. ACR — *LI-RADS*: identifica CT/MRI v2018 como release vigente del algoritmo de diagnóstico HCC; no se aplica a población sin factores de riesgo. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS
 
 **Límite:** LI-RADS no debe asignarse fuera de la población elegible ni con fases insuficientes; Bosniak no se asigna a una masa incompletamente caracterizada; MRCP no sustituye protocolos pancreáticos o hepáticos dedicados.
+
+## Tanda 136 — RM rectal: estadificación basal y restadificación post-neoadyuvante (MR)
+
+**Resultado:** la plantilla `4bf1d297-3d74-4e36-aa08-f9c8b053c79f` queda limitada a estadificación inicial, con cT/cN, MRF, EMVI, depósitos tumorales, ganglios y relación con esfínter/elevador; se eliminan respuesta/TRG y recomendaciones de restadificación. Se crea `4c1fc7fa-a233-427d-88f4-2c1f0bc00ee7` para restadificación después de quimiorradioterapia/TNT, con DWI obligatoria, microenema preparatorio recomendado, comparación basal, respuesta global (completa/near-complete/residuo menor/mayor), ycMRF/ycEMVI y cautelas actuales sobre ycT. La RM no declara cCR/pCR por sí sola; watch-and-wait requiere endoscopia, tacto rectal y comité. Se elimina el intervalo universal de 6–8 semanas; una segunda evaluación a 6–12 semanas solo se considera en near-complete response y por decisión MDT. Se añade regresión.
+
+**Fuentes externas contrastadas:**
+1. ESGAR Rectal Imaging Guideline Group — *MRI to guide clinical management of rectal cancer: updated consensus recommendations, Part I—Primary staging* (European Radiology, 2026): adquisición T2 alta resolución en tres planos, mediciones tumorales, MRF ≤1 mm, EMVI, ganglios y depósitos. https://pmc.ncbi.nlm.nih.gov/articles/PMC13212678/
+2. ESGAR Rectal Imaging Guideline Group — *Part II—Restaging and response evaluation* (European Radiology, 2026): DWI obligatoria, respuesta completa/near-complete/residuo menor/mayor, limitaciones de ycT en near-complete, evaluación ycMRF/ycEMVI y segunda evaluación seleccionada a 6–12 semanas. https://pmc.ncbi.nlm.nih.gov/articles/PMC13212783/
+3. ESR Essentials — *Imaging in colorectal cancer: practice recommendations by ESGAR* (2024): MRI es la técnica más precisa para respuesta, pero near-complete response requiere correlación con endoscopia y evaluación clínica. https://pmc.ncbi.nlm.nih.gov/articles/PMC11364724/
+
+**Límite:** MRI no demuestra respuesta patológica completa; ycT detallado en near-complete es poco fiable; watch-and-wait exige evaluación multimodal y programa estricto.
 
 ## Próximas tandas
 
