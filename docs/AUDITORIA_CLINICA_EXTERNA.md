@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 83):** auditoría en curso. Hay 442 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 80 por cotejar individualmente.
+**Estado global (24-12-2026, tras Tanda 84):** auditoría en curso. Hay 459 UUID del catálogo con revisión individual documentada, de 525 definiciones; quedan 66 por cotejar individualmente.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2245,3 +2245,30 @@ La plantilla genérica de drenaje mezclaba abscesos/colecciones, drenaje biliar,
 
 **Límites:** la plantilla de colección no debe usarse para nefrostomía, drenaje pleural ni colecistostomía. La PTC/PTBD no equivale a drenaje vesicular. El débito, irrigación, succión, recambio y retirada de catéter se individualizan según órgano, dispositivo, evolución e instrucciones del equipo tratante; no se fijan automáticamente en la plantilla.
 
+
+
+## Tanda 84 — Separación y corrección de ecografía urológica, cervical y musculoesquelética
+
+La revisión US encontró duplicados de ecografía escrotal y peneana, mezcla de Doppler testicular/peneano, mezcla de tejidos blandos cervicales con Doppler carotídeo/yugular, y una ecografía renal/prostática que incluía testículos. También se separó el estudio diagnóstico prostático de la biopsia y se corrigieron límites de ecografía de rodilla y suprarrenal.
+
+### Cambios aplicados
+
+- **Escroto/testículos:** se conserva `8dc117a3-b85d-4b8e-b666-177ae7d4d125` como protocolo completo de ecografía escrotal con Doppler cuando indicado; se retira duplicado `df8d2b94-3b87-49b6-909a-f223b26e5ae8`. Se exige comparar perfusión bilateral con ajustes equivalentes y documentar flujo arterial/venoso ante dolor agudo.
+- **Próstata transrectal:** `91d23331-5076-4b8a-b273-6ae745dcf265` queda como ecografía diagnóstica sin biopsia; `2dc050af-b66f-48b8-a3c8-75ffc51b4aad` queda como procedimiento de biopsia sistemática/dirigida, con ruta, fusión, sectores, cilindros, frascos y complicaciones.
+- **Doppler peneano/testicular:** se retira `c3348bc9-73ad-4552-a65f-29f01da3e03d` porque mezclaba Doppler testicular con Doppler peneano y fotopletismografía. Se conserva `e2d330c4-2919-43f0-a576-03de3da4e291` como protocolo peneano dinámico completo y se retira duplicado `9da8c6d1-d64d-4b83-bd20-229d96b1ce4d`.
+- **Partes blandas cervicales:** `d73d55b1-bad1-4723-8999-5876b372e71f` se limita a masas/quistes/ganglios y niveles cervicales; se retiran IMT carotídea y permeabilidad yugular del protocolo. Para patología carotídea/yugular se utiliza Doppler vascular independiente.
+- **Riñón/vejiga/próstata:** `c5f35fbc-1ee4-46df-993e-e437a8662b21` conserva próstata opcional si se evalúa, pero elimina testículos, que pertenecen a ecografía escrotal.
+- **Abdomen completo:** `79fe2c44-0d74-4436-ada6-882a2c77bd3a` ya no incluye útero/ovarios ni próstata como parte rutinaria del estudio; se registran solo órganos realmente incluidos/visualizados.
+- **Biopsia mamaria:** `01c43271-0f58-49cd-bf9e-c5cc17600e79` elimina neumotórax como complicación esperada/rutinaria; se centra en aguja, muestra, clip si colocado, hematoma y concordancia radiológico-patológica.
+- **Ecografía de rodilla:** `00793d08-412b-4528-be20-1e672a85e2b8` limita la evaluación a tendones, ligamentos colaterales accesibles, derrame, bursas y quiste de Baker; meniscos periféricos solo si visibles. No diagnostica roturas de LCA/LCP ni menisco profundo por ecografía convencional.
+- **Ecografía suprarrenal:** `353d9b48-7efc-4ec7-adcc-8b256e2e11c3` exige declarar si la glándula se visualizó; una suprarrenal no identificada no se informa como normal y una ecografía negativa no excluye masa en adultos.
+
+### Fuentes externas contrastadas
+
+1. **ACR–AIUM–SPR–SRU Practice Parameter for Scrotal Ultrasound.** En dolor escrotal agudo se requiere Doppler; deben compararse ambos testículos con ajustes equivalentes y documentarse flujos arterial y venoso. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=99
+2. **ACR Appropriateness Criteria — Acute Onset of Scrotal Pain (2024).** Ecografía escrotal y Doppler son estudios iniciales usualmente apropiados; el Doppler no debe retrasar la valoración urgente ante sospecha clínica de torsión. https://acsearch.acr.org/docs/69363/Narrative
+3. **AIUM Practice Parameter for Ultrasound Evaluation of the Prostate (2025).** La ecografía puede caracterizar volumen/anatomía y guiar biopsia, pero el ultrasonido convencional no confirma ni excluye cáncer; la biopsia es un procedimiento separado para obtener tejido. https://onlinelibrary.wiley.com/doi/full/10.1002/jum.70128
+4. **AUA/SUO Early Detection of Prostate Cancer Guideline — Biopsy Technique (2023, updated 2026).** La biopsia puede ser transrectal o transperineal; fusión software/cognitiva puede usarse y se recomienda muestreo suficiente por lesión diana. https://www.auanet.org/documents/Guidelines/PDF/Early%20Detection%20Prostate%20Cancer/EDPC%20Unabridged%20FINAL.pdf
+5. **AIUM–ACR–SPR–SRU Practice Parameter for Extracranial Head and Neck Ultrasound.** La evaluación de ganglios cervicales es focal o comprehensiva según indicación; Doppler carotídeo/yugular corresponde a estudio vascular diferenciado. https://onlinelibrary.wiley.com/doi/10.1002/jum.14830
+
+**Límites:** ecografía convencional no sustituye RM para ligamentos cruzados/meniscos profundos, ni confirma cáncer prostático. Los protocolos de Doppler genitales se mantienen separados por territorio y objetivo.
