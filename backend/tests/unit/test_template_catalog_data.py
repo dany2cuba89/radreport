@@ -2469,3 +2469,26 @@ def test_tanda_192_head_maxillofacial_and_neck_ct_protocols_remain_distinct():
     assert "sin contraste iv" in trauma and "contraste iv no mejora detección" in trauma
     assert "realce periférico" in infection and "no añadir fase simple rutinariamente" in infection
     assert "abscesos profundos" in neck and "no es cta" in neck
+
+
+def test_tanda_193_specialized_joint_enterography_temporal_mediastinal_and_pelvic_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["ae3bbcc1-ec01-4775-a696-892037160dd9","60b0d76f-a042-483c-96aa-90f7e269768b","92639c7e-0464-4faf-9590-9a062f546ce9","41744b66-d5f1-4152-a7b0-2b18bcdcf5a8","2b51055a-5838-486c-9e23-359e9ae2beec"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    joint = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    enterography = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    temporal = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    mediastinum = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no existe un paquete universal" in joint and "articulación" in joint
+    assert "contraste oral neutro" in enterography and "no declarar normalidad" in enterography
+    assert "sin contraste iv" in temporal and "mastoiditis coalescente complicada" in temporal
+    assert "no es rutinaria" in mediastinum and "mri torácica" in mediastinum
+    assert "una única fase" in pelvis and "no extrapolar hallazgos al abdomen" in pelvis
