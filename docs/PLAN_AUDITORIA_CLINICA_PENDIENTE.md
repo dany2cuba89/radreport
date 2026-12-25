@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 96.
+Última actualización: Tanda 97 (corrección de sincronización de defaults).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -34,6 +34,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Tanda 94: se corrigen ocho plantillas vasculares invasivas/TC que precargaban normalidad o mezclaban procedimientos (linfangiografía, angiografías, cavernosografía/cavernosometría, colono-TC, TC de cráneo y macizo facial); se añaden pruebas de regresión.
 - Tanda 95: se eliminan órdenes terapéuticas y controles rígidos de 10 plantillas RM y se precisa el uso de DMSA para cicatriz renal (≥6 meses), con guardarraíles de regresión.
 - Tanda 96: se corrigen 10 plantillas de mastoides/TC con afirmaciones no demostradas, se separan alcances y se actualiza TC de tamizaje pulmonar a ACR Lung-RADS v2026.
+- Tanda 97: se detecta que las 11 plantillas CR de la Tanda 93 tenían `defaults` antiguos aunque sus `sections[].placeholder` ya estaban corregidos; se sincronizan los cuatro defaults con el contenido revisado. Se corrigen además los defaults heredados de las cinco plantillas dentales DX, que repetían texto genérico de ortopantomografía en estudios periapicales y bitewing. Se añaden pruebas que exigen igualdad entre defaults y secciones para estos grupos.
 
 ## Revisión crítica posterior al inventario
 
@@ -45,10 +46,10 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ## Estado técnico y pendientes de integración
 
-- **CI GitHub Actions #31: aprobado** en el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`.
-- Frontend TypeScript + Vite build: correcto.
-- Backend: 252 pruebas pasadas, 44 omitidas, 0 fallidas.
-- Catálogo: 528 definiciones (380 activas, 148 inactivas), ocho modalidades, UUID únicos y secciones válidas.
+- **CI #31 aprobado** únicamente para el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`; no valida los cambios posteriores.
+- Las ejecuciones #32 y #33 fueron canceladas en el job backend; no se consideran validación completa.
+- Los cambios de la Tanda 97 están pendientes de una ejecución completa de CI sobre el HEAD actual.
+- Catálogo en la rama actual: 543 definiciones (393 activas, 150 inactivas), ocho modalidades, UUID únicos y secciones válidas.
 - Python compileall: correcto; los controles adicionales del workflow no forman parte del alcance de la auditoría de plantillas.
 - Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
