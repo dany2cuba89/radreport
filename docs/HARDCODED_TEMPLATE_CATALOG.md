@@ -148,3 +148,11 @@ UUID históricos de otras plantillas.
 - Total: **525** definiciones; **378** activas; **147** inactivas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
 - Auditoría individual: **459 UUID del catálogo** documentados; **66 pendientes**.
+
+
+## Estado tras Tanda 84B
+
+- Total: **525** definiciones; **378** activas; **147** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
+- Auditoría individual: **459 UUID del catálogo** documentados; **66 pendientes**.
+- Tanda 84B: protocolos US urológicos y de cuello separados; correcciones de ecografía renal/abdominal, rodilla y suprarrenales.
