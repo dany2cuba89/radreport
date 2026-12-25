@@ -820,7 +820,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     iron_text = " ".join(s["placeholder"] for s in iron["sections"]).lower()
     assert "multi-eco gre t2*" in iron_text
     assert "septo interventricular" in iron_text and "1,5 t" in iron_text
-    assert "no aplicar umbrales de 1,5 t a 3 t" in iron["sections"][1]["placeholder"].lower()
+    assert "no trasladar directamente los umbrales de 1,5 t a 3 t" in iron["sections"][1]["placeholder"].lower()
     assert "t2* cardíaca y hepática son mediciones independientes" in iron["sections"][3]["placeholder"].lower()
     assert "amiloidosis" in amyloidosis["name"].lower()
     amy_text = " ".join(s["placeholder"] for s in amyloidosis["sections"]).lower()
@@ -844,13 +844,31 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "miocardiopatía arritmogénica" in arvc["name"].lower()
     arvc_text = " ".join(s["placeholder"] for s in arvc["sections"]).lower()
     assert "acinesia, discinesia o abombamiento" in arvc_text
-    assert "tracto de entrada, cuerpo, infundíbulo, ápex" in arvc_text
+    assert "nomogramas validados por edad, sexo y superficie corporal" in arvc_text
+    assert "excluir realce de unión septal aislado" in arvc_text
+    assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
     assert "grasa miocárdica" in arvc_text and "no es criterio aislado" in arvc_text
     assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
     congenital_flow = congenital["sections"][0]["placeholder"].lower()
     assert "venc" in congenital_flow and "corrección de fondo" in congenital_flow
     assert "flujo neto/anterógrado/retrógrado" in congenital_flow
     assert "shunts múltiples" in congenital_flow
+
+
+def test_autologous_labeled_leukocyte_scintigraphy_uses_tracer_specific_windows():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    wbc = by_id["f1a0c005-0001-4000-8000-000000000001"]
+    technique = wbc["sections"][0]["placeholder"].lower()
+    findings = wbc["sections"][1]["placeholder"].lower()
+
+    assert "111in-oxina / 99mtc-hmpao" in technique
+    assert "habitualmente dentro de 1 h" in technique
+    assert "18–24 h" in technique
+    assert "30 min y 2–3 h" in technique
+    assert "reservando 4–6 h para sospecha de fístula/absceso" in technique
+    assert "evitar imágenes 20–24 h de rutina con hmpao" in technique
+    assert "elución del trazador" in findings
+    assert "111in puede ser preferible" in findings
 
 
 def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated():
