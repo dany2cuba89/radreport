@@ -3501,37 +3501,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Rodilla (AP, Lateral, Axial Patelofemoral y Túnel)",
+    "name": "Radiografía de Rodilla (AP y Lateral ± Túnel Intercondíleo)",
     "modality": "CR",
     "id": "8f2c1810-1204-47c2-a6c6-44ee74b31515",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Serie completa de rodilla",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de rodilla [derecha/izquierda] en AP, lateral, axial patelofemoral [Merchant/Skyline] y túnel intercondíleo [Rosenberg/notch] según indicación; carga [sí/no]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Compartimentos femorotibiales medial/lateral y patelofemoral; alineación, espacios, osteofitos, esclerosis, corticales, cóndilos, eminencias, rótula, derrame y partes blandas. Evaluar túnel intercondíleo y patela solo si proyección obtenida."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Rodilla: [sin alteración ósea aguda / fractura / artrosis por compartimento / lesión osteocondral / derrame / hallazgo patelofemoral]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TC/RM según sospecha de fractura oculta, lesión meniscal/ligamentaria o cartílago; correlacionar con clínica."
-      }
-    },
+    "description": "Radiografía de rodilla con AP y lateral; túnel intercondíleo solo si está indicado. La evaluación patelofemoral axial tiene plantilla específica de rótula.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP, lateral, axial patelofemoral [Merchant/Skyline] y túnel intercondíleo [Rosenberg/notch] según indicación; carga [sí/no].",
+        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP y lateral; carga [sí/no] según indicación y tolerancia. Proyección de túnel intercondíleo [Rosenberg/notch] solo si solicitada y realizada. La proyección axial patelofemoral no forma parte de esta plantilla; usar la plantilla específica de rótula cuando se adquiera.",
         "order": 0
       },
       {
@@ -3539,7 +3522,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Compartimentos femorotibiales medial/lateral y patelofemoral; alineación, espacios, osteofitos, esclerosis, corticales, cóndilos, eminencias, rótula, derrame y partes blandas. Evaluar túnel intercondíleo y patela solo si proyección obtenida.",
+        "placeholder": "Compartimentos femorotibiales medial/lateral; alineación, espacios, osteofitos, esclerosis, corticales, cóndilos, eminencias, derrame y partes blandas. Alineación patelofemoral solo si se muestra adecuadamente; evaluación axial detallada de rótula requiere proyección dedicada. Evaluar túnel intercondíleo solo si se obtuvo.",
         "order": 1
       },
       {
@@ -3564,6 +3547,54 @@
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "export_fallback"
+  },
+  {
+    "name": "Radiografía de Rótula/Patela (Lateral y Axial Patelofemoral)",
+    "modality": "CR",
+    "id": "49b9074c-ab38-4b96-ae88-4c2a2e711aaa",
+    "body_part": "RÓTULA / ARTICULACIÓN PATELOFEMORAL",
+    "version": "1.0",
+    "description": "Estudio dirigido de rótula y articulación patelofemoral con proyección lateral y axial (Merchant/Skyline/Sunrise) según indicación y tolerancia; separado de la serie estándar de rodilla.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografías de rótula [derecha/izquierda]: lateral y proyección axial patelofemoral [Merchant/Skyline/Sunrise] según protocolo y tolerancia. Registrar flexión/posición realmente lograda, carga [sí/no], dolor/limitación y si la proyección axial se omitió. No forzar flexión ante trauma o sospecha de fractura aguda.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Rótula: corticales, fractura/fragmentación, altura y posición [ ]; alineación y congruencia patelofemoral, inclinación/desplazamiento lateral, subluxación [ ]; facetas y espacio articular [ ]; fragmento osteocondral/calcificación [ ]; derrame y partes blandas [ ]. Describir limitaciones por proyección o flexión insuficiente; la radiografía no caracteriza por completo cartílago ni retináculos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Rótula/articulación patelofemoral: [alineación conservada / inclinación o subluxación / fractura / lesión osteocondral visible / cambios degenerativos / estudio limitado], con lado y hallazgo específico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "TC si se requiere caracterizar fractura/comminución o fragmento óseo; RM si la pregunta es cartílago, lesión osteocondral, retináculo o estabilizadores mediales. No inferir integridad ligamentaria o cartilaginosa desde radiografía simple.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   },
   {
     "name": "Radiografía de Sacro y Cóccix",
