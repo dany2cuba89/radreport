@@ -1,11 +1,11 @@
 [
   {
-    "name": "TAC de Abdomen Simple",
+    "name": "TC de Abdomen y Pelvis sin Contraste (Urolitiasis / Indicaciones Seleccionadas)",
     "modality": "CT",
     "id": "2b33af14-a9ad-49d5-84a3-b1126b2cfa38",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "TAC abdominal sin contraste (litiasis, hemorragia, trauma)",
+    "description": "TC sin contraste para litiasis urinaria y otras preguntas clínicas seleccionadas que requieren adquisición sin contraste; no es el protocolo de elección para trauma abdominal ni para sospecha de sangrado activo.",
     "defaults": {},
     "sections": [
       {
@@ -13,7 +13,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de abdomen sin contraste intravenoso. Registrar indicación, cobertura anatómica, protocolo de adquisición, reconstrucciones y limitaciones. Precisar si se administró contraste oral. La técnica y el rango se adaptan a la pregunta clínica y al protocolo local; no asumir que este estudio caracteriza adecuadamente masas o lesiones vasculares.",
+        "placeholder": "TC de abdomen y pelvis sin contraste IV; cobertura desde polos renales superiores hasta sínfisis púbica cuando la indicación sea urolitiasis. Registrar cobertura, protocolo/dosis, reconstrucciones y si se utilizó contraste oral. No usar este protocolo para descartar lesión visceral/vascular en trauma ni para excluir sangrado activo.",
         "order": 0
       },
       {
@@ -21,7 +21,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir de forma sistemática hígado, vía biliar/vesícula, páncreas, bazo, suprarrenales, riñones y vías urinarias visibles, tubo digestivo, peritoneo/retroperitoneo, vasos y estructuras óseas. Para cada hallazgo, consignar localización, dimensiones, atenuación y signos asociados. Indicar expresamente las limitaciones de la evaluación sin contraste. No dejar afirmaciones normales precargadas.",
+        "placeholder": "Riñones, uréteres y vejiga: cálculo [localización, lado, tamaño y atenuación si medidos], hidronefrosis/hidroureter, edema perirrenal/periureteral y signos secundarios de obstrucción. Describir órganos abdominales/pélvicos incidentales solo en la medida evaluable sin contraste. Señalar limitaciones para masas, perfusión, vasos y lesiones viscerales.",
         "order": 1
       },
       {
@@ -29,7 +29,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enumerar los hallazgos relevantes y responder a la indicación. Si la ausencia de contraste limita la caracterización de una lesión, decirlo explícitamente y sugerir modalidad/fase adicional solo si está justificado.",
+        "placeholder": "TC sin contraste: [litiasis urinaria y nivel de obstrucción / sin cálculo visible / otro hallazgo incidental / estudio limitado]. No concluir ausencia de lesión visceral o vascular traumática con este protocolo.",
         "order": 2
       },
       {
@@ -37,7 +37,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si existe trauma abdominal, sospecha de lesión visceral/vascular o sangrado activo, utilizar TC abdomen/pelvis con contraste IV o protocolo CTA según escenario. No recomendar fases adicionales de rutina; individualizar según pregunta clínica.",
         "order": 3
       }
     ],
@@ -53,7 +53,7 @@
     "id": "6daa2090-f5b8-4e97-9f62-d2b6dfadf55a",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "TAC abdominal contrastada de fase única seleccionada según indicación clínica; no implica protocolo trifásico.",
+    "description": "TC abdominal no traumática con contraste IV en una fase seleccionada según indicación; no implica protocolo trifásico. Trauma abdominal y sospecha de sangrado tienen plantilla dedicada.",
     "defaults": {},
     "sections": [
       {
@@ -61,7 +61,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de abdomen con contraste yodado intravenoso en una fase seleccionada según la pregunta clínica (habitualmente portovenosa para muchas indicaciones). Registrar fase/tiempo, agente, volumen, concentración, velocidad, cobertura, CTDIvol/DLP y si se utilizó contraste oral. No añadir fase simple, arterial o tardía de rutina: las adquisiciones multifásicas se reservan para indicaciones específicas.",
+        "placeholder": "TAC de abdomen con contraste yodado intravenoso en una fase seleccionada para indicación no traumática según la pregunta clínica (habitualmente portovenosa para muchas indicaciones). Registrar fase/tiempo, agente, volumen, concentración, velocidad, cobertura, CTDIvol/DLP y si se utilizó contraste oral. No añadir fase simple, arterial o tardía de rutina: las adquisiciones multifásicas se reservan para indicaciones específicas; el trauma abdominal usa plantilla dedicada.",
         "order": 0
       },
       {
@@ -3014,6 +3014,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar de inmediato lesión aórtica significativa, extravasación o hematoma mediastínico relevante según circuito de trauma. Si existe sospecha de extensión abdominal o lesión de otros vasos no cubierta, completar el protocolo apropiado según estabilidad y contexto. No emitir conducta quirúrgica/endovascular automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "TC de Abdomen y Pelvis en Trauma (Contraste IV)",
+    "modality": "CT",
+    "id": "5ec0c70c-f899-495e-a4b5-298cad22f917",
+    "body_part": "ABDOMEN / PELVIS",
+    "version": "1.0",
+    "description": "TC contrastada dedicada a trauma abdominal/pélvico en paciente según estabilidad hemodinámica; fase portovenosa como base en trauma contuso estable, con CTA arterial o fase tardía solo si la sospecha lo requiere.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TC de abdomen y pelvis con contraste yodado IV en paciente con trauma [contuso/penetrante], estado hemodinámico [estable/inestable] y mecanismo [ ]. Cobertura [ ]; fase portovenosa [ ]; añadir fase arterial/CTA si sospecha de sangrado activo o lesión vascular y fase excretora tardía si sospecha de lesión pieloureteral/urinaria. Registrar contraste, fase/tiempo, dosis CTDIvol/DLP, reconstrucciones y limitaciones. No administrar contraste oral de rutina si retrasa el diagnóstico.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Evaluar por órgano y región: hígado, bazo, páncreas, riñones, suprarrenales, tubo digestivo/mesenterio, vasos, retroperitoneo, peritoneo y pelvis. Describir laceración/hematoma/contusión, devascularización, extravasación activa, pseudoaneurisma, lesión vascular, hemoperitoneo, neumoperitoneo, lesión mesentérica/bowel, fracturas pélvicas y lesión urinaria. Asignar grado AAST solo si los criterios y fases disponibles lo permiten; describir estructuras no evaluables y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TC de trauma abdominopélvico: [sin lesión traumática demostrable / lesión de órgano sólido con localización y grado si evaluable / lesión vascular o sangrado activo / lesión intestinal-mesentérica / lesión urinaria / fractura pélvica / estudio limitado]. Precisar hemoperitoneo, extravasación y órganos afectados.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con estabilidad, examen y laboratorio. Si hay sangrado arterial activo o lesión vascular, considerar CTA/angiografía y manejo urgente según equipo de trauma; si se sospecha lesión del sistema colector/uréter, obtener fase tardía dirigida. No declarar ausencia de lesión en órganos o fases no evaluadas ni recomendar fases múltiples de rutina.",
         "order": 3
       }
     ],
