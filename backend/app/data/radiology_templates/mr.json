@@ -725,32 +725,15 @@
     "id": "cf0ff502-8a6a-4421-ab12-ba65e32dd63d",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Columna - Protocolo Mielopatía / Compresión Medular",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de columna en protocolo mielopatía: sagital T1, T2 y STIR de columna completa o segmento sintomático, axiales T2* y T1 sensibles a médula, difusión medular si disponible y T1 con gadolinio con/sin supresión grasa para médula y estructuras epidurales; cobertura craneocervical a cono en 2-3 estaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Médula cervical/dorsal con mielopatía compresiva [nivel], señal T2 intramedular [hiperintensa/no] multisegmentaria [mm], edema [sí/no], realce medular [sí/no]; compresión por hernia discal/osteofito/tejido epidural/tumor [describir]; cambios mielomalácicos [crónicos]. Mielopatía no compresiva: mielitis transversa (LME [segmentos]), esclerosis múltiple (lesiones [n], periféricas <2 segmentos), neuromielitis óptica [sí/no], infarto medular [territorio], déficit de B12 [...]. Arteria espinal anterior, malformación vascular (FAV/MAV medular) [...]; epidural: metástasis [n], absceso, hematoma [sí/no]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Mielopatía [compresiva/no compresiva] a nivel [C/T/L] con [edema/realce]; etiología [degenerativa/tumoral/inflamatoria/vascular]; sin signos de mielomalacia establecida [no/sí]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Ante compresión medular significativa o hallazgos que puedan requerir actuación urgente, comunicar directamente al equipo clínico y documentar la comunicación. Estudios de neuroeje, LCR y seguimiento se seleccionan según sospecha etiológica; no indicar descompresión ni punción lumbar automáticamente."
-      }
-    },
+    "description": "RM de la región medular clínicamente sospechosa ante mielopatía aguda, progresiva o crónica. La cobertura (cervical, torácica o ambas) y el contraste se individualizan según localización y sospecha degenerativa, inflamatoria, infecciosa, vascular o neoplásica. No implica RM de columna completa de rutina.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de columna en protocolo mielopatía: sagital T1, T2 y STIR de columna completa o segmento sintomático, axiales T2* y T1 sensibles a médula, difusión medular si disponible y T1 con gadolinio con/sin supresión grasa para médula y estructuras epidurales; cobertura craneocervical a cono en 2-3 estaciones.",
+        "placeholder": "RM del segmento/segmentos indicados (habitualmente cervical y/o torácico según localización clínica), con sagital T1, T2 y STIR o equivalente y axiales T2 dirigidas a niveles anormales; añadir T1 pre/postgadolinio con supresión grasa si se sospecha lesión intramedular inflamatoria, infecciosa o neoplásica, o compromiso epidural. En sospecha degenerativa compresiva puede bastar RM sin contraste. Extender cobertura a cono/otros segmentos solo si clínica o hallazgos lo justifican. Registrar límites de cobertura, movimiento, artefactos y contraste realmente administrado. DWI medular, GRE/T2* y angiografía no son secuencias universales; incluirlas solo con pregunta específica y disponibilidad.",
         "order": 0
       },
       {
@@ -758,7 +741,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Médula cervical/dorsal con mielopatía compresiva [nivel], señal T2 intramedular [hiperintensa/no] multisegmentaria [mm], edema [sí/no], realce medular [sí/no]; compresión por hernia discal/osteofito/tejido epidural/tumor [describir]; cambios mielomalácicos [crónicos]. Mielopatía no compresiva: mielitis transversa (LME [segmentos]), esclerosis múltiple (lesiones [n], periféricas <2 segmentos), neuromielitis óptica [sí/no], infarto medular [territorio], déficit de B12 [...]. Arteria espinal anterior, malformación vascular (FAV/MAV medular) [...]; epidural: metástasis [n], absceso, hematoma [sí/no].",
+        "placeholder": "Nivel y extensión anatómica de la alteración [ ]; diámetro y morfología medular [ ]; señal T2/STIR intramedular, longitud cráneo-caudal y distribución axial [ ]; realce [si se administró contraste]; compresión extrínseca, causa y nivel (disco/osteofito/estenosis/masa/colección) [ ]; calibre del canal y deformidad medular [ ]; edema, mielomalacia o atrofia solo si sustentados [ ]; lesiones óseas, epidurales o paravertebrales [ ]; diagnósticos diferenciales según patrón [ ]. Describir si la cobertura es parcial. No asignar EM, NMOSD, MOGAD, infarto o déficit metabólico por imagen aislada.",
         "order": 1
       },
       {
@@ -766,7 +749,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mielopatía [compresiva/no compresiva] a nivel [C/T/L] con [edema/realce]; etiología [degenerativa/tumoral/inflamatoria/vascular]; sin signos de mielomalacia establecida [no/sí].",
+        "placeholder": "Mielopatía [compresiva/no compresiva/indeterminada] en [nivel(es)], con [causa o patrón sustentado], extensión [ ] y efecto sobre la médula [ ]. Actividad por realce solo si evaluable. Si existe compresión significativa, describir severidad y nivel de forma inequívoca. Indicar limitaciones/cobertura incompleta y evitar etiquetas etiológicas no demostradas.",
         "order": 2
       },
       {
@@ -774,7 +757,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante compresión medular significativa o hallazgos que puedan requerir actuación urgente, comunicar directamente al equipo clínico y documentar la comunicación. Estudios de neuroeje, LCR y seguimiento se seleccionan según sospecha etiológica; no indicar descompresión ni punción lumbar automáticamente.",
+        "placeholder": "Ante compresión medular significativa, deterioro neurológico o hallazgo potencialmente urgente, comunicar de forma directa y documentada al equipo clínico. Considerar RM de otros segmentos/neuroeje solo si la clínica, sospecha de enfermedad multifocal o hallazgos lo justifican. LCR, pruebas de laboratorio y valoración quirúrgica dependen del contexto; no indicarlos automáticamente. No retrasar la atención urgente para completar secuencias no esenciales.",
         "order": 3
       }
     ],
@@ -790,32 +773,15 @@
     "id": "3500d979-8299-4d00-bbd4-cddf25566354",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "RM de columna completa cuando se sospecha enfermedad multisegmentaria, metástasis o compresión medular; no es protocolo de cribado rutinario.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de columna total o segmentaria en dos estaciones con bobina de columna: sagital T1, T2 y STIR de cráneo-cervical-dorsal-lumbar-sacro (o segmento dorsolumbar / craneocervical); axiales T2 y T1 en cada región; cobertura de unión craneocervical, cono medular y saco dural; sagitales de todo el neuroeje si mielopatía. Contraste con gadolinio si se sospecha enfermedad oncológica."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Columna total/segmentaria con alineación [...]; niveles con degeneración discal [n], estenosis de canal [localizaciones y grados], protrusiones [mayores mm]. Médula cervicotorácica con lesiones [n] (p. ej. EM, [nivel]) y cono en [nivel]; mielopatía [sí/no]. Unión craneocervical con [tonsilas/impresión basilar/platibasia] [...]. Hueso: lesiones focales [n] con patrón [metástasis/hemangiomas]; fracturas [n] [...]. Cola de caballo, saco dural y plexos [sacro]; inestabilidad [sí/no]; cordón terminal [sí/no]. Artefactos y calidad [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Enfermedad degenerativa multisegmentaria con estenosis [predominio]; lesión medular [nivel] compatible con [mielitis/EM]; metástasis vertebrales [n] / columna sin enfermedad ósea neoplásica [confirmado]; meningocele/espina bífida oculta [...]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Priorizar el segmento reversible; RMN de neuroeje completo y LCR si mielitis; radioterapia/estabilización si metástasis con inestabilidad (escala SINS); controles dirigidos, sin repetir columna total sin indicación."
-      }
-    },
+    "description": "RM de todo el neuroeje para sospecha clínica de metástasis vertebrales múltiples o compresión medular metastásica (MSCC). Debe cubrir toda la columna y añadir imágenes axiales en las anomalías relevantes; no es cribado de rutina en pacientes oncológicos asintomáticos ni sustituto de RM segmentaria dirigida para otras etiologías.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de columna total o segmentaria en dos estaciones con bobina de columna: sagital T1, T2 y STIR de cráneo-cervical-dorsal-lumbar-sacro (o segmento dorsolumbar / craneocervical); axiales T2 y T1 en cada región; cobertura de unión craneocervical, cono medular y saco dural; sagitales de todo el neuroeje si mielopatía. Contraste con gadolinio si se sospecha enfermedad oncológica.",
+        "placeholder": "RM de toda la columna (unión craneocervical a sacro) con sagital T1 y/o STIR de cobertura completa, sagital T2 y axiales dirigidas a cada lesión significativa o nivel de compresión. Añadir T1 postgadolinio con supresión grasa cuando la caracterización de extensión epidural/intradural, enfermedad leptomeníngea, infección o diferencial lo requiera; el gadolinio no reemplaza el protocolo sagital completo y no debe ser condición para evaluar compresión. Documentar cobertura, estaciones, limitaciones, artefactos y contraste. Si hay sospecha de MSCC con síntomas/signos neurológicos, es una urgencia: coordinar adquisición e informe inmediato conforme al circuito local.",
         "order": 0
       },
       {
@@ -823,7 +789,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna total/segmentaria con alineación [...]; niveles con degeneración discal [n], estenosis de canal [localizaciones y grados], protrusiones [mayores mm]. Médula cervicotorácica con lesiones [n] (p. ej. EM, [nivel]) y cono en [nivel]; mielopatía [sí/no]. Unión craneocervical con [tonsilas/impresión basilar/platibasia] [...]. Hueso: lesiones focales [n] con patrón [metástasis/hemangiomas]; fracturas [n] [...]. Cola de caballo, saco dural y plexos [sacro]; inestabilidad [sí/no]; cordón terminal [sí/no]. Artefactos y calidad [...].",
+        "placeholder": "Lesiones vertebrales: nivel, número, distribución, señal T1/T2/STIR, patrón y extensión [ ]; colapso/fractura, compromiso de muro posterior, pedículos y estabilidad morfológica [ ]; componente epidural y grado de compromiso del saco dural/médula/cauda equina [ ]; niveles de compresión y señal intramedular [ ]; lesiones intradurales/intramedulares si visibles [ ]; tejidos paravertebrales [ ]; enfermedad degenerativa incidental solo si relevante [ ]. Describir toda la columna y declarar segmentos no diagnósticos. No afirmar ausencia de metástasis en otros órganos ni descartar enfermedad microscópica.",
         "order": 1
       },
       {
@@ -831,7 +797,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enfermedad degenerativa multisegmentaria con estenosis [predominio]; lesión medular [nivel] compatible con [mielitis/EM]; metástasis vertebrales [n] / columna sin enfermedad ósea neoplásica [confirmado]; meningocele/espina bífida oculta [...].",
+        "placeholder": "Presencia/ausencia de lesiones vertebrales visibles en el neuroeje estudiado [ ]; niveles y extensión de enfermedad epidural [ ]; compresión medular/cauda equina [nivel y grado]; fractura/colapso y posibles signos de inestabilidad [ ]; hallazgos urgentes [ ]. No presentar hemangiomas típicos como metástasis ni declarar columna «libre de enfermedad» más allá de la sensibilidad del estudio.",
         "order": 2
       },
       {
@@ -839,7 +805,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Priorizar el segmento reversible; RMN de neuroeje completo y LCR si mielitis; radioterapia/estabilización si metástasis con inestabilidad (escala SINS); controles dirigidos, sin repetir columna total sin indicación.",
+        "placeholder": "Ante sospecha de MSCC con signos neurológicos, NICE recomienda RM tan pronto como sea posible y siempre dentro de 24 horas, con informe urgente. Protocolo NICE: sagital T1 y/o STIR de toda la columna, sagital T2 y axiales complementarias a anomalías significativas. Sin sospecha de compresión, la evaluación de metástasis vertebrales se programa según urgencia clínica. No realizar RM seriada de columna en pacientes asintomáticos solo para detección precoz de compresión; comunicar hallazgos críticos y coordinar con oncología/cirugía/radioterapia.",
         "order": 3
       }
     ],
@@ -855,32 +821,15 @@
     "id": "52e0d7da-27c5-43b8-9ed9-395056a332ef",
     "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Columna Cervical (Simple / Contraste)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de columna cervical con secuencias T1/T2/STIR y contraste si indicado, planos sagital y axial."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Alineación cervical conservada; sin listesis. Altura y señal de cuerpos vertebrales normales. Discos de señal conservada, sin protrusión ni hernia significativa. Canal raquídeo amplio, médula sin compresión ni lesión intramedular. Forámenes de conjunción permeables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN columna cervical: [Normal / Hernia discal X / Protrusión / Estenosis de canal / Mielopatía / Radiculopatía / Lesión medular]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Neurocirugía/traumatología si compresión medular o radiculopatía con déficit. Fisioterapia y manejo conservador si hallazgos leves."
-      }
-    },
+    "description": "RM de columna cervical para patología degenerativa, radicular, traumática, medular o focal. La RM habitual para radiculopatía degenerativa se realiza sin contraste; el contraste se reserva para sospecha de tumor, infección, inflamación o evaluación posquirúrgica seleccionada. Angio-RM cervical es un estudio vascular distinto.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN cervical: sagital T1, T2 y STIR (C2-T1), axiales T2 y T1 angulados a cada disco de C2-C3 a C7-T1, cortes sagitales en flexión/extensión si inestabilidad y ARM de troncos si radiculopatía vascular; gadolinio si sospecha tumoral, infecciosa o inflamatoria; análisis de alineación y unión craneocervical.",
+        "placeholder": "RM cervical con sagital T1, T2 y STIR o equivalente, y axiales T2/T1 dirigidas a niveles discales y hallazgos. Cobertura habitual desde unión craneocervical hasta unión cervicotorácica, adaptada a indicación. Contraste IV no rutinario; añadir T1 postcontraste si sospecha de infección, tumor, inflamación o contexto posquirúrgico. Secuencias dinámicas flexión/extensión, angio-RM y estudios de plexo braquial requieren indicación/protocolo específico; no forman parte del examen estándar. Registrar artefactos, limitaciones y contraste realmente administrado.",
         "order": 0
       },
       {
@@ -888,7 +837,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación cervical con [rectificación/lordosis/cifosis], rotación [sí/no]; pérdida de altura vertebral [...]; protrusiones/hernias discales [nivel] [mm] con compromiso medular [mm], foramen derecho/izquierdo [grado] y receso lateral [...]; canal [mm] y estenosis [leve/moderada/severa]. Médula con señal T2 en [nivel] y mielomalacia [sí/no]. Cambios Modic [tipo] y osteofitos uncovertebrales [...]. Siringomielia [sí/no]; lesión intramedular [sí/no]. Realce posgadolinio de hueso/tejido epidural [sí/no]. Unión craniocervical sin impresión basilar ni Arnold-Chiari [confirmado].",
+        "placeholder": "Alineación y curvaturas [ ]; cuerpos vertebrales, médula ósea y fracturas/lesiones focales [ ]; discos por nivel (altura, señal, protrusión/extrusión y complejo disco-osteofitario) [ ]; canal central, deformidad/compresión medular y forámenes derecho/izquierdo [ ]; médula (calibre, señal T2 y lesiones) [ ]; articulaciones uncovertebrales/facetarias [ ]; unión craneocervical y tejidos prevertebrales/paravertebrales solo si evaluables [ ]. Cuantificar estenosis con descripción anatómica y escala reproducible cuando se use; no declarar radiculopatía clínica solo por estrechamiento foraminal.",
         "order": 1
       },
       {
@@ -896,7 +845,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cervicoartrosis multinivel con hernia [nivel] y radiculopatía [derecha/izquierda]; estenosis de canal [grado] con/sin mielopatía [leve/moderada]; alineación [rectificada]; sin lesión ósea ni médula captante [...].",
+        "placeholder": "Hallazgos degenerativos/traumáticos/neoplásicos/inflamatorios relevantes por nivel [ ]; estenosis central y foraminal con lateralidad y severidad [ ]; contacto o deformidad medular y señal intramedular [ ]; otras lesiones [ ]. Diferenciar compresión anatómica de correlación clínica; no preseleccionar hernia, mielopatía ni normalidad.",
         "order": 2
       },
       {
@@ -904,7 +853,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Rehabilitación cervical y control de ergonomía; valoración neuroquirúrgica si mielopatía progresiva o radiculopatía refractaria; RMN dinámica si inestabilidad; control radiográfico de alineación.",
+        "placeholder": "Correlacionar con síntomas y examen neurológico. En radiculopatía crónica, RM sin contraste suele ser apropiada; contraste solo ante sospecha específica. No recomendar rehabilitación, cirugía, RM dinámica ni radiografías de control de forma automática. Ante mielopatía progresiva o compresión significativa, comunicación clínica oportuna.",
         "order": 3
       }
     ],
@@ -920,32 +869,15 @@
     "id": "64df8672-1a2c-4441-a342-42b5a4f08da2",
     "body_part": "COLUMNA DORSAL",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Columna Dorsal (Simple / Contraste)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de columna dorsal con secuencias T1/T2/STIR y contraste si indicado, planos sagital y axial."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Alineación dorsal conservada. Cuerpos vertebrales sin fractura ni lesión focal. Discos de altura y señal preservadas sin hernia significativa. Médula dorsal de señal normal, sin compresión ni lesión intramedular. Sin colecciones paraespinales."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN columna dorsal: [Normal / Hernia discal / Estenosis / Fractura / Lesión intramedular / Tumor / Espondilodiscitis]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Según hallazgo; neurocirugía si compresión o lesión medular. RMN de control."
-      }
-    },
+    "description": "RM de columna torácica para evaluación de médula, canal, discos, cuerpos vertebrales y tejidos paravertebrales. La RM habitual en mielopatía/radiculopatía torácica es sin contraste; se añade contraste cuando se sospecha neoplasia, infección o inflamación. El estudio de neuroeje completo para metástasis/MSCC es una plantilla distinta.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN dorsal con bobina de columna torácica: sagital T1, T2 y STIR de C7-L1, axiales T2 y T1 a niveles de interés, secuencias de compensación de artefacto cardíaco/respiratorio; opcional T1 con gadolinio y supresión grasa; cobertura de unión cervicodorsal y cono medular; evaluación de canal, médula, discos y estructuras óseas.",
+        "placeholder": "RM torácica con sagital T1, T2 y STIR o equivalente, y axiales T2 dirigidas a niveles de interés; cobertura aproximada desde unión cervicotorácica hasta toracolumbar, adaptada a la pregunta. Contraste IV no rutinario; añadir T1 pre/postgadolinio con supresión grasa si sospecha de tumor, infección, inflamación o lesión epidural/intramedular. Técnicas de reducción de artefacto respiratorio/cardiaco según equipo y necesidad. Extender a toda la columna solo si está indicado; registrar cobertura, movimiento y limitaciones.",
         "order": 0
       },
       {
@@ -953,7 +885,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación dorsal [normal/cifosis exacerbada]; cuerpos vertebrales con altura conservada [no/sí] y fracturas por compresión [nivel, grado/severidad] [...]; nódulos de Schmorl [n]. Discos con desecación y protrusiones [nivel, mm]; estrechamiento del canal [grado] y mielopatía por [hernia/OPLL/osteofito] [sí/no]. Médula con lesión [sí/no] y realce [sí/no]; artefactos de flujo de LCR [sí/no]. Metástasis óseas/epidurales [n] y lesión paraspinal [...]; infección (espondilodiscitis) [sí/no]. Angioma vertebral típico [sí/no] [...].",
+        "placeholder": "Cifosis y alineación [ ]; cuerpos vertebrales: altura, fractura, edema y lesiones focales [ ]; discos y hernias por nivel [ ]; canal y efecto sobre médula [ ]; señal y calibre medular, lesión intramedular y realce solo si adquirido [ ]; forámenes [ ]; tejidos epidurales/paravertebrales y colecciones [ ]; hallazgos incidentales incluidos en campo [ ]. Caracterizar fracturas por morfología, edema y signos de posible etiología patológica sin inferir malignidad por edema aislado. No enumerar enfermedad metastásica de toda la columna si solo se cubrió región torácica.",
         "order": 1
       },
       {
@@ -961,7 +893,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fractura vertebral [nivel] [aguda/subaguda/crónica] [sin/con] signos de malignidad; cambios degenerativos dorsales [leves]; estenosis de canal [grado] y hernia [nivel] sin mielopatía [sí/no]; metástasis vertebrales [sí/no].",
+        "placeholder": "Hallazgo principal por nivel [ ]; fractura [nivel, morfología y signos de actividad/posible etiología]; hernia/estenosis [ ]; compromiso medular [ ]; lesión ósea/epidural o colección [ ]; limitaciones [ ]. No afirmar ausencia de enfermedad en segmentos fuera de cobertura ni recomendar tratamiento específico por plantilla.",
         "order": 2
       },
       {
@@ -969,7 +901,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN de control de fractura en 6-12 semanas si dolor persistente; vertebroplastia si fractura benigna dolorosa; cribado de lesión primaria si metástasis; correlación con densitometría y tratamiento.",
+        "placeholder": "Correlacionar con clínica y antecedentes. En dolor torácico no complicado sin signos de alarma, la imagen inicial puede no estar indicada; la RM se prioriza ante mielopatía, sospecha de tumor/infección, fractura u otros signos de alarma. No recomendar control de fractura en 6–12 semanas, vertebroplastia ni cribado de primario de forma automática; individualizar según hallazgos y contexto.",
         "order": 3
       }
     ],
@@ -985,32 +917,15 @@
     "id": "c7c9ef86-891f-43f3-8bc7-16cf83ceb66a",
     "body_part": "COLUMNA LUMBAR",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Columna Lumbar / Lumbosacra (Simple / Contraste)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de columna lumbar/lumbosacra con secuencias T1/T2/STIR sagitales y axiales; contraste si indicado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Alineación lumbar conservada; sin listesis. Cuerpos vertebrales y discos sin hernias significativas. Canal raquídeo y recesos laterales permeables; cola de caballo sin compresión. Sin edema medular, fractura ni colecciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN columna lumbar: [Normal / Hernia discal X / Protrusión / Estenosis de canal / Radiculopatía / Fractura / Espondilodiscitis / Tumor]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Fisioterapia y manejo conservador si hernia leve. Neurocirugía si déficit progresivo, síndrome de cola de caballo o estenosis sintomática."
-      }
-    },
+    "description": "RM de columna lumbar/lumbosacra para dolor lumbar con radiculopatía, estenosis, sospecha de lesión ósea, infección, tumor o patología de cauda equina. La RM habitual por radiculopatía degenerativa se realiza sin contraste; gadolinio se reserva para sospecha específica y determinados escenarios posquirúrgicos. La mielografía-RM no es sustituto rutinario de la RM estándar.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN lumbosacra L1-S1 y cono medular: sagital T1, T2 y STIR; axiales T2 y T1 a cada nivel discal con angulación; opcional axial oblicuo para recesos y forámenes, T1 con contraste si sospecha espondilodiscitis/tumor y mielografía RMN si estenosis grave. Axiales de toda la columna lumbar en plano pedicular si programación quirúrgica.",
+        "placeholder": "RM lumbar/lumbosacra con sagital T1, T2 y STIR o equivalente, axiales T2 dirigidas a niveles discales y secuencias adicionales según sospecha. Incluir cono medular y cauda equina hasta el nivel de cobertura. Sin contraste IV de rutina; añadir T1 pre/postgadolinio si sospecha de infección, tumor, inflamación o cirugía previa con pregunta de fibrosis vs disco recurrente. Axiales oblicuos, secuencias de plexo, mielografía-RM o cobertura sacra dedicada solo según indicación. Registrar niveles transicionales, cobertura, calidad y limitaciones.",
         "order": 0
       },
       {
@@ -1018,7 +933,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "L4-L5 y L5-S1 con protrusión/extrusión [mm] y migración [superior/inferior]; canal [mm], recesos laterales [grado] y foramen [grado] derecho/izquierdo; compresión de raíz [L5/S1] [...]. Discos deshidratados con fisuras; altura discal [mm]. Facetas con hipertrofia [grado], ligamento amarillo [mm], quistes facetarios [sí/no]. Modic [tipo] en L4-L5/L5-S1; espondilolistesis degenerativa [grado] L4-L5 [...]. Cono medular en [nivel] y cola de caballo sin tumor; quistes de Tarlov [...]; hueso sin lesión [...]. Sacroilíacas [sin sacroileítis].",
+        "placeholder": "Numeración vertebral y presencia de vértebra transicional [ ]; alineación, cuerpos vertebrales, médula ósea y fracturas/lesiones [ ]; discos por nivel: altura, deshidratación, protrusión/extrusión, migración y fisura [ ]; articulaciones facetarias y ligamentos amarillos [ ]; canal central, recesos laterales y forámenes por nivel/lado [ ]; raíces y cauda equina [ ]; cono medular (nivel y señal) [ ]; tejidos paravertebrales [ ]. Describir dimensiones solo si medidas de forma reproducible; no inferir radiculopatía clínica a partir de contacto radicular aislado ni afirmar normalidad de sacroilíacas fuera de cobertura.",
         "order": 1
       },
       {
@@ -1026,7 +941,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hernia discal lumbar [nivel] con radiculopatía [raíz]; estenosis de canal [grado] [central/foraminal]; espondilolistesis [grado]; cambios degenerativos [leves/moderados] sin datos de infección ni neoplasia [confirmado].",
+        "placeholder": "Hallazgos principales por nivel [ ]; estenosis central/lateral/foraminal, lateralidad y severidad [ ]; compresión de raíz/cauda equina [ ]; lesión ósea, fractura o proceso infeccioso/neoplásico [ ]; variantes anatómicas y limitaciones [ ]. No concluir «sin infección ni neoplasia» si el protocolo no estaba dirigido a excluirlas.",
         "order": 2
       },
       {
@@ -1034,7 +949,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar nivel y grado de estenosis con síntomas y exploración; los hallazgos degenerativos aislados no determinan tratamiento. Ante compresión de cauda equina o lesión aguda relevante, comunicar urgentemente. Infiltración, cirugía, fisioterapia y repetición de RM dependen del contexto clínico; no fijar umbrales temporales automáticos.",
+        "placeholder": "Correlacionar con clínica y exploración; hallazgos degenerativos son frecuentes y no determinan por sí solos tratamiento. En dolor lumbar agudo sin signos de alarma no se recomienda imagen inicial rutinaria; RM se considera ante déficit progresivo, sospecha de cauda equina, cáncer, infección o persistencia tras manejo conservador cuando cambiaría la conducta. No indicar fisioterapia, infiltración, cirugía ni control temporal automáticamente; comunicar de inmediato compresión de cauda equina u otro hallazgo crítico.",
         "order": 3
       }
     ],
