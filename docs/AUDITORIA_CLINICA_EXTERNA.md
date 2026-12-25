@@ -243,6 +243,19 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** esta revisión confirma separación y coherencia de las diez plantillas; no sustituye la concordancia radiológico-patológica ni la selección clínica individual.
 
+## Tanda 128 — RM mamaria: cribado, problema diagnóstico y cáncer conocido (MR)
+
+**Resultado:** se corrigió una agrupación que mezclaba tres rutas clínicas. La plantilla genérica `0f7ff885-7506-4b77-a8ae-0671def71814` queda como RM mamaria bilateral para problema diagnóstico bilateral, excluyendo cribado y estadificación. La plantilla de cribado de alto riesgo `a4582f70-d1f7-42a4-8f40-c3d7f7b5bc36` queda limitada a paciente asintomática con riesgo elevado documentado; se eliminan campos de enfermedad conocida y respuesta neoadyuvante y se refuerza que RM complementa, no reemplaza automáticamente, la mamografía. La plantilla de estadificación/respuesta `f55add54-2558-4bbb-9bb1-af9e01b66ef7` se limita a cáncer histológicamente confirmado y evaluación basal/post-neoadyuvancia; se elimina problema diagnóstico y cribado, y se aclara que respuesta patológica completa requiere histología. La plantilla unilateral focal permanece separada. Se limpiaron metadatos `defaults` heredados que contenían texto genérico contradictorio y se añadieron pruebas de regresión.
+
+**Fuentes externas contrastadas:**
+1. ACR — *Appropriateness Criteria: Female Breast Cancer Screening, 2025 Update*: RM con y sin contraste suele ser apropiada para cribado de alto riesgo, definido por riesgo vitalicio estimado >20% u otros factores de alto riesgo; se recomienda junto con mamografía/DBT. https://www.sciencedirect.com/science/article/pii/S1546144025004983
+2. ACR — *Appropriateness Criteria: Monitoring Response to Neoadjuvant Systemic Therapy for Breast Cancer*: RM con y sin contraste es apropiada para determinar extensión basal y monitorizar respuesta en cáncer conocido; RM no sustituye evaluación histopatológica de respuesta. https://acsearch.acr.org/docs/3099208/Narrative/
+3. ACR — *BI-RADS v2025 Manual*: terminología y evaluación final estandarizada para RM mamaria, incluida clasificación y manejo. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS
+
+**Prueba de no regresión:** comprueba que la plantilla de cribado no contenga estadificación/neoadyuvancia, la de estadificación requiera cáncer conocido y no declare respuesta patológica completa, y la diagnóstica bilateral no se utilice como cribado.
+
+**Límite:** la RM puede estimar extensión y respuesta radiológica, pero no determina por sí sola respuesta patológica ni sustituye biopsia, correlación clínica o decisión multidisciplinaria.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
