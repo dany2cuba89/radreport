@@ -3517,7 +3517,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM del segmento [cervical/torácico/lumbar/sacro] ante sospecha de infección [fiebre, dolor, bacteriemia, inmunosupresión, cirugía/inyección reciente, déficit neurológico]. T1/T2 sagital, STIR o T2 FS, T1 pre y posgadolinio con supresión grasa y axiales dirigidas; DWI si útil. Si contraste contraindicado, documentar protocolo sin contraste. En presencia de hardware, añadir reducción de artefacto metálico. Registrar niveles, cobertura, cirugía/implantes, antibióticos, calidad y limitaciones. No realizar solo fase poscontraste aislada.",
+        "placeholder": "RM de columna [cervical/torácica/lumbar/sacra] por sospecha de infección [nativa / posprocedimiento / asociada a hardware]. T1 y T2 sagital, STIR/T2 FS, axial dirigido; T1 pre y posgadolinio con supresión grasa cuando esté indicado y sea posible. La RM sin contraste también es apropiada en escenarios iniciales; no usar solo fase poscontraste. DWI si aporta. Documentar cobertura, niveles, intervención/fecha, hemocultivos/antibióticos, hardware y secuencias de reducción de artefacto. Calidad/limitaciones [ ].",
         "order": 0
       },
       {
@@ -3525,7 +3525,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Disco y platillos vertebrales: señal T1/T2/STIR, edema, erosión y realce; espacio discal y extensión a cuerpos vertebrales; colección epidural [nivel, tamaño, realce periférico, difusión], flemón y compromiso del canal/cordón/raíces; absceso paravertebral/psoas y extensión por planos; tejidos blandos, articulaciones facetarias y hardware. Diferenciar cambios posoperatorios recientes/seroma de infección cuando sea posible; describir incertidumbre y niveles no cubiertos.",
+        "placeholder": "Disco y platillos: edema, erosión, señal y realce; cuerpos vertebrales [ ]. Componente epidural [nivel, extensión, flemón/colección, tamaño, realce periférico, efecto sobre saco dural/cordón/raíces]; paravertebral/psoas [ ]; facetas [ ]; tejidos blandos [ ]; hardware [ ]. Diferenciar cambios posoperatorios/seroma de infección con cautela, especialmente en postoperatorio reciente; describir hallazgos que no puedan discriminarse. Niveles no cubiertos [ ].",
         "order": 1
       },
       {
@@ -3533,7 +3533,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos compatibles con [discitis-osteomielitis / absceso epidural / flemón paravertebral / infección asociada a material / sin signos convincentes / indeterminado], con extensión [ ] y efecto sobre canal/estructuras neurales [ ].",
+        "placeholder": "Hallazgos [compatibles / sospechosos / no concluyentes] de discitis-osteomielitis [nivel], con extensión epidural/paravertebral [ ] y compromiso neural [ ]. Colección/absceso [ ], dimensiones y efecto compresivo [ ]. Si no hay contraste o la calidad es limitada, consignar limitación; no excluir infección solo por ausencia de realce.",
         "order": 2
       },
       {
@@ -3541,7 +3541,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicación urgente si absceso epidural, compresión neural o extensión significativa. Correlacionar con PCR/VSG, hemocultivos y clínica; biopsia/aspiración guiada si se requiere confirmación microbiológica y no hay diagnóstico etiológico. La RM sin contraste también puede ser apropiada según ACR; no recomendar antibióticos o cirugía automáticamente.",
+        "placeholder": "Comunicación urgente ante absceso epidural, compresión neural o colección significativa. Correlación con clínica, PCR/VSG y hemocultivos; considerar muestreo microbiológico guiado si la etiología no está establecida y el contexto lo permite. No prescribir antibióticos ni indicar cirugía desde el informe.",
         "order": 3
       }
     ],
@@ -3565,7 +3565,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de columna para sospecha de hipotensión intracraneal espontánea/fuga espinal de LCR. Adquirir secuencias 3D fuertemente T2 de alta resolución (SPACE/CUBE/FIESTA/CISS u homóloga) con reconstrucciones multiplanares, T2 axial con supresión grasa y T1/T2 convencionales; cobertura y planos según sospecha. Registrar RM cerebral previa, cirugía/punción, ortostatismo, calidad y limitaciones. No administrar gadolinio intratecal de rutina; es off-label y no es técnica de primera/segunda línea.",
+        "placeholder": "RM espinal por sospecha de hipotensión intracraneal espontánea/fuga de LCR. Incluir secuencias 3D fuertemente T2 de alta resolución y cortes finos (SPACE/CUBE/FIESTA/CISS u homóloga), reconstrucciones multiplanares y T2 axial con supresión grasa para valorar compartimentos laterales; cobertura según protocolo y sospecha. Registrar RM cerebral, clínica ortostática, procedimientos/trauma, calidad y limitaciones. No administrar gadolinio intratecal de rutina: uso off-label, no primera/segunda línea.",
         "order": 0
       },
       {
@@ -3573,7 +3573,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Buscar colección epidural longitudinal espinal (SLEC): presencia/ausencia, extensión cráneo-caudal y compartimento ventral/lateral/dorsal; divertículos meníngeos/raíces, ectasia dural, osteofitos o microespolones discogénicos ventrales, líquido extradural, congestión venosa epidural y cambios posquirúrgicos. Describir nivel sospechoso, pero no afirmar localización exacta de fuga si solo hay signos indirectos. Señalar si no se identifica SLEC y limitaciones.",
+        "placeholder": "Colección epidural longitudinal espinal (SLEC): presente/ausente, extensión y distribución ventral/lateral/dorsal; evaluar compartimento lateral con T2 axial FS. Divertículos meníngeos/raíces, ectasia dural, osteofitos o microespolones discogénicos ventrales, líquido extradural, congestión venosa epidural y cambios posquirúrgicos [ ]. Si SLEC ausente, no descartar fístula LCR-venosa; describir divertículos y limitaciones. No afirmar nivel exacto de fuga si solo existen signos indirectos.",
         "order": 1
       },
       {
@@ -3581,7 +3581,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM espinal: [SLEC presente / ausente / indeterminado], distribución [ ], divertículos/alteraciones predisponentes [ ], posible mecanismo [desgarro dural ventral / divertículo / fístula venosa de LCR sospechada / no localizado]. La RM puede sugerir fuga, pero no siempre localiza el sitio.",
+        "placeholder": "Hallazgos [SLEC presente / ausente / indeterminado], distribución [ ], divertículos/alteraciones predisponentes [ ], posible mecanismo [desgarro dural / microespolón / fístula LCR-venosa sospechada / no localizado]. La RM espinal orienta la estrategia de mielografía, pero puede no localizar el punto de fuga.",
         "order": 2
       },
       {
@@ -3589,7 +3589,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Derivar a equipo experto en hipotensión intracraneal espontánea/neurointervencionismo. Selección de mielografía dinámica según patrón: SLEC presente suele orientar a CTM/DSM dinámica en decúbito prono; SLEC ausente con sospecha de fístula LCR-venosa orienta a CTM/DSM en decúbito lateral. La mielografía RM con gadolinio intratecal se reserva a situaciones excepcionales tras CTM/DSM negativas y consentimiento informado; no recomendarla de rutina.",
+        "placeholder": "Valoración por equipo experto en hipotensión intracraneal/neurointervencionismo. Si SLEC presente, seleccionar CTM/DSM dinámica según distribución y sospecha de desgarro; si SLEC ausente y persiste sospecha de fístula LCR-venosa, CTM/DSM en decúbito lateral. La mielografía RM con gadolinio intratecal no es primera/segunda línea; considerar excepcionalmente tras CTM/DSM negativas, con consentimiento informado.",
         "order": 3
       }
     ],
@@ -3613,7 +3613,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM rectal post-neoadyuvancia: T2 alta resolución 2D en tres planos, DWI obligatoria (reduced FOV recomendada; FOV amplio si se necesita evaluar estaciones ganglionares pélvicas), ADC y T1 gran campo; microenema preparatorio si tolerado para reducir artefacto DWI. Sin bobina endorrectal ni distensión rectal de rutina; gadolinio no rutinario. Comparar con RM basal [fecha] y documentar tipo/fecha de tratamiento, intervalo, calidad y limitaciones.",
+        "placeholder": "RM rectal de restadificación tras CRT/TNT [esquema y fechas], intervalo desde final de tratamiento [ ], comparar con RM basal [fecha]. T2 alta resolución en tres planos y DWI obligatoria con ADC; FOV amplio si se evalúan ganglios pélvicos laterales. Microenema si tolerado; gadolinio no rutinario. Documentar calidad, artefactos, mucina y limitaciones.",
         "order": 0
       },
       {
@@ -3621,7 +3621,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Respuesta luminal: respuesta [completa/near-complete/minor residual/major residual], señal T2 del lecho (fibrosis homogénea vs señal tumoral intermedia), focos de restricción en DWI, mucina y extensión residual. Medir altura y longitud incluyendo toda el área fibrosa del lecho. Si hay tumor residual, estimar ycT máximo; si respuesta completa/near-complete, no detallar ycT por baja fiabilidad. MRF [ycMRF−/ycMRF+; ≤1 mm], EMVI [ycEMVI], tumor deposits, ganglios mesorrectales y laterales (cambios de tamaño/señal), esfínter/elevador, pared pélvica y órganos adyacentes. DWI solo ayuda a distinguir ycT0 de ycT+ y no debe graduar ycT en detalle.",
+        "placeholder": "Lecho tumoral: señal T2 intermedia residual, fibrosis, difusión/restricción en DWI, mucina y patrón de respuesta [ ]. Clasificar respuesta global como [casi completa / residual menor / residual mayor]; integrar T2 y DWI. Medir altura/longitud incluyendo toda el área fibrosa del lecho. Si respuesta casi completa, no detallar ycT por baja fiabilidad; si tumor residual, estimar ycT máximo incluyendo fibrosis. MRF: distancia y relación con tumor/fibrosis/de depósitos/nódulos; grasa reconstituida [ ], estriación fina o fibrosis masiva [ ]; ycEMVI [ ]. Ganglios mesorrectales y depósitos [tamaño eje corto, morfología, evolución]; ganglios laterales [ ]. Esfínter/elevadores, pared pélvica y órganos [ ].",
         "order": 1
       },
       {
@@ -3629,7 +3629,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM rectal de restadificación: respuesta global [completa / near-complete / tumor residual menor / tumor residual mayor]; mrTRG [si utilizado]; ycMRF [ ], ycEMVI [ ], ganglios [ ], depósitos [ ]. No declarar respuesta clínica completa (cCR) ni respuesta patológica completa (pCR) por RM aislada.",
+        "placeholder": "Respuesta global [casi completa / residual menor / residual mayor], basada en T2+DWI [ ]; lecho y dimensiones [ ]; ycT máximo solo si residual [ ]; ycMRF [libre / afectación probable / equívoca] y fundamento [ ]; ycEMVI [ ]; ycN/depósitos [ ]; ganglios laterales [ ]; limitaciones [ ]. mrTRG puede estimar respuesta global pero no identifica de forma fiable respuesta patológica completa. No declarar cCR ni pCR por RM aislada.",
         "order": 2
       },
       {
@@ -3637,7 +3637,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Decisión en comité colorrectal integrando RM, endoscopia y tacto rectal. Watch-and-wait solo tras respuesta clínica completa confirmada por evaluación multimodal y programa de vigilancia estricta. En respuesta near-complete puede considerarse una segunda restadificación a las 6–12 semanas según MDT; no imponer intervalo fijo. La RM no sustituye histología ni determina por sí sola cirugía.",
+        "placeholder": "Decisión en comité colorrectal integrando RM, endoscopia y tacto rectal. Watch-and-wait solo tras respuesta clínica completa confirmada multimodalmente y vigilancia estructurada. En respuesta casi completa o ganglios dudosos puede considerarse nueva evaluación según MDT; no imponer intervalo fijo. La RM no sustituye histología ni determina por sí sola cirugía.",
         "order": 3
       }
     ],
@@ -3654,31 +3654,14 @@
     "body_part": "CARDIO-MIOCARDIOPATÍA HIPERTRÓFICA",
     "version": "1.0",
     "description": "Evaluación dedicada de distribución y magnitud de hipertrofia, aparato mitral, obstrucción, aneurisma apical, fibrosis y fenotipo de MCH. No sustituye la evaluación hemodinámica ecocardiográfica ni establece etiología genética.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "ECG-gating; cine bSSFP en 2/3/4 cámaras y stack contiguo de eje corto desde base a ápex. Registrar campo, ritmo, calidad y contraste. Incluir secuencias LGE; T1/T2/ECV y perfusión vasodilatadora solo si adquiridos. Indicación, antecedentes familiares, ECG/eco, presión arterial y posibles condiciones de carga [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Medir espesor máximo en telediástole en cada segmento desde base a ápex, especificando localización y método/plano; describir distribución septal, apical, medio-ventricular o concéntrica y segmentos no hipertróficos. VI/VD: volúmenes indexados, FE y masa. Papilares (hipertrofia/desplazamiento), criptas, SAM, contacto septal, turbulencia/LVOT y regurgitación mitral; anotar que el gradiente por RM puede infraestimar Doppler. Aneurisma apical, trombo y aurícula izquierda. LGE: presencia, patrón, localización y extensión por 17 segmentos; T1/ECV si adquiridos y referencias locales."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Describir fenotipo y distribución de hipertrofia, función biventricular, SAM/LVOT, insuficiencia mitral, aneurisma apical/trombo y fibrosis. Señalar limitaciones. La RM caracteriza fenotipo y tejido; no distingue por sí sola todas las etiologías ni reemplaza integración clínica, familiar, genética y hemodinámica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con ecocardiografía Doppler para gradiente LVOT y válvula mitral; integrar antecedentes, ECG, historia familiar y genética según equipo especializado. No inferir obstrucción hemodinámica ausente de una adquisición no provocativa."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y sospecha de MCH [ ]. Antecedentes familiares/ECG/eco [ ]. Campo/ritmo [ ], stack cine de eje corto base-ápex [ ], LGE [ ], mapping/ECV [ ], perfusión [si adquirida], contraste/calidad [ ].",
+        "placeholder": "Indicación [diagnóstico fenotípico / estratificación / planificación de reducción septal]. Antecedentes familiares, ECG y ecocardiograma [ ]. ECG-gating; cine bSSFP 2/3/4 cámaras y stack contiguo eje corto base-ápex. Registrar ritmo, campo, calidad, artefactos. LGE [ ], mapping T1/T2/ECV [si adquiridos], perfusión [si adquirida], contraste [ ]. No asumir secuencias no realizadas.",
         "order": 0
       },
       {
@@ -3686,7 +3669,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Espesor máximo telediastólico por segmento y nivel [ ]; patrón septal/apical/medio-ventricular/concéntrico [ ]. Segmentos no hipertróficos [ ]. VI/VD: VTD/VTS indexados, FE, masa [ ]. Papilares/criptas [ ]; SAM/contacto septal/LVOT [ ]; insuficiencia mitral [ ]; aurícula izquierda [ ]; aneurisma apical/trombo [ ]. LGE por patrón/localización/segmentos y extensión [ ]; T1/ECV con unidades y referencia local [ ].",
+        "placeholder": "Espesor máximo telediastólico por segmento/nivel y patrón (septal, apical, medio-ventricular, concéntrico) [ ]; segmentos no hipertróficos [ ]. VI/VD: VTD/VTS indexados, FE y masa [ ]. Músculos papilares [ ], criptas [ ], SAM/contacto septal/LVOT [ ], insuficiencia mitral [ ], aurícula izquierda [ ], aneurisma apical/trombo [ ]. LGE: patrón, localización, extensión por segmentos [ ]; T1/ECV con unidades y referencia local [ ]. Gradiente por RM no sustituye Doppler y puede infraestimar obstrucción.",
         "order": 1
       },
       {
@@ -3694,7 +3677,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fenotipo MCH [ ]; distribución y espesor máximo [ ]; función [ ]; SAM/LVOT y limitaciones de gradiente [ ]; LGE/fibrosis [ ]; aneurisma apical/trombo [ ]. No atribuir etiología ni riesgo arrítmico exclusivamente a RM.",
+        "placeholder": "Fenotipo y distribución de hipertrofia [ ], espesor máximo [ ], función biventricular [ ], SAM/LVOT e insuficiencia mitral [ ], aneurisma apical/trombo [ ], fibrosis LGE [ ], limitaciones [ ]. La RM caracteriza fenotipo y tejido; no determina por sí sola etiología genética ni riesgo arrítmico.",
         "order": 2
       },
       {
@@ -3702,14 +3685,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación Doppler para gradiente y válvula mitral; integrar historia familiar, ECG, genética y valoración especializada. La ausencia de SAM/gradiente en reposo no excluye obstrucción provocable.",
+        "placeholder": "Correlación con ecocardiografía Doppler para gradiente LVOT y válvula mitral; integrar antecedentes familiares, ECG, monitorización y genética según equipo especializado. Ausencia de SAM/gradiente en reposo no excluye obstrucción provocable. No indicar DAI ni intervención solo por RM.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -3719,31 +3702,14 @@
     "body_part": "CARDIO-MIOCARDIOPATÍA ARRITMOGÉNICA",
     "version": "1.0",
     "description": "Evaluación dedicada de morfología, función y alteraciones regionales del VD y posible afectación del VI. La interpretación debe integrarse con criterios diagnósticos contemporáneos, ECG, arritmias, historia familiar y genética; no diagnosticar por grasa aislada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "ECG-gating; cine bSSFP en planos de VD (incluidos ejes cortos y vistas orientadas al VD), 2/3/4 cámaras y stack completo. Registrar campo, ritmo, calidad, antecedentes de arritmia/deporte/familiares. LGE y mapping si técnicamente adecuados; describir artefactos y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "VD: VTD/VTS indexados, FE, dimensiones y masa si medible; describir por separado anomalías regionales de motilidad (acinesia, discinesia o abombamiento sistólico) y su localización (tracto de entrada, cuerpo, infundíbulo, ápex). VI: volúmenes/FE, alteraciones regionales y LGE subepicárdico/midwall u otro patrón. Describir aneurismas, trabeculación, grasa solo si visible con técnica adecuada (hallazgo no específico), trombo y dilatación auricular. LGE del VD solo si evaluable; no convertir ausencia en exclusión."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Informar criterios morfofuncionales observados de forma descriptiva, volúmenes/FE del VD y anomalías regionales; posible afectación biventricular/VI y caracterización tisular. No emitir diagnóstico definitivo por infiltración grasa aislada ni por un hallazgo aislado de motilidad; indicar limitaciones técnicas y necesidad de integración multimodal."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con ECG, Holter/monitorización, antecedentes personales/familiares, genética y evaluación por equipo de cardiopatías hereditarias. Aplicar criterios diagnósticos vigentes por especialistas; no inferir diagnóstico o riesgo arrítmico solo por RM."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sospecha clínica [ ], arritmias/ECG [ ], historia familiar/genética [ ], deporte [ ]. Campo/ritmo [ ], cine orientado al VD y stack [ ], LGE/mapping [si adquiridos], calidad/artefactos [ ].",
+        "placeholder": "Sospecha de miocardiopatía arritmogénica [ ], ECG/arritmias [ ], historia familiar/genética [ ], actividad deportiva [ ]. ECG-gating; cine bSSFP orientado al VD (ejes cortos y vistas dedicadas) y stack completo; registrar ritmo, campo, calidad y artefactos. LGE/mapping si adquiridos y técnicamente adecuados; especificar si VD es evaluable. No asumir secuencias no realizadas.",
         "order": 0
       },
       {
@@ -3751,7 +3717,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VD: VTD/VTS indexados y FE usando nomogramas validados por edad, sexo y superficie corporal [ ]; anomalías regionales (acinesia/discinesia/abombamiento) con localización y planos ortogonales [ ]. Describir dilatación/disfunción global y si coexisten con anomalía regional; no inferir criterio mayor Padua por alteración regional aislada. VI: VTD/VTS indexados, FE y motilidad [ ]. LGE VI: patrón en estría subepicárdico/midwall, segmentos bull's-eye y extensión [ ]; excluir realce de unión septal aislado como criterio de miocardiopatía arritmogénica. LGE VD solo si técnicamente evaluable [ ]. Aneurismas/trombo [ ]. Grasa miocárdica solo si inequívoca y con cautela; no es criterio aislado.",
+        "placeholder": "VD: VTD/VTS indexados, FE y dimensiones usando nomogramas validados por edad, sexo y superficie corporal [ ]; anomalías regionales (acinesia/discinesia/abombamiento/aneurisma) con localización y confirmación en planos ortogonales [ ]. Documentar dilatación/disfunción global y si coexisten con anomalía regional; anomalía regional aislada no cumple criterio mayor morfofuncional de Padua. VI: volúmenes indexados, FE, motilidad [ ]. LGE VI: patrón subepicárdico/midwall, segmentos bull's-eye y extensión; excluir realce aislado de unión septal como criterio. LGE VD solo si técnicamente evaluable. Grasa miocárdica, trabeculación y artefactos [ ]; grasa aislada no es criterio diagnóstico.",
         "order": 1
       },
       {
@@ -3759,7 +3725,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos morfofuncionales VD [ ]; criterios estructurales LGE VD/VI [ ]; función VI [ ]; afectación tisular [ ]; limitaciones [ ]. La clasificación diagnóstica requiere integración multiparamétrica de criterios Padua (imagen, ECG, arritmias, familia/genética); no diagnosticar por grasa aislada ni por volumen/FE fuera de nomogramas apropiados.",
+        "placeholder": "Hallazgos morfofuncionales VD [ ], anomalías regionales [ ], dilatación/disfunción global [ ], LGE VD/VI [ ], función VI [ ], limitaciones [ ]. Aplicación descriptiva de criterios de Padua: no diagnosticar por grasa aislada, anomalía regional aislada o volúmenes/FE sin nomogramas apropiados. Diagnóstico requiere integración multiparamétrica.",
         "order": 2
       },
       {
@@ -3767,14 +3733,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con ECG/Holter, historia familiar, genética y equipo especializado. La RM no sustituye el conjunto de criterios diagnósticos ni permite por sí sola estratificación arrítmica.",
+        "placeholder": "Integrar con ECG, Holter/monitorización, antecedentes personales/familiares, genética y evaluación por equipo de cardiopatías hereditarias. No inferir riesgo arrítmico ni indicar DAI/deporte por RM aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
