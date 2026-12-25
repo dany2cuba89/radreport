@@ -854,7 +854,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de insuflación de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble."
+        "text": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de insuflación de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble. La técnica de doble contraste incluye insuflación de aire controlada tras el recubrimiento con bario."
       },
       "Hallazgos": {
         "required": true,
@@ -875,7 +875,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de insuflación de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble.",
+        "placeholder": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de insuflación de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble. La técnica de doble contraste incluye insuflación de aire controlada tras el recubrimiento con bario.",
         "order": 0
       },
       {
@@ -1244,7 +1244,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]. No forzar el movimiento ante dolor agudo, inestabilidad, trauma reciente o sospecha de fractura; detener si aparecen síntomas limitantes."
+        "text": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]. No forzar el movimiento ante dolor agudo, inestabilidad, trauma reciente o sospecha de fractura; detener si aparecen síntomas limitantes. No forzar el movimiento ante dolor o sospecha de inestabilidad."
       },
       "Hallazgos": {
         "required": true,
@@ -1265,7 +1265,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]. No forzar el movimiento ante dolor agudo, inestabilidad, trauma reciente o sospecha de fractura; detener si aparecen síntomas limitantes.",
+        "placeholder": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]. No forzar el movimiento ante dolor agudo, inestabilidad, trauma reciente o sospecha de fractura; detener si aparecen síntomas limitantes. No forzar el movimiento ante dolor o sospecha de inestabilidad.",
         "order": 0
       },
       {
@@ -4347,7 +4347,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones. Para derrame pleural, colocar el lado sospechoso en posición dependiente; para neumotórax, colocar el lado sospechoso hacia arriba."
+        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones. Para derrame pleural, colocar el lado sospechoso en posición dependiente; para neumotórax, colocar el lado sospechoso hacia arriba. Para derrame pleural, el lado sospechoso debe quedar en posición dependiente; para neumotórax, hacia arriba."
       },
       "Hallazgos": {
         "required": true,
@@ -4368,7 +4368,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones. Para derrame pleural, colocar el lado sospechoso en posición dependiente; para neumotórax, colocar el lado sospechoso hacia arriba.",
+        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones. Para derrame pleural, colocar el lado sospechoso en posición dependiente; para neumotórax, colocar el lado sospechoso hacia arriba. Para derrame pleural, el lado sospechoso debe quedar en posición dependiente; para neumotórax, hacia arriba.",
         "order": 0
       },
       {
@@ -4810,7 +4810,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angiografía cerebral: [estudio parcial sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados."
+        "text": "Angiografía cerebral: [estudio parcial sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados. Si el examen es parcial, indicar expresamente estudio parcial y territorios no cateterizados."
       },
       "Recomendaciones": {
         "required": false,
@@ -4839,7 +4839,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía cerebral: [estudio parcial sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados.",
+        "placeholder": "Angiografía cerebral: [estudio parcial sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados. Si el examen es parcial, indicar expresamente estudio parcial y territorios no cateterizados.",
         "order": 2
       },
       {
@@ -5984,7 +5984,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Uso selectivo: reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica."
+        "text": "Uso selectivo: reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica. El uso selectivo de esta técnica se limita a la pregunta clínica y a la tolerancia del paciente."
       }
     },
     "sections": [
@@ -6017,7 +6017,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Uso selectivo: reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica.",
+        "placeholder": "Uso selectivo: reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica. El uso selectivo de esta técnica se limita a la pregunta clínica y a la tolerancia del paciente.",
         "order": 3
       }
     ],
@@ -6231,7 +6231,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir origen y trayecto de tronco celíaco, AMS, AMI y ramas realmente opacificadas; estenosis, oclusión, trombo/émbolo, disección, aneurisma/pseudoaneurisma, fístula, malformación y extravasación activa (sitio, fase, intensidad y territorio). Arcadas, colaterales, reconstitución, perfusión intestinal indirecta y retorno venoso solo si adquiridos. Registrar vasoespasmo, bajo flujo, movimiento, fases incompletas y territorios no evaluados. Una angiografía negativa no excluye sangrado intermitente ni isquemia fuera del territorio/fase estudiados."
+        "text": "Describir origen y trayecto de tronco celíaco, AMS, AMI y ramas realmente opacificadas; estenosis, oclusión, trombo/émbolo, disección, aneurisma/pseudoaneurisma, fístula, malformación y extravasación activa (sitio, fase, intensidad y territorio). Arcadas, colaterales, reconstitución, perfusión intestinal indirecta y retorno venoso solo si adquiridos. Registrar vasoespasmo, bajo flujo, movimiento, fases incompletas y territorios no evaluados. Una angiografía negativa no excluye sangrado intermitente ni isquemia fuera del territorio/fase estudiados. Precisar arterias del pie cuando estén incluidas en la adquisición."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -6256,7 +6256,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir origen y trayecto de tronco celíaco, AMS, AMI y ramas realmente opacificadas; estenosis, oclusión, trombo/émbolo, disección, aneurisma/pseudoaneurisma, fístula, malformación y extravasación activa (sitio, fase, intensidad y territorio). Arcadas, colaterales, reconstitución, perfusión intestinal indirecta y retorno venoso solo si adquiridos. Registrar vasoespasmo, bajo flujo, movimiento, fases incompletas y territorios no evaluados. Una angiografía negativa no excluye sangrado intermitente ni isquemia fuera del territorio/fase estudiados.",
+        "placeholder": "Describir origen y trayecto de tronco celíaco, AMS, AMI y ramas realmente opacificadas; estenosis, oclusión, trombo/émbolo, disección, aneurisma/pseudoaneurisma, fístula, malformación y extravasación activa (sitio, fase, intensidad y territorio). Arcadas, colaterales, reconstitución, perfusión intestinal indirecta y retorno venoso solo si adquiridos. Registrar vasoespasmo, bajo flujo, movimiento, fases incompletas y territorios no evaluados. Una angiografía negativa no excluye sangrado intermitente ni isquemia fuera del territorio/fase estudiados. Precisar arterias del pie cuando estén incluidas en la adquisición.",
         "order": 1
       },
       {
