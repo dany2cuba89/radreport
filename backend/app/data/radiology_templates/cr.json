@@ -3255,23 +3255,23 @@
     "id": "6c457c6c-d2ec-44d6-9cbf-a6224573e839",
     "body_part": "INTESTINO",
     "version": "1.0",
-    "description": "Examen fluoroscópico del intestino delgado tras administración oral de contraste y adquisición seriada durante el tránsito.",
+    "description": "Estudio fluoroscópico seriado del intestino delgado tras contraste oral, con seguimiento de progresión y evaluación dirigida de segmentos accesibles. Su uso es selectivo; no sustituye enterografía seccional cuando se requiere caracterización mural/extramural.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación [ ]; contraste oral [bario/hidrosoluble] y volumen administrado [ ]; hora de inicio [ ]; imágenes seriadas según tránsito y condición clínica; posiciones/compresión/fluoroscopia dirigida [ ]. Si se realiza desafío de contraste hidrosoluble por obstrucción, documentar protocolo y tiempos reales, sin asumir un intervalo universal."
+        "text": "Indicación clínica [ ]; contraste oral [bario / hidrosoluble según riesgo y protocolo], volumen administrado [ ]; hora de inicio [ ]. Radiografía preliminar si está indicada o revisar imagen abdominal previa. Obtener imágenes seriadas supinas/pronas con hora individual, adaptando intervalos al tránsito y condición clínica; fluoroscopia intermitente, rotación y compresión cuando proceda, incluida evaluación del íleon terminal. Registrar segmentos no evaluados y motivo de finalización. Si se realiza desafío de contraste por obstrucción, identificarlo como protocolo separado y documentar tiempos reales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Progresión del contraste por duodeno, yeyuno e íleon; distribución, calibre, pliegues, distensibilidad, motilidad y tiempo de tránsito [ ]; transición/retardo [ ]; estenosis, dilatación, divertículos, fístulas, defectos de repleción o fuga [ ]; llegada al colon y tiempo [ ]. Documentar segmentos no visualizados y limitaciones."
+        "text": "Progresión y distribución del contraste en duodeno, yeyuno e íleon; calibre, pliegues, distensibilidad, separación de asas y motilidad; estenosis, dilatación, transición, divertículos, fístulas, defectos de repleción o fuga. Documentar íleon terminal, llegada al ciego/colon y tiempo desde la administración; indicar segmentos superpuestos o no opacificados y calidad de compresión."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tránsito del intestino delgado: [sin alteraciones significativas / tránsito retardado / obstrucción o retraso de progresión / estenosis / fístula / hallazgo focal / estudio limitado]."
+        "text": "Tránsito del intestino delgado [sin alteración demostrable / enlentecido / retrasado / obstrucción o transición / estenosis / hallazgo focal / limitado]. Tiempo hasta colon [ ] (si alcanzado); localización y extensión [ ]. Describir el patrón sin atribuir etiología no demostrada por fluoroscopia."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC/RM enterografía o endoscopia según indicación. La fluoroscopia convencional tiene limitaciones para enfermedad mural/extramural y ha sido sustituida en muchas indicaciones de enfermedad inflamatoria por enterografía seccional."
+        "text": "Seleccionar TC o RM enterografía para caracterización mural/extramural y enfermedad inflamatoria, según contexto; en obstrucción aguda o sospecha de complicación, valorar TC abdominopélvica según criterios clínicos. El seguimiento de Crohn suele favorecer enterografía seccional; el tránsito convencional conserva indicaciones seleccionadas. Elegir contraste oral considerando riesgo de aspiración/perforación y protocolo local; no aplicar un tiempo de tránsito universal."
       }
     },
     "sections": [
@@ -3280,7 +3280,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]; contraste oral [bario/hidrosoluble] y volumen administrado [ ]; hora de inicio [ ]; imágenes seriadas según tránsito y condición clínica; posiciones/compresión/fluoroscopia dirigida [ ]. Si se realiza desafío de contraste hidrosoluble por obstrucción, documentar protocolo y tiempos reales, sin asumir un intervalo universal.",
+        "placeholder": "Indicación clínica [ ]; contraste oral [bario / hidrosoluble según riesgo y protocolo], volumen administrado [ ]; hora de inicio [ ]. Radiografía preliminar si está indicada o revisar imagen abdominal previa. Obtener imágenes seriadas supinas/pronas con hora individual, adaptando intervalos al tránsito y condición clínica; fluoroscopia intermitente, rotación y compresión cuando proceda, incluida evaluación del íleon terminal. Registrar segmentos no evaluados y motivo de finalización. Si se realiza desafío de contraste por obstrucción, identificarlo como protocolo separado y documentar tiempos reales.",
         "order": 0
       },
       {
@@ -3288,7 +3288,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Progresión del contraste por duodeno, yeyuno e íleon; distribución, calibre, pliegues, distensibilidad, motilidad y tiempo de tránsito [ ]; transición/retardo [ ]; estenosis, dilatación, divertículos, fístulas, defectos de repleción o fuga [ ]; llegada al colon y tiempo [ ]. Documentar segmentos no visualizados y limitaciones.",
+        "placeholder": "Progresión y distribución del contraste en duodeno, yeyuno e íleon; calibre, pliegues, distensibilidad, separación de asas y motilidad; estenosis, dilatación, transición, divertículos, fístulas, defectos de repleción o fuga. Documentar íleon terminal, llegada al ciego/colon y tiempo desde la administración; indicar segmentos superpuestos o no opacificados y calidad de compresión.",
         "order": 1
       },
       {
@@ -3296,7 +3296,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tránsito del intestino delgado: [sin alteraciones significativas / tránsito retardado / obstrucción o retraso de progresión / estenosis / fístula / hallazgo focal / estudio limitado].",
+        "placeholder": "Tránsito del intestino delgado [sin alteración demostrable / enlentecido / retrasado / obstrucción o transición / estenosis / hallazgo focal / limitado]. Tiempo hasta colon [ ] (si alcanzado); localización y extensión [ ]. Describir el patrón sin atribuir etiología no demostrada por fluoroscopia.",
         "order": 2
       },
       {
@@ -3304,7 +3304,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC/RM enterografía o endoscopia según indicación. La fluoroscopia convencional tiene limitaciones para enfermedad mural/extramural y ha sido sustituida en muchas indicaciones de enfermedad inflamatoria por enterografía seccional.",
+        "placeholder": "Seleccionar TC o RM enterografía para caracterización mural/extramural y enfermedad inflamatoria, según contexto; en obstrucción aguda o sospecha de complicación, valorar TC abdominopélvica según criterios clínicos. El seguimiento de Crohn suele favorecer enterografía seccional; el tránsito convencional conserva indicaciones seleccionadas. Elegir contraste oral considerando riesgo de aspiración/perforación y protocolo local; no aplicar un tiempo de tránsito universal.",
         "order": 3
       }
     ],
@@ -3320,23 +3320,23 @@
     "id": "fdb6d6da-f951-4a1c-a931-9ffb0de3de5a",
     "body_part": "MANDÍBULA",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Mandíbula (AP, Lateral, Towne)",
+    "description": "Radiografía convencional de mandíbula para evaluación ósea seleccionada. En trauma facial complejo, sospecha de fractura condilar o lesiones múltiples, la TC maxilofacial suele ofrecer mejor detección y caracterización.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de mandíbula [derecha/izquierda/bilateral] en AP, oblicuas y/o Towne según indicación; lateralidad, proyecciones obtenidas y limitaciones por superposición dental."
+        "text": "Radiografía de mandíbula [derecha/izquierda/bilateral]; documentar proyecciones realmente obtenidas [PA/AP, oblicuas, Towne, panorámica u otras], motivo y limitaciones por superposición/posicionamiento. No asumir que una serie convencional incluye todos los segmentos ni que sustituye TC en trauma complejo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Sínfisis, cuerpo, ángulo, rama y cóndilo mandibular: continuidad cortical, alineación, fractura, lesión lítica/esclerótica y cambios óseos. ATM solo si la proyección la incluye; dientes/senos maxilares no se consideran evaluados de forma diagnóstica por esta serie."
+        "text": "Evaluar sínfisis, parasínfisis, cuerpo, ángulo, rama y cóndilo: continuidad cortical, alineación, desplazamiento, angulación, conminución y número de trazos; describir relación con dentición/alvéolos y signos indirectos de alteración oclusal si visibles. No declarar ATM, dientes o estructuras faciales normales si no están adecuadamente incluidos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mandíbula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
+        "text": "Mandíbula [sin fractura visible / fractura en... / múltiples trazos / lesión focal / estudio limitado], con localización, desplazamiento y extensión demostrables. Explicitar limitaciones de sensibilidad por superposición o proyecciones incompletas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC maxilofacial para trauma, fractura condilar compleja o planificación; evaluación dental específica según indicación. No inferir normalidad de senos maxilares ni ATM no estudiadas."
+        "text": "En trauma mandibular con maloclusión, trismus, sospecha de fractura condilar, desplazamiento/conminución o lesión múltiple, TC maxilofacial sin contraste suele ser la evaluación más completa. Panorámica puede servir como estudio inicial en trauma aislado y limitado; radiografía convencional negativa no excluye fractura."
       }
     },
     "sections": [
@@ -3345,7 +3345,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de mandíbula [derecha/izquierda/bilateral] en AP, oblicuas y/o Towne según indicación; lateralidad, proyecciones obtenidas y limitaciones por superposición dental.",
+        "placeholder": "Radiografía de mandíbula [derecha/izquierda/bilateral]; documentar proyecciones realmente obtenidas [PA/AP, oblicuas, Towne, panorámica u otras], motivo y limitaciones por superposición/posicionamiento. No asumir que una serie convencional incluye todos los segmentos ni que sustituye TC en trauma complejo.",
         "order": 0
       },
       {
@@ -3353,7 +3353,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Sínfisis, cuerpo, ángulo, rama y cóndilo mandibular: continuidad cortical, alineación, fractura, lesión lítica/esclerótica y cambios óseos. ATM solo si la proyección la incluye; dientes/senos maxilares no se consideran evaluados de forma diagnóstica por esta serie.",
+        "placeholder": "Evaluar sínfisis, parasínfisis, cuerpo, ángulo, rama y cóndilo: continuidad cortical, alineación, desplazamiento, angulación, conminución y número de trazos; describir relación con dentición/alvéolos y signos indirectos de alteración oclusal si visibles. No declarar ATM, dientes o estructuras faciales normales si no están adecuadamente incluidos.",
         "order": 1
       },
       {
@@ -3361,7 +3361,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mandíbula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
+        "placeholder": "Mandíbula [sin fractura visible / fractura en... / múltiples trazos / lesión focal / estudio limitado], con localización, desplazamiento y extensión demostrables. Explicitar limitaciones de sensibilidad por superposición o proyecciones incompletas.",
         "order": 2
       },
       {
@@ -3369,7 +3369,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC maxilofacial para trauma, fractura condilar compleja o planificación; evaluación dental específica según indicación. No inferir normalidad de senos maxilares ni ATM no estudiadas.",
+        "placeholder": "En trauma mandibular con maloclusión, trismus, sospecha de fractura condilar, desplazamiento/conminución o lesión múltiple, TC maxilofacial sin contraste suele ser la evaluación más completa. Panorámica puede servir como estudio inicial en trauma aislado y limitado; radiografía convencional negativa no excluye fractura.",
         "order": 3
       }
     ],
@@ -3385,15 +3385,32 @@
     "id": "42744721-14fd-4c0b-bb54-d1f8246eaa91",
     "body_part": "MANO",
     "version": "1.0",
-    "description": "Serie radiográfica de mano con proyecciones PA, oblicua y lateral; no sustituye estudio dirigido de muñeca.",
-    "defaults": {},
+    "description": "Serie radiográfica de mano PA, oblicua y lateral. Evalúa falanges y metacarpianos; no sustituye una serie específica de muñeca cuando los síntomas se localizan en carpo o radio distal.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía de mano [derecha/izquierda] en PA, oblicua y lateral; adaptar centrado y vistas adicionales al sitio de dolor/trauma. Incluir falanges, metacarpianos y articulaciones correspondientes; registrar marcador, lateralidad, proyecciones realizadas y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Falanges, metacarpianos y articulaciones interfalángicas, metacarpofalángicas y carpometacarpianas: alineación, corticales, fracturas, luxaciones, espacios articulares, erosiones, lesiones focales, cuerpos extraños y partes blandas. Valorar articulaciones carpometacarpianas solo en la medida en que estén incluidas y sean evaluables; no asumir estudio diagnóstico de muñeca o carpo."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mano [sin lesión ósea aguda visible / fractura en... / luxación / artropatía / lesión focal / cuerpo extraño / limitado], especificando hueso, segmento, desplazamiento y articulación afectada."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si la clínica se localiza en muñeca o carpo, solicitar serie de muñeca dedicada. Ante sospecha persistente de fractura oculta pese a radiografías negativas/equívocas, considerar RM sin contraste, TC o radiografías de control en 10–14 días según hueso y escenario; no retrasar manejo/inmovilización cuando la sospecha clínica sea alta."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de mano [derecha/izquierda] en proyecciones PA, oblicua y lateral; incluir dedos y metacarpianos; marcador del sitio de dolor [ ]. Si se omite una vista por limitación, documentarlo.",
+        "placeholder": "Radiografía de mano [derecha/izquierda] en PA, oblicua y lateral; adaptar centrado y vistas adicionales al sitio de dolor/trauma. Incluir falanges, metacarpianos y articulaciones correspondientes; registrar marcador, lateralidad, proyecciones realizadas y limitaciones.",
         "order": 0
       },
       {
@@ -3401,7 +3418,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Falanges, metacarpianos y articulaciones interfalángicas/metacarpofalángicas/carpometacarpianas: alineación, corticales, espacios articulares, erosiones, lesiones focales, cuerpos extraños y partes blandas. No asumir evaluación diagnóstica completa del carpo o radio distal.",
+        "placeholder": "Falanges, metacarpianos y articulaciones interfalángicas, metacarpofalángicas y carpometacarpianas: alineación, corticales, fracturas, luxaciones, espacios articulares, erosiones, lesiones focales, cuerpos extraños y partes blandas. Valorar articulaciones carpometacarpianas solo en la medida en que estén incluidas y sean evaluables; no asumir estudio diagnóstico de muñeca o carpo.",
         "order": 1
       },
       {
@@ -3409,7 +3426,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mano: [sin lesión ósea aguda / fractura en... / luxación / artropatía / lesión focal / cuerpo extraño].",
+        "placeholder": "Mano [sin lesión ósea aguda visible / fractura en... / luxación / artropatía / lesión focal / cuerpo extraño / limitado], especificando hueso, segmento, desplazamiento y articulación afectada.",
         "order": 2
       },
       {
@@ -3417,7 +3434,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se sospecha lesión de muñeca o carpo, solicitar serie de muñeca específica; TC/RM según hallazgo y pregunta clínica.",
+        "placeholder": "Si la clínica se localiza en muñeca o carpo, solicitar serie de muñeca dedicada. Ante sospecha persistente de fractura oculta pese a radiografías negativas/equívocas, considerar RM sin contraste, TC o radiografías de control en 10–14 días según hueso y escenario; no retrasar manejo/inmovilización cuando la sospecha clínica sea alta.",
         "order": 3
       }
     ],
@@ -3433,15 +3450,32 @@
     "id": "3f3c1ff2-3ae4-4825-99ff-831c71d2ea94",
     "body_part": "MUÑECA",
     "version": "1.0",
-    "description": "Serie radiográfica estándar de muñeca con proyecciones PA, oblicua y lateral; vistas adicionales de escafoides/estrés solo si indicadas.",
-    "defaults": {},
+    "description": "Serie radiográfica de muñeca PA, oblicua y lateral, con vistas dedicadas adicionales según sospecha. Las radiografías iniciales negativas no excluyen fractura oculta ni lesión ligamentaria.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía de muñeca [derecha/izquierda] en PA, oblicua y lateral; añadir proyecciones dedicadas de escafoides u otras vistas solo si indicadas y realizadas. Registrar lateralidad, marcador, posición, calidad y proyecciones ausentes."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Radio y ulna distales, filas carpianas y bases metacarpianas; alineación radiocarpiana/mediocarpiana, arcos de Gilula, intervalo escafolunar, articulación radiocubital distal y alineación del semilunar si evaluables. Describir corticales, fracturas, luxaciones, lesiones focales y partes blandas; consignar limitaciones por rotación/superposición."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Muñeca [sin lesión ósea aguda visible / fractura en... / alteración de alineación / lesión focal / limitado], con localización, desplazamiento y congruencia articular. No excluir lesión ligamentaria ni fractura oculta con radiografía negativa."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si persiste sospecha de fractura oculta (en especial escafoides) tras radiografías negativas/equívocas, inmovilizar según criterio clínico y considerar RM sin contraste o TC; radiografías de control a los 10–14 días son alternativa aceptada según escenario. La RM es útil si se sospecha lesión ligamentaria; una serie normal no la excluye."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de muñeca [derecha/izquierda] PA, oblicua y lateral; vistas adicionales de escafoides/puño cerrado/estrés [si indicadas y realizadas]; lateralidad y marcador.",
+        "placeholder": "Radiografía de muñeca [derecha/izquierda] en PA, oblicua y lateral; añadir proyecciones dedicadas de escafoides u otras vistas solo si indicadas y realizadas. Registrar lateralidad, marcador, posición, calidad y proyecciones ausentes.",
         "order": 0
       },
       {
@@ -3449,7 +3483,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Radio y ulna distales, filas carpianas y bases metacarpianas; alineación radiocarpiana/mediocarpiana, arcos de Gilula, intervalo escafolunar y articulación radiocubital distal si medibles; corticales, fracturas, lesión focal y partes blandas. Señalar proyecciones ausentes o limitaciones.",
+        "placeholder": "Radio y ulna distales, filas carpianas y bases metacarpianas; alineación radiocarpiana/mediocarpiana, arcos de Gilula, intervalo escafolunar, articulación radiocubital distal y alineación del semilunar si evaluables. Describir corticales, fracturas, luxaciones, lesiones focales y partes blandas; consignar limitaciones por rotación/superposición.",
         "order": 1
       },
       {
@@ -3457,7 +3491,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Muñeca: [sin lesión ósea aguda visible / fractura en... / alteración de alineación / lesión focal / estudio limitado].",
+        "placeholder": "Muñeca [sin lesión ósea aguda visible / fractura en... / alteración de alineación / lesión focal / limitado], con localización, desplazamiento y congruencia articular. No excluir lesión ligamentaria ni fractura oculta con radiografía negativa.",
         "order": 2
       },
       {
@@ -3465,7 +3499,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si persiste sospecha de fractura oculta (p. ej. escafoides) con radiografía inicial negativa, inmovilización y control/TC/RM según escenario. Una serie normal no excluye lesión ligamentaria.",
+        "placeholder": "Si persiste sospecha de fractura oculta (en especial escafoides) tras radiografías negativas/equívocas, inmovilizar según criterio clínico y considerar RM sin contraste o TC; radiografías de control a los 10–14 días son alternativa aceptada según escenario. La RM es útil si se sospecha lesión ligamentaria; una serie normal no la excluye.",
         "order": 3
       }
     ],
@@ -3481,23 +3515,23 @@
     "id": "ecc301a3-d6b9-451b-b0f0-46c83411ea1d",
     "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Mielografía dirigida al canal cervical; la vía de administración del contraste debe documentar si fue lumbar con ascenso del contraste o punción cervical directa.",
+    "description": "Mielografía cervical fluoroscópica, con contraste intratecal, para preguntas seleccionadas cuando RM es contraindicada o insuficiente. El acceso suele ser lumbar con ascenso del contraste; la punción C1–C2 directa se reserva para circunstancias específicas y experiencia apropiada.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Fluoroscopia tras administración intratecal de contraste yodado no iónico. Región objetivo cervical; registrar vía de acceso [punción lumbar con ascenso del contraste / punción cervical directa], nivel de punción, posición/maniobras de mesa, distribución del contraste y si se realizó TC-mielografía. Documentar tolerancia y limitaciones."
+        "text": "Indicación y pregunta clínica [ ]; revisar RM/TC/radiografías previas y documentar riesgos anatómicos (estenosis, posición tonsilar/conus, cirugía/instrumentación). Registrar vía de acceso [punción lumbar con ascenso del contraste / punción cervical C1–C2 directa], nivel, guía fluoroscópica/TC, contraste yodado hidrosoluble no iónico aprobado para uso intratecal, dosis/volumen, posiciones y maniobras. Documentar si se obtuvo TC-mielografía. Antes del procedimiento, registrar evaluación de medicación (anticoagulantes/antiagregantes y fármacos que reducen umbral convulsivo), antecedentes de convulsión/reacción, coagulación cuando indicada y consentimiento; la suspensión de fármacos se individualiza con el prescriptor y protocolo vigente."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Opacificación del espacio subaracnoideo cervical [ ]; contorno del saco tecal y médula [ ]; raíces y mangas radiculares [ ]; defectos de repleción, bloqueos, estenosis, compresión o extravasación [nivel y lateralidad]; relación con material quirúrgico [ ]; hallazgos no evaluables [ ]."
+        "text": "Opacificación del espacio subaracnoideo cervical [ ]; contorno del saco tecal y médula [ ]; raíces y mangas radiculares [ ]; defectos de repleción, bloqueos, estenosis, compresión, extravasación o fuga [nivel/lado]; relación con material quirúrgico [ ]. Describir distribución del contraste, calidad, segmentos no opacificados y hallazgos no evaluables; diferenciar mielografía fluoroscópica de hallazgos de TC-mielografía."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mielografía cervical: [sin alteraciones demostrables / hallazgo descrito en nivel y lado]. Grado/localización de compromiso del canal o raíces [ ]; limitaciones [ ]."
+        "text": "Mielografía cervical [sin alteraciones demostrables / defecto o bloqueo en... / estenosis o compresión en... / limitada], indicando nivel, lateralidad y grado de compromiso demostrado. Especificar si la conclusión procede de fluoroscopia, TC-mielografía o ambas; no inferir lesión medular intrínseca no evaluable por esta técnica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con RM/TC y pregunta clínica. Comunicar de forma oportuna compresión crítica o hallazgo urgente. No recomendar cirugía ni tratamiento desde la plantilla."
+        "text": "Correlacionar con RM/TC y la pregunta clínica; TC-mielografía puede ser útil cuando RM está contraindicada o limitada por artefacto de instrumentación, o para preguntas específicas de raíces/canal. Comunicar de inmediato compresión crítica o complicación. No utilizar gadolinio intratecal ni recomendar tratamiento desde la plantilla; documentar vigilancia postprocedimiento y eventos adversos según protocolo institucional."
       }
     },
     "sections": [
@@ -3506,7 +3540,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fluoroscopia tras administración intratecal de contraste yodado no iónico. Región objetivo cervical; registrar vía de acceso [punción lumbar con ascenso del contraste / punción cervical directa], nivel de punción, posición/maniobras de mesa, distribución del contraste y si se realizó TC-mielografía. Documentar tolerancia y limitaciones.",
+        "placeholder": "Indicación y pregunta clínica [ ]; revisar RM/TC/radiografías previas y documentar riesgos anatómicos (estenosis, posición tonsilar/conus, cirugía/instrumentación). Registrar vía de acceso [punción lumbar con ascenso del contraste / punción cervical C1–C2 directa], nivel, guía fluoroscópica/TC, contraste yodado hidrosoluble no iónico aprobado para uso intratecal, dosis/volumen, posiciones y maniobras. Documentar si se obtuvo TC-mielografía. Antes del procedimiento, registrar evaluación de medicación (anticoagulantes/antiagregantes y fármacos que reducen umbral convulsivo), antecedentes de convulsión/reacción, coagulación cuando indicada y consentimiento; la suspensión de fármacos se individualiza con el prescriptor y protocolo vigente.",
         "order": 0
       },
       {
@@ -3514,7 +3548,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Opacificación del espacio subaracnoideo cervical [ ]; contorno del saco tecal y médula [ ]; raíces y mangas radiculares [ ]; defectos de repleción, bloqueos, estenosis, compresión o extravasación [nivel y lateralidad]; relación con material quirúrgico [ ]; hallazgos no evaluables [ ].",
+        "placeholder": "Opacificación del espacio subaracnoideo cervical [ ]; contorno del saco tecal y médula [ ]; raíces y mangas radiculares [ ]; defectos de repleción, bloqueos, estenosis, compresión, extravasación o fuga [nivel/lado]; relación con material quirúrgico [ ]. Describir distribución del contraste, calidad, segmentos no opacificados y hallazgos no evaluables; diferenciar mielografía fluoroscópica de hallazgos de TC-mielografía.",
         "order": 1
       },
       {
@@ -3522,7 +3556,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mielografía cervical: [sin alteraciones demostrables / hallazgo descrito en nivel y lado]. Grado/localización de compromiso del canal o raíces [ ]; limitaciones [ ].",
+        "placeholder": "Mielografía cervical [sin alteraciones demostrables / defecto o bloqueo en... / estenosis o compresión en... / limitada], indicando nivel, lateralidad y grado de compromiso demostrado. Especificar si la conclusión procede de fluoroscopia, TC-mielografía o ambas; no inferir lesión medular intrínseca no evaluable por esta técnica.",
         "order": 2
       },
       {
@@ -3530,7 +3564,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con RM/TC y pregunta clínica. Comunicar de forma oportuna compresión crítica o hallazgo urgente. No recomendar cirugía ni tratamiento desde la plantilla.",
+        "placeholder": "Correlacionar con RM/TC y la pregunta clínica; TC-mielografía puede ser útil cuando RM está contraindicada o limitada por artefacto de instrumentación, o para preguntas específicas de raíces/canal. Comunicar de inmediato compresión crítica o complicación. No utilizar gadolinio intratecal ni recomendar tratamiento desde la plantilla; documentar vigilancia postprocedimiento y eventos adversos según protocolo institucional.",
         "order": 3
       }
     ],
