@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 82):** auditoría en curso. Hay 440 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 82 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes.
+**Estado global (24-12-2026, tras Tanda 83):** auditoría en curso. Hay 442 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 80 por cotejar individualmente.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2207,3 +2207,19 @@ Se conservan inactivas; las pruebas de perfusión, ventriculografía, vaciamient
 Se conservan inactivos; se mantienen plantillas específicas por radiofármaco e indicación. No se intercambian biodistribución, escalas ni criterios de interpretación.
 
 **Resultado:** los 16 UUID históricos quedan revisados como registros inactivos sustituidos; no se reactivaron ni se alteraron los informes históricos. La revisión se apoya en los parámetros ACR por región/modalidad y en los protocolos SNMMI/EANM específicos de cada radiofármaco ya referenciados en las tandas correspondientes.
+
+
+## Tanda 83 — Revisión de PET SSTR y gammagrafía ¹²³I-MIBG
+
+Se revisaron los dos protocolos NM activos pendientes de auditoría individual:
+
+- **PET/TC de receptores de somatostatina (⁶⁸Ga/⁶⁴Cu-DOTATATE)** `f1a0c007-0001-4000-8000-000000000001`: el contenido ya diferencia biodistribución fisiológica, captación tumoral, correlación anatómica, SUV con método de normalización y tratamiento con análogos de somatostatina. Se mantiene la advertencia de no trasladar sin aclaración el score Krenning de SPECT a PET. No requiere cambio adicional.
+- **Gammagrafía ¹²³I-MIBG** `f1a0c007-0001-4000-8000-000000000002`: el contenido ya recoge bloqueo tiroideo cuando corresponda, revisión de fármacos interferentes, adquisición aproximadamente al día siguiente, imágenes planares/SPECT-CT, lesiones MIBG-no ávidas y correlación bioquímica/genética. Se mantiene el plan de ¹³¹I-MIBG como evaluación terapéutica separada y dependiente de equipo especializado. No requiere cambio adicional.
+
+### Fuentes externas contrastadas
+
+1. **ACR–ACNM–SNMMI Practice Parameter for ⁶⁸Ga and ⁶⁴Cu DOTATATE PET/CT Imaging for Neuroendocrine Tumors.** El informe debe identificar radiotrazador, actividad, vía, tiempo inyección-adquisición, medicación concomitante y normalización SUV; se documenta uso de análogos de somatostatina. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=18
+2. **EANM/SNMMI Procedure Standard 2019 for Radionuclide Imaging of Pheochromocytoma and Paraganglioma.** ¹²³I-MIBG es preferido para imagen diagnóstica; bloqueo tiroideo, revisión de fármacos interferentes y adquisición alrededor de 24 h deben individualizarse; ¹³¹I-MIBG se reserva principalmente para terapia/dosimetría. https://pmc.ncbi.nlm.nih.gov/articles/PMC7446938/
+3. **EANM Technologist Guide — MIBG Imaging.** Diferencia ¹²³I diagnóstico de ¹³¹I terapéutico y describe adquisición planar/SPECT-CT y usos en neuroblastoma/PPGL. https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf
+
+**Resultado:** ambos UUID quedan revisados y se mantienen activos sin cambios; sus protocolos ya separan radiotrazadores, indicaciones y criterios de interpretación.
