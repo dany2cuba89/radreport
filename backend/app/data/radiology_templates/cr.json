@@ -4131,32 +4131,15 @@
     "id": "ec099914-9c89-447a-bb51-4f499929b29c",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Tórax Decúbito Lateral",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; indicación [derrame pleural móvil/neumotórax/otra]; tiempo en posición y limitaciones [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Pleura dependiente/no dependiente; líquido pleural y movilidad/capa [ ]; aire pleural si visible [ ]; pulmón adyacente y atelectasia [ ]; comparación con posición erecta/supina. Registrar lado y posición exacta."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Decúbito lateral: [derrame libre/móvil / derrame loculado o no móvil / neumotórax / sin hallazgo demostrado / limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Ecografía pleural o TC si cuantificación, loculación o complicación no queda definida. No inferir ausencia de derrame pequeño por una sola vista limitada."
-      }
-    },
+    "description": "Proyección de tórax en decúbito lateral para demostrar movilidad del líquido pleural o, con el lado sospechoso hacia arriba, buscar neumotórax cuando la proyección erecta no sea posible.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; indicación [derrame pleural móvil/neumotórax/otra]; tiempo en posición y limitaciones [ ].",
+        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal. Indicación [derrame pleural móvil / neumotórax / otra]. Para valorar derrame libre, colocar el lado sospechoso en posición dependiente; para buscar neumotórax, colocar el lado sospechoso hacia arriba. Registrar lado, tiempo en posición y limitaciones.",
         "order": 0
       },
       {
@@ -4164,7 +4147,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Pleura dependiente/no dependiente; líquido pleural y movilidad/capa [ ]; aire pleural si visible [ ]; pulmón adyacente y atelectasia [ ]; comparación con posición erecta/supina. Registrar lado y posición exacta.",
+        "placeholder": "Pleura dependiente/no dependiente; líquido pleural y movilidad/capa [ ]; aire pleural si visible [ ]; pulmón adyacente y atelectasia [ ]; comparación con posición erecta/supina. Interpretar según qué lado quedó dependiente y la pregunta clínica. Registrar lado y posición exacta.",
         "order": 1
       },
       {
@@ -4180,7 +4163,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecografía pleural o TC si cuantificación, loculación o complicación no queda definida. No inferir ausencia de derrame pequeño por una sola vista limitada.",
+        "placeholder": "Ecografía pleural o TC si cuantificación, loculación o complicación no queda definida. No inferir ausencia de derrame pequeño ni excluir neumotórax con una sola vista limitada.",
         "order": 3
       }
     ],
@@ -4191,37 +4174,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Tórax en Inspiración/Expiración Forzada",
+    "name": "Radiografía de Tórax Inspiratoria/Espiratoria (Atrapamiento Aéreo)",
     "modality": "CR",
     "id": "bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Tórax en Inspiración/Expiración Forzada",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografías de tórax en inspiración y espiración [PA/AP]; grado de esfuerzo/cooperación [ ]; indicación [neumotórax/atrapamiento aéreo/otra]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Comparación de volumen pulmonar entre inspiración y espiración; neumotórax visible o cambios de tamaño [ ]; atrapamiento aéreo/asimetría de vaciamiento [ ]; desplazamiento mediastínico si presente; limitaciones técnicas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Estudio inspiratorio/espiratorio: [sin neumotórax visible / neumotórax / atrapamiento aéreo o vaciamiento asimétrico / no concluyente]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Ecografía o TC si persiste sospecha de neumotórax o enfermedad obstructiva y la radiografía no es concluyente."
-      }
-    },
+    "description": "Proyecciones inspiratoria y espiratoria para evaluar atrapamiento aéreo/asimetría de vaciamiento, especialmente ante sospecha de obstrucción endobronquial o cuerpo extraño radiolúcido; no es una vista de rutina ni aumenta de forma fiable la detección de neumotórax.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías de tórax en inspiración y espiración [PA/AP]; grado de esfuerzo/cooperación [ ]; indicación [neumotórax/atrapamiento aéreo/otra].",
+        "placeholder": "Radiografías de tórax en inspiración y espiración [PA/AP según capacidad y protocolo], solicitadas para [atrapamiento aéreo / sospecha de cuerpo extraño / otra pregunta específica]. Registrar cooperación, simetría del esfuerzo, posición, calidad y limitaciones. No solicitar ni interpretar la espiración como método rutinario para excluir neumotórax.",
         "order": 0
       },
       {
@@ -4229,7 +4195,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparación de volumen pulmonar entre inspiración y espiración; neumotórax visible o cambios de tamaño [ ]; atrapamiento aéreo/asimetría de vaciamiento [ ]; desplazamiento mediastínico si presente; limitaciones técnicas.",
+        "placeholder": "Comparar volumen y lucidez pulmonar entre inspiración y espiración; identificar hiperinsuflación/asimetría de vaciamiento, desplazamiento mediastínico, atelectasia u otros signos indirectos de obstrucción. Describir neumotórax solo si es visible, recordando que la vista espiratoria tiene utilidad limitada para detectarlo. Un estudio normal no excluye por sí solo aspiración de cuerpo extraño.",
         "order": 1
       },
       {
@@ -4237,7 +4203,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio inspiratorio/espiratorio: [sin neumotórax visible / neumotórax / atrapamiento aéreo o vaciamiento asimétrico / no concluyente].",
+        "placeholder": "Estudio inspiratorio/espiratorio: [asimetría compatible con atrapamiento aéreo / sin asimetría demostrable / otro hallazgo / no concluyente]. Indicar limitaciones y no descartar cuerpo extraño si persiste sospecha clínica.",
         "order": 2
       },
       {
@@ -4245,7 +4211,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecografía o TC si persiste sospecha de neumotórax o enfermedad obstructiva y la radiografía no es concluyente.",
+        "placeholder": "Correlacionar con historia y exploración clínica. Si persiste sospecha de cuerpo extraño, continuar evaluación según protocolo pediátrico/respiratorio aunque la radiografía sea normal. No indicar TC ni broncoscopia automáticamente.",
         "order": 3
       }
     ],
@@ -4256,37 +4222,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Telecardiograma / Radiografía de Tórax a Distancia Foco-Receptor",
+    "name": "Telecardiograma PA (Tórax Frontal a Distancia Foco-Receptor Larga)",
     "modality": "CR",
     "id": "df77c044-5298-45ed-9732-81caec94c448",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para Telecardiograma / Perfilograma Torácico",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía PA erecta a distancia foco-receptor larga [distancia si conocida]; inspiración [adecuada/subóptima]; lateral [sí/no]; indicación [ ]; rotación y magnificación [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Silueta cardiomediastínica y relación cardiotorácica solo en PA adecuada; tamaño y contorno cardíaco; vascularidad pulmonar; campos pulmonares, pleura y diafragmas; perfil lateral si adquirido. No calcular índice cardiotorácico en AP portátil ni con rotación/inspiración insuficiente."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Telecardiograma: [silueta cardiaca dentro de límites / cardiomegalia radiográfica / congestión vascular / otro hallazgo]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Ecocardiografía para cuantificación de función/tamaño de cavidades cuando clínicamente indicada. Correlacionar con proyección, inspiración y estudios previos."
-      }
-    },
+    "description": "Proyección PA erecta con distancia foco-receptor larga para valorar la silueta cardiomediastínica y el tórax; no incluye una proyección lateral, que se solicita e informa por separado.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía PA erecta a distancia foco-receptor larga [distancia si conocida]; inspiración [adecuada/subóptima]; lateral [sí/no]; indicación [ ]; rotación y magnificación [ ].",
+        "placeholder": "Radiografía de tórax PA erecta con distancia foco-receptor larga según protocolo del equipo. Registrar inspiración, rotación, centrado, calidad y limitaciones; comparación con estudios previos. No incluir ni asumir proyección lateral en esta plantilla.",
         "order": 0
       },
       {
@@ -4294,7 +4243,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silueta cardiomediastínica y relación cardiotorácica solo en PA adecuada; tamaño y contorno cardíaco; vascularidad pulmonar; campos pulmonares, pleura y diafragmas; perfil lateral si adquirido. No calcular índice cardiotorácico en AP portátil ni con rotación/inspiración insuficiente.",
+        "placeholder": "Silueta cardiomediastínica y relación cardiotorácica solo si la PA es técnicamente adecuada, bien inspirada y sin rotación; tamaño y contorno cardíaco; vascularidad pulmonar; campos pulmonares, pleura y diafragmas. No calcular índice cardiotorácico en AP portátil ni con rotación/inspiración insuficiente.",
         "order": 1
       },
       {
@@ -4302,7 +4251,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telecardiograma: [silueta cardiaca dentro de límites / cardiomegalia radiográfica / congestión vascular / otro hallazgo].",
+        "placeholder": "Telecardiograma PA: [silueta cardiaca dentro de límites / aumento de la silueta cardiaca / congestión vascular / otro hallazgo], considerando calidad y proyección.",
         "order": 2
       },
       {
@@ -4310,7 +4259,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecocardiografía para cuantificación de función/tamaño de cavidades cuando clínicamente indicada. Correlacionar con proyección, inspiración y estudios previos.",
+        "placeholder": "Correlacionar con proyección, inspiración y estudios previos. La ecocardiografía cuantifica función y cavidades cuando está clínicamente indicada; no inferir función cardíaca a partir del telecardiograma. Solicitar lateral como estudio complementario separado si aporta a la pregunta clínica.",
         "order": 3
       }
     ],
