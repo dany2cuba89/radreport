@@ -3016,3 +3016,36 @@ def test_tanda_211_removes_hidden_defaults_and_updates_rectal_staging():
     assert knee["name"] == "RM de Rodilla sin Contraste Intravenoso"
     assert "artro-rm directa es procedimiento distinto" in knee["sections"][0]["placeholder"].lower()
     assert "no prescribir fisioterapia" in knee["sections"][3]["placeholder"].lower()
+
+
+
+def test_tanda_212_ankle_bladdder_mra_and_mrv_templates_are_safe_and_distinct():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "e08dc2c9-200d-4794-b859-f09685cc8548",
+        "b02c677a-1a08-4248-b73d-53f6461e355c",
+        "389df291-578c-4c56-b4d2-2af63faabe43",
+        "b02c50d0-b0a1-4183-ac18-f1aa33d05b66",
+        "82e2ac30-ed18-4414-8c90-f41848348dfa",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    ankle = by_id[ids[0]]
+    bladder = by_id[ids[1]]
+    cervical = by_id[ids[2]]
+    intracranial = by_id[ids[3]]
+    mrv = by_id[ids[4]]
+    assert ankle["name"] == "RM de Tobillo sin Contraste Intravenoso"
+    assert "contraste iv no es rutinario" in ankle["description"].lower()
+    assert "sin asignar vi-rads" in bladder["sections"][0]["placeholder"].lower()
+    assert "no puntuar" in bladder["sections"][1]["placeholder"].lower()
+    assert "extracraneales" in cervical["description"].lower()
+    assert "intracraneales" in intracranial["description"].lower()
+    assert "ce-mrv" in mrv["sections"][0]["placeholder"].lower()
+    assert "no diagnosticar trombosis por asimetría aislada" in mrv["sections"][2]["placeholder"].lower()
