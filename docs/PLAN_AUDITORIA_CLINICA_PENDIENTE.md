@@ -9,11 +9,11 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Plantillas oficiales distribuidas: **422**, todas activas.
 - Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 80; NM 37; PT 3; US 106.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **420**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **420**.
+- UUID únicos: **422**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **422**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 422 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 420 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 422 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 422 plantillas sigue en curso.
 
 ## Corregido / revisado
 
