@@ -2165,7 +2165,7 @@
     "id": "c6b2a1d4-5e7f-4a8b-9c0d-1e2f3a4b5c6d",
     "body_part": "DENTOALVEOLAR",
     "version": "1.0",
-    "description": "CBCT de campo limitado para planificación implantológica, endodoncia o patología dentoalveolar seleccionada.",
+    "description": "CBCT dentoalveolar de FOV limitado para una pregunta clínica localizada: planificación de implantes, endodoncia seleccionada o trauma dentoalveolar. No sustituye radiografía intraoral cuando esta responde la pregunta.",
     "defaults": {},
     "sections": [
       {
@@ -2173,7 +2173,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "CBCT de campo de visión limitado, centrado en la región dentoalveolar de interés. Registrar indicación, pieza(s), lado, equipo, FOV, tamaño de voxel, parámetros de exposición, dosis y artefactos. Elegir el menor FOV y la menor dosis que respondan la pregunta; no fijar voxel/FOV universal. Documentar si el estudio es preimplantológico, endodóntico o postraumático.",
+        "placeholder": "CBCT de FOV limitado, centrado en región/pieza(s) de interés. Registrar indicación específica, pieza(s), lado, equipo, FOV, voxel, mA/kVp, tiempo/proyecciones, dosis disponible y artefactos. Seleccionar el menor FOV y resolución suficiente para la tarea; voxel menor aumenta resolución y ruido/dosis potencial. CBCT no es examen de cribado ni de rutina: justificar cuando radiografía 2D de menor dosis no resuelve la pregunta.",
         "order": 0
       },
       {
@@ -2181,7 +2181,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir piezas dentarias y raíces incluidas, tratamiento endodóntico, lesiones periapicales, fracturas radiculares visibles, corticales, reborde alveolar y relación con conducto mandibular, agujero mentoniano, piso nasal y seno maxilar. En planificación implantológica, medir altura/anchura del reborde en sitios concretos y señalar estructuras de riesgo; no declarar «apto para implante» sin integrar evaluación clínica y margen de seguridad.",
+        "placeholder": "Describir piezas y raíces incluidas, espacio periodontal, lámina dura, lesiones periapicales, reabsorción, conductos, fractura radicular si visible, corticales, reborde alveolar y estructuras neurovasculares (canal mandibular, foramen mentoniano, bucle anterior, canal incisivo/foramen lingual) según FOV. En implantología, medir altura/anchura en sitios definidos y distancias a estructuras de riesgo; registrar artefactos metálicos. No inferir vitalidad pulpar ni histología; ausencia de fractura no es concluyente si artefactos limitan.",
         "order": 1
       },
       {
@@ -2189,7 +2189,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumen por pieza/región de patología dentoalveolar y medidas anatómicas relevantes. Señalar artefactos o limitaciones. No inferir vitalidad pulpar ni diagnóstico histológico a partir de CBCT.",
+        "placeholder": "Conclusión por pieza/sitio, lateralidad y hallazgos anatómicos medibles. Para implantes, describir volumen óseo y estructuras de riesgo sin certificar «apto» ni seleccionar implante; integrar examen clínico y planificación quirúrgica.",
         "order": 2
       },
       {
@@ -2197,7 +2197,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con examen clínico y radiografías previas. Recomendar valoración por especialista/estudio adicional solo si hallazgo o limitación lo justifica. No generar tratamientos ni seguimiento automáticos.",
         "order": 3
       }
     ],
@@ -2213,7 +2213,7 @@
     "id": "d7c3b2e5-6f80-4b9c-a1d2-2f3a4b5c6d7e",
     "body_part": "SENOS MAXILARES",
     "version": "1.0",
-    "description": "CBCT focalizado en senos maxilares y piso nasal para planificación dentoalveolar o procedimientos odontológicos seleccionados; no sustituye CT de senos para enfermedad sinonasal.",
+    "description": "CBCT focalizado de maxilar, piso nasal y/o senos maxilares para pregunta dentoalveolar, relación radicular-sinusal o planificación de procedimiento odontológico. No equivale a CT de senos paranasales para enfermedad sinonasal extensa.",
     "defaults": {},
     "sections": [
       {
@@ -2221,7 +2221,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "CBCT con FOV adaptado a maxilar y senos maxilares para pregunta dentoalveolar (p. ej. relación de raíces, piso sinusal o planificación de elevación de seno). Registrar indicación, lado, equipo, FOV, voxel, exposición y artefactos. Usar FOV mínimo. No solicitar CBCT para rinosinusitis aguda no complicada ni para evaluación integral de tejidos blandos.",
+        "placeholder": "CBCT sin contraste, FOV centrado en maxilar/sitio dentoalveolar y senos maxilares relevantes. Registrar indicación odontológica, lateralidad, FOV, voxel, exposición y artefactos. Limitar FOV a anatomía necesaria. No usar CBCT para rinosinusitis aguda no complicada ni para masa o sospecha de extensión extrasinusal; en enfermedad crónica/sospecha de complicación o planificación ORL, seleccionar CT maxilofacial/senos dedicado según escenario.",
         "order": 0
       },
       {
@@ -2229,7 +2229,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir piso y paredes óseas del seno maxilar, septos, relación con raíces dentarias, implantes, comunicación oroantral, engrosamiento mucoso visible y opacificación parcial si está dentro del FOV. Describir cavidad nasal/piso nasal cuando se visualicen. El CBCT tiene limitaciones para tejidos blandos, ostiomeatal complex y extensión de infección; no inferir diagnóstico de sinusitis solo por engrosamiento mucoso.",
+        "placeholder": "Describir piso y paredes óseas sinusales, septos, neumatización, relación con raíces/implantes, comunicación oroantral y hallazgos odontógenos. Mucosa/opacificación solo como hallazgo visible, sin sobrediagnosticar sinusitis por engrosamiento aislado. Describir cavidad nasal/piso nasal solo si incluido. CBCT limita evaluación de tejidos blandos, complejo ostiomeatal y extensión orbitaria/intracraneal; no afirmar que están libres.",
         "order": 1
       },
       {
@@ -2237,7 +2237,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión centrada en anatomía ósea y relación dento-sinusal. Indicar hallazgos incidentales visibles y limitaciones de FOV/tejido blando.",
+        "placeholder": "Conclusión centrada en anatomía ósea dento-sinusal, sitio y lateralidad. Separar hallazgos odontógenos de cambios mucosos inespecíficos. Declarar FOV y limitaciones si impiden evaluar enfermedad sinonasal global.",
         "order": 2
       },
       {
@@ -2245,7 +2245,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si la pregunta excede el FOV o requiere tejidos blandos/extensión extrasinusal, recomendar CT maxilofacial/senos o MRI según escenario, no repetir CBCT de forma automática. Correlacionar cambios mucosos con clínica y evaluación ORL/odontológica.",
         "order": 3
       }
     ],
@@ -2261,7 +2261,7 @@
     "id": "e8d4c3f6-7a91-4cad-b2e3-3a4b5c6d7e8f",
     "body_part": "ATM",
     "version": "1.0",
-    "description": "CBCT bilateral de ATM para evaluación ósea degenerativa, anomalía o trauma; no evalúa adecuadamente disco ni tejidos blandos.",
+    "description": "CBCT de ATM para evaluación de componentes óseos en enfermedad degenerativa, anomalías del desarrollo o trauma. MRI es la modalidad para disco, derrame y otros tejidos blandos.",
     "defaults": {},
     "sections": [
       {
@@ -2269,7 +2269,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "CBCT bilateral de ATM con FOV limitado y posicionamiento estandarizado. Registrar lado, posición mandibular (boca cerrada y/o abierta si se solicita), equipo, FOV, voxel, exposición, dosis y artefactos. Evitar series adicionales si no responden una pregunta clínica.",
+        "placeholder": "CBCT de ATM, bilateral o unilateral según indicación, con FOV limitado que incluya cóndilos, fosas y eminencias. Registrar posición mandibular (boca cerrada y abierta solo si solicitada), equipo, FOV, voxel, exposición y artefactos. Evitar series dinámicas o posiciones adicionales sin pregunta definida.",
         "order": 0
       },
       {
@@ -2277,7 +2277,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir cóndilos, fosas mandibulares, eminencias articulares y espacios articulares: forma, tamaño, aplanamiento, erosiones, osteofitos, esclerosis, quistes subcondrales, anquilosis, fractura y asimetría. Comparar ambos lados. CBCT evalúa hueso; no permite valorar con fiabilidad posición del disco, derrame o tejidos blandos.",
+        "placeholder": "Describir superficies corticales y trabeculado de cóndilos, fosas y eminencias: erosiones, osteofitos, esclerosis, quistes subcondrales, aplanamiento/remodelación, hipoplasia/hiperplasia, anquilosis, fractura/desplazamiento y asimetría. Comparar lados y posiciones si ambas fueron adquiridas. CBCT no permite valorar disco, derrame, sinovitis, adherencias ni músculos con fiabilidad.",
         "order": 1
       },
       {
@@ -2285,7 +2285,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión sobre alteración ósea de ATM, lateralidad y severidad descriptiva. No diagnosticar desplazamiento discal ni trastorno muscular por CBCT.",
+        "placeholder": "Concluir alteraciones óseas por lado y grado descriptivo, distinguiendo remodelación de cambios erosivos/degenerativos. No diagnosticar desplazamiento discal ni trastorno muscular por CBCT.",
         "order": 2
       },
       {
@@ -2293,7 +2293,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si la pregunta es disco desplazado, derrame, inflamación o lesión de tejidos blandos, MRI es preferible. Correlacionar con examen clínico; no recomendar tratamiento ni seguimiento automáticamente.",
         "order": 3
       }
     ],
@@ -2309,7 +2309,7 @@
     "id": "d8a4b6c2-1f30-4e7a-9b51-6c2d8e0f4a71",
     "body_part": "VASCULAR RENAL",
     "version": "1.0",
-    "description": "Angio-TAC abdominal dirigida a arterias renales y anatomía vascular renal en sospecha de enfermedad renovascular o para planificación/seguimiento cuando esté indicada.",
+    "description": "CTA abdominal para anatomía de arterias renales en sospecha de hipertensión renovascular o evaluación de estenosis conocida, cuando función renal y contexto clínico hacen apropiado el contraste yodado. No es estudio de masas renales.",
     "defaults": {},
     "sections": [
       {
@@ -2317,7 +2317,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de abdomen con contraste IV, adquisición sincronizada con realce arterial renal y reconstrucciones MPR/MIP/3D. Registrar cobertura, fases realmente adquiridas, calidad del realce y limitaciones; adaptar el protocolo a función renal, indicación y protocolo institucional.",
+        "placeholder": "CTA abdominal con contraste IV, fase arterial temporizada a arterias renales y reconstrucciones finas MPR/MIP/VR. Registrar indicación (inicial, seguimiento, postintervención), cobertura, función renal/eGFR disponible, fase/opacificación, dosis y artefactos. En sospecha inicial con eGFR <30 ml/min/1,73 m², CTA con contraste suele no ser apropiada según ACR; considerar Doppler o MRA según contexto. No añadir fases por rutina.",
         "order": 0
       },
       {
@@ -2325,7 +2325,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir arterias renales principales y accesorias, origen, trayecto, calibre, permeabilidad, placas, estenosis (localización y extensión), oclusión, disección, aneurisma o displasia fibromuscular si visible. Evaluar perfusión y tamaño renal, infartos, asimetría, cicatrices, parénquima y estructuras perirrenales; describir vena renal si está incluida. No asumir que una CTA renal caracteriza masas renales; usar protocolo renal dedicado si esa es la pregunta.",
+        "placeholder": "Describir arterias renales principales y accesorias, ostia, trayecto y ramas evaluables; placas, estenosis (sitio/longitud/estimación), oclusión, disección, aneurisma, displasia fibromuscular y stent si presente. Evaluar tamaño, simetría, realce/perfusión renal, infarto y atrofia; vena renal solo si incluida. Calcificación ostial puede limitar cuantificación. No atribuir hipertensión a una estenosis aislada ni extrapolar a función hemodinámica.",
         "order": 1
       },
       {
@@ -2333,7 +2333,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Responder a la indicación: [sin estenosis significativa / estenosis de arteria renal derecha/izquierda con localización y grado estimado / oclusión / aneurisma / disección / alteración perfusional]. Indicar limitaciones técnicas y variantes anatómicas relevantes.",
+        "placeholder": "Responder si hay lesión anatómica, lado, segmento, extensión y estimación de estenosis con limitaciones. Describir variantes arteriales y repercusión morfológica renal. No declarar estenosis hemodinámicamente significativa ni indicar revascularización solo por porcentaje anatómico.",
         "order": 2
       },
       {
@@ -2341,7 +2341,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Individualizar selección entre Doppler, CTA y MRA según función renal, probabilidad clínica, disponibilidad y necesidad de intervención. Seguimiento post-stent/revascularización puede requerir Doppler u otra modalidad; no recomendar CTA seriada automática.",
         "order": 3
       }
     ],
@@ -2357,7 +2357,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000001",
     "body_part": "VASCULAR VENOSA CEREBRAL",
     "version": "1.0",
-    "description": "Estudio venoso intracraneal dedicado para sospecha de trombosis de senos durales o venas cerebrales; distinto de TAC craneal contrastada convencional y de Angio-TAC arterial.",
+    "description": "CTV intracraneal con contraste para sospecha de trombosis de senos venosos durales/venas cerebrales. Protocolo venoso temporizado, distinto de CTA arterial y de TC craneal contrastada rutinaria.",
     "defaults": {},
     "sections": [
       {
@@ -2365,7 +2365,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Venografía-TAC intracraneal tras contraste yodado IV, con adquisición temporizada para opacificación venosa. Registrar cobertura (desde vértex hasta base de cráneo y bulbos yugulares; extensión cervical si se incluyó), fase/retardo real, agente/volumen/velocidad, parámetros de adquisición, reconstrucciones MPR/MIP/VR y calidad de opacificación. Puede asociarse a TAC simple para valorar hemorragia, infarto o signos indirectos; consignar si se realizó. No usar una fase arterial de CTA como sustituto de CTV.",
+        "placeholder": "CTV de cabeza con contraste IV y retardo optimizado para opacificación venosa intracraneal. Registrar cobertura (vértex a base de cráneo/bulbos yugulares; extensión cervical si incluida), retardo/fase real, calidad de opacificación, dosis, MPR/MIP/VR y artefactos de mezcla. Documentar si se adquirió TC simple asociada para parénquima/hemorragia. No sustituir por fase arterial CTA.",
         "order": 0
       },
       {
@@ -2373,7 +2373,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Valorar opacificación y calibre del seno sagital superior, senos recto y transversos, sigmoideos, confluencia, bulbos yugulares y sistema venoso profundo; describir venas corticales cuando sean evaluables y estén incluidas. Identificar defectos de repleción, ausencia/asimetría de opacificación, extensión, oclusión parcial/completa y circulación colateral. Diferenciar variantes anatómicas (p. ej., hipoplasia/aplasia de seno transverso), granulaciones aracnoideas y artefactos de mezcla/temporización. Describir edema, infarto venoso, hemorragia o congestión si la TAC simple/parénquima está incluido. Indicar segmentos no evaluables y limitaciones.",
+        "placeholder": "Evaluar seno sagital superior, recto, transversos/sigmoideos, confluencia, venas corticales y sistema venoso profundo en segmentos visibles. Describir defecto de repleción, extensión y oclusión; diferenciar hipoplasia/asimetría, granulaciones aracnoideas y mezcla/temporización. Buscar edema, infarto venoso y hemorragia solo si parénquima está incluido/adquirido. Indicar segmentos no evaluables.",
         "order": 1
       },
       {
@@ -2381,7 +2381,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Concluir presencia/ausencia de hallazgos de trombosis venosa en los segmentos técnicamente evaluables; especificar seno/vena, extensión y grado de oclusión. Señalar variantes anatómicas y limitaciones que impidan excluir trombosis. Describir complicaciones parenquimatosas demostradas sin inferir etiología no confirmada.",
+        "placeholder": "Concluir trombosis presente/ausente únicamente en segmentos con opacificación diagnóstica; especificar localización, extensión y grado. Si hay variante anatómica o limitación que impide excluir trombosis, declararla. No inferir ausencia de lesión parenquimatosa si no hay TC simple/MRI adecuada.",
         "order": 2
       },
       {
@@ -2389,7 +2389,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "En sospecha de trombosis venosa, CTV o MRV son opciones apropiadas; MRV puede preferirse según contexto y contraindicaciones. Recomendar MRI/venografía adicional solo si CTV es no diagnóstica o la pregunta requiere caracterización parenquimatosa. Hallazgo agudo relevante requiere comunicación urgente; no proponer anticoagulación automáticamente.",
         "order": 3
       }
     ],
