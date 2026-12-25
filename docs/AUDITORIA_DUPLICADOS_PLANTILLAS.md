@@ -56,3 +56,13 @@ Las seis permanecen activas. La decisión se basa en procedimiento, acceso, func
 - **Arteriografía aortoilíaca vs angiografía de miembro inferior/runoff:** no duplicadas si la primera se limita a inflow aortoilíaco y la segunda documenta el árbol femoropoplíteo/infrapoplíteo y runoff. Debe quedar explícita la cobertura real.
 - **Portografía transesplénica vs otras portografías/accesos portales:** no duplicada por cambiar el acceso y el escenario técnico; el acceso transesplénico es una vía alternativa especializada, no sinónimo de portografía transhepática.
 - **PTBD, stent biliar, extracción de cálculos y colangiografía/recambio:** procedimientos relacionados en una vía terapéutica, pero no duplicados: drenaje/descompresión, prótesis, extracción y evaluación/intercambio de un catéter existente son actos distintos. Mantenerlos separados en el selector.
+
+
+
+## Hallazgo ampliado de defaults heredados — Tanda 188
+
+El análisis de los ocho JSON encontró seis grupos de defaults MR idénticos que estaban asignados a estudios diferentes: seis protocolos cerebrales (cine LCR, demencia, epilepsia, esclerosis múltiple, tumor y rutina); mielopatía vs neuroeje completo; RM convencional de hombro vs artro-RM; biopsia mamaria guiada por RM vs RM mamaria unilateral; muñeca vs mano; tobillo vs pie. En total, 16 definiciones activas compartían defaults genéricos o territoriales incorrectos aunque sus secciones específicas eran distintas.
+
+Se sincronizaron los cuatro defaults de esos 16 registros con sus propios placeholders. Se mantienen las 16 plantillas separadas. No se interpreta la similitud de defaults como identidad de procedimiento.
+
+Además, el escaneo global detectó 82 plantillas con defaults no sincronizados con sus secciones: MG 10, MR 54, NM 15, PT 1 y US 2. Tras esta corrección MR, quedan 66 desajustes por revisar. Estos no se deben corregir masivamente sin cotejar primero la semántica de cada plantilla.
