@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 74):** auditoría en curso. Hay 355 UUID únicos con revisión individual documentada, de un catálogo de 515 definiciones; quedan 160 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 75):** auditoría en curso. Hay 368 UUID únicos con revisión individual documentada, de un catálogo de 516 definiciones; quedan 148 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2003,3 +2003,25 @@ La revisión de CR encontró contaminación de placeholders en plantillas que se
 9. **CIRSE Interventional Radiology Curriculum.** Clasifica biopsia/drenaje, intervenciones hepatopancreatobiliares, vertebroplastia y oncología intervencionista en dominios de procedimiento separados. https://www.cirse.org/wp-content/uploads/2024/09/cirse_IRcurriculum_medical_students_2024_web.pdf
 
 **Límites:** una plantilla de informe no debe prescribir de forma automática tratamiento, embolización, stent, cirugía, antibióticos ni intervalos universales de seguimiento. El contenido debe limitarse a la técnica efectivamente realizada, anatomía opacificada, resultado, complicaciones y plan documentado por el equipo responsable.
+
+
+## Tanda 75 — Depuración de estudios fluoroscópicos gastrointestinales
+
+La revisión de CR identificó varias plantillas activas duplicadas para enema opaco, tránsito gastroduodenal, esofagograma y tránsito del intestino delgado. Algunas asumían hallazgos normales no necesariamente evaluados (p. ej., reflujo ausente o competencia ileocecal) y mezclaban rutas de administración diferentes. Se consolidaron las variantes simples/dobles cuando comparten el mismo objetivo diagnóstico, pero se separó la enteroclisis por su vía de administración y distensión enteral.
+
+### Cambios
+
+- **Enema opaco:** se conserva `e9a123ef-5120-406b-bb9b-d587d5fb6481` como **Enema Opaco Diagnóstico (Simple o Doble Contraste)**; se retiran los duplicados `711aec2d-7c10-4b78-a186-736f61161039` y `35b42790-627d-4296-adfb-b51c72a3d891`. Se eliminan afirmaciones automáticas de reflujo ileocecal competente y normalidad; se documentan segmentos realmente opacificados, calidad, defectos, fuga y limitaciones. No se recomienda para cribado colorrectal rutinario.
+- **Tránsito gastroduodenal:** se conserva `d24cb619-87f6-4480-993a-ef5ad16509f8`; se retiran duplicados `abcf4316-0b8a-4ee9-a6aa-cd61799a7bd0` y `e4744e28-be82-4529-947f-282f86d3a950`. Se especifican distensión/recubrimiento, compresión, rotación, anatomía y vaciamiento realmente observados.
+- **Esofagograma:** se conserva `3948e695-fc22-4144-966f-b59887220691`; se retiran duplicados `b9f6ef2a-6e3c-4f4f-b04c-d3442b0e59d8` y `c7f022ec-27e1-45aa-800f-2923e2d57c41`. Se documentan morfología y motilidad; reflujo solo si se observó con maniobras realizadas, y tableta/bolo solo si administrado.
+- **Intestino delgado:** `6c457c6c-d2ec-44d6-9cbf-a6224573e839` queda como tránsito oral (small-bowel follow-through); se retiran duplicados `7f6fefef-9425-41ff-990b-8fa6985f8c44` y `330cf28c-0590-48de-b3ab-47e34c3705a9`. Se añade **Enteroclisis Fluoroscópica del Intestino Delgado**, UUID `c5d6e7f8-9012-4a34-bc56-d7e8f9012345`, que documenta colocación de sonda, infusión, distensión y limitaciones propias. No se equipara enteroclisis con enterografía por TC/RM.
+
+### Fuentes externas contrastadas
+
+1. **ACR Practice Parameter for Esophagrams and Upper Gastrointestinal Examinations in Adults.** Distingue esofagograma simple/bifásico y tránsito gastroduodenal; exige documentar anatomía y motilidad bajo fluoroscopia, unión gastroesofágica y hallazgos realmente adquiridos. Reflujo se evalúa con maniobras pertinentes; contraste hidrosoluble puede preferirse si se sospecha fuga/perforación. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=46
+2. **ACR–SPR Practice Parameter for Contrast Small Bowel Examination.** Define el tránsito oral con contraste y radiografías seriadas temporizadas; la enteroclisis requiere sonda enteral y puede elegirse selectivamente para distensión/mucosa. El contraste hidrosoluble en obstrucción es un desafío seleccionado y el intervalo depende del protocolo; enterografía por TC/RM ha reemplazado el estudio fluoroscópico en muchas indicaciones de EII/sangrado. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=15
+3. **ACR Practice Parameter for the Performance of a Single- and Double-Contrast Barium Enema Examination.** Describe técnicas distintas de contraste simple y doble, evaluación completa del colon y control de calidad; incluye enema por colostomía/fístula mucosa con técnica simple. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=9
+4. **ACR Appropriateness Criteria — Colorectal Cancer Screening (revised 2024).** Considera los enemas de bario simple y doble contraste usualmente no apropiados para cribado colorrectal promedio; la plantilla se limita a uso diagnóstico seleccionado. https://acsearch.acr.org/docs/69469/Narrative/
+5. **ACR Manual on Contrast Media — GI Contrast Media in Adults.** Diferencia medios baritados e hidrosolubles y explica su selección según la pregunta y sospecha de perforación. https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf
+
+**Límites:** no se presuponen segmentos visualizados, tránsito normal, reflujo ausente, competencia valvular ni ausencia de fuga si el protocolo no los evaluó. El estudio fluoroscópico no sustituye TC/RM enterografía cuando la pregunta requiere valoración mural o extramural.
