@@ -83,7 +83,7 @@ def test_dxa_templates_follow_iscd_reporting_positions():
     central_text = " ".join(section["placeholder"] for section in central["sections"]).lower()
     assert "mujeres posmenopáusicas y hombres ≥50 años" in central_text
     assert "mujeres premenopáusicas y hombres <50 años" in central_text
-    assert "no incorporar vfa, tbs ni cuerpo total si no se realizaron" in central_text
+    assert "no incorporar ni informar vfa, tbs o cuerpo total si esas adquisiciones no se realizaron" in central_text
 
     advanced = by_id["52590944-9bc6-40a6-b499-b77085428f12"]
     assert advanced["is_active"] is True
@@ -121,7 +121,7 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
     hsg_text = " ".join(section["placeholder"] for section in hsg["sections"]).lower()
     assert "trompa derecha e izquierda por separado" in hsg_text
     assert "intravasación" in hsg_text
-    assert "exclusión de embarazo" in hsg_text
+    assert "excluir embarazo" in hsg_text
 
     kub = by_id["ae073379-7025-4faa-8b12-c95ff93033bc"]
     kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
@@ -388,7 +388,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
 
     mastoid = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
     assert "limitada" in by_id[ids[0]]["description"].lower()
-    assert "no afirmar integridad" in mastoid
+    assert "no inferir integridad" in mastoid
     myelo = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
     assert "no describir mielografía si no se administró" in myelo
     spectral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
@@ -527,7 +527,7 @@ def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
     amyloid_impression = amyloid["sections"][2]["placeholder"].lower()
     amyloid_recommendations = amyloid["sections"][3]["placeholder"].lower()
     assert "spect cardíaco obligatorio" in amyloid_technique
-    assert "nunca diagnóstico aislado" in amyloid_findings
+    assert "nunca es diagnóstica" in amyloid_findings
     assert "solo permite diagnóstico no invasivo de attr" in amyloid_impression
     assert "la gammagrafía no distingue attr de al" in amyloid_impression
     assert "inmunofijación sérica y urinaria" in amyloid_recommendations
@@ -544,7 +544,7 @@ def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety()
     technique = prrt["sections"][0]["placeholder"].lower()
 
     assert "análogo(s) de somatostatina" in technique
-    assert "última dosis y fecha" in technique
+    assert "última dosis y fecha/hora" in technique
     assert "aminoácidos nefroprotectores" in technique
     assert "radioprotección" in technique
     assert "manejo de fluidos/excretas" in technique
@@ -592,7 +592,7 @@ def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
     assert "mismatch" in viability["sections"][1]["placeholder"].lower()
     assert "perfusión en reposo" in viability["sections"][0]["placeholder"].lower()
     sstr_findings = sstr["sections"][1]["placeholder"].lower()
-    assert "no son directamente intercambiables" in sstr_findings
+    assert "no es directamente intercambiable" in sstr_findings
     assert "condiciones técnicas comparables" in sstr_findings
     assert not any("viabilidad miocárdica" in item["name"].lower() for item in by_id.values() if item["modality"] == "PT")
 
@@ -913,8 +913,8 @@ def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_se
     surveillance_text = " ".join(s["placeholder"] for s in surveillance["sections"]).lower()
     assert "rm basal" in surveillance_text and "rm inmediatamente previa" in surveillance_text
     assert "precise v2" in surveillance_text
-    assert "3-v estable visible" in surveillance_text and "3-nonv estable no visible" in surveillance_text
-    assert "x no puntuable por calidad" in surveillance_text
+    assert "3-v visible estable" in surveillance_text and "3-nonv no visible estable" in surveillance_text
+    assert "x [calidad insuficiente/no puntuable]" in surveillance_text
     assert "pi-qual ≥4" in surveillance["sections"][0]["placeholder"].lower()
     assert "máxima de cualquier lesión" in surveillance["sections"][1]["placeholder"].lower()
     assert "t2 (al menos dos diámetros" in surveillance["sections"][1]["placeholder"].lower()
@@ -1044,7 +1044,7 @@ def test_tanda_123_cephalometric_projections_and_sinus_radiography_are_scoped_co
     assert "no incluir proyección pa" in lateral["sections"][0]["placeholder"].lower()
     assert "pa" in pa["name"].lower() and "transversal" in pa["name"].lower()
     pa_findings = pa["sections"][1]["placeholder"].lower()
-    assert "anchura y posición transversal" in pa_findings
+    assert "anchura/posición transversal" in pa_findings
     assert "no aplicar sna/snb/anb" in pa_findings
     assert "no indicada" in sinus["description"].lower()
     sinus_text = " ".join(s["placeholder"] for s in sinus["sections"]).lower()
@@ -1211,7 +1211,7 @@ def test_tanda_115_abdominal_radiography_projection_protocols_remain_distinct():
     assert "decúbito supino" in supine["name"].lower()
     assert "proyección erecta" in upright["sections"][0]["placeholder"].lower()
     assert "haz horizontal" in upright["sections"][0]["placeholder"].lower()
-    assert "supino +" in series["sections"][0]["placeholder"].lower()
+    assert "ap supina y" in series["sections"][0]["placeholder"].lower()
     assert "edad y contexto clínico" in pediatric["sections"][0]["placeholder"].lower()
     assert "radiografía kub en decúbito supino" in kub["sections"][0]["placeholder"].lower()
     assert "no detecta cálculos radiolúcidos" in kub["sections"][1]["placeholder"].lower()
@@ -1388,7 +1388,7 @@ def test_tanda_155_nuclear_cardiology_uses_2026_stress_and_amyloidosis_safeguard
     attr = by_id["f1a0c009-0001-4000-8000-000000000001"]
     recommendations = attr["sections"][3]["placeholder"].lower()
     assert "no utilizar esta gammagrafía para diagnosticar al" in recommendations
-    assert "no retrasar la biopsia tisular" in recommendations
+    assert "no retrasar la biopsia tisular con tipificación" in recommendations
     assert "historia familiar" in recommendations
     assert "asesoramiento genético" in recommendations
 
@@ -1403,7 +1403,7 @@ def test_tanda_156_pulmonary_scintigraphy_respects_2026_vq_standards():
     planar_impression = planar["sections"][2]["placeholder"].lower()
     assert "technegas suele preferirse" in planar_technique
     assert "interrupción de lactancia" in planar_technique
-    assert "pioPED ii/pisa-ped" in planar_impression
+    assert "pioped ii/pisa-ped" in planar_impression
     assert "único defecto subsegmentario" in planar_impression
     assert "no considerarlo suficiente" in planar_impression
 
