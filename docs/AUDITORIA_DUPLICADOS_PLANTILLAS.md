@@ -444,3 +444,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TVP vs reflujo venoso crónico vs mapeo preoperatorio:** mantener separados por compresión/diagnóstico de trombo frente a maniobras de reflujo y cartografía venosa.
 - **AAA vs Doppler aórtico vascular completo vs vigilancia post-EVAR:** mantener separados. El AAA se centra en diámetros/crecimiento; el Doppler aórtico completo evalúa estenosis/flujo; post-EVAR busca saco/endofuga y requiere protocolo dedicado.
 - No se justifica split ni fusión adicional.
+
+
+## Triage de agrupaciones y duplicados — Tanda 231
+
+- **TCD vasoespasmo HSA vs TCD general:** mantener separado. El primero requiere vigilancia seriada, Lindegaard y contexto de HSA; el segundo caracteriza hemodinámica sin aplicar criterios de vasoespasmo.
+- **Carótidas/vertebrales/subclavias vs Doppler arterial de EESS:** mantener separados. El primero clasifica estenosis carotídea y flujo vertebral/robo; el segundo evalúa perfusión arterial del brazo y lesiones segmentarias. El segmento subclavio puede compartirse, pero la pregunta y protocolo difieren.
+- **Arterial EEII vs ABI/TBI fisiológico:** mantener dúplex anatómico separado de prueba fisiológica; se registran juntos solo si ambos se realizaron, sin sustituir uno por otro.
+- **Escrotal no urgente vs escroto agudo/torsión:** mantener separados por urgencia, objetivo y tiempo crítico; no utilizar la plantilla no urgente para descartar torsión.
+- No se justifican splits ni fusiones adicionales.
