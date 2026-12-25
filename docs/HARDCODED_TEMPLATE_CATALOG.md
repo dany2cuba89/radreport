@@ -172,3 +172,10 @@ UUID históricos de otras plantillas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 127 (101 activas).
 - Auditoría individual: **477 UUID del catálogo** documentados; **51 pendientes**.
 - Tanda 86: protocolos TCD, carotídeo, biliar, tiroideo y mamario separados/actualizados.
+
+
+## Estado tras Tanda 87
+
+- Total: **528** definiciones; **380** activas; **148** inactivas.
+- Auditoría individual: **504 UUID del catálogo** documentados; **24 pendientes**.
+- Tanda 87: 11 plantillas activas CR corregidas y 15 UUID históricos inactivos revisados como sustituidos.
