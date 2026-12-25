@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 131 (separación de RM posquirúrgica, infección espinal y fuga de LCR).
+Última actualización: Tanda 131 (auditoría de los cinco protocolos de RM cardíaca).
 
 ## Estado global verificado desde los ocho JSON
 
