@@ -514,6 +514,33 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_114_dental_radiography_templates_are_modality_specific_and_patient_selected():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "dx"}
+    panoramic = by_id["252520e0-810c-4b2e-913c-8b553252751b"]
+    periapical = by_id["a318c600-0c80-422b-a85c-b1baee8ab841"]
+    endodontic = by_id["d99b501b-6241-453f-9736-bf059f314ede"]
+    mixed = by_id["5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9"]
+    bitewing = by_id["9a5a150a-9df7-431f-aa7f-80d19dacefed"]
+
+    pano_text = " ".join(s["placeholder"] for s in panoramic["sections"]).lower()
+    mixed_text = " ".join(s["placeholder"] for s in mixed["sections"]).lower()
+    periapical_technique = periapical["sections"][0]["placeholder"].lower()
+    endo_technique = endodontic["sections"][0]["placeholder"].lower()
+    bitewing_technique = bitewing["sections"][0]["placeholder"].lower()
+    bitewing_findings = bitewing["sections"][1]["placeholder"].lower()
+
+    assert "no fijar kvp" in pano_text and "no inferir vitalidad pulpar" in pano_text
+    assert "no clasificar con fiabilidad" in mixed_text and "no recomendar repetición automática" in mixed_text
+    assert "no incluir como alternativas bitewing u oclusal" in periapical_technique
+    assert "no sustituir por bitewing u oclusal" in endo_technique
+    assert "no combinar periapicales" in bitewing_technique
+    assert "no inferir pulpitis" in bitewing_findings
+    for item in (panoramic, periapical, endodontic, mixed, bitewing):
+        assert item["defaults"] == {}
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+
 def test_tanda_113_separates_single_and_double_contrast_enemas():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     single = by_id["e9a123ef-5120-406b-bb9b-d587d5fb6481"]
