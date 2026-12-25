@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 155 (segunda pasada semántica de seis protocolos de cardiología nuclear NM).
+Última actualización: Tanda 156 (segunda pasada semántica de tres protocolos de gammagrafía pulmonar NM).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,8 +11,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto solo demuestra trazabilidad de la revisión inicial por tandas.
-- Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **14/425** (PT: 3; DX: 5; NM: 6).
-- Pendientes de segunda pasada semántica: **411/425**.
+- Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **17/425** (PT: 3; DX: 5; NM: 9).
+- Pendientes de segunda pasada semántica: **408/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
@@ -32,6 +32,7 @@ El CSV `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` es la fuente operativa por U
 
 ## Corregido / revisado
 
+- Tanda 156: segunda pasada semántica de tres protocolos de gammagrafía pulmonar NM: V/Q planar/SPECT, V/Q SPECT/CT y perfusión-only urgente. Se actualizan criterios de informe según guía SNMMI/EANM/ACNM/ANZSNM 2026: Technegas preferido cuando disponible, documentación de embarazo/lactancia y reducción de dosis, criterios EANM SPECT frente a PIOPED II/PISA-PED planar, y uso selectivo de perfusión-only con radiografía correlativa. Se explicita que un único defecto mismatch subsegmentario no alcanza por sí solo el umbral diagnóstico EANM. Se añaden pruebas y se actualiza ledger: NM 9/37; total 17/425; 408 pendientes.
 - Tanda 155: segunda pasada semántica de seis protocolos de cardiología nuclear NM: perfusión SPECT/CT de 1 y 2 días, ERNA/MUGA general, seguimiento cardio-oncológico, gammagrafía ATTR y viabilidad miocárdica. Se actualizan las dos plantillas de perfusión con salvaguardas de preparación/seguridad y documentación alineadas con la guía ASNC 2026; se actualiza ATTR según ASH 2026 para no usar gammagrafía en diagnóstico de AL, no retrasar biopsia ante discrasia monoclonal y ofrecer asesoramiento genético tras confirmar ATTR. MUGA y viabilidad se cotejan sin cambios. Se añaden pruebas y se actualiza ledger: NM 6/37; total 14/425; 411 pendientes.
 - Tanda 154: segunda pasada semántica de las cinco plantillas dentales DX frente a ADA/AAOMR 2026 y AAPD 2026. Se corrige la recomendación de ortopantomografía para exigir selección individual tras historia, examen e imágenes previas, sin cribado rutinario ni repetición por calendario y con ALARA/ALADA. Las otras cuatro plantillas se cotejan sin cambios: periapical diagnóstica, control endodóntico, dentición mixta y bitewing mantienen límites de CBCT y seguimiento individualizado. Se amplían pruebas. DX 5 con segunda pasada; total 8/425; 417 pendientes.
 - Tanda 153: segunda pasada semántica de las tres plantillas PET/PT. Se refuerza FDG oncológica: actividad neta (residual/extravasación), normalización SUVbw/SUL, comparabilidad seriada y uso restringido de PERCIST/Deauville. En FDG infección se precisa CTA inicial ante injerto vascular y preferencia por WBC SPECT/CT en primeros 4 meses, con cautela FDG. En SSTR PET se documentan ventanas de captación específicas 68Ga/64Cu, mayor tiempo por cama para 64Cu, proceso uncinado pancreático/falsos positivos, uso matizado de Krenning y no intercambiabilidad de SUV entre trazadores. Fuentes EANM/SNMMI, ACR–ACNM–SNMMI y EANM/ESVS 2026. Se añaden pruebas. PT 3 con segunda pasada; 422 pendientes.
