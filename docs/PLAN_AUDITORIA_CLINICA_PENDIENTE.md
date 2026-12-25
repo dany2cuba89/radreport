@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 131 (auditoría de los cinco protocolos de RM cardíaca).
+Última actualización: Tanda 132 (auditoría de los cinco protocolos de RM cardíaca).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 421 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 132: revisión de nueve protocolos MRA/MRV (carótidas/vertebrales, intracraneal, senos venosos cerebrales, runoff, renal, mesentérico, venoso central/iliocavo, portal/hepático y aorta). Se confirma separación territorial; se corrigen defaults heredados de MRV cerebral que indicaban anticoagulación y control a 3–6 meses automáticamente, y se aclara el riesgo de falsos positivos TOF por flujo lento/hipoplasia. Fuentes ACR CVT 2024 y ACR renovascular 2026. Prueba de no regresión; sin cambio en conteo.
+
 
 - Tanda 131: auditoría de cinco protocolos de RM cardíaca (isquemia/viabilidad, perfusión de estrés, miocarditis, miocardiopatías y cardiopatía congénita). Se confirma que son protocolos separados por pregunta clínica; se verifica aplicación de Lake Louise revisado y que Qp/Qs solo se calcule con flujos técnicamente válidos. Sin cambios de plantilla; regresión añadida. Cotejo con SCMR 2020/2021 y criterios Lake Louise 2018.
 
