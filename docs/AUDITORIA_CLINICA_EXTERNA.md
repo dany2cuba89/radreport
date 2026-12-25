@@ -292,6 +292,20 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** no inferir perfusión si no se adquirió; no aplicar Lake Louise si faltan dominios; no calcular Qp/Qs con planos o flujos discordantes; no establecer etiología genética solo por RM.
 
+## Tanda 132 — Angio-RM y venografía-RM por territorio (MR)
+
+**Alcance:** nueve plantillas: troncos supraaórticos, polígono de Willis, senos venosos cerebrales, runoff arterial de miembros inferiores, arterias renales, arterias mesentéricas, sistema venoso central/iliocavo, sistema portal/hepático y aorta torácica/abdominal.
+
+**Resultado:** se confirma que los territorios arteriales y venosos se mantienen separados y que no se debe extrapolar cobertura cervical a intracraneal, runoff a aorta dedicada, renal a mesentérico ni central a portal. Se corrigió la plantilla de MRV cerebral: se explicita que hipoplasia y flujo lento/artefacto TOF pueden simular trombosis; se recomienda completar con MRV contrastada o CTV si la distinción cambia la conducta. Se eliminaron defaults heredados que sugerían anticoagulación y control a 3–6 meses automáticamente; la conducta clínica y el seguimiento quedan individualizados. Se añadió regresión para la separación de los nueve territorios.
+
+**Fuentes externas contrastadas:**
+1. ACR — *Appropriateness Criteria: Cerebrovascular Disease* (2024): MRV con contraste y CTV son pruebas apropiadas para confirmar trombosis venosa cerebral; TOF sin contraste tiene limitaciones por flujo lento/turbulento. https://acsearch.acr.org/docs/69478/Narrative/
+2. AHA — *Diagnosis and Management of Cerebral Venous Thrombosis* (2024): MRV/CTV son pruebas óptimas para confirmar CVT; contraste mejora evaluación de venas pequeñas y diferencia flujo lento/hipoplasia. https://professional.heart.org/en/science-news/diagnosis-and-management-of-cerebral-venous-thrombosis/top-things-to-know
+3. ACR — *Appropriateness Criteria: Renovascular Hypertension, Update 2026*: Doppler y MRA abdomen son apropiados para evaluación inicial/seguimiento de estenosis renal, con selección de contraste según función renal. https://acsearch.acr.org/docs/69374/Narrative/
+4. ACR — *Appropriateness Criteria: Suspected and Known Renal or Splanchnic Artery Aneurysm*: MRA de abdomen/pelvis es apropiada para caracterizar aneurismas renales y esplácnicos. https://acsearch.acr.org/docs/3197181/Narrative/
+
+**Límite:** no inferir trombosis por asimetría aislada de flujo; no recomendar anticoagulación o intervención por imagen aislada; documentar exactamente el territorio cubierto y no extrapolar a segmentos no adquiridos.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
