@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 114 (separación de enema de contraste único y doble contraste).
+Última actualización: Tanda 115 (separación de enema de contraste único y doble contraste).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 411 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 411 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 115: revisión de cinco protocolos CR de abdomen (supino, erecto, serie con haz horizontal, serie pediátrica obstructiva y KUB). Se confirma que representan proyecciones/indicaciones diferenciadas y se mantienen separados. Cotejo con ACR–SAR–SPR Practice Parameter for Abdominal Radiography y ACR Appropriateness Criteria para urolitiasis y obstrucción pediátrica. No se modifica el contenido clínico al no detectar agrupación indebida en esta tanda; se añade prueba de no regresión.
+
 
 - Tanda 114: revisión clínica de las cinco plantillas DX dentales contra las recomendaciones ADA–AAOMR 2026 y AAPD 2026. Se eliminan parámetros de exposición universales, intervalos fijos de control y recomendaciones terapéuticas automáticas; se especializan periapical diagnóstica, control endodóntico y bitewing para que no mezclen proyecciones distintas. La panorámica general y la de dentición mixta se limitan a lo que puede evaluarse, sin atribuirles mediciones cefalométricas ni diagnósticos que requieren correlación clínica. Se agregan pruebas de regresión. Sin cambio en el número de plantillas.
 
