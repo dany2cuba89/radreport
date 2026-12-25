@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 122 (separación de procedimientos biliares percutáneos).
+Última actualización: Tanda 123 (separación de procedimientos biliares percutáneos).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 418 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 123: auditoría de diez plantillas craneofaciales/torácicas. Se separan telerradiografías cefalométricas lateral (sagital/vertical) y PA (transversal/asimetría), evitando mezclar mediciones SNA/SNB/ANB con análisis frontal; la radiografía de senos paranasales queda restringida a indicaciones excepcionales y no como imagen rutinaria de rinosinusitis. Se coteja con NCBI Bookshelf, ACR y AAO-HNS. Prueba de no regresión; sin cambio en conteo.
+
 
 - Tanda 122: revisión de nueve plantillas CR de miembro inferior (cadera, calcáneo, fémur, pelvis, pie, rodilla/rótula, sacro-cóccix, tibia-peroné y tobillo). Se confirma que las regiones y proyecciones se mantienen diferenciadas y que no hay otra agrupación indebida en esta tanda; prueba de no regresión añadida. Sin cambios en contenido ni conteos.
 
