@@ -3148,19 +3148,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM cardíaca sincronizada con ECG: cine bSSFP en 2, 3 y 4 cámaras y stack contiguo de eje corto para ambos ventrículos; T1/T2 mapping y LGE según sospecha; T2/STIR si edema; T1 postcontraste/ECV si disponible. Registrar campo, secuencias, contraste, ritmo, calidad y referencias locales para mapping."
+        "text": "Indicación/fenotipo sospechado [ ]. Antecedentes familiares [ ], ECG/eco [ ]. Campo/ritmo [ ], cine 2/3/4 cámaras y stack [ ], LGE [ ], T1/T2/ECV [ ], contraste [ ], calidad/referencia local [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "VI/VD: volúmenes telediastólico y telesistólico indexados, FE, masa, espesores, motilidad y dimensiones auriculares. Describir patrón de hipertrofia/dilatación, trabeculación y geometría; LGE por patrón, localización y porcentaje/segmentos; T1/T2/ECV con unidades y rango local. Evaluar trombo, aneurisma, pericardio y aorta proximal si cubierta. Hallazgos del VD se describen objetivamente; no aplicar criterios diagnósticos de miocardiopatía arritmogénica sin integrar criterios clínicos, ECG y familiares."
+        "text": "VI: VTD/VTS indexados, FE, masa, espesor máximo y motilidad [ ]. VD: VTD/VTS indexados, FE, dimensiones y motilidad [ ]. Aurículas [ ]. Hipertrofia/dilatación/trabeculación [ ]. LGE [patrón, segmentos, extensión]. Mapping [valores/unidades]. Trombo/aneurisma/pericardio/aorta [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Fenotipo morfofuncional [ ], función VI/VD [ ], caracterización tisular [ ], fibrosis/infiltración [ ]. Diagnóstico diferencial [ ]; indicar datos insuficientes. La RM puede apoyar fenotipo, pero no establece etiología genética ni diagnóstico definitivo aislado."
+        "text": "Fenotipo [ ], función [ ], tejido [ ], LGE [ ], diferenciales y limitaciones [ ]. La RM puede apoyar el fenotipo, pero no establece etiología genética ni diagnóstico definitivo aislado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación con ECG, ecocardiografía, antecedentes familiares, genética y laboratorio según fenotipo. Cribado familiar/genético solo por indicación cardiológica y consentimiento; no recomendar automáticamente."
+        "text": "Correlación cardiológica integral; genética/familia solo según sospecha clínica."
       }
     },
     "sections": [
@@ -3185,7 +3185,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fenotipo [ ], función [ ], tejido [ ], LGE [ ], diferenciales y limitaciones [ ].",
+        "placeholder": "Fenotipo [ ], función [ ], tejido [ ], LGE [ ], diferenciales y limitaciones [ ]. La RM puede apoyar el fenotipo, pero no establece etiología genética ni diagnóstico definitivo aislado.",
         "order": 2
       },
       {
