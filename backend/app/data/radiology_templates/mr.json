@@ -4795,7 +4795,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Informar volúmenes y FE del VD, severidad cuantitativa de insuficiencia pulmonar, anatomía del tracto de salida y ramas pulmonares, función VI, lesiones residuales y limitaciones. No convertir valores aislados en indicación automática de reemplazo valvular; integrar síntomas, evolución y parámetros seriados."
+        "text": "Función/volúmenes VD [ ]; insuficiencia pulmonar [ ]; tracto de salida y ramas [ ]; lesiones residuales [ ]; función VI [ ]; comparación [ ]. Valorar si los hallazgos y la función del VD respaldan eventual reemplazo valvular pulmonar; la indicación requiere integración clínica y multidisciplinaria, no se establece por RM aislada."
       },
       "Recomendaciones": {
         "required": false,
@@ -4824,7 +4824,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Función/volúmenes VD [ ]; insuficiencia pulmonar [ ]; tracto de salida y ramas [ ]; lesiones residuales [ ]; función VI [ ]; comparación [ ].",
+        "placeholder": "Función/volúmenes VD [ ]; insuficiencia pulmonar [ ]; tracto de salida y ramas [ ]; lesiones residuales [ ]; función VI [ ]; comparación [ ]. Valorar si los hallazgos y la función del VD respaldan eventual reemplazo valvular pulmonar; la indicación requiere integración clínica y multidisciplinaria, no se establece por RM aislada.",
         "order": 2
       },
       {
