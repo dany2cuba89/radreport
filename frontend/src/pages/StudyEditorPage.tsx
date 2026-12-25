@@ -140,6 +140,8 @@ export function StudyEditorPage() {
 
   // Ref for current user ID
   const currentUserIdRef = useRef<string | null>(null);
+  // Última modalidad vista para limpiar la plantilla al cambiarla
+  const lastModalityRef = useRef<string | null>(null);
 
   // Load current user role and ID
   useEffect(() => {
@@ -199,18 +201,8 @@ export function StudyEditorPage() {
   const currentBodyPart = watch("body_part");
   const templateId = watch("template_id");
   const filteredTemplates = useMemo(
-    () => {
-      const base = templates.filter((t) => t.modality === currentModality);
-      // Ensure currently selected template is always in the list (even if modality changed)
-      if (templateId) {
-        const selected = templates.find((t) => t.id === templateId);
-        if (selected && !base.some((t) => t.id === templateId)) {
-          return [selected, ...base];
-        }
-      }
-      return base;
-    },
-    [templates, currentModality, templateId, templateSearch]
+    () => templates.filter((t) => t.modality === currentModality),
+    [templates, currentModality]
   );
 
   // Get selected patient info for display (when editing)
@@ -226,15 +218,20 @@ export function StudyEditorPage() {
     return patients.find((p) => p.id === patientId) || null;
   }, [patients, isEditing, loadedPatient, watch("patient_id")]); // watch() estable en deps
 
-  // Reset template when modality changes
+  // Reset template whenever the selected modality actually changes
   useEffect(() => {
-    if (selectedTemplate && selectedTemplate.modality !== currentModality) {
-      setSelectedTemplate(null);
-      setValue("template_id", null);
-      setValue("sections", []);
-      setTemplateSearch("");
+    if (!currentModality) return;
+    if (lastModalityRef.current === null) {
+      lastModalityRef.current = currentModality;
+      return;
     }
-  }, [currentModality, selectedTemplate, setValue]);
+    if (lastModalityRef.current === currentModality) return;
+    lastModalityRef.current = currentModality;
+    setSelectedTemplate(null);
+    setValue("template_id", null);
+    setValue("sections", []);
+    setTemplateSearch("");
+  }, [currentModality, setValue]);
 
   // Watch reviewer_id changes from form and update state for UI
   useEffect(() => {
@@ -277,6 +274,7 @@ export function StudyEditorPage() {
     if (study.patient) {
       setLoadedPatient(study.patient);
     }
+    lastModalityRef.current = study.modality;
     reset({
       accession_number: study.accession_number,
       patient_id: study.patient_id,
@@ -340,10 +338,15 @@ export function StudyEditorPage() {
     }
   };
 
-  const loadPreviousStudies = async (patientId: string) => {
+  const loadPreviousStudies = async (patientId: string, modality?: string) => {
     setPreviousLoading(true);
+    setPreviousStudies([]);
     try {
-      const res = await studyService.getStudies({ patient_id: patientId, limit: 8 });
+      const res = await studyService.getStudies({
+        patient_id: patientId,
+        limit: 8,
+        ...(modality ? { modality } : {}),
+      });
       const items: StudyResponse[] = res.items || [];
       setPreviousStudies(items.filter((s) => s.id !== id));
     } catch {
@@ -399,10 +402,10 @@ export function StudyEditorPage() {
   // Cargar estudios previos cuando cambia el paciente
   const watchedPatientId = watch("patient_id");
   useEffect(() => {
-    if (isEditing && watchedPatientId) {
-      loadPreviousStudies(watchedPatientId);
+    if (isEditing && watchedPatientId && currentModality) {
+      loadPreviousStudies(watchedPatientId, currentModality);
     }
-  }, [watchedPatientId, isEditing]);
+  }, [watchedPatientId, isEditing, currentModality]);
 
   // Load study if editing
   const studyLoadedRef = useRef<string | null>(null);
@@ -447,7 +450,13 @@ export function StudyEditorPage() {
                 ? new Date(hasTimezone ? serverUpdatedAt : `${serverUpdatedAt}Z`).getTime()
                 : 0;
               if (draft?.values && draftTime > serverTime) {
+                const draftModality = draft.values.modality || study.modality;
+                lastModalityRef.current = draftModality;
                 reset({ ...draft.values });
+                const draftTemplate = draft.values.template_id
+                  ? availableTemplates.find((template) => template.id === draft.values.template_id) || null
+                  : null;
+                setSelectedTemplate(draftTemplate);
                 if (Array.isArray(draft.values.sections)) {
                   setValue("sections", draft.values.sections);
                 }
@@ -461,11 +470,8 @@ export function StudyEditorPage() {
           }
           window.setTimeout(() => { hydratedDraftRef.current = true; }, 0);
 
-          // Cargar comentarios internos y estudios previos del paciente
+          // Cargar comentarios internos (los estudios previos los gestiona el efecto de paciente/modalidad)
           loadComments();
-          if (study.patient_id) {
-            loadPreviousStudies(study.patient_id);
-          }
         } catch (error) {
           toast.error("Error cargando estudio");
           navigate("/studies");
@@ -1141,6 +1147,11 @@ export function StudyEditorPage() {
             <span className="flex items-center gap-2 text-sm font-semibold text-slate-900">
               <Archive size={17} className="text-primary-600" />
               Estudios previos del paciente
+              {currentModality && (
+                <span className="inline-flex items-center rounded-full bg-primary-50 px-2 py-0.5 text-xs font-semibold text-primary-700">
+                  {currentModality}
+                </span>
+              )}
               {!previousLoading && (
                 <span className="inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-600">
                   {previousStudies.length}
@@ -1401,7 +1412,6 @@ export function StudyEditorPage() {
                       {templates.map((t) => (
                         <option key={t.id} value={t.id}>
                           {t.name}
-                          {t.id === templateId && t.modality !== currentModality && " ⚠ modalidad distinta"}
                         </option>
                       ))}
                     </optgroup>
