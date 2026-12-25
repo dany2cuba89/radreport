@@ -2411,3 +2411,34 @@ Los siguientes UUID se revisaron y no requirieron modificación en esta tanda: `
 7. **AIUM Practice Parameter — Abdomen or Retroperitoneum (2026).** Se usa como referencia complementaria para alcance y documentación de abdomen y riñones. https://www.aium.org/resources/practice-parameters/abdomen-or-retroperitoneum
 
 **Límites:** esta revisión del catálogo no valida por sí sola la calidad de adquisición, la competencia del operador ni los informes clínicos reales. Los protocolos históricos permanecen inactivos; no se reactiva ningún paraguas por el hecho de haber sido revisado.
+
+## Tanda 89 — separación de ecografía de partes blandas y corrección de plantilla contaminada
+
+La revisión crítica posterior al inventario 528 detectó que la Tanda 88 había dejado activa una plantilla que seguía agrupando indicaciones distintas. Se corrige la clasificación por pregunta clínica y técnica, sin afirmar que todos los casos de partes blandas sean intercambiables.
+
+### Cambios en US
+
+- **Se desactiva** `1689107a-26fd-4b6d-abc1-a6831392527a` — «Ecografía Partes Blandas Genérica (Masa, Absceso, Hematoma, Cuerpo Extraño, Lipoma, Hernia, Ganglión)». Era un paraguas activo que mezclaba objetivos y maniobras incompatibles como plantilla única.
+- **Se refocaliza** `27450fa5-f446-486f-bda2-d98c8141d96b` como «Ecografía de Masa Superficial de Partes Blandas»: caracterización morfológica de una masa, relación con fascia y estructuras vecinas, dimensiones, compresibilidad y Doppler; ya no enumera hernia, absceso, hematoma ni cuerpo extraño como diagnósticos intercambiables.
+- Se crean cinco protocolos independientes:
+  - `a1d4f6c8-2b30-4e91-8a72-5c6d7e8f9012` — Colección/absceso de partes blandas.
+  - `b2e5a7d9-3c41-4f02-9b83-6d7e8f901234` — Hematoma de partes blandas.
+  - `c3f6b8e0-4d52-4013-ac94-7e8f90123456` — Detección y localización de cuerpo extraño.
+  - `d4a7c9f1-5e63-4124-bda5-8f9012345678` — Hernia de pared abdominal/región inguinal con evaluación dinámica.
+  - `e5b8d0a2-6f74-4235-ceb6-90123456789a` — Quiste ganglionar/ganglión.
+- Se mantienen separadas las plantillas específicas existentes para partes blandas cervicales y regiones musculoesqueléticas; no se sustituyen por estos protocolos.
+
+### Fuentes externas contrastadas
+
+1. **AIUM Practice Parameter for the Performance of the Musculoskeletal Ultrasound Examination (2023).** Para masas superficiales especifica evaluación en ejes ortogonales, dimensiones, relación con fascia y estructuras vecinas, compresibilidad y Doppler; para cuerpos extraños describe artefactos, reacción inflamatoria y localización respecto a estructuras adyacentes. https://onlinelibrary.wiley.com/doi/10.1002/jum.16228
+2. **ACR Appropriateness Criteria — Soft Tissue Masses (2022).** La ecografía o radiografía son apropiadas como imagen inicial de una masa superficial; la masa profunda requiere un enfoque distinto y la RM suele ser apropiada tras estudios iniciales no diagnósticos. https://acsearch.acr.org/docs/69434/Narrative/
+3. **AIUM Practice Parameter for the Performance of an Ultrasound Examination of the Abdomen and/or Retroperitoneum (revisión 2026).** Para sospecha de hernia de pared abdominal exige documentar defecto, contenido y relación anatómica; Valsalva y cambios de posición pueden ayudar a demostrar hernia y reducibilidad. https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jum.70430
+4. **Wagner et al., Ultrasound of Soft Tissue Masses and Fluid Collections (2019).** Revisión de masas y colecciones superficiales, con énfasis en los diagnósticos diferenciales y el riesgo de confundir hematoma con tumor. https://pubmed.ncbi.nlm.nih.gov/30928084/
+
+### Corrección de integridad de datos en CR
+
+- `547ab5f3-0ed2-4ce9-9042-d946199d6c5b` — «Angiografía Selectiva de Carótidas»: los textos heredados de `defaults.Hallazgos`, `defaults.Impresión Diagnóstica` y `defaults.Recomendaciones` contenían contenido de flebografía/mielografía, pese a que las secciones estructuradas describían arteriografía carotídea. Se alinearon los cuatro `defaults` con sus secciones de angiografía. No se cambió la indicación ni se añadió una recomendación terapéutica.
+
+### Estado de la tanda
+
+Cinco UUID nuevos activos; un UUID paraguas pasa a inactivo; una plantilla focal se refina. La separación responde a diferencias en la pregunta clínica, adquisición dinámica y criterios de documentación. Las referencias respaldan los elementos técnicos descritos, pero no constituyen certificación institucional ni validación prospectiva.
