@@ -541,3 +541,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - CT renal multifásica: cotejo ACR masa renal indeterminada y Bosniak v2019; caracterización de realce por fases y clasificación Bosniak solo para lesiones quísticas.
 - Las cinco plantillas ya tenían cuatro secciones específicas y `defaults: {}`; se registran `REVISADA_SIN_CAMBIOS_T189` y se añade regresión. Validación final independiente/aprobación institucional siguen en **0/425**; CI no ejecutado.
 - Fuentes: ACR *Acute Onset Flank Pain—Suspicion of Stone Disease* (https://acsearch.acr.org/docs/69362/Narrative/); ACR *Acute Nonlocalized Abdominal Pain* (https://acsearch.acr.org/docs/69467/Narrative/); ACR *LI-RADS CT/MRI* (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS); ACR *Screening, Locoregional Assessment, and Surveillance of Pancreatic Ductal Adenocarcinoma* (https://acsearch.acr.org/docs/3099847/Narrative); ACR *Indeterminate Renal Mass* (https://acsearch.acr.org/docs/69367/Narrative/).
+
+
+
+### Actualización tras Tanda 190 (2026-12-25)
+- Segunda pasada semántica: **172/425**; pendientes: **253/425**.
+- CR 117/117, CT **10/64**, DX 5/5, NM 37/37 y PT 3/3 completadas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- CCTA: revisión SCCT 2026 y CAD-RADS 2.0; se confirma separación frente a CAC y TAVI, con evaluación segmentaria, carga de placa y limitaciones.
+- CAC: revisión de consenso EACVI/ASE/ASNC/SCCT/SCMR; adquisición sin contraste ECG-sincronizada y Agatston; no estimar estenosis ni excluir placa no calcificada.
+- TAVI/TAVR: revisión ACR 2023 y consenso SCCT/ESCR; plano anular, área/perímetro, alturas coronarias y accesos iliofemorales; sin asignar prótesis/vía de acceso automáticamente.
+- Colono-TC: revisión C-RADS 2023 y versión ACR vigente; limpieza/distensión por segmento, categorías y límites por calidad técnica.
+- TC-mielografía: se corrige técnica para exigir revisión previa, contraste intratecal aprobado, distribución homogénea, cortes finos y posiciones/reconstrucciones adecuadas; se aclara que complementa la mielografía fluoroscópica y no equivale a TC simple.
+- Fuentes: SCCT CCTA 2026 (https://www.journalofcardiovascularct.com/article/S1934-5925%2826%2900480-6/fulltext); CAD-RADS 2.0 (https://www.jacc.org/doi/full/10.1016/j.jcmg.2022.07.002); EACVI/ASE/ASNC/SCCT/SCMR non-invasive coronary imaging recommendations (https://www.journalofcardiovascularct.com/article/S1934-5925%2822%2900074-0/fulltext); ACR Preprocedural Planning for TAVR 2023 (https://www.jacr.org/article/S1546-1440%2823%2900608-7/pdf); SCCT/ESCR TAVI CT consensus (https://pmc.ncbi.nlm.nih.gov/articles/PMC7160220/); ACR C-RADS (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/C-RADS); C-RADS 2023 update (https://pubmed.ncbi.nlm.nih.gov/38289209/); ACR–ASNR–SPR Myelography/Cisternography parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64).
+- Se añadieron pruebas T190. Validación independiente final/aprobación institucional permanecen en **0/425**; CI no ejecutado.
