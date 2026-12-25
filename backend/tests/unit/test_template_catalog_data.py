@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 420
-    assert len(ids) == len(set(ids)) == 420
+    assert len(records) == 418
+    assert len(ids) == len(set(ids)) == 418
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 420
+    assert len(records) == 418
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -496,6 +496,21 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
     assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
 
 
+def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    nm_ids = {item["id"] for item in json.loads((CATALOG_DIR / "nm.json").read_text(encoding="utf-8"))}
+    pt_ids = {item["id"] for item in json.loads((CATALOG_DIR / "pt.json").read_text(encoding="utf-8"))}
+
+    # FDG oncology/infection have one canonical PT definition each; SSTR DOTATATE is PET, not NM/SPECT.
+    assert "f1a0c005-0001-4000-8000-000000000002" not in by_id
+    assert "f1a0c007-0001-4000-8000-000000000003" not in by_id
+    assert "f1a0c007-0001-4000-8000-000000000001" not in nm_ids
+    assert "f1a0c007-0001-4000-8000-000000000001" in pt_ids
+    assert by_id["1550dbac-e2ce-4851-9f5b-56ad66e03c7f"]["modality"] == "PT"
+    assert by_id["2993652e-77c9-46cf-8a94-76dc3ded711c"]["modality"] == "PT"
+    assert by_id["f1a0c007-0001-4000-8000-000000000001"]["modality"] == "PT"
+
+
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
@@ -504,8 +519,8 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "dx": (5, 5),
         "mg": (10, 10),
         "mr": (76, 76),
-        "nm": (40, 40),
-        "pt": (2, 2),
+        "nm": (37, 37),
+        "pt": (3, 3),
         "us": (106, 106),
     }
     for modality, (total, active) in expected.items():
