@@ -1494,24 +1494,7 @@
     "body_part": "PARTES BLANDAS PÉLVICAS",
     "version": "1.0",
     "description": "Caracterización local de masas profundas de partes blandas de pelvis/cintura pelviana, extensión a compartimentos musculares, hueso y paquetes neurovasculares. No sustituye RM de cadera/articulación sacroilíaca ni protocolos de recto, ginecológicos o urológicos.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM dirigida a la región de interés con T1 y T2 multiplanares, secuencias sensibles a líquido con supresión grasa/STIR, DWI/ADC y T1 con supresión grasa antes/después de gadolinio cuando esté indicado. Cobertura que incluya lesión completa y relaciones anatómicas; extender según sospecha. Registrar estudios previos, crecimiento, cirugía, biopsia y tratamiento. Para masas superficiales, considerar ecografía/radiografía como estudio inicial según contexto; la RM caracteriza masas profundas o indeterminadas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Lesión: compartimento anatómico y músculo de origen, profundidad respecto a fascia, dimensiones en tres ejes, márgenes, señal T1/T2, grasa, sangre, matriz mixoide, calcificación (mejor caracterizada con radiografía/TC), necrosis, realce, restricción y edema. Describir relación con hueso (médula/cortical), articulaciones, nervios y vasos, desplazamiento/invasión, planos fasciales y satélites. Ganglios solo si incluidos y relevantes. Diferenciar hallazgos de tumor, inflamación, hematoma y colección; señalar limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Caracterización de masa profunda [sitio, dimensiones, compartimento y relación fascial], rasgos [ ], extensión local [ ], relación neurovascular/ósea [ ]. Diagnóstico específico solo cuando patrón característico; en caso contrario, diferencial y grado de sospecha sin asignar histología."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si sospecha de sarcoma, completar evaluación local y derivar a equipo especializado antes de biopsia o cirugía; la trayectoria de biopsia debe planificarse con el equipo que realizará el tratamiento definitivo. No recomendar biopsia percutánea indiscriminada ni resección no planificada. Correlacionar con radiografía/TC si matriz mineralizada."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -1662,7 +1645,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, fecha e identificación de RM basal (primera RM asociada al diagnóstico histológico) y RM inmediatamente previa, calidad con PI-QUAL v2 si se usa, protocolo T2/DWI/ADC ± DCE validado. Para aplicar PRECISE v2 se requiere calidad diagnóstica mínima (PI-QUAL ≥4); si la calidad no permite evaluación fiable, asignar PRECISE X y explicar la limitación, sin forzar puntuación 1–5. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
+        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, fecha e identificación de RM basal (primera RM asociada al diagnóstico histológico) y RM inmediatamente previa, calidad con PI-QUAL v2 si se usa, protocolo T2/DWI/ADC ± DCE validado. Para aplicar PRECISE v2 se requiere calidad diagnóstica mínima (PI-QUAL v2 2 o 3 (preferiblemente 3)); si la calidad no permite evaluación fiable, asignar PRECISE X y explicar la limitación, sin forzar puntuación 1–5. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
         "order": 0
       },
       {
