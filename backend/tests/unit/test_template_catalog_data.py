@@ -1852,3 +1852,34 @@ def test_tanda_172_esophagrams_limb_length_mastoid_and_femur_guardrails():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+def test_tanda_173_fistula_sialography_hsg_and_shoulder_protocol_guardrails():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    fistula = by_id["06c3d27d-87a5-45ad-a4e9-ac47e37c0f70"]
+    sialography = by_id["27ad66c1-05cb-4697-98a7-6f28286da1ce"]
+    hsg = by_id["2bd7920e-6fa6-41a0-875e-12eeae8a3793"]
+    ac = by_id["b02eeb2d-7d3f-4b7c-ad83-6aaf43389064"]
+    shoulder = by_id["fba69f10-3f15-4a06-820d-fe12433d3819"]
+    fistula_text = " ".join(s["placeholder"] for s in fistula["sections"]).lower()
+    assert "sepsis no controlada" in fistula_text and "trayecto ciego" in fistula_text
+    assert "fístulas perianales" in fistula["sections"][3]["placeholder"].lower()
+    sialography_text = " ".join(s["placeholder"] for s in sialography["sections"]).lower()
+    assert "sialadenitis aguda" in sialography_text and "ecografía suele ser primera evaluación" in sialography_text
+    assert "no establecen por sí solos sjögren" in sialography["sections"][2]["placeholder"].lower()
+    hsg_text = " ".join(s["placeholder"] for s in hsg["sections"]).lower()
+    assert "días 7–11" in hsg_text and "embarazo" in hsg_text and "intravasación" in hsg_text
+    assert "espasmo" in hsg["sections"][2]["placeholder"].lower()
+    assert "10–15°" in ac["sections"][0]["placeholder"]
+    assert "alexander" in ac["sections"][0]["placeholder"].lower()
+    assert "no rutinarias" in ac["sections"][0]["placeholder"].lower()
+    assert "dos proyecciones ortogonales" in shoulder["sections"][0]["placeholder"].lower()
+    assert "no forzar movimiento" in shoulder["sections"][0]["placeholder"].lower()
+    for item in (fistula, sialography, hsg, ac, shoulder):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
