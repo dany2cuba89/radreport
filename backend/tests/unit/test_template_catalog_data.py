@@ -1473,3 +1473,36 @@ def test_tanda_158_hemangioma_and_bone_scans_follow_acr_snmmI_scope_and_acquisit
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+
+
+def test_tanda_159_renal_dynamic_and_dmsa_scintigraphy_follow_acr_snmmI_eanm_scope():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    renogram = by_id["e21a6a10-9c3d-4a5b-8f21-001000000004"]
+    dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]
+
+    reno_tech = renogram["sections"][0]["placeholder"].lower()
+    reno_findings = renogram["sections"][1]["placeholder"].lower()
+    reno_impression = renogram["sections"][2]["placeholder"].lower()
+    assert "mag3 preferente" in reno_tech and "filtración glomerular" in reno_tech
+    assert "f+10 sentado" in reno_tech and "f+20" in reno_tech
+    assert "postmicción/upright" in reno_findings
+    assert "no diagnosticar obstrucción por t½ aislado" in reno_impression
+    assert "no emitir conclusión diurética" in reno_impression
+    assert "no mezclar aquí un estudio acei/captopril" in reno_tech
+
+    dmsa_tech = dmsa["sections"][0]["placeholder"].lower()
+    dmsa_findings = dmsa["sections"][1]["placeholder"].lower()
+    dmsa_impression = dmsa["sections"][2]["placeholder"].lower()
+    dmsa_recommendations = dmsa["sections"][3]["placeholder"].lower()
+    assert "2–4 h" in dmsa_tech and "hasta 24 h" in dmsa_tech
+    assert "spects selectivo" in dmsa_tech or "spect selectivo" in dmsa_tech
+    assert "media geométrica" in dmsa_findings
+    assert "al menos 6 meses" in dmsa_impression
+    assert "no utilizar dmsa como estudio inicial rutinario" in dmsa_recommendations
+    assert "no demuestra por sí solo reflujo" in dmsa_impression
+
+    for item in (renogram, dmsa):
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
