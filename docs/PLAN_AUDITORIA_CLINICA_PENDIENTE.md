@@ -2,33 +2,30 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 74.
+Última actualización: Tanda 75.
 
 ## Estado global
 
-- Definiciones hardcoded: **515**.
-- Activas: **392**.
-- Inactivas/históricas: **123**.
-- UUID únicos: **515**.
-- UUID con revisión individual documentada: **355**.
-- Pendientes de revisión individual: **160**.
+- Definiciones hardcoded: **516**.
+- Activas: **385**.
+- Inactivas/históricas: **131**.
+- UUID únicos: **516**.
+- UUID con revisión individual documentada: **368**.
+- Pendientes de revisión individual: **148**.
 
-«Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase. Los UUID históricos inactivos se conservan y también requieren trazabilidad cuando corresponda.
+«Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
 
 ## Corregido
 
-- Catálogo oficial hardcoded en ocho JSON; SQL reservado a plantillas personalizadas.
-- UUID históricos conservados; no se reciclan identificadores.
-- Cuatro secciones estables por plantilla: `technique`, `findings`, `impression`, `recommendations`.
-- Tandas clínicas 1–74 documentadas con decisiones y fuentes en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-- Separación de protocolos neuromusculares, vasculares, obstétricos, pediátricos, cardíacos, pélvicos, angiográficos, venográficos, intervencionistas y contrastados.
-- Tanda 74: retirada de tres plantillas paraguas de intervencionismo; corrección de contaminación de placeholders de TIPS y vertebro/cifoplastia; retirada de duplicados contaminados de biopsia y drenaje; separación CPRE/PTC/colangiografía intraoperatoria y HSG/SIS/HyCoSy.
+- Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
+- UUID históricos conservados y estructura de cuatro secciones por plantilla.
+- Tandas 1–75 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 74: procedimientos intervencionistas y colangiografía separados; SIS/HyCoSy diferenciados de HSG; placeholders TIPS/vertebroplastia corregidos.
+- Tanda 75: duplicados GI fluoroscópicos retirados; enema, gastroduodenal y esofagograma depurados; tránsito oral de intestino delgado separado de enteroclisis.
 
 ## Pendientes por UUID
 
-La lista se calcula comparando los ocho JSON con los UUID documentados en la auditoría. No se infiere revisión por nombre, modalidad o similitud.
-
-### CR — 96 pendientes
+### CR — 84 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
 - `a4f2514d-2c9f-4b4c-acb7-c61dd72cb897` — Radiografía Simple de Abdomen (Erecto y Decúbito)
 - `f8887bce-2bc5-4740-8de2-f27a5fe3f3c1` — Radiografía Simple de Abdomen Decúbito Supino
@@ -45,9 +42,6 @@ La lista se calcula comparando los ocho JSON con los UUID documentados en la aud
 - `ca505a56-2d59-4ce7-94b2-029638d9df97` — Cistografía Miccional / Retrógrada
 - `a83bd84f-ce0e-46e1-86c9-54a17ddbc38c` — Radiografía de Clavícula
 - `deee4639-7a1f-49cc-97fe-f8cf9e3ca139` — Radiografía de Codo (AP, Lateral, Oblicuas)
-- `711aec2d-7c10-4b78-a186-736f61161039` — Enema Opaco (Colon por Enema)
-- `e9a123ef-5120-406b-bb9b-d587d5fb6481` — Enema Opaco / Colon por Enema (Simple / Doble Contraste / Transoperatorio)
-- `35b42790-627d-4296-adfb-b51c72a3d891` — Enema Opaco / Colon por Enema (Simple/Doble Contraste)
 - `64c5bc31-85bf-4613-92dd-098635f67fda` — Radiografía Simple Columna (Cervical, Dorsal, Lumbar, Dorsolumbar, Lumbosacra, Total, Odontoides) (inactiva/histórica)
 - `50db81bc-5a0b-4bc2-ad0d-0d93ad4cd9f1` — Radiografía de Columna Total (Escaneograma)
 - `de7e5593-4f8a-44be-bea3-e7235f9ff63d` — Radiografía de Columna Cervical Flexión-Extensión
@@ -67,12 +61,6 @@ La lista se calcula comparando los ocho JSON con los UUID documentados en la aud
 - `fffd6534-e808-4224-97a6-2cbfa3e0bfc5` — Radiografía de Articulación Esternoclavicular
 - `8072a324-1d28-4e55-a099-a5f87b2fbfaf` — Radiografía de Esternón (Lateral y Oblicua)
 - `4f9eb2dc-1e8c-4943-8514-695f4b0f9e6a` — Radiografía de Esternón (Lateral y Oblicua)
-- `abcf4316-0b8a-4ee9-a6aa-cd61799a7bd0` — Gastroduodenal (Simple / Doble Contraste / Hipotónica / Bajo Pantalla TV)
-- `e4744e28-be82-4529-947f-282f86d3a950` — Gastroduodenal (Tránsito Estómago y Duodeno)
-- `d24cb619-87f6-4480-993a-ef5ad16509f8` — Gastroduodenal (Tránsito Estómago/Duodeno Simple/Doble Contraste)
-- `3948e695-fc22-4144-966f-b59887220691` — Esofagograma (Simple / Doble Contraste / Bajo Pantalla TV)
-- `b9f6ef2a-6e3c-4f4f-b04c-d3442b0e59d8` — Esofagograma (Tránsito Esofágico Simple/Doble Contraste)
-- `c7f022ec-27e1-45aa-800f-2923e2d57c41` — Esofagograma (Tránsito Esofágico)
 - `b11defb6-6efd-45dc-94b6-7865633c79b3` — Radiografía Simple Extremidad (Hombro, Codo, Muñeca, Mano, Rodilla, Tobillo, Pie, Dedo, Clavícula, Escápula, Mortise, Túnel) (inactiva/histórica)
 - `c26861eb-d456-4af9-bef0-05107c8939cd` — Radiografía de Extremidad (AP y Lateral) - Genérica
 - `a201d5f4-bf87-4ab1-ad4e-a75e99519675` — Radiografía de Extremidad para Longitud (Escaneograma)
@@ -83,9 +71,6 @@ La lista se calcula comparando los ocho JSON con los UUID documentados en la aud
 - `cce02fb9-1044-40f5-97e3-52ecfeb0aa98` — Radiografía de Brazo / Húmero (AP y Lateral)
 - `3df016d0-2f95-467b-96e7-73f30cf54f79` — Biopsia Percutánea (TAC / US / RMN guiada) - Órgano / Lesión
 - `a8c9523a-1dc2-46f5-8786-a520052a4c25` — Drenaje Percutáneo (Absceso / Colección / Biliar / Nefrostomía / Toracostomía / Biliar Interno/Externo)
-- `6c457c6c-d2ec-44d6-9cbf-a6224573e839` — Tránsito Intestinal / Enteroclisis / Enterograma (Simple / Doble Contraste 6h / Hidrosoluble)
-- `7f6fefef-9425-41ff-990b-8fa6985f8c44` — Tránsito Intestinal (Enteroclisis/Enterograma)
-- `330cf28c-0590-48de-b3ab-47e34c3705a9` — Tránsito Intestinal / Enteroclisis / Enterograma
 - `45345550-177d-42a5-b132-5cda1601f625` — Mamografía Bilateral (CC y MLO) / Unilateral / Estereotáctica con BAAF (inactiva/histórica)
 - `fdb6d6da-f951-4a1c-a931-9ffb0de3de5a` — Radiografía de Mandíbula (AP, Lateral, Towne)
 - `42744721-14fd-4c0b-bb54-d1f8246eaa91` — Radiografía de Mano (AP, Oblicua)
@@ -208,8 +193,6 @@ La lista se calcula comparando los ocho JSON con los UUID documentados en la aud
 
 ## Pendientes de validación técnica
 
-- Ejecutar pruebas automatizadas en un entorno con dependencias configuradas.
-- Ejecutar build del backend/frontend.
-- Verificar carga real del catálogo y comportamiento del selector.
-- Verificar migración en entorno de prueba.
+- Ejecutar pytest, build y pruebas de integración del selector.
+- Verificar migración Alembic en entorno de prueba.
 - No se ha ejecutado merge ni despliegue.
