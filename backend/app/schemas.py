@@ -147,6 +147,7 @@ class TemplateResponse(TemplateBase):
     id: UUID
     version: str
     is_active: bool
+    is_builtin: bool = False
     created_by: Optional[UUID] = None
     created_at: datetime
     updated_at: datetime

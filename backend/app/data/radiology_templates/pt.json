@@ -1,0 +1,197 @@
+[
+  {
+    "name": "PET/CT con 18F-FDG para Oncología",
+    "modality": "PT",
+    "id": "1550dbac-e2ce-4851-9f5b-56ad66e03c7f",
+    "body_part": "PET-CT",
+    "version": "1.0",
+    "description": "PET/CT con 18F-FDG para indicaciones oncológicas: estadificación, reestadificación, evaluación de respuesta y planificación cuando proceda. No es plantilla para infección/inflamación ni para otros radiotrazadores PET.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Documentar neoplasia conocida/sospechada, histología si disponible, pregunta clínica y objetivo [diagnóstico/estadificación/reestadificación/respuesta/planificación]. Registrar tratamientos y fechas (quimioterapia, inmunoterapia, radioterapia, cirugía, factores estimulantes de colonias), estudios basales/comparativos, peso, talla, glucemia, ayuno (habitualmente ≥4–6 h), actividad neta FDG, hora de inyección y tiempo de captación (objetivo estandarizado cercano a 60 min; registrar valor real). Documentar cobertura [cuerpo entero/vertex-muslos/territorial], posición, equipo, actividad por peso si protocolo lo requiere, CT [baja dosis para corrección/localización o diagnóstica con/sin contraste], reconstrucción, corrección de atenuación, imágenes no corregidas y calidad/co-registro. Mantener condiciones comparables en controles; no imponer actividad, glucemia ni cobertura universal."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir distribución fisiológica y hallazgos por región. Para cada lesión relevante: localización anatómica precisa, tamaño y correlato CT, intensidad/patrón de captación y SUV/SUL cuando sea técnicamente válido; identificar lesiones diana/no diana y enfermedad nueva. Documentar ganglios, lesiones extranodales, médula ósea y hallazgos incidentales/diferenciales. En respuesta, comparar con basal y registrar método/criterios apropiados (p. ej., PERCIST para tumores sólidos seleccionados; Deauville/Lugano solo en linfoma y contexto indicado). Consignar artefactos, actividad fisiológica, inflamación, cambios postratamiento y discrepancias PET-CT. Revisar PET corregido y no corregido."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Conclusión dirigida a la pregunta oncológica: distribución y extensión metabólica [ ], comparación [ ], lesiones nuevas o cambios [ ]. Asignar estadio o categoría de respuesta solo si la neoplasia y el protocolo permiten aplicar un sistema validado; nombrar el sistema y sus limitaciones. La captación FDG no equivale a histología y puede ser baja/ausente en tumores poco ávidos o lesiones pequeñas; la ausencia de captación no excluye enfermedad."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Sugerir correlación anatómica, seguimiento o toma de muestra solo si el hallazgo puede cambiar manejo y la indicación lo justifica. Si se recomienda biopsia, identificar la lesión accesible y relevante, sin asumir que la de mayor SUV sea siempre la óptima. Evitar intervalos universales de control y recomendaciones automáticas de tratamiento. En respuesta seriada, procurar misma técnica, equipo/protocolo y condiciones temporales respecto al tratamiento."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Neoplasia/indicación [ ], histología y estado clínico [ ], pregunta [diagnóstico/estadificación/reestadificación/respuesta/planificación]. Tratamientos previos/actuales y fechas [quimioterapia/inmunoterapia/radioterapia/cirugía/G-CSF u otros]. Estudios comparativos [fecha y modalidad]. Peso [ ], talla [ ], glucemia [ ], ayuno [ ], FDG actividad administrada y residual para actividad neta [ ], vía/sitio de inyección y posible extravasación [ ], hora [ ], captación [ ] min. Para cuantificación, documentar normalización SUVbw/SUL, calibración y reconstrucción cuantitativa armonizada si disponible. Cobertura [vertex-muslos/cuerpo entero/regional], posición [ ], equipo [ ], CT [baja dosis/diagnóstica, con/sin contraste], reconstrucción y corrección de atenuación [ ], disponibilidad de PET no corregido [ ], calidad y co-registro [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución fisiológica [ ]. Por región/órgano: lesiones [localización precisa, número, tamaño CT, patrón/intensidad FDG, SUVmax/SUVpeak/SUL si válido], ganglios [estación/tamaño/captación], enfermedad extranodal [ ], médula ósea [ ], hallazgos incidentales/diferenciales [ ]. Lesiones diana/no diana [ ] y nuevas [ ]. Comparación con basal [fecha/protocolo] y cambios [ ]. Si respuesta, criterio aplicado [PERCIST 1.0 / Deauville-Lugano para linfoma / otro validado para tumor] y parámetros requeridos [ ]. PERCIST: SULpeak de lesión diana y referencia hepática/mediastínica, umbrales y condiciones técnicas completas; no aplicar Deauville fuera de linfoma ni PERCIST sin cumplir requisitos de comparabilidad. Para cuantificación seriada, misma normalización, equipo/reconstrucción armonizada, intervalo de captación y condiciones de preparación; documentar desviaciones. Revisar CT, PET corregido/no corregido, artefactos, cambios postratamiento e inflamación.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Conclusión respecto a [pregunta clínica]: enfermedad metabólicamente [no identificable / presente / progresiva / en respuesta / indeterminada] en [localización y extensión]. Comparación [ ]. Estadio/categoría [solo si aplicable], sistema utilizado [ ] y limitaciones [ ]. No equiparar captación con histología ni excluir enfermedad en tumores poco ávidos, lesiones pequeñas o regiones limitadas. No comparar cambios de SUV/SUL como respuesta si difieren trazador, intervalo de captación, preparación, calibración o reconstrucción de forma que invalide la cuantificación.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación/biopsia/imagen adicional/control [solo si cambia manejo y está justificado]. Si se propone biopsia, identificar lesión accesible y relevante, no necesariamente la de SUV máximo. Para evaluación seriada, mantener técnica y condiciones comparables y documentar intervalo respecto al tratamiento. No prescribir terapia ni calendario universal desde el informe.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "PET/CT con 18F-FDG para Infección e Inflamación",
+    "modality": "PT",
+    "id": "2993652e-77c9-46cf-8a94-76dc3ded711c",
+    "body_part": "PET-CT",
+    "version": "1.0",
+    "description": "PET/CT con 18F-FDG para sospecha o evaluación de infección e inflamación, incluida fiebre/inflamación de origen desconocido y procesos focales. No es una plantilla oncológica ni admite otros radiotrazadores.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Documentar pregunta clínica, foco/territorio sospechado, duración y evolución, fiebre, CRP/VSG y otros datos relevantes sin asumir umbrales diagnósticos. Registrar hemocultivos/microbiología, cirugía/trauma/procedimientos recientes, prótesis/dispositivos, diabetes/glucemia, inmunosupresión, vacunación reciente y tratamientos con antibióticos, glucocorticoides o inmunomoduladores (fármaco, dosis y fechas). Ayuno ≥6 h según protocolo; glucemia previa y preparación especial si sospecha cardíaca: ayuno prolongado 12–24 h y dieta rica en grasa/baja en carbohidratos, con cumplimiento documentado. Registrar FDG actividad neta, hora, intervalo (mínimo habitual 60 min; prolongado según indicación), cobertura [vertex-muslos/cuerpo entero/focal; incluir pies si sospecha en extremidades inferiores], CT [baja dosis/diagnóstica, con/sin contraste], equipo, reconstrucción, PET corregido/no corregido y calidad. La preparación y adquisición se adaptan a indicación, paciente y protocolo local."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir distribución fisiológica y focos anómalos por localización anatómica, patrón [focal/difuso/linear/vascular/periprotésico], intensidad visual, extensión y correlato CT. Documentar tejidos blandos, hueso, articulaciones, vasos, prótesis/injertos, colecciones y posibles focos a distancia. Revisar imágenes PET no corregidas en presencia de metal/prótesis y la co-registración PET-CT. Considerar causas infecciosas, inflamatorias no infecciosas, neoplásicas, reparación postquirúrgica/traumática y captación fisiológica/reactiva. SUV es complementario; no hay umbral universal que confirme infección."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [favorece infección / favorece inflamación no infecciosa / indeterminado / sin foco metabólico identificable] en [sitio], con extensión [ ]. Describir diagnóstico diferencial y correlación anatómica/clínica. No atribuir etiología solo por intensidad/SUV; un estudio negativo no excluye infección de bajo metabolismo, pequeña, tratada o técnicamente limitada. Si el estudio fue focal, no afirmar ausencia de enfermedad fuera del campo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con microbiología, laboratorio, exploración, evolución y estudios anatómicos. Si se identifica foco accesible y el resultado puede modificar manejo, sugerir muestreo dirigido o estudio específico; no indicar antibióticos, cirugía ni biopsia automáticamente. En sospecha de infección protésica/vascular, integrar criterios clínicos y pruebas específicas. Si hubo glucocorticoides, antibióticos, cirugía reciente o preparación cardíaca subóptima, explicitar el posible impacto y limitaciones."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Pregunta clínica y sospecha [ ], territorio/foco [ ], duración/evolución [ ], fiebre [ ], CRP/VSG/leucocitos [ ], microbiología/cultivos [ ]. Antecedentes: cirugía/trauma/procedimientos recientes [fecha], prótesis/injerto/dispositivo [ ], neoplasia/tratamiento reciente [ ], vacunación [sitio/fecha], inmunosupresión [ ]. Antibióticos/glucocorticoides/inmunomoduladores [fármaco, dosis, inicio y duración]. Diabetes y glucemia [ ]. Ayuno [ ] h; si sospecha cardíaca, dieta alta en grasa/baja en carbohidratos y ayuno prolongado [cumplimiento]. FDG actividad neta [ ], hora [ ], captación [ ] min. Intervalo inyección-adquisición mínimo habitual ≥60 min; considerar alrededor de 90 min o imágenes tardías para vasculitis, sarcoidosis cardíaca o endocarditis según indicación/protocolo. Registrar duración exacta y condiciones comparables en estudios seriados. Cobertura [vertex-muslos/cuerpo entero/focal], incluir pies si sospecha de extremidad inferior. CT [baja dosis/diagnóstica, con/sin contraste], equipo/reconstrucción, PET corregido y no corregido [ ], calidad/co-registro [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución fisiológica [ ]. Focos [localización precisa, patrón focal/difuso/lineal/vascular/periprotésico, extensión, intensidad visual y SUV si se informa, correlato CT]. Describir tejidos blandos, hueso/articulaciones, vasos, prótesis/injertos, colecciones y focos a distancia. Comparar con CT/RM/PET previos y tratamientos. En implantes metálicos revisar PET no corregido para artefactos de atenuación. Hallazgos diferenciales: infección, inflamación estéril, neoplasia, reparación postquirúrgica/traumática o captación fisiológica. Limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [favorece infección / favorece inflamación no infecciosa / indeterminado / sin foco metabólico identificable] en [localización], con extensión [ ]. Correlación anatómica [ ]. No concluir infección por SUV aislado ni excluirla por estudio negativo si lesión pequeña, bajo metabolismo, tratamiento previo, preparación inadecuada o cobertura limitada. Diagnóstico diferencial [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con cultivos/microbiología, CRP/VSG, exploración y evolución. Considerar muestreo dirigido o modalidad específica si el hallazgo es accesible y cambiaría manejo. En prótesis/injerto vascular, integrar criterios y pruebas específicas. Explicitar impacto potencial de glucocorticoides, antibióticos, cirugía reciente o supresión miocárdica inadecuada. No indicar tratamiento ni control con intervalo fijo. En sospecha de infección de injerto/endoprótesis vascular, CTA es la modalidad anatómica inicial; si es negativa/equívoca y persiste sospecha, completar con imagen nuclear. En los primeros 4 meses posquirúrgicos, preferir leucocitos autólogos marcados con SPECT/CT cuando estén disponibles; la FDG-PET/CT puede realizarse, pero la captación positiva requiere especial cautela por inflamación estéril. Desde los 4 meses puede ser útil FDG-PET/CT, sin asumir que toda captación periprotésica equivale a infección.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "PET/TC de Receptores de Somatostatina (68Ga / 64Cu-DOTATATE)",
+    "modality": "PT",
+    "id": "f1a0c007-0001-4000-8000-000000000001",
+    "body_part": "ONCOLOGÍA NEUROENDOCRINA",
+    "version": "1.0",
+    "description": "Estudio PET dirigido a expresión de receptores de somatostatina en tumores neuroendocrinos; modalidad preferente frente a gammagrafía SPECT con In-111 pentetreótido cuando está disponible y es apropiada.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "PET/TC con trazador SSTR [68Ga-DOTATATE / 64Cu-DOTATATE u otro aprobado]. Registrar actividad, hora de administración, intervalo hasta adquisición, cobertura, preparación, glucemia si procede, contraste y estudios comparativos. Documentar tratamiento con análogos de somatostatina y su intervalo respecto al estudio."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Correlacionar con TC/RM y, si existe, FDG-PET. No asignar Krenning de SPECT a PET sin aclarar el método. Si se cuantifica SUV, documentar trazador, intervalo inyección-adquisición, equipo/reconstrucción y método; los SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables. La comparación seriada requiere condiciones técnicas comparables."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos compatibles con enfermedad [SSTR-positiva / heterogénea / sin expresión demostrable] en [sitios], con extensión [ ]. La captación apoya expresión del blanco terapéutico, pero no sustituye histología ni gradación tumoral."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con anatomía, histología, grado y contexto clínico. Si se considera PRRT, valorar elegibilidad en equipo multidisciplinario y conforme al protocolo terapéutico vigente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "PET/TC con trazador SSTR [68Ga-DOTATATE / 64Cu-DOTATATE u otro aprobado]. Registrar actividad, hora de administración, intervalo hasta adquisición, cobertura, preparación, glucemia si procede, contraste y estudios comparativos. Para un objetivo de 60 min, documentar ventana real: 55–75 min para 68Ga-DOTATATE y 45–90 min para 64Cu-DOTATATE; 64Cu puede requerir mayor tiempo por posición y reconstrucción/protocolo ajustados a su menor fracción de positrones. Documentar tratamiento con análogos de somatostatina y su intervalo respecto al estudio.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Señalar captación fisiológica en proceso uncinado pancreático y posibles falsos positivos en inflamación, fractura/cicatrización, meningioma, bazo accesorio y otros tejidos SSTR-positivos. Correlacionar con TC/RM y, si existe, FDG-PET. Puede describirse puntuación Krenning adaptada a PET si se declara explícitamente el método y órgano de referencia; no equipararla sin más a la puntuación histórica de gammagrafía SPECT.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos compatibles con enfermedad [SSTR-positiva / heterogénea / sin expresión demostrable] en [sitios], con extensión [ ]. La captación apoya expresión del blanco terapéutico, pero no sustituye histología ni gradación tumoral. Los SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables; no inferir respuesta/progresión cuantitativa al cambiar de trazador.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con anatomía, histología, grado y contexto clínico. Si se considera PRRT, valorar elegibilidad en equipo multidisciplinario y conforme al protocolo terapéutico vigente. En comparaciones seriadas, utilizar el mismo trazador, equipo/configuración, reconstrucción, intervalo de captación y método VOI cuando sea posible; si cambian, explicitar que los SUV no son directamente comparables.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  }
+]

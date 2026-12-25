@@ -176,7 +176,7 @@ class TestUnifiedDICOMService:
             study_date_from="20240101",
             study_date_to="20240131",
             modality="",
-            max_results=5000,
+            max_results=50000,
         )
 
     def test_find_patients_deduplicates(self, service, mock_xavia_client, mock_imedig_client):

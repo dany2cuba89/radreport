@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Ortopantomografía (Panorámica)",
+    "modality": "DX",
+    "id": "252520e0-810c-4b2e-913c-8b553252751b",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Ortopantomografía digital para evaluación panorámica dentomaxilofacial; no sustituye radiografías intraorales dirigidas ni estudios tridimensionales cuando estén clínicamente indicados.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ortopantomografía digital según protocolo validado del equipo. Registrar indicación clínica, equipo/protocolo cuando sea pertinente, posicionamiento, cooperación, artefactos y cobertura. Centrar plano medio sagital y alinear el plano de referencia conforme a las instrucciones del fabricante; utilizar el posicionador/mordedor y documentar errores de colocación. No fijar kVp, mA, tiempo de barrido ni colimación como valores universales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir dentición y piezas presentes/ausentes, erupción, retenciones, terceros molares y relación con el conducto mandibular o seno maxilar solo cuando sean evaluables. Revisar maxilar, mandíbula, región dentoalveolar, porciones visibles de senos maxilares y cóndilos incluidos. Registrar lesiones focales, alteraciones óseas y limitaciones por superposición, movimiento o posicionamiento. La panorámica no sustituye periapicales para detalle dentoalveolar ni CBCT cuando se requiere localización tridimensional.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Resumir los hallazgos dentarios y maxilofaciales relevantes, con localización. Explicitar si el estudio es limitado. No inferir vitalidad pulpar, histología ni ausencia de caries incipiente o patología periapical pequeña a partir de una panorámica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La indicación debe basarse en historia médica y odontológica, examen clínico y revisión de imágenes previas. No usar como cribado de rutina ni repetir por calendario fijo; aplicar ALARA/ALADA y evitar CBCT si la radiografía 2D responde la pregunta clínica. Correlacionar con exploración clínica odontológica. Solicitar proyecciones intraorales dirigidas o CBCT únicamente si la pregunta clínica persiste y el resultado puede modificar el manejo; no recomendar CBCT ni controles seriados de rutina.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radiografía Periapical Diagnóstica (Pieza Sintomática)",
+    "modality": "DX",
+    "id": "a318c600-0c80-422b-a85c-b1baee8ab841",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Radiografía intraoral periapical dirigida a una pieza o región dentoalveolar concreta; no agrupa bitewing ni radiografía oclusal.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografía intraoral periapical dirigida a la pieza [número] y región periapical. Registrar técnica [paralelismo / bisectriz si no es posible el paralelismo], receptor y posicionador, proyección, calidad, cobertura del ápice y posibles distorsiones/superposiciones. Ajustar exposición al equipo, receptor y paciente; no incluir como alternativas bitewing u oclusal en esta plantilla.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir pieza [número], corona/restauraciones, raíces y conductos visibles, espacio del ligamento periodontal, lámina dura y región periapical. Localizar y medir radiolucencias/esclerosis cuando sea posible; describir relación con dientes vecinos y estructuras anatómicas. Señalar ápice no incluido, angulación inadecuada o limitaciones. No asignar histología (p. ej., granuloma/quiste) ni inferir vitalidad pulpar a partir de la imagen.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos radiográficos en pieza [número]: [sin alteración periapical visible / ensanchamiento del ligamento periodontal / radiolucidez periapical / otro], con localización y extensión. Integrar con clínica; no afirmar diagnóstico pulpar definitivo solo por radiografía.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, exploración, pruebas de sensibilidad pulpar, percusión y evaluación periodontal. Considerar CBCT de campo pequeño solo si la evaluación clínica y las radiografías 2D no resuelven una pregunta relevante; no prescribir tratamiento ni seguimiento fijo.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radiografía Periapical de Control Endodóntico",
+    "modality": "DX",
+    "id": "d99b501b-6241-453f-9736-bf059f314ede",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Radiografía periapical comparativa para evaluación posoperatoria/evolutiva de una pieza con tratamiento endodóntico; no incluye bitewing ni oclusal.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografía intraoral periapical de la pieza tratada [número], procurando reproducir la proyección, angulación y geometría de estudios previos. Registrar fecha del tratamiento y de la imagen comparativa, receptor/posicionador, calidad, cobertura de ápices y limitaciones. Esta plantilla corresponde a control periapical; no sustituir por bitewing u oclusal.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Comparar con estudios previos: longitud, densidad y homogeneidad aparente de la obturación por conducto; región apical, espacio periodontal y lámina dura; presencia, tamaño y evolución de radiolucidez periapical; cambios óseos y restauración coronal visibles. Describir reabsorción, perforación o fractura solo si hay signos demostrables. Una radiografía 2D no excluye por sí sola fractura radicular ni enfermedad persistente.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Evaluación radiográfica de pieza [número]: [hallazgos compatibles con evolución favorable / lesión persistente / cambios progresivos / estudio no concluyente], comparada con [fecha]. No declarar éxito clínico ni curación completa sin correlación clínica y seguimiento.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas y examen endodóntico. El intervalo de control depende del diagnóstico, síntomas, evolución y criterio clínico; no imponer 6–12 meses como pauta universal. Considerar CBCT de campo pequeño si persisten signos/síntomas o la radiografía periapical es inconclusa y el resultado puede cambiar la conducta. No indicar antibióticos de rutina.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Ortopantomografía para Dentición Mixta / Erupción",
+    "modality": "DX",
+    "id": "5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Ortopantomografía para valoración indicada de desarrollo y erupción en dentición mixta; no es estudio cefalométrico ni control seriado rutinario.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ortopantomografía digital en paciente con dentición mixta, indicada por evaluación clínica del desarrollo/erupción o planificación específica. Registrar motivo, etapa de dentición, equipo/protocolo, posicionamiento, cooperación, artefactos y cobertura. Alinear y centrar al paciente conforme a las instrucciones del fabricante. No fijar parámetros de exposición universales ni añadir proyecciones intraorales que no se hayan realizado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir piezas temporales y permanentes presentes, gérmenes dentarios visibles, secuencia/estado eruptivo, trayectoria y posición, retenciones, agenesias o supernumerarios sospechados, asimetrías y relación con raíces vecinas cuando sea evaluable. Describir hallazgos óseos y limitaciones. No clasificar con fiabilidad la relación esquelética sagital/transversal ni medir maloclusión a partir de una panorámica; la cefalometría es un estudio separado cuando está indicada.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos de desarrollo y erupción dentaria: [acordes / alterados / indeterminados] para la etapa clínica, con piezas y localización específicas. Identificar retención, desviación eruptiva u otras alteraciones visibles; no inferir maloclusión esquelética ni diagnóstico ortodóncico completo.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con examen odontopediátrico/ortodóncico. La frecuencia de nuevas imágenes depende de etapa de desarrollo, riesgo, hallazgos y cambios clínicos; no recomendar repetición automática a 12–18 meses. Añadir periapical u oclusal dirigida solo ante pregunta clínica específica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Radiografía Interproximal (Bitewing) para Caries / Cresta Alveolar",
+    "modality": "DX",
+    "id": "9a5a150a-9df7-431f-aa7f-80d19dacefed",
+    "body_part": "DENTAL",
+    "version": "1.0",
+    "description": "Radiografía intraoral de aleta de mordida para evaluación de caries proximales y nivel óseo crestal; no sustituye radiografía periapical.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografías intraorales de aleta de mordida [horizontales / verticales] según indicación clínica y evaluación periodontal. Registrar regiones y piezas incluidas, receptor/posicionador, alineación del haz, contactos interproximales, calidad y artefactos. Ajustar exposición al equipo y paciente; no combinar periapicales en esta plantilla.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir superficies coronarias proximales evaluables, radiolucencias compatibles con caries y su extensión radiográfica, restauraciones/sobrecontornos y nivel óseo crestal por región. Especificar contactos superpuestos, zonas no incluidas y limitaciones. Las bitewings no evalúan adecuadamente ápices ni sustituyen radiografías periapicales cuando se requiere esa información; no inferir pulpitis, absceso o enfermedad periapical.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos en radiografías bitewing: [sin lesión proximal visible / radiolucencia compatible con lesión de caries en ... / pérdida ósea crestal en ... / otro]. Precisar región, superficie y extensión; la profundidad radiográfica no determina por sí sola cavitación ni actividad.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con inspección clínica y riesgo individual de caries/periodontitis. La frecuencia de imágenes se individualiza según historia, hallazgos y riesgo; no indicar controles a intervalos fijos. CBCT no está indicada para detección de caries.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "content_v2"
+  }
+]

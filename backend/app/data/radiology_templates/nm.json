@@ -1,0 +1,2339 @@
+[
+  {
+    "name": "Gammagrafía de Perfusión Miocárdica SPECT/TC (Estrés/Reposo, Protocolo de 2 Días)",
+    "modality": "NM",
+    "id": "5095d0fa-109b-4c5d-a8c9-0a20fc2fcf0f",
+    "body_part": "CARDÍACA",
+    "version": "1.0",
+    "description": "Perfusión miocárdica SPECT/TC con protocolo de dos días; la viabilidad metabólica por FDG y la ventriculografía MUGA se informan por separado.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "SPECT/TC de perfusión miocárdica con protocolo de dos días; secuencia, estrés, trazador, actividades y parámetros técnicos documentados."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir defectos de perfusión, reversibilidad, extensión/severidad, función ventricular, calidad y datos del estrés."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Perfusión [normal / anormal / indeterminada] con localización, extensión y correlación funcional."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación clínica y cardiovascular según hallazgos; sin decisiones terapéuticas automáticas."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 2 días con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar día y secuencia [estrés primero / reposo primero], actividad de cada administración, tipo de estrés y agente, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Registrar preparación preprueba según el agente y protocolo vigente: consumo de cafeína/estimulantes y última ingesta, medicación cardiovascular/antianginosa y ajustes prescritos, diabetes/glucemia cuando aplique, embarazo/lactancia cuando pertinente y antecedentes de convulsiones o condiciones de cautela/contraindicación. Documentar selección individual del método de estrés, cambios de agente/modalidad, motivo de terminación precoz y eventos adversos; no indicar suspensiones de fármacos ni restricciones universales desde la plantilla. Documentar equipo, adquisición ECG-gateada, corrección de atenuación/posicionamiento, reconstrucción y calidad. Ajustar actividad y protocolo a cámara, paciente y protocolo validado local; no usar dosis fijas universales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad y artefactos [movimiento / atenuación / actividad extracardíaca / ninguno]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad entre estrés y reposo. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional en reposo y/o postestrés según gating y calidad. Método de estrés finalmente utilizado, motivo de cambio o terminación precoz y eventos adversos [ ]. ECG/estrés: síntomas, capacidad funcional, FC, TA, respuesta cronotrópica, arritmias y cambios ST [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Perfusión [normal / defecto reversible / fijo / mixto / indeterminada] en [territorio/segmentos], de extensión [ ] y severidad [ ]. Función ventricular [ ] con FEVI [ ]%. Hallazgos de alto riesgo [presentes/ausentes/no evaluables]: [ ]. Integrar imágenes con datos clínicos y estrés; no equiparar defecto fijo automáticamente a infarto sin historia/ECG u otra correlación.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, ECG, probabilidad clínica y estudios previos. Recomendar evaluación adicional solo según patrón, riesgo global y contexto; no convertir un valor aislado de SDS o porcentaje de isquemia en indicación automática de coronariografía/revascularización. Si la pregunta es viabilidad metabólica, utilizar el protocolo específico de perfusión/FDG.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:21:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía de Perfusión Miocárdica SPECT/TC (Estrés/Reposo, Protocolo de 1 Día)",
+    "modality": "NM",
+    "id": "6faa8471-71a6-4a78-912c-ca2cb23c1fdc",
+    "body_part": "CARDÍACA",
+    "version": "1.0",
+    "description": "Perfusión miocárdica SPECT/TC en protocolo de un día, incluyendo estrategia estrés-primero con reposo opcional cuando sea técnicamente y clínicamente apropiado.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "SPECT/TC de perfusión miocárdica de un día; registrar estrategia de adquisición, estrés, trazador, actividades y parámetros técnicos."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir calidad, defectos, reversibilidad si existe fase de reposo, scores, función ventricular y respuesta al estrés."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Perfusión [normal / anormal / indeterminada], con alcance de las fases realmente adquiridas."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación clínica; completar reposo u otra modalidad solo si la calidad o los hallazgos lo requieren."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 1 día con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar estrategia [estrés primero con reposo opcional / reposo-estrés], tipo de estrés [ejercicio / farmacológico], agente, actividad y hora de cada administración, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Registrar preparación preprueba según el agente y protocolo vigente: consumo de cafeína/estimulantes y última ingesta, medicación cardiovascular/antianginosa y ajustes prescritos, diabetes/glucemia cuando aplique, embarazo/lactancia cuando pertinente y antecedentes de convulsiones o condiciones de cautela/contraindicación. Documentar selección individual del método de estrés, cambios de agente/modalidad, motivo de terminación precoz y eventos adversos; no indicar suspensiones de fármacos ni restricciones universales desde la plantilla. Documentar equipo, ECG-gating, corrección de atenuación/posicionamiento, reconstrucción y calidad. La actividad y secuencia dependen de cámara, paciente, conteo y protocolo validado; no fijar dosis universales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad y artefactos [ ]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad estrés/reposo si se adquirieron ambas fases. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional si gating técnicamente adecuado. Registrar también método de estrés finalmente utilizado, motivo de cambio o terminación precoz y eventos adversos. Datos de estrés: síntomas, capacidad funcional, FC, TA, arritmias y cambios ECG [ ]. Si solo se adquirió estrés, declarar explícitamente que no existe comparación de reposo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Perfusión [normal / defecto reversible / fijo / mixto / indeterminada] en [territorio/segmentos], extensión [ ], severidad [ ]. FEVI [ ]% y función regional [ ]. Integrar perfusión, función, artefactos y datos clínicos; un estudio estrés-only normal debe cumplir criterios técnicos y funcionales apropiados. No inferir cicatriz o viabilidad solo por defecto fijo aislado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación, síntomas, ECG y estudios previos. Si el estrés-only es no concluyente por artefactos, calidad o hallazgos discordantes, considerar imágenes de reposo u otra modalidad según criterio del especialista. Evitar umbrales aislados que dicten automáticamente angiografía o revascularización.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:21:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Ventriculografía Nuclear MUGA/ERNA (Reposo y Estrés por Ejercicio, si indicado)",
+    "modality": "NM",
+    "id": "b9d8ded0-c916-45ed-896c-7772a8bde803",
+    "body_part": "CARDÍACA",
+    "version": "1.0",
+    "description": "Cuantificación de función ventricular mediante angiografía radionúclida de equilibrio con eritrocitos marcados; el estrés es una adquisición funcional separada y no un estudio de perfusión.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "ERNA/MUGA con eritrocitos marcados y adquisición ECG-gateada; documentar protocolo de reposo y estrés solo si realizado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Informar FEVI, función global/regional, calidad, ritmo y respuesta al estrés si adquirida."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Función ventricular por ERNA con FEVI [ ]%; limitaciones y respuesta al estrés si procede."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con modalidad anatómica/funcional según la pregunta clínica."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angiografía radionúclida de equilibrio (ERNA/MUGA) con eritrocitos autólogos marcados con 99mTc por método [in vivo / modificado in vivo / in vitro]. Adquisición ECG-gateada en reposo y, solo si está indicada, tras ejercicio [modalidad/carga]. Registrar actividad, calidad del marcaje, ritmo y estabilidad ECG, número de frames por ciclo [16–32], colimador, proyección LAO óptima para separar ambos ventrículos, vistas adicionales, duración/conteo y software de análisis. Registrar FC/TA basal, durante estrés y recuperación, síntomas y arritmias. No describir defectos de perfusión ni aplicar criterios SPECT MPI.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad, ritmo y porcentaje de latidos rechazados [ ]. FEVI [ ]% en reposo y [ ]% postestrés si adquirido; método/ROI y reproducibilidad [ ]. Volúmenes ventriculares si el método los proporciona. Motilidad regional/global [ ]. Función del VD [si evaluada]. Comparación con estudio previo [fecha, modalidad, equipo y FEVI] solo si metodológicamente comparable. Limitaciones por arritmia, movimiento, conteo o separación ventricular [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Función sistólica ventricular izquierda [conservada / reducida / indeterminada] con FEVI [ ]% por ERNA. Respuesta al ejercicio [aumento / sin cambio / descenso] de [ ] puntos, si se realizó. Describir alteraciones regionales observadas sin atribuir isquemia coronaria por MUGA aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecocardiografía/RM y contexto clínico. La ERNA de estrés es una indicación selectiva; no sustituye SPECT/PET de perfusión para evaluar isquemia. Si el objetivo es vigilancia de cardiotoxicidad, utilizar plantilla de seguimiento cardio-oncológico y comparar medidas seriadas compatibles.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Ventriculografía Nuclear MUGA/ERNA para Seguimiento Cardio-Oncológico",
+    "modality": "NM",
+    "id": "96105748-052c-4a31-96a0-04267577b17a",
+    "body_part": "CARDÍACA / CARDIO-ONCOLOGÍA",
+    "version": "1.0",
+    "description": "Evaluación seriada de FEVI mediante ERNA/MUGA cuando esté clínicamente indicada, principalmente si TTE no es diagnóstica y CMR no está disponible o está contraindicada; no constituye primera línea universal de vigilancia.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "ERNA/MUGA en reposo para evaluación seriada; documentar indicación, método, calidad y tratamiento cardiotóxico."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "FEVI actual y comparación técnicamente válida con estudios previos, incluyendo modalidad, fecha y diferencia absoluta."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Evolución de la FEVI [estable / disminuida / aumentada / no comparable] y limitaciones."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integración con cardio-oncología y modalidad de referencia; no decidir terapia oncológica desde la plantilla."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "ERNA/MUGA en reposo para seguimiento de función ventricular durante o después de tratamiento potencialmente cardiotóxico. Registrar fármaco(s), dosis acumulada, fechas/ciclos, factores de riesgo, indicación y modalidad previa. Documentar eritrocitos marcados con 99mTc, método de marcaje, actividad, calidad, ECG-gating (16–32 frames), proyección LAO óptima, vistas, equipo, software y método de cálculo. Registrar si TTE fue no diagnóstica/no factible y CMR no está disponible/está contraindicada, o el motivo clínico documentado para ERNA; TTE y CMR se prefieren para vigilancia cuando son adecuadas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "FEVI actual [ ]%, fecha [ ], calidad y limitaciones [ ]. FEVI previa [ ]% en [fecha] por [misma modalidad / modalidad diferente]; diferencia absoluta [ ] puntos porcentuales. Describir volúmenes y motilidad regional si disponibles. Ritmo, latidos rechazados, calidad del marcaje y reproducibilidad [ ]. Tratamiento oncológico, dosis acumulada y biomarcadores relevantes [si disponibles]. No extrapolar umbrales entre modalidades ni comparar estudios técnicamente no equivalentes.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Comparación seriada: FEVI [estable / disminuida / aumentada / no comparable], cambio absoluto [ ] puntos. Función sistólica [ ]. El hallazgo debe interpretarse con síntomas, biomarcadores, modalidad de referencia y definición institucional/guía vigente de disfunción relacionada con terapia oncológica; la imagen aislada no decide continuar, suspender o modificar quimioterapia.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar descenso relevante de FEVI o nueva disfunción al equipo de cardio-oncología/oncología para evaluación integrada. Confirmar discordancias con ecocardiografía de calidad o CMR según disponibilidad. Mantener la misma modalidad y método para seguimiento cuando sea posible; no imponer calendario, umbral de suspensión ni tratamiento desde la plantilla.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía de Pool Sanguíneo Hepático con Eritrocitos Autólogos Marcados (Hemangioma)",
+    "modality": "NM",
+    "id": "6e3a4ca7-5272-4579-8c7d-941e38a576af",
+    "body_part": "HEPÁTICO/ESPLÉNICO",
+    "version": "1.0",
+    "description": "Pool sanguíneo hepático con eritrocitos autólogos marcados con 99mTc para caracterización funcional de hemangioma; requiere fase dinámica inicial y adquisición tardía de pool, con SPECT/TC cuando aporte localización. No es gammagrafía de coloide hepatoesplénica.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Eritrocitos autólogos marcados con 99mTc; registrar método, actividad, calidad de inyección, fase dinámica inicial y adquisiciones tardías (30–120 min o más según lesión/protocolo), con SPECT/TC si indicado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir lesión por segmento/tamaño, fase dinámica, llenado tardío progresivo y correlato anatómico SPECT/TC; consignar tiempo y limitaciones."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón típico, no típico o indeterminado para hemangioma; ausencia de patrón típico no caracteriza ni excluye por sí sola la lesión."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación multimodal; no recomendar biopsia automática ni concluir negatividad si la adquisición tardía fue insuficiente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administrar eritrocitos autólogos marcados con 99mTc IV; documentar método de marcaje (preferentemente in vitro cuando esté disponible y validado), actividad real, hora, sitio y calidad de inyección. Adquirir fase dinámica angiográfica sobre hígado (aprox. 1–2 s/frame durante 60 s) si el protocolo la incluye; después imágenes planares de pool sanguíneo tardías, habitualmente entre 30–120 min, prolongables según llenado y tamaño de lesión (en lesiones grandes puede requerirse adquisición muy tardía, incluso hasta 24 h). Registrar proyecciones, tiempos exactos, posición, equipo y SPECT/TC [región/cobertura] cuando indicado, especialmente para lesiones pequeñas o de localización incierta. No fijar actividad ni tiempos como universales; seguir protocolo validado y adaptar a paciente/equipo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lesión objetivo: segmento/localización anatómica [ ], tamaño en imagen anatómica [ ] mm y correlato ecográfico/TC/RM [ ]. Fase dinámica: vascularidad inicial [baja / aumentada / otra]. Pool tardío: llenado progresivo centrípeto [presente/ausente], grado y concordancia temporal con el pool sanguíneo; documentar tiempo de adquisición y si el llenado es completo o parcial. SPECT/TC: correspondencia exacta de la captación con la lesión y relación con estructuras vecinas [ ]. Otras lesiones [ ]. Señalar lesión no visualizada, pequeño tamaño, tiempo insuficiente o artefactos como limitaciones; no considerar una fase tardía demasiado precoz como prueba concluyente de ausencia de llenado.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [típico / no típico / indeterminado] para hemangioma en [segmento], según la combinación de fase dinámica y llenado tardío progresivo del pool. Correlación anatómica [ ]. Si no se demuestra el patrón característico, el estudio no caracteriza por sí solo la lesión ni excluye hemangioma.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecografía, TC multifásica o RM según contexto y disponibilidad. SPECT/TC puede mejorar la localización de lesiones pequeñas. No recomendar biopsia automáticamente; integrar riesgo, caracterización multimodal y decisión del equipo tratante. Si el tiempo de adquisición tardía fue insuficiente, explicitarlo y no emitir conclusión categórica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Pulmonar V/Q (Planar y/o SPECT)",
+    "modality": "NM",
+    "id": "e5a34f2d-ff6b-441f-a165-5b4c4fef095c",
+    "body_part": "PULMONAR",
+    "version": "1.0",
+    "description": "Evaluación de ventilación y perfusión pulmonar mediante imágenes planares y/o SPECT; informar según patrón y extensión de discordancia, no con categorías de probabilidad obsoletas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ventilación (preferentemente Technegas si disponible) y perfusión con 99mTc-MAA IV; registrar actividad, vía, secuencia, adquisiciones planares/SPECT, radiografía/TC correlativa, calidad y limitaciones. Si una fase no se realiza, declarar estudio incompleto y explicar el motivo."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir por pulmón, lóbulo y segmento la distribución de ventilación y perfusión. Defectos de perfusión [localización, forma, extensión] con ventilación [conservada/alterada]: mismatch [sí/no]. Defectos concordantes y reverse mismatch [localización]. Correlación con Rx/TC [ ]. Calidad y limitaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Para SPECT: criterios EANM tricotómicos. Para planar: categoría probabilística PIOPED II/PISA-PED o estándar local validado. No aplicar criterios V/Q cuando falta una fase."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integrar con probabilidad clínica y modalidad. Si no diagnóstico o discordante, considerar otra prueba según contexto. No indicar anticoagulación ni tratamiento automáticamente desde la plantilla."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ventilación con [99mTc-Technegas / 99mTc-DTPA aerosol / 133Xe / 81mKr] y perfusión con 99mTc-MAA IV. Registrar trazadores, actividades, vía, orden, intervalo, proyecciones (planar/SPECT), cobertura, posición, reconstrucción y calidad. Technegas suele preferirse cuando está disponible, especialmente en EPOC; justificar el aerosol alternativo según protocolo. Documentar radiografía de tórax reciente y TC previa si disponible. En embarazo, individualizar reducción de actividad/tiempos y considerar perfusión-only o evitar TC de baja dosis si SPECT es definitivo. Tras 99mTc-MAA, documentar instrucciones de interrupción de lactancia conforme a regulación local (habitualmente 12 h); no aplicar esa instrucción automáticamente a ventilación-only. No llamar V/Q completo si falta una fase.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir por pulmón, lóbulo y segmento la distribución de ventilación y perfusión. Defectos de perfusión [localización, forma, extensión] con ventilación [conservada/alterada]: mismatch [sí/no]. Defectos concordantes y reverse mismatch [localización]. Correlación con Rx/TC [ ]. Calidad y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Interpretar según adquisición: V/Q SPECT [positivo / negativo / no diagnóstico] para TEP con criterios EANM (mismatch de al menos un segmento o dos subsegmentos, de morfología vascular); reportar un único defecto subsegmentario mismatch, pero no considerarlo suficiente por sí solo para cumplir criterio diagnóstico. Para planar, usar categorías probabilísticas PIOPED II/PISA-PED u otro estándar validado por el servicio; no aplicar umbrales tricotómicos de SPECT al planar. Si falta ventilación, no emitir conclusión V/Q ni clasificar mismatch.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con probabilidad clínica y modalidad. Si no diagnóstico o discordante, considerar otra prueba según contexto. No indicar anticoagulación ni tratamiento automáticamente desde la plantilla.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:25:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Pulmonar V/Q SPECT/TC (TEP)",
+    "modality": "NM",
+    "id": "a5fe6c5c-422e-4c69-a00d-bd5f7042fb3d",
+    "body_part": "PULMONAR",
+    "version": "1.0",
+    "description": "V/Q SPECT/TC con clasificación tricotómica basada en discordancia segmentaria; TC de baja dosis como correlación anatómica, no angio-TC.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "V/Q SPECT/CT con Technegas o aerosol 99mTc-DTPA y perfusión 99mTc-MAA; documentar actividades, secuencia, TC de baja dosis, cobertura, reconstrucción y radiografía correlativa. TC de baja dosis no equivale a CTPA."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "En SPECT, describir defectos de perfusión por segmento y su correspondencia con ventilación: mismatch, match o reverse mismatch. Precisar forma periférica en cuña y distribución vascular; número de segmentos/subsegmentos. TC de baja dosis: [correlato pulmonar/pleural/óseo]. Artefactos y limitaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Clasificación tricotómica EANM para SPECT: positivo, negativo o no diagnóstico; un único mismatch subsegmentario se informa, pero no cumple por sí solo el umbral diagnóstico."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con probabilidad clínica y evolución. Si resultado no diagnóstico, seleccionar prueba complementaria según contexto; la TC de baja dosis no sustituye CTPA."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ventilación con [99mTc-Technegas / 99mTc-DTPA aerosol] y perfusión con 99mTc-MAA IV. Registrar actividad, vía, orden, intervalo, SPECT y TC de baja dosis, cobertura, posición, reconstrucción, calidad y estudios anatómicos correlativos. Technegas suele preferirse cuando está disponible, especialmente en EPOC. Documentar radiografía de tórax reciente; distinguir TC de baja dosis de CTPA. En embarazo, individualizar reducción de actividad y considerar omitir TC de baja dosis si SPECT es concluyente. Tras 99mTc-MAA, registrar instrucciones locales de lactancia (habitualmente interrupción temporal de 12 h).",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "En SPECT, describir defectos de perfusión por segmento y su correspondencia con ventilación: mismatch, match o reverse mismatch. Precisar forma periférica en cuña y distribución vascular; número de segmentos/subsegmentos. TC de baja dosis: [correlato pulmonar/pleural/óseo]. Artefactos y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TEP [positivo / negativo / no diagnóstico] según criterios EANM: positivo si existe mismatch de al menos un segmento o dos subsegmentos con distribución vascular; negativo si perfusión normal, defectos match/reverse mismatch o mismatch no vascular; no diagnóstico si alteraciones extensas no específicas. Describir y localizar un único mismatch subsegmentario, pero aclarar que aislado no alcanza el umbral diagnóstico EANM.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con probabilidad clínica y evolución. Si resultado no diagnóstico, seleccionar prueba complementaria según contexto; la TC de baja dosis no sustituye CTPA.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:25:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Perfusión Pulmonar Urgente (Q-only; Ventilación Diferida si Procede)",
+    "modality": "NM",
+    "id": "276a9c64-f2cc-4843-b186-462a3dd806d4",
+    "body_part": "PULMONAR",
+    "version": "1.0",
+    "description": "Protocolo de perfusión sin ventilación inicial; no equiparar automáticamente a V/Q completo. Aplicar criterios de perfusión-only validados y documentar Rx correlativa.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Perfusión-only con 99mTc-MAA IV; registrar actividad, adquisición, cobertura, radiografía de tórax reciente, razón para omitir/diferir ventilación y si se planifica completar V/Q. Aplicar reducción de dosis y recomendaciones de lactancia según protocolo local."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución de perfusión [normal/defectos], describiendo número, localización segmentaria, morfología y relación con límites pleurales. Correlación con radiografía [normal/anormal y hallazgos] o TC [ ]. Ventilación [no disponible/realizada y resultado]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Perfusión-only según PISAPED/PIOPED II modificado cuando la radiografía correlativa y el protocolo validado lo permitan; no usar criterios de mismatch ni clasificación V/Q si no hay ventilación."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si es posible, completar ventilación o prueba alternativa según probabilidad clínica. No extrapolar resultado de perfusión aislada a V/Q SPECT; integrar con Rx/TC y contexto."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Perfusión pulmonar con 99mTc-MAA IV, actividad [ ], vía, hora, adquisición [planar/SPECT], proyecciones y cobertura [ ]. Ventilación [no realizada / diferida / realizada posteriormente]; si se omite, registrar motivo (p. ej., reducción de dosis en embarazo/pediatría o riesgo de transmisión aérea) y si se prevé completar V/Q. Documentar radiografía de tórax reciente o TC, indicación, embarazo/lactancia, actividad ajustada y limitaciones. Tras 99mTc-MAA, documentar instrucciones locales de interrupción de lactancia (habitualmente 12 h).",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución de perfusión [normal/defectos], describiendo número, localización segmentaria, morfología y relación con límites pleurales. Correlación con radiografía [normal/anormal y hallazgos] o TC [ ]. Ventilación [no disponible/realizada y resultado].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Perfusión-only [normal / anormal según PISAPED o PIOPED II modificado, con radiografía correlativa y protocolo validado / no diagnóstica]. No clasificar como mismatch ni aplicar criterios EANM tricotómicos de V/Q si no se adquirió ventilación. Si la radiografía no está disponible o no permite aplicar el criterio adoptado, declarar indeterminado; no extrapolar categorías probabilísticas de planar V/Q a SPECT Q-only sin validación.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La perfusión-only es una estrategia selectiva (p. ej., embarazo/niñez cuando se prioriza reducción de dosis, o cuando ventilación se omite por riesgo infeccioso); el V/Q combinado suele mejorar la especificidad. Completar ventilación si el resultado no es concluyente y el contexto lo permite, o seleccionar prueba alternativa según probabilidad clínica. Integrar con radiografía/TC y contexto; no indicar anticoagulación automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:25:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Ósea de Cuerpo Entero (Planar ± SPECT/TC Dirigido)",
+    "modality": "NM",
+    "id": "2fe70a1d-4f45-421e-9832-1cf7ee297811",
+    "body_part": "ÓSEA / CUERPO ENTERO",
+    "version": "1.0",
+    "description": "Survey planar de cuerpo entero del esqueleto axial y apendicular para distribución de actividad osteoblástica; vistas focales y SPECT/TC son complementos dirigidos y no sustituyen la cobertura corporal completa.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Survey planar anterior/posterior de esqueleto axial y apendicular, habitualmente 2–4 h tras difosfonato 99mTc; documentar cobertura, actividad, hidratación, micción y complementos focales/SPECT-CT."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución y focos por localización, patrón, intensidad, correlato, cobertura, calidad y limitaciones."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón osteoblástico contextual; sensibilidad reducida en enfermedad predominantemente lítica y especificidad limitada."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación anatómica/funcional dirigida; declarar cobertura incompleta y no recomendar estudios o procedimientos automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, neoplasia/antecedentes, síntomas, trauma/cirugía y estudios previos [ ]. Administrar [99mTc-MDP / 99mTc-HDP / otro difosfonato] IV; registrar actividad real ajustada a paciente, hora, sitio, extravasación y calidad. Imágenes planares tardías de cuerpo entero anterior/posterior habitualmente a las 2–4 h; documentar cobertura de todo el esqueleto axial y apendicular, velocidad/conteo, colimador, matriz y calidad. Hidratación oral según tolerancia/contraindicaciones y micción inmediatamente antes de adquirir imágenes; registrar limitaciones de movilidad, incontinencia o vaciamiento. Vistas focales adicionales [ ]. SPECT/SPECT-CT [no realizado / región, motivo, cobertura y CT de baja dosis o diagnóstica]. Si actividad vesical oscurece pelvis u otra limitación, considerar imágenes adicionales tardías (p. ej. 6–24 h) según pregunta. En pediatría ajustar actividad por peso y ALARA. No fijar dosis/velocidad universal; adaptar a paciente, cámara y protocolo validado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad, cobertura completa y distribución del trazador [ ]. Describir captación axial y apendicular, simetría, focos anormales con localización anatómica precisa, número, intensidad relativa, patrón y correlato en vistas focales/SPECT/TC. Evaluar articulaciones, columna, costillas, pelvis y huesos largos solo si incluidos. Actividad renal/vesical, tejidos blandos, contaminación urinaria, extravasación, artefactos y limitaciones [ ]. En SPECT/TC describir por separado hallazgos funcionales y correlato anatómico. Señalar explícitamente si alguna región no quedó incluida o si la actividad vesical/renal limita la pelvis.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [sin hallazgos sospechosos / foco(s) indeterminado(s) / sugestivo(s) de actividad osteoblástica anormal / patrón difuso], en [localización]. Hallazgos degenerativos/traumáticos [ ]. La gammagrafía refleja perfusión y remodelación osteoblástica, con especificidad limitada; la sensibilidad puede ser reducida en enfermedad predominantemente lítica. Integrar con contexto clínico y modalidad anatómica; no asumir etiología metastásica por captación aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación, tumor primario, tratamiento, estudios anatómicos previos y evolución. Para foco solitario/equívoco, elegir radiografía, TC, RM o SPECT/TC focal según región y pregunta. Si se sospecha enfermedad predominantemente lítica, considerar modalidad más sensible al componente lítico según tumor (p. ej., TC/RM/FDG-PET). Si la cobertura fue incompleta, no afirmar ausencia de enfermedad en el esqueleto no explorado; completar solo si responde a la pregunta clínica. No recomendar marcadores, biopsia ni control en intervalo fijo automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Ósea Regional (Vistas Focales ± SPECT/TC)",
+    "modality": "NM",
+    "id": "1bd4ab07-d5ff-490c-b2d6-1320d90556c8",
+    "body_part": "ÓSEA / REGIONAL",
+    "version": "1.0",
+    "description": "Adquisición planar limitada a una región anatómica concreta, como estudio inicial focal o vistas adicionales de un survey; no equivale a gammagrafía ósea de cuerpo entero, estudio trifásico ni SPECT/TC.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Adquisición planar focal con región y cobertura explícitas; indicar si son vistas adicionales de un survey o estudio regional inicial y documentar SPECT/CT solo si realizado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir exclusivamente la anatomía incluida, localización, patrón, correlato y límites del campo."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Conclusión circunscrita a la región adquirida; no extrapolar a esqueleto no explorado."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Estudio anatómico dirigido o survey corporal solo si responde a la pregunta clínica."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y región anatómica exacta [ ]. Trazador [99mTc-MDP / 99mTc-HDP / otro difosfonato], actividad real, hora/sitio de inyección, extravasación y calidad. Adquisición planar focal [proyecciones], cobertura y tiempo postinyección [ ]; indicar si son vistas complementarias tras survey corporal o estudio regional inicial. Si se requieren varias vistas para cubrir una región extensa, documentar continuidad/solapamiento suficiente. SPECT/SPECT-CT [no realizado / región, motivo y cobertura] como adquisición tomográfica complementaria. Registrar hidratación, micción, comparación anatómica y limitaciones. No describir el protocolo como cuerpo entero si no se adquirió el esqueleto completo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir exclusivamente estructuras incluidas en el campo: distribución, focos de captación, lateralidad, localización anatómica precisa y relación con articulación, cortical, médula o partes blandas. Caracterizar patrón e intensidad relativa y correlación con radiografía/TC/RM. En SPECT/TC precisar ubicación exacta y correlato estructural. Indicar si la región es parcial, qué anatomía quedó fuera y si la adquisición corresponde a vistas focales añadidas a un survey previo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgo regional [sin anomalía significativa / degenerativo / traumático / indeterminado / sospechoso], localizado en [ ]. La captación refleja perfusión/remodelación y no es etiológicamente específica. Conclusión limitada a la anatomía adquirida: un estudio regional aislado no permite afirmar ausencia de enfermedad en el resto del esqueleto.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si el hallazgo es indeterminado, recomendar modalidad anatómica dirigida según la pregunta (radiografía, TC o RM). Si la pregunta requiere estadificación o distribución multifocal de todo el esqueleto, un estudio regional aislado es insuficiente; considerar survey corporal u otra modalidad apropiada. No sugerir biopsia, marcadores, tratamiento ni control fijo automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "id": "e21a6a10-9c3d-4a5b-8f21-001000000002",
+    "name": "Gammagrafía para Divertículo de Meckel (Mucosa Gástrica Ectópica)",
+    "modality": "NM",
+    "body_part": "INTESTINO DELGADO",
+    "version": "1.0",
+    "description": "Detección de mucosa gástrica ectópica funcionante mediante 99mTc-pertecnetato. No localiza por sí misma un episodio de sangrado activo; la gammagrafía con eritrocitos marcados responde a esa pregunta.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo pediátrico/adulto. Documentar ayuno (habitualmente 3–4 h si es posible, sin retrasar una evaluación clínicamente necesaria), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo, que puede interferir). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón), momento y justificación; no es obligatorio ni universal y debe seguir protocolo local. Adquisición dinámica inmediata de flujo (si se realiza) seguida de imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. Documentar limitaciones técnicas y fase realmente adquirida."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o poco después), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador y no debe etiquetarse automáticamente como mucosa ectópica. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa ectópica pequeña/no funcionante o factores técnicos. Precisar si SPECT/CT u otras vistas resolvieron la localización."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica funcionante, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor. No convertir un patrón equívoco o foco tardío aislado en diagnóstico positivo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar micción/vistas adicionales, cambios de posición o SPECT/CT según protocolo. Ante estudio negativo con sospecha clínica persistente, discutir evaluación anatómica u otra estrategia con el equipo tratante; no asumir exclusión del divertículo."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo pediátrico/adulto. Documentar ayuno (habitualmente 3–4 h si es posible, sin retrasar una evaluación clínicamente necesaria), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo, que puede interferir). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón), momento y justificación; no es obligatorio ni universal y debe seguir protocolo local. Adquisición dinámica inmediata de flujo (si se realiza) seguida de imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. Documentar limitaciones técnicas y fase realmente adquirida.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o poco después), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador y no debe etiquetarse automáticamente como mucosa ectópica. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa ectópica pequeña/no funcionante o factores técnicos. Precisar si SPECT/CT u otras vistas resolvieron la localización.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica funcionante, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor. No convertir un patrón equívoco o foco tardío aislado en diagnóstico positivo.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar micción/vistas adicionales, cambios de posición o SPECT/CT según protocolo. Ante estudio negativo con sospecha clínica persistente, discutir evaluación anatómica u otra estrategia con el equipo tratante; no asumir exclusión del divertículo.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:35:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "e21a6a10-9c3d-4a5b-8f21-001000000003",
+    "name": "Gammagrafía de Sangrado Digestivo (Eritrocitos Autólogos Marcados con 99mTc)",
+    "modality": "NM",
+    "body_part": "GASTROINTESTINAL",
+    "version": "1.0",
+    "description": "Detección y localización de sangrado gastrointestinal activo/intermitente mediante eritrocitos autólogos marcados con 99mTc. No identifica mucosa gástrica ectópica; la gammagrafía de Meckel es un estudio distinto.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Revisar presentación y actividad del sangrado (manifiesto vs oculto), estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación/condiciones que puedan afectar el marcaje. Indicación principal: sangrado manifiesto activo o recurrente de intestino medio/inferior; no usar de rutina para sangrado oculto crónico de bajo flujo. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, eficiencia/calidad del marcaje e incidencias. El marcaje in vitro suele ofrecer la mayor eficiencia y es preferido; modificado in vivo es alternativa si no está disponible; el método in vivo no se recomienda de rutina por menor eficiencia y mayor pertecnetato libre, salvo circunstancias justificadas. Documentar factores de posible marcaje deficiente (p. ej. transfusión, anemia, fármacos/interacciones, enfermedad hematológica) y uso reciente de contraste oral. Monitorizar pacientes inestables conforme a protocolo. Adquirir imágenes dinámicas continuas; si no se detecta sangrado, al menos 60 min iniciales. Si persiste sospecha de sangrado intermitente, considerar reimagen tardía hasta 24 h según evolución/protocolo, indicando períodos sin adquisición. Documentar duración, vistas y cobertura completa de abdomen y pelvis."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis; añadir vistas laterales/posteriores/subpúbicas si actividad vesical oculta recto/sigma. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina, vascular/extraintestinal y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador. En imágenes tardías tras intervalo sin adquisición, no atribuir el primer foco observado automáticamente como origen: exigir demostración dinámica de extravasación para localizarlo."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "[Evidencia de sangrado gastrointestinal activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio dinámico de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observa actividad intestinal al inicio de una reimagen tardía tras intervalo sin adquisición, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición ni sangrado por debajo del umbral de detección."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante, gastroenterología y/o radiología intervencionista conforme al circuito local. La gammagrafía localiza funcionalmente y no proporciona por sí sola anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, patrón/tasa, posibilidad de intervención y contexto. La reimagen tardía es opcional y tiene limitaciones de localización; indicar intervalo y si hubo períodos sin adquisición. Si el estudio es negativo y persiste sangrado clínicamente significativo, recomendar reevaluación coordinada según situación clínica, no repetir automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Revisar presentación y actividad del sangrado (manifiesto vs oculto), estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación/condiciones que puedan afectar el marcaje. Indicación principal: sangrado manifiesto activo o recurrente de intestino medio/inferior; no usar de rutina para sangrado oculto crónico de bajo flujo. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, eficiencia/calidad del marcaje e incidencias. El marcaje in vitro suele ofrecer la mayor eficiencia y es preferido; modificado in vivo es alternativa si no está disponible; el método in vivo no se recomienda de rutina por menor eficiencia y mayor pertecnetato libre, salvo circunstancias justificadas. Documentar factores de posible marcaje deficiente (p. ej. transfusión, anemia, fármacos/interacciones, enfermedad hematológica) y uso reciente de contraste oral. Monitorizar pacientes inestables conforme a protocolo. Adquirir imágenes dinámicas continuas; si no se detecta sangrado, al menos 60 min iniciales. Si persiste sospecha de sangrado intermitente, considerar reimagen tardía hasta 24 h según evolución/protocolo, indicando períodos sin adquisición. Documentar duración, vistas y cobertura completa de abdomen y pelvis.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis; añadir vistas laterales/posteriores/subpúbicas si actividad vesical oculta recto/sigma. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina, vascular/extraintestinal y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador. En imágenes tardías tras intervalo sin adquisición, no atribuir el primer foco observado automáticamente como origen: exigir demostración dinámica de extravasación para localizarlo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Evidencia de sangrado gastrointestinal activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio dinámico de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observa actividad intestinal al inicio de una reimagen tardía tras intervalo sin adquisición, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición ni sangrado por debajo del umbral de detección.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante, gastroenterología y/o radiología intervencionista conforme al circuito local. La gammagrafía localiza funcionalmente y no proporciona por sí sola anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, patrón/tasa, posibilidad de intervención y contexto. La reimagen tardía es opcional y tiene limitaciones de localización; indicar intervalo y si hubo períodos sin adquisición. Si el estudio es negativo y persiste sangrado clínicamente significativo, recomendar reevaluación coordinada según situación clínica, no repetir automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:35:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "e21a6a10-9c3d-4a5b-8f21-001000000004",
+    "name": "Renograma Dinámico (Preferente 99mTc-MAG3; 99mTc-DTPA según función)",
+    "modality": "NM",
+    "body_part": "RIÑONES Y VÍAS URINARIAS",
+    "version": "1.0",
+    "description": "Renografía dinámica para perfusión, captación, función renal relativa y tránsito/excreción urinaria; MAG3 es preferente para evaluación tubular y drenaje, especialmente con función reducida, mientras DTPA permite estimar filtración glomerular. La renografía diurética se incorpora solo cuando la pregunta clínica es obstrucción.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y pregunta funcional [perfusión / función diferencial / tránsito cortical / drenaje / sospecha de obstrucción / seguimiento]. Registrar edad, peso, creatinina/eGFR, anatomía renal (ortotópica, ectópica, herradura, trasplante), cirugía, stent, nefrostomía y estado de sonda vesical. Radiofármaco [99mTc-MAG3 preferente para función tubular/drenaje, sobre todo con función reducida / 99mTc-DTPA cuando interesa filtración glomerular o GFR]; actividad real [ ], hora, bolo y sitio de inyección, extravasación [ ]. Hidratación y contraindicaciones [ ]; evitar ayuno/deshidratación; micción inmediatamente antes. Posición/proyección [supina posterior / anterior para trasplante o riñón pélvico / otra]. Adquisición dinámica [perfusión inicial si indicada; fase funcional/excretora y duración], colimador, matriz, frecuencia de frames y calidad. Si se evalúa obstrucción, especificar protocolo diurético [F−15 / F=0 / F+10 sentado / F+20 / otro], dosis/vía/hora de furosemida ajustada por función renal y protocolo local, carga hídrica y postura. Documentar si hubo adquisición postmicción/upright y manejo de nefrostomía/catéter coordinado con el equipo tratante. No asumir que todos los protocolos incluyen diurético ni mezclar aquí un estudio ACEI/captopril para hipertensión renovascular."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Por cada riñón: perfusión (si adquirida), captación, morfología/posición, función diferencial y método de cálculo/ROI, corrección de fondo, tránsito cortical, curvas tiempo-actividad y aclaramiento/excreción. Describir actividad en pelvis/uréter y vaciamiento vesical; respuesta al diurético solo si administrado, protocolo y adecuación de diuresis. Registrar imágenes tardías postmicción y en bipedestación si obtenidas, residuo vesical si medido y factores que alteran drenaje (vejiga llena, deshidratación, función reducida, pelvis muy dilatada/efecto reservorio, movimiento, extravasación). En trasplante, valorar perfusión y función del injerto con proyección anterior. No extrapolar curvas o umbrales entre trazadores/protocolos."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Función renal diferencial derecha [ ]% e izquierda [ ]% [método/ROI]; perfusión y tránsito cortical [ ]. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado] únicamente si se realizó protocolo apropiado, integrando curva, respuesta al diurético, función renal, tamaño de pelvis, postura y vaciamiento vesical/postmicción. No diagnosticar obstrucción por T½ aislado: una curva prolongada puede reflejar función reducida, dilatación/efecto reservorio o condiciones técnicas. Evitar el término ambiguo «obstrucción parcial»; si la evidencia no discrimina, concluir indeterminado y explicar la causa. Si no hubo diurético, no emitir conclusión diurética."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con ecografía/TC/RM, creatinina, síntomas y antecedentes urológicos. Ante resultado indeterminado, identificar si se debe a función reducida, hidratación insuficiente, diuresis inadecuada, vejiga llena, dilatación marcada o ausencia de imágenes postmicción; proponer repetición o modalidad alternativa solo si puede resolver la pregunta clínica. En neonatos y lactantes, considerar maduración renal y protocolo pediátrico específico; no aplicar automáticamente criterios adultos. Si la pregunta es hipertensión renovascular, solicitar/interpretar un protocolo ACEI específico, no inferirla de una renografía diurética convencional."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y pregunta funcional [perfusión / función diferencial / tránsito cortical / drenaje / sospecha de obstrucción / seguimiento]. Registrar edad, peso, creatinina/eGFR, anatomía renal (ortotópica, ectópica, herradura, trasplante), cirugía, stent, nefrostomía y estado de sonda vesical. Radiofármaco [99mTc-MAG3 preferente para función tubular/drenaje, sobre todo con función reducida / 99mTc-DTPA cuando interesa filtración glomerular o GFR]; actividad real [ ], hora, bolo y sitio de inyección, extravasación [ ]. Hidratación y contraindicaciones [ ]; evitar ayuno/deshidratación; micción inmediatamente antes. Posición/proyección [supina posterior / anterior para trasplante o riñón pélvico / otra]. Adquisición dinámica [perfusión inicial si indicada; fase funcional/excretora y duración], colimador, matriz, frecuencia de frames y calidad. Si se evalúa obstrucción, especificar protocolo diurético [F−15 / F=0 / F+10 sentado / F+20 / otro], dosis/vía/hora de furosemida ajustada por función renal y protocolo local, carga hídrica y postura. Documentar si hubo adquisición postmicción/upright y manejo de nefrostomía/catéter coordinado con el equipo tratante. No asumir que todos los protocolos incluyen diurético ni mezclar aquí un estudio ACEI/captopril para hipertensión renovascular.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por cada riñón: perfusión (si adquirida), captación, morfología/posición, función diferencial y método de cálculo/ROI, corrección de fondo, tránsito cortical, curvas tiempo-actividad y aclaramiento/excreción. Describir actividad en pelvis/uréter y vaciamiento vesical; respuesta al diurético solo si administrado, protocolo y adecuación de diuresis. Registrar imágenes tardías postmicción y en bipedestación si obtenidas, residuo vesical si medido y factores que alteran drenaje (vejiga llena, deshidratación, función reducida, pelvis muy dilatada/efecto reservorio, movimiento, extravasación). En trasplante, valorar perfusión y función del injerto con proyección anterior. No extrapolar curvas o umbrales entre trazadores/protocolos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Función renal diferencial derecha [ ]% e izquierda [ ]% [método/ROI]; perfusión y tránsito cortical [ ]. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado] únicamente si se realizó protocolo apropiado, integrando curva, respuesta al diurético, función renal, tamaño de pelvis, postura y vaciamiento vesical/postmicción. No diagnosticar obstrucción por T½ aislado: una curva prolongada puede reflejar función reducida, dilatación/efecto reservorio o condiciones técnicas. Evitar el término ambiguo «obstrucción parcial»; si la evidencia no discrimina, concluir indeterminado y explicar la causa. Si no hubo diurético, no emitir conclusión diurética.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecografía/TC/RM, creatinina, síntomas y antecedentes urológicos. Ante resultado indeterminado, identificar si se debe a función reducida, hidratación insuficiente, diuresis inadecuada, vejiga llena, dilatación marcada o ausencia de imágenes postmicción; proponer repetición o modalidad alternativa solo si puede resolver la pregunta clínica. En neonatos y lactantes, considerar maduración renal y protocolo pediátrico específico; no aplicar automáticamente criterios adultos. Si la pregunta es hipertensión renovascular, solicitar/interpretar un protocolo ACEI específico, no inferirla de una renografía diurética convencional.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "e21a6a10-9c3d-4a5b-8f21-001000000005",
+    "name": "Gammagrafía Renal Cortical (99mTc-DMSA)",
+    "modality": "NM",
+    "body_part": "CORTEZA RENAL",
+    "version": "1.0",
+    "description": "Evaluación de distribución cortical, morfología funcional y función renal relativa mediante 99mTc-DMSA. No evalúa drenaje urinario ni sustituye al renograma dinámico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [sospecha de pielonefritis en contexto seleccionado / evaluación de cicatriz cortical / función cortical diferencial / anomalía morfológica]. Registrar edad, peso, fecha y curso de infección urinaria, reflujo vesicoureteral conocido, función renal, cirugía/anomalías y estudios previos. Administrar 99mTc-DMSA IV; documentar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, sitio y extravasación. Imágenes corticales habitualmente a las 2–4 h; considerar demora adicional (p. ej., hasta 24 h) si función reducida o retención significativa en sistema colector. Proyecciones posterior y oblicuas posteriores; anterior cuando anatomía/posición lo requiera. Colimador de alta resolución y pinhole si apropiado; SPECT selectivo si defectos pequeños/dudosos o anatomía compleja. SPECT/CT solo cuando añada correlación anatómica que cambie la interpretación, ponderando radiación. Registrar movimiento, calidad, cobertura y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir tamaño, posición, orientación, contorno y morfología renal; distribución cortical global y defectos focales (número, tamaño, localización, forma, márgenes y profundidad), heterogeneidad, deformidad/retracción del contorno y pérdida de volumen. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz madura (defecto bien delimitado con adelgazamiento, pérdida de volumen o retracción); la distinción puede ser incierta en un estudio aislado. Identificar variantes como lobulación fetal, defecto de unión o riñón rotado/ectópico y correlacionar con ecografía. Informar función cortical diferencial solo si técnicamente fiable, indicando ROI, corrección de fondo y método; usar media geométrica anterior/posterior cuando la posición/anatomía o hidronefrosis produzca asimetría de profundidad. No interpretar automáticamente un defecto agudo como cicatriz."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [sospecha de pielonefritis en contexto seleccionado / evaluación de cicatriz cortical / función cortical diferencial / anomalía morfológica]. Registrar edad, peso, fecha y curso de infección urinaria, reflujo vesicoureteral conocido, función renal, cirugía/anomalías y estudios previos. Administrar 99mTc-DMSA IV; documentar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, sitio y extravasación. Imágenes corticales habitualmente a las 2–4 h; considerar demora adicional (p. ej., hasta 24 h) si función reducida o retención significativa en sistema colector. Proyecciones posterior y oblicuas posteriores; anterior cuando anatomía/posición lo requiera. Colimador de alta resolución y pinhole si apropiado; SPECT selectivo si defectos pequeños/dudosos o anatomía compleja. SPECT/CT solo cuando añada correlación anatómica que cambie la interpretación, ponderando radiación. Registrar movimiento, calidad, cobertura y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir tamaño, posición, orientación, contorno y morfología renal; distribución cortical global y defectos focales (número, tamaño, localización, forma, márgenes y profundidad), heterogeneidad, deformidad/retracción del contorno y pérdida de volumen. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz madura (defecto bien delimitado con adelgazamiento, pérdida de volumen o retracción); la distinción puede ser incierta en un estudio aislado. Identificar variantes como lobulación fetal, defecto de unión o riñón rotado/ectópico y correlacionar con ecografía. Informar función cortical diferencial solo si técnicamente fiable, indicando ROI, corrección de fondo y método; usar media geométrica anterior/posterior cuando la posición/anatomía o hidronefrosis produzca asimetría de profundidad. No interpretar automáticamente un defecto agudo como cicatriz.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c004-0001-4000-8000-000000000001",
+    "name": "SPECT de Perfusión Cerebral (Tc-99m HMPAO / ECD)",
+    "modality": "NM",
+    "body_part": "CEREBRO",
+    "version": "1.0",
+    "description": "Perfusión cerebral regional mediante SPECT; distinto de DAT-SPECT y PET de amiloide.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "SPECT de perfusión cerebral con 99mTc-HMPAO o 99mTc-ECD. Registrar indicación/pregunta clínica, síntomas y lateralidad, antecedentes neurológicos/psiquiátricos, EEG, CT/RM previas, medicación y hora de última dosis, estado basal y capacidad de cooperación. Documentar trazador, actividad, preparación/QC y hora de administración; HMPAO/ECD no son intercambiables en sus ventanas de adquisición: imágenes ≥90 min tras HMPAO y ≥45 min tras ECD. Para perfusión basal, mantener condiciones reproducibles durante inyección y captación: ambiente silencioso y tenue, posición cómoda, ojos abiertos/cerrados según protocolo constante, evitar hablar/leer/moverse desde antes hasta 5 min tras inyección; registrar cafeína, alcohol, tabaco y fármacos que alteren perfusión, sin imponer suspensiones no individualizadas. En epilepsia ictal, registrar EEG continuo y tiempo de inyección respecto al inicio de crisis (idealmente ≤30 s); interictal en basal neurológico y, si posible, ≥24 h desde última crisis. Si se evalúa reserva cerebrovascular, documentar protocolo basal/acetazolamida o CO₂, contraindicaciones y tiempos; no asumirlo en estudio basal. Registrar equipo, colimador, cobertura de cerebro completo incluido cerebelo, adquisición/reconstrucción y corrección de atenuación; SPECT/CT solo si realizado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad, movimiento, artefactos, cobertura de cerebro completo y adecuación de condiciones de inyección/captación. Describir distribución cortical y subcortical regional, simetría, gradientes y defectos focales/difusos; correlacionar con territorio vascular, topografía clínica y CT/RM/EEG disponibles. En epilepsia, indicar si ictal o interictal, estado/actividad EEG y concordancia topográfica; no atribuir patrón ictal si la inyección fue tardía o hubo crisis durante captación. En reserva cerebrovascular, comparar estudios basal y postestímulo con protocolo y tiempos; describir respuesta regional y posibles steal phenomena solo si técnicamente evaluables. Si análisis semicuantitativo, especificar software, base normativa, normalización y limitaciones; no extrapolar regiones fuera del campo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón de perfusión [sin alteraciones significativas / hipoperfusión regional en ... / alteración difusa / indeterminado], con distribución y lateralidad. Precisar si el examen es basal, ictal/interictal o de reserva cerebrovascular y si la adquisición permite responder la pregunta clínica. El patrón funcional no establece por sí solo etiología neurodegenerativa, diagnóstico de epilepsia ni muerte encefálica; correlacionar con clínica, EEG y neuroimagen anatómica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación, estado clínico durante inyección, EEG y neuroimagen. Si el objetivo fue localización de foco epiléptico, integrar con video-EEG y RM en comité de epilepsia; no recomendar cirugía por SPECT aislado. En reserva cerebrovascular, correlacionar con anatomía vascular y evaluación especializada. No generar tratamiento ni intervalos de seguimiento automáticos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c004-0001-4000-8000-000000000002",
+    "name": "SPECT de Transportador Dopaminérgico (DaT-SPECT, I-123 Ioflupano)",
+    "modality": "NM",
+    "body_part": "ESTRIADO / CEREBRO",
+    "version": "1.0",
+    "description": "Evaluación de integridad dopaminérgica presináptica nigroestriatal con I-123 ioflupano; no diferencia por sí sola entre enfermedad de Parkinson, PSP y atrofia multisistémica.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "SPECT cerebral con ¹²³I-ioflupano ([¹²³I]FP-CIT) para evaluar integridad dopaminérgica presináptica nigroestriatal. Registrar indicación clínica, síntomas motores, lateralidad, duración, antecedentes de traumatismo/ictus/tumor/epilepsia, consumo de sustancias, medicación actual y última dosis, estudios CT/RM previos y capacidad para permanecer inmóvil. Revisar fármacos con afinidad por DAT que pueden interferir (p. ej., bupropión, anfetaminas, metilfenidato, modafinilo, cocaína, fentermina; ISRS/IRSN pueden modificar señal); documentar exposición y decisión clínica individual, sin suspender medicación automáticamente. Registrar bloqueo tiroideo según ficha técnica/protocolo, actividad y hora de inyección, hidratación y tolerancia. Adquirir habitualmente a 3–6 h postinyección, con hora estandarizada local; el paciente debe orinar antes, permanecer supino con cabeza estabilizada y estriado/lóbulos occipitales incluidos. Documentar cámara, colimador apropiado para ¹²³I, ventana 159 keV, matriz ≥128×128, cobertura 360°, reconstrucción, correcciones, control de movimiento y SPECT/CT si realizado para atenuación/localización.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Revisar proyecciones crudas/sinograma y calidad de reconstrucción; describir movimiento, artefactos, orientación y cobertura. Valorar captación estriatal bilateral, caudado y putamen, intensidad, forma (comma/period), simetría y gradiente anteroposterior; identificar reducción putaminal posterior, asimetría o pérdida más extensa. Informar si hay correlato estructural que afecte volumen/posición del estriado. Si se cuantifica, especificar software, base normativa, edad/sexo si incorporados, región de referencia, SBR de caudado/putamen, asimetría y putamen/caudado; los valores dependen de cámara, reconstrucción, ROI y base de datos. No aplicar puntos de corte universales ni interpretar SBR como medida directa de número neuronal.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Captación estriatal conservada / déficit dopaminérgico presináptico], con distribución [simétrica/asimétrica] y predominio [putaminal posterior/difuso/otro]. Un patrón anormal apoya pérdida de terminales dopaminérgicas presinápticas, pero no distingue por sí solo enfermedad de Parkinson de PSP, atrofia multisistémica, degeneración corticobasal o demencia con cuerpos de Lewy. Indicar limitaciones por fármacos interferentes, movimiento, atrofia o cuantificación no validada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con examen neurológico y pregunta clínica; integrar con RM/CT para descartar causas estructurales y con medicación potencialmente interferente. Un DaT-SPECT anormal no identifica etiología específica ni sustituye criterios clínicos. No recomendar tratamiento, retirada farmacológica ni repetición seriada automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c004-0001-4000-8000-000000000003",
+    "name": "Gammagrafía Paratiroidea (Sestamibi, planar / SPECT-CT)",
+    "modality": "NM",
+    "body_part": "PARATIROIDES / CUELLO / MEDIASTINO",
+    "version": "1.0",
+    "description": "Localización preoperatoria de tejido paratiroideo hiperfuncionante en pacientes con hiperparatiroidismo bioquímicamente establecido; separada de la gammagrafía tiroidea.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Gammagrafía de localización paratiroidea (no es una prueba de cribado ni diagnostica hiperparatiroidismo), preferentemente con 99mTc-sestamibi, en paciente con hiperparatiroidismo bioquímicamente establecido y pregunta preoperatoria o enfermedad persistente/recurrente. Registrar calcio (preferiblemente ionizado), PTH, función renal, antecedentes de cirugía cervical, síndromes hereditarios, malignidad, nódulos/alteraciones tiroideas, contraste reciente y ecografía/TC/RM previas. Documentar actividad, vía, trazador, técnica (una fase/dos fases o doble trazador), horarios y proyecciones. En protocolo sestamibi bifásico, registrar imágenes tempranas (aprox. 10–30 min) y tardías (90–180 min); incluir cuello y mediastino hasta base cardíaca/mediastino inferior para ectopia. Añadir SPECT o SPECT/CT según protocolo, idealmente temprano y con campo concordante; documentar pinhole/oblicuas y adquisición tardía. En doble trazador, registrar trazador tiroideo (pertecnetato o ¹²³I), secuencia, ventanas, registro/normalización y método de sustracción. Actividad y protocolo según edad, peso, equipo y normativa ALARA; no fijar dosis universales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir distribución del sestamibi en fase temprana y lavado/retención en fase tardía, focos persistentes o discordantes respecto al tejido tiroideo, tamaño/localización y relación anatómica. Informar hallazgos SPECT/CT con localización por lado, polo superior/inferior, relación con tiroides, tráquea, esófago y vasos; explorar ectopia desde región cervical hasta mediastino incluido. En doble trazador, describir defecto de sustracción y calidad del registro. Considerar lavado rápido de adenoma/hiperplasia, retención tiroidea por nódulos, enfermedad multiglandular y captación no paratiroidea; correlacionar con ecografía y otras imágenes. Un estudio negativo/equívoco no excluye hiperplasia o adenoma.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "[Foco(s) localizador(es) sugestivo(s) de tejido paratiroideo hiperfuncionante en ... / sin foco localizador / estudio equívoco], especificando lateralidad, nivel y localización ectópica cuando sea posible. Indicar si la localización se apoya en SPECT/CT o solo planar y las limitaciones por enfermedad multiglandular, lavado rápido o patología tiroidea. La gammagrafía localiza tejido en el contexto de hiperparatiroidismo bioquímico; no diagnostica hiperparatiroidismo ni determina por sí sola histología.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con calcio/PTH, ecografía cervical y antecedentes quirúrgicos. Si persiste sospecha clínica con estudio negativo/equívoco, considerar otra modalidad de localización (ecografía experta, 4D-CT o RM) según contexto y disponibilidad; no convertir imagen negativa en exclusión bioquímica ni imponer cirugía o seguimiento automático.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía con Leucocitos Autólogos Marcados (111In-Oxina o 99mTc-HMPAO)",
+    "modality": "NM",
+    "id": "f1a0c005-0001-4000-8000-000000000001",
+    "body_part": "INFECCIÓN / INFLAMACIÓN",
+    "version": "1.0",
+    "description": "Localización de infección/inflamación con leucocitos autólogos. El trazador determina la biodistribución, las ventanas de adquisición y las limitaciones; In-111 y Tc-99m-HMPAO no son protocolos intercambiables.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación, localización sospechada y objetivo [ ]. Hemograma/recuento leucocitario [ ] (para marcaje adecuado, habitualmente ≥3.000/µL y preferiblemente >5.000/µL; con recuentos inferiores puede resultar no diagnóstico). Registrar antibióticos y tratamientos recientes sin suspenderlos automáticamente. Obtener sangre del propio paciente; separación y marcaje celular bajo procedimiento validado, condiciones asépticas y control de calidad. Documentar trazador [¹¹¹In-oxina / ⁹⁹ᵐTc-HMPAO], actividad, eficiencia/viabilidad si disponible, horas de marcaje y reinyección, incidencias y doble verificación de identidad del producto autólogo. Reinyectar ⁹⁹ᵐTc-HMPAO lo antes posible, habitualmente dentro de 1 h del marcaje. Elegir trazador según indicación y protocolo: ⁹⁹ᵐTc-HMPAO ofrece mejor resolución y es útil en procesos agudos/pediatría; ¹¹¹In-oxina puede preferirse en infección indolente, abdominal o enfermedad inflamatoria intestinal por menor elución intestinal. Para ¹¹¹In, imágenes habitualmente a 18–30 h; tempranas 1–3 h si se requiere caracterizar actividad intestinal/mucosa. Para ⁹⁹ᵐTc-HMPAO, imágenes tempranas alrededor de 30 min, tardías 2–4 h y tardías 20–24 h solo cuando la indicación lo justifique y la ventana sea útil; en infección abdominal/IBD limitar el protocolo a imágenes tempranas y 2–3 h (4–6 h solo en preguntas seleccionadas como fístula/absceso según protocolo). Registrar tiempos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT. Realizar QC in vivo de distribución pulmonar, hepática y esplénica temprana. Estudio medular con coloide solo si aporta a la pregunta, especialmente para diferenciar infección ósea de médula expandida."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir calidad, biodistribución fisiológica por trazador, actividad vascular y medular y focos sospechosos con localización anatómica. Comparar imágenes seriadas con escala/normalización apropiada y corrección por decaimiento; describir evolución de intensidad/tamaño del foco respecto al fondo y médula. Para ⁹⁹ᵐTc-HMPAO, documentar elución y excreción hepatobiliar con actividad intestinal fisiológica, que puede simular o enmascarar enfermedad abdominal en fases tardías; para abdomen/IBD, considerar la limitación temporal y preferencia de ¹¹¹In según indicación. Registrar actividad pulmonar persistente o distribución hepatoesplénica anómala que sugiera daño/activación celular o marcaje deficiente. En infección osteomuscular, comparar con estudio medular con ⁹⁹ᵐTc-coloide cuando se haya adquirido: discordancia focal leucocitaria sin captación medular apoya infección, pero no sustituye correlación anatómica. Señalar limitaciones por leucopenia, marcaje deficiente, tratamiento, artefactos, contaminación de heridas o cobertura incompleta."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Estudio [positivo / negativo / indeterminado] para acumulación focal de leucocitos compatible con infección/inflamación activa en [localización], según distribución, evolución temporal y correlación anatómica; especificar trazador, tiempos y comparación medular cuando proceda. La captación persistente o creciente entre fases favorece infección, pero debe distinguirse de inflamación estéril y de biodistribución fisiológica. Un resultado negativo/indeterminado no excluye infección si el recuento, marcaje, sensibilidad por localización o adquisición son subóptimos. La gammagrafía no identifica el microorganismo ni confirma por sí sola infección protésica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular, considerar gammagrafía medular comparativa y SPECT/CT según la pregunta. En infección abdominal/IBD, ponderar las limitaciones intestinales de ⁹⁹ᵐTc-HMPAO y la posible preferencia por ¹¹¹In. En infección vascular protésica, seleccionar modalidad según localización, tiempo posquirúrgico y guía específica; no extrapolar un intervalo posquirúrgico universal. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, localización sospechada y objetivo [ ]. Hemograma/recuento leucocitario [ ] (para marcaje adecuado, habitualmente ≥3.000/µL y preferiblemente >5.000/µL; con recuentos inferiores puede resultar no diagnóstico). Registrar antibióticos y tratamientos recientes sin suspenderlos automáticamente. Obtener sangre del propio paciente; separación y marcaje celular bajo procedimiento validado, condiciones asépticas y control de calidad. Documentar trazador [¹¹¹In-oxina / ⁹⁹ᵐTc-HMPAO], actividad, eficiencia/viabilidad si disponible, horas de marcaje y reinyección, incidencias y doble verificación de identidad del producto autólogo. Reinyectar ⁹⁹ᵐTc-HMPAO lo antes posible, habitualmente dentro de 1 h del marcaje. Elegir trazador según indicación y protocolo: ⁹⁹ᵐTc-HMPAO ofrece mejor resolución y es útil en procesos agudos/pediatría; ¹¹¹In-oxina puede preferirse en infección indolente, abdominal o enfermedad inflamatoria intestinal por menor elución intestinal. Para ¹¹¹In, imágenes habitualmente a 18–30 h; tempranas 1–3 h si se requiere caracterizar actividad intestinal/mucosa. Para ⁹⁹ᵐTc-HMPAO, imágenes tempranas alrededor de 30 min, tardías 2–4 h y tardías 20–24 h solo cuando la indicación lo justifique y la ventana sea útil; en infección abdominal/IBD limitar el protocolo a imágenes tempranas y 2–3 h (4–6 h solo en preguntas seleccionadas como fístula/absceso según protocolo). Registrar tiempos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT. Realizar QC in vivo de distribución pulmonar, hepática y esplénica temprana. Estudio medular con coloide solo si aporta a la pregunta, especialmente para diferenciar infección ósea de médula expandida.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir calidad, biodistribución fisiológica por trazador, actividad vascular y medular y focos sospechosos con localización anatómica. Comparar imágenes seriadas con escala/normalización apropiada y corrección por decaimiento; describir evolución de intensidad/tamaño del foco respecto al fondo y médula. Para ⁹⁹ᵐTc-HMPAO, documentar elución y excreción hepatobiliar con actividad intestinal fisiológica, que puede simular o enmascarar enfermedad abdominal en fases tardías; para abdomen/IBD, considerar la limitación temporal y preferencia de ¹¹¹In según indicación. Registrar actividad pulmonar persistente o distribución hepatoesplénica anómala que sugiera daño/activación celular o marcaje deficiente. En infección osteomuscular, comparar con estudio medular con ⁹⁹ᵐTc-coloide cuando se haya adquirido: discordancia focal leucocitaria sin captación medular apoya infección, pero no sustituye correlación anatómica. Señalar limitaciones por leucopenia, marcaje deficiente, tratamiento, artefactos, contaminación de heridas o cobertura incompleta.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio [positivo / negativo / indeterminado] para acumulación focal de leucocitos compatible con infección/inflamación activa en [localización], según distribución, evolución temporal y correlación anatómica; especificar trazador, tiempos y comparación medular cuando proceda. La captación persistente o creciente entre fases favorece infección, pero debe distinguirse de inflamación estéril y de biodistribución fisiológica. Un resultado negativo/indeterminado no excluye infección si el recuento, marcaje, sensibilidad por localización o adquisición son subóptimos. La gammagrafía no identifica el microorganismo ni confirma por sí sola infección protésica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular, considerar gammagrafía medular comparativa y SPECT/CT según la pregunta. En infección abdominal/IBD, ponderar las limitaciones intestinales de ⁹⁹ᵐTc-HMPAO y la posible preferencia por ¹¹¹In. En infección vascular protésica, seleccionar modalidad según localización, tiempo posquirúrgico y guía específica; no extrapolar un intervalo posquirúrgico universal. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Hepatoesplénica con Coloide (Tc-99m Sulfuro Coloidal)",
+    "modality": "NM",
+    "id": "f1a0c006-0001-4000-8000-000000000001",
+    "body_part": "HÍGADO / BAZO",
+    "version": "1.0",
+    "description": "Evaluación del tamaño, morfología y distribución reticuloendotelial hepática, esplénica y medular con Tc-99m sulfuro coloidal; separada de la gammagrafía de pool sanguíneo para hemangioma.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Administración IV de ⁹⁹ᵐTc-sulfuro coloidal para evaluar el sistema reticuloendotelial hepático, esplénico y medular. Registrar indicación (tamaño/posición, hepatopatía difusa/colloid shift, tejido esplénico funcional, asplenia funcional o lesión focal seleccionada), actividad, vía, calidad del radiofármaco, tiempo y proyecciones. Adquirir imágenes planares habitualmente a los 10–20 min, incluyendo vistas anterior, posterior, laterales y oblicuas según anatomía; documentar cobertura y colimador/ventana. SPECT o SPECT/CT puede añadirse para localizar defectos, tejido esplénico ectópico o hallazgos focales no resueltos en planar. No confundir este estudio reticuloendotelial con gammagrafía de pool sanguíneo con eritrocitos marcados para hemangioma."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir tamaño, forma, posición y contornos hepáticos y esplénicos; distribución relativa e intensidad del coloide en hígado, bazo y médula ósea. Valorar homogeneidad hepática, defectos focales fotopénicos, captación esplénica y medular aumentada/desplazamiento coloidal, incluyendo patrón compatible con hepatopatía difusa/hipertensión portal cuando corresponda. Documentar captación pulmonar u otra distribución extrahepática si visible y relevante. En sospecha de tejido esplénico accesorio/ectópico, precisar localización y correlación SPECT/CT. Una lesión fotopénica es inespecífica y no puede caracterizarse como benigna o maligna por este estudio aislado."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Distribución reticuloendotelial hepatoesplénica [conservada / alterada], con [hallazgo y patrón]. Describir si existe desplazamiento coloidal hacia bazo/médula, defecto focal o tejido esplénico funcional identificado. La gammagrafía evalúa distribución/fagocitosis reticuloendotelial; no caracteriza de forma definitiva una lesión focal ni sustituye la evaluación anatómica o funcional hepática específica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con pruebas de función hepática, antecedentes, ecografía/TC/RM y contexto hematológico. Si existe defecto focal indeterminado, recomendar caracterización anatómica apropiada; si la pregunta es hemangioma, utilizar el protocolo de eritrocitos autólogos marcados, no inferirlo con coloide. Ante sospecha de tejido esplénico ectópico o asplenia funcional, integrar con antecedentes quirúrgicos y otras pruebas según disponibilidad. No inferir etiología histológica por distribución aislada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración IV de ⁹⁹ᵐTc-sulfuro coloidal para evaluar el sistema reticuloendotelial hepático, esplénico y medular. Registrar indicación (tamaño/posición, hepatopatía difusa/colloid shift, tejido esplénico funcional, asplenia funcional o lesión focal seleccionada), actividad, vía, calidad del radiofármaco, tiempo y proyecciones. Adquirir imágenes planares habitualmente a los 10–20 min, incluyendo vistas anterior, posterior, laterales y oblicuas según anatomía; documentar cobertura y colimador/ventana. SPECT o SPECT/CT puede añadirse para localizar defectos, tejido esplénico ectópico o hallazgos focales no resueltos en planar. No confundir este estudio reticuloendotelial con gammagrafía de pool sanguíneo con eritrocitos marcados para hemangioma.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir tamaño, forma, posición y contornos hepáticos y esplénicos; distribución relativa e intensidad del coloide en hígado, bazo y médula ósea. Valorar homogeneidad hepática, defectos focales fotopénicos, captación esplénica y medular aumentada/desplazamiento coloidal, incluyendo patrón compatible con hepatopatía difusa/hipertensión portal cuando corresponda. Documentar captación pulmonar u otra distribución extrahepática si visible y relevante. En sospecha de tejido esplénico accesorio/ectópico, precisar localización y correlación SPECT/CT. Una lesión fotopénica es inespecífica y no puede caracterizarse como benigna o maligna por este estudio aislado.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución reticuloendotelial hepatoesplénica [conservada / alterada], con [hallazgo y patrón]. Describir si existe desplazamiento coloidal hacia bazo/médula, defecto focal o tejido esplénico funcional identificado. La gammagrafía evalúa distribución/fagocitosis reticuloendotelial; no caracteriza de forma definitiva una lesión focal ni sustituye la evaluación anatómica o funcional hepática específica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con pruebas de función hepática, antecedentes, ecografía/TC/RM y contexto hematológico. Si existe defecto focal indeterminado, recomendar caracterización anatómica apropiada; si la pregunta es hemangioma, utilizar el protocolo de eritrocitos autólogos marcados, no inferirlo con coloide. Ante sospecha de tejido esplénico ectópico o asplenia funcional, integrar con antecedentes quirúrgicos y otras pruebas según disponibilidad. No inferir etiología histológica por distribución aislada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía con 123I-MIBG (Feocromocitoma / Paraganglioma / Neuroblastoma)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000002",
+    "body_part": "TUMORES NEUROENDOCRINOS",
+    "version": "1.0",
+    "description": "Imagen funcional noradrenérgica para tumores MIBG-avid; no es intercambiable con PET SSTR ni con FDG-PET.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Gammagrafía con ¹²³I-MIBG para evaluación de tejido tumoral con transporte noradrenérgico (feocromocitoma/paraganglioma/neuroblastoma) cuando la pregunta clínica lo justifique. Registrar diagnóstico bioquímico, sospecha/localización, genética si disponible, enfermedad conocida, función renal, embarazo/lactancia y estudios anatómicos previos. Revisar fármacos que alteran captación/retención (p. ej., antidepresivos tricíclicos y otros, opioides, simpaticomiméticos/descongestionantes, antipsicóticos, reserpina, labetalol y otros antihipertensivos/calcioantagonistas); documentar exposición y decisión individual coordinada con el médico tratante, sin suspensiones automáticas. Documentar bloqueo tiroideo con yodo estable según ficha técnica/protocolo, actividad, vía y administración lenta conforme al producto. Adquirir habitualmente alrededor de 24 h (rango protocolizado 18–48 h), con imágenes planares anterior/posterior de cuerpo entero o vistas regionales de cabeza/cuello, tórax, abdomen y pelvis; registrar colimador apropiado para ¹²³I, ventana de 159 keV, matriz, duración y micción previa. Añadir SPECT/SPECT-CT de regiones de captación o interés clínico para localización anatómica. No intercambiar protocolo diagnóstico ¹²³I con dosimetría/terapia ¹³¹I-MIBG."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir biodistribución fisiológica (incluyendo hígado, glándulas salivales, miocardio y excreción urinaria/intestinal según visualización), calidad y focos de captación anómala. Precisar localización anatómica, lateralidad, número, extensión y correlación SPECT/CT; incluir lesiones primarias, ganglionares y metastásicas. Tener en cuenta captación adrenal fisiológica variable y falsos positivos por procesos no tumorales; correlacionar focos con TC/RM. Documentar lesiones sospechosas sin captación y limitaciones por tamaño, necrosis, tratamiento, fármacos interferentes o biología tumoral no MIBG-ávida. Si se dispone de comparación, describir cambios con trazador, intervalo, técnica y equipo comparables."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-ávido, con focos en [localización] y extensión [ ]. La captación es compatible con tejido que concentra MIBG, pero no establece histología por sí sola. Un estudio negativo no excluye feocromocitoma/paraganglioma/neuroblastoma ni enfermedad metastásica, especialmente en tumores con baja expresión del transportador o ciertos subtipos genéticos; señalar limitaciones por fármacos y técnica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con metanefrinas/catecolaminas, genética, TC/RM y contexto clínico-oncológico. Si la sospecha persiste con MIBG negativo o discordante, considerar modalidad funcional alternativa (p. ej., PET de receptores de somatostatina o FDG) según subtipo, genética y pregunta clínica. Para valorar elegibilidad a ¹³¹I-MIBG terapéutico, confirmar avidez y criterios dosimétricos/terapéuticos en equipo especializado; no inferir respuesta terapéutica a partir del estudio diagnóstico aislado."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Gammagrafía con ¹²³I-MIBG para evaluación de tejido tumoral con transporte noradrenérgico (feocromocitoma/paraganglioma/neuroblastoma) cuando la pregunta clínica lo justifique. Registrar diagnóstico bioquímico, sospecha/localización, genética si disponible, enfermedad conocida, función renal, embarazo/lactancia y estudios anatómicos previos. Revisar fármacos que alteran captación/retención (p. ej., antidepresivos tricíclicos y otros, opioides, simpaticomiméticos/descongestionantes, antipsicóticos, reserpina, labetalol y otros antihipertensivos/calcioantagonistas); documentar exposición y decisión individual coordinada con el médico tratante, sin suspensiones automáticas. Documentar bloqueo tiroideo con yodo estable según ficha técnica/protocolo, actividad, vía y administración lenta conforme al producto. Adquirir habitualmente alrededor de 24 h (rango protocolizado 18–48 h), con imágenes planares anterior/posterior de cuerpo entero o vistas regionales de cabeza/cuello, tórax, abdomen y pelvis; registrar colimador apropiado para ¹²³I, ventana de 159 keV, matriz, duración y micción previa. Añadir SPECT/SPECT-CT de regiones de captación o interés clínico para localización anatómica. No intercambiar protocolo diagnóstico ¹²³I con dosimetría/terapia ¹³¹I-MIBG.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir biodistribución fisiológica (incluyendo hígado, glándulas salivales, miocardio y excreción urinaria/intestinal según visualización), calidad y focos de captación anómala. Precisar localización anatómica, lateralidad, número, extensión y correlación SPECT/CT; incluir lesiones primarias, ganglionares y metastásicas. Tener en cuenta captación adrenal fisiológica variable y falsos positivos por procesos no tumorales; correlacionar focos con TC/RM. Documentar lesiones sospechosas sin captación y limitaciones por tamaño, necrosis, tratamiento, fármacos interferentes o biología tumoral no MIBG-ávida. Si se dispone de comparación, describir cambios con trazador, intervalo, técnica y equipo comparables.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-ávido, con focos en [localización] y extensión [ ]. La captación es compatible con tejido que concentra MIBG, pero no establece histología por sí sola. Un estudio negativo no excluye feocromocitoma/paraganglioma/neuroblastoma ni enfermedad metastásica, especialmente en tumores con baja expresión del transportador o ciertos subtipos genéticos; señalar limitaciones por fármacos y técnica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con metanefrinas/catecolaminas, genética, TC/RM y contexto clínico-oncológico. Si la sospecha persiste con MIBG negativo o discordante, considerar modalidad funcional alternativa (p. ej., PET de receptores de somatostatina o FDG) según subtipo, genética y pregunta clínica. Para valorar elegibilidad a ¹³¹I-MIBG terapéutico, confirmar avidez y criterios dosimétricos/terapéuticos en equipo especializado; no inferir respuesta terapéutica a partir del estudio diagnóstico aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Rastreo Corporal con Radioyodo (123I / 131I) en Cáncer Diferenciado de Tiroides",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000004",
+    "body_part": "TIROIDES / ONCOLOGÍA",
+    "version": "1.0",
+    "description": "Rastreo diagnóstico con radioyodo en cáncer diferenciado de tiroides; separado de la administración terapéutica de ¹³¹I y del rastreo posterapéutico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "En contexto [diagnóstico preterapéutico / seguimiento selectivo], indicar justificación clínica y riesgo/respuesta dinámica. Radiofármaco [¹²³I / baja actividad de ¹³¹I], actividad administrada, fecha/hora, preparación d"
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución de actividad en lecho tiroideo, cuello, mediastino y resto del cuerpo; describir número, intensidad y localización de focos. Diferenciar captación fisiológica (salivales, gástrica, intestinal, urinaria), con"
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Rastreo [sin captación patológica identificable / captación limitada al lecho / focos sospechosos locorregionales / enfermedad a distancia yodocaptante / indeterminado]. Localización y extensión [ ]. La captación en plan"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con riesgo inicial y respuesta dinámica, Tg/anti-Tg, ecografía cervical y estudios anatómicos. No recomendar rastreos diagnósticos seriados de rutina en pacientes de bajo riesgo con respuesta excelente; ind"
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "En contexto [diagnóstico preterapéutico / seguimiento selectivo], indicar justificación clínica y riesgo/respuesta dinámica. Radiofármaco [¹²³I / baja actividad de ¹³¹I], actividad administrada, fecha/hora, preparación de TSH [rhTSH / retirada hormonal / otra], TSH y Tg/anti-Tg disponibles. Documentar tiroidectomía/tejido tiroideo residual, radioyodo previo, contraste yodado reciente, amiodarona u otras fuentes de yodo, función renal y protocolo de preparación. Registrar adquisición planar de cuerpo entero, vistas focales y SPECT/CT si realizado; equipo, tiempo postadministración, cobertura y calidad. No asumir que el rastreo diagnóstico está indicado de rutina en todo seguimiento; aplicar selección clínica conforme a riesgo y respuesta.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución de actividad en lecho tiroideo, cuello, mediastino y resto del cuerpo; describir número, intensidad y localización de focos. Diferenciar captación fisiológica (salivales, gástrica, intestinal, urinaria), contaminación externa y focos sospechosos. Correlacionar focos cervicales/mediastínicos con SPECT/CT o anatomía cuando disponible. Registrar captación del remanente si cuantificada y método. Comparar estudios previos con trazador, actividad y preparación comparables; correlacionar con Tg/anti-Tg y ecografía cervical. Señalar limitaciones por actividad intestinal/urinaria, movimiento o captación de remanente.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Rastreo [sin captación patológica identificable / captación limitada al lecho / focos sospechosos locorregionales / enfermedad a distancia yodocaptante / indeterminado]. Localización y extensión [ ]. La captación en planar aislada no confirma metástasis; considerar correlación anatómica, bioquímica y contexto. Un estudio negativo no excluye enfermedad no yodocaptante ni sustituye evaluación estructural.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con riesgo inicial y respuesta dinámica, Tg/anti-Tg, ecografía cervical y estudios anatómicos. No recomendar rastreos diagnósticos seriados de rutina en pacientes de bajo riesgo con respuesta excelente; individualizar si riesgo intermedio-alto/alto, sospecha bioquímica o hallazgos previos relevantes. Si se administra ¹³¹I terapéutico, el rastreo posterapéutico es un estudio separado y debe documentarse en el registro correspondiente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Terapia con 131I (Ablación / Tratamiento de Cáncer Diferenciado de Tiroides)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000005",
+    "body_part": "TERAPIA RADIONUCLÍDICA",
+    "version": "1.0",
+    "description": "Registro de administración terapéutica de ¹³¹I para cáncer diferenciado de tiroides; no combinar con rastreo diagnóstico ni con rastreo posterapéutico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y objetivo [ablación de remanente / tratamiento adyuvante / tratamiento de enfermedad conocida]. Documentar decisión multidisciplinaria, evaluación de riesgo/beneficio, actividad prescrita y método de selecció"
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Actividad prescrita [ ] MBq/GBq y actividad realmente administrada [ ]; calibración y hora de referencia, lote, vía, actividad residual/medida si aplica y cálculo de actividad neta. Registrar tolerancia, náuseas/vómitos,"
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Administración de ¹³¹I [completada / parcial / no administrada] para [objetivo], con actividad neta [ ] y [sin / con] incidencias inmediatas. Método de selección de actividad [empírico / dosimétrico]. Este documento regi"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Programar rastreo corporal posterapéutico, habitualmente dentro de los 2–10 días posteriores, con SPECT/CT focal cuando esté disponible y clínicamente útil. Entregar y documentar instrucciones de radioprotección según ac"
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y objetivo [ablación de remanente / tratamiento adyuvante / tratamiento de enfermedad conocida]. Documentar decisión multidisciplinaria, evaluación de riesgo/beneficio, actividad prescrita y método de selección [empírico / dosimetría individualizada], preparación de TSH [rhTSH / retirada hormonal], TSH, dieta baja en yodo (habitualmente 1–2 semanas) y exposición a yodo reciente (contraste yodado, amiodarona, suplementos). Registrar prueba de embarazo antes del tratamiento cuando corresponda; confirmar ausencia de embarazo y lactancia conforme a guía/ficha vigente. Documentar función renal, hemograma/condiciones relevantes, consentimiento, fecha/hora, vía oral, producto/lote, medidas de radioprotección y criterios locales de alta. No administrar durante embarazo; no reiniciar lactancia tras ¹³¹I.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Actividad prescrita [ ] MBq/GBq y actividad realmente administrada [ ]; calibración y hora de referencia, lote, vía, actividad residual/medida si aplica y cálculo de actividad neta. Registrar tolerancia, náuseas/vómitos, emesis precoz con posible pérdida de actividad, incidencias de administración, contaminación o extravasación si procede. Documentar dosimetría [método, órganos/lesiones, resultado y limitaciones] si realizada. Anotar instrucciones de radioprotección individualizadas entregadas, comprensión del paciente y restricciones/precauciones indicadas por el responsable de protección radiológica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración de ¹³¹I [completada / parcial / no administrada] para [objetivo], con actividad neta [ ] y [sin / con] incidencias inmediatas. Método de selección de actividad [empírico / dosimétrico]. Este documento registra la terapia; no constituye interpretación de respuesta ni sustituye el rastreo posterapéutico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Programar rastreo corporal posterapéutico, habitualmente dentro de los 2–10 días posteriores, con SPECT/CT focal cuando esté disponible y clínicamente útil. Entregar y documentar instrucciones de radioprotección según actividad administrada, retención, función renal, domicilio y convivencia; duración y restricciones deben ajustarse a normativa y responsable local, no a un plazo universal. Seguimiento por endocrinología/medicina nuclear con Tg/anti-Tg, función tiroidea y evaluación estructural según riesgo. Registrar planificación reproductiva; aconsejar evitar embarazo durante el intervalo recomendado por guía vigente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Terapia con 177Lu-DOTATATE (PRRT)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000006",
+    "body_part": "TERAPIA RADIONUCLÍDICA",
+    "version": "1.0",
+    "description": "Terapia con ¹⁷⁷Lu-DOTATATE (PRRT) para tumores neuroendocrinos con expresión suficiente de receptores de somatostatina; cada ciclo se documenta por separado.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Confirmar indicación y selección multidisciplinaria; documentar imagen SSTR (PET/CT o gammagrafía) con expresión tumoral suficiente respecto al fondo hepático y estudios basales. Registrar ciclo [n/4 o esquema individual"
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Registrar actividad antes/después de administración y actividad residual, actividad neta, duración y método de infusión; vigilar acceso venoso y extravasación. Documentar infusión de aminoácidos iniciada 30 min antes y m"
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Administración del ciclo [n] de PRRT [completada / interrumpida / no administrada], actividad neta [ ], con protección renal [realizada / incompleta / no realizada] e incidencias [ ]. Resumir tolerancia y desviaciones. N"
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Control hematológico, renal y hepático antes de cada ciclo y tras finalizar el tratamiento; documentar toxicidades, recuperación y decisión multidisciplinaria sobre siguiente ciclo. Mantener vigilancia prolongada por cit"
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Confirmar indicación y selección multidisciplinaria; documentar imagen SSTR (PET/CT o gammagrafía) con expresión tumoral suficiente respecto al fondo hepático y estudios basales. Registrar ciclo [n/4 o esquema individual], actividad prescrita/administrada, lote, fecha, método de administración y calibración. Documentar análogo de somatostatina de acción corta/larga, última dosis y plan de suspensión/reinicio según ficha técnica y protocolo; no aplicar intervalos universales sin identificar formulación. Registrar hemograma con diferencial, plaquetas, creatinina/eGFR, urea, albúmina, AST/ALT, bilirrubina y fosfatasa alcalina recientes; embarazo/lactancia cuando corresponda, función renal/hepática y consentimiento. Documentar antieméticos y solución nefroprotectora de lisina/arginina (composición, volumen, inicio, duración y vía), acceso venoso y permeabilidad. La pauta de referencia habitual es 7,4 GBq cada 8 ± 1 semanas por 4 ciclos, pero actividad y número de ciclos deben ajustarse a ficha, situación clínica y protocolo autorizado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar actividad antes/después de administración y actividad residual, actividad neta, duración y método de infusión; vigilar acceso venoso y extravasación. Documentar infusión de aminoácidos iniciada 30 min antes y mantenida durante y al menos 3 h después (o pauta de 4 h según producto/ficha regional), volumen/velocidad y tolerancia; registrar náuseas, vómitos, reacciones, hidratación y diuresis. Anotar antieméticos, incidencias, radioprotección y estado al alta. Imágenes posterapia [si realizadas], biodistribución y dosimetría [si método validado]; no convertir imágenes posterapia cualitativas en respuesta tumoral.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración del ciclo [n] de PRRT [completada / interrumpida / no administrada], actividad neta [ ], con protección renal [realizada / incompleta / no realizada] e incidencias [ ]. Resumir tolerancia y desviaciones. No inferir respuesta, progresión ni dosis absorbida tumoral a partir de la administración o de imágenes posterapia aisladas.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Control hematológico, renal y hepático antes de cada ciclo y tras finalizar el tratamiento; documentar toxicidades, recuperación y decisión multidisciplinaria sobre siguiente ciclo. Mantener vigilancia prolongada por citopenias persistentes/neoplasias mieloides secundarias y deterioro renal según protocolo. Coordinar octreótido de acción prolongada conforme a ficha (habitualmente 4–24 h después de cada administración y posteriormente cada 4 semanas según plan); individualizar análogos y medicación concomitante. Reforzar radioprotección, higiene y manejo de fluidos/excretas según normativa local. Registrar seguimiento clínico e imagenológico; no establecer calendario rígido sin individualización.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Terapia con 223Ra-Dicloruro (Metástasis Óseas de Cáncer de Próstata)",
+    "modality": "NM",
+    "id": "f1a0c007-0001-4000-8000-000000000007",
+    "body_part": "TERAPIA RADIONUCLÍDICA",
+    "version": "1.0",
+    "description": "Terapia alfa dirigida a metástasis óseas en el contexto clínico aprobado; no es tratamiento genérico para metástasis óseas de cualquier tumor.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación: cáncer de próstata resistente a la castración, sintomático, con metástasis óseas y sin metástasis viscerales conocidas. Registrar ciclo [1–6], peso, actividad prescrita 55 kBq/kg, fecha/hora, lote, actividad calibrada y vía IV. Hemograma basal y antes de cada dosis: primera administración ANC ≥1,5 ×10⁹/L, plaquetas ≥100 ×10⁹/L y Hb ≥10 g/dL; posteriores ANC ≥1,0 ×10⁹/L y plaquetas ≥50 ×10⁹/L. Documentar reserva medular, tratamientos previos, estado clínico y medicación. No usar con abiraterona más prednisona/prednisolona por aumento de fracturas/mortalidad."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Actividad neta administrada y residual, calibración, acceso IV, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma/fecha, síntomas, eventos adversos y soporte hematológico. No describir imágenes no realizadas."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Administración de ²²³Ra [completada / diferida / suspendida], ciclo [n/6], actividad [ ] kBq (55 kBq/kg prescritos), [sin/con] incidencias. Este informe documenta terapia, no respuesta tumoral."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Obtener hemograma antes de cada dosis. Si ANC/plaquetas no recuperan umbrales de ficha en 6–8 semanas pese a soporte, no continuar y reevaluar con oncología. Vigilar mielosupresión. No combinar con abiraterona más prednisona/prednisolona; seguir ficha y radioprotección local."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación: cáncer de próstata resistente a la castración, sintomático, con metástasis óseas y sin metástasis viscerales conocidas. Registrar ciclo [1–6], peso, actividad prescrita 55 kBq/kg, fecha/hora, lote, actividad calibrada y vía IV. Hemograma basal y antes de cada dosis: primera administración ANC ≥1,5 ×10⁹/L, plaquetas ≥100 ×10⁹/L y Hb ≥10 g/dL; posteriores ANC ≥1,0 ×10⁹/L y plaquetas ≥50 ×10⁹/L. Documentar reserva medular, tratamientos previos, estado clínico y medicación. No usar con abiraterona más prednisona/prednisolona por aumento de fracturas/mortalidad.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Actividad neta administrada y residual, calibración, acceso IV, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma/fecha, síntomas, eventos adversos y soporte hematológico. No describir imágenes no realizadas.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración de ²²³Ra [completada / diferida / suspendida], ciclo [n/6], actividad [ ] kBq (55 kBq/kg prescritos), [sin/con] incidencias. Este informe documenta terapia, no respuesta tumoral.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Obtener hemograma antes de cada dosis. Si ANC/plaquetas no recuperan umbrales de ficha en 6–8 semanas pese a soporte, no continuar y reevaluar con oncología. Vigilar mielosupresión. No combinar con abiraterona más prednisona/prednisolona; seguir ficha y radioprotección local.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Mapeo Hepático Pretratamiento para Radioembolización (99mTc-MAA)",
+    "modality": "NM",
+    "id": "f1a0c008-0001-4000-8000-000000000001",
+    "body_part": "RADIOEMBOLIZACIÓN HEPÁTICA",
+    "version": "1.0",
+    "description": "Estudio de planificación previo a radioembolización; estima distribución del macroagregado y shunt hepatopulmonar, pero no garantiza la distribución final de microesferas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Mapeo pre-radioembolización: indicación, anatomía, angiografía, posición exacta del microcatéter prevista para terapia, ramas embolizadas/protegidas y cambios de flujo. Administrar ⁹⁹ᵐTc-MAA en esa posición; registrar actividad, volumen, lote, hora, infusión y residuo. Adquirir planar de abdomen incluyendo hígado/pulmones y SPECT/CT con cobertura para shunt y distribución extrahepática. Documentar reconstrucción, ROIs, segmentación y fórmula de shunt pulmonar. Simulación representativa solo si posición y condiciones se aproximan a la infusión terapéutica."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución intrahepática por territorio/tumor, actividad pulmonar, captación gastrointestinal/extrahepática y posible pertecnetato libre. Informar shunt pulmonar, método, ROIs, corrección, volúmenes y dosis estimada por modelo. Registrar variantes arteriales, reflujo, estasis, posición de catéter y diferencias del plan."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mapeo ⁹⁹ᵐTc-MAA [adecuado / no adecuado / requiere corrección], shunt [ ] y distribución [ ]. La biodistribución MAA no predice exactamente las microesferas ⁹⁰Y; integrar anatomía, producto, catéter y modelo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Revisar plan dosimétrico específico para resina/vidrio y reproducibilidad de catéter/flujo. Ante shunt o captación gastrointestinal relevante, reevaluar actividad, protección o elegibilidad. No extrapolar dosimetría entre productos. Considerar verificación postratamiento cuantitativa."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Mapeo pre-radioembolización: indicación, anatomía, angiografía, posición exacta del microcatéter prevista para terapia, ramas embolizadas/protegidas y cambios de flujo. Administrar ⁹⁹ᵐTc-MAA en esa posición; registrar actividad, volumen, lote, hora, infusión y residuo. Adquirir planar de abdomen incluyendo hígado/pulmones y SPECT/CT con cobertura para shunt y distribución extrahepática. Documentar reconstrucción, ROIs, segmentación y fórmula de shunt pulmonar. Simulación representativa solo si posición y condiciones se aproximan a la infusión terapéutica.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución intrahepática por territorio/tumor, actividad pulmonar, captación gastrointestinal/extrahepática y posible pertecnetato libre. Informar shunt pulmonar, método, ROIs, corrección, volúmenes y dosis estimada por modelo. Registrar variantes arteriales, reflujo, estasis, posición de catéter y diferencias del plan.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Mapeo ⁹⁹ᵐTc-MAA [adecuado / no adecuado / requiere corrección], shunt [ ] y distribución [ ]. La biodistribución MAA no predice exactamente las microesferas ⁹⁰Y; integrar anatomía, producto, catéter y modelo.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Revisar plan dosimétrico específico para resina/vidrio y reproducibilidad de catéter/flujo. Ante shunt o captación gastrointestinal relevante, reevaluar actividad, protección o elegibilidad. No extrapolar dosimetría entre productos. Considerar verificación postratamiento cuantitativa.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Administración Intraarterial de Microesferas de 90Y (Radioembolización Hepática)",
+    "modality": "NM",
+    "id": "f1a0c008-0001-4000-8000-000000000002",
+    "body_part": "RADIOEMBOLIZACIÓN HEPÁTICA",
+    "version": "1.0",
+    "description": "Informe del procedimiento terapéutico de administración intraarterial de microesferas de Y-90; separado del mapeo MAA y de la imagen postratamiento.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radioembolización hepática: indicación, producto [resina/vidrio], territorio, plan dosimétrico, actividad prescrita, calibración, actividad neta prevista, lote, volumen y residuo. Registrar angiografía, posición/punta del microcatéter, ramas tratadas/protegidas, flujo, protocolo de infusión y cambios anatómicos desde el mapeo MAA. Dosimetría específica del producto/modelo."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Actividad neta realmente administrada (medir vial, tubos y catéter antes/después), tiempo/velocidad de infusión, posición del catéter, territorios, reflujo, estasis, vasoespasmo, interrupción, embolización no objetivo o extravasación. Registrar angiografía final, estado clínico y complicaciones; no inferir dosis a partir de actividad prescrita."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Radioembolización ⁹⁰Y [completada/parcial/suspendida] en [territorio], producto [ ], actividad neta [ ], [sin/con] incidencias. MAA simula, pero no garantiza biodistribución idéntica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Verificación postratamiento con ⁹⁰Y PET/CT preferente cuando disponible o SPECT/CT con correcciones apropiadas. Revisar actividad extrahepática, cobertura tumoral, parénquima sano y pulmón. Dosimetría postratamiento solo con imágenes cuantitativas y método validado; planar o SPECT no cuantitativa no permite dosis absoluta. Coordinar seguimiento multidisciplinario."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radioembolización hepática: indicación, producto [resina/vidrio], territorio, plan dosimétrico, actividad prescrita, calibración, actividad neta prevista, lote, volumen y residuo. Registrar angiografía, posición/punta del microcatéter, ramas tratadas/protegidas, flujo, protocolo de infusión y cambios anatómicos desde el mapeo MAA. Dosimetría específica del producto/modelo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Actividad neta realmente administrada (medir vial, tubos y catéter antes/después), tiempo/velocidad de infusión, posición del catéter, territorios, reflujo, estasis, vasoespasmo, interrupción, embolización no objetivo o extravasación. Registrar angiografía final, estado clínico y complicaciones; no inferir dosis a partir de actividad prescrita.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radioembolización ⁹⁰Y [completada/parcial/suspendida] en [territorio], producto [ ], actividad neta [ ], [sin/con] incidencias. MAA simula, pero no garantiza biodistribución idéntica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Verificación postratamiento con ⁹⁰Y PET/CT preferente cuando disponible o SPECT/CT con correcciones apropiadas. Revisar actividad extrahepática, cobertura tumoral, parénquima sano y pulmón. Dosimetría postratamiento solo con imágenes cuantitativas y método validado; planar o SPECT no cuantitativa no permite dosis absoluta. Coordinar seguimiento multidisciplinario.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Imagen Postratamiento y Dosimetría de Microesferas de 90Y",
+    "modality": "NM",
+    "id": "f1a0c008-0001-4000-8000-000000000003",
+    "body_part": "RADIOEMBOLIZACIÓN HEPÁTICA",
+    "version": "1.0",
+    "description": "Verificación de distribución real y dosimetría postratamiento tras radioembolización; no confundir con mapeo pretratamiento con MAA.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Imagen post-radioembolización [⁹⁰Y PET/CT / bremsstrahlung SPECT/CT / otra validada]. Registrar producto, actividad neta, fecha/hora, intervalo postinfusión, cobertura (hígado y pulmones si shunt; abdomen para extrahepática), adquisición, reconstrucción, correcciones, calibración y modelo. Diferenciar verificación cualitativa de dosimetría cuantitativa."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución por tumor, hígado no tumoral, pulmón y estructuras extrahepáticas. Comparar con mapa MAA sin asumir concordancia. Si cuantitativa, informar VOI, actividad, volúmenes, dosis media/voxel, incertidumbre, calibración y método; separar tumor, hígado sano y pulmón. Sin corrección cuantitativa validada, informar solo cualitativamente y no dosis absoluta."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Distribución [concordante/discordante] con plan, cobertura [ ], actividad extraobjetivo [ ], dosis [solo si cuantificación validada]. Diferencias MAA-microesferas pueden deberse a catéter, hemodinámica, anatomía y producto."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar actividad extrahepática/distribución imprevista. Correlacionar dosimetría con respuesta/toxicidad; no calcular dosis desde imágenes no cuantitativas. Integrar función hepática, clínica e imagen de seguimiento."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Imagen post-radioembolización [⁹⁰Y PET/CT / bremsstrahlung SPECT/CT / otra validada]. Registrar producto, actividad neta, fecha/hora, intervalo postinfusión, cobertura (hígado y pulmones si shunt; abdomen para extrahepática), adquisición, reconstrucción, correcciones, calibración y modelo. Diferenciar verificación cualitativa de dosimetría cuantitativa.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución por tumor, hígado no tumoral, pulmón y estructuras extrahepáticas. Comparar con mapa MAA sin asumir concordancia. Si cuantitativa, informar VOI, actividad, volúmenes, dosis media/voxel, incertidumbre, calibración y método; separar tumor, hígado sano y pulmón. Sin corrección cuantitativa validada, informar solo cualitativamente y no dosis absoluta.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución [concordante/discordante] con plan, cobertura [ ], actividad extraobjetivo [ ], dosis [solo si cuantificación validada]. Diferencias MAA-microesferas pueden deberse a catéter, hemodinámica, anatomía y producto.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar actividad extrahepática/distribución imprevista. Correlacionar dosimetría con respuesta/toxicidad; no calcular dosis desde imágenes no cuantitativas. Integrar función hepática, clínica e imagen de seguimiento.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Cardíaca para Amiloidosis ATTR (99mTc-PYP / DPD / HMDP)",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000001",
+    "body_part": "CORAZÓN",
+    "version": "1.0",
+    "description": "Gammagrafía planar y SPECT/TC con 99mTc-PYP, DPD o HMDP para evaluación de amiloidosis cardíaca por transtiretina; la interpretación no sustituye el cribado de proteína monoclonal para excluir amiloidosis AL.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Registrar trazador [99mTc-PYP / 99mTc-DPD / 99mTc-HMDP], actividad, vía, hora de administración, intervalo y protocolo. Adquirir imágenes planares y SPECT cardíaco (SPECT/TC cuando disponible); el protocolo de 2–3 h es preferido en recomendaciones estandarizadas, mientras 1 h puede utilizarse en centros con experiencia y protocolo validado. Si hay actividad persistente en pool sanguíneo, obtener imágenes tardías (habitualmente 3 h). Documentar equipo, colimación, reconstrucción, corrección de atenuación, calidad, estudios previos y posibles interferencias."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir calidad y captación en SPECT: ausente/presente, difusa/focal/mixta y grado visual 0–3 respecto a costillas; confirmar que la actividad es intramiocárdica y no pool sanguíneo, superposición costal/esternal o actividad extracardíaca. Documentar pool residual, infarto reciente u otras causas de captación focal, fracturas costales y limitaciones. H/CL [valor, hora y método] solo si se calcula y es técnicamente válido; es un dato complementario, nunca diagnóstico aislado. Si se informa H/CL, indicar umbral contextual (PYP ≥1,5 a 1 h o ≥1,3 a 3 h) y confirmar captación miocárdica en SPECT."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Clasificar como [no sugestivo / equívoco / sugestivo de ATTR] según captación miocárdica confirmada en SPECT y grado visual. Grado 2–3 puede apoyar diagnóstico no invasivo de ATTR únicamente cuando el cribado monoclonal es negativo. La gammagrafía no distingue ATTR de AL y puede mostrar captación en AL; no concluir ATTR si existe proteína monoclonal. Grado 0–1 no excluye AL ni ATTR en todos los contextos. Considerar otras causas de captación, especialmente infarto reciente."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Documentar si se dispone de cadenas ligeras libres séricas e inmunofijación sérica y urinaria (no basta electroforesis simple). Ante evidencia de trastorno de células plasmáticas o sospecha de AL, no utilizar esta gammagrafía para diagnosticar AL ni retrasar la biopsia tisular con tipificación; recomendar evaluación hematológica especializada. Si cualquier prueba monoclonal es positiva, o existe discordancia/equivocidad, no establecer ATTR no invasivamente solo por gammagrafía: recomendar evaluación hematológica/cardiológica y confirmación tisular según contexto. Si el cribado monoclonal es negativo y la imagen cumple criterios, integrar con contexto clínico, documentar historia familiar y ofrecer asesoramiento genético/prueba de TTR tras confirmar ATTR, independientemente de que exista historia familiar conocida."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación clínica y sospecha de amiloidosis cardíaca. Trazador [99mTc-PYP / 99mTc-DPD / 99mTc-HMDP], actividad, vía, hora de administración y tiempo hasta adquisición. Protocolo [2–3 h preferido / 1 h según experiencia y protocolo validado]; si hay pool sanguíneo persistente, imágenes tardías a 3 h. Adquirir planar y SPECT cardíaco obligatorio (SPECT/TC si disponible). Documentar equipo, colimador, reconstrucción, corrección de atenuación, calidad y estudios previos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Calidad [adecuada/limitada]. En SPECT: captación miocárdica [ausente/presente], patrón [difuso/focal/mixto], grado visual 0–3 respecto a costillas. Confirmar localización miocárdica y excluir pool sanguíneo, superposición costal/esternal y actividad extracardíaca. Pool residual [ ], captación focal compatible con lesión miocárdica/infarto reciente [ ], fracturas costales u otros artefactos [ ]. H/CL [ ] a [1 h/3 h], si calculado con ROI válida; indicar método y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Resultado [no sugestivo / equívoco / sugestivo] de ATTR según captación miocárdica confirmada en SPECT y grado visual [ ]. Grado 2–3 solo permite diagnóstico no invasivo de ATTR si se ha excluido proteína monoclonal. La gammagrafía no distingue ATTR de AL; si existe componente monoclonal, no clasificar como ATTR por imagen aislada. Considerar captación focal por infarto reciente u otras causas.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Documentar si se dispone de cadenas ligeras libres séricas e inmunofijación sérica y urinaria (no basta electroforesis simple). Ante evidencia de trastorno de células plasmáticas o sospecha de AL, no utilizar esta gammagrafía para diagnosticar AL ni retrasar la biopsia tisular con tipificación; recomendar evaluación hematológica especializada. Si cualquier prueba monoclonal es positiva, o existe discordancia/equivocidad, no establecer ATTR no invasivamente solo por gammagrafía: recomendar evaluación hematológica/cardiológica y confirmación tisular según contexto. Si el cribado monoclonal es negativo y la imagen cumple criterios, integrar con contexto clínico, documentar historia familiar y ofrecer asesoramiento genético/prueba de TTR tras confirmar ATTR, independientemente de que exista historia familiar conocida.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:21:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Evaluación de Viabilidad Miocárdica (Perfusión / 18F-FDG PET)",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000002",
+    "body_part": "CORAZÓN",
+    "version": "1.0",
+    "description": "Evaluación de viabilidad/hibernación miocárdica mediante comparación regional de perfusión en reposo y metabolismo con 18F-FDG; no determina por sí sola el beneficio clínico de revascularización.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Documentar indicación y pregunta clínica, modalidad y trazador de perfusión en reposo [PET 82Rb/13N-amoníaco / SPECT con trazador Tc-99m / Tl-201 según protocolo], actividad y adquisición. La perfusión en reposo es necesaria para interpretar FDG; si perfusión y metabolismo se adquieren en sesiones separadas, documentar intervalo y estabilidad clínica/terapéutica. Preparar metabolismo para favorecer captación miocárdica de glucosa: ayuno habitualmente 6–12 h, carga oral/IV de glucosa con insulina suplementaria según glucemia o clamp euglucémico-hiperinsulinémico en casos seleccionados. Registrar diabetes, glucemia seriada, insulina administrada, método de preparación, actividad FDG, intervalo (habitualmente 45–90 min), equipo y ECG-gating si disponible. La preparación para viabilidad es distinta de la supresión miocárdica usada en estudios de inflamación."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Por segmentos/modelo de 17 segmentos, describir perfusión en reposo y captación FDG, extensión y severidad de defectos, patrón concordante (match), discordante (mismatch) o inverso, y calidad de preparación. Registrar motilidad/engrosamiento regional y FEVI si adquiridos, artefactos de atenuación y diferencias de corrección/reconstrucción entre SPECT y PET. Cuantificar extensión solo con método/software validado y especificar denominador (% VI). Si no hay perfusión correlativa, no clasificar viabilidad de forma definitiva."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [mismatch: perfusión reducida con FDG preservada/aumentada, compatible con miocardio viable/hibernado; match: reducción concordante de perfusión y FDG, compatible con cicatriz; patrón inverso; mixto; indeterminado]. La interpretación depende de perfusión, metabolismo, función regional y calidad técnica. La presencia de viabilidad no predice por sí sola beneficio de revascularización ni sustituye evaluación clínica/anatómica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integrar con anatomía coronaria, FEVI, síntomas, comorbilidades, riesgo del procedimiento y alternativas terapéuticas en discusión multidisciplinaria. No recomendar revascularización automáticamente por extensión de mismatch ni descartarla solo por un resultado aislado de viabilidad. Si la preparación metabólica es subóptima, perfusión ausente/no comparable o existen artefactos, declarar limitación y considerar repetición u otra modalidad según criterio especializado."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación/pregunta clínica y modalidad de perfusión en reposo [PET / SPECT / Tl-201], trazador, actividad, adquisición y corrección de atenuación. La perfusión en reposo es necesaria para comparar metabolismo; si se realizó en otra fecha, documentar intervalo y estabilidad clínica/terapéutica. Preparación FDG para viabilidad: ayuno [ ], carga oral/IV de glucosa [ ], insulina [tipo/dosis/tiempos], glucemia basal y seriada [ ], o clamp euglucémico-hiperinsulinémico [ ]. Registrar diabetes, actividad FDG, intervalo hasta imagen (habitualmente 45–90 min), equipo, reconstrucción y ECG-gating si disponible. No utilizar preparación de supresión miocárdica de inflamación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por segmentos (modelo de 17 segmentos): perfusión en reposo [normal/reducida/ausente] y FDG [normal/preservada/aumentada/reducida/ausente]; patrón [mismatch / match / inverso / normal / indeterminado], extensión [ ]% del VI si cuantificación validada. Describir severidad, motilidad/engrosamiento regional, FEVI si disponible, calidad de preparación y glucemia, movimiento, atenuación y artefactos. Si SPECT perfusión no corregida se compara con PET corregido, revisar especialmente posibles defectos falsos por atenuación.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [mismatch con perfusión reducida y FDG preservada/aumentada, compatible con viabilidad/hibernación / match con reducción concordante, compatible con cicatriz / patrón inverso / mixto / indeterminado] en [segmentos]. La conclusión requiere perfusión en reposo correlativa y preparación FDG adecuada. No equiparar viabilidad demostrada con recuperación funcional garantizada ni con beneficio demostrado de revascularización.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con anatomía coronaria, función ventricular, síntomas, comorbilidades, riesgo de revascularización y opciones terapéuticas en equipo multidisciplinario. La prueba puede ayudar en casos seleccionados con decisión incierta, pero no debe usarse aisladamente para indicar o negar revascularización. Si perfusión no está disponible/no es comparable o la preparación FDG es inadecuada, declarar estudio limitado y valorar repetición u otra modalidad.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Linfocintigrafía para Localización de Ganglio Centinela",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000003",
+    "body_part": "DRENAJE LINFÁTICO / ONCOLOGÍA",
+    "version": "1.0",
+    "description": "Mapeo linfático preoperatorio para identificación y localización de uno o más ganglios centinela; la captación no determina compromiso metastásico histológico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación, tumor primario, localización/cicatriz y cirugía prevista. Registrar trazador, actividad, volumen, hora, número, sitio, profundidad y vía de cada depósito (intradérmica/peritumoral/periareolar/subcutánea u otra) según tumor. Posición del paciente, imágenes dinámicas inmediatas y planares tardías de cuencas potenciales; SPECT/CT si drenaje profundo/ectópico/no concluyente. Documentar tiempos, marcación cutánea/fiduciales, contaminación y comunicación quirúrgica. No universalizar técnica/dosis."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Sitio de inyección, trayectos y secuencia de drenaje. Ganglios centinela de primer escalón por número, cuenca, lateralidad, localización y profundidad; diferenciar ganglios en tránsito y de segundo escalón. Informar drenaje bilateral/contralateral, cuencas no visualizadas, ectópicos, reflujo, interrupción, contaminación y limitaciones. Captación indica drenaje, no histología."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mapeo [completo/parcial/no concluyente/sin ganglio visualizado], [n] ganglios centinela en [localización/cuenca/lateralidad], drenaje [habitual/atípico/múltiple]. No visualización no demuestra ausencia anatómica de drenaje; gammagrafía no establece metástasis."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar al cirujano número/localización, cuencas atípicas y marcación, con imágenes etiquetadas. Si parcial/negativo, discutir medidas adicionales según tumor/protocolo. Correlacionar con histopatología."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, tumor primario, localización/cicatriz y cirugía prevista. Registrar trazador, actividad, volumen, hora, número, sitio, profundidad y vía de cada depósito (intradérmica/peritumoral/periareolar/subcutánea u otra) según tumor. Posición del paciente, imágenes dinámicas inmediatas y planares tardías de cuencas potenciales; SPECT/CT si drenaje profundo/ectópico/no concluyente. Documentar tiempos, marcación cutánea/fiduciales, contaminación y comunicación quirúrgica. No universalizar técnica/dosis.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sitio de inyección, trayectos y secuencia de drenaje. Ganglios centinela de primer escalón por número, cuenca, lateralidad, localización y profundidad; diferenciar ganglios en tránsito y de segundo escalón. Informar drenaje bilateral/contralateral, cuencas no visualizadas, ectópicos, reflujo, interrupción, contaminación y limitaciones. Captación indica drenaje, no histología.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Mapeo [completo/parcial/no concluyente/sin ganglio visualizado], [n] ganglios centinela en [localización/cuenca/lateralidad], drenaje [habitual/atípico/múltiple]. No visualización no demuestra ausencia anatómica de drenaje; gammagrafía no establece metástasis.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar al cirujano número/localización, cuencas atípicas y marcación, con imágenes etiquetadas. Si parcial/negativo, discutir medidas adicionales según tumor/protocolo. Correlacionar con histopatología.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Linfocintigrafía de Extremidades para Linfedema",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000004",
+    "body_part": "SISTEMA LINFÁTICO / EXTREMIDADES",
+    "version": "1.0",
+    "description": "Evaluación funcional del transporte linfático superficial y, cuando esté indicado, profundo en extremidades; la interpretación requiere correlación clínica y comparación bilateral bajo protocolo técnico documentado.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación, extremidad/lateralidad, edema y antecedentes de cirugía, radioterapia, infección, trauma, neoplasia o enfermedad venosa. Registrar trazador (p. ej. ⁹⁹ᵐTc-nanocoloide), actividad, volumen, sitios/número/profundidad/vía de depósitos y tamaño de partícula si conocido. Comparación bilateral en condiciones equivalentes. Imágenes dinámicas/tempranas y tardías desde depósitos a cuencas proximales y abdomen/hígado; tiempos, posición, ejercicio, SPECT/CT si pregunta profunda/central. Registrar inyección intravascular/extravasación."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Comparar lados; vasos linfáticos, continuidad y progresión, tiempo de tránsito, ganglios por cuencas, colaterales, ganglios en tránsito, reflujo dérmico, retención en depósitos y actividad extra-linfática. Si cuantifica aclaramiento/índice, consignar método, tiempos, corrección y referencia local validada; considerar trazador, partícula, profundidad y ejercicio."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [normal/retraso/reducción o ausencia de vías/colaterales/reflujo dérmico/mixto] en [lado], [simétrico/asimétrico]. Compatible con alteración funcional del transporte. No distingue por sí solo linfedema primario/secundario ni establece etiología o nivel anatómico."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con exploración, volumen, evolución, antecedentes y evaluación venosa. Considerar en sospecha de linfedema primario/secundario o edema no aclarado; para planificación quirúrgica/territorios profundos, técnica complementaria. No indicar cirugía por un signo aislado."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, extremidad/lateralidad, edema y antecedentes de cirugía, radioterapia, infección, trauma, neoplasia o enfermedad venosa. Registrar trazador (p. ej. ⁹⁹ᵐTc-nanocoloide), actividad, volumen, sitios/número/profundidad/vía de depósitos y tamaño de partícula si conocido. Comparación bilateral en condiciones equivalentes. Imágenes dinámicas/tempranas y tardías desde depósitos a cuencas proximales y abdomen/hígado; tiempos, posición, ejercicio, SPECT/CT si pregunta profunda/central. Registrar inyección intravascular/extravasación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Comparar lados; vasos linfáticos, continuidad y progresión, tiempo de tránsito, ganglios por cuencas, colaterales, ganglios en tránsito, reflujo dérmico, retención en depósitos y actividad extra-linfática. Si cuantifica aclaramiento/índice, consignar método, tiempos, corrección y referencia local validada; considerar trazador, partícula, profundidad y ejercicio.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [normal/retraso/reducción o ausencia de vías/colaterales/reflujo dérmico/mixto] en [lado], [simétrico/asimétrico]. Compatible con alteración funcional del transporte. No distingue por sí solo linfedema primario/secundario ni establece etiología o nivel anatómico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración, volumen, evolución, antecedentes y evaluación venosa. Considerar en sospecha de linfedema primario/secundario o edema no aclarado; para planificación quirúrgica/territorios profundos, técnica complementaria. No indicar cirugía por un signo aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Gammagrafía Ósea Trifásica (Flujo, Pool y Fase Ósea Tardía)",
+    "modality": "NM",
+    "id": "f1a0c009-0001-4000-8000-000000000005",
+    "body_part": "ÓSEA / MULTIFÁSICA",
+    "version": "1.0",
+    "description": "Estudio multifásico focal para valorar perfusión, hiperemia de tejidos blandos y remodelación ósea; hallazgos inespecíficos que requieren correlación clínica.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y región. Administrar bolo IV ⁹⁹ᵐTc-MDP/HDP/difosfonato; registrar actividad, hora y calidad de inyección. Fase 1 flujo: cámara posicionada antes de inyección, dinámica (1–3 s/cuadro, 30–60 cuadros). Fase 2 pool inmediato 3–5 min y dentro de 10 min. Fase 3 ósea tardía habitualmente 2–4 h; vistas/SPECT-CT según región. Documentar trauma, cirugía, prótesis, infección y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir por separado perfusión/flujo, hiperemia en pool y captación osteoblástica tardía; localización, extensión, intensidad y comparación contralateral. Concordancia/discordancia y correlato SPECT/CT (hueso, partes blandas, interfaz protésica). Identificar fractura, remodelación, prótesis y cambios posquirúrgicos."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón [hiperémico y osteoblástico concordante/hiperemia sin aumento tardío/aumento tardío aislado/normal/indeterminado]. Puede apoyar proceso activo, pero es inespecífico; no diagnosticar por sí solo osteomielitis, infección protésica ni aflojamiento séptico."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integrar clínica, marcadores inflamatorios, microbiología e imagen anatómica. Ante infección protésica/osteomielitis posquirúrgica, considerar leucocitos marcados ± médula ósea u otra técnica. Advertir limitaciones por cirugía/fractura reciente, prótesis o inflamación no infecciosa."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y región. Administrar bolo IV ⁹⁹ᵐTc-MDP/HDP/difosfonato; registrar actividad, hora y calidad de inyección. Fase 1 flujo: cámara posicionada antes de inyección, dinámica (1–3 s/cuadro, 30–60 cuadros). Fase 2 pool inmediato 3–5 min y dentro de 10 min. Fase 3 ósea tardía habitualmente 2–4 h; vistas/SPECT-CT según región. Documentar trauma, cirugía, prótesis, infección y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir por separado perfusión/flujo, hiperemia en pool y captación osteoblástica tardía; localización, extensión, intensidad y comparación contralateral. Concordancia/discordancia y correlato SPECT/CT (hueso, partes blandas, interfaz protésica). Identificar fractura, remodelación, prótesis y cambios posquirúrgicos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón [hiperémico y osteoblástico concordante/hiperemia sin aumento tardío/aumento tardío aislado/normal/indeterminado]. Puede apoyar proceso activo, pero es inespecífico; no diagnosticar por sí solo osteomielitis, infección protésica ni aflojamiento séptico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar clínica, marcadores inflamatorios, microbiología e imagen anatómica. Ante infección protésica/osteomielitis posquirúrgica, considerar leucocitos marcados ± médula ósea u otra técnica. Advertir limitaciones por cirugía/fractura reciente, prótesis o inflamación no infecciosa.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c00a-0001-4000-8000-000000000001",
+    "name": "Gammagrafía de Vaciamiento Gástrico — Comida Sólida Estandarizada (Adulto)",
+    "modality": "NM",
+    "body_part": "ESTÓMAGO",
+    "version": "1.0",
+    "description": "Cuantificación del vaciamiento de una comida sólida radiomarcada con protocolo estandarizado en adultos. No utilizar esta plantilla para estudios solo líquidos ni aplicar sus referencias a comidas alternativas.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y factores que alteran motilidad [ ]; ayuno (habitualmente 4–6 h o según protocolo validado) [ ]; glucemia preprueba [ ]; medicamentos que afectan vaciamiento (opioides, procinéticos, anticolinérgicos, cannabinoides y agonistas GLP-1, entre otros), última dosis y manejo conforme a protocolo/prescriptor [ ]; no indicar suspensión universal ni abrupta. Documentar comida sólida estandarizada exacta, composición, radiotrazador/actividad y referencias validadas [ ]; preparación, porcentaje ingerido y tiempo [ ]; vómitos [ ]; posición [ ]; adquisiciones realmente realizadas y tiempos (idealmente 0, 1, 2 y 4 h; registrar variante) [ ]; motivo de terminación anticipada, interrupciones y limitaciones [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Retención gástrica (%) en cada tiempo realmente medido [ ]; método de ROI/corrección y curva tiempo-actividad [ ]; medición directa a 4 h cuando se realizó; no extrapolar matemáticamente el valor de 4 h desde puntos anteriores. Calidad de imágenes/movimiento [ ]; porcentaje/composición ingerida [ ]; glucemia, medicación, vómitos o interrupciones relevantes [ ]. Comparar exclusivamente con referencias validadas para la comida y protocolo empleados; no extrapolar umbrales a comida incompleta, alternativa o no estandarizada. Documentar retención esofágica, hernia hiatal u otros factores anatómicos que alteren ROI si presentes.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vaciamiento de comida sólida [dentro de límites / retrasado / acelerado / indeterminado] según el protocolo y los valores de referencia validados para la comida empleada. Informar retención a 4 h si se adquirió directamente. Un estudio de 2 h o menos no equivale a un protocolo completo de 4 h para evaluar retraso; si falta la medición directa a 4 h, describirlo como limitado/incompleto y no extrapolar el resultado. Si la ingesta fue incompleta, hubo vómitos o se usó comida no estandarizada sin referencias validadas, evitar clasificación categórica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, glucemia, medicamentos y condiciones de preparación. La hiperglucemia y fármacos que alteran la motilidad (incluidos opioides, procinéticos y agonistas GLP-1) pueden confundir el resultado; la revisión/suspensión temporal debe individualizarse con el prescriptor y protocolo local, sin recomendaciones automáticas de suspensión. Si se utilizó comida alternativa o protocolo no estandarizado, aplicar solo referencias validadas localmente y explicitar limitaciones. No emitir recomendaciones terapéuticas automáticas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T02:35:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "id": "f1a0c00a-0001-4000-8000-000000000002",
+    "name": "Gammagrafía de Vaciamiento Gástrico — Fase Líquida",
+    "modality": "NM",
+    "body_part": "ESTÓMAGO",
+    "version": "1.0",
+    "description": "Evaluación del vaciamiento gástrico de una comida líquida definida (nutritiva o no nutritiva). No equivale al estudio estándar de comida sólida; la interpretación requiere referencias específicas del líquido y del protocolo.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación; distinguir líquido nutritivo de agua/no nutritiva. Registrar composición/calorías, volumen, temperatura, trazador/actividad, vía oral o sonda (posición confirmada), ayuno, medicación, glucemia, inicio de adquisición durante ingesta, posición/proyección (LAO/anterior en líquido aislado), dinámica 30–60 min y tiempos tardíos si protocolo específico. Registrar vómitos, intolerancia y porcentaje ingerido."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución inicial, curva tiempo-actividad, ROI, corrección por decaimiento, porcentaje vaciado/retención y T½ si calculado. Indicar método, tiempos y referencias específicas para composición, volumen, vía y protocolo. No aplicar puntos de corte de comida sólida al líquido."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Vaciamiento líquido [normal/retrasado/acelerado/indeterminado] según referencia validada para líquido y método. Identificar líquido nutritivo o agua; si no hay referencia aplicable, informar cuantitativos sin clasificar normalidad."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "El vaciamiento líquido aislado tiene indicaciones específicas y no sustituye automáticamente el estudio sólido, estándar para síntomas habituales. Puede complementar estudio sólido normal o ser útil si no tolera sólidos/usa sonda. No extrapolar resultados líquidos a sólidos."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación; distinguir líquido nutritivo de agua/no nutritiva. Registrar composición/calorías, volumen, temperatura, trazador/actividad, vía oral o sonda (posición confirmada), ayuno, medicación, glucemia, inicio de adquisición durante ingesta, posición/proyección (LAO/anterior en líquido aislado), dinámica 30–60 min y tiempos tardíos si protocolo específico. Registrar vómitos, intolerancia y porcentaje ingerido.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución inicial, curva tiempo-actividad, ROI, corrección por decaimiento, porcentaje vaciado/retención y T½ si calculado. Indicar método, tiempos y referencias específicas para composición, volumen, vía y protocolo. No aplicar puntos de corte de comida sólida al líquido.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vaciamiento líquido [normal/retrasado/acelerado/indeterminado] según referencia validada para líquido y método. Identificar líquido nutritivo o agua; si no hay referencia aplicable, informar cuantitativos sin clasificar normalidad.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "El vaciamiento líquido aislado tiene indicaciones específicas y no sustituye automáticamente el estudio sólido, estándar para síntomas habituales. Puede complementar estudio sólido normal o ser útil si no tolera sólidos/usa sonda. No extrapolar resultados líquidos a sólidos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "id": "f1a0c00a-0001-4000-8000-000000000003",
+    "name": "Gammagrafía de Vaciamiento Gástrico Dual — Fases Sólida y Líquida",
+    "modality": "NM",
+    "body_part": "ESTÓMAGO",
+    "version": "1.0",
+    "description": "Estudio combinado específico que cuantifica fases sólida y líquida en una misma sesión o protocolo secuencial. Se reserva para solicitudes que requieran ambas fases; no sustituye las plantillas de fase única.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y pregunta clínica. Registrar componentes sólido/líquido, composición, volumen, trazadores/actividad: simultáneo habitual ⁹⁹ᵐTc-coloide de azufre para sólido y ¹¹¹In-DTPA para líquido ingeridos juntos; si alternativa secuencial con ⁹⁹ᵐTc, documentar orden y separación. Registrar ayuno, glucemia, medicación, porcentaje ingerido, tiempos, posición y proyecciones anterior/posterior. Documentar ventanas energéticas y corrección de contaminación cruzada/downscatter."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Fase sólida: curva/retención y método; fase líquida: curva/retención y método. Informar ROI, media geométrica si corresponde, corrección por decaimiento/contaminación cruzada, calidad y limitaciones por separado. Referencias validadas específicas para cada fase y comida; no intercambiar umbrales."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Fase sólida [interpretación con referencia propia]; fase líquida [interpretación con referencia propia]. Conclusión integrada solo si ambas fases adecuadas y existen referencias aplicables; si una fase está limitada, informar por separado."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "El estudio dual debe responder a pregunta concreta; no sustituye el protocolo sólido estándar cuando solo se evalúa gastroparesia habitual. Si no hay separación espectral/corrección validada, considerar estudio separado o secuencial y explicitar limitaciones."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y pregunta clínica. Registrar componentes sólido/líquido, composición, volumen, trazadores/actividad: simultáneo habitual ⁹⁹ᵐTc-coloide de azufre para sólido y ¹¹¹In-DTPA para líquido ingeridos juntos; si alternativa secuencial con ⁹⁹ᵐTc, documentar orden y separación. Registrar ayuno, glucemia, medicación, porcentaje ingerido, tiempos, posición y proyecciones anterior/posterior. Documentar ventanas energéticas y corrección de contaminación cruzada/downscatter.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fase sólida: curva/retención y método; fase líquida: curva/retención y método. Informar ROI, media geométrica si corresponde, corrección por decaimiento/contaminación cruzada, calidad y limitaciones por separado. Referencias validadas específicas para cada fase y comida; no intercambiar umbrales.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fase sólida [interpretación con referencia propia]; fase líquida [interpretación con referencia propia]. Conclusión integrada solo si ambas fases adecuadas y existen referencias aplicables; si una fase está limitada, informar por separado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "El estudio dual debe responder a pregunta concreta; no sustituye el protocolo sólido estándar cuando solo se evalúa gastroparesia habitual. Si no hay separación espectral/corrección validada, considerar estudio separado o secuencial y explicitar limitaciones.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "name": "Gammagrafía Tiroidea con ¹²³I (Yodo-123)",
+    "modality": "NM",
+    "id": "f1a0c00a-0001-4000-8000-000000000004",
+    "body_part": "TIROIDES",
+    "version": "1.0",
+    "description": "Gammagrafía tiroidea con ¹²³I oral para evaluar distribución funcional, captación y, cuando se realiza el protocolo correspondiente, organificación del yodo. La medición cuantitativa de RAIU requiere adquisición, tiempos y método de referencia validados; no sustituir por protocolo de pertecnetato.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Gammagrafía tiroidea con ¹²³I oral; documentar preparación, tiempos de imagen y RAIU solo si medida."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir localización, tamaño, morfología funcional, distribución, nódulos y captación; cuantificar RAIU solo con método validado."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón funcional tiroideo y RAIU cuando se haya medido; integrar con estado hormonal y ecografía."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación clínica, bioquímica y ecográfica; no inferir malignidad por hipofunción ni indicar terapia automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración oral de ¹²³I [cápsula/líquido], actividad neta [ ] MBq, hora [ ]; indicación, TSH/T4 y estado funcional [ ]; verificar embarazo y lactancia conforme a protocolo institucional. Registrar fármacos/suplementos que alteran la captación y exposición reciente a yodo (contraste yodado, amiodarona, suplementos); cualquier suspensión debe coordinarse con el prescriptor, no indicarse automáticamente. Documentar preparación/ayuno solo según protocolo local. Adquisición planar/pinhole anterior y oblicuas [ ], a [2–6 h y/o 24 h según indicación/protocolo; hora real]; posición supina y extensión cervical, marcadores anatómicos y SPECT/TC solo si indicado y realizado. RAIU [no realizada/realizada]: mediciones [4–6 h/24 h/otros tiempos], sonda o cámara, geometría/distancia, patrón/phantom, fondo, corrección y cálculo [ ]; usar referencias locales validadas. Diferenciar imagen funcional de medición cuantitativa de RAIU.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Localización (ortotópica/ectópica), tamaño, extensión retroesternal y morfología funcional [ ]; distribución global [homogénea/heterogénea], captación focal/difusa [ ], supresión del parénquima [ ]; nódulos hiperfuncionantes/isofuncionantes/hipofuncionantes y correlación con ecografía [ ]; tejido ectópico/piramidal [ ]; captación salival y actividad de fondo [ ]. RAIU porcentual por cada tiempo [solo si medida], método, control de calidad y rango de referencia local ajustado a ingesta de yodo. No equiparar intensidad visual con RAIU cuantitativa ni inferir organificación anómala sin protocolo específico.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón funcional [difuso aumentado/disminuido, autonomía focal/multinodular, hipofunción focal, tejido ectópico u otro], con distribución y extensión [ ]. RAIU [valor/tiempo] [alta/normal/baja respecto al rango local] solo si medida y técnicamente válida. Integrar TSH y hormonas tiroideas, medicación/exposición a yodo y ecografía. Un nódulo hipofuncionante no establece malignidad; la gammagrafía no sustituye la estratificación ecográfica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con TSH, T4/T3, medicación, suplementos, exposición a yodo/contraste y ecografía. La indicación de PAAF debe basarse en criterios ecográficos y clínicos, no en el carácter frío aislado. Si la pregunta requiere captación cuantitativa, verificar que se realizó RAIU con tiempos, calibración y referencias locales apropiadas. No recomendar terapia con ¹³¹I automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "name": "Gammagrafía Tiroidea con ⁹⁹ᵐTc-Pertecnetato",
+    "modality": "NM",
+    "id": "f1a0c00a-0001-4000-8000-000000000005",
+    "body_part": "TIROIDES",
+    "version": "1.0",
+    "description": "Gammagrafía tiroidea con ⁹⁹ᵐTc-pertecnetato IV para valorar atrapamiento y distribución funcional del trazador por el NIS. El pertecnetato no se organifica ni queda retenido como el yodo; no evalúa organificación y su captación no equivale a RAIU con radioyodo.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Gammagrafía tiroidea con ⁹⁹ᵐTc-pertecnetato IV; documentar preparación, tiempo postinyección y cuantificación solo si realizada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir localización, tamaño, distribución del atrapamiento, nódulos y supresión del parénquima; no informar organificación."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón de atrapamiento tiroideo; no inferir organificación ni RAIU con radioyodo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación bioquímica y ecográfica; usar radioyodo si se necesita medir RAIU u organificación."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Administración IV de ⁹⁹ᵐTc-pertecnetato, actividad neta [ ] MBq, hora [ ]; indicación, TSH/T4 y estado funcional [ ]; verificar embarazo/lactancia según protocolo institucional. Registrar fármacos/suplementos interferentes y exposición reciente a yodo/contraste; cualquier suspensión se coordina con el prescriptor. Adquisición planar/pinhole anterior y oblicuas [ ], habitualmente 5–30 min postinyección (frecuentemente 15–20 min según protocolo); posición supina, extensión cervical, marcadores anatómicos y cobertura desde glándulas salivales hasta entrada torácica/mediastino superior. SPECT/TC solo si sospecha de tejido ectópico/retrosternal o pregunta anatómica y efectivamente realizado. Captación cuantitativa de pertecnetato [no realizada/realizada], método, medición pre/postinyección de jeringa, geometría, ROI tiroidea, fondo y referencia local [ ]; no denominarla RAIU de radioyodo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Localización (ortotópica/ectópica), tamaño, extensión retroesternal y morfología funcional [ ]; distribución del atrapamiento [homogénea/heterogénea], captación focal/difusa [ ], supresión del parénquima [ ]; nódulos hiperfuncionantes/isofuncionantes/hipofuncionantes y correlación ecográfica [ ]; tejido ectópico/piramidal [ ]; actividad salival y fondo [ ]. Si se cuantificó TcTU, informar valor, método y rango local validado. No informar organificación del yodo ni RAIU con radioyodo a partir de esta prueba: el pertecnetato no se organifica y puede existir discordancia con radioyodo en enfermedad nodular.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Patrón de atrapamiento tiroideo [difuso aumentado/disminuido, autonomía focal/multinodular, foco hipofuncionante, tejido ectópico u otro], con distribución y extensión [ ]. Captación cuantitativa [valor] solo si se midió con método validado y referencia local. No inferir organificación, retención/cinética del yodo ni RAIU. Un nódulo hipofuncionante no establece malignidad; integrar con ecografía y bioquímica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con TSH, T4/T3, medicación, suplementos, exposición a yodo/contraste y ecografía. Si la pregunta clínica requiere evaluación de organificación, cinética o RAIU con radioyodo, considerar ¹²³I con protocolo específico. La PAAF se decide por criterios ecográficos/clínicos, no por carácter frío aislado. No recomendar terapia con ¹³¹I automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
+  }
+]

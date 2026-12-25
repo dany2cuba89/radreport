@@ -232,26 +232,18 @@ class TestRouterInclusion:
         for name, router in routers.items():
             assert len(router.routes) > 0, f"Router {name} has no routes"
 
-        # Check that routers are included in app via _IncludedRouter.include_context
-        included_router_prefixes = set()
-        for r in app.routes:
-            if type(r).__name__ == '_IncludedRouter' and hasattr(r, 'include_context'):
-                included_router_prefixes.add(r.include_context.prefix)
-
+        # Inspect the generated public schema, not FastAPI's private route classes.
+        paths = set(app.openapi()["paths"])
         expected_prefixes = {
-            "/api/v1/auth",
-            "/api/v1/users",
-            "/api/v1/patients",
-            "/api/v1/studies",
-            "/api/v1/templates",
-            "/api/v1/hl7",
-            "/api/v1/sync",
-            "/api/v1/dicom",
-            "/api/v1/audit",
+            "/api/v1/auth", "/api/v1/users", "/api/v1/patients",
+            "/api/v1/studies", "/api/v1/templates", "/api/v1/hl7",
+            "/api/v1/sync", "/api/v1/dicom", "/api/v1/audit",
         }
-
-        for prefix in expected_prefixes:
-            assert prefix in included_router_prefixes, f"Missing router prefix: {prefix} (found: {sorted(included_router_prefixes)})"
+        missing = {
+            prefix for prefix in expected_prefixes
+            if not any(path == prefix or path.startswith(prefix + "/") for path in paths)
+        }
+        assert not missing, f"Missing router prefixes: {sorted(missing)}"
 
 
 class TestMiddlewareConfiguration:
@@ -265,13 +257,13 @@ class TestMiddlewareConfiguration:
         cors_middlewares = [m for m in app.user_middleware if m.cls == CORSMiddleware]
         assert len(cors_middlewares) > 0
         cors_mw = cors_middlewares[0]
-        # Check CORS options via kwargs
-        # In tests, CORS_ALLOWED_ORIGINS is set to ["*"]
-        assert cors_mw.kwargs["allow_origins"] == ["*"]
-        assert cors_mw.kwargs["allow_credentials"] is True
-        # Methods and headers are configured specifically, not wildcard
-        assert cors_mw.kwargs["allow_methods"] == ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"]
-        assert cors_mw.kwargs["allow_headers"] == ["Authorization", "Content-Type", "X-Requested-With"]
+        from app.config import get_settings
+
+        settings = get_settings()
+        assert cors_mw.kwargs["allow_origins"] == settings.cors_allowed_origins
+        assert cors_mw.kwargs["allow_credentials"] == settings.cors_allow_credentials
+        assert cors_mw.kwargs["allow_methods"] == settings.cors_allowed_methods
+        assert cors_mw.kwargs["allow_headers"] == settings.cors_allowed_headers
 
 
 class TestSettingsIntegration:

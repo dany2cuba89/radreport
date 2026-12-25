@@ -69,6 +69,7 @@ export interface TemplateResponse {
   sections: TemplateSection[];
   version: string;
   is_active: boolean;
+  is_builtin: boolean;
   created_by: string | null;
   created_at: string;
   updated_at: string;

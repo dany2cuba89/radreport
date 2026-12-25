@@ -2,14 +2,14 @@ from typing import List, Optional
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException, Query, status
-from sqlalchemy import select, func
+from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.orm import selectinload
 
 from app.auth import get_current_active_user, require_role
 from app.database import get_db
 from app.models import Template, Modality, UserRole
 from app.schemas import TemplateCreate, TemplateUpdate, TemplateResponse, TemplateListResponse
+from app.services.template_catalog import get_builtin_template, list_builtin_templates
 
 router = APIRouter()
 
@@ -24,26 +24,40 @@ async def list_templates(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(get_current_active_user)
 ):
-    query = select(Template).where(Template.is_active == is_active)
+    """Combina catálogo oficial versionado con plantillas adicionales guardadas por usuarios."""
+    builtin_items = [
+        TemplateResponse.model_validate(item)
+        for item in list_builtin_templates()
+        if item["is_active"] == is_active
+        and (modality is None or item["modality"] == modality.value)
+        and (body_part is None or body_part.casefold() in (item.get("body_part") or "").casefold())
+    ]
+
+    custom_query = select(Template).where(
+        Template.is_active == is_active,
+        Template.created_by.is_not(None),
+    )
     if modality:
-        query = query.where(Template.modality == modality)
+        custom_query = custom_query.where(Template.modality == modality)
     if body_part:
-        query = query.where(Template.body_part.ilike(f"%{body_part}%"))
-    
-    # Total count
-    count_query = select(func.count()).select_from(query.subquery())
-    total = await db.scalar(count_query) or 0
-    
-    query = query.offset(skip).limit(limit).order_by(Template.created_at.desc())
-    result = await db.execute(query)
-    templates = result.scalars().all()
-    
-    page = skip // limit + 1
+        custom_query = custom_query.where(Template.body_part.ilike(f"%{body_part}%"))
+
+    result = await db.execute(custom_query.order_by(Template.created_at.desc()))
+    custom_items = [TemplateResponse.model_validate(item) for item in result.scalars().all()]
+
+    all_items = builtin_items + custom_items
+    all_items.sort(key=lambda item: (
+        item.modality.value if hasattr(item.modality, "value") else str(item.modality),
+        item.name.casefold(),
+        not item.is_builtin,
+    ))
+    total = len(all_items)
+    page_items = all_items[skip:skip + limit]
     return TemplateListResponse(
-        items=[TemplateResponse.model_validate(t) for t in templates],
+        items=page_items,
         total=total,
-        page=page,
-        page_size=limit
+        page=skip // limit + 1,
+        page_size=limit,
     )
 
 
@@ -53,9 +67,13 @@ async def get_template(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(get_current_active_user)
 ):
+    builtin = get_builtin_template(str(template_id))
+    if builtin:
+        return TemplateResponse.model_validate(builtin)
+
     result = await db.execute(select(Template).where(Template.id == template_id))
     template = result.scalar_one_or_none()
-    if not template:
+    if not template or template.created_by is None:
         raise HTTPException(status_code=404, detail="Plantilla no encontrada")
     return TemplateResponse.model_validate(template)
 
@@ -83,10 +101,13 @@ async def update_template(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(require_role(UserRole.ESPECIALISTA, UserRole.ADMIN))
 ):
+    if get_builtin_template(str(template_id)):
+        raise HTTPException(status_code=403, detail="Las plantillas oficiales están bloqueadas; duplíquela para personalizarla")
+
     result = await db.execute(select(Template).where(Template.id == template_id))
     template = result.scalar_one_or_none()
-    if not template:
-        raise HTTPException(status_code=404, detail="Plantilla no encontrada")
+    if not template or template.created_by is None:
+        raise HTTPException(status_code=404, detail="Plantilla personalizada no encontrada")
 
     update_data = template_data.model_dump(exclude_unset=True)
     for field, value in update_data.items():
@@ -103,11 +124,14 @@ async def delete_template(
     db: AsyncSession = Depends(get_db),
     current_user = Depends(require_role(UserRole.ADMIN))
 ):
+    if get_builtin_template(str(template_id)):
+        raise HTTPException(status_code=403, detail="Las plantillas oficiales no se pueden eliminar")
+
     result = await db.execute(select(Template).where(Template.id == template_id))
     template = result.scalar_one_or_none()
-    if not template:
-        raise HTTPException(status_code=404, detail="Plantilla no encontrada")
+    if not template or template.created_by is None:
+        raise HTTPException(status_code=404, detail="Plantilla personalizada no encontrada")
 
-    await db.delete(template)
+    template.is_active = False
     await db.commit()
 

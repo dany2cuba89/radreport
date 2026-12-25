@@ -66,6 +66,7 @@ const sectionSchema = z.object({
   label: z.string(),
   required: z.boolean().default(false),
   content: z.string().default(""),
+  placeholder: z.string().optional(),
   order: z.number().default(0),
 });
 
@@ -264,7 +265,7 @@ export function StudyEditorPage() {
   }, []);
 
   // Aplicar la respuesta del estudio al formulario y al estado de UI
-  const applyStudyData = (study: any) => {
+  const applyStudyData = (study: any, catalogTemplates: TemplateResponse[] = templates) => {
     setStudyReviewerId(study.reviewer_id || null);
     setStudyReviewerName(study.reviewer?.full_name || study.referring_physician || "");
     setStudyAuthorId(study.author_id || null);
@@ -293,15 +294,21 @@ export function StudyEditorPage() {
       status: study.status,
     });
 
-    if (study.template) {
-      setSelectedTemplate(study.template);
-      const sectionsData = study.template.sections.map((s: TemplateSection, idx: number) => ({
+    const resolvedTemplate =
+      catalogTemplates.find((template) => template.id === study.template_id) ||
+      study.template ||
+      null;
+
+    if (resolvedTemplate) {
+      setSelectedTemplate(resolvedTemplate);
+      const sectionsData = resolvedTemplate.sections.map((s: TemplateSection, idx: number) => ({
         id: s.id,
         label: s.label,
         required: s.required,
         content: study.structured_data && Object.prototype.hasOwnProperty.call(study.structured_data, s.id)
           ? String(study.structured_data[s.id] ?? "")
           : (s.default_text || ""),
+        placeholder: s.placeholder || "",
         order: idx,
       }));
       setValue("sections", sectionsData);
@@ -406,11 +413,25 @@ export function StudyEditorPage() {
       const loadStudy = async () => {
         setLoading(true);
         try {
-          const study = await studyService.getStudy(id);
-          // Fetch specialists for the "Médico Referente" select
-          const specs = await userService.getSpecialists();
+          const [study, specs, templateResult] = await Promise.all([
+            studyService.getStudy(id),
+            userService.getSpecialists(),
+            templateService.getAllTemplates({ is_active: true }),
+          ]);
           setSpecialists(specs);
-          applyStudyData(study);
+          let availableTemplates = templateResult.items || [];
+          if (study.template_id && !availableTemplates.some((template) => template.id === study.template_id)) {
+            try {
+              // También resolver plantillas oficiales retiradas y plantillas personalizadas archivadas
+              // que siguen referenciadas por informes históricos.
+              const historicalTemplate = await templateService.getTemplate(study.template_id);
+              availableTemplates = [...availableTemplates, historicalTemplate];
+            } catch {
+              // El informe conserva sus datos estructurados aunque la plantilla ya no exista.
+            }
+          }
+          setTemplates(availableTemplates);
+          applyStudyData(study, availableTemplates);
 
           // Recuperar borrador local si es más reciente que el estudio guardado
           hydratedDraftRef.current = false;
@@ -494,6 +515,7 @@ export function StudyEditorPage() {
         label: s.label,
         required: s.required,
         content: s.default_text || "",
+        placeholder: s.placeholder || "",
         order: idx,
       }));
       setValue("sections", newSections);
@@ -1482,7 +1504,7 @@ export function StudyEditorPage() {
                         {...register(`sections.${index}.content`)}
                         rows={4}
                         className="w-full px-3 py-2 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 resize-y font-medium"
-                        placeholder="Contenido de la sección..."
+                        placeholder={watch(`sections.${index}.placeholder`) || "Contenido de la sección..."}
                       />
                       {errors.sections?.[index]?.content && (
                         <p className="mt-1 text-sm text-red-600">{errors.sections[index].content.message}</p>

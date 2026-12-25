@@ -1,0 +1,420 @@
+# Inventario de auditoría clínica del catálogo RadReport
+
+Rama: `feat/hardcoded-radiology-catalog`  
+PR: https://github.com/dany2cuba89/radreport/pull/2  
+Última actualización: Tanda 179 (2026-12-25). Segunda pasada semántica: 120/425; pendientes: 305/425. CR: 75/117 completadas; 42/117 pendientes.
+
+## Estado global verificado desde los ocho JSON
+
+- Plantillas oficiales distribuidas: **425**, todas activas.
+- Distribución: CR 117; CT 64; DX 5; MG 10; MR 83; NM 37; PT 3; US 106.
+- Registros inactivos/históricos en los ocho JSON: **0**.
+- UUID únicos: **425**; duplicados: **0**.
+- UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **120/425** (PT: 3; DX: 5; NM: 37; CR: 75).
+- Pendientes de segunda pasada semántica: **305/425**.
+- Validación final independiente completada: **0/425**.
+- Plantillas aprobadas para liberación clínica: **0/425**.
+
+El catálogo distribuido contiene únicamente las 425 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad.
+
+### Definición obligatoria de estados (no usar «revisada» sin calificativo)
+
+- `REGISTRADA_EN_AUDITORIA`: el UUID tiene una entrada histórica en el documento. Acredita trazabilidad, no que se haya comprobado exhaustivamente cada sección ni que la plantilla esté correcta.
+- `PENDIENTE_SEGUNDA_PASADA`: debe releerse la plantilla completa y cotejar sus cuatro secciones con fuentes clínicas vigentes.
+- `REVISADA_Y_CORREGIDA_TNNN`: segunda pasada realizada sobre Técnica, Hallazgos, Impresión y Recomendaciones; fuentes identificadas; discrepancias corregidas o justificadas; pruebas de regresión añadidas cuando procede. No significa aprobación clínica final.
+- `REVISADA_SIN_CAMBIOS_TNNN`: las cuatro secciones se cotejaron con fuentes vigentes y no se encontró discrepancia que exigiera editar el contenido; se registra la justificación y la prueba aplicable. Tampoco equivale a aprobación final.
+- `PENDIENTE_VALIDACION_FINAL`: falta revisión independiente posterior a los cambios, verificación de pruebas y comprobación de que no haya contradicciones entre secciones, modalidad, indicación y recomendaciones.
+- `VALIDADA_PARA_LIBERACION`: solo se asigna tras completar la segunda pasada, revisión independiente, pruebas y aprobación clínica/institucional definida por el proyecto. No se asigna por inferencia ni por tener citas.
+- `NO_APROBADA_PARA_LIBERACION`: estado de liberación actual mientras no exista la validación final; no equivale por sí solo a declarar que el contenido sea incorrecto o inseguro.
+
+El CSV `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` es la fuente operativa por UUID. Debe actualizarse en cada tanda; los conteos de este plan deben coincidir con él. No marcar una plantilla como terminada solo por tener UUID, documentación, citas o pruebas estructurales.
+
+## Corregido / revisado
+
+- Tanda 157: segunda pasada semántica de tres plantillas NM: gammagrafía para divertículo de Meckel, sangrado digestivo con eritrocitos autólogos marcados y vaciamiento gástrico sólido estandarizado adulto. Se refuerzan la interpretación temporal y falsos positivos/falsos negativos de Meckel; indicación, calidad de marcaje, criterios diagnósticos conjuntos y límites de reimagen del sangrado digestivo según SNMMI/ACNM 2025; y medición directa a 4 h, comida validada y confusores farmacológicos/metabólicos (incluidos agonistas GLP-1) según AGA 2025 para vaciamiento gástrico. Se añade prueba de regresión y se actualiza ledger: NM 12/37; total 20/425; 405 pendientes.
+- Tanda 156: segunda pasada semántica de tres protocolos de gammagrafía pulmonar NM: V/Q planar/SPECT, V/Q SPECT/CT y perfusión-only urgente. Se actualizan criterios de informe según guía SNMMI/EANM/ACNM/ANZSNM 2026: Technegas preferido cuando disponible, documentación de embarazo/lactancia y reducción de dosis, criterios EANM SPECT frente a PIOPED II/PISA-PED planar, y uso selectivo de perfusión-only con radiografía correlativa. Se explicita que un único defecto mismatch subsegmentario no alcanza por sí solo el umbral diagnóstico EANM. Se añaden pruebas y se actualiza ledger: NM 9/37; total 17/425; 408 pendientes.
+- Tanda 155: segunda pasada semántica de seis protocolos de cardiología nuclear NM: perfusión SPECT/CT de 1 y 2 días, ERNA/MUGA general, seguimiento cardio-oncológico, gammagrafía ATTR y viabilidad miocárdica. Se actualizan las dos plantillas de perfusión con salvaguardas de preparación/seguridad y documentación alineadas con la guía ASNC 2026; se actualiza ATTR según ASH 2026 para no usar gammagrafía en diagnóstico de AL, no retrasar biopsia ante discrasia monoclonal y ofrecer asesoramiento genético tras confirmar ATTR. MUGA y viabilidad se cotejan sin cambios. Se añaden pruebas y se actualiza ledger: NM 6/37; total 14/425; 411 pendientes.
+- Tanda 154: segunda pasada semántica de las cinco plantillas dentales DX frente a ADA/AAOMR 2026 y AAPD 2026. Se corrige la recomendación de ortopantomografía para exigir selección individual tras historia, examen e imágenes previas, sin cribado rutinario ni repetición por calendario y con ALARA/ALADA. Las otras cuatro plantillas se cotejan sin cambios: periapical diagnóstica, control endodóntico, dentición mixta y bitewing mantienen límites de CBCT y seguimiento individualizado. Se amplían pruebas. DX 5 con segunda pasada; total 8/425; 417 pendientes.
+- Tanda 153: segunda pasada semántica de las tres plantillas PET/PT. Se refuerza FDG oncológica: actividad neta (residual/extravasación), normalización SUVbw/SUL, comparabilidad seriada y uso restringido de PERCIST/Deauville. En FDG infección se precisa CTA inicial ante injerto vascular y preferencia por WBC SPECT/CT en primeros 4 meses, con cautela FDG. En SSTR PET se documentan ventanas de captación específicas 68Ga/64Cu, mayor tiempo por cama para 64Cu, proceso uncinado pancreático/falsos positivos, uso matizado de Krenning y no intercambiabilidad de SUV entre trazadores. Fuentes EANM/SNMMI, ACR–ACNM–SNMMI y EANM/ESVS 2026. Se añaden pruebas. PT 3 con segunda pasada; 422 pendientes.
+- Tanda 152: reconciliación automática del inventario contra la auditoría documental; se detectan y revisan individualmente ocho UUID que faltaban (7 MR cardíacas de Tandas 148–151 y 1 NM de leucocitos marcados). Se corrige ARVC para criterios Padua/nomogramas y exclusión de LGE de unión septal; se matiza T2* por campo 1,5/3 T según SCMR 2025; se ajustan ventanas HMPAO abdominales según EANM. Cobertura documental: 425/425; pendientes de revisión individual por UUID: 0. Sin cambio de conteo.
+- Tanda 151: se añade RM cardíaca específica para sospecha de sarcoidosis, con función VI/VD, adelgazamiento septal/aneurismas, patrón y distribución de LGE, mapping/edema si adquirido y guardarraíles: LGE no patognomónico, sin umbral universal, CMR normal no excluye con probabilidad clínica moderada/alta y FDG-PET complementaria para actividad. Cotejo AHA 2024, SCMR 2022, ACC 2024 y Delphi 2025. MR 83; total 425.
+- Tanda 150: se incorporan plantillas separadas para cuantificación de hierro miocárdico (T2* multi-eco GRE, ROI septal, campo/TE/ajuste, sin extrapolar umbrales de 1,5 T a 3 T) y sospecha de amiloidosis (PSIR/LGE, nulling, T1 nativo, ECV con hematocrito, probabilidad por imagen y límite AL vs ATTR). Cotejo SCMR 2022/2025, consenso SCMR/EACVI mapping y consenso multimodal ASNC/AHA/SCMR/SNMMI. MR 82; total 424.
+- Tanda 149: se añaden plantillas separadas para circulación Fontan y tetralogía de Fallot reparada, sin eliminar la plantilla congénita general. Fontan documenta vía cavopulmonar, fenestración, colaterales, flujo por vasos y límites de inferencia de presión; Fallot reparada cuantifica VD, insuficiencia pulmonar, tracto de salida, ramas pulmonares y lesiones residuales. Fuente: guía SCMR de reporte de cardiopatía congénita 2024 y plantillas SCMR de lesiones congénitas. MR 80; total 422.
+- Tanda 148: se separan dos fenotipos que no deben quedar absorbidos por la plantilla genérica: MCH (espesor máximo por segmento, SAM/LVOT, aparato papilar, aneurisma apical, LGE) y miocardiopatía arritmogénica (volúmenes/FE VD, anomalías regionales y afectación VI; grasa aislada no diagnóstica). Se refuerza cardiopatía congénita con parámetros de contraste de fase, VENC, corrección de fondo/aliasing, flujos y límites de Qp/Qs. Fuentes: SCMR 2022/2024, ESC 2023 y SCMR FLIICR 2026. Dos nuevas plantillas activas; MR 78, total 420.
+- Tanda 147: revisión externa de RM cardíaca de cardiopatía isquémica/viabilidad y perfusión de estrés frente a SCMR 2022, protocolos SCMR 2020, parámetro ACR y plantilla SCMR Stress Perfusion 2025. Se refuerza LGE por segmentos AHA y transmuralidad, cronología del evento/revascularización y reserva contráctil solo si adquirida; para estrés se documentan hemodinámica/ECG durante todas las fases, fármaco/respuesta/reversión, persistencia y extensión del defecto por 17 segmentos, comparación con reposo/LGE solo si adquiridos y diferenciación de artefactos. Prueba de regresión ampliada. Sin cambio de conteo.
+- Tanda 146: revisión externa de RM cardíaca de miocarditis frente a ACC 2024, SCMR y criterios Lake Louise revisados. Se exige documentar hematocrito/tiempo/método si se calcula ECV; referencias locales validadas por campo/equipo/secuencia y control de calidad de mapas; se explicitan pericarditis/derrame y disfunción ventricular como criterios de apoyo; un solo dominio T1 o T2 se describe con menor especificidad, sin afirmar que cumple el criterio combinado. Prueba de regresión añadida. Sin cambio de conteo.
+- Tanda 145: auditoría semántica externa de las tres plantillas de RM prostática. Se confirma separación de mpMRI diagnóstica PI-RADS v2.1, mapeo prebiopsia y vigilancia activa PRECISE v2. Se refuerza el informe diagnóstico con sector, serie/imagen, tamaño y extensión extracapsular; la vigilancia activa ahora exige PI-QUAL ≥4 para PRECISE 1–5 (si insuficiente, X), comparación basal + RM inmediatamente previa, medición en T2, mapa visual si disponible y puntuación global máxima por lesión. Pruebas de regresión ampliadas. Sin cambio de conteo.
+- Tanda 144: revisión semántica de las tres plantillas PET/PT contra EANM/SNMMI v3.0 para FDG tumoral, EANM/SNMMI v2.0 para infección/inflamación y ACR–ACNM–SNMMI para DOTATATE. Se confirman separadas las indicaciones oncológica e infeccioso-inflamatoria y SSTR como PET, no NM/SPECT. Se añade cautela explícita: SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables; la comparación seriada exige documentar trazador, intervalo, equipo/reconstrucción y método. Prueba de regresión añadida; sin cambio de conteo.
+- Tanda 143: revisión de cinco usos de Doppler transcraneal que no deben compartir una plantilla indiferenciada: estudio hemodinámico general, vigilancia de vasoespasmo post-HSA, monitorización de señales microembólicas, prueba de shunt derecha-izquierda con microburbujas y cribado pediátrico de ictus en drepanocitosis. Se comprueba que el TCD de shunt no diagnostica/localiza por sí solo PFO, que la ausencia de MES solo se limita al vaso/ventana/tiempo monitorizados, que el vasoespasmo no equivale a DCI y que TAMMV no se intercambia con TAMX ni con PSV entre técnicas de cribado falciforme. Cotejo AHA/ASA 2023, ASH 2020, ACR Practice Parameter TCD y estándares de neurosonología. Prueba de regresión ampliada; sin cambio de conteo.
+- Tanda 140 (comprobación histórica completada): se recuperaron las tres definiciones NM inmediatamente anteriores a la reclasificación. Las dos entradas FDG (oncológica e infección/inflamación) eran duplicaciones de modalidad, no dos indicaciones que debieran fusionarse: ambas siguen como plantillas PT distintas, con cuatro secciones propias y contenido clínico específico. La entrada SSTR-DOTATATE se conserva en PT; su definición anterior coincide en contenido con la canónica al excluir los metadatos de modalidad/territorio. La viabilidad miocárdica perfusión/18F-FDG permanece en NM y separada de ambos PET FDG. Se añadió regresión para proteger estas tres fronteras clínicas y las cuatro secciones. Totales verificados desde los ocho JSON en esa tanda histórica: NM 37, PT 3, 418 activas.
+- Tanda 139: se diferencian explícitamente TC craneal sin contraste, postcontraste IV de fase única y adquisición simple+postcontraste. Se renombra la plantilla postcontraste para evitar que se interprete como doble fase. Las dos variantes contrastadas quedan limitadas a indicaciones seleccionadas; no se presentan como estudio rutinario inicial de trauma/ictus. Cotejo con ACR–ASNR–SPR CT Head Practice Parameter y ACR Appropriateness Criteria. Sin cambio de conteo.
+
+
+- Tanda 138: se consolida la duplicidad de ecografía renal y vesical con/sin medición prostática transabdominal. Una sola plantilla cubre el tracto urinario; la próstata se añade solo si se solicita y se visualiza. Se mantiene separado el estudio prostático transrectal dedicado y la biopsia. Cotejo con AIUM 2026 abdomen/retroperitoneo y AIUM 2025 prostate parameter. -1 plantilla US.
+
+
+- Tanda 137: se separa ecografía de datación del primer trimestre de ecografía específica de 11–14 semanas para translucencia nucal/anatomía temprana. Se delimitan CRL 45–84 mm, técnica estandarizada de TN, marcadores opcionales solo en algoritmo validado y exclusión de diagnóstico cromosómico por marcadores aislados. Cotejo ISUOG 2023 y ACOG/AIUM. +1 plantilla US.
+
+
+- Tanda 136: se separa RM rectal de estadificación basal de RM de restadificación post-neoadyuvante. Se actualizan criterios ESGAR 2026: DWI obligatoria en restadificación, respuesta global completa/near-complete/residuo menor/mayor, ycMRF/ycEMVI, no detallar ycT en near-complete, no declarar cCR/pCR por RM aislada y repetir solo según MDT. +1 plantilla MR.
+
+
+- Tanda 135: se separan cuatro protocolos de RM abdominal que mezclaban árbol biliar, hígado, páncreas y suprarrenales. MRCP queda centrada en vías biliares; RM pancreática en quistes/IPMN/ducto pancreático; RM hepática multifásica con LI-RADS solo en población elegible; RM renal en masas/quistes, sin caracterización suprarrenal. Se limpian defaults heredados y se agregan pruebas de regresión. Fuentes ACR LI-RADS CT/MRI v2018 y Bosniak v2019. Sin cambio en conteo.
+
+
+- Tanda 134: se consolida la duplicidad entre «Troncos Supraaórticos» y «Carotídeo/Vertebral» en una única plantilla de troncos supraaórticos, conservando el contenido más completo y los criterios IAC 2023 como opción solo si el laboratorio los adopta; en otro caso se usan criterios locales escritos y validados. Se elimina la plantilla duplicada. -1 plantilla US.
+
+
+- Tanda 133: se elimina la plantilla genérica de ecografía escrotal/testicular porque agrupaba tumor, varicocele, hidrocele, epididimitis y torsión, ya cubiertos por dos protocolos dedicados: Doppler escrotal no urgente y Doppler urgente de escroto agudo. Se conserva la advertencia de no retrasar cirugía ante sospecha de torsión. Cotejo con ACR/AIUM 2025 y ACR Acute Scrotal Pain 2024. -1 plantilla US.
+
+
+- Tanda 132: revisión de nueve protocolos MRA/MRV (carótidas/vertebrales, intracraneal, senos venosos cerebrales, runoff, renal, mesentérico, venoso central/iliocavo, portal/hepático y aorta). Se confirma separación territorial; se corrigen defaults heredados de MRV cerebral que indicaban anticoagulación y control a 3–6 meses automáticamente, y se aclara el riesgo de falsos positivos TOF por flujo lento/hipoplasia. Fuentes ACR CVT 2024 y ACR renovascular 2026. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 131: auditoría de cinco protocolos de RM cardíaca (isquemia/viabilidad, perfusión de estrés, miocarditis, miocardiopatías y cardiopatía congénita). Se confirma que son protocolos separados por pregunta clínica; se verifica aplicación de Lake Louise revisado y que Qp/Qs solo se calcule con flujos técnicamente válidos. Sin cambios de plantilla; regresión añadida. Cotejo con SCMR 2020/2021 y criterios Lake Louise 2018.
+
+
+- Tanda 130: se desagrupa RM de columna posquirúrgica en tres protocolos: fibrosis epidural/hernia recidivante, infección espinal (discitis-osteomielitis/absceso epidural) y sospecha de fuga de LCR con mielografía RM no invasiva. Se elimina el control fijo a 6–8 semanas y el uso opcional de mielografía RM intratecal como si fuera rutinario. Fuentes ACR Suspected Spine Infection, ACR Myelography/Cisternography y consenso SIH 2023. +2 plantillas MR.
+
+
+- Tanda 129: revisión de tres plantillas de RM prostática. Se separan mpMRI diagnóstica prebiopsia, mapeo de blancos para fusión y vigilancia activa; se limita PI-RADS a caracterización inicial/lesiones y se actualiza PRECISE v2 (3-V/3-NonV/X, comparación basal y previa). Se eliminan recomendaciones de biopsia/seguimiento automático y defaults contradictorios. Fuentes ACR/ESUR PI-RADS v2.1 y PRECISE v2 2024. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 128: se desagrupan tres plantillas de RM mamaria que mezclaban cribado de alto riesgo, problema diagnóstico bilateral, estadificación y respuesta neoadyuvante. Cada una queda con indicación, campos, BI-RADS y recomendaciones propias; se conserva la plantilla unilateral para problema focal. Cotejo con ACR Breast Cancer Screening 2025, ACR Monitoring Response to Neoadjuvant Therapy y BI-RADS v2025. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 127: revisión de las diez plantillas MG. Se confirma separación entre tamizaje, diagnóstico, tomosíntesis, CEM, galactografía, biopsia core, BAV, vistas complementarias, postratamiento y mamografía con implantes. No se detecta agrupación de procedimientos distintos; se añade regresión para proteger alcances. Cotejo con ACR BI-RADS v2025 y Practice Parameter CEM. Sin cambios en contenido ni conteo.
+
+
+- Tanda 126: revisión de ocho protocolos de TC torácica. Se corrige contaminación entre nódulo incidental y cribado: la plantilla de nódulos usa Fleischner solo en población elegible, no Lung-RADS; la de cribado conserva Lung-RADS v2026. La TC convencional de tórax deja de ofrecer HRCT/espiración/prono como variantes; esos protocolos usan la plantilla HRCT dedicada. Fuentes Fleischner 2017, ACR Lung-RADS v2026 y ACR. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 125: auditoría de siete protocolos de TC craneal: simple, postcontraste, simple+postcontraste, CTP, espectral, CTA arterial y CTV venosa. Se aclara que la plantilla «con contraste» es postcontraste y no presupone fase simple; se elimina espesor fijo de 0,6 mm en CTA cerebral y se individualiza espesor/reconstrucción según territorio/equipo, en línea con ACR. Se confirma que CTP, CTA y CTV permanecen separadas. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 124: se restringe la TC abdominopélvica sin contraste a urolitiasis y otras indicaciones seleccionadas; deja de listar trauma/hemorragia como usos equivalentes. Se crea protocolo separado de TC abdominopélvica de trauma con contraste IV, fase portovenosa como base en trauma contuso estable y fases arterial/excretora solo según sospecha. Fuentes ACR Major Blunt Trauma 2025/2026. +1 plantilla CT.
+
+
+- Tanda 123: auditoría de diez plantillas craneofaciales/torácicas. Se separan telerradiografías cefalométricas lateral (sagital/vertical) y PA (transversal/asimetría), evitando mezclar mediciones SNA/SNB/ANB con análisis frontal; la radiografía de senos paranasales queda restringida a indicaciones excepcionales y no como imagen rutinaria de rinosinusitis. Se coteja con NCBI Bookshelf, ACR y AAO-HNS. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 122: revisión de nueve plantillas CR de miembro inferior (cadera, calcáneo, fémur, pelvis, pie, rodilla/rótula, sacro-cóccix, tibia-peroné y tobillo). Se confirma que las regiones y proyecciones se mantienen diferenciadas y que no hay otra agrupación indebida en esta tanda; prueba de no regresión añadida. Sin cambios en contenido ni conteos.
+
+
+- Tanda 121: se separa la proyección axial patelofemoral/rótula de la serie estándar de rodilla, creando plantilla específica lateral + axial de rótula. La plantilla de rodilla conserva AP/lateral y túnel intercondíleo opcional; la axial patelofemoral deja de ser una opción dentro de la misma. Cotejo con ACR Practice Parameter for Radiography of the Extremities. +1 plantilla CR.
+
+
+- Tanda 120: auditoría de diez plantillas de miembro superior. Se corrigen proyecciones mínimas de mano, muñeca y dedos (PA, oblicua y lateral), se limita la serie de codo a AP/lateral con vistas adicionales según indicación, se aclara mínimo de dos vistas de hombro, y se corrige la confusión entre articulaciones AC y SC: Serendipity pertenece a SC, no a AC; se añade como vista selectiva en la plantilla esternoclavicular y se indica TC ante sospecha de luxación. Prueba de no regresión; sin cambio en conteo.
+
+
+- Tanda 119: se desagrupa el bloque de intervenciones biliares percutáneas en cinco plantillas: PTC diagnóstica, drenaje PTBD, colocación de stent, extracción percutánea de cálculos y colangiografía/recambio de catéter existente. Se separan punción diagnóstica, drenaje terapéutico, prótesis, extracción y mantenimiento del catéter. Cotejo con estándares SIR y ACR para obstrucción biliar. +4 plantillas CR.
+
+
+- Tanda 118: se desagrupa el esofagograma de contraste único del esofagograma bifásico (fase de contraste único + doble contraste). Se separan indicaciones, agentes, secuencia técnica, evaluación de motilidad y calidad de recubrimiento mucoso; se añaden precauciones ante sospecha de fuga/posoperatorio, acalasia y riesgo de aspiración. Cotejo con ACR Practice Parameter for Esophagrams and Upper GI Examinations y ACR Appropriateness Criteria Dysphagia. +1 plantilla CR.
+
+
+- Tanda 117: revisión de siete plantillas CR de columna (columna total/escoliosis, cervical estática, cervical dinámica, torácica, lumbar estática, lumbosacra y unión craneocervical); se separa la radiografía lumbar estática AP/lateral de las proyecciones dinámicas de flexión-extensión, creando una plantilla específica de evaluación dinámica. Se retira flexión-extensión de la plantilla lumbar estática y se evita duplicar esta proyección en la cervical estándar, que ya cuenta con plantilla dinámica propia. Cotejo con ACR Appropriateness Criteria y referencias de ACR/NASS; prueba de no regresión. +1 plantilla CR.
+
+
+- Tanda 116: revisión de seis protocolos CR torácicos (AP portátil, PA/lateral, lordótica apical, decúbito lateral, inspiración/espiración y telecardiograma). Se corrige orientación dependiente/no dependiente en decúbito, se limita la espiración a evaluación de atrapamiento aéreo (utilidad limitada para neumotórax) y se delimita telecardiograma como PA sin lateral. Los otros tres protocolos conservan su alcance diferenciado. Fuentes ACR–SPR–STR 2023; prueba de no regresión.
+
+
+- Tanda 115: revisión de cinco protocolos CR de abdomen (supino, erecto, serie con haz horizontal, serie pediátrica obstructiva y KUB). Se confirma que representan proyecciones/indicaciones diferenciadas y se mantienen separados. Cotejo con ACR–SAR–SPR Practice Parameter for Abdominal Radiography y ACR Appropriateness Criteria para urolitiasis y obstrucción pediátrica. No se modifica el contenido clínico al no detectar agrupación indebida en esta tanda; se añade prueba de no regresión.
+
+
+- Tanda 114: revisión clínica de las cinco plantillas DX dentales contra las recomendaciones ADA–AAOMR 2026 y AAPD 2026. Se eliminan parámetros de exposición universales, intervalos fijos de control y recomendaciones terapéuticas automáticas; se especializan periapical diagnóstica, control endodóntico y bitewing para que no mezclen proyecciones distintas. La panorámica general y la de dentición mixta se limitan a lo que puede evaluarse, sin atribuirles mediciones cefalométricas ni diagnósticos que requieren correlación clínica. Se agregan pruebas de regresión. Sin cambio en el número de plantillas.
+
+
+- Tanda 113: se desagrupa el enema opaco que combinaba contraste único y doble contraste. Se crean protocolos separados: el primero contempla opacificación luminal y selección de contraste hidrosoluble ante fuga/perforación, obstrucción/volvulus o contexto posquirúrgico; el segundo exige recubrimiento mucoso con bario de alta densidad, distensión con aire y control de cobertura/calidad por segmentos. Cotejo con ACR Practice Parameter for the Performance of Contrast Enema in Adults y RadiologyInfo/ACR-RSNA. Prueba de no regresión; +1 plantilla CR.
+
+- Tanda 112: se retira el paraguas de gammagrafía tiroidea y se separan I-123 (organificación/RAIU) y 99mTc-pertecnetato (atrapamiento sin organificación), con vías y tiempos de adquisición propios. Fuentes ACR–ACNM–SNMMI–SPR y EANM/SNMMI 2019; prueba de no regresión.
+
+- Tanda 111: se separan ecografía tiroidea B-mode, mapeo ganglionar cervical II-VI y elastografía complementaria. Se evita confundir revisión cervical breve con estadificación nodal y se excluye elastografía del puntaje ACR TI-RADS. Fuentes AIUM 2023, ACR TI-RADS y parámetro AIUM–ACR–SPR–SRU; prueba de no regresión.
+
+- Tanda 110: se delimitan RM cerebral general y RM dedicada de pares craneales/meninges; se eliminan secuencias vasculares avanzadas no garantizadas, campos heredados con recomendaciones/normalidades y parámetros de contraste universales. Fuentes ACR–ASNR–SPR y ACR Cranial Neuropathy; prueba de no regresión.
+
+- Tanda 109: se inactiva el paraguas de vaciamiento gástrico sólido/líquido y se crean plantillas independientes para comida sólida estandarizada, fase líquida y protocolo dual. Se documentan diferencias de trazadores, adquisición y referencias. Fuentes ACR–ACNM–SNMMI–SPR, SNMMI AUC y consenso ANMS/SNM; prueba de no regresión.
+
+- Tanda 108: se corrige el alcance de la Angio-TC pélvica/ilíaca; deja de sugerir runoff completo cuando la cobertura solo llega a muslos proximales, elimina normalidades no verificadas y evita asignar Rutherford por imagen. Se mantiene separada del protocolo femoropoplíteo y del CTA abdomen/pelvis con runoff. Fuentes ACR 2022 y ACC/AHA 2024; prueba de no regresión.
+
+- Tanda 107: se separa el Doppler transcraneal hemodinámico general de vasoespasmo post-HSA, prueba de shunt derecha-izquierda con microburbujas y cribado de drepanocitosis pediátrica; fuentes AHA/ASA, ASH y sociedad de neurosonología. Se reutiliza la plantilla de shunt ya existente, sin duplicar UUID.
+
+- Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
+- Las plantillas oficiales retiradas se eliminaron de los JSON (preproducción); el historial de decisiones permanece únicamente en la documentación de auditoría. Cuatro secciones estables por plantilla.
+- Tandas 1–107 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 106: se inactiva la plantilla genérica CT pelvis para estadificación oncológica/ginecológica/urológica y se limita la plantilla restante a fase postcontraste única y cobertura declarada, con cotejo ACR.
+- Tanda 105: se inactiva la esplenoportografía diagnóstica histórica por punción esplénica y se crea una plantilla de portografía transesplénica contemporánea para acceso/intervención portal, con guía externa y campos de hemostasia/cierre.
+- Tanda 104: se retira el paraguas de angiografía aorto-ilio-femoro-poplítea y se separa el estudio aortoilíaco del runoff de miembro inferior, con referencias ACC/AHA 2024 y ACR y prueba específica.
+- Tanda 103: se retira la plantilla combinada de linfangiografía y se crean protocolos transpedal e intranodal ecoguiado, con accesos, campos y objetivos separados.
+- Tanda 102: se separa cavernosometría (presión/flujo) de cavernosografía (opacificación/localización de fuga) y se mantiene el DICC combinado para sesiones que incluyan ambos componentes, con fuentes AUA/EAU/ICS.
+- Tanda 101: se separa la angio-TC de aorta torácica nativa (aneurisma/síndrome aórtico agudo) de la angio-TC de trauma con sospecha de lesión aórtica, con fuente ACR Major Blunt Trauma 2025.
+- Tanda 100: se separa la angio-TC aórtica abdominal nativa de la vigilancia post-EVAR, que requiere campos específicos para dispositivo, saco y endofugas por fase; fuentes ACR 2026 y prueba de no regresión.
+- Tanda 99: se retira del uso activo la plantilla CT genérica de extremidad/articulación y se crean ocho protocolos anatómicos separados (hombro, codo, muñeca, mano, cadera, rodilla, tobillo y pie), con fuentes ACR y pruebas específicas.
+- Tanda 98: se separan TC maxilofacial y TC de órbitas, tanto sin contraste para trauma como con contraste para infección/masa; cuatro protocolos dedicados y prueba de no regresión con fuentes ACR.
+- Tanda 84A: drenaje de absceso/colección separado de nefrostomía, drenaje pleural y colecistostomía.
+- Tanda 84B: ecografía escrotal, peneana, prostática y cervical delimitadas; correcciones de abdomen, riñón/vejiga, rodilla y suprarrenales.
+- Tanda 85: radiografías musculoesqueléticas y tórax portátil delimitados.
+- Tanda 86: TCD, criterios carotídeos, CBD, elastografía tiroidea e implantes mamarios revisados.
+- Tanda 87: radiografía de extremidades, órbitas, sialografía, dacriocistografía y biopsia percutánea; paraguas históricos revisados.
+- Tanda 88: 24 UUID US pendientes cotejados; siete plantillas activas afinadas; 11 UUID históricos/inactivos revisados sin reactivación; seis plantillas activas revisadas sin cambios.
+- Tanda 89: se desactiva el paraguas activo de partes blandas; masa superficial queda como protocolo focal y se crean cinco plantillas independientes (colección/absceso, hematoma, cuerpo extraño, hernia dinámica y ganglión). Se corrigen defaults heredados en angiografía carotídea.
+- Tanda 90: se separan vertebroplastia/cifoplastia, colocación/recambio de nefrostomía, RM convencional/artro-RM de hombro, RM de muñeca/mano y ecografía MSK de muñeca/mano y tobillo/pie; se desactiva radiografía combinada de mano/muñeca.
+- Tanda 91: se separan creación/revisión de TIPS, mielografía cervical/torácica/lumbar y RM de tobillo/pie.
+- Tanda 92: se corrigen nomenclatura y alcance de DXA central y DXA con VFA/TBS conforme a ISCD 2023; se añade prueba de guardarraíles clínicos.
+- Tanda 93: se reemplazan técnica genérica y hallazgos normales preescritos en 11 plantillas CR (columna, costillas, HSG, hombro, pelvis, pie, tobillo y KUB), con pruebas de regresión.
+- Tanda 94: se corrigen ocho plantillas vasculares invasivas/TC que precargaban normalidad o mezclaban procedimientos (linfangiografía, angiografías, cavernosografía/cavernosometría, colono-TC, TC de cráneo y macizo facial); se añaden pruebas de regresión.
+- Tanda 95: se eliminan órdenes terapéuticas y controles rígidos de 10 plantillas RM y se precisa el uso de DMSA para cicatriz renal (≥6 meses), con guardarraíles de regresión.
+- Tanda 96: se corrigen 10 plantillas de mastoides/TC con afirmaciones no demostradas, se separan alcances y se actualiza TC de tamizaje pulmonar a ACR Lung-RADS v2026.
+- Tanda 97: se limitan las conclusiones de TC convencional de cráneo a su fase real y se eliminan afirmaciones no sustentadas en TC de columna y RM prostática.
+- Tanda 97 (metadatos heredados): se sincronizaron campos JSON `defaults` en CR/DX, pero la inspección del flujo real confirmó que no forman parte de `TemplateResponse` ni del editor de informes. El editor usa `sections[].default_text` para contenido inicial (vacío en el catálogo) y `sections[].placeholder` como guía visible. Se retiraron las pruebas que confundían el metadato legado con el contenido efectivo del informe; no se atribuye a este ajuste un cambio funcional de los informes.
+
+- Tanda 142: se refuerza la jerarquía TTE/CMR/MUGA para vigilancia cardio-oncológica; se añaden regresiones para perfusión 1/2 días, MUGA, ATTR con SPECT/cribado monoclonal y viabilidad perfusión/FDG.
+- Tanda 141: revisión de terapias con ¹³¹I, ¹⁷⁷Lu-DOTATATE, ²²³Ra y radioembolización ⁹⁰Y; se mantienen separados rastreo diagnóstico, terapia, mapeo MAA, administración y verificación postratamiento. Se refuerza PRRT con última dosis de análogos de somatostatina y radioprotección de fluidos/excretas.
+
+## Revisión crítica posterior al inventario
+
+Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no puedan encontrarse errores nuevos: se detectó y separó un paraguas que seguía activo pese a constar revisado. Se mantiene una revisión semántica de plantillas activas, además del control de cobertura por UUID.
+
+## Pendientes clínicos por UUID
+
+**400 UUID permanecen pendientes de segunda pasada semántica**, según el ledger individual. Los pendientes deben revisarse por sus cuatro secciones y fuentes externas; este estado no sustituye validación final ni revisión por especialistas responsables.
+
+## Estado técnico y pendientes de integración
+
+- El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
+- Catálogo actual: 425 definiciones activas, 0 inactivas, ocho modalidades, 425 UUID únicos y cuatro secciones válidas.
+- Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
+- Pendiente: prueba de integración de carga y selección de las 425 plantillas oficiales en una instancia de aplicación.
+- Pendiente: revisión visual/funcional del selector en ejecución.
+- No se ha realizado merge ni despliegue.
+
+## Reglas para mantener el inventario
+
+1. Cada UUID debe cotejarse en los ocho JSON antes de crear una plantilla.
+2. En preproducción, las plantillas oficiales retiradas se eliminan del catálogo distribuido; no mantenerlas como inactivas. Las decisiones y UUID retirados se conservan solo en la auditoría documental.
+3. La revisión se registra por UUID y con fuentes externas pertinentes; no se cuentan menciones genéricas como revisión individual.
+4. Recalcular totales y UUID revisados desde los archivos, no a partir de cifras copiadas de una tanda anterior.
+5. No declarar tests, build, migración o deploy como ejecutados si no se han corrido y verificado.
+
+
+### Actualización tras Tanda 158 (2026-12-25)
+- Segunda pasada semántica completa: **23/425**; pendientes: **402/425**.
+- NM: **15/37** completadas y **22/37** pendientes.
+- T158: hemangioma hepático con eritrocitos marcados; gammagrafía ósea de cuerpo entero; gammagrafía ósea regional.
+- Se mantienen **0/425** validaciones finales independientes y **0/425** aprobaciones clínicas de liberación.
+- Próxima tanda: continuar con las plantillas NM pendientes según orden del catálogo; no marcar una plantilla como revisada sin cotejar sus cuatro secciones con fuentes clínicas identificables.
+
+
+### Actualización tras Tanda 159 (2026-12-25)
+- Segunda pasada semántica completa: **25/425**; pendientes: **400/425**.
+- NM: **23/37** completadas y **14/37** pendientes.
+- T159: renograma dinámico renal y gammagrafía cortical 99mTc-DMSA. Se separan explícitamente los objetivos de perfusión/función/drenaje, se documentan MAG3 frente a DTPA, hidratación, protocolos diuréticos y adquisición postmicción, y se evita diagnosticar obstrucción con T½ aislado. Para DMSA se precisan imágenes a 2–4 h, SPECT selectivo, cálculo de función diferencial según anatomía y distinción de pielonefritis aguda frente a cicatriz (mínimo 6 meses para secuela).
+- Fuentes: SNMMI/EANM diuretic renal scintigraphy (2018), ACR–ACNM–SPR renal scintigraphy practice parameter (revisión publicada 2025) y SNMMI/EANM pediatric DMSA guideline update (2022).
+- Se corrigió la afirmación histórica «Pendientes clínicos por UUID: Ninguno»: el ledger mantiene 400 UUID pendientes de segunda pasada. No se confunden esos pendientes con validación final.
+- Validación final independiente y aprobación clínica para liberación permanecen en **0/425**.
+
+
+### Actualización tras Tanda 160 (2026-12-25)
+- Segunda pasada semántica completa: **28/425**; pendientes: **397/425**.
+- NM: **20/37** completadas y **17/37** pendientes.
+- T160: SPECT de perfusión cerebral HMPAO/ECD, DaT-SPECT con ¹²³I-ioflupano y gammagrafía paratiroidea con sestamibi. Se diferenciaron las ventanas temporales HMPAO/ECD, los contextos basal/ictal/interictal y reserva cerebrovascular; se precisaron fármacos interferentes, adquisición y límites de cuantificación DaT; se reforzó localización cervical/mediastínica, fases, doble trazador y límites de la gammagrafía paratiroidea.
+- Fuentes: ACR–ACNM–SNMMI–SPR brain perfusion SPECT practice parameter; EANM/SNMMI dopaminergic imaging guideline; EMA DaTSCAN product information; ACR–ACNM–SNMMI–SPR parathyroid scintigraphy practice parameter y EANM parathyroid imaging guideline.
+- Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. No se declara CI aprobado ni ejecución de tests.
+
+### Actualización tras Tanda 161 (2026-12-25)
+- Segunda pasada semántica completa: **31/425**; pendientes: **394/425**.
+- NM: **23/37** completadas y **14/37** pendientes.
+- T161: leucocitos autólogos marcados, gammagrafía hepatoesplénica con sulfuro coloidal y ¹²³I-MIBG. Se armonizan ventanas ¹¹¹In/HMPAO y umbrales de leucocitos, adquisición reticuloendotelial y límites de defectos focales, preparación/fármacos interferentes y adquisición MIBG.
+- Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. La prueba T161 se añadió, pero no se declara ejecutada.
+
+
+### Actualización tras Tanda 162 (2026-12-25)
+- Segunda pasada semántica completa: **34/425**; pendientes: **391/425**.
+- NM: **26/37** completadas y **11/37** pendientes.
+- T162: rastreo corporal diagnóstico con ¹²³I/¹³¹I, administración terapéutica de ¹³¹I y terapia ¹⁷⁷Lu-DOTATATE. Se separan indicaciones y documentos de rastreo diagnóstico, terapia y rastreo posterapéutico; se incorporan selección por riesgo/respuesta, preparación TSH/yodo, verificación de embarazo/lactancia, dosimetría/actividad neta y radioprotección; para PRRT se precisan selección SSTR, controles analíticos, protección renal con lisina/arginina, secuencia de infusión y seguimiento hematológico/renal/hepático.
+- Fuentes: ATA 2025 DTC Management Guidelines (https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/); ATA 2025 Recommendations 35–38 y 49 (https://journals.sagepub.com/doi/10.1177/10507256251363120); NANETS/SNMMI Procedure Standard for ¹⁷⁷Lu-DOTATATE (https://pmc.ncbi.nlm.nih.gov/articles/PMC12079155/); FDA DailyMed LUTATHERA prescribing information (https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55); EMA LUTATHERA product information (https://www.ema.europa.eu/en/documents/product-information/lutathera-epar-product-information_en.pdf).
+- Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. La prueba T162 se añade, pero no se declara ejecutada. CI se comprobará sobre el nuevo HEAD.
+
+
+### Tanda 163 (2026-12-25)
+- Segunda pasada semántica: **110/425**; pendientes **315/425**. NM **35/37**; pendientes NM **2/37**.
+- Nueve plantillas revisadas: ²²³Ra; mapeo ⁹⁹ᵐTc-MAA; administración ⁹⁰Y; imagen/dosimetría postratamiento ⁹⁰Y; ganglio centinela; linfedema; gammagrafía ósea trifásica; vaciamiento líquido; vaciamiento dual sólido/líquido. Se precisan seguridad hematológica/medicación de ²²³Ra, posición de catéter y discrepancia MAA/terapia, actividad neta y dosimetría cuantitativa, drenaje linfático, fases óseas y referencias propias de fases gástricas.
+- Fuentes: FDA DailyMed XOFIGO (https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a398400e-bd31-41a9-9696-4f7c06569ede); ACR Radium-223 (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=47&ReleaseId=2); EANM radioembolization SOP (https://pmc.ncbi.nlm.nih.gov/articles/PMC8589932/); EANM liver radioembolization guideline (https://pmc.ncbi.nlm.nih.gov/articles/PMC8940802/); AAPM MPPG 14.a (https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/); SNMMI lymphoscintigraphy AUC (https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Appropriate%20Use%20Criteria/Appropriate%20Use%20Criteria%20for%20Lymphoscintigraphy%201.11.23.pdf); SNMMI Bone Scintigraphy 4.0 (https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf); ACR GI Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2); SNMMI GI Transit AUC (https://sites.snmmi.org/common/Uploaded%20files/AUC%20Factsheets/GI_Transit_Booklet.pdf).
+- Validación independiente y aprobación clínica permanecen en **0/425**. Prueba T163 añadida, no declarada ejecutada.
+
+
+### Actualización tras Tanda 164 (2026-12-25)
+- Segunda pasada semántica completa: **45/425**; pendientes: **380/425**.
+- NM: **37/37** completadas; pendientes NM **0/37**.
+- T164: gammagrafía tiroidea con ¹²³I y gammagrafía tiroidea con ⁹⁹ᵐTc-pertecnetato. Se revisaron técnica, hallazgos, impresión y recomendaciones de ambas plantillas; se diferenciaron administración oral/IV, ventanas de adquisición, medición RAIU frente a captación de pertecnetato, preparación/exposición a yodo, limitaciones de organificación y correlación ecográfica. Se completaron los resúmenes defaults sin precargar hallazgos.
+- Fuentes: ACR–ACNM–SNMMI–SPR Practice Parameter for Thyroid Scintigraphy and Uptake Measurements (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=60&ReleaseId=2); EANM/SNMMI Practice Guideline for RAIU and Thyroid Scintigraphy (https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2019/EANM%20SNMMI%20Radio%20Iodine%20Uptake%20%28RAIU%29%20and%20Scintigraphy.pdf); EANM Technologist's Guide, capítulo 10 (https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf).
+- Los dos UUID se marcan REVISADA_Y_CORREGIDA_T164. Validación final independiente y aprobación clínica para liberación permanecen en **0/425**; la prueba de regresión se añadió, pero no se declara ejecutada.
+
+
+### Actualización tras Tanda 165 (2026-12-25)
+- Segunda pasada semántica completa: **50/425**; pendientes: **375/425**.
+- CR: **5/117** completadas; 112 pendientes. T165 comprende abdomen supino, erecto, serie abdominal, abdomen pediátrico obstructivo y KUB para seguimiento de cálculos radiopacos.
+- Se precisan cobertura y limitaciones de cada proyección, indicación selectiva de vistas con haz horizontal, límites para excluir neumoperitoneo/obstrucción, optimización pediátrica, signos de complicación intestinal y uso de KUB preferentemente para seguimiento de cálculos previamente demostrados como radiopacos.
+- Fuentes: ACR–SAR–SPR Practice Parameter for Abdominal Radiography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=163&ReleaseId=2); ACR Appropriateness Criteria Suspected Small-Bowel Obstruction (https://acsearch.acr.org/docs/69476/Narrative/); ACR Appropriateness Criteria Abdominal Pain–Child (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=351); ACR Acute Onset Flank Pain–Urolithiasis (https://acsearch.acr.org/docs/69362/Narrative/); EAU Urolithiasis Guidelines (https://uroweb.org/guidelines/urolithiasis/chapter/guidelines).
+- Los cinco UUID se marcan REVISADA_Y_CORREGIDA_T165. Validación final independiente y aprobación clínica permanecen en **0/425**; la prueba T165 se añade, no se declara ejecutada.
+
+
+### Actualización tras Tanda 166 (2026-12-25)
+- Segunda pasada semántica completa: **55/425**; pendientes: **370/425**.
+- CR: **10/117** completadas; 107 pendientes. T166: antebrazo, ATM, cadera, calcáneo y cistouretrografía miccional (VCUG). Se corrige cobertura obligatoria de codo/muñeca en antebrazo, se preserva la limitación ósea de radiografía ATM, se refuerzan proyecciones seguras de cadera y límites de ángulos calcáneos, y se detalla llenado/fluoroscopia intermitente/fase miccional/postmiccional de VCUG.
+- Fuentes: ACR Acute Elbow and Forearm Pain (https://acsearch.acr.org/docs/3195154/Narrative/); AO Surgery Reference, forearm radiographic examination (https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/further-reading/clinical-and-radiographic-examination); AAOMR/AAOP TMJ imaging recommendations (https://pmc.ncbi.nlm.nih.gov/articles/PMC12539345/); ACR Acute Hip Pain 2024 (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=189); Merck Manual/AO calcaneal fracture imaging (https://www.merckmanuals.com/professional/injuries-poisoning/fractures/calcaneal-fractures; https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/calcaneous/simple-undisplaced-body-fractures/definition); ACR–SPR VCUG Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=43&ReleaseId=2).
+- Los cinco UUID quedan marcados T166. Validación final independiente y aprobación clínica permanecen en **0/425**; la prueba se añade, no se declara ejecutada.
+
+
+### Actualización tras Tanda 167 (2026-12-25)
+- Segunda pasada semántica completa: **60/425**; pendientes: **365/425**.
+- CR: **15/117** completadas; 102 pendientes. T167: clavícula, codo, enema de contraste único, enema de doble contraste y columna completa para escoliosis.
+- Se precisan proyecciones cefálicas/serendipity y escalamiento a TC en clavícula medial; alineación y derrame traumático en codo; selección de contraste y omisión de preparación en obstrucción/volvulus para enema único; densidad baritada, distensión y contraindicaciones del doble contraste; campo, postura, PA de baja dosis, mediciones y periodicidad de controles en escoliosis.
+- Fuentes: AO clavicle imaging (https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/clavicle-fractures/further-reading/clinical-and-radiological-examination); RCH clavicle fracture guideline (https://www.rch.org.au/clinicalguide/guideline_index/fractures/clavicle_fractures_emergency_department/); ACR Acute Elbow and Forearm Pain (https://acsearch.acr.org/ACPortal/TopicNarrative?topicId=335); ACR Practice Parameter for Contrast Enema Examination in Adults (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=9); ACR–SPR–SSR Practice Parameter for Radiography for Scoliosis in Children (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=44); Scoliosis Research Society positioning guidance (https://www.srs.org/Education/Glossary).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T167. Validación final independiente y aprobación clínica permanecen en **0/425**; la prueba T167 se añade, no se declara ejecutada.
+
+
+### Actualización tras Tanda 168 (2026-12-25)
+- Segunda pasada semántica completa: **65/425**; pendientes: **360/425**.
+- CR: **20/117** completadas; 97 pendientes. T168: columna cervical estática, cervical flexión-extensión, torácica estática, lumbar estática y lumbar flexión-extensión.
+- Se refuerza que radiografía cervical no es la prueba inicial para trauma cervical adulto de alto riesgo (TC sin contraste); flexión-extensión cervical no es rutinaria ni excluye lesión ligamentaria aguda. En columna torácica/lumbar se incorporan criterios de selección de imagen y banderas rojas; se evita recomendar radiografía en dolor agudo no complicado. En lumbar dinámica se explicita que no hay umbral universal único y que la excursión limitada no descarta movilidad.
+- Fuentes: ACR Acute Spinal Trauma 2024 (https://acsearch.acr.org/docs/69359/Narrative/); ACR Cervical Pain or Cervical Radiculopathy (https://acsearch.acr.org/docs/69426/Narrative/); ACR Thoracic Back Pain 2024 (https://acsearch.acr.org/docs/3195158/Narrative); ACR Low Back Pain (https://acsearch.acr.org/docs/69483/narrative/); NASS Degenerative Lumbar Spondylolisthesis Guideline (https://www.spine.org/Portals/0/assets/downloads/researchclinicalcare/guidelines/spondylolisthesis.pdf); AAPM&R Lumbar Spondylolisthesis (https://now.aapmr.org/lumbar-spondylolisthesis/); PMC review on dynamic lumbar imaging (https://pmc.ncbi.nlm.nih.gov/articles/PMC6335606/).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T168. Validación final independiente y aprobación clínica permanecen en **0/425**; la prueba T168 se añade, no se declara ejecutada.
+
+
+### Actualización tras Tanda 169 (2026-12-25)
+- Segunda pasada semántica completa: **70/425**; pendientes: **355/425**.
+- CR: **25/117** completadas; **92/117** pendientes. T169 comprende columna lumbosacra, costillas, cráneo y cefalometrías lateral y PA.
+- Columna lumbosacra: se refuerza el reconocimiento de vértebras transicionales y la numeración contando desde C2 cuando se necesita asignación inequívoca; se limita la radiografía en dolor lumbar agudo no complicado y se especifica selección de TC/RM por pregunta clínica.
+- Costillas: se prioriza la radiografía de tórax en trauma menor confinado; vistas costales tienen valor limitado y TC no se recomienda para contar fracturas aisladas de rutina. Se diferencia sospecha patológica y trauma de mayor gravedad.
+- Cráneo: se restringe a preguntas óseas seleccionadas y se prohíbe tratarla como prueba para excluir lesión intracraneal; TC sin contraste cuando el algoritmo clínico de trauma indica imagen.
+- Cefalometría lateral y PA: se mantienen como plantillas distintas; la lateral se reserva para discrepancias sagitales seleccionadas, sin predicción de crecimiento. La PA se reserva para asimetría/transversal; CBCT de baja dosis es preferida cuando la pregunta tridimensional lo justifica y la PA es alternativa cuando CBCT no está disponible.
+- Fuentes: ACR Low Back Pain (https://acsearch.acr.org/docs/69483/narrative/); ACR Rib Fractures (https://acsearch.acr.org/docs/69450/Narrative/); ACR Head Trauma (https://acsearch.acr.org/docs/69481/Narrative); ADA/AAOMR, *Patient selection for dental radiography and cone-beam computed tomography: Clinical recommendations* (https://pmc.ncbi.nlm.nih.gov/articles/PMC13580382/); revisión sobre numeración de vértebras transicionales lumbosacras (https://pmc.ncbi.nlm.nih.gov/articles/PMC7964015/).
+- Los cinco UUID se marcan REVISADA_Y_CORREGIDA_T169. Validación final independiente y aprobación clínica permanecen en **0/425**. Se añade prueba de regresión T169, aún no declarada ejecutada.
+
+
+### Actualización tras Tanda 170 (2026-12-25)
+- Segunda pasada semántica completa: **75/425**; pendientes: **350/425**.
+- CR: **30/117** completadas; **87/117** pendientes.
+- Unión craneocervical: se limita a preguntas óseas/alineación seleccionadas; no se utiliza como cribado de trauma cervical ni para descartar lesión ligamentaria/neural. En trauma con criterios clínicos positivos, TC sin contraste es la modalidad inicial preferida; RM para lesión medular/ligamentaria.
+- Dedo(s): se exige identificar cada dedo y articulaciones incluidas; radiografía es inicial en trauma, y si es negativa/equívoca con sospecha persistente se contempla repetición a 10–14 días o TC/RM según lesión.
+- DXA central: se corrigen reglas de T-score/Z-score, sitios diagnósticos, exclusión vertebral y comparación por LSC; se impide usar ROI no válida o recomendar tratamiento automáticamente.
+- DXA+VFA/TBS: se documentan indicaciones y evaluación visual de VFA, edad/rango válido de TBS, artefactos y prohibición de usar TBS aisladamente o monitorizar su cambio rutinariamente.
+- QUS calcáneo: se aclara que el calcáneo es el sitio QUS clínicamente validado; QUS no equivale a DXA central ni la sustituye para decisiones terapéuticas.
+- Fuentes: ACR Acute Spinal Trauma 2024 (https://acsearch.acr.org/docs/69359/Narrative/); ACR Acute Hand and Wrist Trauma (https://acsearch.acr.org/docs/69418/Narrative); ISCD Official Adult Positions 2023 (https://iscd.org/official-positions-2023/); ISCD Adult DXA Sample Report 2025 (https://iscd.org/wp-content/uploads/2025/03/US-ADULT-DXA-SAMPLE-REPORT-2025.pdf).
+- Los cinco UUID se marcan REVISADA_Y_CORREGIDA_T170. Validación final independiente y aprobación clínica permanecen en **0/425**. Se añade prueba de regresión T170, aún no declarada ejecutada.
+
+### Actualización tras Tanda 171 (2026-12-25)
+- Segunda pasada semántica completa: **80/425**; pendientes: **345/425**.
+- CR: **35/117** completadas; **82/117** pendientes.
+- Discografía: se limita a selección invasiva cuando el resultado pueda cambiar manejo; se exige documentar presión, volumen, velocidad, respuesta concordante y discos control; se explicitan falsos positivos, discitis y límites causales.
+- Escápula: se precisan estructuras y extensión glenoidea; TC para fracturas complejas/desplazadas o planificación, y RM cuando la pregunta sea de partes blandas.
+- Articulación esternoclavicular: se evita presentar radiografía focal como estudio inicial rutinario de luxación; TC para confirmar/describir desplazamiento y relación mediastínica, con contraste si sospecha vascular.
+- Esternón: se explicitan limitaciones de radiografía negativa y papel de TC en trauma significativo/lesión retroesternal o intratorácica.
+- Tránsito gastroduodenal: se refuerzan recubrimiento/distensión y documentación de segmentos evaluados; selección de contraste según fuga/perforación y riesgo de aspiración; no inferir histología.
+- Fuentes: ACR Practice Parameter for Esophagrams and Upper GI Examinations (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=46); ACR Acute Shoulder Pain 2024 (https://www.sciencedirect.com/science/article/pii/S1546144025001218); consenso multidisciplinario sobre uso de radiografía (https://pubs.rsna.org/doi/pdf/10.1148/radiol.252309); StatPearls Lumbar Provocative Discography (https://www.ncbi.nlm.nih.gov/books/NBK572119/); NASS Diagnosis & Treatment of Low Back Pain (https://www.spine.org/portals/0/assets/downloads/researchclinicalcare/guidelines/lowbackpain.pdf); revisión sobre discografía provocativa (https://pmc.ncbi.nlm.nih.gov/articles/PMC3097593/).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T171. Validación final independiente y aprobación clínica permanecen en **0/425**; la prueba T171 se añade, no se declara ejecutada.
+
+### Actualización tras Tanda 172 (2026-12-25)
+- Segunda pasada semántica completa: **85/425**; pendientes: **340/425**.
+- CR: **40/117** completadas; **77/117** pendientes.
+- Esofagograma de contraste único: se refuerza evaluación fluoroscópica del esófago completo, unión GE y motilidad; selección de contraste por fuga/aspiración y distinción frente a videofluoroscopia de deglución modificada.
+- Esofagograma bifásico: se separan fase de contraste único y fase mucosa de doble contraste; se documentan cooperación, recubrimiento y distensión; se evita efervescente ante fuga sospechada o contexto reciente de cirugía/trauma sin protocolo específico.
+- Escaneograma: se diferencia teleorradiografía AP de pie (longitud y eje mecánico) de scanogram segmentario (medición de longitud, no eje completo); se documentan contracturas, rotación, calibración y límites de medición.
+- Mastoides: se deja explícito que la radiografía simple no excluye colesteatoma, erosión ni complicaciones; TC para hueso y RM/DWI para partes blandas/extensión.
+- Fémur: se exige cobertura de cadera y rodilla o declarar exclusiones; se condiciona TC/RM a sospecha de fractura oculta/extensión.
+- Fuentes: ACR Practice Parameter for Esophagrams and Upper GI Examinations (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=46); ACR Dysphagia (https://acsearch.acr.org/docs/69471/Narrative); POSNA Leg Length Discrepancy (https://posna.org/physician-education/study-guide/leg-length-discrepancy-(lld)); revisión sistemática de LLD (https://pmc.ncbi.nlm.nih.gov/articles/PMC8687568/); ACR Inflammatory Ear Disease 2024 (https://acsearch.org/list/TopicNarrativePdf?topicId=338); ACR–SPR–SSR Radiography of the Extremities (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12); ACR Major Blunt Trauma 2025 (https://www.jacr.org/article/S1546-1440(26)00057-8/pdf).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T172. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T172 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 173 (2026-12-25)
+- Segunda pasada semántica completa: **90/425**; pendientes: **335/425**.
+- CR: **45/117** completadas; **72/117** pendientes.
+- Fistulografía/sinografía: se diferencia trayecto con comunicación frente a seno ciego; se limita la inyección y se explicitan sepsis, obstrucción del trayecto y papel diferencial de TC/RM según localización.
+- Sialografía: uso seleccionado para enfermedad ductal crónica; contraindicada en sialadenitis aguda; US suele ser primera evaluación y RM/TC complementan según pregunta.
+- HSG: ventana folicular temprana, exclusión de embarazo e infección, baja presión, interrupción ante intravasación y cautela con obstrucción proximal por posible espasmo.
+- Articulación AC: Zanca 10–15° cefálica; axilar/Alexander para desplazamiento posterior/horizontal; vistas de estrés no rutinarias.
+- Hombro: dos vistas ortogonales, Y/axilar/Velpeau según tolerancia; TC/RM/US según fractura oculta o lesión de partes blandas.
+- Fuentes: ACR Gastrointestinal Fistulas 2026 (https://www.sciencedirect.com/science/article/pii/S1546144026005661); ACR Anorectal Disease (https://acsearch.acr.org/docs/3102384/Narrative/); RadiologyInfo Fistulogram/Sinogram (https://www.radiologyinfo.org/en/info/fistulogram-sinogram); ESR Core Knowledge Head and Neck Imaging (https://www.myesr.org/app/uploads/2025/05/ESR_Modern_eBook_10.pdf); ACR Practice Parameter for Hysterosalpingography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=139); ACR Acute Shoulder Pain 2024 (https://acsearch.acr.org/docs/69433/narrative/); revisión de lesión AC (https://pmc.ncbi.nlm.nih.gov/articles/PMC9940602/).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T173. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T173 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 174 (2026-12-25)
+- Segunda pasada semántica completa: **95/425**; pendientes: **330/425**.
+- CR: **50/117** completadas; **67/117** pendientes.
+- Húmero: dos proyecciones ortogonales y cobertura de hombro/codo en ambas cuando sea posible; articulaciones fuera de campo se declaran, no se presumen normales.
+- Biopsia percutánea genérica: trayecto seguro, revisión individual del riesgo hemorrágico/antitrombótico, trazabilidad y transporte de muestras; no se fijan umbrales universales de coagulación.
+- Drenaje: posición/calibre del catéter, muestras, complicaciones y cuidados; retirada basada en evolución y protocolo, no en un umbral único de débito.
+- TIPS: registro de gradiente en sitios anatómicos definidos y tras intervenciones; anestesia/hemodinámica pueden alterar la medición. EASL 2025 recomienda Doppler 4–6 semanas y cada 6 meses; guía norteamericana 2022 no recomienda imagen prealta rutinaria en la mayoría con stent cubierto. Vigilancia individualizada.
+- Vertebroplastia: selección/imagen previa, control fluoroscópico de distribución y fugas de cemento, evaluación de éxito clínico mediante dolor y función.
+- Fuentes: ACR Acute Shoulder Pain (https://acsearch.acr.org/docs/69433/narrative/); CIRSE Percutaneous Needle Biopsy Guidelines (https://www.ssvir.ch/app/uploads/2018/09/Percutaneous-Needle-Biopsy.pdf); ACR–SIR–SPR Image-Guided Drainage Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=2&ReleaseId=2); SIR drainage QI Standards (https://www.sciencedirect.com/science/article/abs/pii/S1051044319310139); EASL TIPS CPG 2025 (https://www.journal-of-hepatology.eu/article/S0168-8278%2825%2900066-2/fulltext); North American TIPS recommendations (https://pmc.ncbi.nlm.nih.gov/articles/PMC8760361/); Baveno VII (https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/); ACR–SIR vertebral augmentation parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=161).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T174. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T174 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 175 (2026-12-25)
+- Segunda pasada semántica completa: **100/425**; pendientes: **325/425**.
+- CR: **55/117** completadas; **62/117** pendientes.
+- Tránsito de intestino delgado: se documentan imágenes seriadas con hora, tránsito hasta colon, íleon terminal, compresión/rotación y limitaciones; se separa del desafío de contraste para obstrucción y se limita su papel frente a enterografía seccional.
+- Mandíbula: se explicita la superioridad de TC maxilofacial en trauma complejo/condilar y el papel limitado de radiografía/panorámica en trauma aislado.
+- Mano y muñeca: se separan los territorios evaluados, se especifican las limitaciones de cobertura y las alternativas ante fractura oculta; se completan los objetos `defaults` que faltaban en ambas plantillas, sincronizados con sus cuatro placeholders.
+- Mielografía cervical: se amplía la revisión de imagen previa y riesgos del acceso, registro de ruta lumbar frente a C1–C2, contraste intratecal aprobado, valoración individual de anticoagulación/convulsiones y documentación de fluoroscopia frente a TC-mielografía.
+- Fuentes: ACR–SPR *Practice Parameter for the Performance of a Contrast Small Bowel Examination* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=15&ReleaseId=2); ACR *Crohn Disease* (https://acsearch.acr.org/docs/69470/Narrative/); ACR *Suspected Small-Bowel Obstruction* (https://acsearch.acr.org/docs/69476/Narrative/); ACR *Imaging of Facial Trauma Following Primary Survey* (https://acsearch.acr.org/docs/3179912/Narrative/); ACR *Acute Hand and Wrist Trauma* (https://acsearch.acr.org/docs/69418/Narrative/); ACR–ASNR–SPR *Practice Parameter for Myelography and Cisternography* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64&ReleaseId=2); RadiologyInfo *Myelography* (https://www.radiologyinfo.org/en/info/myelography).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T175. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T175 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 176 (2026-12-25)
+- Segunda pasada semántica completa: **105/425**; pendientes: **320/425**.
+- CR: **60/117** completadas; **57/117** pendientes.
+- Pelvis AP: se separan anillo pélvico y caderas, se consignan cobertura/limitaciones y se evita excluir fracturas ocultas; RM/TC según escenario, TC en trauma pélvico de alta energía.
+- Pie: se describen alineación de Lisfranc y condiciones de carga; TC/RM ante sospecha persistente de lesión de Lisfranc, tendón o fractura oculta, sin forzar apoyo.
+- Rodilla: se delimita serie AP/lateral, carga y túnel intercondíleo; la axial patelofemoral se deriva a plantilla separada. Se incorporan rutas de imagen complementaria según lesión sospechada.
+- Rótula: se especifica lateral verdadera y axial según tolerancia, sin forzar flexión en trauma; se diferencia TC para hueso y RM para cartílago/estabilizadores.
+- Sacro/cóccix: se aclara el papel limitado de radiografía, TC en trauma de alta energía, RM en sospecha de fractura por insuficiencia, infección o neoplasia, y vistas dinámicas solo en coccigodinia persistente seleccionada.
+- Fuentes: ACR Acute Hip Pain 2024 (https://acsearch.acr.org/docs/3082587/Narrative/); ACR Acute Trauma to the Foot (https://acsearch.acr.org/docs/70546/Narrative/); ACR Chronic Knee Pain 2026 (https://acsearch.acr.org/docs/69432/Narrative/); consenso multidisciplinario RSNA/SABR *Optimizing Radiography Utilization* (https://pubs.rsna.org/doi/10.1148/radiol.252309); revisión de imagen patelofemoral (https://www.sciencedirect.com/science/article/pii/S0899707125000683).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T176. Validación independiente final y aprobación clínica permanecen en **0/425**; test T176 añadido, no declarado ejecutado.
+
+
+### Actualización tras Tanda 177 (2026-12-25)
+- Segunda pasada semántica completa: **110/425**; pendientes: **315/425**.
+- CR: **65/117** completadas; **52/117** pendientes.
+- Senos paranasales: ACR y AAO-HNS desaconsejan imagen rutinaria en rinosinusitis aguda no complicada; radiografía simple no distingue etiología viral/bacteriana. Se restringe a indicación excepcional y se orienta TC/RM según complicación, masa o planificación quirúrgica.
+- Tibia-peroné: se exige cobertura de ambos huesos en toda su longitud y articulaciones adyacentes, o vistas adicionales; se incorpora sospecha de Maisonneuve ante lesión distal/sindesmótica y revisión del peroné proximal.
+- Tobillo: se documentan AP/mortaja/lateral, carga real y aplicación clínica apropiada de Ottawa; se precisan límites de radiografía para ligamentos, fractura oculta y sindesmosis, y extensión de imagen para descartar Maisonneuve.
+- KUB: se explicita sensibilidad limitada y dependencia de radiopacidad; se reserva su valor principal para comparación/seguimiento de cálculos radiopacos conocidos. Se diferencia de la evaluación inicial de cólico renal, donde TC sin contraste o ecografía según contexto son preferibles.
+- Tórax AP portátil: se documentan posición, rotación, inspiración, penetración y dispositivos; se advierte magnificación cardiomediastínica y menor sensibilidad para derrames/neumotórax pequeños en supino.
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T177; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T177 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 178 (2026-12-25)
+- Segunda pasada semántica completa: **115/425**; pendientes: **310/425**.
+- CR: **70/117** completadas; **47/117** pendientes.
+- Tórax PA/lateral: se separan proyecciones y calidad, y se restringe la medición cardiotorácica a PA adecuada, erecta, inspirada y sin rotación.
+- Tórax apical lordótica: se define como vista complementaria para vértices superpuestos, no para valoración global; se documentan clavículas por encima de ápices y límites basales/mediastínicos.
+- Tórax decúbito: se especifica lado dependiente para derrame y lado sospechoso arriba para neumotórax; se declara limitación para derrame pequeño/loculado y se prioriza ecografía para cuantificación.
+- Tórax inspiración/espiración: se restringe a sospecha seleccionada de atrapamiento/obstrucción; se documenta comparación de volúmenes y se explicita que radiografía normal no excluye cuerpo extraño.
+- Telecardiograma PA: se documenta distancia larga según protocolo (aprox. 180 cm/72 in), criterios técnicos para medición cardiotorácica y límites para inferir función; lateral permanece como estudio separado.
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T178; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; test T178 añadido, no declarado ejecutado.
+
+
+### Actualización tras Tanda 179 (2026-12-25)
+- Segunda pasada semántica completa: **120/425**; pendientes: **305/425**.
+- CR: **75/117** completadas; **42/117** pendientes.
+- Uretrografía retrógrada: se especifica técnica masculina, oblicua aproximada de 30°, volumen adulto típico según protocolo, contraste no forzado y RUG antes de instrumentación ciega; se distingue de VCUG y de evaluación endoscópica femenina.
+- Urografía intravenosa: se documenta que ha sido casi completamente sustituida por TC-urografía en adultos y uro-RM en niños; se limita a escenarios seleccionados y se explicitan indicaciones/limitaciones y seguridad del contraste.
+- DICC: se separan cavernosometría funcional y cavernosografía anatómica; se reconoce su uso infrecuente, se evita umbral universal y se desaconseja inferir fuga o indicar tratamiento por parámetro aislado.
+- Faloarteriografía: se restringe a pacientes seleccionados considerados para revascularización, típicamente jóvenes con insuficiencia arterial postraumática; no evalúa fuga venosa.
+- DSA cerebral: se exige documentar vasos realmente cateterizados, fases, adquisiciones, parámetros de radiación, variantes, territorios no estudiados y comunicación de hallazgos críticos.
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T179; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; test T179 añadido, no declarado ejecutado.
+
+
+### Actualización tras Tanda 180 (2026-12-25)
+- Segunda pasada semántica completa: **125/425**; pendientes: **300/425**.
+- CR: **80/117** completadas; **37/117** pendientes. DX 5/5, NM 37/37 y PT 3/3 permanecen completas; CT 0/64, MG 0/10, MR 0/83 y US 0/106 siguen pendientes.
+- Angiografía carotídea: se limita a indicaciones seleccionadas tras imagen no invasiva; se exige cateterización y territorios reales, cuantificación NASCET cuando aplicable y distinción de near-occlusion.
+- Arteriografía espinal: se refuerza documentación de cobertura bilateral/craneocaudal por pedículo, selectividad, fases arterial/venosa y calidad; una fase venosa normal o un estudio parcial no excluyen por sí solos una fístula.
+- Arteriografía pulmonar: se reserva para caracterización/planificación de CTEPH y escenarios intervencionistas; se separan hallazgos angiográficos de hemodinámica medida por cateterismo derecho y se distingue de la evaluación inicial de TEP agudo.
+- Dacriocistografía: se distinguen técnicas convencional/DS/CT, anatomía luminal y drenaje fisiológico; no se impone umbral universal de tránsito y se incorporan precauciones ante dacriocistitis aguda.
+- Órbitas: radiografía se limita a cribado seleccionado de material metálico antes de RM; CT sin contraste es preferida en trauma y una placa negativa no excluye materiales radiolúcidos ni autoriza automáticamente RM ante historia de alto riesgo.
+- Fuentes: ACR–ASNR–SIR–SNIS *Practice Parameter for Diagnostic Cervicocerebral Catheter Angiography in Adults* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=167&ReleaseId=2); ACR–ASNR–SIR–SNIS *Practice Parameter for Diagnostic Cervicocerebral Catheter Angiography* (https://www.asnr.org/wp-content/uploads/2019/06/CervicoCerebralCathAngio.pdf); IAC *Carotid Stenting Standards* (https://intersocietal.org/wp-content/uploads/2023/07/IACCarotidStentingStandards2022B.pdf); *Spinal Angiogram: A Treacherous Criterion Standard* (https://pmc.ncbi.nlm.nih.gov/articles/PMC7655303/); *Analysis of 30 Spinal Angiograms Falsely Reported as Normal* (https://pmc.ncbi.nlm.nih.gov/articles/PMC7963703/); ISHLT CTEPH consensus (https://www.ishlt.org/docs/default-source/standards-guidelines/2021_consensusdocument_ishlt_ctephmanagement.pdf); Canadian Thoracic Society CTEPH guideline (https://cts-sct.ca/wp-content/uploads/2020/11/Diagnosis-of-chronic-thromboembolic-pulmonary-hypertension_A-CTS-clinical-practice-guideline-update.pdf); *Dacryocystography: From theory to current practice* (https://pubmed.ncbi.nlm.nih.gov/30954539/); ICRI Head and Neck Imaging Guidelines, CT dacryocystography (https://icri.iria.org.in/wp-content/uploads/2022/03/ICRI_HEAD_AND_NECK_IMAGING_GUIDELINES_2020.pdf); AAO *Management of Intraorbital Foreign Bodies* (https://www.aao.org/eyenet/article/management-of-intraorbital-foreign-bodies); *Imaging of Ocular Trauma* (https://www.ncbi.nlm.nih.gov/sites/books/NBK572102/).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T180; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T180 se añade, no se declara ejecutado. La revisión documental no sustituye validación institucional.

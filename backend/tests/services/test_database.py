@@ -3,6 +3,7 @@ import pytest
 from unittest.mock import patch, MagicMock, AsyncMock
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
+from sqlalchemy.engine import make_url
 
 
 class TestDatabaseConfig:
@@ -16,7 +17,7 @@ class TestDatabaseConfig:
         settings = get_settings()
         assert engine is not None
         # Engine URL should match settings
-        assert str(engine.url) == settings.database_url
+        assert engine.url == make_url(settings.database_url)
 
     def test_async_session_local_configured(self):
         """Test AsyncSessionLocal is configured correctly."""
@@ -234,7 +235,7 @@ class TestSettingsIntegration:
         from app.config import get_settings
         
         settings = get_settings()
-        assert str(engine.url) == settings.database_url
+        assert engine.url == make_url(settings.database_url)
 
     def test_debug_echo_setting(self):
         """Test echo setting matches debug."""
