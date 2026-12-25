@@ -1801,19 +1801,19 @@
     }
   },
   {
-    "name": "Ecografía Renal y Vejiga",
+    "name": "Ecografía Renal y Vesical (± Evaluación Prostática Transabdominal cuando Solicitada)",
     "modality": "US",
     "id": "195d715b-1c96-4b6c-b00a-c877dd8ee2eb",
     "body_part": "RENAL",
     "version": "1.0",
-    "description": "Ecografía del tracto urinario superior e inferior",
+    "description": "Evaluación ecográfica del tracto urinario superior e inferior. En varones puede añadirse estimación transabdominal del volumen prostático si está solicitada, es técnicamente posible y se documenta; no sustituye ecografía prostática transrectal ni biopsia.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía renal y vesical con sonda convexa 3-5 MHz y lineal para pared vesical, en decúbito supino y lateral; se estudian ambos riñones en longitudinal y transversal, con longitud bipolar, parénquima, espesor, seno renal, pelvis y uréteres proximales; vejiga distendida en dos planos con pared, residuo postmiccional y volumen.",
+        "placeholder": "Ecografía renal y vesical con sonda convexa y lineal según habitus/objetivo, en decúbito supino y lateral; ambos riñones en longitudinal y transversal con longitud bipolar, parénquima, espesor, seno renal y sistema colector; vejiga distendida en dos planos, pared, contenido y residuo postmiccional si solicitado/medido. Si se solicita evaluación prostática transabdominal: obtener ventana vesical adecuada, medir próstata en tres ejes y estimar volumen; registrar limitaciones y si la próstata no se visualiza. No asumir evaluación prostática si no se adquirió.",
         "order": 0
       },
       {
@@ -1821,7 +1821,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñón derecho [longitud, grosor parenquimatoso, diferenciación corticomedular] y riñón izquierdo [ ]. Contornos y ecogenicidad [ ]. Sistema pielocalicial [sin/con dilatación, grado y medida]; cálculos [localización, tamaño, sombra]; lesiones quísticas o sólidas [localización, dimensiones y características ecográficas]. Para quiste simple: anecoico, pared fina, refuerzo posterior y ausencia de componente sólido/septos; no asignar categoría Bosniak por ecografía. Vejiga [grado de distensión, pared, contenido, residuo postmiccional si medido]; jets ureterales solo si evaluados. Limitaciones [ ].",
+        "placeholder": "Riñones derecho e izquierdo [longitud, grosor parenquimatoso, diferenciación corticomedular, contorno y ecogenicidad]; sistema pielocalicial [dilatación/grado/medida]; cálculos [localización/tamaño/sombra]; lesiones quísticas o sólidas [localización/dimensiones/características]. Quiste simple: anecoico, pared fina, refuerzo posterior y sin septos/componente sólido; no asignar Bosniak por ecografía. Vejiga [distensión/volumen, pared, contenido, divertículos]; residuo postmiccional [ ] mL solo si medido; jets ureterales solo si evaluados. Próstata [solo si solicitada y visualizada: tres diámetros, volumen estimado, protrusión intravesical]; la evaluación transabdominal es una estimación y no equivale a estudio transrectal. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -1829,7 +1829,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía renal y vesical: [sin alteraciones significativas / hidronefrosis y grado / litiasis / lesión focal descrita / quiste simple con criterios ecográficos], indicando lado y medidas. No asignar categoría Bosniak mediante ecografía convencional.",
+        "placeholder": "Ecografía renal y vesical: [sin alteraciones significativas / hidronefrosis y grado / litiasis / lesión focal descrita / quiste simple con criterios ecográficos], indicando lado y medidas. Si se realizó evaluación prostática transabdominal, añadir volumen estimado y hallazgos; no asignar categoría Bosniak mediante ecografía convencional ni PI-RADS por ecografía.",
         "order": 2
       },
       {
@@ -1837,7 +1837,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con función renal y clínica urológica; la ecografía no excluye litiasis ureteral ni obstrucción temprana. Si se necesita caracterización prostática, utilizar el estudio prostático dedicado según indicación; la medición transabdominal incidental no sustituye la evaluación especializada.",
         "order": 3
       }
     ],
@@ -1845,70 +1845,6 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía Renal y Vejiga (Riñones, Vejiga, Próstata en varón)",
-    "modality": "US",
-    "id": "c5f35fbc-1ee4-46df-993e-e437a8662b21",
-    "body_part": "RENAL",
-    "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Renal y Vejiga (Riñones, Vejiga, Próstata en varón)",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía renal y vesical; en varón, próstata transabdominal si indicada. Riñones en planos longitudinal/transversal; mediciones bilaterales; vejiga pre y posmiccional si corresponde; volumen prostático si evaluado.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Riñones: dimensiones, grosor cortical, diferenciación corticomedular, litiasis, quistes y dilatación. Vejiga: volumen, pared, divertículos, residuo posmiccional. Próstata: tres diámetros/volumen y protrusión intravesical solo si se evaluó. No incluir testículos ni hallazgos escrotales en este estudio.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía renal/vesical [y prostática si realizada]: [hallazgo renal] / [hallazgo vesical] / [volumen prostático y hallazgo].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Correlacionar con función renal y clínica urológica; ecografía no excluye litiasis ureteral ni obstrucción temprana. Si se requiere evaluación escrotal, realizar estudio independiente.",
-        "order": 3
-      }
-    ],
-    "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía renal y vesical; en varón, próstata transabdominal si indicada. Riñones en planos longitudinal/transversal; mediciones bilaterales; vejiga pre y posmiccional si corresponde; volumen prostático si evaluado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Riñones: dimensiones, grosor cortical, diferenciación corticomedular, litiasis, quistes y dilatación. Vejiga: volumen, pared, divertículos, residuo posmiccional. Próstata: tres diámetros/volumen y protrusión intravesical solo si se evaluó. No incluir testículos ni hallazgos escrotales en este estudio."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía renal/vesical [y prostática si realizada]: [hallazgo renal] / [hallazgo vesical] / [volumen prostático y hallazgo]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con función renal y clínica urológica; ecografía no excluye litiasis ureteral ni obstrucción temprana. Si se requiere evaluación escrotal, realizar estudio independiente."
-      }
-    }
   },
   {
     "name": "Ecografía MSK Rodilla (Cuádriceps, Rotuliano, Colaterales, Cruzados, Meniscos, Quiste Baker, Bursas)",
