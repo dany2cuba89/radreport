@@ -1685,7 +1685,7 @@
     "id": "af7826a3-bdcb-4386-8167-d1956bbcc918",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TAC de tórax contrastada para indicaciones mediastínicas, pleurales, infecciosas u oncológicas según fase seleccionada.",
+    "description": "TC torácica con contraste IV, habitualmente en fase venosa para evaluación mediastínica, pleural, infecciosa o de pared según indicación. No equivale a CTA ni a angio-TC pulmonar; la fase se adapta a la pregunta.",
     "defaults": {},
     "sections": [
       {
@@ -1693,7 +1693,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax con contraste intravenoso en la fase indicada por la pregunta clínica. Registrar si se adquirió únicamente fase contrastada o alguna fase adicional, región anatómica cubierta, momento/fase de adquisición, parámetros de contraste y reconstrucción. La fase arterial pulmonar para TEP requiere protocolo de angio-TAC específico; no se presupone en el estudio torácico contrastado rutinario. No fijar volumen de contraste, retardo ni grosor de corte como universales.",
+        "placeholder": "TC de tórax con contraste IV. Indicación [ ]; fase/retardo realmente adquiridos [ ]; cobertura [ ]; concentración/volumen/flujo si relevante [ ]; reconstrucciones y dosis [ ]; calidad/artefactos [ ]. La fase venosa suele ser adecuada para pleura, mediastino y pared; seleccionar protocolo arterial/CTA si la pregunta es vascular. No realizar rutina sin y con contraste.",
         "order": 0
       },
       {
@@ -1701,7 +1701,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir pulmones, vías aéreas, pleuras, mediastino, hilios, corazón, grandes vasos, pared torácica y estructuras óseas incluidas según la indicación. Caracterizar lesiones por localización, dimensiones y rasgos relevantes. Evaluar permeabilidad vascular solo en los vasos y con la calidad/fase que permitan hacerlo; no excluir TEP mediante un estudio que no tenga protocolo y opacificación pulmonar adecuados. No consignar una fase simple si no fue adquirida.",
+        "placeholder": "Pulmones/vías aéreas [ ]; pleuras [engrosamiento, realce, septos, colección]; mediastino/hilios/ganglios [ ]; pared torácica [ ]; corazón/pericardio [ ]; grandes vasos [solo si fase y opacificación adecuadas]; huesos [ ]; abdomen superior [solo si incluido]. Describir masa/colección por localización, tamaño, realce y extensión; diferenciar vasos opacificados de estructuras no evaluables. No excluir TEP sin protocolo de angio-TC pulmonar.",
         "order": 1
       },
       {
@@ -1709,7 +1709,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sintetizar los hallazgos relevantes para la indicación clínica. Diferenciar hallazgos incidentales de los relacionados con la pregunta clínica. Si la fase o calidad no permite responder una pregunta vascular específica, explicitar la limitación en lugar de emitir una conclusión negativa.",
+        "placeholder": "Responder a la indicación: lesión pleural/mediastínica/pulmonar/infecciosa o de pared [localización, extensión, complicaciones]. Precisar si fase/calidad limita evaluación vascular. No informar fase simple si no fue adquirida ni concluir ausencia de embolia pulmonar en TC venosa rutinaria.",
         "order": 2
       },
       {
@@ -1717,7 +1717,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si persiste pregunta vascular, recomendar CTA específica según territorio (arteria pulmonar, aorta o vasos sistémicos) y no repetir fases de forma automática. Considerar RM/ecografía u otra modalidad si resuelve una pregunta concreta; no generar seguimiento automático.",
         "order": 3
       }
     ],
@@ -1733,7 +1733,7 @@
     "id": "9141f885-5762-4b37-84a4-e1e9aef25a50",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Estudio anatómico contrastado para estadificación o seguimiento de neoplasia torácica; no sustituye a la angio-TAC pulmonar.",
+    "description": "TC torácica contrastada para estadificación anatómica o seguimiento de neoplasia. Cobertura y fase se ajustan al tumor y al protocolo de estadificación; no sustituye CTA para TEP ni PET para evaluación metabólica.",
     "defaults": {},
     "sections": [
       {
@@ -1741,7 +1741,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC torácica para estadificación o seguimiento oncológico, con contraste intravenoso cuando esté indicado. Registrar cobertura, fase realmente adquirida, técnica de contraste y reconstrucciones. La angio-TAC pulmonar para sospecha de TEP es un protocolo separado y no debe mezclarse con el protocolo oncológico rutinario. Documentar comparación con estudios previos y cualquier limitación técnica.",
+        "placeholder": "TC de tórax para estadificación/seguimiento oncológico; contraste IV según tumor y pregunta. Registrar cobertura (y si se extendió a abdomen/pelvis), fase(s) realmente adquiridas, parámetros técnicos/dosis, calidad y comparación. Mantener técnica comparable entre controles cuando sea posible. No incorporar fases angiográficas salvo indicación específica.",
         "order": 0
       },
       {
@@ -1749,7 +1749,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir tumor primario (localización, dimensiones y extensión), relación con estructuras adyacentes, ganglios por estación y eje corto, nódulos pulmonares, pleura, pared torácica, huesos y hallazgos en órganos incluidos en la cobertura. Comparar lesiones diana/no diana con estudio previo cuando se realice evaluación de respuesta. No incluir hallazgos de TEP ni parámetros VD/VI como parte obligatoria del protocolo oncológico; valorar vasos solo según la fase disponible.",
+        "placeholder": "Primario [localización, dimensiones, extensión y relaciones]; ganglios [estación, eje corto y morfología]; nódulos pulmonares [ ]; pleura [ ]; pared/mediastino [ ]; huesos [ ]; órganos incluidos [ ]. Para respuesta, identificar lesiones diana/no diana y reproducir mediciones basales con mismo plano/método. Describir lesiones nuevas. No consignar parámetros de TEP/VD:VI como rutina.",
         "order": 1
       },
       {
@@ -1757,7 +1757,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir extensión torácica de la enfermedad y cambios respecto al estudio comparativo. Aplicar RECIST 1.1 solo cuando exista evaluación formal de respuesta y lesiones medibles; Deauville corresponde a evaluación metabólica PET, no a la TAC anatómica convencional. No declarar ausencia de TEP salvo que se haya realizado una angio-TAC pulmonar adecuada.",
+        "placeholder": "Resumir extensión torácica y cambio respecto al estudio basal/nadir. Aplicar RECIST 1.1 solo si el protocolo de evaluación formal seleccionó lesiones diana y se dispone de comparativos adecuados; hasta 5 lesiones diana totales y máximo 2 por órgano, con criterios de medición específicos. No asignar Deauville a TC anatómica ni declarar ausencia de TEP sin CTPA adecuada.",
         "order": 2
       },
       {
@@ -1765,7 +1765,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con protocolo oncológico y modalidad apropiada al tumor. PET/CT puede aportar evaluación metabólica si está indicada; no reemplaza la medición anatómica RECIST. No recomendar intervalo terapéutico o seguimiento automático.",
         "order": 3
       }
     ],
@@ -1781,7 +1781,7 @@
     "id": "5c095ef1-59a4-4d2b-8b91-38ef4571b114",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "CTA arterial dirigida a aorta infrarrenal, ilíacas y ejes femoropoplíteos; ampliar a runoff distal solo si se solicita.",
+    "description": "CTA arterial para planificación/evaluación anatómica de enfermedad arterial periférica del territorio aortoilíaco y femoropoplíteo. La cobertura infrapoplítea/pedal requiere runoff solicitado y adquisición temporizada adecuada.",
     "defaults": {},
     "sections": [
       {
@@ -1789,7 +1789,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC arterial del territorio aortoilíaco y femoropoplíteo. Registrar cobertura proximal/distal real, fase y sincronización del bolo, calidad de opacificación, reconstrucciones multiplanares/curvas/MIP/3D y dosis. Si la pregunta incluye vasos infrapoplíteos/pie, ampliar cobertura y ajustar el bolo para runoff distal; no asumir evaluación de esos segmentos con un estudio limitado a muslos.",
+        "placeholder": "CTA arterial del territorio aortoilíaco y femoropoplíteo. Registrar indicación y si se considera revascularización, cobertura proximal/distal exacta, fase y sincronización del bolo, opacificación, dosis, reconstrucciones MPR/curved planar/MIP/3D y artefacto por calcio/prótesis. Si se solicita runoff, extender hasta vasos tibiales/pedales y ajustar adquisición a flujo; documentar segmentos no opacificados. No asumir cobertura de pie.",
         "order": 0
       },
       {
@@ -1797,7 +1797,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir aorta infrarrenal, bifurcación, ilíacas, femorales comunes/profundas/superficiales y poplíteas únicamente en los segmentos incluidos. Por lesión: lado, segmento, longitud, estenosis aproximada, oclusión, calcificación, trombo, aneurisma, colaterales y reconstitución distal. Indicar calidad de opacificación y segmentos no evaluables. No asignar Rutherford por imagen: es una clasificación clínica. No inferir runoff tibial/pedal si no está incluido.",
+        "placeholder": "Aorta infrarrenal, ilíacas comunes/externas/internas, femorales comunes/profundas/superficiales y poplíteas solo en segmentos incluidos. Por lesión: lado, segmento, longitud, grado de estenosis, oclusión, calcificación, trombo, aneurisma, colaterales y reconstitución. Describir inflow/outflow y calidad de opacificación; señalar blooming por calcio y segmentos no evaluables. No asignar Rutherford: clasificación clínica; no declarar runoff distal si no se adquirió.",
         "order": 1
       },
       {
@@ -1805,7 +1805,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir distribución y extensión anatómica de la enfermedad arterial, segmentos con estenosis/oclusión y reconstitución distal. Puede consignarse clasificación anatómica (p. ej., TASC) solo si la cobertura y los criterios del territorio correspondiente están completos. No asignar Rutherford ni etiquetar isquemia crítica sin datos clínicos.",
+        "placeholder": "Resumir distribución y severidad anatómica, segmentos de entrada/salida y vasos de acceso relevantes para planificación. Clasificaciones anatómicas (p. ej. TASC) solo si territorio, extensión y criterios están completos; no inferir gravedad clínica ni isquemia amenazante solo por CTA.",
         "order": 2
       },
       {
@@ -1813,7 +1813,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Usar imagen anatómica cuando la evaluación clínica/fisiológica y la consideración de revascularización lo justifiquen; no realizar CTA solo para cartografiar anatomía si no se contempla intervención. Considerar Doppler, MRA o angiografía según función renal, calcificación, disponibilidad y plan terapéutico. No recomendar tratamiento automático.",
         "order": 3
       }
     ],
@@ -1829,7 +1829,7 @@
     "id": "dd8a2d08-82af-41cc-9a20-1613700bea82",
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Angio-TC de aorta abdominal nativa para caracterización de aneurisma, síndrome aórtico o planificación vascular. La vigilancia post-EVAR dispone de plantilla multipásica independiente.",
+    "description": "CTA de aorta abdominal nativa para aneurisma, disección, úlcera penetrante o planificación vascular. Debe diferenciarse del seguimiento post-EVAR y ampliar la evaluación al resto de la aorta cuando la pregunta o planificación inicial lo requiera.",
     "defaults": {},
     "sections": [
       {
@@ -1837,7 +1837,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TC de aorta abdominal nativa. Registrar cobertura, fase(s) realmente adquiridas, sincronización/retardo del bolo, contraste, reconstrucciones centerline/doble oblicuas y 3D, dosis y limitaciones. Extender a tórax/pelvis cuando la pregunta clínica requiera valorar enfermedad toracoabdominal o síndrome aórtico agudo; no asumir cobertura fuera del campo.",
+        "placeholder": "CTA de aorta abdominal nativa con contraste IV; registrar indicación, cobertura exacta, fase(s), sincronización/retardo, dosis, reconstrucciones centerline y doble oblicuas, medición outer-to-outer y limitaciones. Fase sin contraste si la pregunta incluye hematoma intramural/hemorragia u otra indicación; no añadir fases por rutina. En primera evaluación para tratamiento de aneurisma/disección sin estudios previos, considerar cobertura de toda la aorta, incluida la torácica, y vasos de acceso iliofemorales.",
         "order": 0
       },
       {
@@ -1845,7 +1845,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Medir diámetros aórticos máximos en planos ortogonales al eje central y consignar nivel anatómico, extensión y morfología del aneurisma; describir trombo mural, ramas viscerales/renales, ilíacas y signos de rotura o malperfusión según cobertura. Si existe reparación previa, identificarla y remitir la valoración detallada del dispositivo a protocolo de seguimiento post-reparación; no mezclar con evaluación de aorta nativa.",
+        "placeholder": "Medir diámetro máximo externo a externo perpendicular al eje central (outer-to-outer) en plano ortogonal; consignar nivel, diámetro AP/transversal si asimétrico, longitud y extensión. Describir trombo mural, calcificación, luz, ramas viscerales/renales, ilíacas y signos de rotura, extravasación o malperfusión. Precisar relación con arterias renales y bifurcación. Si hay endoprótesis/reparación, identificarla y usar plantilla post-reparación para endoleak/complicaciones; no mezclar con aorta nativa.",
         "order": 1
       },
       {
@@ -1853,7 +1853,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir diámetro máximo, localización y extensión del aneurisma o síndrome aórtico. Para disección, indicar Stanford A/B solo si la cobertura permite clasificarla y describir la extensión anatómica demostrada. Si la cobertura no incluye tórax/pelvis, declarar que la extensión fuera del campo no fue evaluada. Crawford se reserva para aneurismas toracoabdominales.",
+        "placeholder": "Resumir patología, diámetro máximo, localización, extensión y complicaciones. En disección, describir luz verdadera/falsa, ramas comprometidas y extensión evaluada; clasificación Stanford solo si se conoce extensión torácica completa. Si el estudio cubre solo abdomen, no asignar Stanford ni afirmar que se excluye extensión torácica. Crawford se reserva a aneurisma toracoabdominal.",
         "order": 2
       },
       {
@@ -1861,7 +1861,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Para planificación inicial de aneurisma/disección, verificar si se necesita evaluación de toda la aorta y accesos iliofemorales. El seguimiento de AAA no reparado puede corresponder a ecografía según tamaño/contexto; post-EVAR requiere protocolo de vigilancia específico. No crear intervalos automáticos ni sustituir valoración vascular.",
         "order": 3
       }
     ],
@@ -1877,7 +1877,7 @@
     "id": "98e0af4b-721c-4a43-8275-c1b054547599",
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Angio-TC de aorta torácica nativa para aneurisma, disección y síndrome aórtico agudo; el trauma torácico con sospecha de lesión aórtica tiene plantilla específica.",
+    "description": "CTA de aorta torácica nativa para aneurisma y síndrome aórtico agudo. La adquisición ECG-gated mejora la evaluación de raíz/aorta ascendente; extender a abdomen/pelvis si se requiere delimitar toda la enfermedad.",
     "defaults": {},
     "sections": [
       {
@@ -1885,7 +1885,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TC de aorta torácica nativa. Registrar cobertura, fase(s), sincronización ECG cuando sea necesaria para raíz/aorta ascendente, contraste, reconstrucciones doble oblicuas/centerline y 3D, dosis y limitaciones. Ante sospecha de síndrome aórtico agudo, ampliar a abdomen/pelvis si la pregunta clínica requiere evaluar extensión distal; documentar si se adquirió fase sin contraste para hematoma intramural.",
+        "placeholder": "CTA de aorta torácica con contraste IV. Registrar indicación, cobertura, fase/retardo, ECG-gating (especialmente raíz y aorta ascendente), dosis, grosor/reconstrucciones finas, centerline/doble oblicuas y limitaciones. En sospecha de síndrome aórtico agudo, seleccionar protocolo aórtico dedicado; fase sin contraste puede ayudar a detectar hematoma intramural. Extender a abdomen/pelvis para delimitar disección, malperfusión y ramas distales cuando esté indicado.",
         "order": 0
       },
       {
@@ -1893,7 +1893,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Medir raíz, aorta ascendente, cayado y descendente en planos ortogonales al eje central y en niveles anatómicos reproducibles; describir extensión, morfología y signos de aneurisma, disección (puertas de entrada/salida, luz verdadera/falsa, ramas afectadas), hematoma intramural, úlcera penetrante y malperfusión. Evaluar derrame pericárdico/pleural y ramas supraaórticas cuando estén incluidas. No aplicar límites únicos de normalidad sin contexto de segmento, sexo, edad y constitución.",
+        "placeholder": "Medir raíz, unión sinotubular, aorta ascendente, cayado y descendente en planos ortogonales al eje del flujo; registrar método/bordes y nivel anatómico. Describir aneurisma, disección (entrada, luces verdadera/falsa, extensión), hematoma intramural, úlcera penetrante, pseudoaneurisma, rotura/extravasación y ramas supraaórticas/viscerales afectadas si incluidas. Valorar derrame pericárdico/pleural y signos de malperfusión dentro de cobertura. No usar límites únicos sin contexto de segmento, edad, sexo y constitución.",
         "order": 1
       },
       {
@@ -1901,7 +1901,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir diagnóstico, diámetro máximo, extensión longitudinal y ramas/órganos afectados. Para disección, indicar Stanford A/B y extensión anatómica demostrada; describir signos de complicación. Si la cobertura no incluye abdomen/pelvis, declarar que la extensión distal no fue evaluada. No asumir ausencia de malperfusión fuera de la cobertura.",
+        "placeholder": "Resumir diagnóstico, diámetros máximos por segmento, extensión y complicaciones. Para disección, indicar Stanford A/B solo si la relación con aorta ascendente está evaluada; describir extensión distal demostrada. Si no incluye abdomen/pelvis, declarar que la extensión distal y malperfusión abdominal no fueron evaluadas.",
         "order": 2
       },
       {
@@ -1909,7 +1909,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Comunicar inmediatamente síndrome aórtico agudo, rotura o signos de complicación. Si la cobertura es incompleta y la extensión distal cambia manejo, completar evaluación según contexto. No asignar seguimiento/intervalo automático; individualizar según etiología, diámetro, crecimiento y valoración especializada.",
         "order": 3
       }
     ],
