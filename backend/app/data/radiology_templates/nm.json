@@ -2264,14 +2264,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con antecedentes y fecha de infección urinaria, clínica, ecografía y función renal. Para valorar cicatriz permanente después de pielonefritis, realizar/interpretar el estudio de seguimiento al menos 6 meses tras el episodio agudo; si el estudio se hizo durante la infección y muestra defectos, considerar control según indicación clínica para valorar resolución. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para función de drenaje utilizar renograma dinámico apropiado y para reflujo la prueba anatómica/funcional correspondiente.",
+        "placeholder": "Correlacionar con antecedentes, fecha de infección urinaria, clínica, ecografía y función renal. En infección aguda, no etiquetar defectos como cicatrices permanentes. Si la pregunta clínica es documentar cicatriz cortical residual, la persistencia de defectos en un estudio realizado al menos 4–6 meses después del episodio apoya secuela; el momento y necesidad de repetir el estudio deben individualizarse. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para ello se requieren pruebas específicas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
