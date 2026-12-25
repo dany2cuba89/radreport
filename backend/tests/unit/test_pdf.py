@@ -24,7 +24,7 @@ def mock_study_with_relations(sample_patient, especialista_user, sample_template
         study_time="10:30",
         priority=1,
         template_id=sample_template.id,
-        status=StudyStatus.FIRMADO,
+        status=StudyStatus.APROBADO,
         report_text="Hallazgos: Pulmones claros. Conclusión: Normal.",
         structured_data={"sec-1": "TAC de tórax con contraste.", "sec-2": "Pulmones claros.", "sec-3": "Normal."},
         dictated_at=datetime(2026, 1, 15, 10, 30),
@@ -85,7 +85,7 @@ def test_pdf_contains_signature_blocks(mock_html, mock_study_with_relations):
 
 @patch("app.services.pdf.HTML")
 def test_generate_pdf_for_borrador_study(mock_html, sample_patient, especialista_user, sample_template):
-    """Test PDF generation for borrador study (no signatures)."""
+    """Test PDF generation for recibido study (no signatures)."""
     mock_html_instance = MagicMock()
     mock_html_instance.write_pdf.return_value = b"%PDF-1.4 fake pdf content"
     mock_html.return_value = mock_html_instance
@@ -107,7 +107,7 @@ def test_generate_pdf_for_borrador_study(mock_html, sample_patient, especialista
         study_time="14:00",
         priority=0,
         template_id=sample_template.id,
-        status=StudyStatus.BORRADOR,
+        status=StudyStatus.RECIBIDO,
         report_text="Reporte en borrador",
         structured_data={},
         created_at=datetime(2026, 1, 15, 13, 0),
