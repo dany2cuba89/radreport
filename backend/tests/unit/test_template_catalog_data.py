@@ -3449,3 +3449,35 @@ def test_tanda_225_breast_intervention_posttreatment_wrist_and_cervical_template
     assert "seis compartimentos extensores" in wrist_text
     assert "menor de ≥3 mediciones válidas" in cervix_text
     assert "≤20 mm antes de 24 semanas" in cervix_text
+
+
+
+def test_tanda_226_obstetric_dating_anatomy_growth_twins_and_3d_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "5e70af6b-c85b-40b2-9b62-be876608eb45",
+        "a6ab571f-e8c7-4447-8831-4cd7226161cb",
+        "de6f2224-be06-4047-b0a8-bd59d8a9d1d1",
+        "299f7fb7-e82f-4815-9f4a-b481f881c2cd",
+        "e94df098-40a3-4898-8982-45daf1b7d6d8",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    dating, anatomy, third_trimester, twins, three_d = [by_id[i] for i in ids]
+    dating_text = " ".join(section["placeholder"] for section in dating["sections"]).lower()
+    anatomy_text = " ".join(section["placeholder"] for section in anatomy["sections"]).lower()
+    third_text = " ".join(section["placeholder"] for section in third_trimester["sections"]).lower()
+    twins_text = " ".join(section["placeholder"] for section in twins["sections"]).lower()
+    three_d_text = " ".join(section["placeholder"] for section in three_d["sections"]).lower()
+    assert "edad gestacional/edd se asigna por edad embrionaria y transferencia" in dating_text
+    assert "no usar diámetro medio del saco como único método" in dating_text
+    assert "3 vasos/3vt" in anatomy_text
+    assert "no redatar por biometría tardía aislada" in third_text
+    assert "no basarse solo en número de masas placentarias" in twins_text
+    assert "no sustituye la evaluación 2d" in three_d_text
