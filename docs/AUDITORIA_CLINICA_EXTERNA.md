@@ -256,6 +256,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** la RM puede estimar extensión y respuesta radiológica, pero no determina por sí sola respuesta patológica ni sustituye biopsia, correlación clínica o decisión multidisciplinaria.
 
+## Tanda 129 — RM prostática: diagnóstico, mapeo prebiopsia y vigilancia activa (MR)
+
+**Resultado:** se corrigieron tres plantillas que compartían campos y recomendaciones de forma confusa. La mpMRI diagnóstica (`c98e4348-63e0-4360-b932-505b838aa283`) queda para detección/localización de cáncer clínicamente significativo en paciente sin tratamiento radical; PI-RADS v2.1 y correlación PSA/PSAd/biopsia, sin PRECISE ni recomendaciones automáticas de vigilancia. La plantilla de mapeo prebiopsia (`91b5fb30-208d-430c-88ca-8ba82807d71c`) queda para sectorización, lesión índice y coordenadas de fusión; aclara que la biopsia es otro procedimiento y excluye vigilancia activa. La plantilla de vigilancia (`3f084798-38a3-44a8-8009-1abb77f4136b`) queda para cáncer localizado conocido en seguimiento, exige comparación con RM basal y previa, PI-RADS para lesión visible y PRECISE v2 para evolución (3-V/3-NonV/X). Se evita inferir progresión histológica o decidir tratamiento solo por RM. Se limpiaron defaults heredados contradictorios y se añadió prueba de regresión.
+
+**Fuentes externas contrastadas:**
+1. ACR/ESUR/AdMeTech — *PI-RADS v2.1 Report Template*: datos de PSA/biopsia previa, volumen y densidad de PSA, localización sectorial, hasta cuatro lesiones, lesión índice y extensión extraprostática. https://cs.acr.org/-/media/ACR/Files/RADS/PI-RADS/PIRADS-V2-1Report-Template.pdf
+2. ACR — *PI-RADS*: estándar conjunto ACR–ESUR–AdMeTech para adquisición, interpretación y reporte de mpMRI prebiopsia. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS
+3. Englman et al. — *PRECISE Version 2: Updated Recommendations for Reporting Prostate MRI in Patients on Active Surveillance* (European Urology, 2024): PRECISE 1–5, subcategorías 3-V/3-NonV, categoría X por calidad no diagnóstica y comparación con RM basal y previa. https://pubmed.ncbi.nlm.nih.gov/38556436/
+
+**Límite:** PI-RADS y PRECISE son sistemas distintos para preguntas distintas; PRECISE no sustituye biopsia ni determina por sí solo progresión histológica. La vigilancia integra MRI, PSA/PSAd, biopsias, comorbilidad y preferencias.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
