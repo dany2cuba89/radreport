@@ -115,3 +115,10 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TC senos paranasales sin contraste vs TC maxilofacial contrastada:** se solapan anatómicamente, pero la primera es un mapa óseo/anatómico para enfermedad crónica y cirugía; la segunda responde a masa/infección/complicación de partes blandas. No usar TC simple como evaluación de extensión orbitaria/intracraneal.
 - **Uro-TC vs TC renal multifásica vs TC simple de litiasis:** no duplicadas. Uro-TC evalúa parénquima y urotelio con fase excretora/opacificación documentada; CT renal caracteriza masa; CT simple detecta litiasis y signos de obstrucción. La elección depende de indicación y riesgo.
 - **TC pared torácica/malla vs TC tórax de trauma vs TC tórax para masa:** no fusionar como un único protocolo universal. La pared puede requerir foco regional y evaluación de material; trauma mayor y sospecha vascular exigen protocolo torácico/angiográfico específico; masa/infección puede requerir contraste.
+
+## Triage de duplicados — Tanda 195
+
+- **TC de tórax en trauma vs TC tórax convencional sin contraste:** no duplicadas. El trauma mayor con sospecha vascular requiere contraste IV/CTA según escenario; la convencional no caracteriza de forma fiable el lumen vascular ni sustituye el protocolo de trauma.
+- **LDCT de cribado vs TC de nódulo incidental:** no duplicadas. Lung-RADS v2026 es para programa de cribado; Fleischner 2017 se aplica a nódulos incidentales en pacientes elegibles. No intercambiar categorías ni recomendaciones.
+- **HRCT EPID/vía aérea vs TC tórax convencional:** pueden compartir anatomía y parte de la adquisición inspiratoria, pero HRCT añade reconstrucción y series dirigidas (espiración/prono) según la pregunta intersticial/pequeña vía aérea; la TC convencional no debe declarar que se adquirieron.
+- **TC de nódulo incidental vs HRCT:** no duplicadas. La primera caracteriza/monitoriza nódulos en contexto incidental; HRCT caracteriza patrón parenquimatoso difuso y enfermedad de pequeña vía aérea. No fusionar criterios Fleischner y UIP.
