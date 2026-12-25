@@ -12,7 +12,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto solo demuestra trazabilidad de la revisión inicial por tandas.
 - Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **31/425** (PT: 3; DX: 5; NM: 23).
-- Pendientes de segunda pasada semántica: **397/425**.
+- Pendientes de segunda pasada semántica: **394/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
