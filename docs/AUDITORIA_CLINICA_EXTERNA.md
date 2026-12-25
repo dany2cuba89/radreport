@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 412 UUID únicos y activos; los 412 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 412 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 413 UUID únicos y activos; los 413 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 413 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -115,6 +115,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 3. ACR–ASSR–SPR–SSR — *Practice Parameter for the Performance of Spine Radiography*: proyecciones dinámicas cervicales se reservan para la evaluación de inestabilidad; limitación de movimiento impide excluirla de forma fiable. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=152&ReleaseId=2
 
 **Límite:** la plantilla registra movilidad observada; no diagnostica por sí sola inestabilidad clínica ni determina tratamiento quirúrgico.
+
+## Tanda 118 — Esofagograma de contraste único y bifásico (CR)
+
+**Resultado:** la plantilla `3948e695-fc22-4144-966f-b59887220691` que permitía «simple o doble contraste» se dividió en dos definiciones. La original ahora es exclusivamente esofagograma de contraste único, centrado en morfología, tránsito y motilidad, con contraste hidrosoluble cuando se sospecha fuga/perforación. La nueva plantilla `eeed4092-ac2f-4927-b951-33daf66dbb1b` es bifásica: combina fase de contraste único y fase de doble contraste con agente efervescente y bario de alta densidad para valorar mucosa. Incluye precauciones para disfagia líquida/posible acalasia antes de administrar efervescente, tolerancia/cooperación, sospecha de fuga y recubrimiento mucoso insuficiente. Se mantiene separada la evaluación orofaríngea modificada; el esofagograma no la sustituye.
+
+**Fuentes externas contrastadas:**
+1. ACR — *Practice Parameter for the Performance of Esophagrams and Upper Gastrointestinal Examinations in Adults*: especifica técnicas separadas de contraste único y doble contraste/bifásica; describe la fase de motilidad, el uso de bario de baja densidad, agente efervescente y bario de alta densidad, y las precauciones cuando hay sospecha de fuga o posible acalasia. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=46&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Dysphagia*: distingue esofagograma de contraste único, bifásico y estudio modificado de deglución; la selección depende de la localización y tipo de disfagia. https://acsearch.acr.org/docs/69471/Narrative
+3. RadiologyInfo (ACR/RSNA) — *Dysphagia*: resume selección de estudios según disfagia orofaríngea/retrosternal y contexto posquirúrgico. https://www.radiologyinfo.org/en/info/dysphagia
+
+**Límite:** la separación sigue la técnica realmente realizada y la pregunta clínica; no reemplaza la selección individual del protocolo ni la aprobación institucional.
 
 ## Próximas tandas
 
