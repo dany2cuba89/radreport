@@ -297,3 +297,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Miocardiopatía genérica vs fenotipos dedicados:** se conserva como plantilla residual para fenotipos no cubiertos. MCH, arritmogénica, amiloidosis, sarcoidosis y sobrecarga férrica ya tienen flujos dedicados; no deben seleccionarse como genérica si existe una plantilla específica.
 - **Cardiopatía congénita genérica vs Fontan/Fallot:** se conserva la plantilla genérica para otras lesiones/shunts complejos; las plantillas específicas Fontan y Fallot permanecen independientes. Qp/Qs solo se calcula con flujos técnicamente válidos, sitios apropiados y sin discordancias no resueltas.
 - **Defaults retirados:** las cinco plantillas cardíacas de esta tanda tenían objetos `defaults` que duplicaban placeholders; se vaciaron y se revisaron las cuatro secciones.
+
+
+## Triage de agrupaciones y duplicados — Tanda 215
+
+- **Angio-RM renal vs mesentérica:** mantener separadas; territorios, indicaciones y cobertura vascular diferentes. La MRA mesentérica se reserva principalmente a escenarios crónicos/seleccionados; CTA es preferida en sospecha aguda y no debe retrasarse.
+- **RM nativa de cadera vs artro-RM directa:** mantener separadas. La segunda requiere inyección intraarticular y distensión articular; no es equivalente a contraste IV ni estudio inicial universal. Se elimina `defaults` duplicado de artro-RM.
+- **Venografía torácica central vs iliocava:** desagrupación real. SVC/braquiocefálicas y eje IVC/ilíacas requieren coberturas, temporización y descripciones segmentarias diferentes. El registro original queda como venografía torácica central; se crea una plantilla independiente iliocava (f1a0c002-0002-4000-8000-000000000004).
+- **Venografía iliocava vs portal/hepática:** mantener separadas. El flujo portal/esplénico/mesentérico y venas hepáticas corresponde a evaluación hepatovascular, no a obstrucción del retorno venoso sistémico.
+- **Defaults ocultos:** se vacían los objetos `defaults` de angio-RM renal, angio-RM mesentérica, artro-RM de cadera, venografía central y sistema portal/hepático; los placeholders quedan como guía editable, no como contenido preseleccionado.
