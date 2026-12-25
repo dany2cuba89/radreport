@@ -773,7 +773,7 @@
     "id": "b74a6a9a-115d-4f28-9f39-d799e1580c8b",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "TAC craneal pre y post contraste intravenoso",
+    "description": "TC de cráneo con adquisición postcontraste IV para indicación seleccionada; una fase simple previa solo se considera parte del examen si fue realmente adquirida y documentada.",
     "defaults": {},
     "sections": [
       {
@@ -781,7 +781,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de cráneo con contraste yodado intravenoso para una pregunta clínica seleccionada. Registrar si existe TAC simple previa o si se adquirió fase sin contraste adicional, dosis/volumen y concentración del contraste, fase/retardo real, cobertura y reconstrucciones. No asumir que una adquisición venosa optimizada se realizó: ante sospecha de trombosis de senos venosos, solicitar/protocolizar CTV dedicada o venografía-RM. No imponer volumen, velocidad ni retardo universales.",
+        "placeholder": "TC de cráneo postcontraste yodado IV para pregunta clínica seleccionada. Registrar si existe TAC simple previa o si se adquirió fase sin contraste adicional, dosis/volumen y concentración del contraste, fase/retardo real, cobertura y reconstrucciones. No describir fase angiográfica/venográfica salvo que se haya realizado un protocolo específico con tiempos y cobertura adecuados. No asumir que hubo fase simple si no se adquirió.",
         "order": 0
       },
       {
@@ -1981,7 +1981,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC cerebral con contraste yodado intravenoso en fase arterial, adquisición helicoidal de 0,6 mm desde foramen magno hasta vértice, sincronizada con el ciclo de contraste; reconstrucciones MIP axiales, MPR y 3D VR del polígono de Willis y vasos intracraneanos mayores.",
+        "placeholder": "Angio-TAC cerebral con contraste yodado IV en fase arterial, con bolus tracking/test bolus según equipo y pregunta clínica. Cobertura [foramen magno/base de cráneo a vértex según indicación]; espesor fino y reconstrucciones solapadas ajustadas al territorio vascular y capacidad del equipo (ACR CTA Head/Neck: sección de adquisición ≤1,5 mm según territorio); reconstrucciones MIP, MPR y 3D VR cuando estén disponibles. Registrar fase, opacificación, acceso/contraste, artefactos y limitaciones; no fijar 0,6 mm ni otros parámetros universales.",
         "order": 0
       },
       {
