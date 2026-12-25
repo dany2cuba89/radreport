@@ -361,3 +361,15 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Mielografía cervical: se amplía la revisión de imagen previa y riesgos del acceso, registro de ruta lumbar frente a C1–C2, contraste intratecal aprobado, valoración individual de anticoagulación/convulsiones y documentación de fluoroscopia frente a TC-mielografía.
 - Fuentes: ACR–SPR *Practice Parameter for the Performance of a Contrast Small Bowel Examination* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=15&ReleaseId=2); ACR *Crohn Disease* (https://acsearch.acr.org/docs/69470/Narrative/); ACR *Suspected Small-Bowel Obstruction* (https://acsearch.acr.org/docs/69476/Narrative/); ACR *Imaging of Facial Trauma Following Primary Survey* (https://acsearch.acr.org/docs/3179912/Narrative/); ACR *Acute Hand and Wrist Trauma* (https://acsearch.acr.org/docs/69418/Narrative/); ACR–ASNR–SPR *Practice Parameter for Myelography and Cisternography* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64&ReleaseId=2); RadiologyInfo *Myelography* (https://www.radiologyinfo.org/en/info/myelography).
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T175. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T175 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 176 (2026-12-25)
+- Segunda pasada semántica completa: **105/425**; pendientes: **320/425**.
+- CR: **60/117** completadas; **57/117** pendientes.
+- Pelvis AP: se separan anillo pélvico y caderas, se consignan cobertura/limitaciones y se evita excluir fracturas ocultas; RM/TC según escenario, TC en trauma pélvico de alta energía.
+- Pie: se describen alineación de Lisfranc y condiciones de carga; TC/RM ante sospecha persistente de lesión de Lisfranc, tendón o fractura oculta, sin forzar apoyo.
+- Rodilla: se delimita serie AP/lateral, carga y túnel intercondíleo; la axial patelofemoral se deriva a plantilla separada. Se incorporan rutas de imagen complementaria según lesión sospechada.
+- Rótula: se especifica lateral verdadera y axial según tolerancia, sin forzar flexión en trauma; se diferencia TC para hueso y RM para cartílago/estabilizadores.
+- Sacro/cóccix: se aclara el papel limitado de radiografía, TC en trauma de alta energía, RM en sospecha de fractura por insuficiencia, infección o neoplasia, y vistas dinámicas solo en coccigodinia persistente seleccionada.
+- Fuentes: ACR Acute Hip Pain 2024 (https://acsearch.acr.org/docs/3082587/Narrative/); ACR Acute Trauma to the Foot (https://acsearch.acr.org/docs/70546/Narrative/); ACR Chronic Knee Pain 2026 (https://acsearch.acr.org/docs/69432/Narrative/); consenso multidisciplinario RSNA/SABR *Optimizing Radiography Utilization* (https://pubs.rsna.org/doi/10.1148/radiol.252309); revisión de imagen patelofemoral (https://www.sciencedirect.com/science/article/pii/S0899707125000683).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T176. Validación independiente final y aprobación clínica permanecen en **0/425**; test T176 añadido, no declarado ejecutado.
