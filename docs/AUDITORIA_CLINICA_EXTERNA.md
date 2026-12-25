@@ -162,6 +162,18 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** la plantilla de rótula describe hallazgos óseos y alineación visibles; no sustituye RM para cartílago/retináculos ni establece por sí sola indicación quirúrgica.
 
+## Tanda 122 — Radiografía de miembro inferior (CR)
+
+**Alcance:** nueve plantillas revisadas: cadera, calcáneo, fémur, pelvis, pie, rodilla/rótula, sacro-cóccix, tibia-peroné y tobillo.
+
+**Resultado:** las plantillas permanecen separadas por región anatómica y objetivo. La cadera conserva lateral cross-table cuando hay trauma/sospecha de fractura y evita la posición en rana en ese escenario; pelvis AP no sustituye vistas dirigidas de cadera; fémur y tibia-peroné describen articulaciones adyacentes solo si están incluidas; calcáneo, pie y tobillo tienen proyecciones propias; sacro-cóccix no se confunde con pelvis ni columna lumbar. La proyección patelofemoral axial ya está en su plantilla específica desde Tanda 121, separada de la serie estándar de rodilla. No se detectaron otras mezclas que justificaran cambios en esta tanda. Se añadió prueba de regresión para la identidad y el alcance de las nueve plantillas.
+
+**Fuentes externas contrastadas:**
+1. ACR–SPR–SSR — *Practice Parameter for the Performance of Radiography of the Extremities*: vistas mínimas por región para cadera, pelvis, fémur, rodilla, patela, tibia-peroné, tobillo, calcáneo y pie. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Acute Trauma to the Knee*: radiografía inicial y selección de vistas adicionales patelofemorales según sospecha de fractura/subluxación; RM/TC cuando radiografías no resuelven el escenario. https://acsearch.acr.org/docs/69419/Narrative/
+
+**Límite:** esta tanda confirma alcance y separación anatómica; no sustituye la evaluación clínica ni la selección individual de proyecciones.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
