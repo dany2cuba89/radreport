@@ -5,23 +5,23 @@
     "id": "f8887bce-2bc5-4740-8de2-f27a5fe3f3c1",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía Simple de Abdomen Decúbito Supino",
+    "description": "Radiografía abdominal AP en decúbito supino para evaluación selectiva de distribución del gas, distensión, calcificaciones y dispositivos. La proyección única no excluye neumoperitoneo ni obstrucción temprana.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía simple de abdomen en decúbito supino AP; campo anatómico [ ]; indicación [ ]; calidad/exposición y limitaciones [ ]."
+        "text": "AP supina; indicar motivo, posición, movilidad y proyección solicitada. Cobertura desde hemidiafragmas hasta sínfisis púbica, ambos flancos si el tamaño lo permite; registrar centrado, rotación, exposición, colimación, artefactos y segmentos excluidos. Usar una sola imagen si responde la pregunta; evitar serie rutinaria sin indicación."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución del gas intestinal y calibre de asas; carga fecal; sombras de partes blandas/órganos; calcificaciones radiopacas y estructuras óseas. Buscar signos indirectos de obstrucción. La vista supina aislada no excluye neumoperitoneo."
+        "text": "Describir distribución del gas por segmentos, calibre y patrón de asas, gas colónico/rectal, carga fecal solo de forma descriptiva, partes blandas, calcificaciones y dispositivos. Buscar signos indirectos de obstrucción, neumatosis, gas portal o aire libre solo si visibles. Una vista supina no permite evaluar niveles hidroaéreos y no excluye neumoperitoneo ni obstrucción."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen supino: [patrón no obstructivo / dilatación de intestino delgado/grueso / carga fecal / calcificación / hallazgo no específico]."
+        "text": "Patrón [no obstructivo / dilatación de intestino delgado / dilatación colónica / íleo / hallazgos específicos / limitado], con localización y grado [ ]. Neumoperitoneo [visible/no demostrado/no evaluable]; no concluir ausencia de aire libre a partir de la vista supina aislada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si sospecha de obstrucción, perforación o patología aguda, completar con proyecciones apropiadas o TC según escenario clínico."
+        "text": "Si se sospecha perforación, obstrucción complicada o causa no aclarada, completar según contexto con proyección de haz horizontal/torácica erecta cuando apropiado o TC. La radiografía simple no debe retrasar la evaluación urgente ni utilizarse para excluir complicación cuando la sospecha clínica persiste."
       }
     },
     "sections": [
@@ -30,7 +30,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía simple de abdomen en decúbito supino AP; campo anatómico [ ]; indicación [ ]; calidad/exposición y limitaciones [ ].",
+        "placeholder": "AP supina; indicar motivo, posición, movilidad y proyección solicitada. Cobertura desde hemidiafragmas hasta sínfisis púbica, ambos flancos si el tamaño lo permite; registrar centrado, rotación, exposición, colimación, artefactos y segmentos excluidos. Usar una sola imagen si responde la pregunta; evitar serie rutinaria sin indicación.",
         "order": 0
       },
       {
@@ -38,7 +38,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución del gas intestinal y calibre de asas; carga fecal; sombras de partes blandas/órganos; calcificaciones radiopacas y estructuras óseas. Buscar signos indirectos de obstrucción. La vista supina aislada no excluye neumoperitoneo.",
+        "placeholder": "Describir distribución del gas por segmentos, calibre y patrón de asas, gas colónico/rectal, carga fecal solo de forma descriptiva, partes blandas, calcificaciones y dispositivos. Buscar signos indirectos de obstrucción, neumatosis, gas portal o aire libre solo si visibles. Una vista supina no permite evaluar niveles hidroaéreos y no excluye neumoperitoneo ni obstrucción.",
         "order": 1
       },
       {
@@ -46,7 +46,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen supino: [patrón no obstructivo / dilatación de intestino delgado/grueso / carga fecal / calcificación / hallazgo no específico].",
+        "placeholder": "Patrón [no obstructivo / dilatación de intestino delgado / dilatación colónica / íleo / hallazgos específicos / limitado], con localización y grado [ ]. Neumoperitoneo [visible/no demostrado/no evaluable]; no concluir ausencia de aire libre a partir de la vista supina aislada.",
         "order": 2
       },
       {
@@ -54,7 +54,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si sospecha de obstrucción, perforación o patología aguda, completar con proyecciones apropiadas o TC según escenario clínico.",
+        "placeholder": "Si se sospecha perforación, obstrucción complicada o causa no aclarada, completar según contexto con proyección de haz horizontal/torácica erecta cuando apropiado o TC. La radiografía simple no debe retrasar la evaluación urgente ni utilizarse para excluir complicación cuando la sospecha clínica persiste.",
         "order": 3
       }
     ],
@@ -70,23 +70,23 @@
     "id": "c53f9af5-ed3c-4626-905c-3b9ac578335a",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía Simple de Abdomen Erecto",
+    "description": "Radiografía abdominal erecta o con haz horizontal para evaluación selectiva de niveles hidroaéreos y/o neumoperitoneo. La posición, cobertura diafragmática y limitaciones deben quedar documentadas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de abdomen en bipedestación [o sentado si no puede]; incluir hemidiafragmas cuando se investiga aire libre; haz horizontal; indicación [ ]."
+        "text": "Proyección erecta con haz horizontal [de pie/sentado]; si no es posible, decúbito lateral izquierdo con haz horizontal y tiempo de posicionamiento según protocolo. Indicación [niveles/aire libre/otra]. Incluir ambos hemidiafragmas cuando se investigue neumoperitoneo y documentar si no fue posible. Registrar centrado, exposición, rotación, cobertura y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Niveles hidroaéreos y distribución; dilatación de asas; aire libre subdiafragmático si incluido; patrón de gas y hallazgos asociados. Registrar si no fue posible la posición erecta o no se incluyeron hemidiafragmas."
+        "text": "Describir niveles hidroaéreos (número, distribución y altura relativa), dilatación de asas y patrón de gas; aire subdiafragmático solo si ambos hemidiafragmas están incluidos y son evaluables. Distinguir niveles aislados no específicos de patrón sugestivo de obstrucción; documentar posición real y segmentos no incluidos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen erecto: [sin niveles patológicos visibles / niveles hidroaéreos múltiples / aire libre subdiafragmático / dilatación / limitado]."
+        "text": "Hallazgos [sin niveles significativos / niveles múltiples / patrón sugestivo de obstrucción / aire libre visible / no concluyente]. Si no se incluyeron hemidiafragmas o la posición fue limitada, declarar neumoperitoneo no evaluable; una imagen negativa no excluye perforación pequeña."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con vista supina; TC si sospecha de obstrucción, perforación o causa no aclarada."
+        "text": "Correlacionar con vista supina cuando aporte información. Si sospecha clínica de obstrucción, perforación o isquemia persiste, valorar TC/valoración urgente según escenario; no descartar patología por una proyección erecta negativa."
       }
     },
     "sections": [
@@ -95,7 +95,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de abdomen en bipedestación [o sentado si no puede]; incluir hemidiafragmas cuando se investiga aire libre; haz horizontal; indicación [ ].",
+        "placeholder": "Proyección erecta con haz horizontal [de pie/sentado]; si no es posible, decúbito lateral izquierdo con haz horizontal y tiempo de posicionamiento según protocolo. Indicación [niveles/aire libre/otra]. Incluir ambos hemidiafragmas cuando se investigue neumoperitoneo y documentar si no fue posible. Registrar centrado, exposición, rotación, cobertura y limitaciones.",
         "order": 0
       },
       {
@@ -103,7 +103,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Niveles hidroaéreos y distribución; dilatación de asas; aire libre subdiafragmático si incluido; patrón de gas y hallazgos asociados. Registrar si no fue posible la posición erecta o no se incluyeron hemidiafragmas.",
+        "placeholder": "Describir niveles hidroaéreos (número, distribución y altura relativa), dilatación de asas y patrón de gas; aire subdiafragmático solo si ambos hemidiafragmas están incluidos y son evaluables. Distinguir niveles aislados no específicos de patrón sugestivo de obstrucción; documentar posición real y segmentos no incluidos.",
         "order": 1
       },
       {
@@ -111,7 +111,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen erecto: [sin niveles patológicos visibles / niveles hidroaéreos múltiples / aire libre subdiafragmático / dilatación / limitado].",
+        "placeholder": "Hallazgos [sin niveles significativos / niveles múltiples / patrón sugestivo de obstrucción / aire libre visible / no concluyente]. Si no se incluyeron hemidiafragmas o la posición fue limitada, declarar neumoperitoneo no evaluable; una imagen negativa no excluye perforación pequeña.",
         "order": 2
       },
       {
@@ -119,7 +119,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con vista supina; TC si sospecha de obstrucción, perforación o causa no aclarada.",
+        "placeholder": "Correlacionar con vista supina cuando aporte información. Si sospecha clínica de obstrucción, perforación o isquemia persiste, valorar TC/valoración urgente según escenario; no descartar patología por una proyección erecta negativa.",
         "order": 3
       }
     ],
@@ -135,23 +135,23 @@
     "id": "c6c08c83-2228-43af-b54c-0cad7e610c35",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía Simple de Abdomen Serie (Erecto + Decúbito)",
+    "description": "Serie abdominal con proyecciones seleccionadas (supino y erecto o decúbito lateral con haz horizontal) para preguntas concretas sobre patrón de gas, niveles o aire libre. No sustituye TC cuando se requiere localizar causa o complicación.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Serie abdominal: proyecciones [supino + erecto / supino + decúbito lateral izquierdo con haz horizontal]; incluir diafragmas si se busca neumoperitoneo; indicación [ ]."
+        "text": "Documentar proyecciones realmente adquiridas: AP supina y [erecta/sentada/decúbito lateral izquierdo con haz horizontal]. Incluir hemidiafragmas en la proyección horizontal si se busca neumoperitoneo. Indicación clínica y motivo de cada proyección [ ]; posición tolerada, centrado, cobertura, exposición y limitaciones. No asumir que se adquirió la serie completa."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Integrar patrón de gas, calibre y distribución de asas en supino con niveles hidroaéreos y aire libre en la proyección con haz horizontal. Carga fecal, calcificaciones y partes blandas; señalar limitaciones y segmentos no evaluables."
+        "text": "Integrar patrón de gas y calibre de asas en supino con niveles hidroaéreos en la proyección horizontal; describir distribución de gas distal, carga fecal si relevante, calcificaciones, partes blandas, neumatosis/gas portal y aire libre solo si demostrados. Señalar si faltan hemidiafragmas, pelvis o segmentos intestinales."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Serie abdominal: [patrón no obstructivo / sospecha de obstrucción / neumoperitoneo / hallazgo específico / no concluyente]."
+        "text": "Serie [sin patrón obstructivo evidente / sugestiva de obstrucción / íleo / aire libre visible / hallazgos no específicos / limitada]. Indicar hallazgos que sustentan la conclusión y limitaciones; no utilizar una serie negativa para excluir obstrucción temprana, asa cerrada, isquemia o perforación pequeña."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC según sospecha clínica y hallazgos. No interpretar una serie normal como exclusión de obstrucción temprana o perforación pequeña."
+        "text": "TC según sospecha y hallazgos cuando se necesite identificar causa, punto de transición o complicación. Comunicar oportunamente signos de neumoperitoneo, neumatosis/gas portal preocupantes o patrón de obstrucción de alto riesgo."
       }
     },
     "sections": [
@@ -160,7 +160,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Serie abdominal: proyecciones [supino + erecto / supino + decúbito lateral izquierdo con haz horizontal]; incluir diafragmas si se busca neumoperitoneo; indicación [ ].",
+        "placeholder": "Documentar proyecciones realmente adquiridas: AP supina y [erecta/sentada/decúbito lateral izquierdo con haz horizontal]. Incluir hemidiafragmas en la proyección horizontal si se busca neumoperitoneo. Indicación clínica y motivo de cada proyección [ ]; posición tolerada, centrado, cobertura, exposición y limitaciones. No asumir que se adquirió la serie completa.",
         "order": 0
       },
       {
@@ -168,7 +168,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Integrar patrón de gas, calibre y distribución de asas en supino con niveles hidroaéreos y aire libre en la proyección con haz horizontal. Carga fecal, calcificaciones y partes blandas; señalar limitaciones y segmentos no evaluables.",
+        "placeholder": "Integrar patrón de gas y calibre de asas en supino con niveles hidroaéreos en la proyección horizontal; describir distribución de gas distal, carga fecal si relevante, calcificaciones, partes blandas, neumatosis/gas portal y aire libre solo si demostrados. Señalar si faltan hemidiafragmas, pelvis o segmentos intestinales.",
         "order": 1
       },
       {
@@ -176,7 +176,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Serie abdominal: [patrón no obstructivo / sospecha de obstrucción / neumoperitoneo / hallazgo específico / no concluyente].",
+        "placeholder": "Serie [sin patrón obstructivo evidente / sugestiva de obstrucción / íleo / aire libre visible / hallazgos no específicos / limitada]. Indicar hallazgos que sustentan la conclusión y limitaciones; no utilizar una serie negativa para excluir obstrucción temprana, asa cerrada, isquemia o perforación pequeña.",
         "order": 2
       },
       {
@@ -184,7 +184,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC según sospecha clínica y hallazgos. No interpretar una serie normal como exclusión de obstrucción temprana o perforación pequeña.",
+        "placeholder": "TC según sospecha y hallazgos cuando se necesite identificar causa, punto de transición o complicación. Comunicar oportunamente signos de neumoperitoneo, neumatosis/gas portal preocupantes o patrón de obstrucción de alto riesgo.",
         "order": 3
       }
     ],
@@ -200,23 +200,23 @@
     "id": "c2d30e06-9b96-4c7c-acd8-a713a63277b1",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Abdomen en Pediatría (Serie Obstructiva)",
+    "description": "Radiografía abdominal pediátrica para sospecha seleccionada de obstrucción, perforación o enterocolitis necrosante. Proyecciones y exposición deben adaptarse a edad, tamaño y pregunta clínica; ecografía puede complementar.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Serie abdominal pediátrica para sospecha de obstrucción [ ]; proyecciones adaptadas [supino/erecto/decúbito lateral con haz horizontal]; incluir diafragmas cuando se busque aire libre; edad y contexto clínico [ ]."
+        "text": "Edad y contexto [neonato/lactante/niño], edad gestacional y edad posnatal si neonato, indicación y sospecha [ ]. Proyecciones adaptadas [AP supina / erecta / decúbito lateral con haz horizontal], incluir hemidiafragmas cuando se busque aire libre; documentar si no fue posible. Técnica pediátrica optimizada, colimación, exposición, protección y mínima dosis compatible con diagnóstico; registrar dispositivos, soporte y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución de gas desde estómago hasta recto; calibre de asas por segmentos; niveles hidroaéreos; patrón de gas distal; neumatosis, gas portal, neumoperitoneo o masa si visibles. Considerar edad y estado posnatal; documentar proyecciones y limitaciones."
+        "text": "Distribución de gas desde estómago hasta recto, calibre y patrón de asas, gas distal, niveles si se obtuvo haz horizontal, neumatosis intestinal, gas portal, neumoperitoneo, patrón de doble burbuja, masa/efecto de masa y hallazgos óseos incidentales pertinentes. Comparar con previos y documentar cambios. La ausencia de neumatosis en una imagen no excluye enterocolitis necrosante; describir proyecciones y calidad."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen pediátrico: [sin patrón obstructivo evidente / dilatación de intestino delgado / dilatación colónica / patrón distal paucigásico / neumatosis / aire libre / limitado]."
+        "text": "Patrón [sin obstrucción radiográfica / dilatación de intestino delgado / dilatación colónica / patrón distal paucigásico / neumatosis / gas portal / aire libre / limitado], con localización y evolución respecto a previos. Señalar signos de complicación y grado de certeza; no asignar etiología definitiva solo por patrón de gas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ecografía o estudio contrastado/TC según sospecha y protocolo pediátrico; comunicar de inmediato hallazgos de perforación, isquemia o enterocolitis necrosante."
+        "text": "Ecografía complementaria según sospecha (p. ej., malrotación/volvulus, invaginación, complicaciones de NEC) o TC/estudio contrastado según equipo pediátrico y pregunta. Comunicar de inmediato neumoperitoneo, neumatosis extensa, gas portal o signos preocupantes de isquemia/perforación; correlacionar con evolución clínica y estudios seriados cuando estén indicados."
       }
     },
     "sections": [
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Serie abdominal pediátrica para sospecha de obstrucción [ ]; proyecciones adaptadas [supino/erecto/decúbito lateral con haz horizontal]; incluir diafragmas cuando se busque aire libre; edad y contexto clínico [ ].",
+        "placeholder": "Edad y contexto [neonato/lactante/niño], edad gestacional y edad posnatal si neonato, indicación y sospecha [ ]. Proyecciones adaptadas [AP supina / erecta / decúbito lateral con haz horizontal], incluir hemidiafragmas cuando se busque aire libre; documentar si no fue posible. Técnica pediátrica optimizada, colimación, exposición, protección y mínima dosis compatible con diagnóstico; registrar dispositivos, soporte y limitaciones.",
         "order": 0
       },
       {
@@ -233,7 +233,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución de gas desde estómago hasta recto; calibre de asas por segmentos; niveles hidroaéreos; patrón de gas distal; neumatosis, gas portal, neumoperitoneo o masa si visibles. Considerar edad y estado posnatal; documentar proyecciones y limitaciones.",
+        "placeholder": "Distribución de gas desde estómago hasta recto, calibre y patrón de asas, gas distal, niveles si se obtuvo haz horizontal, neumatosis intestinal, gas portal, neumoperitoneo, patrón de doble burbuja, masa/efecto de masa y hallazgos óseos incidentales pertinentes. Comparar con previos y documentar cambios. La ausencia de neumatosis en una imagen no excluye enterocolitis necrosante; describir proyecciones y calidad.",
         "order": 1
       },
       {
@@ -241,7 +241,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen pediátrico: [sin patrón obstructivo evidente / dilatación de intestino delgado / dilatación colónica / patrón distal paucigásico / neumatosis / aire libre / limitado].",
+        "placeholder": "Patrón [sin obstrucción radiográfica / dilatación de intestino delgado / dilatación colónica / patrón distal paucigásico / neumatosis / gas portal / aire libre / limitado], con localización y evolución respecto a previos. Señalar signos de complicación y grado de certeza; no asignar etiología definitiva solo por patrón de gas.",
         "order": 2
       },
       {
@@ -249,7 +249,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecografía o estudio contrastado/TC según sospecha y protocolo pediátrico; comunicar de inmediato hallazgos de perforación, isquemia o enterocolitis necrosante.",
+        "placeholder": "Ecografía complementaria según sospecha (p. ej., malrotación/volvulus, invaginación, complicaciones de NEC) o TC/estudio contrastado según equipo pediátrico y pregunta. Comunicar de inmediato neumoperitoneo, neumatosis extensa, gas portal o signos preocupantes de isquemia/perforación; correlacionar con evolución clínica y estudios seriados cuando estén indicados.",
         "order": 3
       }
     ],
@@ -265,23 +265,23 @@
     "id": "390db0cd-8f88-47ee-964b-d3bc664e7da0",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Abdomen para Cálculos (KUB)",
+    "description": "Radiografía KUB para seguimiento de cálculos urinarios previamente identificados como radiopacos y visibles en radiografía/TC. Tiene sensibilidad limitada; no excluye litiasis ni sustituye la evaluación inicial apropiada del cólico renal.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía KUB en decúbito supino AP; incluir siluetas renales, trayecto ureteral y vejiga cuando sea posible; preparación [ ]; indicación [litiasis conocida/seguimiento/otra]."
+        "text": "AP supina KUB; indicar lado sintomático, antecedente y composición/radiopacidad conocida del cálculo, fecha y modalidad del estudio de referencia. Incluir ambos riñones, trayectos ureterales y vejiga; documentar si cobertura incompleta, preparación, exposición, colimación, superposición fecal y calidad. Si se realiza seguimiento, mantener proyección comparable al estudio basal."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Calcificaciones radiopacas proyectadas sobre riñones, trayectos ureterales y vejiga: número, tamaño y localización; comparación con estudio previo; superposición fecal/ósea y limitaciones. La radiografía no detecta cálculos radiolúcidos ni excluye litiasis."
+        "text": "Describir calcificaciones proyectadas sobre siluetas renales, trayectos ureterales y vejiga: número, tamaño aproximado, localización, lateralidad y cambio respecto al estudio basal. Considerar flebolitos y calcificaciones vasculares; señalar superposición intestinal/ósea y limitaciones. La radiografía no visualiza todos los cálculos; urato y otros cálculos pueden ser radiolúcidos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "KUB: [cálculo radiopaco identificado en... / sin cálculo radiopaco visible / estudio limitado]."
+        "text": "KUB [cálculo radiopaco visible en... / sin cálculo radiopaco identificable / cambios respecto al basal / limitado]. La ausencia de calcificación visible no excluye litiasis; una calcificación pélvica aislada puede no corresponder a cálculo ureteral."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ecografía o TC sin contraste según sospecha y escenario clínico; correlacionar con síntomas y estudios previos."
+        "text": "Uso preferente como seguimiento de cálculo previamente demostrado y radiopaco. Ante cólico renal inicial, síntomas recurrentes o complicación, seleccionar ecografía o TC sin contraste según escenario y guías; no interpretar KUB negativo como exclusión de urolitiasis."
       }
     },
     "sections": [
@@ -290,7 +290,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía KUB en decúbito supino AP; incluir siluetas renales, trayecto ureteral y vejiga cuando sea posible; preparación [ ]; indicación [litiasis conocida/seguimiento/otra].",
+        "placeholder": "AP supina KUB; indicar lado sintomático, antecedente y composición/radiopacidad conocida del cálculo, fecha y modalidad del estudio de referencia. Incluir ambos riñones, trayectos ureterales y vejiga; documentar si cobertura incompleta, preparación, exposición, colimación, superposición fecal y calidad. Si se realiza seguimiento, mantener proyección comparable al estudio basal.",
         "order": 0
       },
       {
@@ -298,7 +298,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calcificaciones radiopacas proyectadas sobre riñones, trayectos ureterales y vejiga: número, tamaño y localización; comparación con estudio previo; superposición fecal/ósea y limitaciones. La radiografía no detecta cálculos radiolúcidos ni excluye litiasis.",
+        "placeholder": "Describir calcificaciones proyectadas sobre siluetas renales, trayectos ureterales y vejiga: número, tamaño aproximado, localización, lateralidad y cambio respecto al estudio basal. Considerar flebolitos y calcificaciones vasculares; señalar superposición intestinal/ósea y limitaciones. La radiografía no visualiza todos los cálculos; urato y otros cálculos pueden ser radiolúcidos.",
         "order": 1
       },
       {
@@ -306,7 +306,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "KUB: [cálculo radiopaco identificado en... / sin cálculo radiopaco visible / estudio limitado].",
+        "placeholder": "KUB [cálculo radiopaco visible en... / sin cálculo radiopaco identificable / cambios respecto al basal / limitado]. La ausencia de calcificación visible no excluye litiasis; una calcificación pélvica aislada puede no corresponder a cálculo ureteral.",
         "order": 2
       },
       {
@@ -314,7 +314,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecografía o TC sin contraste según sospecha y escenario clínico; correlacionar con síntomas y estudios previos.",
+        "placeholder": "Uso preferente como seguimiento de cálculo previamente demostrado y radiopaco. Ante cólico renal inicial, síntomas recurrentes o complicación, seleccionar ecografía o TC sin contraste según escenario y guías; no interpretar KUB negativo como exclusión de urolitiasis.",
         "order": 3
       }
     ],
