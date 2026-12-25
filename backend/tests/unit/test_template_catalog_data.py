@@ -3324,3 +3324,34 @@ def test_tanda_221_abdominal_splenic_and_hip_ultrasound_templates_have_no_hidden
     assert "nervio ciático en segmento evaluado" in adult_text
     assert "plano coronal estándar" in infant_text
     assert "estrés rutinario en arnés/férula" in infant_text
+
+
+
+def test_tanda_222_fetal_tee_tte_and_exercise_echo_templates_have_complete_editable_sections():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "cd424f41-fecb-4f75-84da-4d256d85ba8a",
+        "f3c85d00-52ef-4217-8b2b-3677c05e6e67",
+        "a3145cbf-86a7-43a4-b4b6-2238c1017e59",
+        "7cbc398a-4274-494a-add9-01db9e6a9ade",
+        "29d6a746-0be2-425e-8c2b-ef2bc93c2179",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    fetal, tee2d, tee3d, tte, exercise = [by_id[i] for i in ids]
+    fetal_text = " ".join(section["placeholder"] for section in fetal["sections"]).lower()
+    tee2d_text = " ".join(section["placeholder"] for section in tee2d["sections"]).lower()
+    tee3d_text = " ".join(section["placeholder"] for section in tee3d["sections"]).lower()
+    tte_text = " ".join(section["placeholder"] for section in tte["sections"]).lower()
+    exercise_text = " ".join(section["placeholder"] for section in exercise["sections"]).lower()
+    assert "vista de tres vasos-tráquea" in fetal_text
+    assert "contraindicaciones esofágicas" in tee2d_text
+    assert "múltiples latidos" in tee3d_text or "multibeat" in tee3d_text
+    assert "simpson biplano" in tte_text
+    assert "no declarar negativo" in exercise_text
