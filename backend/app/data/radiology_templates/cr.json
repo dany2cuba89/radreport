@@ -11302,7 +11302,7 @@
   {
     "name": "Cavernosometría Dinámica (Presión / Flujo Intracavernoso)",
     "modality": "CR",
-    "id": "f1a0c005-0001-4000-8000-000000000001",
+    "id": "f1a0c005-0002-4000-8000-000000000001",
     "body_part": "PENE / CUERPOS CAVERNOSOS",
     "version": "1.0",
     "description": "Prueba funcional invasiva que mide presión intracavernosa y flujo necesario para inducir o mantener rigidez; no incluye venografía salvo que se realice cavernosografía adicional.",
@@ -11350,7 +11350,7 @@
   {
     "name": "Cavernosografía Dinámica (Venografía de Cuerpos Cavernosos)",
     "modality": "CR",
-    "id": "f1a0c005-0001-4000-8000-000000000002",
+    "id": "f1a0c005-0002-4000-8000-000000000002",
     "body_part": "PENE / CUERPOS CAVERNOSOS",
     "version": "1.0",
     "description": "Estudio radiológico invasivo para opacificar y localizar vías de drenaje venoso/fuga cavernosa; no incluye medición manométrica salvo cavernosometría adicional.",
