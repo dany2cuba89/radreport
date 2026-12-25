@@ -1445,7 +1445,7 @@
     "id": "67323a6b-6fc2-483b-8174-d6966cff554d",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TC torácica para trauma; contraste y fase se seleccionan según estabilidad y sospecha de lesión vascular. La evaluación cardíaca funcional y de taponamiento no se sustituye por TC.",
+    "description": "TC torácica en contexto traumático; contraste/fase y cobertura dependen de estabilidad, mecanismo y sospecha de lesión vascular o visceral. La TC no sustituye la evaluación fisiológica cardíaca ni el ecocardiograma para taponamiento.",
     "defaults": {},
     "sections": [
       {
@@ -1453,7 +1453,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Contexto traumático [mecanismo/estabilidad]; contraste IV [sí/no], fase [arterial/venosa]; cobertura [ ]; reconstrucciones pulmón/mediastino/hueso [ ]; artefactos y limitaciones [ ].",
+        "placeholder": "Contexto traumático [mecanismo, hora, estabilidad y sospecha]; protocolo [TC tórax con contraste/CTA/sin contraste]; fase y sincronización [ ]; cobertura [tórax/extendida]; calidad, artefactos y dosis [ ]. En trauma mayor estable con sospecha de lesión torácica, TC con contraste IV o CTA según pregunta; no realizar fases sin y con contraste por rutina.",
         "order": 0
       },
       {
@@ -1461,7 +1461,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Pulmones [contusión/laceración/aspiración]; pleura [neumotórax/hemotórax]; mediastino [hematoma/neumomediastino]; aorta y vasos [solo si contraste/fase adecuados]; corazón/pericardio [derrame, sin inferir taponamiento fisiológico]; vía aérea [lesión/dispositivo]; diafragma [solo si evaluable]; costillas/esternón/columna/escápulas [fracturas]; pared torácica [enfisema/hematoma]; hallazgos abdominales altos [si incluidos].",
+        "placeholder": "Pulmones [contusión, laceración, aspiración, atelectasia]; pleura [neumotórax/hemotórax]; mediastino [hematoma/neumomediastino]; aorta y ramas [solo con fase/protocolo vascular adecuados]; corazón/pericardio [morfología/derrame, sin inferir fisiología]; vía aérea y esófago [si evaluables]; diafragma [ ]; costillas, esternón, columna y escápulas [ ]; pared torácica [ ]; abdomen superior [solo si incluido]. Documentar lesiones y limitaciones.",
         "order": 1
       },
       {
@@ -1469,7 +1469,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesiones torácicas traumáticas [localización, extensión y gravedad]; lesión vascular [si demostrada]; neumotórax/hemotórax [ ]; lesiones óseas [ ]; limitaciones [ ].",
+        "placeholder": "Priorizar lesiones torácicas traumáticas demostradas y su extensión: pulmón, pleura, mediastino, vascular y ósea. Distinguir lesión vascular confirmada de hallazgo indeterminado por fase/artefacto. No concluir ausencia de lesión vascular si no hubo contraste/fase adecuados ni ausencia de taponamiento por TC.",
         "order": 2
       },
       {
@@ -1477,7 +1477,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar de inmediato hallazgos que amenacen la vida (p. ej., lesión aórtica, neumotórax a tensión, hemorragia activa) y documentar la comunicación. No declarar ausencia de lesión vascular si no se administró contraste/fase adecuada; no concluir ausencia de taponamiento por TC.",
+        "placeholder": "Comunicar inmediatamente hallazgos críticos y documentar destinatario/hora. Si persiste sospecha de lesión aórtica/vascular y el protocolo no fue angiográfico, recomendar CTA apropiada según contexto. La evaluación de taponamiento o función cardíaca requiere correlación clínica/ecocardiográfica; no retrasar estabilización ni tratamiento urgente.",
         "order": 3
       }
     ],
@@ -1493,7 +1493,7 @@
     "id": "09ec57ae-3d1c-4035-b992-0630996ca8f1",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TC de baja dosis sin contraste para cribado de cáncer pulmonar en población elegible; la categoría y conducta deben seguir la versión vigente de ACR Lung-RADS (actualmente v2026).",
+    "description": "TC torácica volumétrica de baja dosis sin contraste para cribado de cáncer pulmonar en población elegible dentro de un programa estructurado; utilizar ACR Lung-RADS v2026 vigente y verificar elegibilidad conforme al programa local.",
     "defaults": {},
     "sections": [
       {
@@ -1501,7 +1501,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC volumétrica de baja dosis sin contraste [ ]; protocolo/dosis (CTDIvol/DLP si disponibles) [ ]; inspiración y calidad [ ]; comparación con estudios previos [ ]; cobertura y reconstrucciones [ ]; indicación/criterios de elegibilidad del programa [ ].",
+        "placeholder": "TC volumétrica de baja dosis sin contraste IV para cribado; registrar criterios de elegibilidad/programa, tabaquismo y fecha de abandono si disponibles, dosis (CTDIvol/DLP), inspiración, cobertura, reconstrucciones, calidad y comparación. Distinguir cribado de evaluación diagnóstica de síntomas o seguimiento de nódulo incidental.",
         "order": 0
       },
       {
@@ -1509,7 +1509,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulos por lóbulo/segmento: tipo [sólido/vidrio deslustrado/parte sólida/cavitario/airway]; tamaño medio y/o volumen según Lung-RADS vigente [ ]; componente sólido [ ]; morfología/márgenes [ ]; número y crecimiento [ ]; quistes atípicos [ ]; hallazgos infecciosos/inflamatorios [ ]; enfisema/fibrosis/coronarias y otros hallazgos incidentales [ ]; calidad y regiones no evaluables [ ].",
+        "placeholder": "Nódulos por localización: tipo (sólido, vidrio deslustrado, parte sólida, vía aérea), medidas y método de medición conforme a Lung-RADS v2026, componente sólido, número, morfología y crecimiento; quistes pulmonares atípicos; hallazgos infecciosos/inflamatorios; enfisema/fibrosis y hallazgos incidentales relevantes. Registrar estudios previos, calidad y regiones no evaluables.",
         "order": 1
       },
       {
@@ -1517,7 +1517,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lung-RADS v2026 [categoría/modificador S] y justificación basada en el hallazgo más sospechoso; hallazgos extracolónicos/extra-pulmonares relevantes [ ]. No asignar categoría negativa si el estudio es incompleto o los pulmones no son evaluables.",
+        "placeholder": "Asignar categoría Lung-RADS v2026 con fundamento en el hallazgo más sospechoso y los criterios/mediciones vigentes; añadir modificador S si procede. Si examen incompleto o no diagnóstico, usar categoría/descriptor correspondiente a estudio incompleto en vez de categoría negativa. Separar hallazgos incidentales y urgentes.",
         "order": 2
       },
       {
@@ -1525,7 +1525,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Aplicar la recomendación de manejo correspondiente a Lung-RADS v2026 y al programa de cribado; los hallazgos incidentales se gestionan por separado. No mantener automáticamente categorías o umbrales de versiones antiguas.",
+        "placeholder": "Aplicar la conducta específica de Lung-RADS v2026 y del programa de cribado; no reutilizar umbrales de versiones antiguas. Hallazgos incidentales se gestionan por separado. No convertir esta plantilla en CT diagnóstica de síntomas ni en seguimiento Fleischner.",
         "order": 3
       }
     ],
@@ -1541,7 +1541,7 @@
     "id": "3828ab9d-5ef6-4bc7-b133-d49928c88fbc",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TC de tórax para nódulos pulmonares incidentales en adultos elegibles según Fleischner; no se aplica a cribado Lung-RADS, cáncer conocido, inmunosupresión ni menores de 35 años.",
+    "description": "TC de tórax para nódulos pulmonares incidentales en adultos elegibles según Fleischner Society 2017; no aplicar a cribado, menores de 35 años, cáncer conocido o inmunosupresión, ni extrapolar a protocolos de vigilancia oncológica.",
     "defaults": {},
     "sections": [
       {
@@ -1549,7 +1549,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de tórax sin contraste para caracterización/seguimiento de nódulo incidental; reconstrucciones contiguas finas (≤1,5 mm) y multiplanares, con MIP/volumetría si disponibles y validadas. Registrar dosis, calidad, comparación con estudios previos, edad, antecedente de cáncer, inmunosupresión y si el hallazgo proviene de cribado o fue incidental. No aplicar esta plantilla a LDCT de cribado.",
+        "placeholder": "TC de tórax para caracterización/seguimiento de nódulo incidental, habitualmente sin contraste IV; reconstrucciones contiguas finas (≤1,5 mm) y multiplanares; MIP/volumetría si disponibles y validadas. Registrar dosis, cobertura, calidad, comparación, edad, cáncer conocido, inmunosupresión y origen incidental frente a cribado. Para síntomas/estadiaje, seleccionar protocolo diagnóstico específico.",
         "order": 0
       },
       {
@@ -1557,7 +1557,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por nódulo: lóbulo/segmento, tipo [sólido/vidrio deslustrado/parte sólida], diámetro medio (promedio de ejes largo y corto, redondeado al mm), componente sólido, morfología/márgenes, número y crecimiento frente a previos. Describir quistes atípicos, hallazgos infecciosos/inflamatorios y hallazgos incidentales relevantes. Documentar si no hay estudios previos o si la comparación es limitada; no afirmar ausencia de nuevos nódulos si la cobertura no es completa.",
+        "placeholder": "Por nódulo: lóbulo/segmento, tipo (sólido/vidrio deslustrado/parte sólida), diámetro medio según método Fleischner, componente sólido, morfología/márgenes, número y crecimiento. Registrar hallazgos asociados e incidentales. Documentar ausencia de previos, diferencias técnicas y regiones no evaluables; no inferir estabilidad si comparación no es fiable.",
         "order": 1
       },
       {
@@ -1565,7 +1565,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulo(s) pulmonar(es) incidental(es): [tipo, número, localización, tamaño medio y rasgos]. Aplicar recomendaciones Fleischner Society 2017 solo si el paciente es elegible (≥35 años, sin cáncer primario conocido, sin inmunosupresión y fuera de programa de cribado). No asignar categoría Lung-RADS a un nódulo incidental; no informar Brock/Mayo si el modelo no se calculó explícitamente.",
+        "placeholder": "Describir número, tipo, tamaño y rasgos de cada nódulo incidental. Aplicar recomendaciones Fleischner 2017 solo si paciente y contexto cumplen criterios de inclusión/exclusión. No asignar Lung-RADS fuera de cribado ni calcular Brock/Mayo si el modelo no se ejecutó con variables apropiadas.",
         "order": 2
       },
       {
@@ -1573,7 +1573,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Individualizar seguimiento conforme a Fleischner según tamaño, atenuación, número y riesgo cuando el paciente sea elegible. En cáncer conocido, inmunosupresión, edad <35 años o cribado, utilizar la guía/decisión clínica correspondiente, no Fleischner. Lung-RADS se reserva a CT de cribado; no usarlo para nódulos incidentales.",
+        "placeholder": "Individualizar seguimiento conforme a Fleischner 2017 según tamaño, atenuación, número y riesgo, con decisión compartida cuando corresponda. En cáncer conocido, inmunosupresión, edad <35 años o programa de cribado, usar guía/estrategia específica; no aplicar Fleischner de forma automática.",
         "order": 3
       }
     ],
@@ -1589,7 +1589,7 @@
     "id": "007085d3-2add-451e-b107-53f2939a2814",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "HRCT para enfermedad pulmonar difusa o de pequeña vía aérea; protocolo distinto del seguimiento de nódulos.",
+    "description": "HRCT para enfermedad pulmonar intersticial difusa o enfermedad de pequeña vía aérea. Las series inspiratorias, espiratorias y en prono se seleccionan según pregunta y se documentan solo si fueron adquiridas; no es protocolo de nódulos.",
     "defaults": {},
     "sections": [
       {
@@ -1597,7 +1597,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de alta resolución pulmonar para enfermedad intersticial difusa o de pequeña vía aérea. Registrar adquisición volumétrica inspiratoria en decúbito supino, grosor/reconstrucción de alta resolución, cobertura, dosis y algoritmo. Añadir imágenes espiratorias para sospecha de atrapamiento aéreo/enfermedad de pequeña vía aérea y series en prono cuando se necesite diferenciar opacidades dependientes de alteración intersticial. Documentar qué series se realizaron realmente; contraste IV no suele ser necesario para HRCT parenquimatosa, salvo indicación adicional específica.",
+        "placeholder": "HRCT pulmonar con adquisición volumétrica inspiratoria en decúbito supino y reconstrucción de alta resolución; registrar cobertura, espesor, algoritmo, dosis y calidad. Añadir espiración si se investiga atrapamiento aéreo/enfermedad de pequeña vía aérea y prono si se necesita diferenciar opacidad dependiente; consignar exactamente las series realizadas. Contraste IV no rutinario para evaluación parenquimatosa.",
         "order": 0
       },
       {
@@ -1605,7 +1605,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir patrón y distribución del parénquima: vidrio deslustrado, reticulación, distorsión arquitectural, bronquiectasias/bronquiolectasias de tracción, panalización, consolidación, nódulos, quistes y enfisema. Precisar predominio (superior/inferior, central/periférico, peribroncovascular/subpleural) y extensión. En series espiratorias, describir atrapamiento aéreo/mosaico; en prono, persistencia o resolución de opacidades dependientes. Describir vía aérea, pleura, mediastino y hallazgos extrapulmonares relevantes. No informar series no adquiridas ni asumir patrón UIP sin aplicar criterios vigentes.",
+        "placeholder": "Describir patrón y distribución: vidrio deslustrado, reticulación, distorsión, bronquiectasias/bronquiolectasias de tracción, panalización, consolidación, nódulos, quistes y enfisema; extensión y predominio cráneo-caudal/axial. En espiración: atrapamiento aéreo/mosaico; en prono: persistencia o resolución de opacidades dependientes. Vía aérea, pleura y mediastino según cobertura. No informar series no adquiridas.",
         "order": 1
       },
       {
@@ -1613,7 +1613,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir patrón tomográfico, distribución y extensión de la enfermedad pulmonar difusa o de pequeña vía aérea. Clasificar como patrón UIP/probable UIP/indeterminado/alternativo solo cuando se cumplan los criterios radiológicos vigentes y el contexto multidisciplinario lo permita. Señalar limitaciones y comparación temporal. Esta plantilla no es para seguimiento aislado de nódulos pulmonares.",
+        "placeholder": "Resumir patrón, distribución y extensión. Clasificar patrón UIP/probable UIP/indeterminado/alternativo solo si se cumplen los criterios ATS/ERS/JRS/ALAT vigentes y se integra con contexto clínico; no convertir un patrón radiológico en diagnóstico etiológico automático. Señalar limitaciones y evolución.",
         "order": 2
       },
       {
@@ -1621,7 +1621,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlación multidisciplinaria clínica-radiológica cuando esté indicada. Considerar series adicionales o modalidad complementaria solo si resuelven una pregunta concreta. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos; esta plantilla no sustituye el protocolo de cribado o de nódulos.",
         "order": 3
       }
     ],
@@ -1637,7 +1637,7 @@
     "id": "8427e723-1925-4a85-aad6-5ed42a56ad34",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TC de tórax convencional sin contraste; HRCT intersticial/de pequeña vía aérea, espiración/prono dirigidos, cribado de baja dosis y seguimiento de nódulos tienen protocolos separados.",
+    "description": "TC convencional de tórax sin contraste IV para evaluación anatómica de parénquima, pleura, mediastino y pared en indicaciones seleccionadas. HRCT, cribado de baja dosis, seguimiento de nódulos y evaluación vascular/realce tienen protocolos específicos.",
     "defaults": {},
     "sections": [
       {
@@ -1645,7 +1645,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC convencional de tórax sin contraste IV; cobertura [ ]; espesor/reconstrucciones [ ]; ventanas pulmonar y mediastínica [ ]; indicación [ ]; calidad/artefactos [ ]. No seleccionar HRCT, espiración o prono en esta plantilla: utilizar la plantilla HRCT dedicada cuando se realicen esas series.",
+        "placeholder": "TC convencional de tórax sin contraste IV; registrar indicación, cobertura, espesor/reconstrucciones, ventanas, dosis, inspiración/calidad y artefactos. No asumir adquisición HRCT, espiratoria o en prono; si esas series se realizaron por sospecha intersticial o de pequeña vía aérea, usar la plantilla HRCT dedicada. No es estudio de cribado de baja dosis.",
         "order": 0
       },
       {
@@ -1653,7 +1653,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Pulmones [opacidades, nódulos, patrón intersticial, enfisema, bronquiectasias, atelectasia]; vía aérea [ ]; pleura [ ]; mediastino/ganglios [ ]; corazón/pericardio [solo hallazgos morfológicos visibles]; grandes vasos [limitado sin contraste]; pared torácica/huesos [ ]; abdomen superior [solo si incluido]; limitaciones [ ].",
+        "placeholder": "Pulmones [opacidades, nódulos, patrón intersticial, enfisema, bronquiectasias, atelectasia]; vía aérea [ ]; pleura [ ]; mediastino/ganglios [ ]; corazón/pericardio [morfología visible, sin inferir función]; grandes vasos [calcificación/contorno, lumen limitado sin contraste]; pared torácica/huesos [ ]; abdomen superior [solo si incluido]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -1661,7 +1661,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos pulmonares y mediastínicos principales [ ]; patrón/distribución [ ]; limitaciones por ausencia de contraste o protocolo [ ].",
+        "placeholder": "Resumir hallazgos pulmonares, pleurales y mediastínicos relevantes, distribución y extensión. Distinguir hallazgos incidentales de la indicación principal y señalar limitaciones por ausencia de contraste o por cobertura. No asignar Lung-RADS ni Fleischner si no corresponde al contexto.",
         "order": 2
       },
       {
@@ -1669,7 +1669,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la pregunta requiere caracterización vascular, mediastínica o de realce de lesiones, considerar protocolo con contraste apropiado. No inferir permeabilidad vascular ni normalidad cardíaca funcional desde TC simple.",
+        "placeholder": "Si la pregunta requiere evaluación vascular, caracterización de realce, masa mediastínica o infección complicada, seleccionar TC con contraste/CTA o RM según la indicación. Para cribado y seguimiento de nódulos incidentales, utilizar sus plantillas específicas. No inferir permeabilidad vascular ni normalidad funcional cardíaca desde TC simple.",
         "order": 3
       }
     ],
