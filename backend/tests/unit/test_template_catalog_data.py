@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 418
-    assert len(ids) == len(set(ids)) == 418
+    assert len(records) == 419
+    assert len(ids) == len(set(ids)) == 419
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 418
+    assert len(records) == 419
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -132,7 +132,7 @@ def test_tanda_94_removed_umbrella_templates_are_absent_and_replacements_remain(
     assert "61e51638-b257-455e-8424-a521504e0296" not in by_id
     for template_id in [
         "de928483-be4b-4be0-a667-39589f5b3306", "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
-        "acf53a02-3acf-4186-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
+        "acf53a02-3acf-4196-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
         "cf8d1d77-42b2-4917-ac71-f12888030d39", "39006ba9-430a-4231-bf07-73255a8b3ab9",
     ]:
         item = by_id[template_id]
@@ -147,7 +147,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
     assert "no inferir fuga venosa" in phallo
-    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4186-a457-a3be38a69fdf"]["sections"]).lower()
+    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4196-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
     assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
@@ -362,7 +362,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         "d4ee5551-c158-4958-8cc6-725ecf0200ce",
         "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
         "619a4de5-eac0-4674-8049-41e6819f102a",
-        "41844b66-d5f1-4152-a7b0-2b18bcdcf5a8",
+        "41944b66-d5f1-4152-a7b0-2b18bcdcf5a8",
         "404ba098-fbe4-4168-9ff7-f87e746b17d1",
         "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
         "67323a6b-6fc2-483b-8174-d6966cff554d",
@@ -499,7 +499,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
         "cr": (117, 117),
-        "ct": (63, 63),
+        "ct": (64, 64),
         "dx": (5, 5),
         "mg": (10, 10),
         "mr": (73, 73),
@@ -522,6 +522,28 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_124_noncontrast_urolithiasis_ct_is_separate_from_abdominal_trauma_ct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    noncontrast = by_id["2b33af14-a9ad-49d5-84a3-b1126b2cfa38"]
+    contrast_single = by_id["6daa2090-f5b8-4e97-9f62-d2b6dfadf55a"]
+    trauma = by_id["5ec0c70c-f899-495e-a4b5-298cad22f917"]
+
+    assert "urolitiasis" in noncontrast["name"].lower()
+    assert "no es el protocolo de elección para trauma" in noncontrast["description"].lower()
+    assert "no usar este protocolo para descartar lesión visceral/vascular en trauma" in noncontrast["sections"][0]["placeholder"].lower()
+    assert "trauma abdominal usa plantilla dedicada" in contrast_single["sections"][0]["placeholder"].lower()
+    assert "trauma" in trauma["name"].lower() and "contraste iv" in trauma["name"].lower()
+    trauma_technique = trauma["sections"][0]["placeholder"].lower()
+    assert "fase portovenosa" in trauma_technique
+    assert "fase arterial/cta" in trauma_technique
+    assert "fase excretora tardía" in trauma_technique
+    assert "no administrar contraste oral de rutina" in trauma_technique
+    assert "grado aast" in trauma["sections"][1]["placeholder"].lower()
+    assert trauma["defaults"] == {}
+    assert all(not (s["default_text"] or "").strip() for s in trauma["sections"])
 
 
 def test_tanda_123_cephalometric_projections_and_sinus_radiography_are_scoped_correctly():
