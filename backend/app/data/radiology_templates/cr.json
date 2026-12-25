@@ -1495,12 +1495,12 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Radiografía de Columna Cervical (AP, Lateral y Odontoides)",
+    "name": "Radiografía de Columna Cervical (AP y Lateral ± Odontoides / Proyecciones Dirigidas)",
     "modality": "CR",
     "id": "a33d93bb-071f-4b6d-8eff-664c4a616cee",
     "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Estudio completo de columna cervical",
+    "description": "Radiografía cervical con vistas AP y lateral; odontoides y proyecciones adicionales solo si se adquirieron y están indicadas. No sustituye TC/RM cuando la sospecha clínica exige imagen avanzada.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1525,7 +1525,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías cervicales [AP/PA] y lateral; incluir unión craneocervical y transición C7-T1 si evaluables. Odontoides boca abierta, oblicuas, nadador o flexión-extensión [solo si realizadas, con motivo]. Registrar lateralidad/marcadores, posicionamiento, limitación de movilidad, inmovilización y segmentos no visualizados. En trauma de alto riesgo, no usar una serie incompleta para excluir lesión.",
         "order": 0
       },
       {
@@ -1533,7 +1533,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos vertebrales conservan altura y alineación. Espacios intervertebrales preservados. Apófisis odontoides centrada. Sin fracturas ni luxaciones. Lordosis fisiológica conservada.",
+        "placeholder": "Alineación y curvaturas [ ]; cuerpos vertebrales y corticales C1-T1 [ ]; odontoides y masas laterales C1 [solo si evaluables]; espacios discales [ ]; articulaciones uncovertebrales/facetarias [ ]; partes blandas prevertebrales [si valorables]; fractura, listesis o lesión focal [ ]; limitaciones por superposición/segmentos no incluidos [ ].",
         "order": 1
       },
       {
@@ -1541,7 +1541,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna cervical: [Normal / Rectificación de lordosis / Artrosis / Hernia discal / Fractura / Listesis].",
+        "placeholder": "Hallazgos cervicales [ ]. Nivel(es) afectado(s) [ ]. Si la unión cervicotorácica o C1-C2 no se visualiza adecuadamente, consignar estudio limitado y no afirmar ausencia de lesión en esos segmentos.",
         "order": 2
       },
       {
@@ -1549,14 +1549,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas clínicos.",
+        "placeholder": "Si persiste sospecha de lesión traumática o neurológica con radiografías negativas/limitadas, sugerir modalidad adicional según escenario clínico y criterios vigentes; no excluir lesión significativa por una serie incompleta.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -1690,12 +1690,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Columna Dorsal (AP y Lateral)",
+    "name": "Radiografía de Columna Torácica (AP y Lateral)",
     "modality": "CR",
     "id": "a181ce5d-6d27-41c5-8ed7-b95aba359fbf",
     "body_part": "COLUMNA DORSAL",
     "version": "1.0",
-    "description": "Estudio de columna dorsal",
+    "description": "Radiografía de columna torácica en proyecciones AP y lateral; numeración y cobertura de uniones según visualización real.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1720,7 +1720,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías AP y lateral de columna torácica; incluir transición cervicotorácica y toracolumbar cuando sea posible para numeración. Proyección nadador, oblicuas o adicionales [solo si realizadas]. Registrar calidad, rotación, limitaciones por hombros/abdomen y niveles no incluidos.",
         "order": 0
       },
       {
@@ -1728,7 +1728,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos vertebrales dorsales con altura y morfología conservadas. Espacios intervertebrales preservados. Cifosis fisiológica normal. Sin fracturas vertebrales.",
+        "placeholder": "Numeración y alineación vertebral [ ]; cifosis [ ]; alturas y corticales de cuerpos vertebrales [ ]; fractura/acuñamiento y porcentaje de pérdida de altura [ ]; espacios discales [ ]; osteofitos/cambios degenerativos [ ]; pedículos y elementos posteriores [si evaluables]; lesiones focales [ ]; tejidos paravertebrales [si visibles]. No declarar normales niveles no incluidos.",
         "order": 1
       },
       {
@@ -1736,7 +1736,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna dorsal: [Normal / Artrosis / Fractura / Hernia discal / Osteofitos / Escoliosis].",
+        "placeholder": "Hallazgos torácicos [ ], con nivel y grado de deformidad/fractura si existe. Limitaciones de cobertura/numeración [ ].",
         "order": 2
       },
       {
@@ -1744,14 +1744,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Correlacionar con mecanismo y clínica. Si sospecha de fractura aguda, lesión neoplásica o compromiso neurológico no queda resuelta, considerar TC/RM según contexto; no indicar estudios de rutina.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -1820,12 +1820,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Columna Lumbar (AP, Lateral y Oblicuas)",
+    "name": "Radiografía de Columna Lumbar (AP y Lateral ± Oblicuas)",
     "modality": "CR",
     "id": "8abc3ff0-6958-4866-bcde-fccdd2f7c825",
     "body_part": "COLUMNA LUMBAR",
     "version": "1.0",
-    "description": "Estudio completo de columna lumbar",
+    "description": "Radiografía lumbar en AP y lateral; oblicuas y vistas dinámicas únicamente cuando se soliciten y se realicen.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1850,7 +1850,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías AP y lateral de columna lumbar; documentar cobertura desde unión toracolumbar hasta sacro, numeración de niveles y variantes transicionales. Oblicuas, cono L5-S1 o flexión-extensión [solo si realizadas e indicadas]. Registrar rotación, calidad y limitaciones.",
         "order": 0
       },
       {
@@ -1858,7 +1858,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos vertebrales lumbares conservan altura. Espacios intervertebrales preservados, sin estrechamiento significativo. Articulaciones facetarias y apófisis articulares sin alteraciones. Lordosis lumbar fisiológica. Sin espondilolistesis.",
+        "placeholder": "Alineación y lordosis [ ]; cuerpos vertebrales, altura y corticales [ ]; fractura/acuñamiento [ ]; espacios discales por nivel [ ]; osteofitos, esclerosis y cambios Modic visibles [ ]; articulaciones facetarias [ ]; pars interarticularis [solo si evaluable]; listesis y grado [ ]; articulaciones sacroilíacas [solo si incluidas]; tejidos blandos/viscerales [solo si valorables].",
         "order": 1
       },
       {
@@ -1866,7 +1866,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna lumbar: [Normal / Artrosis / Hernia discal / Estenosis / Escoliosis / Fractura].",
+        "placeholder": "Hallazgos lumbares por nivel [ ]. Espondilolistesis/deformidad/fractura [ ] si demostradas. Numeración y limitaciones [ ].",
         "order": 2
       },
       {
@@ -1874,14 +1874,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica. Considerar RMN si persiste sintomatología radicular.",
+        "placeholder": "Si hay déficit neurológico, sospecha de cauda equina, infección, tumor o fractura oculta, la radiografía no es suficiente; sugerir TC/RM según urgencia y contexto clínico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -1955,7 +1955,7 @@
     "id": "ee08946c-9d41-4c1e-a3ce-ffc64ddb46d8",
     "body_part": "COLUMNA LUMBOSACRA",
     "version": "1.0",
-    "description": "Estudio de columna lumbosacra",
+    "description": "Estudio dirigido de columna lumbar baja, unión lumbosacra y sacro; no asumir evaluación completa de sacroilíacas o pelvis.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1980,7 +1980,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías AP y lateral de región lumbosacra; documentar niveles incluidos, unión L5-S1, sacro visible, numeración y vértebra transicional si existe. Vistas focales/oblicuas [solo si realizadas]. Registrar limitaciones por gas, rotación y superposición.",
         "order": 0
       },
       {
@@ -1988,7 +1988,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación vertebral conservada. Espacios disco L5-S1 preservado. Sacro sin alteraciones. Articulaciones sacroilíacas regulares.",
+        "placeholder": "Alineación lumbar baja y lumbosacra [ ]; altura/corticales de L4-S1 [ ]; espacio L5-S1 [ ]; articulaciones facetarias inferiores [ ]; pars [si evaluable]; sacro y articulaciones sacroilíacas [solo segmentos visibles]; fractura, listesis, lesión focal o cambios degenerativos [ ]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -1996,7 +1996,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna lumbosacra: [Normal / Artrosis / Hernia discal L5-S1 / Espondilolistesis / Fractura / Sacroileítis].",
+        "placeholder": "Hallazgos de la unión lumbosacra [ ], con nivel y grado [ ]. Aclarar estructuras no incluidas o no evaluables.",
         "order": 2
       },
       {
@@ -2004,14 +2004,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Correlacionar con clínica. Si se sospecha fractura sacra, lesión neural, infección o tumor, considerar modalidad avanzada según escenario; no declarar sacroilíacas normales si no se muestran.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -2080,12 +2080,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Costillas (Serie Completa Uni/Bilateral)",
+    "name": "Radiografía de Costillas (Unilateral o Bilateral)",
     "modality": "CR",
     "id": "b47e3489-0a69-4e42-8573-ea5677b91db5",
     "body_part": "COSTILLAS",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Costillas (Serie Completa Uni/Bilateral)",
+    "description": "Serie radiográfica dirigida al hemitórax y arcos costales sintomáticos. No equivale a una serie ósea bilateral completa ni excluye lesión intratorácica.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2110,7 +2110,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Lado [derecho/izquierdo/bilateral]; región de dolor marcada; proyecciones oblicuas dirigidas [ ]; radiografía de tórax PA/AP asociada [sí/no]. Registrar número de vistas, inspiración, limitaciones y si se incluyó el área sintomática.",
         "order": 0
       },
       {
@@ -2118,7 +2118,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arcos costales bilaterales con continuidad cortical conservada. Sin fracturas costales. Escápulas y clavículas sin alteraciones.",
+        "placeholder": "Arcos costales del lado estudiado [números/segmentos]: cortical, fractura aguda o consolidada, desplazamiento y callo [ ]; unión costocondral [si visible]; pleura y pulmón subyacentes [solo si incluidos]; neumotórax/derrame [solo si evaluables]; marcador cutáneo y correlación [ ]. No describir lado no estudiado.",
         "order": 1
       },
       {
@@ -2126,7 +2126,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Costillas: [Normal / Fractura costal / Lesión lítica / Callo costal / Derrame pleural asociado].",
+        "placeholder": "Fractura costal [lado, número, segmento y desplazamiento] / sin fractura identificada en los segmentos incluidos / estudio limitado [ ]. Hallazgos pleuropulmonares visibles [ ].",
         "order": 2
       },
       {
@@ -2134,14 +2134,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "La radiografía puede no detectar fracturas no desplazadas ni lesiones intratorácicas. Si la clínica sugiere complicación torácica, valorar imagen adicional según gravedad; no recomendar TC de rutina.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -4225,12 +4225,12 @@
     "content_source": "template_data"
   },
   {
-    "name": "Histerosalpingografía",
+    "name": "Histerosalpingografía (HSG)",
     "modality": "CR",
     "id": "2bd7920e-6fa6-41a0-875e-12eeae8a3793",
     "body_part": "HISTEROSALPINGOGRAFÍA",
     "version": "1.0",
-    "description": "Estudio de cavidad uterina y permeabilidad tubárica",
+    "description": "Fluoroscopia con contraste transcervical para evaluar canal cervical, cavidad uterina, trompas y dispersión peritoneal. La permeabilidad se describe por lado y solo si se demuestra paso de contraste.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4255,7 +4255,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Indicación [ ]; fecha de última menstruación/fase del ciclo [ ]; exclusión de embarazo según protocolo [ ]; infección pélvica activa/sangrado [ ]; consentimiento y antecedentes de reacción a contraste [ ]. Cateterización cervical [tipo/dispositivo]; contraste yodado hidrosoluble [tipo/volumen]; fluoroscopia durante llenado uterino y tubárico; proyecciones [ ]; maniobras/compresión [ ]; tolerancia, dificultad y limitaciones [ ]. Registrar intravasación o extravasación si ocurre.",
         "order": 0
       },
       {
@@ -4263,7 +4263,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cavidad uterina de morfología normal (triangular/piriforme). Trompas de Falopio bilaterales permeables con derrame peritoneal libre de contraste. Sin sinequias, miomas submucosos ni malformaciones uterinas.",
+        "placeholder": "Canal cervical [ ]; cavidad uterina: forma, contorno, defectos de llenado, sinequias o extravasación [ ]; trompa derecha: opacificación por segmentos, calibre, contorno, dilatación/obstrucción y nivel [ ]; trompa izquierda: idem [ ]; derrame peritoneal libre o loculado por lado [ ]; intravasación venosa/linfática [ ]; reflujo o llenado incompleto [ ]; limitaciones [ ]. No inferir permeabilidad si no hay opacificación y derrame demostrable.",
         "order": 1
       },
       {
@@ -4271,7 +4271,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Histerosalpingografía: [Normal / Permeabilidad bilateral / Obstrucción tubárica / Hidrosálpinx / Sinequias / Hallazgo uterino].",
+        "placeholder": "Cavidad uterina [ ]; permeabilidad tubárica derecha [demostrada/no demostrada/no concluyente]; izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no caracteriza por sí sola el contorno uterino externo para diferenciar todas las anomalías müllerianas.",
         "order": 2
       },
       {
@@ -4279,14 +4279,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con factor masculino y ovulatorio.",
+        "placeholder": "Correlacionar con historia clínica y antecedentes de cirugía/infección. Hallazgo proximal unilateral puede requerir correlación o confirmación adicional según contexto; no indicar tratamiento de infertilidad desde la plantilla.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -4355,12 +4355,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Hombro (AP, Escápula Y y Axilar)",
+    "name": "Radiografía de Hombro (AP y Proyecciones Dirigidas)",
     "modality": "CR",
     "id": "fba69f10-3f15-4a06-820d-fe12433d3819",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Serie completa de hombro",
+    "description": "Radiografía de hombro con proyecciones seleccionadas; Y escapular, axilar, Grashey u otras solo si efectivamente adquiridas.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4385,7 +4385,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Lado [derecho/izquierdo]; proyecciones realizadas [AP neutra/rotación interna/externa, Grashey, Y escapular, axilar, Velpeau]; posición [ ]; motivo de vistas adicionales [ ]; limitaciones por dolor/inmovilización [ ]. No afirmar serie completa si faltan vistas.",
         "order": 0
       },
       {
@@ -4393,7 +4393,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cabeza humeral centrada en cavidad glenoidea. Espacio acromiohumeral conservado. Acromion tipo I/II. Sin calcificaciones en manguito rotador. Escápula y clavícula sin fracturas.",
+        "placeholder": "Alineación glenohumeral en las proyecciones disponibles [ ]; articulación acromioclavicular [ ]; corticales de clavícula distal, acromion, escápula y húmero proximal [ ]; fractura/luxación [ ]; espacio acromiohumeral [solo si medible]; cambios degenerativos/calcificaciones [ ]; tejidos blandos [solo hallazgos visibles]. No clasificar tipo de acromion ni excluir lesión del manguito por radiografía simple.",
         "order": 1
       },
       {
@@ -4401,7 +4401,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hombro: [Normal / Fractura / Luxación / Lesión del manguito rotador / Artrosis / Lesión lítica].",
+        "placeholder": "Hallazgos óseos y articulares del hombro [lado] [ ]. Aclarar si la alineación no puede valorarse por ausencia de proyección adecuada.",
         "order": 2
       },
       {
@@ -4409,14 +4409,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Si persiste sospecha de lesión del manguito, labrum o fractura oculta, considerar ecografía, RM o TC según la pregunta clínica; no recomendar RM automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -5920,7 +5920,7 @@
     "id": "26fda4b0-73b4-45be-a0f7-ab87847abe5c",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "Estudio radiográfico de pelvis en proyección anteroposterior",
+    "description": "Proyección AP de pelvis para evaluación del anillo pélvico y ambas caderas en el campo; no sustituye vistas dirigidas de cadera.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5945,7 +5945,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Proyección AP de pelvis [supino/de pie]; rotación y centrado [ ]; marcador; inclusión de sacro, sínfisis, articulaciones sacroilíacas y caderas [ ]; trauma/embarazo/limitaciones de posicionamiento [ ]. Proyecciones adicionales de cadera [solo si realizadas].",
         "order": 0
       },
       {
@@ -5953,7 +5953,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Anillos pélvicos simétricos y conservados. Articulaciones sacroilíacas regulares. Caderas con relación cefaloacetabular normal. Sin fracturas pélvicas ni de fémures proximales. Simetría de espacios articulares de cadera.",
+        "placeholder": "Anillo pélvico: continuidad de líneas arcuatas, ramas púbicas, sínfisis y sacro visible [ ]; articulaciones sacroilíacas [ ]; caderas derecha e izquierda por separado: alineación, espacio articular, cabeza/cuello femoral y acetábulo [ ]; fractura, diástasis, luxación o lesión focal [ ]; prótesis/material [ ]; partes blandas [si visibles]. En trauma, describir limitaciones por rotación/superposición.",
         "order": 1
       },
       {
@@ -5961,7 +5961,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Pelvis: [Normal / Fractura pélvica / Luxación de cadera / Sacroileítis / Lesión lítica / Artrosis].",
+        "placeholder": "Hallazgos del anillo pélvico y caderas [ ]. Fractura/diástasis/luxación [ ] si demostrada. No excluir lesión sacra o acetabular oculta si la técnica es limitada.",
         "order": 2
       },
       {
@@ -5969,14 +5969,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Si persiste sospecha clínica de fractura de cadera/anillo pélvico con radiografía negativa o limitada, considerar TC o RM según contexto y disponibilidad; no usar esta proyección aislada para descartar fractura oculta.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -6110,12 +6110,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Pie (AP, Lateral y Oblicua)",
+    "name": "Radiografía de Pie (AP, Oblicua y Lateral)",
     "modality": "CR",
     "id": "fe22a51e-7ad6-4e52-a79f-55f0b8df9410",
     "body_part": "PIE",
     "version": "1.0",
-    "description": "Serie completa de pie",
+    "description": "Radiografía del pie con proyecciones AP, oblicua y lateral; carga solo cuando se solicita y se adquiere.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6140,7 +6140,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Lado [derecho/izquierdo]; proyecciones AP, oblicua y lateral [realmente obtenidas]; en carga [sí/no]; marcador; región de interés [ ]; limitaciones por dolor, inmovilización o superposición. Vistas en carga/axiales focales solo si realizadas.",
         "order": 0
       },
       {
@@ -6148,7 +6148,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación de arcos longitudinal y transverso conservada. Articulaciones tarsianas, metatarsofalángicas e interfalángicas con espacios preservados. Sin hallazgos de pie plano, cavo, juanete ni espolón calcáneo significativo.",
+        "placeholder": "Alineación tarsometatarsiana y de Lisfranc [ ]; arcos y alineación global [ ]; corticales de tarso, metatarsianos y falanges [ ]; articulaciones tarsianas, MTF e IF [ ]; fractura, luxación, lesión focal, erosiones y cambios degenerativos [ ]; tejidos blandos/cuerpo extraño [ ]. Ángulo/medición de deformidad solo si técnica adecuada y medido.",
         "order": 1
       },
       {
@@ -6156,7 +6156,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Pie: [Normal / Fractura / Luxación / Hallux valgus / Artrosis / Fascitis plantar].",
+        "placeholder": "Hallazgos del pie [lado], localización y extensión [ ]. Aclarar si la carga no se realizó cuando la pregunta depende de ella.",
         "order": 2
       },
       {
@@ -6164,14 +6164,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Si sospecha de lesión de Lisfranc, fractura oculta o lesión de partes blandas persiste, considerar vistas en carga cuando sean seguras o TC/RM según contexto. No inferir pie plano/cavo ni deformidad funcional desde proyecciones no realizadas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -6630,12 +6630,12 @@
     "content_source": "template_data"
   },
   {
-    "name": "Radiografía de Tobillo (AP, Lateral y Mortise)",
+    "name": "Radiografía de Tobillo (AP, Mortaja y Lateral)",
     "modality": "CR",
     "id": "5ca1e76b-86a2-40a0-b1b8-ab856a4dd474",
     "body_part": "TOBILLO",
     "version": "1.0",
-    "description": "Serie estándar de tobillo (tres proyecciones)",
+    "description": "Serie radiográfica de tobillo con proyecciones AP, mortaja y lateral; evaluar estabilidad y alineación solo en vistas técnicamente adecuadas.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6660,7 +6660,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Lado [derecho/izquierdo]; proyecciones AP, mortaja y lateral [realmente obtenidas]; rotación para mortaja [ ]; carga [sí/no]; marcador; inclusión de tibia/peroné distal y articulación tibiotalar; limitaciones por dolor o inmovilización.",
         "order": 0
       },
       {
@@ -6668,7 +6668,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Mortaja tibioperonea simétrica. Espacio tibiotalar preservado. Maléolos tibial y peroneo íntegros. Sin fracturas. Tejidos blandos sin derrame significativo.",
+        "placeholder": "Mortaja tibiotalar [congruencia/ensanchamiento]; espacio medial y sindesmosis [solo si medibles]; maléolos y pilón tibial [cortical/fractura/desplazamiento]; astrágalo y domo [ ]; articulación subtalar [si visible]; alineación, derrame/edema de partes blandas y cuerpos extraños [ ]. No declarar estabilidad ligamentaria solo por radiografía simple.",
         "order": 1
       },
       {
@@ -6676,7 +6676,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tobillo: [Normal / Fractura de maléolo / Fractura bimaleolar / Lesión ligamentosa / Artrosis].",
+        "placeholder": "Hallazgos del tobillo [lado], con tipo/localización/desplazamiento de fractura si existe. Alineación de mortaja [ ] en proyecciones disponibles.",
         "order": 2
       },
       {
@@ -6684,14 +6684,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Si sospecha de fractura oculta, lesión osteocondral o lesión sindesmótica persiste, considerar TC/RM o evaluación adicional según mecanismo y clínica. No concluir integridad ligamentaria por radiografía.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -6760,12 +6760,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Tractus Urinario Simple (Con/Sin Preparación) / Riñón-Uréter-Vejiga (KUB)",
+    "name": "Radiografía Simple de Riñones, Uréteres y Vejiga (KUB)",
     "modality": "CR",
     "id": "ae073379-7025-4faa-8b12-c95ff93033bc",
     "body_part": "TRACTO URINARIO",
     "version": "1.0",
-    "description": "Radiografía simple tracto urinario",
+    "description": "Radiografía simple AP de abdomen centrada en el tracto urinario; sensibilidad limitada para cálculos radiolúcidos y por superposición.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6790,7 +6790,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía AP de abdomen [supino/de pie si realizada], centrada en riñones, trayectos ureterales y vejiga; preparación [ ]; marcador; campo anatómico [ ]; calidad y limitaciones por gas, contenido fecal, obesidad o material externo. Proyecciones adicionales [solo si adquiridas].",
         "order": 0
       },
       {
@@ -6798,7 +6798,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones: siluetas [normales / no visualizadas]. Uréteres: no visualizados. Vejiga: [distendida / no]. Litiasis renal/uretral/vesical: [ausente / presente - localización, tamaño]. Calcificaciones otras: [ausentes / presentes].",
+        "placeholder": "Sombras renales y regiones pieloureterales [visibilidad]; calcificaciones radiopacas proyectadas sobre riñones, trayecto ureteral y vejiga [localización, número, tamaño]; calcificaciones extraurinarias/flebolitos [ ]; patrón de gas y carga fecal que limita [ ]; estructuras óseas [ ]; comparación con estudio previo [ ]. No identificar uréteres como normales si no son visibles.",
         "order": 1
       },
       {
@@ -6806,7 +6806,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "KUB: [Normal / Litiasis urinaria / Calcificaciones / Gas intestinal]",
+        "placeholder": "Calcificación radiopaca compatible con cálculo [sitio y tamaño] / no se identifica cálculo radiopaco en el campo evaluado / estudio limitado [ ]. La ausencia de cálculo visible no excluye litiasis.",
         "order": 2
       },
       {
@@ -6814,14 +6814,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Eco renal / Uro-TAC / Urografía excretora si litiasis/obstrucción.",
+        "placeholder": "Si la sospecha clínica persiste o se requiere localizar/medir litiasis con precisión, considerar ecografía o TC sin contraste según escenario; no utilizar KUB aislada para excluir cálculo radiolúcido.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
