@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 420 UUID únicos y activos; los 420 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 420 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 421 UUID únicos y activos; los 421 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 421 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -350,6 +350,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 3. ESR Essentials — *Imaging in colorectal cancer: practice recommendations by ESGAR* (2024): MRI es la técnica más precisa para respuesta, pero near-complete response requiere correlación con endoscopia y evaluación clínica. https://pmc.ncbi.nlm.nih.gov/articles/PMC11364724/
 
 **Límite:** MRI no demuestra respuesta patológica completa; ycT detallado en near-complete es poco fiable; watch-and-wait exige evaluación multimodal y programa estricto.
+
+## Tanda 137 — Ecografía de datación del primer trimestre y TN de 11–14 semanas (US)
+
+**Resultado:** la plantilla `5e70af6b-c85b-40b2-9b62-be876608eb45` queda exclusivamente para datación/viabilidad del primer trimestre mediante CRL, con posición fetal neutra, plano medio-sagital, tres mediciones y consideración de FIV/estudio previo; se eliminan TN y cribado de aneuploidía. Se crea `311abde2-3249-4533-b1a7-b035b3282f9d` para el estudio de 11+0 a 14+0 semanas, con CRL 45–84 mm, técnica estandarizada de translucencia nucal (tres mediciones y mayor valor), anatomía temprana mínima y marcadores adicionales solo si el programa/operador están validados. Se aclara que TN aislada no diagnostica aneuploidía y que esta ecografía no sustituye la morfológica de segundo trimestre. La ecografía transvaginal de embarazo temprano para localización/ectópico permanece separada. Se añade prueba de regresión.
+
+**Fuentes externas contrastadas:**
+1. ISUOG — *Practice Guidelines (updated): performance of 11–14-week ultrasound scan* (2023): ventana 11+0–14+0, CRL 45–84 mm, técnica de TN en plano medio-sagital con feto neutro, tres mediciones y uso de la mayor; evaluación anatómica temprana. https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.26106
+2. ACOG — *Methods for Estimating the Due Date*: CRL es el método más preciso para datación del primer trimestre; plano medio-sagital, posición neutra y media de tres mediciones cuando sea posible; no usar diámetro medio del saco para datar. https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/05/methods-for-estimating-the-due-date
+3. AIUM–ACR–ACOG–SMFM–SRU — *Practice Parameter for Standard Diagnostic Obstetric Ultrasound Examinations*: CRL de primer trimestre como método más preciso y no redatar tras una ecografía previa temprana adecuada. https://onlinelibrary.wiley.com/doi/10.1002/jum.14831
+
+**Límite:** cribado de aneuploidía requiere algoritmo validado y consejería; la ecografía no diagnostica cromosomopatía. La datación no debe reemplazar FIV ni una ecografía previa fiable.
 
 ## Próximas tandas
 
