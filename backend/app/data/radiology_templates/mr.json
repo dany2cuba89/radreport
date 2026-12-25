@@ -5,7 +5,7 @@
     "id": "c907427e-eb5f-49a6-af4a-13470ca39e1b",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "MRCP centrada en el árbol biliar para obstrucción, estenosis, coledocolitiasis o fuga; la caracterización hepática multifásica y la RM pancreática de quistes/IPMN tienen protocolos dedicados.",
+    "description": "Colangio-RM (MRCP) para evaluación no invasiva de conductos biliares y pancreáticos visibles, especialmente dilatación, obstrucción, coledocolitiasis, estenosis o fuga. No sustituye un protocolo hepático dinámico ni una RM pancreática dedicada para caracterización de masas/quistes.",
     "defaults": {},
     "sections": [
       {
@@ -13,7 +13,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "MRCP de vías biliares: T2 3D fuertemente ponderado con reconstrucciones MIP, slab gruesa 2D, T2 axial/coronal, T1 en fase/fuera de fase y DWI/ADC según pregunta. Cobertura de conductos intra/extrahepáticos, colédoco, ampolla y conducto pancreático visible. Contraste IV/dinámicas solo si se requiere caracterizar tumor, inflamación o complicación; no incluir de rutina protocolo hepático gadoxetato ni fases hepatobiliares.",
+        "placeholder": "RM de abdomen superior con secuencias T2 fuertemente ponderadas 2D y/o 3D (MRCP), T2 axial/coronal y T1 en fase/fuera de fase; DWI/ADC según protocolo. Registrar cobertura, calidad respiratoria y artefactos. Documentar contraste IV y secuencias dinámicas solo si la indicación requiere evaluar masa, inflamación, complicación o parénquima; no administrar contraste como requisito de MRCP aislada. Incluir conductos intra/extrahepáticos, confluencia, colédoco distal, ampolla y conducto pancreático visible.",
         "order": 0
       },
       {
@@ -21,7 +21,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Conductos intrahepáticos por segmento, calibre y distribución; colédoco [diámetro], nivel/longitud de estenosis u obstrucción, defecto de llenado compatible con cálculo, amputación, fuga y comunicación con duodeno; vesícula [litiasis/pared], ampolla y conducto pancreático principal solo en lo visible. Describir variante anatómica, ramas no opacificadas y limitaciones. No asignar LI-RADS ni caracterizar quistes/IPMN pancreáticos en este protocolo.",
+        "placeholder": "Describir vesícula (presencia, distensión, litiasis, pared), conductos intrahepáticos por distribución y calibre, confluencia, hepático común y colédoco (diámetro máximo medido y nivel), defecto de señal compatible con cálculo, estenosis (localización/longitud), irregularidad, amputación, fuga/colección y variantes anatómicas. Conducto pancreático principal y ramas solo en segmentos visibles. Distinguir cálculo de flujo/artefacto y consignar segmentos no evaluables; no extrapolar normalidad a conductos no visualizados.",
         "order": 1
       },
       {
@@ -29,7 +29,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "MRCP: [árbol biliar sin dilatación / dilatación biliar con nivel y causa probable / coledocolitiasis / estenosis / fuga / estudio limitado]. Describir conducto pancreático solo si hay hallazgo relevante, sin sustituir RM pancreática dedicada.",
+        "placeholder": "MRCP: [sin dilatación / dilatación con nivel y causa probable / coledocolitiasis / estenosis / fuga / estudio limitado]. Precisar lateralidad/segmento y grado de confianza. Si la causa no se demuestra, indicar obstrucción sin etiología identificada. No asignar LI-RADS ni clasificar quistes pancreáticos desde una MRCP no dedicada.",
         "order": 2
       },
       {
@@ -37,7 +37,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "CPRE si hay obstrucción biliar tratable, colangitis o coledocolitiasis según clínica; ecoendoscopia si lesión ampular/pancreática requiere caracterización. No recomendar seguimiento de IPMN ni comité LI-RADS desde este protocolo; utilizar plantillas pancreática o hepática dedicadas.",
+        "placeholder": "Correlacionar con clínica, laboratorio y ecografía/TC previas. Considerar CPRE cuando exista indicación terapéutica (p. ej., obstrucción tratable/colangitis/coledocolitiasis) y ecoendoscopia ante lesión distal/ampular o cálculo no resuelto. RM hepática o pancreática dedicada si la pregunta excede la colangiografía.",
         "order": 3
       }
     ],
@@ -53,32 +53,15 @@
     "id": "b969d09d-d5e5-42f0-bc5a-be309edcc857",
     "body_part": "ATM",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Articulación Temporomandibular (ATM)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de ATM bilateral con secuencias PD/T1/T2 en boca cerrada y abierta, planos sagital y coronal."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Discos articulares en posición [normal / desplazamiento anterior con o sin reducción] en boca cerrada. Excursión condilar simétrica y adecuada. Sin derrame articular significativo, erosiones, osteofitos ni cambios inflamatorios."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN de ATM: [Normal / Desplazamiento discal con reducción / Desplazamiento sin reducción / Artrosis / Sinovitis / Luxación]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Odontología/maxilofacial; férula oclusal/fisioterapia. Cirugía de ATM si desplazamiento sin reducción sintomático refractario."
-      }
-    },
+    "description": "RM bilateral de articulaciones temporomandibulares para evaluar disco articular, desplazamiento/reducción, derrame y tejidos blandos. La TC/CBCT es superior para caracterización ósea degenerativa; no inferir disco por hallazgos óseos.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de ATM bilateral con bobinas de superficie: planos sagital oblicuo (perpendicular al eje del cóndilo) y coronal, secuencia T1 para anatomía, T2/DP FS para derrame y edema; cine dinámico en apertura-cierre (4-6 fases) para desplazamiento reducible del disco; opcional T1 con contraste si sinovitis o proliferación; reconstrucción 3D si cirugía.",
+        "placeholder": "RM de ambas ATM con bobina adecuada y planos sagital oblicuo y coronal oblicuo corregidos según eje condilar. Adquirir PD o T1 en boca cerrada y abierta para posición/morfología discal; T2 cuando se sospeche derrame. Registrar si se adquirieron ambas posiciones, grado de apertura tolerado, secuencias y limitaciones. Contraste IV solo si se sospecha sinovitis inflamatoria, infección, tumor u otra indicación específica; no es rutinario. No afirmar cine dinámico ni número de fases si no se adquirió.",
         "order": 0
       },
       {
@@ -86,7 +69,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cóndilo mandibular derecho/izquierdo con forma, cortical y médula ósea [normal/alteraciones degenerativas: aplanamiento, osteofitos, subcondral]; disco articular con posición en cierre [normal/desplazado anterior/anterior-medial] y reducción en apertura [sí/no] con bloqueo [sí/no]; morfología [biconvexa/deformada] [...]. Derrame articular [leve/moderado] en T2, sinovitis con realce [sí/no], tejido sinovial/pannus [...]. Traslación condílea [normal/hipomóvil] [mm]; eminencia articular [normal/erosionada]. Musculatura pterigoidea con edema/atrofia [sí/no]; ATM contralateral [hallazgos]. Otros: [artrosis/cirugía previa].",
+        "placeholder": "Por cada ATM: posición y morfología del disco en boca cerrada y abierta, desplazamiento (dirección) y reducción/no reducción si ambas posiciones son diagnósticas; traslación condilar cualitativa y limitación de apertura. Describir derrame en T2, cambios de médula/tejidos retrodiscales y tejidos blandos. Hallazgos óseos visibles (aplanamiento, osteofitos, erosión) con limitación de sensibilidad respecto a CT/CBCT. Documentar asimetría, artefacto y examen incompleto.",
         "order": 1
       },
       {
@@ -94,7 +77,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Trastorno interno de ATM [derecha/izquierda] con desplazamiento discal [anterior] [sin/con reducción] y [sin/con bloqueo] (Wilkes [II-IV]); artrosis [leve/moderada]; sinovitis/derrame [presente]; ATM contralateral [normal/con desplazamiento].",
+        "placeholder": "Hallazgos por separado para ATM derecha e izquierda: [posición discal normal / desplazamiento con reducción / sin reducción / indeterminado], [derrame sí/no si T2 adquirido] y cambios degenerativos visibles. No asignar grado Wilkes si los criterios no están completamente evaluados ni inferir correlación sintomática directa.",
         "order": 2
       },
       {
@@ -102,7 +85,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar hallazgos de disco, cóndilo y tejidos retrodiscales con síntomas, exploración y evaluación odontológica/maxilofacial. La elección de férula, fisioterapia, artrocentesis o cirugía depende de evaluación clínica; no indicar tratamiento ni RM de control con intervalo fijo desde la imagen.",
+        "placeholder": "Correlacionar con síntomas y examen clínico odontológico/maxilofacial. Si la pregunta principal es degeneración ósea, considerar CBCT/CT; la MRI caracteriza disco y tejidos blandos. No indicar férula, fisioterapia, cirugía ni RM de control automáticamente.",
         "order": 3
       }
     ],
@@ -118,32 +101,15 @@
     "id": "f10c7325-3fb9-4035-8797-bca34b975100",
     "body_part": "MANDÍBULA",
     "version": "1.0",
-    "description": "Evaluación dedicada de mandíbula, médula ósea, cortical, espacio masticador y extensión a partes blandas. La ATM se informa en su plantilla específica.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de mandíbula con T1, T2/STIR o T2 FS, DWI/ADC y T1 FS postcontraste cuando esté indicado; planos axial, coronal y sagital, cobertura del cuerpo, ramas, cóndilos y espacios adyacentes. No incluir secuencias dinámicas de apertura-cierre de ATM salvo solicitud específica."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cuerpo, ramas y cóndilos mandibulares: señal medular, lesión focal (localización, dimensiones, patrón lítico/esclerótico/mixto), integridad cortical, reacción perióstica y extensión a partes blandas. Espacio masticador, músculos, glándulas y estructuras neurovasculares adyacentes. Realce y difusión cuando adquiridos. Describir artefactos dentales y limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos mandibulares [sin lesión focal / lesión ...] con extensión [ ]; características [ ]; sin/con compromiso cortical o de partes blandas. La articulación temporomandibular no se caracteriza en este protocolo."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación odontológica/maxilofacial; TC/CBCT si se requiere detalle óseo."
-      }
-    },
+    "description": "RM dirigida a lesión mandibular ósea, medular o de partes blandas adyacentes, para delimitar extensión y relación con espacio masticador/estructuras neurovasculares. No es el estudio inicial universal de toda lesión ósea y no sustituye radiografía/CBCT/CT para detalle cortical y dental.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de mandíbula con T1, T2/STIR o T2 FS, DWI/ADC y T1 FS postcontraste cuando esté indicado; planos axial, coronal y sagital, cobertura del cuerpo, ramas, cóndilos y espacios adyacentes. No incluir secuencias dinámicas de apertura-cierre de ATM salvo solicitud específica.",
+        "placeholder": "RM de región mandibular con cobertura centrada en la lesión y compartimentos adyacentes; T1, T2/STIR o T2 con supresión grasa y DWI/ADC. Añadir T1 con supresión grasa postcontraste IV cuando se necesite caracterizar tumor, infección o extensión inflamatoria. Registrar lado, extensión de cobertura, secuencias, contraste, artefacto por material dental y limitaciones. La selección de secuencias y contraste depende de la pregunta clínica.",
         "order": 0
       },
       {
@@ -151,7 +117,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpo, ramas y cóndilos mandibulares: señal medular, lesión focal (localización, dimensiones, patrón lítico/esclerótico/mixto), integridad cortical, reacción perióstica y extensión a partes blandas. Espacio masticador, músculos, glándulas y estructuras neurovasculares adyacentes. Realce y difusión cuando adquiridos. Describir artefactos dentales y limitaciones.",
+        "placeholder": "Localizar y medir lesión en tres dimensiones; describir señal T1/T2, difusión, patrón de realce si adquirido, márgenes, matriz/señal interna, edema medular, cortical visible y extensión a tejidos blandos. Evaluar espacio masticador, músculos, suelo de boca, glándulas, canal mandibular/paquete neurovascular y ganglios incluidos. Señalar artefacto dental y estructuras no evaluables. No inferir integridad cortical fina cuando el artefacto o la resolución limitan la MRI.",
         "order": 1
       },
       {
@@ -159,7 +125,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos mandibulares [sin lesión focal / lesión ...] con extensión [ ]; características [ ]; sin/con compromiso cortical o de partes blandas. La articulación temporomandibular no se caracteriza en este protocolo.",
+        "placeholder": "Lesión mandibular [localización y dimensiones], con características [descriptivas] y extensión [medular/cortical visible/partes blandas/espacios adyacentes]. Hallazgos [indeterminados/sugestivos] sin asignar histología. Indicar si la extensión está limitada por artefacto o cobertura.",
         "order": 2
       },
       {
@@ -167,7 +133,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación odontológica/maxilofacial. TC/CBCT para detalle cortical y dental; biopsia solo según valoración clínica y radiológica.",
+        "placeholder": "Correlacionar con exploración odontológica/maxilofacial e imágenes previas. Radiografía inicial y CT/CBCT pueden ser necesarios para matriz, cortical y detalle dentoalveolar; MRI complementa la evaluación medular y de partes blandas. Biopsia/derivación según evaluación multidisciplinaria y patrón de imagen.",
         "order": 3
       }
     ],
@@ -183,32 +149,15 @@
     "id": "4485e17c-dbcc-4cf4-aa77-f9428ba73f7d",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "RM de cadera nativa para evaluación ósea, articular, labral y periarticular. La artro-RM requiere una plantilla/procedimiento separado.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de cadera nativa con secuencias T1/T2/PD/STIR en planos axial, coronal y oblicuo. Contraste intravenoso solo si indicado; no incluye artrografía."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cabeza femoral esférica, sin colapso ni lesión subcondral. Cartílago articular y labrum acetabular conservados. Sin derrame articular, necrosis avascular, fractura de estrés ni edema medular. Músculos y tendones periarticulares normales."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN cadera: [Normal / Necrosis avascular / Lesión labral / Artrosis / Derrame o sinovitis / Fractura de estrés / Tumor]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Traumatología. Carga según clínica; artroscopia si lesión labral sintomática. RMN de control si necrosis avascular."
-      }
-    },
+    "description": "RM de cadera nativa sin inyección intraarticular (no artro-RM), para evaluación de médula ósea, articulación, labrum y tejidos periarticulares según indicación. La radiografía suele preceder a la RM en dolor crónico; la selección de RM o artro-RM depende de la pregunta clínica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de cadera unilateral con bobina de superficie: coronal T1 y T2 FS/STIR, axial oblicuo T2/DP FS y sagital oblicuo T1/T2. Contraste intravenoso solo si está indicado para infección, tumor o sinovitis; no incluye inyección intraarticular.",
+        "placeholder": "RM de cadera [derecha/izquierda] nativa con bobina dedicada; secuencias coronal T1 y T2/STIR, axial/axial oblicua y planos orientados a la articulación según protocolo. Registrar cobertura unilateral/bilateral, calidad y artefactos. Contraste IV solo ante sospecha de infección, tumor, sinovitis u otra indicación; no hay contraste intraarticular. Indicar explícitamente que no es artro-RM.",
         "order": 0
       },
       {
@@ -216,7 +165,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cabeza femoral con esfericidad [conservada/aplanada], necrosis avascular [sí/no] con signo de la doble línea [sí/no], colapso [no/sí], edema medular en STIR [sí/no]; fémur proximal sin fractura [no/sí]. Labrum acetabular con desgarro [sí/no, anterosuperior] y quiste paralabral [mm]; cartílago acetabular [grado Outerbridge]; pinzamiento femoroacetabular [CAM/PINCER] con ángulo alfa [grados]; retroversión acetabular [...]. Derrame articular [mm]; sinovitis [sí/no]; cuerpos libres [n]; tendinopatía glútea/iliopsoas [sí/no]; bursitis trocantérica [sí/no]. Hueso subcondral [edema/quiste]; cadera contralateral [...].",
+        "placeholder": "Describir cabeza/cuello femoral y acetábulo: médula ósea, fractura/edema, osteonecrosis y posible colapso; cartílago y espacio articular; labrum solo en la medida evaluable con RM no artrográfica, evitando estadificación no sustentada. Evaluar morfología CAM/PINCER si se dispone de mediciones y contexto, derrame/sinovitis si visible, tendones glúteos/iliopsoas/isquiotibiales, bursas y musculatura. No consignar hallazgos contralaterales fuera de cobertura.",
         "order": 1
       },
       {
@@ -224,7 +173,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión labral [anterior/anterosuperior] y pinzamiento femoroacetabular [tipo] [derecha/izquierda]; necrosis avascular [Estadio ARCO] [no/sí]; artrosis [grados Kellgren-Tönnis]; sinovitis/derrame; fractura [no confirmada].",
+        "placeholder": "RM de cadera [lado]: [hallazgo principal], localización y extensión. Indicar limitaciones para evaluación labral/cartilaginosa en RM no artrográfica. Describir osteonecrosis/fractura si presente y signos de colapso; no asignar estadio si no se cumplen criterios.",
         "order": 2
       },
       {
@@ -232,7 +181,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar lesión labral, morfología femoroacetabular, cartílago y médula ósea con síntomas y exploración. No prescribir fisioterapia, artroscopia ni control de RM con intervalo fijo; si existe sospecha de infección articular, comunicar el hallazgo urgente y correlacionar con evaluación clínica.",
+        "placeholder": "Correlacionar con síntomas, exploración y radiografías previas. En sospecha de lesión labral/impingement, MRI sin contraste o artro-RM pueden ser apropiadas según escenario y protocolo local; no asumir que son equivalentes para toda indicación. Hallazgos de infección o fractura requieren comunicación clínica oportuna. No prescribir cirugía ni control por intervalo fijo.",
         "order": 3
       }
     ],
@@ -248,32 +197,15 @@
     "id": "3aaa2fdb-814a-4f75-a02c-efb7ce465870",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Protocolo rápido para sospecha de isquemia cerebral; MRA/PWI se añaden solo si no retrasan el circuito urgente.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Sistema ventricular: simétrico, calibre normal. Cisternas basales, surcos, fisuras: ampliación [ausente / leve / moderada] (atrofia). Sustancia blanca: sin hiperintensidades T2/FLAIR patológicas / [leucoaraiosis grado X Fazekas / focos desmielinizantes / gliosis]. Sustancia gris: diferenciación conservada. Tronco encefálico, cerebelo, IV ventrículo: normales. Hipófisis: [normal / micro/macroadenoma]. Órbitas: normales. Senos paranasales: aerados. Post-contraste: sin realce meníngeo/parenquimatoso anómalo / realce [meníngeo / nodular / en anillo] en [localización]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN cerebral: [Normal / Atrofia / Desmielinización / Neoplasia / Isquemia / Hemorragia]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Seguimiento 3-6 meses si hallazgo indeterminado. Punción estereotáxica si neoplasia. Angio-RM si vascular."
-      }
-    },
+    "description": "Protocolo abreviado de RM cerebral para sospecha de ictus/isquemia aguda cuando puede realizarse sin retrasar la reperfusión. DWI/ADC y FLAIR permiten caracterizar isquemia; SWI/GRE evalúa productos hemáticos. MRA y perfusión se añaden según selección terapéutica y disponibilidad.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN cerebral 1,5/3 T con bobina de cráneo: T1 sagital, T2 axial, FLAIR axial, DWI/ADC, GRE o SWI y, si contraste, T1 axial/coronal/sagital post-gadolinio (0,1 mmol/kg) con supresión grasa; opción de 3D T1 volumétrico. Reconstrucciones multiplanares y evaluación de fosa posterior.",
+        "placeholder": "RM cerebral urgente con DWI y mapas ADC, FLAIR, T2 y secuencia sensible a susceptibilidad (SWI o GRE/T2*); T1 según protocolo. Registrar hora de inicio/última vez conocido bien, hora del estudio, cobertura, calidad y limitaciones. Añadir MRA intracraneal/cervical y/o perfusión (PWI) solo si responde a la decisión clínica y está disponible sin retrasar tratamiento. Gadolino no es rutinario en protocolo de ictus agudo.",
         "order": 0
       },
       {
@@ -281,7 +213,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima cerebral simétrico, sin lesión aguda en DWI [restricción no/sí]; sustancia blanca con focos T2/FLAIR [número y localización, carga], compatible con [enfermedad de pequeños vasos/gliosis]; atrofia cortical [leve/moderada] con índice de Evans [...]. Ventrículos simétricos, línea media centrada [...]. Post-gadolinio: realce parenquimatoso [sí/no], leptomeníngeo [...], paquimeningeo [...], lesión con necrosis/absceso [...]. Senos venosos y mastoides [...]. Hipófisis, quiasma, ángulos pontocerebelosos [...]; cerebelo y tronco [...]. Calidad limitada por artefacto de movimiento [...].",
+        "placeholder": "Describir presencia, localización, extensión y distribución vascular de restricción en DWI con correlato ADC; señal FLAIR correspondiente y posible discordancia DWI-FLAIR, sin datar con precisión absoluta. Evaluar hemorragia/microhemorragias en SWI/GRE, edema, efecto de masa y otros hallazgos agudos. Si MRA/PWI se adquirieron, describir oclusión/estenosis y perfusión por separado. Indicar artefactos, lesiones pequeñas/fosa posterior no concluyentes y secuencias no realizadas.",
         "order": 1
       },
       {
@@ -289,7 +221,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sin hallazgos agudos ni lesión captante [confirmado/no valorable]; leucoaraiosis Fazekas [grado]; atrofia cerebral [grado] con escala MTA [grado]; [quiste/fosa posterior] [...].",
+        "placeholder": "[Sin evidencia de infarto agudo en las secuencias diagnósticas / infarto agudo] con localización, territorio y extensión aproximada; [presencia/ausencia de hemorragia en secuencia sensible a susceptibilidad]. Señalar limitaciones. Si se realizó, describir mismatch DWI-FLAIR o patrón de perfusión sin convertirlo por sí solo en decisión terapéutica.",
         "order": 2
       },
       {
@@ -297,7 +229,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica y con estudios previos; control con RMN según patología; completar con angio-RM si déficit vascular; evitar gammagrafía si no hay signos focales.",
+        "placeholder": "Comunicación inmediata al equipo de ictus de hallazgos agudos relevantes. No retrasar TC/CTA, reperfusión ni evaluación vascular urgente para completar RM si ello demora la atención. La selección para trombólisis/trombectomía integra hora de inicio, clínica, imagen y protocolos vigentes; no recomendar control rutinario a 3–6 meses desde esta plantilla.",
         "order": 3
       }
     ],
