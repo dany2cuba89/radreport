@@ -1744,3 +1744,28 @@ def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
+
+
+def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    lumbosacral = by_id["ee08946c-9d41-4c1e-a3ce-ffc64ddb46d8"]
+    ribs = by_id["b47e3489-0a69-4e42-8573-ea5677b91db5"]
+    skull = by_id["9afcc4d7-bf5c-43de-8301-e0bf47b0444b"]
+    ceph_lateral = by_id["a8d26dd9-61cb-4d75-8252-dca508094df5"]
+    ceph_pa = by_id["64e71b27-0f8a-4c4b-bf8b-396440500975"]
+    assert "contando desde c2" in lumbosacral["sections"][3]["placeholder"].lower()
+    assert "no recomendar radiografía de rutina" in lumbosacral["sections"][3]["placeholder"].lower()
+    assert "radiografía de tórax suele ser" in ribs["description"].lower()
+    assert "no indicar tc de rutina" in ribs["sections"][3]["placeholder"].lower()
+    assert "no es estudio de elección" in skull["description"].lower()
+    assert "tc sin contraste" in skull["sections"][3]["placeholder"].lower()
+    assert "no predice por sí sola el crecimiento futuro" in ceph_lateral["description"].lower()
+    assert "clase ii/iii" in ceph_lateral["sections"][3]["placeholder"].lower()
+    assert "cbct de baja dosis" in ceph_pa["sections"][3]["placeholder"].lower()
+    assert "no aplicar sna/snb/anb" in ceph_pa["sections"][1]["placeholder"].lower()
+    for item in (lumbosacral, ribs, skull, ceph_lateral, ceph_pa):
+        assert item["is_active"]
+        assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
+        assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
