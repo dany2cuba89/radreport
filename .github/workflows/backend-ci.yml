@@ -31,6 +31,7 @@ jobs:
       LICENSE_PUBLIC_KEY: ci-test
       CORS_ALLOWED_ORIGINS: '["*"]'
       SQL_ECHO: "false"
+      PYTHONPATH: ${{ github.workspace }}/backend
 
     steps:
       - name: Checkout
@@ -90,4 +91,4 @@ jobs:
         run: alembic history
 
       - name: Run backend test suite
-        run: pytest -q
+        run: python -m pytest -q
