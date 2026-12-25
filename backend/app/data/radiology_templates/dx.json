@@ -37,7 +37,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración clínica odontológica. Solicitar proyecciones intraorales dirigidas o CBCT únicamente si la pregunta clínica persiste y el resultado puede modificar el manejo; no recomendar CBCT ni controles seriados de rutina.",
+        "placeholder": "La indicación debe basarse en historia médica y odontológica, examen clínico y revisión de imágenes previas. No usar como cribado de rutina ni repetir por calendario fijo; aplicar ALARA/ALADA y evitar CBCT si la radiografía 2D responde la pregunta clínica. Correlacionar con exploración clínica odontológica. Solicitar proyecciones intraorales dirigidas o CBCT únicamente si la pregunta clínica persiste y el resultado puede modificar el manejo; no recomendar CBCT ni controles seriados de rutina.",
         "order": 3
       }
     ],

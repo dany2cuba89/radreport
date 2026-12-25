@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global reconciliado tras Tanda 153:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 3/425 han completado segunda pasada semántica (PT), 422/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
+**Estado global reconciliado tras Tanda 154:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 8/425 han completado segunda pasada semántica (PT 3, DX 5), 417/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -3310,6 +3310,28 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
+
+## Tanda 154 — Segunda pasada semántica de radiografía dental (DX, 5 plantillas)
+
+**Alcance:** se revisaron las cuatro secciones de las cinco plantillas DX, sin agrupar procedimientos intraorales y panorámicos. La revisión se hizo contra recomendaciones ADA/AAOMR 2026 y recomendaciones pediátricas AAPD 2026.
+
+| UUID | Plantilla | Resultado de la segunda pasada |
+|---|---|---|
+| `252520e0-810c-4b2e-913c-8b553252751b` | Ortopantomografía (Panorámica) | Se ajusta Recomendaciones: indicar tras historia médica/odontológica, examen clínico y revisión de imágenes previas; no usar como cribado rutinario ni repetir por calendario; aplicar ALARA/ALADA y no escalar a CBCT si la imagen 2D responde la pregunta. |
+| `a318c600-0c80-422b-a85c-b1baee8ab841` | Radiografía Periapical Diagnóstica | Sin cambios: conserva técnica periapical dirigida, límites de inferencia pulpar/histológica y CBCT de campo pequeño solo si la evaluación 2D no resuelve una pregunta relevante. |
+| `d99b501b-6241-453f-9736-bf059f314ede` | Radiografía Periapical de Control Endodóntico | Sin cambios: comparación longitudinal reproducible, no declarar curación clínica por imagen aislada, no imponer intervalos fijos y reservar CBCT para preguntas que puedan cambiar la conducta. |
+| `5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9` | Ortopantomografía para Dentición Mixta / Erupción | Sin cambios: selección por desarrollo/indicación individual; no es cefalometría, no diagnostica maloclusión esquelética y no se recomienda repetición automática. |
+| `9a5a150a-9df7-431f-aa7f-80d19dacefed` | Radiografía Interproximal (Bitewing) | Sin cambios: selección según superficies proximales, examen clínico y riesgo individual; no determina cavitación/actividad ni enfermedad periapical y no prescribe intervalos fijos. |
+
+**Pruebas:** se añade `test_tanda_154_dental_radiography_selection_matches_2026_ada_aaomr_guidance`; se conserva la prueba de separación por modalidad y procedimiento de Tanda 114.
+
+**Fuentes externas contrastadas:**
+1. ADA/AAOMR — *Patient Selection for Dental Radiography and Cone-Beam Computed Tomography: Clinical Recommendations* (2026): evaluación clínica previa, revisión de antecedentes e imágenes, selección 2D/3D por escenario; radiografía intraoral como herramienta diagnóstica estándar y CBCT solo cuando la información adicional sea necesaria. https://www.ada.org/resources/ada-library/oral-health-topics/x-rays-radiographs/
+2. ADA — comunicado de publicación de recomendaciones clínicas de selección 2D/3D (5 enero 2026), desarrollado por panel experto y respaldado por AAOMR. https://www.ada.org/about/press-releases/new-recommendations-confirm-dental-x-rays-most-effectively-used-in-moderation
+3. AAPD — *Prescribing Dental Radiographs for Infants, Children, Adolescents, and Individuals with Special Health Care Needs* (revisión 2026): selección según encuentro clínico, edad y etapa de dentición, antecedentes, hallazgos y riesgo. https://www.aapd.org/research/oral-health-policies--recommendations/prescribing-dental-radiographs-for-infants-children-adolescents-and-individuals-with-special-health-care-needs/
+4. FDA — *The Selection of Patients for Dental Radiographic Examinations*: historia, examen y criterio individual antes de prescribir; ALARA. https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/selection-patients-dental-radiographic-examinations
+
+**Estado del ledger:** una plantilla `REVISADA_Y_CORREGIDA_T154`; cuatro `REVISADA_SIN_CAMBIOS_T154`; las cinco siguen `PENDIENTE_VALIDACION_FINAL` y `NO_APROBADA_PARA_LIBERACION`. DX 5/5 con segunda pasada; total acumulado 8/425. Sin cambios de inventario.
 
 ## Tanda 153 — Segunda pasada semántica de PET/CT (PT, 3 plantillas)
 

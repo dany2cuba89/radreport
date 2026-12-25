@@ -1336,3 +1336,22 @@ def test_tanda_153_pet_templates_enforce_quantitative_and_tracer_specific_limits
     assert "proceso uncinado pancreático" in sstr_findings
     assert "krenning adaptada a pet" in sstr_findings
     assert "no son directamente intercambiables" in sstr_impression
+
+
+def test_tanda_154_dental_radiography_selection_matches_2026_ada_aaomr_guidance():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "dx"}
+    panoramic = by_id["252520e0-810c-4b2e-913c-8b553252751b"]
+    periapical = by_id["a318c600-0c80-422b-a85c-b1baee8ab841"]
+    endodontic = by_id["d99b501b-6241-453f-9736-bf059f314ede"]
+    mixed = by_id["5ddfaa18-bd4b-43c9-9f15-b9a73e43ffd9"]
+    bitewing = by_id["9a5a150a-9df7-431f-aa7f-80d19dacefed"]
+
+    pano_recommendations = panoramic["sections"][3]["placeholder"].lower()
+    assert "historia médica y odontológica" in pano_recommendations
+    assert "revisión de imágenes previas" in pano_recommendations
+    assert "no usar como cribado de rutina" in pano_recommendations
+    assert "alara/alada" in pano_recommendations
+    assert "no prescribir tratamiento ni seguimiento fijo" in periapical["sections"][3]["placeholder"].lower()
+    assert "no imponer 6–12 meses" in endodontic["sections"][3]["placeholder"].lower()
+    assert "no recomendar repetición automática" in mixed["sections"][3]["placeholder"].lower()
+    assert "no indicar controles a intervalos fijos" in bitewing["sections"][3]["placeholder"].lower()
