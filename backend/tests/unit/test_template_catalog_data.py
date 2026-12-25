@@ -2085,3 +2085,41 @@ def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_180_carotid_spinal_pulmonary_dacryocystography_and_orbits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    carotid = by_id["547ab5f3-0ed2-4ce9-9042-d946199d6c5b"]
+    spinal = by_id["acf53a02-3acf-4186-a457-a3be38a69fdf"]
+    pulmonary = by_id["028937ff-6ec8-464c-b18f-309450c1673b"]
+    dacryo = by_id["35c73634-6bdb-4203-b87f-a0635e08601b"]
+    orbits = by_id["3afb4410-b56b-46f2-be18-1ef847c58486"]
+
+    carotid_text = " ".join(s["placeholder"] for s in carotid["sections"]).lower()
+    assert "nasect" in carotid_text and "near-occlusion" in carotid_text
+    assert "territorios no estudiados" in carotid["sections"][2]["placeholder"].lower()
+    assert "no es prueba de cribado inicial habitual" in carotid["sections"][3]["placeholder"].lower()
+    spinal_text = " ".join(s["placeholder"] for s in spinal["sections"]).lower()
+    assert "por pedículo y nivel" in spinal_text and "fase venosa" in spinal_text
+    assert "no justifica interrumpir" in spinal["sections"][2]["placeholder"].lower()
+    assert "pedículos relevantes" in spinal["sections"][2]["placeholder"].lower()
+    pulmonary_text = " ".join(s["placeholder"] for s in pulmonary["sections"]).lower()
+    assert "ctep h" in pulmonary_text or "cteph" in pulmonary_text
+    assert "cateterismo derecho" in pulmonary_text
+    assert "gammagrafía v/q" in pulmonary["sections"][3]["placeholder"].lower()
+    dacryo_text = " ".join(s["placeholder"] for s in dacryo["sections"]).lower()
+    assert "drenaje fisiológico" in dacryo["description"].lower()
+    assert "umbral universal" in dacryo["sections"][2]["placeholder"].lower()
+    assert "dacriocistitis aguda" in dacryo["sections"][3]["placeholder"].lower()
+    orbit_text = " ".join(s["placeholder"] for s in orbits["sections"]).lower()
+    assert "radiolúcido" in orbit_text and "ferromagnético" in orbit_text
+    assert "tc de órbitas sin contraste" in orbits["sections"][3]["placeholder"].lower()
+    for item in (carotid, spinal, pulmonary, dacryo, orbits):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
