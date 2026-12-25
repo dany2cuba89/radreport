@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 79):** auditoría en curso. Hay 417 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 105 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 80):** auditoría en curso. Hay 417 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 105 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
