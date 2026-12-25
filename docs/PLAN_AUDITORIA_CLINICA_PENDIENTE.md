@@ -1073,19 +1073,6 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se mantienen cinco plantillas separadas sin splits adicionales: píloro, renal pediátrica, escroto agudo, torsión anexial y trasplante tienen preguntas/protocolos diferenciados. Validación final y liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
 - Fuentes: BMUS/SoR Guidelines for Professional Ultrasound Practice, rev. 8 (2025); AAP Perinatal Urinary Tract Dilation Clinical Report (2025); EAU Paediatric Urology; ACR Acute Onset of Scrotal Pain (2024); ACOG Committee Opinion 783—Adnexal Torsion; AIUM Practice Parameter for Solid Organ Transplants (2024); EAU Renal Transplantation.
 
-
-### Tanda 234 — píloro, tracto urinario pediátrico, torsiones e injerto renal (2026-12-25)
-- Segunda pasada acumulada: **394/430 entradas de auditoría**; pendientes **36/430**. US: **70/106 entradas revisadas**; **36 pendientes**. Catálogo activo: **429 plantillas**.
-- Píloro: se refuerza medición de capa muscular única, longitud de canal, apertura y paso en tiempo real, con edad/peso/prematuridad y piloroespasmo; no diagnosticar por umbral aislado ni retrasar estabilización.
-- Renal/urinaria pediátrica: se explicitan criterios postnatales UTD P1/P2/P3: P1 APD 10–<15 mm o cálices centrales aislados; P2 APD ≥15 mm, cálices periféricos o uréter ≥4 mm en contexto; P3 alteración de parénquima/vejiga/uretra con dilatación. Clasificar por el componente de mayor riesgo. Primera ecografía posnatal >48 h salvo urgencia; actualización AAP 2025.
-- Escroto agudo: se refuerzan posición/eje, seguimiento del cordón hasta canal inguinal, signo del remolino y perfusión arterial/venosa con ajustes de bajo flujo. Flujo conservado o US en primeras horas no excluye torsión parcial/intermitente/precoz.
-- Torsión anexial: se enfatiza signo del remolino, edema/volumen, comparación bilateral y flujo venoso además del arterial; obstrucción venosa puede preceder a pérdida arterial y flujo arterial conservado no excluye. US no predice viabilidad ni debe retrasar cirugía si sospecha clínica alta.
-- Injerto renal: revisión AIUM 2024; arterias múltiples/anastomosis, vasos ilíacos proximal/distal, vena hilio-anastomosis, perfusión intrarrenal por polos, colecciones y comparación basal. RI >0,80 es inespecífico y depende de edad/hemodinámica; no diagnostica rechazo.
-- No se crean registros adicionales; los estudios urgentes de torsión se mantienen separados de escrotal no urgente y TVUS ginecológica.
-- Fuentes: AIUM Pylorus/Abdomen (https://onlinelibrary.wiley.com/doi/10.1002/jum.15874); AAP UTD Clinical Report 2025 (https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2025-071814/202166/Perinatal-Urinary-Tract-Dilation-Recommendations); ACR Acute Scrotal Pain (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=27); ACOG Adnexal Torsion (https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents); AIUM Solid Organ Transplants 2024 (https://onlinelibrary.wiley.com/doi/10.1002/jum.16563).
-- Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
-
-
 ### Tanda 235 — TIPS, EVAR y vigilancia vascular (2026-12-25)
 - Segunda pasada acumulada: **399/430 filas de auditoría**; pendientes **31/430**. US: **75/106 filas revisadas**, **31 pendientes**. Catálogo activo: **429 plantillas** (la fila consolidada de elastografía tiroidea permanece en el registro histórico, no en el catálogo).
 - **TIPS:** muestreo reproducible por segmentos, comparación con basal y cambios clínicos. Se conserva vigilancia Doppler a 4–6 semanas y luego cada 6 meses/si sospecha, según EASL 2025. Doppler no mide el gradiente portosistémico invasivo; sospecha clínica/sonográfica conduce a valoración y venografía con medición invasiva según equipo.
@@ -1096,48 +1083,29 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se mantienen cinco protocolos separados: TIPS, EVAR, FAV, AVG y bypass venoso autógeno representan dispositivos, anatomía y criterios de vigilancia distintos. Validación final y liberación clínica siguen pendientes.
 - Fuentes: EASL Clinical Practice Guidelines on TIPS (2025); ESVS 2024 Abdominal Aorto-Iliac Aneurysm Guidelines; SVS AAA Guidelines; KDOQI Vascular Access Guideline (2019); 2024 ACC/AHA Peripheral Artery Disease Guideline.
 
-
-### Tanda 236 — bypass protésico, mapeo venoso, DASS y TOS arterial (2026-12-25)
-- Segunda pasada acumulada: **404/430 filas de auditoría**; pendientes **26/430**. US: **80/106 filas revisadas**, **26 pendientes**. Catálogo activo: **429 plantillas**; la fila histórica consolidada de elastografía tiroidea no cuenta como plantilla activa.
-- **Bypass infrainguinal protésico:** se refuerza evaluación por segmentos (inflow, anastomosis, conducto y outflow), ABI y comparación basal. ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria ABI+DUS en asintomáticos; no se hereda calendario del bypass autógeno.
-- **Mapeo venoso para bypass:** se documentan continuidad, diámetro, longitud, profundidad, ramas y trombosis; la safena mayor es el conducto preferido en muchos bypass infrainguinales y su mapeo está recomendado en candidatos con CLTI. No convertir 3 mm en umbral universal de aptitud; valorar alternativas si se solicita.
-- **Mapeo preoperatorio de acceso de hemodiálisis:** KDOQI 2019 sugiere ecografía selectiva, especialmente en alto riesgo, no mapeo universal. Se recogen arterias/venas, profundidad, longitud, distensibilidad y drenaje central; no existe diámetro mínimo universal y vasos <2 mm requieren evaluación cuidadosa.
-- **DASS/DHIS:** se refuerza perfusión digital basal y con compresión, presión/índice dedo-brazo y PVR si disponibles; registrar última diálisis/ultrafiltración y enfermedad arterial fija. Flujo retrógrado distal aislado no establece síndrome ni justifica intervención.
-- **TOS arterial:** se precisan maniobras protocolizadas, posición/ángulo, síntomas y recuperación; la compresión posicional aislada puede existir en asintomáticos y no confirma síndrome. CTA/MRA posicional puede definir anatomía cuando la sospecha es significativa.
-- Se mantienen separados bypass protésico/autógeno, mapeo de bypass/mapeo de acceso, DASS y TOS arterial: difieren en conducto, propósito, anatomía y criterios. No se crean registros adicionales.
-- Fuentes: ACC/AHA PAD Guideline 2024; KDOQI Vascular Access Guideline 2019; AIUM Postoperative Hemodialysis Access Ultrasound; ASDIN white paper on HAIDI; Society for Vascular Surgery Thoracic Outlet Syndrome.
-
-
-### Tanda 235 — bypass, mapeo venoso, acceso AV, DASS y TOS arterial (2026-12-25)
-- Segunda pasada acumulada: **404/430 entradas de auditoría**; pendientes **26/430**. US: **80/106 entradas revisadas**; **26 pendientes**. Catálogo activo: **429 plantillas**.
-- Bypass protésico EEII: se detalla inflow, anastomosis proximal, cuerpo, anastomosis distal y outflow con PSV/ratios/ondas y comparación; no extrapolar criterios de injerto venoso autólogo. Vigilancia sistemática de prótesis no tiene la misma evidencia que bypass venoso; no intervalos automáticos. ACC/AHA PAD 2024.
-- Mapeo de vena autóloga EEII: GSV/SSV por niveles, diámetro interno sin compresión, profundidad, continuidad, tributarias, trombo y longitud; no usar diámetro mínimo universal para declarar aptitud.
-- Mapeo preoperatorio FAV/AVG: arteria/vena, diámetro, profundidad, distensibilidad con/sin torniquete, calcificación, trombo, drenaje central y colaterales; no umbral único ni aptitud por un valor aislado. KDOQI 2019.
-- DASS/DHIS: presión digital/DBI y PPG en reposo y con compresión del acceso, flujo arterial distal y correlación sintomática; no diagnosticar ni indicar ligadura por presión aislada.
-- TOS arterial: subclavia/axilar en reposo y posiciones provocadoras graduadas, síntomas, cambios de onda y recuperación. Compresión posicional puede ocurrir en asintomáticos; no diagnosticar síndrome por maniobra positiva aislada. Radiografía/CTA/MRA según sospecha y lesión estructural.
-- No se crean registros adicionales; se mantienen separados bypass protésico/autólogo, mapeo de conducto EEII/acceso AV EESS, DASS y TOS arterial por pregunta y criterios.
-- Fuentes: ACC/AHA PAD 2024 (https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013); KDOQI Vascular Access 2019 (https://www.ajkd.org/article/S0272-6386(19)31137-0/fulltext); SVS Vascular Access guideline (https://vascular.org/clinical-practice-guidelines); ACR TOS imaging (https://acsearch.acr.org/docs/3083064/Narrative/).
-- Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
-
-
-### Tanda 237 — TOS venoso y neurosonografía periférica (2026-12-25)
+### Tanda 236 — vigilancia vascular y neurosonografía (10 plantillas) (2026-12-25)
 - Segunda pasada acumulada: **409/430 filas de auditoría**; pendientes **21/430**. US: **85/106 filas revisadas**, **21 pendientes**. Catálogo activo: **429 plantillas**.
-- **TOS venoso:** se refuerza evaluación en neutro y maniobras protocolizadas, compresión solo donde es anatómicamente posible y documentación de segmentos centrales no valorables. El colapso/reducción de calibre con abducción puede verse en asintomáticos; correlacionar con síntomas, trombosis, colaterales y anatomía. ACR TOS y estándares SVS.
-- **Plexo braquial:** rastreo sistemático de C5–T1 extraforaminales, troncos, divisiones/cordones y ramas accesibles; se explicitan límites de raíces intraforaminales, lesión preganglionar y región retroclavicular. RM y electrodiagnóstico siguen siendo complementarios.
-- **Nervio mediano/túnel carpiano:** CSA en entrada con trazado dentro del epineuro, referencia antebraquial opcional y método reproducible. No usar un corte universal para diagnóstico ni graduar severidad electrofisiológica con US aislada.
-- **Nervio cubital/codo:** rastreo del nervio completo, CSA/diámetro en niveles reproducibles y dinámica de subluxación. AANEM recomienda medir CSA o diámetro para confirmar/localizar neuropatía (nivel B); subluxación aislada no equivale a neuropatía.
-- **Nervio ciático:** se delimita el segmento extrapelviano accesible y los límites por profundidad; no se extrapola a raíces/plexo lumbosacro ni se atribuye síndrome piriforme por proximidad anatómica aislada.
-- Se mantienen separados TOS venoso, TVP convencional de EESS, plexo braquial y nervios mediano/cubital/ciático: difieren en objetivo, territorio y técnica. No se fusionan en una plantilla neuromuscular genérica.
-- Fuentes: ACR Thoracic Outlet Syndrome; SVS Reporting Standards for TOS; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); AANEM Evidence-based Guideline for Ulnar Neuropathy at Elbow (2021); systematic review of median nerve ultrasound (2021).
-
-
-### Tanda 236 — TOS venoso y neurosonología periférica (2026-12-25)
-- Segunda pasada acumulada: **409/430 entradas de auditoría**; pendientes **21/430**. US: **85/106 entradas revisadas**; **21 pendientes**. Catálogo activo: **429 plantillas**.
-- TOS venoso: se refuerza evaluación de trombosis axilosubclavia y limitación de clavícula para compresión/visualización proximal. Maniobras dinámicas solo si seguras; no realizar provocación con trombosis aguda o dolor/congestión severos. Compresión posicional puede ser fisiológica; US negativa no excluye enfermedad central, considerar CTV/MRV/venografía si sospecha alta.
-- Plexo braquial: barrido bilateral comparativo desde ramos extraforaminales C5–T1 por troncos/divisiones/cordones y ramas accesibles; se explicitan límites costoclaviculares, C8/T1 profundo y porción preganglionar, con RM neurografía complementaria.
-- Mediano/túnel carpiano: CSA a nivel pisiforme con trazado dentro epineuro, referencia antebraquial a distancia estandarizada (p. ej. 12 cm) y ratio muñeca/antebrazo solo si validada; no umbral universal ni sustitución automática de EMG.
-- Cubital/codo: CSA/diámetro en epicóndilo y niveles proximal/distal, evaluación dinámica de estabilidad; subluxación aislada puede ser asintomática. AANEM respalda CSA/diámetro para confirmar/localizar neuropatía (nivel B), siempre con clínica.
-- Ciático: evaluación extrapelviana accesible desde región glútea/subglútea hasta muslo posterior/bifurcación; medición solo en niveles reproducibles. Profundidad limita US; no evalúa trayecto intrapélvico/raíces y RM neurografía es superior en segmentos profundos.
-- No se crean registros adicionales; se mantienen separados TOS venoso, plexo braquial y mononeuropatías periféricas por territorio y pregunta clínica.
-- Fuentes: AVF Upper Extremity DVT 2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13141763/); vTOS review (https://pmc.ncbi.nlm.nih.gov/articles/PMC8569271/); Brachial plexus US 2025 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11951253/); AANEM Ulnar Neuropathy US guideline (https://www.aanem.org/docs/default-source/documents/practice/evidence-based-guideline-nm-us-diagnosis-ulnar-neuropathy-elbow.pdf); peripheral nerve US/MR review (https://pmc.ncbi.nlm.nih.gov/articles/PMC10668932/).
+- **Bypass infrainguinal protésico:** evaluación por segmentos (inflow, anastomosis, conducto y outflow), ABI y comparación basal. ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria ABI+DUS en asintomáticos; no se hereda calendario del bypass autógeno.
+- **Mapeo venoso para bypass:** continuidad, diámetro, longitud, profundidad, ramas y trombosis; la safena mayor se mapea en candidatos a bypass por CLTI. No convertir 3 mm en umbral universal de aptitud.
+- **Mapeo preoperatorio de acceso HD:** KDOQI 2019 sugiere ecografía selectiva, especialmente en alto riesgo. Se recogen arterias/venas, profundidad, longitud, distensibilidad y drenaje central; no existe diámetro mínimo universal y vasos <2 mm requieren evaluación cuidadosa.
+- **DASS/DHIS:** perfusión digital basal y con compresión, presión/índice dedo-brazo y PVR si disponibles; registrar última diálisis/ultrafiltración y enfermedad arterial fija. Flujo retrógrado distal aislado no establece síndrome ni justifica intervención.
+- **TOS arterial:** maniobras protocolizadas, posición/ángulo, síntomas y recuperación; la compresión posicional aislada puede existir en asintomáticos y no confirma síndrome. CTA/MRA posicional puede definir anatomía cuando la sospecha es significativa.
+- **TOS venoso:** evaluación en neutro y maniobras protocolizadas, compresión solo donde es anatómicamente posible y documentación de segmentos centrales no valorables. El colapso/reducción de calibre con abducción puede verse en asintomáticos; correlacionar con síntomas, trombosis, colaterales y anatomía.
+- **Plexo braquial:** rastreo sistemático C5–T1 extraforaminal, troncos, divisiones/cordones y ramas accesibles; límites de raíces intraforaminales, lesión preganglionar y región retroclavicular. RM y electrodiagnóstico siguen siendo complementarios.
+- **Nervio mediano/túnel carpiano:** CSA en entrada con trazado dentro del epineuro y método reproducible. No usar corte universal para diagnóstico ni graduar severidad electrofisiológica con US aislada.
+- **Nervio cubital/codo:** rastreo completo, CSA/diámetro en niveles reproducibles y dinámica de subluxación. AANEM recomienda CSA o diámetro para confirmar/localizar neuropatía (nivel B); subluxación aislada no equivale a neuropatía.
+- **Nervio ciático:** segmento extrapelviano accesible y límites por profundidad; no extrapolar a raíces/plexo lumbosacro ni atribuir síndrome piriforme por proximidad anatómica aislada.
+- Se mantienen separados bypass protésico/autógeno, mapeo de bypass/mapeo de acceso, DASS, TOS arterial/venoso, plexo braquial y mononeuropatías por territorio y pregunta clínica. No se crean registros adicionales.
+- Fuentes: ACC/AHA PAD Guideline 2024; KDOQI Vascular Access Guideline 2019; AIUM Postoperative Hemodialysis Access Ultrasound; ASDIN white paper on HAIDI; SVS Reporting Standards for TOS; ACR Thoracic Outlet Syndrome; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); AANEM Ulnar Neuropathy US Guideline (2021).
 - Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+### Tanda 238 — neurosonografía periférica de miembro inferior y ramas radiales (2026-12-25)
+- Segunda pasada acumulada: **414/430 filas de auditoría**; pendientes **16/430**. US: **90/106 filas revisadas**, **16 pendientes**. Catálogo activo: **429 plantillas**.
+- **Nervio fibular común:** rastreo continuo alrededor de cabeza/cuello fibular, medición en corte transversal verdadero para evitar sobreestimación oblicua y búsqueda de ganglión tibiofibular proximal. No usar CSA aislada como umbral universal.
+- **Nervio tibial/túnel tarsiano:** evaluación estructural selectiva, no prueba rutinaria inicial; CSA proximal/intra/distal sin umbral universal y búsqueda de masas/variantes. ACOEM 2026 y AIUM MSK.
+- **Neuroma de Morton:** continuidad neural, maniobra de Mulder con desplazamiento plantar y reproducción de síntomas; diferenciar de bursa intermetatarsiana dorsal, típicamente compresible. Un hallazgo puede ser incidental.
+- **Nervio radial/ramas:** rastreo del surco espiral, bifurcación, rama profunda/interósea posterior por supinador/arcada de Frohse y rama superficial radial; medidas en corte corto verdadero y límites de visualización de ramas pequeñas.
+- **Nervio cutáneo femoral lateral:** trayecto/variantes respecto a EIAS y ligamento inguinal, carácter puramente sensitivo y limitaciones de la ecografía; no visualización/CSA normal no excluye meralgia.
+- Se mantienen cinco protocolos anatómicos diferenciados; no se fusionan en una plantilla genérica de neurosonografía ni se crean variantes por umbral/medición.
+- Fuentes: AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; ACOEM Ankle and Foot Disorders (2026); Sonographic Anatomy of Morton Neuroma (2023); Ultrasound in Radial Neuropathies (2019); LFCN Ultrasound Review (2021).
+
