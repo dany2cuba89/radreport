@@ -8394,19 +8394,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Angiografía por catéter con sustracción digital. Registrar lateralidad, acceso, vasos selectivamente cateterizados (carótida común, interna y/o externa), proyecciones y fases adquiridas. Indicar si se evaluaron segmentos cervicales, intracraneales o ambos; documentar angiografía rotacional/3D solo si se realizó."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Senos cavernoso/petroso/oftálmico: [permeables / trombosis]. Venas oftálmicas: [normales / dilatadas]. Sin fístula carótido-cavernosa / [fístula tipo Barrow]. [Mielografía]: saco dural [normal / compresión / bloqueo nivel X]. Raíces: [visualizadas / adheridas]."
+        "text": "Carótida común derecha/izquierda: [permeable / lesión]. Bifurcación y carótida interna extracraneal: [placa, ulceración, estenosis, oclusión, disección, pseudoaneurisma]; si se cuantifica estenosis aterosclerótica, consignar método NASCET y segmento medido. Carótida externa y ramas: [ ]. Carótida interna intracraneal y circulación distal: [ ] solo si fueron estudiadas. Colaterales, circulación cruzada y fase venosa [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Flebografía/Mielografía: [Normal / Trombosis seno cavernoso / Fístula carótido-cavernosa / Compresión medular-raíz nivel X]"
+        "text": "Arteriografía carotídea [derecha / izquierda / bilateral]: [sin lesión significativa / estenosis con porcentaje NASCET / oclusión / disección / pseudoaneurisma / lesión de carótida externa], especificando segmento y lateralidad. Delimitar los territorios no estudiados."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Embolización fístula. Anticoagulación trombosis. Cirugía descompresiva compresión severa. RMN medular gold standard."
+        "text": "Comunicar oportunamente oclusión aguda, disección, lesión inestable u otro hallazgo urgente al equipo responsable. La indicación de revascularización, tratamiento endovascular o seguimiento requiere integración clínica y decisión especializada; no emitir tratamiento automático."
       }
     },
     "sections": [
@@ -8446,7 +8446,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "export_fallback"
   },
   {
