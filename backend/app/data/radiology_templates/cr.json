@@ -984,19 +984,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de clavícula en proyecciones AP y cefálica inclinada 15-30°."
+        "text": "Radiografía de clavícula [derecha/izquierda] en AP y AP angulada/axial según protocolo; lateralidad y marcador; incluir articulaciones AC/SC solo si el campo las cubre."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Clavícula con continuidad cortical conservada, sin líneas de fractura ni callo óseo. Articulaciones acromioclavicular y esternoclavicular alineadas. Partes blandas normales."
+        "text": "Clavícula por tercios [medial/medio/lateral]: cortical, alineación, acortamiento, desplazamiento, angulación, fractura, callo o lesión focal. Articulación AC/SC solo si está incluida y es evaluable; tejidos blandos solo si hay hallazgo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Clavícula: [Normal / Fractura tercio medio / Fractura distal / Luxación acromioclavicular / Artrosis / Lesión lítica]."
+        "text": "Clavícula: [sin lesión ósea aguda visible / fractura en tercio... con desplazamiento... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Inmovilización con cabestrillo y traumatología si fractura. TAC si fractura conminuta o luxación compleja."
+        "text": "TC si fractura medial compleja, desplazamiento posterior o extensión articular no definida. No afirmar alineación AC/SC si no se incluyeron."
       }
     },
     "sections": [
@@ -1005,7 +1005,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de clavícula en proyecciones AP y cefálica inclinada 15-30°.",
+        "placeholder": "Radiografía de clavícula [derecha/izquierda] en AP y AP angulada/axial según protocolo; lateralidad y marcador; incluir articulaciones AC/SC solo si el campo las cubre.",
         "order": 0
       },
       {
@@ -1013,7 +1013,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Clavícula con continuidad cortical conservada, sin líneas de fractura ni callo óseo. Articulaciones acromioclavicular y esternoclavicular alineadas. Partes blandas normales.",
+        "placeholder": "Clavícula por tercios [medial/medio/lateral]: cortical, alineación, acortamiento, desplazamiento, angulación, fractura, callo o lesión focal. Articulación AC/SC solo si está incluida y es evaluable; tejidos blandos solo si hay hallazgo.",
         "order": 1
       },
       {
@@ -1021,7 +1021,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Clavícula: [Normal / Fractura tercio medio / Fractura distal / Luxación acromioclavicular / Artrosis / Lesión lítica].",
+        "placeholder": "Clavícula: [sin lesión ósea aguda visible / fractura en tercio... con desplazamiento... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -1029,7 +1029,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización con cabestrillo y traumatología si fractura. TAC si fractura conminuta o luxación compleja.",
+        "placeholder": "TC si fractura medial compleja, desplazamiento posterior o extensión articular no definida. No afirmar alineación AC/SC si no se incluyeron.",
         "order": 3
       }
     ],
@@ -3129,19 +3129,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de escápula en proyecciones AP, lateral (Y) y oblicua."
+        "text": "Radiografía de escápula [derecha/izquierda] en AP y lateral/Y escapular; proyecciones realmente obtenidas [ ]; marcador y lateralidad."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cuerpo, acromion, coracoides y glenoide escapulares con corticales íntegras. Sin fracturas ni lesiones líticas. Articulación glenohumeral centrada. Partes blandas normales."
+        "text": "Espina, cuerpo, acromion, coracoides y glenoides según visualización; corticales, alineación, fractura, lesión focal y partes blandas. Articulación glenohumeral solo si está incluida y se puede valorar."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Escápula: [Normal / Fractura de cuerpo/acromion/glenoides / Lesión lítica / Artrosis acromioclavicular]."
+        "text": "Escápula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC si fractura articular compleja. RMN si lesión de manguito o inestabilidad."
+        "text": "TC si fractura compleja, afectación glenoidea o planificación. No excluir lesión articular si la proyección no incluye la glenohumeral."
       }
     },
     "sections": [
@@ -3150,7 +3150,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de escápula en proyecciones AP, lateral (Y) y oblicua.",
+        "placeholder": "Radiografía de escápula [derecha/izquierda] en AP y lateral/Y escapular; proyecciones realmente obtenidas [ ]; marcador y lateralidad.",
         "order": 0
       },
       {
@@ -3158,7 +3158,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpo, acromion, coracoides y glenoide escapulares con corticales íntegras. Sin fracturas ni lesiones líticas. Articulación glenohumeral centrada. Partes blandas normales.",
+        "placeholder": "Espina, cuerpo, acromion, coracoides y glenoides según visualización; corticales, alineación, fractura, lesión focal y partes blandas. Articulación glenohumeral solo si está incluida y se puede valorar.",
         "order": 1
       },
       {
@@ -3166,7 +3166,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Escápula: [Normal / Fractura de cuerpo/acromion/glenoides / Lesión lítica / Artrosis acromioclavicular].",
+        "placeholder": "Escápula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -3174,7 +3174,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC si fractura articular compleja. RMN si lesión de manguito o inestabilidad.",
+        "placeholder": "TC si fractura compleja, afectación glenoidea o planificación. No excluir lesión articular si la proyección no incluye la glenohumeral.",
         "order": 3
       }
     ],
@@ -4039,19 +4039,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de fémur en proyecciones AP y lateral, incluyendo articulaciones de cadera y rodilla."
+        "text": "Radiografía de fémur [derecho/izquierdo] AP y lateral; incluir articulación proximal y distal en las imágenes o documentar si se obtuvieron proyecciones adicionales; marcador y lateralidad."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Diáfisis femoral con corticales íntegras y alineación anatómica. Sin líneas de fractura, lesiones líticas ni reacción perióstica. Cabeza femoral y cóndilos sin alteraciones. Partes blandas normales."
+        "text": "Diáfisis y metáfisis femoral: cortical, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Cabeza/cuello femoral y cóndilos solo si se incluyen en el campo y son evaluables; describir prótesis/material si presente."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Fémur: [Normal / Fractura diafisaria / Fractura proximal / Fractura distal / Lesión lítica / Artrosis de cadera/rodilla]."
+        "text": "Fémur: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Inmovilización y traumatología si fractura. TAC si fractura compleja; RMN si sospecha de lesión oculta."
+        "text": "Si dolor de cadera o rodilla no queda cubierto por el estudio femoral, solicitar proyecciones específicas de la articulación. TC/RM según sospecha de fractura oculta o extensión."
       }
     },
     "sections": [
@@ -4060,7 +4060,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de fémur en proyecciones AP y lateral, incluyendo articulaciones de cadera y rodilla.",
+        "placeholder": "Radiografía de fémur [derecho/izquierdo] AP y lateral; incluir articulación proximal y distal en las imágenes o documentar si se obtuvieron proyecciones adicionales; marcador y lateralidad.",
         "order": 0
       },
       {
@@ -4068,7 +4068,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Diáfisis femoral con corticales íntegras y alineación anatómica. Sin líneas de fractura, lesiones líticas ni reacción perióstica. Cabeza femoral y cóndilos sin alteraciones. Partes blandas normales.",
+        "placeholder": "Diáfisis y metáfisis femoral: cortical, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Cabeza/cuello femoral y cóndilos solo si se incluyen en el campo y son evaluables; describir prótesis/material si presente.",
         "order": 1
       },
       {
@@ -4076,7 +4076,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fémur: [Normal / Fractura diafisaria / Fractura proximal / Fractura distal / Lesión lítica / Artrosis de cadera/rodilla].",
+        "placeholder": "Fémur: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -4084,7 +4084,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización y traumatología si fractura. TAC si fractura compleja; RMN si sospecha de lesión oculta.",
+        "placeholder": "Si dolor de cadera o rodilla no queda cubierto por el estudio femoral, solicitar proyecciones específicas de la articulación. TC/RM según sospecha de fractura oculta o extensión.",
         "order": 3
       }
     ],
@@ -4169,19 +4169,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Canulación del conducto de [Wharton/Stensen] e instilación de contraste yodado bajo fluoroscopia, proyecciones AP y lateral."
+        "text": "Glándula [parótida/submandibular] y lado [ ]; canulación del conducto [Stenon/Wharton]; contraste hidrosoluble [tipo/volumen]; inyección bajo fluoroscopia [ ]; proyecciones y fase posestimulación/evacuación [si realizada]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Conducto glandular de calibre normal, sin dilatación, estenosis ni defectos de repleción. Árbol ductal periférico opacificado de forma homogénea. Sin sialectasias ni litiasis."
+        "text": "Conducto principal y ramas intraglandulares opacificadas; calibre, contorno, estenosis, defectos de repleción/litiasis, sialectasias, extravasación y retención del contraste; tiempo de evacuación solo si medido. Documentar ramas no opacificadas y dificultad de canulación."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Sialografía de [glándula]: [Normal / Sialoductitis / Litiasis / Estenosis ductal / Sialectasias]."
+        "text": "Sialografía: [árbol ductal sin alteración demostrada / estenosis / sialectasias / defecto de repleción / extravasación / estudio no diagnóstico]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ecografía de glándulas salivales. Sialoendoscopia o cirugía si litiasis/estenosis."
+        "text": "Técnica invasiva de uso seleccionado; ecografía suele ser primera evaluación. Correlacionar con síntomas y US/TC/RM; no inferir Sjögren ni etiología autoinmune solo por sialectasias."
       }
     },
     "sections": [
@@ -4190,7 +4190,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Canulación del conducto de [Wharton/Stensen] e instilación de contraste yodado bajo fluoroscopia, proyecciones AP y lateral.",
+        "placeholder": "Glándula [parótida/submandibular] y lado [ ]; canulación del conducto [Stenon/Wharton]; contraste hidrosoluble [tipo/volumen]; inyección bajo fluoroscopia [ ]; proyecciones y fase posestimulación/evacuación [si realizada].",
         "order": 0
       },
       {
@@ -4198,7 +4198,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Conducto glandular de calibre normal, sin dilatación, estenosis ni defectos de repleción. Árbol ductal periférico opacificado de forma homogénea. Sin sialectasias ni litiasis.",
+        "placeholder": "Conducto principal y ramas intraglandulares opacificadas; calibre, contorno, estenosis, defectos de repleción/litiasis, sialectasias, extravasación y retención del contraste; tiempo de evacuación solo si medido. Documentar ramas no opacificadas y dificultad de canulación.",
         "order": 1
       },
       {
@@ -4206,7 +4206,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sialografía de [glándula]: [Normal / Sialoductitis / Litiasis / Estenosis ductal / Sialectasias].",
+        "placeholder": "Sialografía: [árbol ductal sin alteración demostrada / estenosis / sialectasias / defecto de repleción / extravasación / estudio no diagnóstico].",
         "order": 2
       },
       {
@@ -4214,7 +4214,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecografía de glándulas salivales. Sialoendoscopia o cirugía si litiasis/estenosis.",
+        "placeholder": "Técnica invasiva de uso seleccionado; ecografía suele ser primera evaluación. Correlacionar con síntomas y US/TC/RM; no inferir Sjögren ni etiología autoinmune solo por sialectasias.",
         "order": 3
       }
     ],
@@ -4494,19 +4494,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de húmero/brazo en proyecciones AP y lateral, incluyendo hombro y codo."
+        "text": "Radiografía de húmero [derecho/izquierdo] AP y lateral; incluir hombro y codo en ambas proyecciones cuando sea posible; documentar si una articulación queda fuera de campo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Húmero proximal, diáfisis y distal con corticales íntegras y alineación conservada. Sin fracturas, lesiones líticas ni reacción perióstica. Articulaciones glenohumeral y del codo alineadas."
+        "text": "Húmero proximal, diáfisis y distal: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones glenohumeral y del codo solo si se visualizan adecuadamente."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Húmero: [Normal / Fractura proximal / Fractura diafisaria / Fractura distal / Lesión lítica]."
+        "text": "Húmero: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Inmovilización y traumatología si fractura. TAC si fractura articular compleja."
+        "text": "Completar radiografías específicas de hombro/codo si hay dolor localizado o articulación no incluida. TC/RM según hallazgo."
       }
     },
     "sections": [
@@ -4515,7 +4515,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de húmero/brazo en proyecciones AP y lateral, incluyendo hombro y codo.",
+        "placeholder": "Radiografía de húmero [derecho/izquierdo] AP y lateral; incluir hombro y codo en ambas proyecciones cuando sea posible; documentar si una articulación queda fuera de campo.",
         "order": 0
       },
       {
@@ -4523,7 +4523,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Húmero proximal, diáfisis y distal con corticales íntegras y alineación conservada. Sin fracturas, lesiones líticas ni reacción perióstica. Articulaciones glenohumeral y del codo alineadas.",
+        "placeholder": "Húmero proximal, diáfisis y distal: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones glenohumeral y del codo solo si se visualizan adecuadamente.",
         "order": 1
       },
       {
@@ -4531,7 +4531,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Húmero: [Normal / Fractura proximal / Fractura diafisaria / Fractura distal / Lesión lítica].",
+        "placeholder": "Húmero: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -4539,7 +4539,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización y traumatología si fractura. TAC si fractura articular compleja.",
+        "placeholder": "Completar radiografías específicas de hombro/codo si hay dolor localizado o articulación no incluida. TC/RM según hallazgo.",
         "order": 3
       }
     ],
@@ -4550,28 +4550,28 @@
     "content_source": "template_data"
   },
   {
-    "name": "Biopsia Percutánea (TAC / US / RMN guiada) - Órgano / Lesión",
+    "name": "Biopsia Percutánea de Órgano o Lesión (Guiada por Imagen)",
     "modality": "CR",
     "id": "3df016d0-2f95-467b-96e7-73f30cf54f79",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Biopsia percutánea guiada por imagen",
+    "description": "Biopsia percutánea de lesión u órgano bajo guía de TC, ecografía o fluoroscopia; procedimientos transrectales, transvaginales y biopsias mamarias/prostáticas tienen protocolos propios.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Indicación y lesión diana [órgano, segmento, localización, tamaño]; vía percutánea [ ]; guía [TC/US/fluoroscopia]; acceso y trayecto seguro; anestesia/sedación [ ]; aguja [core/FNA/coaxial, calibre]; contraste/planificación [si aplica]; muestras y frascos [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Lesión objetivo: [localización, tamaño, accesibilidad]. Ruta: [transhepática / transpleural / transperitoneal / transglútea / transrectal / transvaginal]. Aguja: [core 18G / fina 22G / aspiración / coaxiales]. Frascos: [X core + Y FNA]. Guiado: [TAC / US / RMN / Fluoroscopía / Fusion]. Complicaciones: [ninguna / neumotórax (X%) / sangrado / fístula biliar / sepsis]. Resultado técnico: [exitoso / parcial / fallido]."
+        "text": "Confirmación de posición de aguja y trayecto; número de cilindros/aspirados; rotulación por sitio; hemostasia/embolización del trayecto [si realizada]; control inmediato de hemorragia, hematoma, neumotórax u otra complicación específica del órgano. No introducir porcentajes universales ni asumir complicación ausente sin control."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Biopsia percutánea: [Exitosa / Complicación: X]. Muestras: [N] frascos a Patología."
+        "text": "Biopsia percutánea: [muestra obtenida / parcial / no completada]; objetivo [ ]; número/tipo de muestras [ ]; complicaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Resultado Patología 3-5 días. Control imagen 24-48h (neumotórax tardío). Re-biopsia si no diagnóstico."
+        "text": "Enviar muestras a anatomía patológica y asegurar concordancia radiológico-patológica. Seguimiento y observación según órgano, vía, comorbilidad y protocolo local; no indicar cirugía ni tratamiento automáticamente."
       }
     },
     "sections": [
@@ -4580,7 +4580,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Indicación y lesión diana [órgano, segmento, localización, tamaño]; vía percutánea [ ]; guía [TC/US/fluoroscopia]; acceso y trayecto seguro; anestesia/sedación [ ]; aguja [core/FNA/coaxial, calibre]; contraste/planificación [si aplica]; muestras y frascos [ ].",
         "order": 0
       },
       {
@@ -4588,7 +4588,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión objetivo: [localización, tamaño, accesibilidad]. Ruta: [transhepática / transpleural / transperitoneal / transglútea / transrectal / transvaginal]. Aguja: [core 18G / fina 22G / aspiración / coaxiales]. Frascos: [X core + Y FNA]. Guiado: [TAC / US / RMN / Fluoroscopía / Fusion]. Complicaciones: [ninguna / neumotórax (X%) / sangrado / fístula biliar / sepsis]. Resultado técnico: [exitoso / parcial / fallido].",
+        "placeholder": "Confirmación de posición de aguja y trayecto; número de cilindros/aspirados; rotulación por sitio; hemostasia/embolización del trayecto [si realizada]; control inmediato de hemorragia, hematoma, neumotórax u otra complicación específica del órgano. No introducir porcentajes universales ni asumir complicación ausente sin control.",
         "order": 1
       },
       {
@@ -4596,7 +4596,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia percutánea: [Exitosa / Complicación: X]. Muestras: [N] frascos a Patología.",
+        "placeholder": "Biopsia percutánea: [muestra obtenida / parcial / no completada]; objetivo [ ]; número/tipo de muestras [ ]; complicaciones [ ].",
         "order": 2
       },
       {
@@ -4604,7 +4604,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Resultado Patología 3-5 días. Control imagen 24-48h (neumotórax tardío). Re-biopsia si no diagnóstico.",
+        "placeholder": "Enviar muestras a anatomía patológica y asegurar concordancia radiológico-patológica. Seguimiento y observación según órgano, vía, comorbilidad y protocolo local; no indicar cirugía ni tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -5534,19 +5534,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de mandíbula en proyecciones AP, lateral y Towne."
+        "text": "Radiografía de mandíbula [derecha/izquierda/bilateral] en AP, oblicuas y/o Towne según indicación; lateralidad, proyecciones obtenidas y limitaciones por superposición dental."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Mandíbula con continuidad cortical íntegra en cuerpo, rama y cóndilos. Sin fracturas, lesiones líticas ni displasia. Articulaciones temporomandibulares simétricas. Piezas dentarias y senos maxilares sin hallazgos agudos."
+        "text": "Sínfisis, cuerpo, ángulo, rama y cóndilo mandibular: continuidad cortical, alineación, fractura, lesión lítica/esclerótica y cambios óseos. ATM solo si la proyección la incluye; dientes/senos maxilares no se consideran evaluados de forma diagnóstica por esta serie."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mandíbula: [Normal / Fractura / Lesión lítica o quiste / Displasia / Artrosis de ATM]."
+        "text": "Mandíbula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC maxilofacial si fractura o lesión ósea compleja. Valoración maxilofacial."
+        "text": "TC maxilofacial para trauma, fractura condilar compleja o planificación; evaluación dental específica según indicación. No inferir normalidad de senos maxilares ni ATM no estudiadas."
       }
     },
     "sections": [
@@ -5555,7 +5555,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de mandíbula en proyecciones AP, lateral y Towne.",
+        "placeholder": "Radiografía de mandíbula [derecha/izquierda/bilateral] en AP, oblicuas y/o Towne según indicación; lateralidad, proyecciones obtenidas y limitaciones por superposición dental.",
         "order": 0
       },
       {
@@ -5563,7 +5563,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Mandíbula con continuidad cortical íntegra en cuerpo, rama y cóndilos. Sin fracturas, lesiones líticas ni displasia. Articulaciones temporomandibulares simétricas. Piezas dentarias y senos maxilares sin hallazgos agudos.",
+        "placeholder": "Sínfisis, cuerpo, ángulo, rama y cóndilo mandibular: continuidad cortical, alineación, fractura, lesión lítica/esclerótica y cambios óseos. ATM solo si la proyección la incluye; dientes/senos maxilares no se consideran evaluados de forma diagnóstica por esta serie.",
         "order": 1
       },
       {
@@ -5571,7 +5571,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mandíbula: [Normal / Fractura / Lesión lítica o quiste / Displasia / Artrosis de ATM].",
+        "placeholder": "Mandíbula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -5579,7 +5579,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC maxilofacial si fractura o lesión ósea compleja. Valoración maxilofacial.",
+        "placeholder": "TC maxilofacial para trauma, fractura condilar compleja o planificación; evaluación dental específica según indicación. No inferir normalidad de senos maxilares ni ATM no estudiadas.",
         "order": 3
       }
     ],
@@ -5794,19 +5794,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de muñeca en proyecciones AP, lateral y oblicua."
+        "text": "Radiografía de muñeca [derecha/izquierda] PA, oblicua y lateral; vistas adicionales de escafoides/puño cerrado/estrés [si indicadas y realizadas]; lateralidad y marcador."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Radio, ulna y huesos del carpo con alineación y corticales conservadas. Espacios articulares radiocarpiano, mediocarpiano y radiocubital distal normales. Sin fracturas ni lesiones líticas. Partes blandas sin tumefacción."
+        "text": "Radio y ulna distales, filas carpianas y bases metacarpianas; alineación radiocarpiana/mediocarpiana, arcos de Gilula, intervalo escafolunar y articulación radiocubital distal si medibles; corticales, fracturas, lesión focal y partes blandas. Señalar proyecciones ausentes o limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Muñeca: [Normal / Fractura de radio distal / Fractura de escafoides / Enfermedad de Kienböck / Artrosis / Inestabilidad del carpo]."
+        "text": "Muñeca: [sin lesión ósea aguda visible / fractura en... / alteración de alineación / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC/RMN si sospecha de fractura oculta o lesión de ligamentos/escafoides. Inmovilización y traumatología si fractura."
+        "text": "Si persiste sospecha de fractura oculta (p. ej. escafoides) con radiografía inicial negativa, inmovilización y control/TC/RM según escenario. Una serie normal no excluye lesión ligamentaria."
       }
     },
     "sections": [
@@ -5815,7 +5815,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de muñeca en proyecciones AP, lateral y oblicua.",
+        "placeholder": "Radiografía de muñeca [derecha/izquierda] PA, oblicua y lateral; vistas adicionales de escafoides/puño cerrado/estrés [si indicadas y realizadas]; lateralidad y marcador.",
         "order": 0
       },
       {
@@ -5823,7 +5823,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Radio, ulna y huesos del carpo con alineación y corticales conservadas. Espacios articulares radiocarpiano, mediocarpiano y radiocubital distal normales. Sin fracturas ni lesiones líticas. Partes blandas sin tumefacción.",
+        "placeholder": "Radio y ulna distales, filas carpianas y bases metacarpianas; alineación radiocarpiana/mediocarpiana, arcos de Gilula, intervalo escafolunar y articulación radiocubital distal si medibles; corticales, fracturas, lesión focal y partes blandas. Señalar proyecciones ausentes o limitaciones.",
         "order": 1
       },
       {
@@ -5831,7 +5831,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Muñeca: [Normal / Fractura de radio distal / Fractura de escafoides / Enfermedad de Kienböck / Artrosis / Inestabilidad del carpo].",
+        "placeholder": "Muñeca: [sin lesión ósea aguda visible / fractura en... / alteración de alineación / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -5839,7 +5839,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC/RMN si sospecha de fractura oculta o lesión de ligamentos/escafoides. Inmovilización y traumatología si fractura.",
+        "placeholder": "Si persiste sospecha de fractura oculta (p. ej. escafoides) con radiografía inicial negativa, inmovilización y control/TC/RM según escenario. Una serie normal no excluye lesión ligamentaria.",
         "order": 3
       }
     ],
@@ -6574,19 +6574,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de pierna en proyecciones AP y lateral, incluyendo rodilla y tobillo."
+        "text": "Radiografía de pierna [derecha/izquierda] AP y lateral; incluir rodilla y tobillo en el campo o documentar si se obtuvieron vistas articulares adicionales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tibia y peroné con corticales íntegras y alineación anatómica. Espacios articulares de rodilla y tobillo conservados. Sin fracturas, lesiones líticas ni tumefacción significativa de partes blandas."
+        "text": "Tibia y peroné por segmentos: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones de rodilla y tobillo, mortaja y sindesmosis solo si están incluidas y son evaluables."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tibia/peroné: [Normal / Fractura tibial / Fractura de peroné / Fractura bimaleolar / Lesión lítica / Síndrome compartimental]."
+        "text": "Pierna: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Inmovilización y traumatología si fractura. TAC si fractura intraarticular; RMN si sospecha de lesión vascular o ligamentosa."
+        "text": "Completar imágenes específicas de rodilla/tobillo si dolor o lesión articular. TC si fractura compleja o extensión articular no definida."
       }
     },
     "sections": [
@@ -6595,7 +6595,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de pierna en proyecciones AP y lateral, incluyendo rodilla y tobillo.",
+        "placeholder": "Radiografía de pierna [derecha/izquierda] AP y lateral; incluir rodilla y tobillo en el campo o documentar si se obtuvieron vistas articulares adicionales.",
         "order": 0
       },
       {
@@ -6603,7 +6603,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tibia y peroné con corticales íntegras y alineación anatómica. Espacios articulares de rodilla y tobillo conservados. Sin fracturas, lesiones líticas ni tumefacción significativa de partes blandas.",
+        "placeholder": "Tibia y peroné por segmentos: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones de rodilla y tobillo, mortaja y sindesmosis solo si están incluidas y son evaluables.",
         "order": 1
       },
       {
@@ -6611,7 +6611,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tibia/peroné: [Normal / Fractura tibial / Fractura de peroné / Fractura bimaleolar / Lesión lítica / Síndrome compartimental].",
+        "placeholder": "Pierna: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -6619,7 +6619,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización y traumatología si fractura. TAC si fractura intraarticular; RMN si sospecha de lesión vascular o ligamentosa.",
+        "placeholder": "Completar imágenes específicas de rodilla/tobillo si dolor o lesión articular. TC si fractura compleja o extensión articular no definida.",
         "order": 3
       }
     ],
@@ -9174,19 +9174,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Canulación del punto lagrimal e instilación de contraste yodado bajo fluoroscopia, proyecciones AP y lateral."
+        "text": "Dacriocistografía [derecha/izquierda/bilateral]; dilatación/canulación del punto lagrimal [superior/inferior]; contraste yodado hidrosoluble de baja osmolaridad [ ]; volumen [ ]; proyecciones/substracción [ ]; imágenes tardías/posición erecta [si realizadas]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Canalículos permeables. Saco lagrimal de calibre normal, sin dilatación ni defectos. Conducto nasolagrimal permeable con paso de contraste a fosa nasal. Sin estenosis ni reflujo."
+        "text": "Puntos y canalículos; saco lagrimal [calibre, contorno, divertículo, defecto]; conducto nasolagrimal [trayecto, estenosis/obstrucción, fuga]; paso del contraste a cavidad nasal y tiempo de evacuación si registrado; reflujo por punto opuesto; lado y nivel de obstrucción."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Dacriocistografía: [Normal / Estenosis canalicular / Obstrucción saco o conducto nasolagrimal / Dacriocistitis / Fístula]."
+        "text": "Dacriocistografía: [permeabilidad demostrada / obstrucción en... / estenosis / divertículo / fuga / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Oftalmología si obstrucción; dacriocistorrinostomía si indicada. TAC si sospecha de masa."
+        "text": "Correlacionar con examen oftalmológico y contexto quirúrgico. TC/RM-dacriocistografía si sospecha traumática, tumoral o anatómica compleja; no usar tiempo fijo universal para definir permeabilidad."
       }
     },
     "sections": [
@@ -9195,7 +9195,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Canulación del punto lagrimal e instilación de contraste yodado bajo fluoroscopia, proyecciones AP y lateral.",
+        "placeholder": "Dacriocistografía [derecha/izquierda/bilateral]; dilatación/canulación del punto lagrimal [superior/inferior]; contraste yodado hidrosoluble de baja osmolaridad [ ]; volumen [ ]; proyecciones/substracción [ ]; imágenes tardías/posición erecta [si realizadas].",
         "order": 0
       },
       {
@@ -9203,7 +9203,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Canalículos permeables. Saco lagrimal de calibre normal, sin dilatación ni defectos. Conducto nasolagrimal permeable con paso de contraste a fosa nasal. Sin estenosis ni reflujo.",
+        "placeholder": "Puntos y canalículos; saco lagrimal [calibre, contorno, divertículo, defecto]; conducto nasolagrimal [trayecto, estenosis/obstrucción, fuga]; paso del contraste a cavidad nasal y tiempo de evacuación si registrado; reflujo por punto opuesto; lado y nivel de obstrucción.",
         "order": 1
       },
       {
@@ -9211,7 +9211,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Dacriocistografía: [Normal / Estenosis canalicular / Obstrucción saco o conducto nasolagrimal / Dacriocistitis / Fístula].",
+        "placeholder": "Dacriocistografía: [permeabilidad demostrada / obstrucción en... / estenosis / divertículo / fuga / estudio limitado].",
         "order": 2
       },
       {
@@ -9219,7 +9219,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Oftalmología si obstrucción; dacriocistorrinostomía si indicada. TAC si sospecha de masa.",
+        "placeholder": "Correlacionar con examen oftalmológico y contexto quirúrgico. TC/RM-dacriocistografía si sospecha traumática, tumoral o anatómica compleja; no usar tiempo fijo universal para definir permeabilidad.",
         "order": 3
       }
     ],
@@ -9490,28 +9490,28 @@
     "content_source": "template_data"
   },
   {
-    "name": "Radiografía de Órbitas",
+    "name": "Radiografía de Órbitas (Indicaciones Seleccionadas / Cribado de Cuerpo Extraño)",
     "modality": "CR",
     "id": "3afb4410-b56b-46f2-be18-1ef847c58486",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Órbitas",
+    "description": "Radiografía simple de órbitas solo para indicaciones seleccionadas; no sustituye CT en trauma ni excluye cuerpos extraños no radiopacos.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de órbitas en proyecciones Caldwell, Waters y lateral."
+        "text": "Radiografía de órbitas [proyecciones obtenidas]; indicación [cribado previo a RM por posible fragmento metálico/otra indicación seleccionada]; lateralidad; antecedentes de trauma/metal [ ]; limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Órbitas simétricas, con contornos óseos conservados. Sin fracturas ni cuerpos extraños radiopacos. Agujeros ópticos simétricos. Senos paranasales vecinos aerados."
+        "text": "Contornos óseos orbitarios visibles; cuerpo extraño radiopaco [localización y tamaño]; calcificación/lesión ósea si visible. La radiografía no evalúa adecuadamente tejidos blandos, nervio óptico, músculos ni excluye cuerpos extraños no radiopacos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Órbitas: [Normal / Fractura orbitaria / Cuerpo extraño / Proptosis / Lesión lítica]."
+        "text": "Órbitas: [cuerpo extraño radiopaco identificado / no se identifica material radiopaco en las proyecciones obtenidas / hallazgo óseo / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC de órbitas sin contraste si trauma o sospecha de cuerpo extraño. RMN/oftalmología para lesiones de partes blandas."
+        "text": "En trauma orbitario, CT sin contraste es preferida; si se sospecha cuerpo extraño metálico, no realizar RM hasta aclararlo. Una radiografía negativa no excluye fragmentos no metálicos ni lesión orbitaria."
       }
     },
     "sections": [
@@ -9520,7 +9520,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de órbitas en proyecciones Caldwell, Waters y lateral.",
+        "placeholder": "Radiografía de órbitas [proyecciones obtenidas]; indicación [cribado previo a RM por posible fragmento metálico/otra indicación seleccionada]; lateralidad; antecedentes de trauma/metal [ ]; limitaciones.",
         "order": 0
       },
       {
@@ -9528,7 +9528,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Órbitas simétricas, con contornos óseos conservados. Sin fracturas ni cuerpos extraños radiopacos. Agujeros ópticos simétricos. Senos paranasales vecinos aerados.",
+        "placeholder": "Contornos óseos orbitarios visibles; cuerpo extraño radiopaco [localización y tamaño]; calcificación/lesión ósea si visible. La radiografía no evalúa adecuadamente tejidos blandos, nervio óptico, músculos ni excluye cuerpos extraños no radiopacos.",
         "order": 1
       },
       {
@@ -9536,7 +9536,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Órbitas: [Normal / Fractura orbitaria / Cuerpo extraño / Proptosis / Lesión lítica].",
+        "placeholder": "Órbitas: [cuerpo extraño radiopaco identificado / no se identifica material radiopaco en las proyecciones obtenidas / hallazgo óseo / estudio limitado].",
         "order": 2
       },
       {
@@ -9544,7 +9544,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC de órbitas sin contraste si trauma o sospecha de cuerpo extraño. RMN/oftalmología para lesiones de partes blandas.",
+        "placeholder": "En trauma orbitario, CT sin contraste es preferida; si se sospecha cuerpo extraño metálico, no realizar RM hasta aclararlo. Una radiografía negativa no excluye fragmentos no metálicos ni lesión orbitaria.",
         "order": 3
       }
     ],
