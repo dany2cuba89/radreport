@@ -2076,32 +2076,15 @@
     "id": "4bf1d297-3d74-4e36-aa08-f9c8b053c79f",
     "body_part": "RECTO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Pélvica - Rectal (TME / MRF / EMVI - Estadificación Cáncer Rectal)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de pelvis con protocolo rectal: T2 alta resolución perpendicular al eje tumoral, difusión y contraste si indicado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Tumor rectal [localización], [longitud], [distancia al margen anal], estadio T [X], N [X]. Margen circumferencial de resección [libre/afectado]. EMVI [positiva/negativa]. Mesorrecto íntegro. Ganglios mesorrectales [número], ilíacos/obturadores [si]. Sin ascitis ni metástasis hepáticas visualizadas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN rectal: [Normal / Adenocarcinoma rectal T X N X, MRF libre o afectado, EMVI + o - / Respuesta completa tras neoadyuvancia]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Comité oncológico digestivo. Cirugía TME o neoadyuvancia según estadio; seguimiento."
-      }
-    },
+    "description": "RM pélvica de estadificación inicial de adenocarcinoma rectal antes de tratamiento neoadyuvante; restadificación/respuesta tiene plantilla dedicada.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN rectal de estadificación: T2 de alta resolución 3D/2D axial perpendicular al eje tumoral y sagital paralelo, T1 pélvico, DWI/ADC y secuencia T2 sin saturación grasa para valorar la fascia mesorrectal; cobertura de promontorio a periné; gel retal u orina para distender el recto si procede. Sin endorrectal de rutina, cortes de 3 mm, sin contraste.",
+        "placeholder": "RM de recto para estadificación basal: T2 alta resolución 2D en tres planos, con axial perpendicular al eje tumoral y coronal paralelo; resolución en plano <1×1 mm, grosor de corte aproximado 3 mm; T1 gran campo para ganglios pélvicos y DWI/ADC según protocolo. Cobertura desde promontorio hasta periné. Sin bobina endorrectal ni distensión rectal de rutina. Registrar calidad y limitaciones.",
         "order": 0
       },
       {
@@ -2109,7 +2092,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor en [tercio superior/medio/inferior] con margen distal al elevador/línea pectínea [mm], longitud [mm], espesor [mm], morfología [ulcerado/semianular], T2 [intermedio/hiperintenso], extensión a través de muscular propia [sí/no], profundidad de invasión mesorrectal [mm], fascia mesorrectal (MRF) [mm, positiva/afectada hacia las 3/6/9/12 h], EMVI [sí/no, vaso de [mm]], ganglios mesorrectales [n, mm, bordes], tumor deposits [sí/no], invasión de elevador del ano/esfínter [sí/no], pared pélvica [sí/no], ganglios iliacos internos [mm]. Estadio [cT3a/b/c/d, cN+]; respuesta tras radioquimioterapia [...]. Huesos y sacro [...].",
+        "placeholder": "Tumor: altura distal (medida desde margen anal y unión anorrectal), longitud, localización circunferencial, morfología y extensión a través de muscular propia (cT); distancia mínima a fascia mesorrectal (MRF; ≤1 mm comprometida), relación con reflexión peritoneal, esfínter/elevador y pared pélvica; EMVI [sí/no]; tumor deposits; ganglios mesorrectales y laterales (tamaño, forma, borde/señal); órganos adyacentes y huesos. Estadio cT/cN solo según hallazgos basales. No incluir respuesta post-neoadyuvante.",
         "order": 1
       },
       {
@@ -2117,7 +2100,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Adenocarcinoma de recto [tercio] cT[N] [MRF positiva/comprometida mm en hora], EMVI [sí/no], tumor deposits; elevador/esfínter [no/sí]; estadio [I-III] TNM; respuesta [TRG] post-neoadyuvancia: [fibrosis/mucina/residuo].",
+        "placeholder": "Adenocarcinoma rectal de novo: [altura/localización], cT [ ], cN [ ], MRF [libre/comprometida ≤1 mm], EMVI [ ], tumor deposits [ ], relación con esfínter/elevador y reflexión peritoneal [ ]. No asignar ycT ni TRG en estudio basal.",
         "order": 2
       },
       {
@@ -2125,7 +2108,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Reestadificación 6-8 semanas tras quimiorradioterapia con el mismo protocolo; TME total si MRF positivo o tumor bajo; watch-and-wait solo en respuesta clínico-radiológica completa con vigilancia estricta; comité tumoral colorrectal.",
+        "placeholder": "Discusión en comité colorrectal para estrategia de tratamiento. No prescribir TME/neoadyuvancia por plantilla; la decisión depende de estadio, localización, factores de riesgo y equipo multidisciplinario. Para evaluación post-neoadyuvante utilizar plantilla específica de restadificación.",
         "order": 3
       }
     ],
@@ -4542,6 +4525,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Derivar a equipo experto en hipotensión intracraneal espontánea/neurointervencionismo. Selección de mielografía dinámica según patrón: SLEC presente suele orientar a CTM/DSM dinámica en decúbito prono; SLEC ausente con sospecha de fístula LCR-venosa orienta a CTM/DSM en decúbito lateral. La mielografía RM con gadolinio intratecal se reserva a situaciones excepcionales tras CTM/DSM negativas y consentimiento informado; no recomendarla de rutina.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM Pélvica Rectal de Restadificación Post-neoadyuvante (Respuesta / ycMRF / ycEMVI)",
+    "modality": "MR",
+    "id": "4c1fc7fa-a233-427d-88f4-2c1f0bc00ee7",
+    "body_part": "RECTO",
+    "version": "1.0",
+    "description": "RM rectal para evaluación de respuesta tras quimiorradioterapia/TNT; requiere comparación con RM basal y evaluación combinada con endoscopia y tacto rectal para decisiones de preservación de órgano.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM rectal post-neoadyuvancia: T2 alta resolución 2D en tres planos, DWI obligatoria (reduced FOV recomendada; FOV amplio si se necesita evaluar estaciones ganglionares pélvicas), ADC y T1 gran campo; microenema preparatorio si tolerado para reducir artefacto DWI. Sin bobina endorrectal ni distensión rectal de rutina; gadolinio no rutinario. Comparar con RM basal [fecha] y documentar tipo/fecha de tratamiento, intervalo, calidad y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Respuesta luminal: respuesta [completa/near-complete/minor residual/major residual], señal T2 del lecho (fibrosis homogénea vs señal tumoral intermedia), focos de restricción en DWI, mucina y extensión residual. Medir altura y longitud incluyendo toda el área fibrosa del lecho. Si hay tumor residual, estimar ycT máximo; si respuesta completa/near-complete, no detallar ycT por baja fiabilidad. MRF [ycMRF−/ycMRF+; ≤1 mm], EMVI [ycEMVI], tumor deposits, ganglios mesorrectales y laterales (cambios de tamaño/señal), esfínter/elevador, pared pélvica y órganos adyacentes. DWI solo ayuda a distinguir ycT0 de ycT+ y no debe graduar ycT en detalle.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM rectal de restadificación: respuesta global [completa / near-complete / tumor residual menor / tumor residual mayor]; mrTRG [si utilizado]; ycMRF [ ], ycEMVI [ ], ganglios [ ], depósitos [ ]. No declarar respuesta clínica completa (cCR) ni respuesta patológica completa (pCR) por RM aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Decisión en comité colorrectal integrando RM, endoscopia y tacto rectal. Watch-and-wait solo tras respuesta clínica completa confirmada por evaluación multimodal y programa de vigilancia estricta. En respuesta near-complete puede considerarse una segunda restadificación a las 6–12 semanas según MDT; no imponer intervalo fijo. La RM no sustituye histología ni determina por sí sola cirugía.",
         "order": 3
       }
     ],
