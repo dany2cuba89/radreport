@@ -178,3 +178,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **CNB estereotáxica vs VAB estereotáxica:** no duplicadas; difieren en dispositivo y volumen/tipo de muestreo. Se explicitó CNB no VAB.
 - **Mamografía postratamiento vs mamografía de cribado:** no duplicadas por indicación y contexto oncológico; puede compartir técnica, pero requiere comparación con basal y cambios terapéuticos.
 - **Defaults heredados:** retirados de las cinco plantillas T202 porque contenían afirmaciones normales prellenadas o recomendaciones no universales; placeholders quedan como guía editable.
+
+
+## Triage de duplicados — Tanda 203
+
+- **Mamografía diagnóstica vs mamografía de cribado:** no duplicadas; indicación, población y flujo BI-RADS distintos. Diagnóstica admite vistas dirigidas/DBT y evaluación de síntomas.
+- **CEM vs DBT/mamografía 2D:** no duplicadas; CEM utiliza contraste yodado IV, imágenes de baja energía y recombinadas que evalúan realce. DBT reconstruye cortes tomográficos sin contraste.
+- **Proyecciones adicionales vs mamografía diagnóstica:** superposición de flujo, no un estudio autónomo de rutina. Se mantiene la plantilla auxiliar para documentación de procedimiento, pero no debe exponerse como orden independiente si el sistema puede asociarla al estudio diagnóstico padre.
+- **Eklund vs mamografía con implantes/cribado:** Eklund es técnica de desplazamiento añadida al examen, no un estudio independiente ni prueba de integridad del implante. Recomendar revisar catálogo/UX para convertirla en variante/proyección de la mamografía con implantes, evitando duplicidad de órdenes.
+- **CNB vs VAB:** no duplicadas; dispositivos y volumen de muestreo diferentes, con indicaciones superpuestas pero no intercambiables.
+- **Defaults heredados:** retirados de las cinco plantillas T203 para evitar normalidad, éxito de procedimiento o integridad protésica preseleccionados.
