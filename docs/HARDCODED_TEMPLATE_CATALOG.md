@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-Estado de la rama `feat/hardcoded-radiology-catalog` tras la Tanda 112: **567 definiciones**, de las cuales **410 están activas** y **157 inactivas**. El catálogo conserva UUID históricos; los registros inactivos no aparecen en el selector de nuevos estudios, pero siguen disponibles para resolver informes anteriores. Las plantillas oficiales son contenido versionado en código, no filas SQL.
+Estado de la rama `feat/hardcoded-radiology-catalog` tras la limpieza preproducción: **410 definiciones**, todas activas. Las 157 plantillas retiradas se eliminaron físicamente de los JSON; sus UUID y motivos de retirada permanecen solo en la auditoría documental. Esta decisión es válida porque la aplicación aún no está en producción y no hay informes reales que dependan de esos UUID. Las plantillas oficiales son contenido versionado en código, no filas SQL.
 
 La aplicación carga los JSON al iniciar. La validación no depende de un total fijo de plantillas: comprueba que el catálogo exista, que los UUID sean únicos y que cada registro mantenga cuatro secciones. Así, las tandas futuras pueden ampliar el catálogo sin dejar obsoleto el cargador.
 
@@ -46,15 +46,14 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
   introduce automáticamente en un informe.
 - `placeholder` contiene la guía de redacción y se muestra solo como ayuda.
 - Para personalizar una plantilla oficial, duplicarla; no editar el catálogo en producción.
-- Las plantillas archivadas o retiradas siguen resolviéndose por UUID al abrir informes
-  antiguos.
+- El catálogo oficial distribuido contiene solo plantillas activas; las retiradas no se conservan como registros inactivos.
 - Los contenidos heredados del export no se consideran validados por el mero hecho de
   estar incluidos en el catálogo.
 
 ## Estado de auditoría clínica
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-En la última actualización de la PR (Tanda 112), 567 UUID únicos aparecen en la documentación de revisión individual y quedan 0 UUID pendientes de cotejo documental. Esto no significa que la auditoría semántica integral de las 410 plantillas activas esté concluida; esa revisión continúa. El contador representa UUID con mención individual en la auditoría, no número de ediciones ni una certificación global.
+Tras eliminar los registros retirados, el catálogo distribuido contiene 410 UUID únicos; los 410 tienen una entrada de revisión individual documentada. Esto no significa que la auditoría semántica integral de las 410 plantillas activas esté concluida; esa revisión continúa. El registro de auditoría conserva referencias históricas únicamente como trazabilidad y no como datos cargados por la aplicación.
 La integración en código no equivale a validación clínica.
 
 Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
