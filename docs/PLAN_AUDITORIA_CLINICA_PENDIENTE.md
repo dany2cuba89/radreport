@@ -208,7 +208,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ### Actualización tras Tanda 159 (2026-12-25)
 - Segunda pasada semántica completa: **25/425**; pendientes: **400/425**.
-- NM: **20/37** completadas y **17/37** pendientes.
+- NM: **17/37** completadas y **20/37** pendientes.
 - T159: renograma dinámico renal y gammagrafía cortical 99mTc-DMSA. Se separan explícitamente los objetivos de perfusión/función/drenaje, se documentan MAG3 frente a DTPA, hidratación, protocolos diuréticos y adquisición postmicción, y se evita diagnosticar obstrucción con T½ aislado. Para DMSA se precisan imágenes a 2–4 h, SPECT selectivo, cálculo de función diferencial según anatomía y distinción de pielonefritis aguda frente a cicatriz (mínimo 6 meses para secuela).
 - Fuentes: SNMMI/EANM diuretic renal scintigraphy (2018), ACR–ACNM–SPR renal scintigraphy practice parameter (revisión publicada 2025) y SNMMI/EANM pediatric DMSA guideline update (2022).
 - Se corrigió la afirmación histórica «Pendientes clínicos por UUID: Ninguno»: el ledger mantiene 400 UUID pendientes de segunda pasada. No se confunden esos pendientes con validación final.
