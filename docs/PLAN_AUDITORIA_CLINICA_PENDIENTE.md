@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 177 (2026-12-25). Segunda pasada semántica: 110/425; pendientes: 315/425. CR: 65/117 completadas; 52/117 pendientes.
+Última actualización: Tanda 178 (2026-12-25). Segunda pasada semántica: 115/425; pendientes: 310/425. CR: 70/117 completadas; 47/117 pendientes.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,8 +11,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **110/425** (PT: 3; DX: 5; NM: 37; CR: 65).
-- Pendientes de segunda pasada semántica: **315/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **115/425** (PT: 3; DX: 5; NM: 37; CR: 70).
+- Pendientes de segunda pasada semántica: **310/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
@@ -384,3 +384,14 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - KUB: se explicita sensibilidad limitada y dependencia de radiopacidad; se reserva su valor principal para comparación/seguimiento de cálculos radiopacos conocidos. Se diferencia de la evaluación inicial de cólico renal, donde TC sin contraste o ecografía según contexto son preferibles.
 - Tórax AP portátil: se documentan posición, rotación, inspiración, penetración y dispositivos; se advierte magnificación cardiomediastínica y menor sensibilidad para derrames/neumotórax pequeños en supino.
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T177; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T177 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 178 (2026-12-25)
+- Segunda pasada semántica completa: **115/425**; pendientes: **310/425**.
+- CR: **70/117** completadas; **47/117** pendientes.
+- Tórax PA/lateral: se separan proyecciones y calidad, y se restringe la medición cardiotorácica a PA adecuada, erecta, inspirada y sin rotación.
+- Tórax apical lordótica: se define como vista complementaria para vértices superpuestos, no para valoración global; se documentan clavículas por encima de ápices y límites basales/mediastínicos.
+- Tórax decúbito: se especifica lado dependiente para derrame y lado sospechoso arriba para neumotórax; se declara limitación para derrame pequeño/loculado y se prioriza ecografía para cuantificación.
+- Tórax inspiración/espiración: se restringe a sospecha seleccionada de atrapamiento/obstrucción; se documenta comparación de volúmenes y se explicita que radiografía normal no excluye cuerpo extraño.
+- Telecardiograma PA: se documenta distancia larga según protocolo (aprox. 180 cm/72 in), criterios técnicos para medición cardiotorácica y límites para inferir función; lateral permanece como estudio separado.
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T178; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; test T178 añadido, no declarado ejecutado.
