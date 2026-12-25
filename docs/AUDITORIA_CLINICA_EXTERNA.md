@@ -278,6 +278,20 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** RM no siempre localiza con precisión la fuga; no confundir hallazgos posoperatorios tempranos con infección sin contexto; PRECISE/PI-RADS no aplican a columna. El uso intratecal de gadolinio no se recomienda rutinariamente.
 
+## Tanda 131 — RM cardíaca (MR)
+
+**Alcance:** cinco plantillas: cardiopatía isquémica/viabilidad, perfusión miocárdica de estrés, miocarditis/inflamación, fenotipo de miocardiopatía y cardiopatía congénita/cuantificación de flujos.
+
+**Resultado:** se confirma que los cinco protocolos no deben combinarse: LGE de infarto/viabilidad no presupone perfusión de estrés; perfusión de primer paso bajo estrés es una adquisición dinámica separada; miocarditis requiere dominios T1 y T2 para criterios Lake Louise revisados; miocardiopatía requiere fenotipo y caracterización tisular sin inferir etiología genética; cardiopatía congénita necesita anatomía y cuantificación de flujos/Qp:Qs solo si las mediciones son válidas. No se modifica el JSON; se añade prueba de regresión que protege la separación y los límites de interpretación.
+
+**Fuentes externas contrastadas:**
+1. Society for Cardiovascular Magnetic Resonance — *Standardized Cardiovascular Magnetic Resonance Imaging Protocols: 2020 Update*: protocolos diferenciados para cardiopatía isquémica, viabilidad, perfusión de estrés, miocardiopatías, inflamación y cardiopatía congénita. https://pmc.ncbi.nlm.nih.gov/articles/PMC7038611/
+2. Ferreira et al. — *Cardiovascular Magnetic Resonance in Nonischemic Myocardial Inflammation: Expert Recommendations* (2018): criterios Lake Louise revisados requieren al menos un marcador T1-based y uno T2-based para evidencia fuerte de inflamación miocárdica. https://www.jacc.org/doi/10.1016/j.jacc.2018.09.072
+3. Society for Cardiovascular Magnetic Resonance — *Guidelines for Reporting Cardiovascular Magnetic Resonance Examinations* (2021): elementos estructurales, funcionales, perfusionales y de caracterización tisular por enfermedad. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+4. SCMR — *Position Paper on Clinical Indications for Cardiovascular Magnetic Resonance* (2020): CMR para anatomía, función y cuantificación de flujo en cardiopatía congénita cuando la ecocardiografía no responde la pregunta. https://pmc.ncbi.nlm.nih.gov/articles/PMC7649060/
+
+**Límite:** no inferir perfusión si no se adquirió; no aplicar Lake Louise si faltan dominios; no calcular Qp/Qs con planos o flujos discordantes; no establecer etiología genética solo por RM.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
