@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 421
-    assert len(ids) == len(set(ids)) == 421
+    assert len(records) == 420
+    assert len(ids) == len(set(ids)) == 420
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 421
+    assert len(records) == 420
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -132,7 +132,7 @@ def test_tanda_94_removed_umbrella_templates_are_absent_and_replacements_remain(
     assert "61e51638-b257-455e-8424-a521504e0296" not in by_id
     for template_id in [
         "de928483-be4b-4be0-a667-39589f5b3306", "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
-        "acf53a02-3acf-4216-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
+        "acf53a02-3acf-4206-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
         "cf8d1d77-42b2-4917-ac71-f12888030d39", "39006ba9-430a-4231-bf07-73255a8b3ab9",
     ]:
         item = by_id[template_id]
@@ -147,7 +147,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
     assert "no inferir fuga venosa" in phallo
-    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4216-a457-a3be38a69fdf"]["sections"]).lower()
+    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4206-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
     assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
@@ -168,7 +168,7 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
         "a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1",
         "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
         "44c0ec85-c107-45bd-b0b4-030b11fee599",
-        "cf0ff502-8a6a-4421-ab12-ba65e32dd63d",
+        "cf0ff502-8a6a-4420-ab12-ba65e32dd63d",
         "c7c9ef86-891f-43f3-8bc7-16cf83ceb66a",
         "c98e4348-63e0-4360-b932-505b838aa283",
         "7128d087-e578-4489-9503-2c182bfe2b6a",
@@ -362,7 +362,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         "d4ee5551-c158-4958-8cc6-725ecf0200ce",
         "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
         "619a4de5-eac0-4674-8049-41e6819f102a",
-        "42144b66-d5f1-4152-a7b0-2b18bcdcf5a8",
+        "42044b66-d5f1-4152-a7b0-2b18bcdcf5a8",
         "404ba098-fbe4-4168-9ff7-f87e746b17d1",
         "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
         "67323a6b-6fc2-483b-8174-d6966cff554d",
@@ -505,7 +505,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "mr": (75, 75),
         "nm": (40, 40),
         "pt": (2, 2),
-        "us": (108, 108),
+        "us": (107, 107),
     }
     for modality, (total, active) in expected.items():
         items = [item for file_modality, item in records if file_modality == modality]
@@ -531,6 +531,21 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_133_generic_scrotal_umbrella_removed_and_urgent_nonurgent_protocols_retained():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
+    assert "8dc117a3-b85d-4b8e-b666-177ae7d4d125" not in by_id
+    nonurgent = by_id["82d7daa2-f751-4fce-a535-7d7c9e6ca697"]
+    urgent = by_id["b8c9d012-4e3f-4a61-9b20-000000000001"]
+
+    assert "no es el protocolo" in nonurgent["description"].lower()
+    assert "varicocele" in nonurgent["name"].lower()
+    assert "no utilizar esta plantilla para escroto agudo" in nonurgent["sections"][1]["placeholder"].lower()
+    assert "urgente" in urgent["name"].lower()
+    assert "no demorar consulta/intervención quirúrgica" in urgent["sections"][0]["placeholder"].lower()
+    assert "flujo arterial conservado no descarta torsión" in urgent["sections"][1]["placeholder"].lower()
 
 
 def test_tanda_132_mr_angiography_and_venography_territories_are_separated():
