@@ -788,3 +788,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Pruebas añadidas para impedir la reintroducción del umbral PI-QUAL inválido y comprobar que la plantilla pélvica no contiene defaults ocultos.
 - Fuentes: ACR Pancreatic Cyst (https://acsearch.acr.org/docs/3127236/Narrative/); ACR Soft Tissue Masses (https://acsearch.acr.org/docs/69434/Narrative/); ACR PI-RADS (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS); ESUR perspectives on prostate MRI in active surveillance 2026 (https://link.springer.com/article/10.1186/s13244-026-02245-0).
 - Validación independiente final y aprobación institucional siguen pendientes; **0/428 aprobadas**.
+
+
+### Tanda 211 — recto, riñón, rodilla, hipófisis y cavidad nasosinusal (2026-12-25)
+- Segunda pasada acumulada: **279/428**; pendientes **149/428**. MR: 43/86 revisadas; 43 pendientes.
+- Recto: actualizada estadificación primaria según consenso ESGAR 2025/2026. Se ajustan categorías cT para invasión del esfínter externo/suelo pélvico, MRF positiva (≤1 mm desde tumor, EMVI o nódulos irregulares), definición cN a nivel paciente con confianza y evaluación de ganglios laterales. Se elimina categoría MRF «amenazada» 1–2 mm; DCE no se recomienda rutinariamente. La plantilla sigue siendo basal y no sustituye restadificación post-neoadyuvante.
+- Riñón: se aclara que Bosniak v2019 se aplica solo a masas quísticas renales completamente caracterizadas y con realce evaluable; no a masas sólidas, quistes incompletamente caracterizados ni suprarrenales.
+- Rodilla: se eliminó el objeto `defaults` que precargaba meniscos/ligamentos normales y prescribía fisioterapia/artroscopia. Se renombró a RM sin contraste IV, protocolo convencional habitual; se aclara que artro-RM directa es procedimiento distinto y que el contraste IV no es rutinario.
+- Hipófisis: se eliminaron defaults prellenados duplicados y se deja la dinámica poscontraste como adquisición selectiva según pregunta (p. ej. sospecha de microadenoma), no universal.
+- Cavidad nasosinusal: se eliminaron defaults prellenados duplicados; se refuerza RM para masa/complicación, y TC para detalle óseo. No usar para rinosinusitis no complicada.
+- No se crearon plantillas nuevas: las variantes de contraste de rodilla no justifican por sí solas una plantilla independiente; RM renal sólida/quística permanece como estudio de caracterización renal con clasificación Bosniak solo en la rama quística.
+- Fuentes: ESGAR 2025/2026 rectal MRI consensus (https://link.springer.com/article/10.1007/s00330-025-12274-w); ACR Sinonasal Disease (https://acsearch.acr.org/docs/69502/Narrative/); ACR Chronic Knee Pain (https://acsearch.acr.org/docs/69432/Narrative/); ACR Neuroendocrine Imaging (https://acsearch.acr.org/docs/69485/Narrative/).
+- Validación independiente final y aprobación institucional permanecen **0/428**.
