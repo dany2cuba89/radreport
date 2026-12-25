@@ -1949,3 +1949,37 @@ def test_tanda_175_small_bowel_mandible_hand_wrist_and_cervical_myelography():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_176_pelvis_foot_knee_patella_and_sacrum_coccyx():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    pelvis = by_id["26fda4b0-73b4-45be-a0f7-ab87847abe5c"]
+    foot = by_id["fe22a51e-7ad6-4e52-a79f-55f0b8df9410"]
+    knee = by_id["8f2c1810-1204-47c2-a6c6-44ee74b31515"]
+    patella = by_id["49b9074c-ab38-4b96-ae88-4c2a2e711aaa"]
+    sacrum = by_id["be64a7d7-ffb2-4f56-96e3-657be8d880e1"]
+
+    pelvis_text = " ".join(s["placeholder"] for s in pelvis["sections"]).lower()
+    assert "no excluye fractura oculta" in pelvis_text
+    assert "trauma pélvico de alta energía" in pelvis["sections"][3]["placeholder"].lower()
+    foot_text = " ".join(s["placeholder"] for s in foot["sections"]).lower()
+    assert "lisfranc" in foot_text and "no forzar apoyo" in foot["sections"][3]["placeholder"].lower()
+    assert "tc sin contraste o rm sin contraste" in foot["sections"][3]["placeholder"].lower()
+    assert "la axial patelofemoral" in knee["description"].lower()
+    assert "no excluir lesión meniscal" in knee["sections"][2]["placeholder"].lower()
+    assert "no forzar flexión" in patella["sections"][0]["placeholder"].lower()
+    assert "tc sin contraste" in patella["sections"][3]["placeholder"].lower()
+    assert "rm sin contraste" in patella["sections"][3]["placeholder"].lower()
+    sacrum_text = " ".join(s["placeholder"] for s in sacrum["sections"]).lower()
+    assert "radiografía no excluye fractura oculta" in sacrum_text
+    assert "trauma pélvico de alta energía" in sacrum["sections"][3]["placeholder"].lower()
+    assert "coccigodinia persistente" in sacrum["sections"][3]["placeholder"].lower()
+    for item in (pelvis, foot, knee, patella, sacrum):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
