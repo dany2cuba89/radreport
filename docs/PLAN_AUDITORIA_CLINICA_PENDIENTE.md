@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 106 (retiro de CT pélvica genérica para estadificación y delimitación de fase única).
+Última actualización: Tanda 107 (separación de Doppler transcraneal general y vigilancia de vasoespasmo en HSA aneurismática).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -17,9 +17,11 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 ## Corregido / revisado
 
+- Tanda 107: se delimita el Doppler transcraneal general frente a la vigilancia seriada de vasoespasmo por HSA aneurismática; fuentes AHA/ASA 2023 y ASH 2020, con prueba específica de no regresión.
+
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–106 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–107 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 106: se inactiva la plantilla genérica CT pelvis para estadificación oncológica/ginecológica/urológica y se limita la plantilla restante a fase postcontraste única y cobertura declarada, con cotejo ACR.
 - Tanda 105: se inactiva la esplenoportografía diagnóstica histórica por punción esplénica y se crea una plantilla de portografía transesplénica contemporánea para acceso/intervención portal, con guía externa y campos de hemostasia/cierre.
 - Tanda 104: se retira el paraguas de angiografía aorto-ilio-femoro-poplítea y se separa el estudio aortoilíaco del runoff de miembro inferior, con referencias ACC/AHA 2024 y ACR y prueba específica.
