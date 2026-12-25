@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 130 (separación de RM posquirúrgica, infección espinal y fuga de LCR).
+Última actualización: Tanda 131 (separación de RM posquirúrgica, infección espinal y fuga de LCR).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 421 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 131: auditoría de cinco protocolos de RM cardíaca (isquemia/viabilidad, perfusión de estrés, miocarditis, miocardiopatías y cardiopatía congénita). Se confirma que son protocolos separados por pregunta clínica; se verifica aplicación de Lake Louise revisado y que Qp/Qs solo se calcule con flujos técnicamente válidos. Sin cambios de plantilla; regresión añadida. Cotejo con SCMR 2020/2021 y criterios Lake Louise 2018.
+
 
 - Tanda 130: se desagrupa RM de columna posquirúrgica en tres protocolos: fibrosis epidural/hernia recidivante, infección espinal (discitis-osteomielitis/absceso epidural) y sospecha de fuga de LCR con mielografía RM no invasiva. Se elimina el control fijo a 6–8 semanas y el uso opcional de mielografía RM intratecal como si fuera rutinario. Fuentes ACR Suspected Spine Infection, ACR Myelography/Cisternography y consenso SIH 2023. +2 plantillas MR.
 
