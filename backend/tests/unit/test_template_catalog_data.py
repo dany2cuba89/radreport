@@ -3947,3 +3947,34 @@ def test_tanda_237_sural_saphenous_sis_hycosy_and_mes_tcd_are_complete():
     assert "no inferir permeabilidad tubárica" in sis_text and "excluir embarazo" in sis_text
     assert "al menos una trompa permeable" in hycosy_text and "espasmo tubárico" in hycosy_text
     assert "al menos 30 min" in mes_text and "≥3 db" in mes_text and "confirmación visual y auditiva" in mes_text
+
+
+
+def test_tanda_237_sural_saphenous_sis_hycosy_and_microembolic_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "3f6a9c12-4d83-4ba5-be37-9c4a8f2d6b13",
+        "4a7b0d23-5e94-4cb6-8f48-0d5b9e3a7c24",
+        "ad7b4fc5-8e96-42a3-bd54-6f0a1c2e3b45",
+        "be8c5d06-9fa7-43b4-ce65-7a1b2d3e4f56",
+        "c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    sural, saphenous, sis, hycosy, mes = [by_id[i] for i in ids]
+    sural_text = " ".join(section["placeholder"] for section in sural["sections"]).lower()
+    saphenous_text = " ".join(section["placeholder"] for section in saphenous["sections"]).lower()
+    sis_text = " ".join(section["placeholder"] for section in sis["sections"]).lower()
+    hycosy_text = " ".join(section["placeholder"] for section in hycosy["sections"]).lower()
+    mes_text = " ".join(section["placeholder"] for section in mes["sections"]).lower()
+    assert "superficial al gastrocnemio" in sural_text and "vena safena menor" in sural_text
+    assert "rama infrapatelar de origen variable" in saphenous_text
+    assert "no evalúa permeabilidad tubárica" in sis_text and "día 10" in sis_text
+    assert "ausencia de spill aislada no confirma obstrucción" in hycosy_text
+    assert "al menos 30 min" in mes_text and "<300 ms" in mes_text and "chirp/moan" in mes_text
