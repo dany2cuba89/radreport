@@ -5,32 +5,15 @@
     "id": "09acd410-0fe5-430a-b53e-548a5e32e045",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Evaluación ductográfica de secreción patológica por el pezón; protocolo y selección del conducto según indicación.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Galactografía con cateterización del conducto galactóforo e instilación de contraste yodado bajo mamografía/fluoroscopia, proyecciones CC/MLO ampliadas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Conducto galactóforo opacificado de calibre normal, sin dilatación, defectos de repleción ni extravasación. Sin masas intracanaliculares. Parénquima mamario sin hallazgos sospechosos asociados."
-      },
-      "Impresión Diagnóstica (BI-RADS)": {
-        "required": true,
-        "text": "Galactografía: Categoría BI-RADS [1-5]: [Normal / Ectasia ductal / Papiloma intraductal / Carcinoma intraductal]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cirugía/patología mamaria si lesión intraductal. Correlación con ecografía y biopsia si sospecha."
-      }
-    },
+    "description": "Galactografía/ductografía selectiva para localización intraductal en casos seleccionados de secreción patológica, habitualmente cuando la evaluación convencional no identifica el origen y MRI no está disponible o está contraindicada. No es estudio inicial de rutina.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Galactografía mediante mamografía tras identificar el orificio ductal que presenta secreción patológica activa. Cateterización cuidadosa del conducto y administración lenta de contraste yodado hidrosoluble según protocolo institucional. Registrar mama, localización del orificio, tolerancia, incidencias y proyecciones obtenidas. No asumir que se puede realizar si no hay secreción que permita identificar el conducto.",
+        "placeholder": "Galactografía selectiva solo tras evaluación clínica y mamaria convencional de secreción patológica y decisión del equipo de mama. Confirmar secreción activa el día del procedimiento y localizar el orificio ductal; no realizar si no puede identificarse/canularse. Registrar lateralidad, conducto, consentimiento, alergia a contraste yodado, lactancia/mastitis, cánula, contraste y volumen, proyecciones, tolerancia e incidencias. Evitar en lactancia o mastitis activa; no utilizar para secreción fisiológica.",
         "order": 0
       },
       {
@@ -38,7 +21,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir conducto opacificado, trayecto, calibre y ramificaciones; consignar defectos de repleción, interrupción/estenosis, irregularidad parietal, ectasia, extravasación o estudio técnicamente incompleto. Localizar el hallazgo por mama y sector. No describir «realce» ni atribuir histología a la imagen ductográfica.",
+        "placeholder": "Describir éxito de canulación y opacificación, trayecto, calibre, ramificaciones y terminación ductal; defecto de repleción, interrupción/obstrucción, ectasia, irregularidad, extravasación o distribución extr ductal. Localizar conducto y segmento. Si no se opacifica adecuadamente, clasificar como técnicamente incompleto/no diagnóstico; no interpretar ausencia de defecto como resultado negativo fiable cuando la canulación fue fallida.",
         "order": 1
       },
       {
@@ -46,7 +29,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumen ductográfico: [sin alteración demostrable / ectasia ductal / defecto de repleción / obstrucción o interrupción / extravasación / estudio no diagnóstico]. Indicar localización y limitaciones. La galactografía por sí sola no establece diagnóstico histológico.",
+        "placeholder": "Galactografía [diagnóstica / técnicamente incompleta / no realizada]. Hallazgo ductal [sin defecto visible / defecto de repleción / obstrucción / ectasia / extravasación], con localización. No atribuir histología ni excluir malignidad por ductografía aislada.",
         "order": 2
       },
       {
@@ -54,7 +37,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con tipo y lateralidad de la secreción, exploración clínica y estudios mamarios convencionales. Si existe hallazgo sospechoso, indicar evaluación adicional o toma de muestra según valoración del equipo de mama; no recomendar cirugía de forma automática.",
+        "placeholder": "La evaluación inicial de secreción patológica se basa en ecografía y mamografía/DBT diagnóstica según edad y contexto; ductografía no es la prueba inicial recomendada por ACR. Considerarla selectivamente si persiste la pregunta de localización, con MRI no disponible/contraindicada. Correlacionar con US/MRI y biopsia dirigida cuando exista diana; no indicar cirugía automáticamente.",
         "order": 3
       }
     ],
@@ -70,32 +53,15 @@
     "id": "be1fb0a1-1d49-4700-b564-44318ba4a7bc",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para Mamografía 3D / Tomosíntesis",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Mamografía 3D/tomosíntesis bilateral con proyecciones CC y MLO, reconstrucciones de 1 mm y revisión sintetizada 2D."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Mamas de composición [A/B/C/D]. Sin masas espiculadas, distorsión arquitectural ni microcalcificaciones sospechosas. Tomosíntesis no añade hallazgos ocultos. Ganglios axilares normales."
-      },
-      "Impresión Diagnóstica (BI-RADS)": {
-        "required": true,
-        "text": "Tomosíntesis mamaria: BI-RADS [0-6]: [Negativo / Hallazgo benigno / Probablemente benigno / Sospechoso / Maligno]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Screening anual/bienal según riesgo (BI-RADS 1-2). Estudio adicional/ecografía si BI-RADS 0; biopsia si BI-RADS 4-5."
-      }
-    },
+    "description": "Mamografía digital con tomosíntesis (DBT) como adquisición complementaria o modalidad de examen mamario, para tamizaje o diagnóstico según indicación explícita. No confundir DBT con mamografía 2D sintetizada ni con CEM.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tomosíntesis mamaria [bilateral/unilateral], indicando motivo (tamizaje o diagnóstico), lateralidad, proyecciones realizadas y si se adquirieron imágenes 2D sintetizadas. Registrar limitaciones técnicas y comparación con estudios previos. Los parámetros de adquisición y reconstrucción dependen del equipo y del protocolo local; no fijar un ángulo o grosor universal.",
+        "placeholder": "DBT mamaria [bilateral/unilateral], indicación [tamizaje/diagnóstica], proyecciones [CC/MLO/otras], lateralidad y uso de imágenes 2D sintetizadas o mamografía 2D convencional. Registrar equipo/protocolo si relevante, limitaciones de posicionamiento, implantes y estudios previos. En diagnóstico, indicar la región de interés y vistas adicionales realizadas; no describir adquisición de vistas adicionales como parte rutinaria de cribado.",
         "order": 0
       },
       {
@@ -103,7 +69,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir composición/densidad mamaria según BI-RADS, simetría, masas, asimetrías, distorsión arquitectural y calcificaciones con localización, morfología y distribución. Indicar si un hallazgo visto en 2D persiste, se caracteriza o se resuelve en tomosíntesis. No utilizar «realce» para hallazgos de tomosíntesis convencional.",
+        "placeholder": "Describir densidad mamaria BI-RADS, masas, asimetrías, distorsión arquitectural y calcificaciones con localización, morfología y distribución. Explicar si el hallazgo persiste, se caracteriza o se resuelve a través de los cortes tomográficos y su correlación con 2D/US. Diferenciar hallazgos de baja energía/2D de DBT; no utilizar terminología de realce ni afirmar evaluación de tejidos no incluidos.",
         "order": 1
       },
       {
@@ -111,7 +77,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Evaluación mamográfica con tomosíntesis: asignar categoría BI-RADS final según hallazgos y evaluación completa; indicar localización y hallazgo dominante. No asignar benignidad ni descartar malignidad solo por la técnica.",
+        "placeholder": "DBT [tamizaje/diagnóstica]: categoría BI-RADS final según evaluación completa y sistema vigente. Indicar hallazgo y localización. Si se requiere evaluación adicional, clasificar como incompleta (BI-RADS 0) y especificar lo pendiente; no inferir benignidad solo por la adquisición tomográfica.",
         "order": 2
       },
       {
@@ -119,7 +85,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Indicar la conducta correspondiente a la categoría BI-RADS final y al contexto clínico, una vez completada la evaluación diagnóstica. No imponer intervalos de seguimiento ni biopsia sin considerar el protocolo BI-RADS vigente y la concordancia radiológica.",
+        "placeholder": "En tamizaje, recomendar continuidad según edad/riesgo y guía local; en diagnóstico, conducta específica según BI-RADS y evaluación completa. DBT y mamografía 2D sintetizada pueden formar parte del mismo examen, pero no son equivalentes a CEM. No imponer ecografía suplementaria solo por densidad sin valorar riesgo y guía vigente.",
         "order": 3
       }
     ],
@@ -135,32 +101,15 @@
     "id": "748df0e9-4e44-49f8-ad9d-1de1f8452923",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Mamografía bilateral de cribado/tamizaje en pacientes asintomáticas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Mamas de densidad [A/B/C/D] (BI-RADS). Simetría parenquimatosa conservada. Sin nódulos, microcalcificaciones sospechosas, asimetrías focales ni distorsión arquitectural. Ganglios axilares no palpables ni aumentados. Piel y pieza subcutánea normales."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "BI-RADS [0-6]: [Negativo / Hallazgo benigno / Probablemente benigno / Sospechoso / Altamente sugestivo de malignidad / Malignidad probada]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Screening anual (BI-RADS 1-2). Correlación ecográfica si mama densa (C/D). Corto plazo 6 meses si BI-RADS 3."
-      }
-    },
+    "description": "Mamografía bilateral de cribado en personas asintomáticas y sin hallazgo clínico que requiera evaluación diagnóstica. No utilizar para síntomas, secreción patológica, hallazgo previo pendiente ni seguimiento diagnóstico.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mamografía bilateral de tamizaje en paciente asintomática, con proyecciones craneocaudal (CC) y mediolateral oblicua (MLO) de ambas mamas. Registrar antecedentes relevantes, estudios previos disponibles, limitaciones de posicionamiento y si existen implantes. Las vistas adicionales corresponden a evaluación diagnóstica, no a la adquisición rutinaria de tamizaje.",
+        "placeholder": "Mamografía bilateral de tamizaje en paciente asintomática, con proyecciones CC y MLO de ambas mamas. Registrar edad/riesgo si pertinente, estudios previos, implantes, limitaciones de posicionamiento y modalidad 2D/DBT. Si durante la anamnesis se identifica síntoma o hallazgo focal, documentar conversión a evaluación diagnóstica en lugar de cerrar como cribado.",
         "order": 0
       },
       {
@@ -168,7 +117,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir densidad mamaria en las categorías BI-RADS vigentes; simetría, masas, asimetrías, distorsión arquitectural y calcificaciones, con localización y comparación con estudios previos. Consignar hallazgos cutáneos, pezón y regiones axilares solo cuando sean visibles y pertinentes. No asumir normalidad en campos no evaluables.",
+        "placeholder": "Describir densidad BI-RADS vigente, simetría, masas, asimetrías, distorsión arquitectural y calcificaciones con localización, morfología, distribución y comparación. Consignar hallazgos cutáneos/pezón/axila solo si visibles y pertinentes. No asumir normalidad en tejido no incluido o no evaluable.",
         "order": 1
       },
       {
@@ -176,7 +125,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mamografía bilateral de tamizaje: [BI-RADS 0: evaluación incompleta / BI-RADS 1: negativa / BI-RADS 2: hallazgos benignos]. Si se identifica una anomalía que requiere caracterización, describirla y solicitar evaluación diagnóstica; no cerrar como tamizaje negativo.",
+        "placeholder": "Mamografía bilateral de cribado: BI-RADS [0 incompleta / 1 negativa / 2 benigna]. Si hay hallazgo que requiere caracterización, BI-RADS 0 y describir región; no usar categorías diagnósticas finales 3–5 como sustituto de completar la evaluación.",
         "order": 2
       },
       {
@@ -184,7 +133,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Indicar continuidad del tamizaje según edad, riesgo individual y guía institucional vigente. En BI-RADS 0, recomendar completar evaluación diagnóstica con las vistas o modalidad apropiadas. En hallazgo sospechoso, completar estudio diagnóstico antes de establecer conducta.",
+        "placeholder": "Recomendar próximo cribado conforme a edad, riesgo individual y política sanitaria vigente, no asumir intervalo anual universal. En BI-RADS 0, completar estudio diagnóstico con vistas dirigidas y/o US. Los hallazgos sospechosos requieren evaluación diagnóstica y eventual biopsia, no seguimiento de cribado.",
         "order": 3
       }
     ],
@@ -200,32 +149,15 @@
     "id": "10238549-36d6-470f-9185-ffaf011ce44d",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Muestreo histológico de hallazgo mamográfico no visible o no accesible por ecografía, guiado por estereotaxia o tomosíntesis.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Procedimiento realizado bajo guía estereotáctica. Muestras obtenidas de la lesión objetivo [localización]. Envío a patología."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Procedimiento completado. Material enviado a anatomía patológica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Resultado de patología en 3-5 días hábiles."
-      }
-    },
+    "description": "Biopsia percutánea mamaria con aguja de corte (core needle biopsy, CNB) guiada por estereotaxia/DBT para hallazgos visibles en mamografía/DBT y no adecuadamente accesibles por US. Diferente de biopsia asistida por vacío (VAB).",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento percutáneo guiado por estereotaxia o tomosíntesis para muestreo histológico de una lesión mamográfica. Registrar lateralidad, localización, sistema y tipo de aguja utilizados (aguja de corte automatizada o dispositivo asistido por vacío), anestesia, número de muestras, incidencias y colocación de marcador si se realiza. La elección del dispositivo depende de la lesión, el acceso y el protocolo del centro; no describirlo como BAAF si se obtienen cilindros histológicos.",
+        "placeholder": "Biopsia percutánea con aguja de corte automatizada (CNB, no VAB) guiada por estereotaxia o DBT. Documentar lesión diana, lateralidad, localización y coordenadas, abordaje, calibre/tipo de aguja, anestesia, número de cilindros, confirmación de posición, marcador y complicaciones. Verificar visualización de la diana en la modalidad de guía antes de proceder. Si la diana son calcificaciones, radiografiar especímenes para confirmar recuperación. Registrar consentimiento, anticoagulantes/antiagregantes y medidas según protocolo; no suspenderlos automáticamente.",
         "order": 0
       },
       {
@@ -233,7 +165,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión diana [calcificaciones/masa/asimetría/distorsión] en mama [D/I], localización y coordenadas de abordaje. Registrar confirmación de la posición de la aguja, número y tipo de muestras, presencia de calcificaciones en radiografía de especímenes cuando corresponda, marcador y posición final, y complicaciones.",
+        "placeholder": "Diana [masa/asimetría/distorsión/calcificaciones] en mama [D/I], localización y BI-RADS prebiopsia. Describir acceso y muestreo, número de cilindros, presencia de calcificaciones en especímenes si corresponde, colocación/posición del clip y complicaciones inmediatas. No afirmar muestreo adecuado solo por el número de cilindros ni anticipar histología.",
         "order": 1
       },
       {
@@ -241,7 +173,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia percutánea mamaria guiada por estereotaxia/DBT [completada/no completada], con muestreo de [lesión] y marcador [colocado/no colocado]. Resultado histopatológico pendiente; la concordancia radiológico-patológica debe documentarse tras recibirlo.",
+        "placeholder": "CNB mamaria guiada por estereotaxia/DBT [completada/no completada], diana [localización]. Histopatología pendiente. Debe realizarse concordancia radiológico-patológica y documentar si el resultado explica el hallazgo.",
         "order": 2
       },
       {
@@ -249,7 +181,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación radiológico-patológica y comunicación del resultado al equipo tratante. Si la muestra es insuficiente o existe discordancia, recomendar nueva toma de muestra o evaluación adicional según revisión multidisciplinaria. No asignar seguimiento definitivo antes de conocer la histología y concordancia.",
+        "placeholder": "Enviar muestras a anatomía patológica y comunicar resultado. Tras histología, documentar concordancia; si muestra insuficiente o resultado discordante, recomendar nueva biopsia (incluida VAB cuando apropiada) o escisión según discusión multidisciplinaria. No fijar plazos de resultado ni conducta quirúrgica automática.",
         "order": 3
       }
     ],
@@ -330,32 +262,15 @@
     "id": "0772e1c4-0d15-481b-b09f-c4409cdb7c27",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para Mamografía Post-Quirúrgica / Post-Radioterapia",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Mamografía bilateral CC/MLO (o unilateral) con proyecciones adicionales si es necesario; comparación con estudios previos."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cambios postquirúrgicos/postradioterapia en mama [derecha/izquierda]: cicatriz, distorsión arquitectural [estable/nueva], calcificaciones distróficas. Sin nódulos de nueva aparición ni microcalcificaciones sospechosas. Piel y pezón sin alteraciones. Ganglios axilares sin adenopatías sospechosas."
-      },
-      "Impresión Diagnóstica (BI-RADS)": {
-        "required": true,
-        "text": "Mamografía post-tratamiento: BI-RADS [1/2/3/4/5]: [Cambios postquirúrgicos estables / Hallazgo sospechoso de recurrencia / Probablemente benigno]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Seguimiento clínico-oncológico. Comparación con previos; biopsia si hallazgo nuevo o sospechoso."
-      }
-    },
+    "description": "Mamografía de vigilancia tras cirugía conservadora y/o radioterapia por cáncer de mama, o evaluación de cambios tras cirugía benigna cuando esté indicada. Debe especificarse contexto; no es una plantilla para cualquier estado postoperatorio ni sustituye evaluación diagnóstica de síntomas.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mamografía [unilateral/bilateral] en paciente con antecedente de [cirugía/radioterapia], indicando fecha y tipo de tratamiento, motivo del control y proyecciones realizadas. Comparar con estudios previos y evaluar el lecho tratado, piel, tejido subcutáneo y región axilar cuando proceda. Añadir tomosíntesis o vistas dirigidas según indicación.",
+        "placeholder": "Mamografía [unilateral/bilateral] por vigilancia tras [cirugía conservadora/mastectomía parcial/radioterapia/escisión benigna], indicar lateralidad, fecha y tipo de tratamiento, fecha de finalización de radioterapia y motivo del estudio. Comparar con mamografía basal postratamiento y estudios previos. Registrar proyecciones estándar, DBT/vistas dirigidas y limitaciones. Si mastectomía total, no asumir que la mama operada requiere mamografía rutinaria; evaluar tejido residual según cirugía y protocolo.",
         "order": 0
       },
       {
@@ -363,7 +278,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir cambios postratamiento por localización: cicatriz, distorsión arquitectural, engrosamiento cutáneo/trabecular, edema, seroma, necrosis grasa y calcificaciones, indicando evolución respecto a estudios previos. Describir cualquier masa, asimetría o calcificación nueva/sospechosa. No asumir que todo cambio postratamiento es benigno.",
+        "placeholder": "Describir por mama y lecho tratado: cicatriz, distorsión, engrosamiento cutáneo/trabecular, edema, seroma, necrosis grasa y calcificaciones, con evolución temporal. Identificar masa nueva, asimetría, distorsión progresiva o calcificaciones sospechosas. Comparar con basal postratamiento y consignar si no hay previos. No clasificar todo cambio postquirúrgico como benigno ni excluir recurrencia por estabilidad sin contexto.",
         "order": 1
       },
       {
@@ -371,7 +286,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos mamarios postratamiento [estables/en evolución/nuevos o sospechosos], con localización y categoría BI-RADS final. Explicitar si la comparación es limitada o no está disponible.",
+        "placeholder": "Vigilancia mamográfica postratamiento: [cambios estables / cambios evolutivos esperables / hallazgo nuevo o sospechoso], localización y categoría BI-RADS final. Indicar limitación de comparación y diferenciar mama tratada de contralateral.",
         "order": 2
       },
       {
@@ -379,7 +294,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Conducta y periodicidad de seguimiento según tipo de cirugía/tratamiento, tiempo transcurrido, hallazgos y protocolo de seguimiento oncológico local. Si existe cambio sospechoso o discordancia, indicar evaluación diagnóstica o biopsia según BI-RADS.",
+        "placeholder": "Tras cirugía conservadora, continuar mamografía de vigilancia de tejido mamario residual según guía oncológica y riesgo; el momento del primer estudio postratamiento depende de finalización de radioterapia y protocolo local. Tras mastectomía total, la mamografía rutinaria ipsilateral generalmente no se realiza salvo tejido residual/indicación específica. Hallazgo sospechoso requiere estudio diagnóstico/biopsia; no recomendar seguimiento fijo de forma automática.",
         "order": 3
       }
     ],
