@@ -1120,3 +1120,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - **MES TCD:** se establece duración objetivo mínima de 30 min cuando factible, vaso/profundidad, calidad y duración real; criterios HITS (<300 ms, ≥3 dB, unidireccionalidad y sonido característico) y confirmación visual/auditiva manual incluso con software automático. Se separa de test de shunt con contraste y de vasoespasmo.
 - Se mantienen SIS y HyCoSy separadas por objetivo (cavidad vs permeabilidad tubárica); sural y safeno por territorio neural; MES por pregunta de embolización. No se crean nuevos registros.
 - Fuentes: AIUM Practice Parameter Sonohysterography/HyCoSy 2025; AIUM Practice Parameter TCD; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; reviews of sural/saphenous nerve sonography.
+
+
+### Tanda 237 — nervios sural/safeno, SIS, HyCoSy y MES (2026-12-25)
+- Segunda pasada acumulada: **419/430 entradas de auditoría**; pendientes **11/430**. US: **95/106 entradas revisadas**; **11 pendientes**. Catálogo activo: **429 plantillas**.
+- Nervio sural: se precisa curso desde pantorrilla posterolateral superficial al gastrocnemio, junto a vena safena menor/Aquiles, hasta maléolo lateral/pie; variantes de origen/ramas y límites por calibre pequeño.
+- Nervio safeno/infrapatelar: se detalla trayecto en canal aductor junto a arteria femoral, salida distal y rama infrapatelar de origen variable; diferenciar de nervio para vasto medial y vena safena magna.
+- SIS: actualización AIUM 2025; contraindicar si embarazo/posibilidad de embarazo, PID/infección activa o DIU; fase folicular temprana idealmente antes de día 10, prueba de embarazo si indicada, TVUS basal, asepsia/catéter purgado, solución salina estéril en tiempo real, endometrio por capas, pólipos/miomas 3D y FIGO, balón desinflado para cavidad inferior/nicho. SIS evalúa cavidad, no trompas.
+- HyCoSy: actualización AIUM 2025; contraste salina-aire/espuma/microburbujas, observar paso desde cornua/intersticio y derrame peritoneal; documentar técnica, reflujo, espasmo, dolor y limitaciones. Ausencia de spill aislada no confirma obstrucción; antibiótico profiláctico no rutinario salvo antecedente de PID/protocolo.
+- MES TCD: actualización AIUM 2023; monitorización al menos 30 min, HITS típicamente <300 ms, ≥3 dB sobre fondo, unidireccional y sonido «chirp/moan»; revisión manual visual/auditiva obligatoria, no solo software automático. Shunt con microburbujas es prueba separada.
+- No se crean registros adicionales; SIS/HyCoSy y MES/shunt se mantienen separados por pregunta clínica y técnica.
+- Fuentes: AIUM SIS/HyCoSy 2025 (https://onlinelibrary.wiley.com/doi/10.1002/jum.70227); AIUM TCD 2023 (https://onlinelibrary.wiley.com/doi/10.1002/jum.16234); Sural nerve sonography 2023 (https://onlinelibrary.wiley.com/doi/10.1002/sono.12372); Saphenous nerve ultrasound anatomy (https://pmc.ncbi.nlm.nih.gov/articles/PMC13463367/).
+- Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
