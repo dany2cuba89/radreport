@@ -510,3 +510,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Mapeo de acceso vs estudio de FAV/AVG existente:** mantener separados. La cartografía preoperatoria selecciona vasos nativos y alternativas; el estudio posoperatorio evalúa flujo, estenosis, trombosis y complicaciones del acceso creado.
 - **DASS/DHIS vs TOS arterial vs Doppler arterial convencional de EESS:** mantener separados. DASS examina perfusión digital en presencia de acceso y respuesta a compresión; TOS arterial requiere maniobras posicionales y busca compresión/lesión de salida torácica; el Doppler arterial convencional evalúa enfermedad arterial segmentaria sin esas maniobras.
 - **No crear plantillas separadas para FAV y AVG dentro del estudio DASS:** la pregunta clínica (hipoperfusión distal asociada al acceso) y la evaluación fisiológica son compartidas; el tipo/configuración de acceso queda documentado como variable del protocolo.
+
+
+## Triage de agrupaciones y duplicados — Tanda 235
+
+- **Bypass protésico vs bypass venoso autólogo:** mantener separados por material, criterios hemodinámicos y evidencia de vigilancia; no extrapolar ratios/intervalos de un injerto al otro.
+- **Mapeo venoso de EEII para bypass vs mapeo venoso EESS para acceso AV:** mantener separados por territorio, objetivo de conducto y variables (longitud utilizable para bypass vs profundidad/distensibilidad/arteria de inflow y drenaje central para acceso).
+- **Mapeo preoperatorio FAV/AVG vs Doppler de acceso establecido:** mantener separados; el primero planifica vasos nativos, el segundo mide flujo, estenosis, trombosis y complicaciones de una fístula/injerto existente.
+- **DASS/DHIS vs TOS arterial:** mantener separados. DASS evalúa hipoperfusión distal relacionada con acceso AV y respuesta a compresión; TOS evalúa compresión posicional subclavio-axilar y lesión estructural.
+- No se identifican splits ni fusiones adicionales.
