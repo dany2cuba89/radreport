@@ -498,3 +498,14 @@ Se incorporó regresión T185 para las cinco plantillas, separación de protocol
 ## Auditoría de duplicados — 2026-12-25
 
 Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparación automatizada de los ocho JSON: 425 registros activos, 425 UUID únicos, cero nombres exactamente duplicados tras normalización y cero UUID repetidos. La comparación detectó defaults heredados idénticos en grupos de protocolos MR distintos (cerebro, neuroeje, mano/muñeca, pie/tobillo y mama). Las secciones específicas diferencian esos estudios; por tanto, no se fusionan ni eliminan por compartir defaults. Se añadió regresión de unicidad de nombres normalizados en `test_template_catalog_data.py`. La búsqueda de duplicados semánticos sigue pendiente de revisión clínica individual; no se declara cerrada.
+
+
+
+### Actualización tras Tanda 186 (2026-12-25)
+- Segunda pasada semántica: **156/425**; pendientes: **269/425**.
+- CR: **111/117** completadas; **6/117** pendientes. DX 5/5, NM 37/37 y PT 3/3 completas; CT 0/64, MG 0/10, MR 0/83 y US 0/106 pendientes.
+- Mielografía torácica y lumbar: cotejo ACR–ASNR–SPR. Se refuerza revisión de imagen previa, contraste intratecal no iónico aprobado, distribución/cobertura real, distinción entre fluoroscopia y TC-mielografía y no uso rutinario de gadolinio intratecal. Se mantienen separadas por región diana.
+- Cavernosometría y cavernosografía: cotejo AUA/EAU. Se enfatiza uso infrecuente/seleccionado, utilidad limitada, distinción entre medición funcional y localización anatómica, y que una vena opacificada aislada no demuestra fuga patológica. Sin tratamiento venoso automático.
+- Linfangiografía transpedal e intranodal: cotejo de revisiones de imagen/intervención linfática. La vía intranodal ecoguiada suele preferirse para mapeo central por rapidez; la transpedal conserva un papel selectivo en fugas periféricas/infrainguinales. Se mantienen separadas por acceso y objetivo.
+- Fuentes: ACR–ASNR–SPR *Practice Parameter for Myelography and Cisternography* (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64); AUA *Erectile Dysfunction Guideline* (https://www.auanet.org/Documents/Guidelines/PDF/ED%20Website%20Final.pdf); EAU *Management of Erectile Dysfunction* (https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction); *Lymphatic Imaging: Current Noninvasive and Invasive Techniques* (https://pmc.ncbi.nlm.nih.gov/articles/PMC7394578/); RSNA *Imaging and Interventions for Lymphatic and Lymphatic-related Disorders* (https://pubs.rsna.org/doi/10.1148/radiol.220231); *Outcomes of Intranodal and Modified Intranodal Lymphangiography* (https://pmc.ncbi.nlm.nih.gov/articles/PMC11706833/).
+- Se actualizaron seis plantillas y se sincronizaron sus cuatro defaults con los placeholders. Se añadió regresión T186. Validación independiente final y aprobación institucional siguen en **0/425**; CI aún no ejecutado.
