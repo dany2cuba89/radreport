@@ -13,7 +13,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - UUID del catálogo actual con revisión individual documentada: **420**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 421 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
 
 ## Corregido / revisado
 
@@ -146,9 +146,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 421 definiciones, 421 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 420 definiciones, 420 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 421 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 420 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
