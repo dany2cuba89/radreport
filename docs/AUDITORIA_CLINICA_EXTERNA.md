@@ -2620,3 +2620,34 @@ La auditoría de recomendaciones encontró plantillas de RM que incluían fisiot
 
 **Límites:** la revisión no determina tratamientos ni calendarios clínicos. Se preservan comunicaciones urgentes ante hallazgos potencialmente críticos y recomendaciones diagnósticas cuando están justificadas; la decisión final corresponde al equipo responsable.
 
+## Tanda 96 — límites anatómicos y hallazgos no demostrados en mastoides y TC
+
+Se detectaron diez plantillas con afirmaciones normales precargadas o con técnicas que mezclaban procedimientos/territorios. Se reescribieron para que el informe se limite a estructuras incluidas y evaluables, y para evitar inferencias no justificadas por el protocolo.
+
+### Plantillas actualizadas
+
+- `2c6e5d2c-a0ed-45fe-99b7-fe5ae6a61ca9` — radiografía de mastoides: deja de afirmar neumatización normal, permeabilidad del conducto o integridad del tegmen/seno sigmoideo. Se explicita que la radiografía simple tiene limitaciones y que la TC temporal de alta resolución es la modalidad apropiada cuando la pregunta exige valorar erosión/colesteatoma/complicaciones.
+- `d4ee5551-c158-4958-8cc6-725ecf0200ce` — mielo-TC: exige confirmar contraste intratecal y describir solo niveles opacificados; elimina alturas vertebrales y espacios discales normales por defecto.
+- `d0ece97e-97e6-4cf3-955e-6a87189c67d8` — TC espectral de cráneo: diferencia adquisición basal real, mapas de yodo e imágenes virtuales; no precarga parénquima, surcos ni hueso normales.
+- `619a4de5-eac0-4674-8049-41e6819f102a` — TC de cuello: organiza órganos, espacios, ganglios, colección y vasos por separado; permeabilidad vascular solo si la fase/contraste lo permite.
+- `41744b66-d5f1-4152-a7b0-2b18bcdcf5a8` — TC de mediastino: clasifica por compartimentos y describe relación vascular/pleural; elimina la afirmación de mediastino sin masas/adenopatías.
+- `404ba098-fbe4-4168-9ff7-f87e746b17d1` — TC de pelvis simple: elimina «sin hallazgos» automáticos en vejiga, próstata, útero, huesos y tejidos; explicita limitaciones sin contraste.
+- `fa0975c1-e460-4e61-b8c1-f1ddf0c35cad` — TC ósea de base de cráneo/silla turca: limita la conclusión a anatomía ósea y evita diagnosticar microadenomas o aplicar Knosp desde TC.
+- `67323a6b-6fc2-483b-8174-d6966cff554d` — TC de trauma torácico: no concluye taponamiento fisiológico, integridad diafragmática o ausencia de lesión vascular sin protocolo adecuado; separa lesiones pulmonares, pleurales, vasculares, cardíacas y óseas.
+- `09ec57ae-3d1c-4035-b992-0630996ca8f1` — TC de baja dosis para tamizaje: se alinea con **ACR Lung-RADS v2026** (versión vigente al momento de revisión); elimina el umbral incorrecto de «nódulo mayor de 30 mm» y exige categoría/justificación y calidad evaluable.
+- `8427e723-1925-4a85-aad6-5ed42a56ad34` — TC de tórax simple: diferencia protocolo convencional de HRCT y no infiere permeabilidad vascular ni función cardíaca.
+
+### Fuentes externas cotejadas
+
+1. **ACR Lung-RADS — Current Release v2026.** La página oficial identifica v2026 como la versión vigente y proporciona sus tablas y cambios; por eso la plantilla no conserva los umbrales de v2022 como si fueran actuales. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/Lung-RADS
+2. **ACR–ASNR–SPR Practice Parameter for CT of the Extracranial Head and Neck (2026 revision).** Describe la adquisición de huesos temporales, cobertura mastoidea, reconstrucciones axiales/coronales/oblicuas y algoritmo óseo fino; apoya la advertencia sobre las limitaciones de radiografía simple. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169
+3. **ACR Appropriateness Criteria — Neck Mass/Adenopathy.** Sustenta el uso de TC con contraste para masas cervicales no pulsátiles y la importancia del contraste para detectar abscesos, necrosis ganglionar y extensión a espacios profundos. https://acsearch.acr.org/docs/69504/Narrative/
+4. **ACR Appropriateness Criteria — Major Blunt Trauma (Update 2025).** En trauma torácico mayor, TC con contraste es más sensible para lesión vascular que TC sin contraste; la evaluación de lesión cardíaca requiere integrar ECG, biomarcadores y pruebas específicas, no declarar taponamiento funcional por TC. https://www.jacr.org/article/S1546-1440%2826%2900057-8/pdf
+5. **ACR Appropriateness Criteria — Blunt Chest Trauma, Suspected Cardiac Injury.** Apoya la selección de TC con contraste/CTA y ecocardiografía según sospecha; la TC no sustituye evaluación fisiológica de taponamiento. https://acsearch.acr.org/docs/3082590/Narrative/
+
+### Pruebas añadidas
+
+Se protegen los diez UUID contra afirmaciones normales precargadas y se verifica el alcance de mielo-TC, TC espectral, cuello, mediastino, pelvis, silla turca, trauma torácico, tamizaje Lung-RADS y TC simple.
+
+**Límites:** Lung-RADS v2026 debe implementarse con la tabla oficial vigente, no con umbrales copiados de versiones anteriores. La plantilla solicita categoría y justificación; no sustituye el juicio clínico ni la elegibilidad del programa de cribado.
+
