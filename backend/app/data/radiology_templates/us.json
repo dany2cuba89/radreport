@@ -1392,14 +1392,14 @@
     "id": "2900f70a-489d-42ee-b933-aa7fa0b2f45c",
     "body_part": "PANCREÁTICA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Pancreática (Cabeza, Cuerpo, Cola, Conducto de Wirsung)",
+    "description": "Ecografía dirigida del páncreas para evaluación de parénquima, conducto principal, región peripancreática y colédoco distal; la visualización puede ser limitada por gas/habitus y no excluye enfermedad si el páncreas no se ve completo.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de páncreas con sonda convexa 3.5-5 MHz en ayuno de 6-8 horas; paciente en decúbito supino y lateral izquierdo, con inspiración profunda, mediante ventana hepática o gástrica; se identifican cabeza, cuello, cuerpo y cola, vena esplénica, arteria mesentérica superior y conducto de Wirsung.",
+        "placeholder": "Ecografía pancreática con sonda convexa; ayuno/preparación [ ]; posición supina, oblicua, decúbito lateral o bipedestación y maniobras para optimizar ventana [ ]. Identificar cabeza, proceso unciforme, cuello, cuerpo y cola cuando sea posible; utilizar ventana hepática/gástrica y agua oral si ayuda. Documentar vasos de referencia (porta/SMV, vena esplénica, AMS/aorta) y visualización del colédoco distal. Registrar segmentos no visualizados y limitaciones.",
         "order": 0
       },
       {
@@ -1407,7 +1407,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Páncreas de ecotextura [homogénea/heterogénea], tamaño en cabeza [ ] mm, cuerpo [ ] mm, cola [ ] mm, bordes [ ]. Conducto de Wirsung de [ ] mm, [regular/irregular]. Parénquima sin/con lesión [ ] en [cabeza/cuerpo/cola] de [ ] mm, [hipoecoica/hiperecoica], bordes [ ], vascularidad [ ]. Vesícula y vías biliares [ ]; grasa peripancreática [ ]; colecciones [ ]; colédoco de [ ] mm.",
+        "placeholder": "Páncreas: cabeza/proceso unciforme [ ], cuello [ ], cuerpo [ ], cola [ ]; tamaño por segmento si medido, contorno/ecotextura [ ], calcificaciones [ ], lesión focal [sitio, 3 dimensiones, ecogenicidad, márgenes, vascularidad], colecciones/adenopatías peripancreáticas [ ]. Conducto principal de Wirsung [diámetro mm, sitio de medida, regularidad/ectasia], colédoco distal [diámetro/visibilidad], vasos vecinos [ ]. Vesícula/vía biliar [solo si evaluadas]. Documentar porciones no visualizadas por gas/habitus; no declarar páncreas normal si cobertura incompleta.",
         "order": 1
       },
       {
@@ -1415,7 +1415,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Páncreas de características ecográficas [normales/alteradas]: [pancreatitis/quiste/masa/dilatación del Wirsung de ] mm]. Hallazgo [ ] compatible con [ ].",
+        "placeholder": "Ecografía pancreática: [hallazgo por segmento], conducto pancreático [medida/sitio], región peripancreática [ ], colédoco distal [ ], limitaciones [ ]. Los hallazgos ecográficos aislados no confirman ni excluyen pancreatitis ni neoplasia si la visualización es incompleta.",
         "order": 2
       },
       {
@@ -1423,14 +1423,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si lesión sólida/quística, dilatación ductal o hallazgo indeterminado, correlacionar con clínica/laboratorio y considerar TC/RM/MRCP o ecoendoscopia según pregunta. Si páncreas no se visualiza adecuadamente, consignar limitación y modalidad alternativa cuando esté clínicamente indicada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Paratiroides (Adenoma / Hiperplasia)",
@@ -1438,14 +1438,14 @@
     "id": "16f968de-bd6c-406f-bbdf-763b91136571",
     "body_part": "PARATIROIDES",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Paratiroides (Adenoma / Hiperplasia)",
+    "description": "Ecografía cervical de localización preoperatoria de tejido paratiroideo anómalo en pacientes con hiperparatiroidismo bioquímicamente establecido. La ecografía no diagnostica ni excluye hiperparatiroidismo; una exploración negativa no descarta enfermedad multiglandular ni ectopia no visible.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía cervical dirigida a glándulas paratiroides con sonda lineal 12-18 MHz, paciente en decúbito supino con cuello extendido, desde ángulo mandibular hasta manubrio esternal; se buscan paratiroides de localización eutópica [entre tiroides y vaina carotídea] y ectópica [retroesofágica/mediastínica superior], con Doppler color para caracterizar la vascularidad polar.",
+        "placeholder": "Indicación [hiperparatiroidismo primario/secundario/terciario, persistente/recidivante], PTH/calcio/fósforo/función renal [ ], cirugía cervical previa [ ]. Sonda lineal alta frecuencia; barrido sistemático bilateral desde ángulo mandibular a manubrio, compartimentos central y laterales, tiroides, surcos traqueoesofágicos y regiones retrotiroideas. Doppler color para vascularidad/pedículo polar. Documentar áreas ectópicas cervicales/retroesofágicas visibles; no afirmar exclusión de mediastino profundo. Comparación con sestamibi/4D-CT si disponible.",
         "order": 0
       },
       {
@@ -1453,7 +1453,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándula paratiroides [superior/inferior] [derecha/izquierda] con lesión [ ] de [ ] x [ ] x [ ] mm, [hipoecoica/isoecoica], borde [ ], [vascularidad polar/escaso flujo], [ ] a tiroides y [ ] a esófago. Tiroides [ ]. Ganglios cervicales [ ]. Glándula contralateral [ ].",
+        "placeholder": "Lesión sospechosa de tejido paratiroideo [superior/inferior, derecha/izquierda], ubicación exacta y relación con tiroides/tráquea/esófago/carótida, dimensiones 3D [ ], forma, ecogenicidad, cápsula, vascularidad/pedículo polar [ ]. Diferencial con ganglio, nódulo tiroideo o lesión exofítica [ ]. Otras posibles glándulas/lesiones [ ]. Tiroides y ganglios cervicales [hallazgos pertinentes]. Limitaciones y localizaciones no evaluables [ ].",
         "order": 1
       },
       {
@@ -1461,7 +1461,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Imagen compatible con adenoma de paratiroides [superior/inferior] [ ] de [ ] mm, en contexto de [hiperparatiroidismo primario]. Hiperplasia multiglandular [sí/no]. Diagnóstico ecográfico topográfico a correlacionar con PTH y calcemia.",
+        "placeholder": "Localización ecográfica [concordante/no concordante/no se identifica] de lesión compatible con tejido paratiroideo [ ], lado/posición/medidas [ ]. Hallazgos no específicos o posibles lesiones múltiples [ ]. No confirmar adenoma ni hiperplasia solo por imagen; diagnóstico de hiperparatiroidismo es bioquímico.",
         "order": 2
       },
       {
@@ -1469,14 +1469,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Integrar con diagnóstico bioquímico y plan quirúrgico. Si US negativa, discordante o multiglandular sospechada, considerar sestamibi/SPECT-CT, 4D-CT u otra modalidad según contexto. No interpretar US negativa como exclusión de enfermedad ni indicar cirugía sin correlación clínica/endocrina.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Masa Superficial de Partes Blandas",
@@ -1491,7 +1491,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía dirigida al punto palpable/sintomático [región y lado], con transductor lineal de alta frecuencia y menor frecuencia si la lesión es profunda. Barrido en planos ortogonales; documentar relación con fascia profunda, músculo, tendones, articulaciones y paquete neurovascular. Evaluar compresibilidad, movilidad y vascularidad Doppler cuando proceda. Registrar limitaciones y estructuras no evaluadas.",
+        "placeholder": "Ecografía dirigida al punto palpable/sintomático [región/lado], con transductor lineal alta frecuencia y menor frecuencia si lesión profunda. Barridos ortogonales; definir compartimento cutáneo/subcutáneo/superficial o profundo a fascia/intramuscular. Relación con fascia, músculo, tendones, articulación y paquete neurovascular. Compresibilidad, movilidad y Doppler color/power si procede. Registrar tamaño clínico, crecimiento, antecedente de trauma/procedimiento, y limitaciones.",
         "order": 0
       },
       {
@@ -1499,7 +1499,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa en [región/lado], plano [dermis/subcutáneo/superficial a fascia/profundo a fascia/intramuscular], dimensiones en tres ejes [ ] mm, forma y márgenes [ ], composición [sólida/quística/mixta], ecogenicidad y arquitectura [ ], compresibilidad/movilidad [ ], vascularidad interna y periférica [ ], relación con estructuras vecinas [ ]. Comparación y limitaciones [ ]. No asumir lipoma ni benignidad por localización o ecogenicidad aislada.",
+        "placeholder": "Masa [región/lado], plano anatómico [ ], dimensiones 3 ejes [ ] mm, forma/márgenes [ ], composición [sólida/quística/mixta], ecogenicidad/arquitectura [ ], compresibilidad/movilidad [ ], vascularidad interna/periférica [ ], relación con fascia/músculo/tendón/articulación/vasos/nervios [ ]. Cambios inflamatorios/colección/cuerpo extraño [ ]. Comparación [ ]. No asumir lipoma ni benignidad por ecogenicidad aislada; documentar rasgos atípicos.",
         "order": 1
       },
       {
@@ -1507,7 +1507,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa superficial de partes blandas en [región/lado], de [ ] mm, con características [describir]. Diagnóstico más probable [ ] / indeterminado; indicar si hay rasgos que requieren caracterización adicional.",
+        "placeholder": "Masa superficial de partes blandas [localización/plano/tamaño], características [ ], diagnóstico más probable [ ] o indeterminado; rasgos preocupantes [ ]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -1515,14 +1515,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la lesión es profunda, grande, creciente o indeterminada, integrar con radiografía/RM y valoración especializada según escenario; no establecer benignidad ni seguimiento automático solo por ecografía.",
+        "placeholder": "US suele ser imagen inicial para masa superficial. Si profunda, creciente, grande, vascularizada, indeterminada o no concordante con clínica, considerar RM (o modalidad apropiada) y valoración especializada; no realizar biopsia desde una caracterización ecográfica aislada sin planificación. No establecer benignidad ni seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Partes Blandas del Cuello (Masas, Quistes y Ganglios)",
@@ -1530,14 +1530,14 @@
     "id": "d73d55b1-bad1-4723-8999-5876b372e71f",
     "body_part": "PARTES BLANDAS CUELLO",
     "version": "1.0",
-    "description": "Ecografía dirigida de tejidos blandos cervicales y cadenas ganglionares; no sustituye Doppler carotídeo/yugular.",
+    "description": "Ecografía dirigida de masas superficiales cervicales y cadenas ganglionares. No sustituye TC/RM con contraste en masas adultas persistentes o de alto riesgo, ni Doppler carotídeo/yugular para preguntas vasculares.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Región cervical y lado [ ]; transductor lineal de alta frecuencia; barrido en planos longitudinal/transversal; correlación con marcador palpable [ ]; cadenas ganglionares exploradas [ ].",
+        "placeholder": "Región/lado y marcador palpable [ ]; duración/crecimiento/síntomas y antecedentes oncológicos/infecciosos [ ]. Sonda lineal alta frecuencia; barrido transversal/longitudinal y mapeo por nivel ganglionar I-VI (VII si accesible/indicado), triángulos y compartimento anatómico. Evaluar masa y estructuras de origen (ganglio, glándula, tejido subcutáneo, músculo); Doppler color/power según vascularidad. Documentar extensión y limitaciones, especialmente espacios profundos.",
         "order": 0
       },
       {
@@ -1545,7 +1545,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [localización anatómica, dimensiones en 3 ejes, profundidad, composición sólida/quística, márgenes, vascularidad, relación con fascia/músculos/glándulas]. Ganglios por nivel [ ], eje corto, forma, hilio, corteza, necrosis/calcificación y vascularidad. No incluir IMT carotídea ni permeabilidad yugular salvo solicitud de estudio vascular independiente.",
+        "placeholder": "Masa [origen probable/compartimento], nivel/lado, dimensiones 3D, composición sólida/quística/mixta, márgenes, relación con glándulas/músculos/vasos [ ]. Ganglios por nivel [ ], eje corto y largo, forma, hilio, grosor/heterogeneidad cortical, necrosis/quistes, calcificaciones y patrón vascular [ ]. Interpretar morfología en conjunto; tamaño aislado no determina malignidad. Documentar extensión y limitaciones.",
         "order": 1
       },
       {
@@ -1553,7 +1553,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de partes blandas cervicales: [masa/quiste/adenopatía reactiva/sospechosa/colección/estudio sin lesión focal].",
+        "placeholder": "Ecografía cervical: [masa/quiste/adenopatía/colección/estudio sin lesión superficial identificada], localización por nivel y características [ ]; clasificación descriptiva [benigna/reactiva, indeterminada o sospechosa] con fundamento [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -1561,32 +1561,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si hallazgo sospechoso, correlacionar con clínica y considerar PAAF/biopsia o imagen seccional según localización. Para estenosis carotídea o trombosis yugular, solicitar Doppler vascular específico.",
+        "placeholder": "Si masa adulta persistente/de alto riesgo, sospecha de malignidad, lesión profunda/multiespacial o US indeterminada, completar con TC/RM con contraste y evaluación ORL/biopsia según protocolo; US no debe retrasar el estudio seccional indicado. Si ganglio sospechoso accesible, PAAF/biopsia según contexto. Para patología carotídea/yugular, solicitar Doppler vascular específico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Región cervical y lado [ ]; transductor lineal de alta frecuencia; barrido en planos longitudinal/transversal; correlación con marcador palpable [ ]; cadenas ganglionares exploradas [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Lesión [localización anatómica, dimensiones en 3 ejes, profundidad, composición sólida/quística, márgenes, vascularidad, relación con fascia/músculos/glándulas]. Ganglios por nivel [ ], eje corto, forma, hilio, corteza, necrosis/calcificación y vascularidad. No incluir IMT carotídea ni permeabilidad yugular salvo solicitud de estudio vascular independiente."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía de partes blandas cervicales: [masa/quiste/adenopatía reactiva/sospechosa/colección/estudio sin lesión focal]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si hallazgo sospechoso, correlacionar con clínica y considerar PAAF/biopsia o imagen seccional según localización. Para estenosis carotídea o trombosis yugular, solicitar Doppler vascular específico."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Pélvica Vía Abdominal (Útero, Ovario, Vejiga, Douglas)",
@@ -1594,14 +1577,14 @@
     "id": "e723ff39-e244-4b19-923b-99636dc22ed3",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Pélvica Vía Abdominal (Útero, Ovario, Vejiga, Douglas)",
+    "description": "Ecografía pélvica transabdominal femenina para evaluación de útero, endometrio, anexos, vejiga y fondo de saco. La vía transvaginal puede ser complementaria cuando esté indicada y aceptada; la visualización ovárica depende de edad, menopausia, hábito corporal y ventana.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía pélvica vía abdominal con sonda convexa 3-5 MHz, vejiga bien llena para crear ventana acústica, paciente en decúbito supino; cortes sagitales y transversales de línea media y ambos flancos; se evalúan útero, ovarios, vejiga en tres planos y espacio de Douglas; Doppler color de arterias uterinas si se requiere.",
+        "placeholder": "Ecografía pélvica transabdominal con sonda convexa; vejiga distendida de forma cómoda como ventana (evitar sobredistensión; vaciamiento parcial si limita). Registrar edad, estado menstrual/menopáusico, FUR/ciclo, síntomas, antecedentes quirúrgicos y embarazo posible [ ]. Cortes sagitales y transversales; evaluar vejiga, útero (tamaño/posición), endometrio, miometrio, cérvix, ambos anexos/ovarios y fondo de saco. Doppler solo si lesión/pregunta lo requiere. Vía transvaginal complementaria [realizada/no realizada y motivo].",
         "order": 0
       },
       {
@@ -1609,7 +1592,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga de pared [ ] mm, contenido anecoico, sin defectos ni divertículos; volumen de [ ] mL. Útero [anteverso/retroverso] de [ ] x [ ] x [ ] mm, endometrio de [ ] mm; miometrio [ ]; se visualiza [ ] en [localización]. Ovarios no visualizados / ovario [ ] de [ ] mm. Douglas [ ].",
+        "placeholder": "Vejiga: distensión, pared/contenido y volumen solo si medido/indicado [ ]; anormalidad focal [ ]. Útero: posición, dimensiones longitudinal/AP/transversal [ ], contorno/miometrio [ ], endometrio [espesor doble capa, aspecto, ciclo/menopausia; medir solo si visualizado completamente], cérvix [ ]. Ovario derecho/izquierdo [visualizado/no visualizado], dimensiones 3D/volumen si medido, folículos/lesiones [ ]; masas anexiales [descriptores, relación con ovario, vascularidad si Doppler]. Douglas/líquido libre [ ]. Documentar limitaciones; no asumir vejiga anecoica normal ni ovarios normales si no visualizados.",
         "order": 1
       },
       {
@@ -1617,7 +1600,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía pélvica abdominal: útero de [ ] mm, endometrio de [ ] mm, vejiga [ ]. Ovarios [no adecuadamente visualizados por gases o hábito corporal / normales]. Hallazgo [ ].",
+        "placeholder": "Ecografía pélvica transabdominal: útero/endometrio [ ], ovarios/anexos [visualizados/no visualizados y hallazgos], vejiga [ ], fondo de saco [ ], limitaciones [ ]. No concluir normalidad de órganos no visualizados ni asignar normalidad endometrial si no se vio completamente.",
         "order": 2
       },
       {
@@ -1625,14 +1608,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si ventana transabdominal insuficiente o hallazgo endometrial/anexial requiere caracterización, considerar vía transvaginal u otra modalidad según indicación y aceptación. Correlacionar espesor endometrial con edad, ciclo y estado menopáusico; no usar umbrales universales fuera de contexto. No generar tratamiento ni seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Dinámico de Pene (Disfunción Eréctil / Enfermedad de Peyronie)",
