@@ -1769,3 +1769,28 @@ def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
+
+
+def test_tanda_170_craniocervical_finger_and_densitometry_positions():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    cranio = by_id["c7bd9950-bda5-427f-ad91-cef39ef77c74"]
+    finger = by_id["a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be"]
+    dxa = by_id["7477c241-938f-4ccc-a60b-dfbd0161036f"]
+    vfa_tbs = by_id["52590944-9bc6-40a6-b499-b77085428f12"]
+    qus = by_id["f5833a4e-0039-466f-b9e6-8ca63e95fd91"]
+    assert "tc cervical sin contraste" in cranio["sections"][3]["placeholder"].lower()
+    assert "no realizar flexión-extensión en trauma agudo" in cranio["sections"][0]["placeholder"].lower()
+    assert "repetición en 10–14 días" in finger["sections"][3]["placeholder"].lower()
+    assert "t-score ≤−2,5" in dxa["sections"][2]["placeholder"].lower()
+    assert "no declarar cambio significativo si no supera lsc" in dxa["sections"][3]["placeholder"].lower()
+    assert "no diagnosticar fractura por morfometría aislada" in vfa_tbs["sections"][1]["placeholder"].lower()
+    assert "adultos ≥40 años" in vfa_tbs["sections"][0]["placeholder"].lower()
+    assert "no se recomienda monitorizar cambios seriados de tbs" in vfa_tbs["sections"][3]["placeholder"].lower()
+    assert "único sitio validado" in qus["description"].lower()
+    assert "no sustituye dxa" in qus["sections"][3]["placeholder"].lower()
+    for item in (cranio, finger, dxa, vfa_tbs, qus):
+        assert item["is_active"]
+        assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
+        assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
