@@ -209,8 +209,8 @@ class TestBuiltinTemplateCatalog:
         assert response.status_code == 200
         data = response.json()
         active_builtins = [item for item in data["items"] if item["is_builtin"]]
-        assert len(active_builtins) == 407
-        assert len({item["id"] for item in active_builtins}) == 407
+        assert len(active_builtins) == 406
+        assert len({item["id"] for item in active_builtins}) == 406
         assert all(item["is_active"] is True for item in active_builtins)
         assert all(len(item["sections"]) == 4 for item in active_builtins)
         assert all(
@@ -228,8 +228,8 @@ class TestBuiltinTemplateCatalog:
         assert inactive_response.status_code == 200
         inactive_data = inactive_response.json()
         inactive_builtins = [item for item in inactive_data["items"] if item["is_builtin"]]
-        assert len(inactive_builtins) == 154
-        assert len({item["id"] for item in inactive_builtins}) == 154
+        assert len(inactive_builtins) == 155
+        assert len({item["id"] for item in inactive_builtins}) == 155
         assert not ({item["id"] for item in active_builtins} & {item["id"] for item in inactive_builtins})
 
     @pytest.mark.asyncio
