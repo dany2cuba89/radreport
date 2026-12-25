@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 335 UUID únicos con revisión individual documentada, de un catálogo de 506 definiciones; quedan 171 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 341 UUID únicos con revisión individual documentada, de un catálogo de 508 definiciones; quedan 167 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -1947,3 +1947,23 @@ La auditoría de CR detectó contaminación clínica grave en dos plantillas act
 4. **ASNR.** *Myelography*. Explica la administración intratecal de contraste para evaluar canal espinal, médula y raíces; describe su relación con TC y RM y sus indicaciones específicas. https://www.asnr.org/patientinfo/procedures/myelography.shtml
 
 **Límites:** el informe debe describir solo vasos y territorios realmente cateterizados/opacificados. La clasificación NASCET se aplica a estenosis aterosclerótica de carótida interna extracraneal y no debe extrapolarse a otros segmentos o etiologías. Las recomendaciones de embolización, cirugía, anticoagulación o revascularización no se generan automáticamente; los hallazgos urgentes deben comunicarse al equipo responsable.
+
+
+## Tanda 73 — Separación de arteriografía y flebografía de miembros superiores e inferiores
+
+Se detectó una plantilla activa de **Angiografía de Miembro Superior / Inferior** y otra de **Flebografía Miembro Inferior / Superior**. Cada una mezclaba dos territorios con anatomía, accesos, cobertura y criterios de informe distintos. Se retiraron del selector conservando sus UUID históricos y se crearon cuatro protocolos independientes:
+
+1. **Angiografía Diagnóstica de Miembro Superior** — UUID `d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23`: documenta desde subclavia/axilar hasta arterias de mano solo cuando se opacifican; distingue lesión, embolia, trauma, extravasación y malformación.
+2. **Angiografía Diagnóstica de Miembro Inferior (Runoff)** — UUID `d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34`: separa inflow, femoropoplíteo, vasos infrapoplíteos y runoff del pie, consignando segmentos realmente adquiridos y limitaciones.
+3. **Flebografía Diagnóstica de Miembro Superior** — UUID `e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45`: contempla drenaje superficial/profundo y extensión central solo si fue opacificada; distingue venografía periférica y central.
+4. **Flebografía Diagnóstica de Miembro Inferior** — UUID `f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56`: delimita sistema profundo/superficial y extensión ilíaca/VCI solo si adquirida; no infiere reflujo valvular de una flebografía convencional sin maniobras apropiadas.
+
+Los UUID históricos retirados del selector son `22914209-9683-46f6-91a6-19223c9d75a2` (angiografía de miembro superior/inferior) y `9286c4b8-9049-45dc-9db9-c70523724456` (flebografía de miembro inferior/superior).
+
+### Fuentes externas contrastadas
+
+1. **2024 ACC/AHA Multisociety Guideline for Lower Extremity Peripheral Artery Disease.** La angiografía por catéter de miembros inferiores se utiliza principalmente cuando se considera revascularización (claudicación limitante refractaria o isquemia crónica amenazante); no debe realizarse solo para definir anatomía en PAD confirmada cuando no se contempla revascularización. La guía enfatiza la evaluación anatómica para plan terapéutico. https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/
+2. **ACR–SIR Practice Parameter for the Performance of Diagnostic Infusion Venography.** La venografía de infusión es un estudio radiográfico de anatomía venosa por inyección periférica; ecografía dúplex suele reemplazarla para TVP/reflujo periférico. Indicaciones seleccionadas incluyen estudios no diagnósticos o limitados, sospecha persistente, estenosis/obstrucción, planificación intervencionista y evaluación de venas centrales/pélvicas en escenarios apropiados. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=1
+3. **ACR Appropriateness Criteria — Suspected Upper Extremity Deep Vein Thrombosis.** La ecografía dúplex es primera línea para venas periféricas; CTV/MRV ayudan a evaluar estructuras centrales o el trayecto completo cuando se requiere; la venografía por catéter se reserva, en general, para situaciones en que se contempla tratamiento. https://pubmed.ncbi.nlm.nih.gov/32370975/
+
+**Límites:** estas plantillas no deben sugerir angiografía/flebografía invasiva como estudio inicial rutinario. Los hallazgos deben restringirse a los vasos realmente cateterizados y opacificados. La recomendación de anticoagulación, trombectomía, angioplastia, ablación o cirugía requiere indicación clínica y decisión del equipo tratante; no se automatiza en la plantilla.
