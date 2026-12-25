@@ -323,3 +323,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Angio-RM de aorta torácica y/o abdominal:** mantener una sola plantilla parametrizada por cobertura. La aorta es un eje anatómico continuo y un examen puede cubrir territorio torácico, abdominal o toracoabdominal; la plantilla exige consignar segmentos realmente adquiridos y no afirma normalidad fuera de cobertura. No se justifica desagregar solo por territorio cuando la indicación y el protocolo permiten cobertura conjunta.
 - **RM uretrográfica:** mantener una sola plantilla para anatomía masculina y femenina con campos condicionales. RUG/VCUG tienen indicaciones y rendimiento diferentes según sexo/anatomía; MRI es complementaria en escenarios seleccionados, incluidos estenosis posterior compleja, lesión traumática, divertículo y fístula. Dividir por sexo duplicaría el mismo flujo de RM y no aporta dos exámenes independientes.
 - **Defaults ocultos:** se vacían los cuatro objetos de defaults de cada una de las cinco plantillas T217. Se revisan placeholders para que recojan datos, no precarguen hallazgos ni conviertan una medición/metabolito no adquirido en resultado.
+
+
+## Triage de agrupaciones y duplicados — Tanda 218
+
+- **Artro-RM directa de hombro vs RM nativa de hombro:** mantener separadas. La artro-RM exige inyección intraarticular y distensión, con utilidad seleccionada para labrum/inestabilidad; la RM nativa es alternativa en determinados escenarios y no debe convertirse automáticamente en artro-RM.
+- **RM de mano vs RM de muñeca:** mantener separadas por anatomía, FOV y estructuras objetivo. La mano incluye metacarpianos/falanges, MCP/IP, poleas y placas volares; muñeca/carpianos tienen otra cobertura y preguntas.
+- **RM de pie vs RM de tobillo:** mantener separadas. Pie se centra en tarso distal, metatarsianos, falanges, placas plantares y espacios intermetatarsianos; no incluye por defecto mortaja ni ligamentos del tobillo.
+- **Simple vs con contraste IV:** no crear plantillas separadas solo por contraste; la indicación clínica determina si se añade. El contraste no es rutinario en estudios musculoesqueléticos de mano/pie sin sospecha de infección, masa o sinovitis específica.
+- **Defaults ocultos:** retirados de las tres entradas T218; placeholders conservan captura de procedimiento, región y limitaciones sin precargar hallazgos.
