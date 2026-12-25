@@ -24,10 +24,21 @@ depends_on: Union[str, Sequence[str], None] = None
 def _catalog_records():
     catalog_dir = Path(__file__).resolve().parents[2] / "app" / "data" / "radiology_templates"
     records = []
+    seen_ids = set()
     for path in sorted(catalog_dir.glob("*.json")):
-        records.extend(json.loads(path.read_text(encoding="utf-8")))
-    if len(records) != 439:
-        raise RuntimeError(f"Expected 439 built-in templates, found {len(records)}")
+        file_records = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(file_records, list):
+            raise RuntimeError(f"Invalid catalog file: {path.name}")
+        for record in file_records:
+            template_id = str(UUID(record["id"]))
+            if template_id in seen_ids:
+                raise RuntimeError(f"Duplicate built-in template ID: {template_id}")
+            if len(record.get("sections") or []) != 4:
+                raise RuntimeError(f"Template {template_id} must have four report sections")
+            seen_ids.add(template_id)
+            records.append(record)
+    if not records:
+        raise RuntimeError(f"No built-in templates found in {catalog_dir}")
     return records
 
 
@@ -40,8 +51,8 @@ def upgrade() -> None:
         "ALTER TABLE studies DROP CONSTRAINT IF EXISTS studies_template_id_fkey"
     ))
 
-    # Delete only the 439 known built-in rows. User-created templates have different
-    # UUIDs and remain in the templates table. Existing study.template_id values survive.
+    # Delete only UUIDs present in the versioned built-in catalog. User-created
+    # templates have different UUIDs and remain in the templates table.
     for record in _catalog_records():
         bind.execute(
             sa.text("DELETE FROM templates WHERE id = :template_id"),
