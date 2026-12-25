@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 95.
+Última actualización: Tanda 96.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -19,7 +19,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–95 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–96 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 84A: drenaje de absceso/colección separado de nefrostomía, drenaje pleural y colecistostomía.
 - Tanda 84B: ecografía escrotal, peneana, prostática y cervical delimitadas; correcciones de abdomen, riñón/vejiga, rodilla y suprarrenales.
 - Tanda 85: radiografías musculoesqueléticas y tórax portátil delimitados.
@@ -33,6 +33,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Tanda 93: se reemplazan técnica genérica y hallazgos normales preescritos en 11 plantillas CR (columna, costillas, HSG, hombro, pelvis, pie, tobillo y KUB), con pruebas de regresión.
 - Tanda 94: se corrigen ocho plantillas vasculares invasivas/TC que precargaban normalidad o mezclaban procedimientos (linfangiografía, angiografías, cavernosografía/cavernosometría, colono-TC, TC de cráneo y macizo facial); se añaden pruebas de regresión.
 - Tanda 95: se eliminan órdenes terapéuticas y controles rígidos de 10 plantillas RM y se precisa el uso de DMSA para cicatriz renal (≥6 meses), con guardarraíles de regresión.
+- Tanda 96: se corrigen 10 plantillas de mastoides/TC con afirmaciones no demostradas, se separan alcances y se actualiza TC de tamizaje pulmonar a ACR Lung-RADS v2026.
 
 ## Revisión crítica posterior al inventario
 
