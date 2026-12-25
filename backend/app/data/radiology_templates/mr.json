@@ -1300,37 +1300,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RM Cerebral sin y con Contraste (Lesión / Infección / Tumor)",
+    "name": "RM Cerebral sin y con Contraste IV (Parénquima / Lesión / Infección)",
     "modality": "MR",
     "id": "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "RM cerebral completa pre y postgadolinio para caracterización de lesión, infección o neoplasia; protocolos específicos de epilepsia, EM y tumor se mantienen separados.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
-      }
-    },
+    "description": "RM cerebral general pre y postcontraste cuando esté indicada para caracterización de lesión del parénquima, infección o neoplasia. No sustituye protocolos dedicados de epilepsia, esclerosis múltiple, tumor con perfusión/espectroscopia, pares craneales/meninges, órbitas, angiografía o venografía.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN cerebral completa con/sin contraste: T1 sagital, T2 axial, FLAIR axial, DWI/ADC, SWI y T1 3D sagital/coronal/axial post-gadolinio (0,1 mmol/kg) con supresión grasa; cobertura de meninges, pares craneales y fosa posterior; opcional perfusión y angio-RM en la misma sesión.",
+        "placeholder": "RM cerebral con protocolo adaptado a la indicación: T1 sagital o 3D, T2, FLAIR, DWI/ADC y secuencia de susceptibilidad (GRE/SWI) según pregunta clínica. Contraste IV solo cuando esté indicado; registrar agente, dosis administrada, vía, incidencias y secuencias postcontraste realmente adquiridas (T1 3D o planos ortogonales). Documentar cobertura, calidad y limitaciones. Perfusión, espectroscopia, angio-RM, venografía, cine de LCR y secuencias de alta resolución de pares craneales requieren indicación/protocolo específico; no asumir que se realizaron.",
         "order": 0
       },
       {
@@ -1338,7 +1321,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [mm] en [localización] con realce [anular/nodular/leptomeníngeo/paquimeningeo], necrosis central [sí/no], edema T2/FLAIR [mm] y efecto de masa [leve/moderado] con desviación [mm]. Restricción en difusión en [pared/centro] [sí/no] con ADC [valor]. Realce de pares craneales [VII/VIII/...] [...]; realce difuso leptomeníngeo basal [craneal/caudal] [...]. Senos venosos permeables [sí/no]; mastoiditis/otitis [...]. Realce de nervio óptico, quiasma o hipófisis [sí/no]; granuloma/absceso/neoplasia [...].",
+        "placeholder": "Parénquima supratentorial, ganglios basales, tronco y cerebelo: señal y morfología [ ]; lesión focal [localización, dimensiones, señal T1/T2/FLAIR, difusión/ADC, susceptibilidad, patrón de realce y edema]; efecto de masa, desplazamiento y sistema ventricular [ ]; espacios extraaxiales [ ]; hueso/calota y estructuras extracraneales solo si evaluables. Meninges, pares craneales, hipófisis, órbitas y senos venosos se describen solo si fueron incluidos y evaluados; no afirmar permeabilidad vascular ni normalidad de estructuras no cubiertas.",
         "order": 1
       },
       {
@@ -1346,7 +1329,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión captante [localización] compatible con [absceso/proceso inflamatorio desmielinizante/tumor]; meningitis o paquimeningitis [sugerida/no]; sin captación anómala [confirmado].",
+        "placeholder": "Responder a la indicación: [hallazgo principal, localización y patrón]; diagnóstico diferencial razonado [ ]; efecto de masa/complicaciones [ ]; limitaciones [ ]. No concluir ausencia de realce patológico ni normalidad global si la cobertura o las secuencias fueron incompletas.",
         "order": 2
       },
       {
@@ -1354,7 +1337,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Sugerir evaluación adicional solo si los hallazgos y la pregunta clínica la justifican (p. ej., estudio vascular ante sospecha de lesión vascular, LCR ante sospecha meníngea tras valorar contraindicaciones). No indicar punción lumbar, biopsia ni RM de control a 4–8 semanas automáticamente.",
+        "placeholder": "Sugerir estudio complementario solo si la pregunta clínica no queda resuelta y el hallazgo lo justifica. La selección de perfusión, espectroscopia, estudio vascular, secuencias dedicadas de pares craneales o evaluación meníngea requiere protocolo específico. No indicar punción lumbar, biopsia, tratamiento ni intervalos de control automáticamente.",
         "order": 3
       }
     ],
@@ -1365,37 +1348,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RM Cerebral con Contraste (Meninges / Pares Craneales / Lesión)",
+    "name": "RM Cerebral y de Pares Craneales con y sin Contraste (Neuropatía / Meninges)",
     "modality": "MR",
     "id": "44c0ec85-c107-45bd-b0b4-030b11fee599",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "RM cerebral pre y postgadolinio para evaluación de lesión, meninges o pares craneales; venografía y angiografía requieren protocolos dedicados.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
-      }
-    },
+    "description": "Protocolo dedicado a neuropatía craneal, lesión de pares craneales, base de cráneo o enfermedad meníngea. Añade secuencias de alta resolución y cobertura dirigida al trayecto anatómico de interés; no equivale a RM cerebral general ni a angiografía/venografía.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase contrastada de RMN cerebral: T1 3D isotrópico pre-contraste para sustracción y post-gadolinio (0,1 mmol/kg, inyección 2 mL/s) en los tres planos sagital, coronal y axial con saturación grasa, a los 60-90 s y 5-10 min; opcional realce tardío y angio-RM con contraste.",
+        "placeholder": "RM cerebral antes y después de contraste IV, con protocolo base T1, T2, FLAIR, DWI/ADC y susceptibilidad según indicación. Añadir secuencias T2 de alta resolución y pequeño campo de visión orientadas al nervio/segmento clínico (núcleo, cisterna, base de cráneo, foramen, trayecto extracraneal o órgano diana según la pregunta), y T1 postcontraste 3D isotrópico o planos dirigidos con supresión grasa cuando proceda. FLAIR postcontraste puede aportar en sospecha de enfermedad meníngea. Registrar nervio y trayecto cubiertos, contraste administrado, secuencias, cobertura, calidad y limitaciones; no fijar dosis ni tiempos universales.",
         "order": 0
       },
       {
@@ -1403,7 +1369,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Realce patológico [sí/no]: lesión intraaxial [mm] con realce nodular/anular, diseminación subependimaria, ependimitis o tumor intraventricular [...]; metástasis múltiples [n] en unión corticomedular, las mayores de [mm] [...]. Realce leptomeníngeo [sí/no] y paquimeningeo [sí/no]; realce dural en convexidad [...]. Realce hipofisario/silla turca [...] y de pares craneales [...]. Ausencia de realce en leucoaraiosis [confirmado]; trombosis venosa con defecto de realce intraluminal [...]. La sustracción distingue realce verdadero de grasa, sangre o flujo lento [...].",
+        "placeholder": "Nervio(s) evaluado(s) [ ]; segmentos realmente cubiertos [ ]; calibre, trayecto, continuidad y señal T2 [ ]; realce [ausente/presente: patrón, extensión y lateralidad]; lesión compresiva, infiltrativa o perineural [localización y dimensiones]; forámenes, cisternas, base de cráneo y seno cavernoso [solo si incluidos]; meninges [realce leptomeníngeo/paquimeníngeo y distribución si evaluable]; parénquima cerebral asociado [ ]; limitaciones y segmentos no evaluados [ ]. No inferir permeabilidad de senos venosos ni de arterias sin secuencias angiográficas/venográficas.",
         "order": 1
       },
       {
@@ -1411,7 +1377,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Captación de gadolinio [patrón y localización] sugestiva de [metástasis múltiples/glioblastoma/linfoma/meningioma/meningitis/hipofisitis] [...]; sin realce patológico en [resto del parénquima].",
+        "placeholder": "Hallazgos en [nervio/segmento/meninges] [ ]; patrón [inflamatorio/infiltrativo/compresivo/vascular/indeterminado] solo si sustentado; extensión y estructuras comprometidas [ ]; limitaciones [ ]. Indicar si el trayecto completo no fue cubierto.",
         "order": 2
       },
       {
@@ -1419,7 +1385,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, antecedentes oncológicos/infecciosos y otros estudios. Biopsia, resección, estudio corporal o RM de control se consideran según diagnóstico diferencial y valoración especializada; no recomendar resección ni intervalos fijos desde la plantilla.",
+        "placeholder": "Correlacionar con exploración neurológica y localización clínica. Completar cobertura o añadir estudio específico solo si el segmento relevante no fue evaluado o la etiología requiere caracterización adicional. No recomendar biopsia, punción lumbar, cirugía ni tratamiento automáticamente.",
         "order": 3
       }
     ],
