@@ -1129,3 +1129,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - **Nervio ciático:** se delimita el segmento extrapelviano accesible y los límites por profundidad; no se extrapola a raíces/plexo lumbosacro ni se atribuye síndrome piriforme por proximidad anatómica aislada.
 - Se mantienen separados TOS venoso, TVP convencional de EESS, plexo braquial y nervios mediano/cubital/ciático: difieren en objetivo, territorio y técnica. No se fusionan en una plantilla neuromuscular genérica.
 - Fuentes: ACR Thoracic Outlet Syndrome; SVS Reporting Standards for TOS; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); AANEM Evidence-based Guideline for Ulnar Neuropathy at Elbow (2021); systematic review of median nerve ultrasound (2021).
+
+
+### Tanda 236 — TOS venoso y neurosonología periférica (2026-12-25)
+- Segunda pasada acumulada: **409/430 entradas de auditoría**; pendientes **21/430**. US: **85/106 entradas revisadas**; **21 pendientes**. Catálogo activo: **429 plantillas**.
+- TOS venoso: se refuerza evaluación de trombosis axilosubclavia y limitación de clavícula para compresión/visualización proximal. Maniobras dinámicas solo si seguras; no realizar provocación con trombosis aguda o dolor/congestión severos. Compresión posicional puede ser fisiológica; US negativa no excluye enfermedad central, considerar CTV/MRV/venografía si sospecha alta.
+- Plexo braquial: barrido bilateral comparativo desde ramos extraforaminales C5–T1 por troncos/divisiones/cordones y ramas accesibles; se explicitan límites costoclaviculares, C8/T1 profundo y porción preganglionar, con RM neurografía complementaria.
+- Mediano/túnel carpiano: CSA a nivel pisiforme con trazado dentro epineuro, referencia antebraquial a distancia estandarizada (p. ej. 12 cm) y ratio muñeca/antebrazo solo si validada; no umbral universal ni sustitución automática de EMG.
+- Cubital/codo: CSA/diámetro en epicóndilo y niveles proximal/distal, evaluación dinámica de estabilidad; subluxación aislada puede ser asintomática. AANEM respalda CSA/diámetro para confirmar/localizar neuropatía (nivel B), siempre con clínica.
+- Ciático: evaluación extrapelviana accesible desde región glútea/subglútea hasta muslo posterior/bifurcación; medición solo en niveles reproducibles. Profundidad limita US; no evalúa trayecto intrapélvico/raíces y RM neurografía es superior en segmentos profundos.
+- No se crean registros adicionales; se mantienen separados TOS venoso, plexo braquial y mononeuropatías periféricas por territorio y pregunta clínica.
+- Fuentes: AVF Upper Extremity DVT 2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13141763/); vTOS review (https://pmc.ncbi.nlm.nih.gov/articles/PMC8569271/); Brachial plexus US 2025 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11951253/); AANEM Ulnar Neuropathy US guideline (https://www.aanem.org/docs/default-source/documents/practice/evidence-based-guideline-nm-us-diagnosis-ulnar-neuropathy-elbow.pdf); peripheral nerve US/MR review (https://pmc.ncbi.nlm.nih.gov/articles/PMC10668932/).
+- Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
