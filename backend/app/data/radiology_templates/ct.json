@@ -2885,7 +2885,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000012",
     "body_part": "PIE",
     "version": "1.0",
-    "description": "TC dedicada de pie sin contraste para fracturas del mediopié, Lisfranc, calcáneo, astrágalo y lesiones complejas; no es imagen inicial universal ni evalúa adecuadamente tendones/ligamentos.",
+    "description": "TC focal de pie sin contraste para caracterización de fracturas complejas, sospecha de lesión de Lisfranc con radiografías normales/equívocas y planificación ósea; no es estudio inicial universal ni evalúa directamente la integridad ligamentaria.",
     "defaults": {},
     "sections": [
       {
@@ -2893,7 +2893,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de pie [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones multiplanares alineadas con mediopié/retropié; 3D opcional para fracturas complejas. Registrar cobertura desde retropié a falanges, carga/no carga si relevante, artefactos y limitaciones.",
+        "placeholder": "TC de pie [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones multiplanares en planos anatómicos del mediopié/retropié; 3D opcional para fracturas complejas. Registrar cobertura desde retropié hasta falanges, posición/carga si se adquirió, artefactos y limitaciones. Radiografías (incluidas con carga cuando sea factible y clínicamente apropiado) son la evaluación inicial; CT o MRI pueden seguir a radiografías normales/equívocas si persiste sospecha de Lisfranc, fractura oculta o luxación.",
         "order": 0
       },
       {
@@ -2901,7 +2901,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calcáneo, astrágalo, navicular, cuboides, cuneiformes, articulaciones tarsometatarsianas (Lisfranc), metatarsianos, falanges y sesamoideos incluidos. Describir fracturas, conminución, desplazamiento, escalón, diástasis/alineación tarsometatarsiana, luxación, cuerpos libres y cuerpo extraño radiopaco. No inferir estabilidad ligamentaria de Lisfranc solo por CT no soportada.",
+        "placeholder": "Calcáneo, astrágalo, navicular, cuboides, cuneiformes, articulaciones tarsometatarsianas (Lisfranc), metatarsianos, falanges y sesamoideos incluidos. Describir fracturas, conminución, desplazamiento, escalón articular, diástasis/alineación tarsometatarsiana, luxación, cuerpos libres y cuerpo extraño radiopaco. Señalar si la adquisición fue sin carga; no inferir estabilidad ligamentaria de Lisfranc ni excluir lesión ligamentaria por CT ósea.",
         "order": 1
       },
       {
@@ -2909,7 +2909,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de pie: [sin fractura identificable / fractura de ... / lesión Lisfranc ósea ... / luxación ... / estudio limitado], con alineación, desplazamiento y extensión articular.",
+        "placeholder": "TC de pie: [fractura: hueso/localización/desplazamiento/extensión articular / lesión ósea de Lisfranc / luxación / sin lesión ósea identificable en los segmentos evaluados / estudio limitado]. Indicar alineación y si la estabilidad ligamentaria no puede determinarse por esta adquisición.",
         "order": 2
       },
       {
@@ -2917,7 +2917,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son la imagen inicial. CT sin contraste es útil para caracterizar fracturas complejas y lesión ósea de Lisfranc tras radiografías normales/equívocas; RM evalúa mejor ligamentos y médula. No emitir recomendaciones terapéuticas automáticas.",
+        "placeholder": "Radiografías son la imagen inicial. CT sin contraste caracteriza lesión ósea compleja y fracturas; MRI sin contraste es alternativa apropiada tras radiografías normales/equívocas cuando se sospecha lesión de Lisfranc, tendón o fractura oculta. No emitir recomendaciones terapéuticas automáticas.",
         "order": 3
       }
     ],
@@ -2933,7 +2933,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000013",
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Angio-TC multipásica post-EVAR para vigilancia de reparación endovascular de aneurisma aórtico abdominal, con evaluación de endofuga, saco aneurismático y dispositivo. No es el protocolo de caracterización de aneurisma nativo.",
+    "description": "Angio-TC de vigilancia post-EVAR para evaluar saco aneurismático, endofugas, endoprótesis, ramas y complicaciones. Es distinta de la CTA de aneurisma nativo; la selección de fases y modalidad debe adaptarse al riesgo, estudios previos y función renal.",
     "defaults": {},
     "sections": [
       {
@@ -2941,7 +2941,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TC de abdomen y pelvis para seguimiento post-EVAR. Registrar cobertura completa del saco y dispositivo, fase(s) realmente adquiridas [sin contraste / arterial / tardía], sincronización y retardo del bolo, contraste, reconstrucciones centerline, doble oblicuas y 3D, dosis y limitaciones. El protocolo puede ser bifásico o trifásico según pregunta, hallazgos previos, función renal y protocolo institucional; no asumir que una sola fase arterial excluye endofuga.",
+        "placeholder": "Angio-TC de abdomen y pelvis para seguimiento post-EVAR, con cobertura completa del saco y de todos los componentes del dispositivo. Registrar fases realmente adquiridas [sin contraste / arterial / venosa o tardía], temporización del bolo, contraste, reconstrucciones centerline, doble oblicuas y 3D, dosis y limitaciones. La CTA sin y con contraste o con contraste puede ser apropiada; añadir fase tardía cuando la pregunta de endofuga lo justifique. No asumir que una fase arterial aislada excluye endofuga de bajo flujo. Considerar MRA, ecografía dúplex/CEUS o protocolo adaptado si contraste yodado/radiación plantean limitaciones.",
         "order": 0
       },
       {
@@ -2949,7 +2949,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Endoprótesis: tipo/componentes visibles, posición, zonas de sellado proximal/distal, apposition, migración, angulación/kinking, fractura o separación de componentes; permeabilidad de cuerpo y ramas/miembros, estenosis u oclusión. Saco aneurismático: diámetro máximo ortogonal y volumen si se calcula, comparación con estudios previos. Endofuga [ausente / presente: tipo si clasificable, localización, fase de detección y fuente probable]; otras complicaciones [infección, pseudoaneurisma, rotura, fístula] solo si demostradas. Evaluar arterias renales/ilíacas y ramas cubiertas según cobertura. Declarar segmentos no evaluables y limitación de fase; no excluir endofuga si el protocolo no permite detectarla.",
+        "placeholder": "Endoprótesis: tipo/componentes visibles, posición, zonas de sellado proximal/distal, aposición, migración, angulación/kinking, fractura o separación de componentes; permeabilidad del cuerpo y ramas/miembros, estenosis u oclusión. Saco aneurismático: diámetro máximo ortogonal y, si está disponible y reproducible, volumen; comparar con estudios previos equivalentes. Endofuga [ausente / presente: tipo si clasificable, localización, fase de detección y fuente probable]. Otras complicaciones [infección, pseudoaneurisma, rotura, fístula] solo si demostradas. Evaluar ramas renales/ilíacas y vasos cubiertos según cobertura. Declarar segmentos no evaluables y limitaciones de fase; no excluir endofuga si el protocolo no permite detectarla.",
         "order": 1
       },
       {
@@ -2957,7 +2957,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estado post-EVAR: [dispositivo íntegro y permeable / complicación ...]. Saco aneurismático [estable / disminución / aumento] respecto a [fecha/medida]. Endofuga [no identificada en las fases disponibles / tipo ... / indeterminada por limitación técnica]. Resumir migración, kinking, oclusión de rama o signos de rotura si existen. No afirmar ausencia de endofuga cuando no se adquirieron fases adecuadas.",
+        "placeholder": "Estado post-EVAR: [dispositivo permeable / complicación ...]. Saco aneurismático [estable / disminución / aumento] respecto a [fecha/medida/volumen]. Endofuga [no identificada en las fases disponibles / tipo ... / indeterminada por limitación técnica]. Resumir migración, kinking, oclusión de rama y signos de rotura si existen. No afirmar ausencia de endofuga si no se adquirieron fases adecuadas.",
         "order": 2
       },
       {
@@ -2965,7 +2965,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar con estudios previos técnicamente comparables y con el protocolo de vigilancia vascular. No imponer intervalos de seguimiento automáticos: frecuencia y modalidad dependen de hallazgos, riesgo de complicación, función renal y equipo tratante. Si se sospecha endofuga no caracterizada, recomendar fase o modalidad complementaria solo cuando esté justificado.",
+        "placeholder": "Comparar con estudios previos técnicamente comparables y con el programa de vigilancia vascular. La frecuencia y modalidad de seguimiento se individualizan según hallazgos, riesgo, función renal y equipo tratante; no imponer intervalos automáticos. Si existe endofuga nueva, crecimiento del saco o hallazgo indeterminado, recomendar evaluación vascular y modalidad/fase complementaria justificada.",
         "order": 3
       }
     ],
@@ -2981,7 +2981,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000014",
     "body_part": "VASCULAR AÓRTICA / TÓRAX",
     "version": "1.0",
-    "description": "Angio-TC arterial de tórax para sospecha de lesión traumática de aorta u otros grandes vasos tras trauma torácico de energía significativa. No es la plantilla de aneurisma o síndrome aórtico espontáneo.",
+    "description": "Angio-TC arterial torácica para sospecha de lesión traumática cerrada de aorta o grandes vasos tras trauma significativo. No sustituye TC de trauma corporal ni CTA de aneurisma/síndrome aórtico espontáneo.",
     "defaults": {},
     "sections": [
       {
@@ -2989,7 +2989,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TC de tórax con contraste IV en fase arterial, sincronización del bolo y reconstrucciones multiplanares/doble oblicuas y 3D. Registrar cobertura, calidad de opacificación, sincronización ECG si se utilizó, artefactos por movimiento/respiración, dosis y limitaciones. Extender a abdomen/pelvis o realizar protocolo de trauma corporal según mecanismo, estabilidad y sospecha clínica; no asumir evaluación de toda la aorta si el campo fue torácico.",
+        "placeholder": "Angio-TC de tórax con contraste IV en fase arterial y temporización del bolo para aorta. Registrar cobertura desde entrada torácica hasta diafragma (o extensión real), calidad de opacificación, reconstrucciones multiplanares/doble oblicuas y 3D, ECG-gating si se utilizó, artefactos por movimiento/respiración, dosis y limitaciones. Extender a abdomen/pelvis o realizar protocolo de trauma corporal según mecanismo, estabilidad y sospecha clínica; no asumir evaluación de toda la aorta si el campo fue torácico.",
         "order": 0
       },
       {
@@ -2997,7 +2997,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta torácica por segmentos: raíz/ascendente, cayado, istmo y descendente. Buscar lesión intimal/flap, irregularidad de pared, hematoma intramural/periaórtico, pseudoaneurisma, extravasación activa, transección, trombo y estrechamiento/oclusión. Describir localización, extensión, relación con subclavia izquierda y ramas, diámetro y hematoma mediastínico. Evaluar vasos supraaórticos, arterias pulmonares, corazón/pericardio, pleura, pulmón, pared torácica y columna según cobertura. Indicar segmentos limitados por artefacto; no concluir ausencia de lesión fuera del campo o en segmentos no diagnósticos.",
+        "placeholder": "Aorta torácica por segmentos: raíz/ascendente, cayado, istmo y descendente. Buscar lesión intimal/flap, hematoma intramural/periaórtico, pseudoaneurisma, extravasación activa, transección, trombo y estrechamiento/oclusión. Describir localización, extensión, relación con subclavia izquierda y ramas, diámetro y hematoma mediastínico. Asignar grado de lesión aórtica traumática (I–IV, clasificación SVS) solo si la morfología permite clasificarlo. Evaluar vasos supraaórticos, corazón/pericardio, pleura, pulmón, pared torácica y columna según cobertura. Indicar segmentos limitados por artefacto; no concluir ausencia de lesión fuera del campo o en segmentos no diagnósticos.",
         "order": 1
       },
       {
@@ -3005,7 +3005,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión traumática aórtica [no identificada en segmentos evaluables / lesión intimal / pseudoaneurisma / transección / extravasación], con localización y extensión. Clasificación de gravedad [solo si se aplica un sistema validado y los hallazgos permiten asignarla]. Lesiones torácicas asociadas [ ]. Calidad/limitaciones [ ].",
+        "placeholder": "Lesión traumática aórtica [no identificada en segmentos evaluables / lesión intimal / hematoma intramural / pseudoaneurisma / transección / extravasación], con localización y extensión. Grado SVS [I–IV / no asignable] solo si los hallazgos lo permiten. Lesiones torácicas asociadas [ ]. Calidad/limitaciones [ ].",
         "order": 2
       },
       {
@@ -3029,7 +3029,7 @@
     "id": "5ec0c70c-f899-495e-a4b5-298cad22f917",
     "body_part": "ABDOMEN / PELVIS",
     "version": "1.0",
-    "description": "TC contrastada dedicada a trauma abdominal/pélvico en paciente según estabilidad hemodinámica; fase portovenosa como base en trauma contuso estable, con CTA arterial o fase tardía solo si la sospecha lo requiere.",
+    "description": "TC con contraste IV dedicada a trauma abdominal/pélvico. En trauma contuso hemodinámicamente estable, fase portovenosa es la base habitual; fases arterial/CTA y excretora se añaden por sospecha específica. No equivale a TC simple ni a protocolo de urolitiasis.",
     "defaults": {},
     "sections": [
       {
@@ -3037,7 +3037,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de abdomen y pelvis con contraste yodado IV en paciente con trauma [contuso/penetrante], estado hemodinámico [estable/inestable] y mecanismo [ ]. Cobertura [ ]; fase portovenosa [ ]; añadir fase arterial/CTA si sospecha de sangrado activo o lesión vascular y fase excretora tardía si sospecha de lesión pieloureteral/urinaria. Registrar contraste, fase/tiempo, dosis CTDIvol/DLP, reconstrucciones y limitaciones. No administrar contraste oral de rutina si retrasa el diagnóstico.",
+        "placeholder": "TC de abdomen y pelvis con contraste yodado IV en paciente con trauma [contuso/penetrante], estado hemodinámico [estable/inestable] y mecanismo [ ]. En trauma contuso estable, adquisición portovenosa como base (tiempo real documentado; aproximadamente 70 s es referencia, no parámetro universal). Añadir fase arterial/CTA ante sospecha de sangrado arterial o lesión vascular y fase excretora tardía ante sospecha de lesión renal colectora/ureteral; cistografía por TC requiere llenado retrógrado vesical dedicado si está indicada. Registrar cobertura, contraste, fase/tiempo, dosis CTDIvol/DLP, reconstrucciones y limitaciones. No administrar contraste oral de rutina si retrasa diagnóstico.",
         "order": 0
       },
       {
@@ -3045,7 +3045,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Evaluar por órgano y región: hígado, bazo, páncreas, riñones, suprarrenales, tubo digestivo/mesenterio, vasos, retroperitoneo, peritoneo y pelvis. Describir laceración/hematoma/contusión, devascularización, extravasación activa, pseudoaneurisma, lesión vascular, hemoperitoneo, neumoperitoneo, lesión mesentérica/bowel, fracturas pélvicas y lesión urinaria. Asignar grado AAST solo si los criterios y fases disponibles lo permiten; describir estructuras no evaluables y limitaciones.",
+        "placeholder": "Evaluar por órgano y región: hígado, bazo, páncreas, riñones, suprarrenales, tubo digestivo/mesenterio, vasos, retroperitoneo, peritoneo y pelvis. Describir laceración/hematoma/contusión, devascularización, extravasación activa, pseudoaneurisma, lesión vascular, hemoperitoneo, neumoperitoneo, lesión intestinal/mesentérica, fracturas pélvicas y lesión urinaria. Distinguir lesión vascular activa de realce contenido/fragmento óseo. Asignar grado AAST solo si los criterios y fases disponibles lo permiten; describir estructuras no evaluables y limitaciones. No excluir lesión de sistema colector/uréter sin fase excretora cuando esté clínicamente indicada.",
         "order": 1
       },
       {
@@ -3053,7 +3053,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de trauma abdominopélvico: [sin lesión traumática demostrable / lesión de órgano sólido con localización y grado si evaluable / lesión vascular o sangrado activo / lesión intestinal-mesentérica / lesión urinaria / fractura pélvica / estudio limitado]. Precisar hemoperitoneo, extravasación y órganos afectados.",
+        "placeholder": "TC de trauma abdominopélvico: [lesión de órgano sólido con localización y grado AAST si evaluable / lesión vascular o sangrado activo / lesión intestinal-mesentérica / lesión urinaria / fractura pélvica / sin lesión demostrable en estructuras evaluables / estudio limitado]. Precisar hemoperitoneo, extravasación, fases adquiridas y órganos afectados.",
         "order": 2
       },
       {
@@ -3061,7 +3061,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con estabilidad, examen y laboratorio. Si hay sangrado arterial activo o lesión vascular, considerar CTA/angiografía y manejo urgente según equipo de trauma; si se sospecha lesión del sistema colector/uréter, obtener fase tardía dirigida. No declarar ausencia de lesión en órganos o fases no evaluadas ni recomendar fases múltiples de rutina.",
+        "placeholder": "Correlacionar con estabilidad, examen y laboratorio. Sangrado arterial activo/lesión vascular requiere comunicación inmediata y consideración de CTA/angiografía según equipo de trauma. Si se sospecha lesión del sistema colector/uréter, completar fase excretora dirigida; si sospecha lesión vesical, valorar cistografía por TC con técnica retrógrada. No declarar ausencia de lesión en órganos o fases no evaluadas ni recomendar fases múltiples de rutina.",
         "order": 3
       }
     ],
