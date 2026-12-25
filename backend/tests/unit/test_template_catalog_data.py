@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 419
-    assert len(ids) == len(set(ids)) == 419
+    assert len(records) == 421
+    assert len(ids) == len(set(ids)) == 421
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 419
+    assert len(records) == 421
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -132,7 +132,7 @@ def test_tanda_94_removed_umbrella_templates_are_absent_and_replacements_remain(
     assert "61e51638-b257-455e-8424-a521504e0296" not in by_id
     for template_id in [
         "de928483-be4b-4be0-a667-39589f5b3306", "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
-        "acf53a02-3acf-4196-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
+        "acf53a02-3acf-4216-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
         "cf8d1d77-42b2-4917-ac71-f12888030d39", "39006ba9-430a-4231-bf07-73255a8b3ab9",
     ]:
         item = by_id[template_id]
@@ -147,7 +147,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
     assert "no inferir fuga venosa" in phallo
-    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4196-a457-a3be38a69fdf"]["sections"]).lower()
+    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4216-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
     assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
@@ -362,7 +362,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         "d4ee5551-c158-4958-8cc6-725ecf0200ce",
         "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
         "619a4de5-eac0-4674-8049-41e6819f102a",
-        "41944b66-d5f1-4152-a7b0-2b18bcdcf5a8",
+        "42144b66-d5f1-4152-a7b0-2b18bcdcf5a8",
         "404ba098-fbe4-4168-9ff7-f87e746b17d1",
         "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
         "67323a6b-6fc2-483b-8174-d6966cff554d",
@@ -502,7 +502,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "ct": (64, 64),
         "dx": (5, 5),
         "mg": (10, 10),
-        "mr": (73, 73),
+        "mr": (75, 75),
         "nm": (40, 40),
         "pt": (2, 2),
         "us": (108, 108),
@@ -528,6 +528,34 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    postoperative = by_id["a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6"]
+    infection = by_id["3dfa4f0a-883f-4c49-9b3a-0b2aec7da327"]
+    csf_leak = by_id["17e64cc2-38d7-4c3b-8dce-107f5454f8d4"]
+
+    assert "fibrosis epidural" in postoperative["name"].lower()
+    assert "infección y fuga de lcr tienen protocolos dedicados" in postoperative["description"].lower()
+    assert "no incluir protocolo de infección" in postoperative["sections"][0]["placeholder"].lower()
+    assert "6–8 semanas" not in postoperative["sections"][3]["placeholder"].lower()
+    assert "sospecha de infección" in infection["name"].lower()
+    infection_technique = infection["sections"][0]["placeholder"].lower()
+    assert "pre y posgadolinio" in infection_technique
+    assert "no realizar solo fase poscontraste aislada" in infection_technique
+    assert "absceso epidural" in infection["sections"][1]["placeholder"].lower()
+    assert "fuga de lcr" in csf_leak["name"].lower()
+    csf_technique = csf_leak["sections"][0]["placeholder"].lower()
+    assert "3d fuertemente t2" in csf_technique
+    assert "no administrar gadolinio intratecal de rutina" in csf_technique
+    csf_recs = csf_leak["sections"][3]["placeholder"].lower()
+    assert "ctm/dsm dinámica" in csf_recs
+    assert "slec ausente" in csf_recs
+    for item in (postoperative, infection, csf_leak):
+        assert item["defaults"] == {}
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
 
 
 def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_separated():
