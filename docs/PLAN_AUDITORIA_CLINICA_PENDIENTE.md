@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 132 (auditoría de los cinco protocolos de RM cardíaca).
+Última actualización: Tanda 132 (auditoría de nueve protocolos MRA/MRV por territorio).
 
 ## Estado global verificado desde los ocho JSON
 
