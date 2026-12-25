@@ -572,3 +572,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Shunt derecha-izquierda TCD vs monitorización MES:** mantener separados. El shunt utiliza contraste agitado y Valsalva para detectar paso derecha-izquierda; MES espontáneas se monitorizan sin contraste durante un periodo prolongado. Ninguno sustituye al TCD de vasoespasmo.
 - **Ecografía de implantes vs cribado mamario:** mantener objetivos separados. La integridad del implante evalúa cápsula/shell/seroma/silicona y no sustituye mamografía/DBT según edad/riesgo. Vigilancia de silicona asintomática tiene su propio calendario ACR/FDA; salinos asintomáticos no requieren imagen rutinaria.
 - **Absceso, hematoma y cuerpo extraño:** mantener tres protocolos. Absceso/flegmón busca infección y colección; hematoma exige temporalidad y descartar flujo vascular; cuerpo extraño requiere localizar material, artefactos y relaciones para extracción. No fusionar por compartir región de partes blandas.
+
+
+## Triage de agrupaciones y duplicados — Tanda 240
+
+- **Hernia de pared abdominal vs hernia inguinal/femoral: DESAGREGAR.** Se crea una plantilla nueva para ingle. Pared abdominal incluye defectos umbilicales/ventrales/incisionales/lumbares/Spigel y evalúa capas musculares, peritoneo y contenido. La ingle requiere diferenciar directa/indirecta con vasos epigástricos inferiores y femoral con ligamento inguinal/vasos femorales, además de exploración dinámica de pie si es necesario. ACR clasifica por separado hernia de pared y hernia de ingle, con protocolos anatómicos distintos. El catálogo aumenta realmente en una plantilla.
+- **Ganglión vs masa de partes blandas:** mantener separados. El ganglión tiene evaluación dirigida de origen articular/vaina y cuello/comunicación; una masa sólida/vascular requiere otro algoritmo.
+- **Ecografía MSK mano vs pie:** mantener separadas por estructuras y maniobras específicas; no fusionar con muñeca/tobillo ni con neurosonografía focal.
+- **TCD drepanocitosis vs TCD general/MES/shunt/vasoespasmo:** mantener separado. La estratificación se basa en TAMMV/TAMX en vasos/edades/genotipos definidos; MES y shunt son preguntas distintas.
+- **Ecografía 11–14 semanas vs datación temprana o morfológica 2.º trimestre:** mantener separada. TN requiere ventana CRL 45–84 mm y técnica validada; la anatomía temprana tiene alcance propio y no reemplaza morfológica del segundo trimestre.
