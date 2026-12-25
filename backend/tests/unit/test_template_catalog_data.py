@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 563
-    assert len(ids) == len(set(ids)) == 563
+    assert len(records) == 562
+    assert len(ids) == len(set(ids)) == 562
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,7 +53,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 408
+    assert len(active) == 407
     assert len(inactive) == 155
     assert len(active) + len(inactive) == len(records)
 
@@ -234,7 +234,7 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
     general = by_id["ec84a895-f0d1-4ceb-bb37-3718b4faa763"]
     vasospasm = by_id["d890fa99-e3ab-431c-ae38-e4cd8566b349"]
-    shunt = by_id["f1a0c006-0001-4000-8000-000000000006"]
+    shunt = by_id["d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6"]
     sickle = by_id["f1a0c006-0001-4000-8000-000000000007"]
 
     assert general["name"] == "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)"
