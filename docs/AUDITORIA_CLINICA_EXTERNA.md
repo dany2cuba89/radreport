@@ -2369,3 +2369,45 @@ Se revisaron los protocolos CR activos pendientes de extremidades y estudios con
 5. **AAO EyeWiki — Secondary Acquired Nasolacrimal Duct Obstruction.** Dacriocistografía es hoy poco frecuente; CT/MR se prefieren ante sospecha traumática, mecánica o tumoral. https://eyewiki.aao.org/Secondary_Acquired_Nasolacrimal_Duct_Obstruction
 
 **Límites:** una radiografía de extremidad solo informa anatomía incluida; no se declaran normales articulaciones fuera del campo. La radiografía orbital no descarta trauma ni cuerpo extraño no radiopaco. Sialografía y dacriocistografía son procedimientos contrastados seleccionados, no estudios de cribado.
+
+## Tanda 88 — auditoría final de UUID pendientes US y correcciones focales
+
+Se cotejaron individualmente los 24 UUID que figuraban pendientes en el inventario de Tanda 87. Los UUID históricos inactivos se revisaron como registros de compatibilidad y no se reactivaron. Los protocolos activos se revisaron contra parámetros de práctica AIUM/ACR y ASE; se corrigieron los puntos que podían inducir a sobreinterpretación o documentación no sustentada.
+
+### Plantillas activas modificadas
+
+- **Glándulas salivales** `84095270-71de-4483-82dc-c165e1c63f9c`: se elimina la denominación ambigua «sialografía US». Se diferencia la ecografía anatómica de la evaluación dinámica tras estímulo secretor, sin equipararla a sialografía convencional. Se explicita qué glándulas/ductos son realmente valorables.
+- **Hombro MSK** `4f65a005-efd0-4006-bdd2-7600ce6f91cd`: se elimina la pretensión de evaluar rutinariamente el labrum mediante ecografía; se delimitan manguito, bíceps, bursa y articulación AC y se exige describir maniobras dinámicas solo cuando se realizan.
+- **Mama unilateral** `5d7ac432-ba7f-43fa-95c7-10f03d0237d7`: se amplía la categoría BI-RADS para no restringir el informe a 2/3/4A; se sustituye la recomendación incompleta por conducta contextual según categoría y correlación multimodal.
+- **Riñón y vejiga** `195d715b-1c96-4b6c-b00a-c877dd8ee2eb`: se elimina la asignación de Bosniak I a partir de ecografía convencional; se describen criterios ecográficos de quiste simple y se separa la clasificación Bosniak de la caracterización ecográfica.
+- **Ganglios cervicales** `7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee`: se alinea el barrido con niveles II-VI del título, se separa la evaluación tiroidea cuando se realiza y se prohíbe aplicar ACR TI-RADS a ganglios.
+- **Partes blandas genérica** `1689107a-26fd-4b6d-abc1-a6831392527a`: se exige demostrar hernia con maniobra dinámica y documentar defecto, contenido y reducibilidad; se precisa la descripción de cuerpo extraño.
+- **Partes blandas focal** `27450fa5-f446-486f-bda2-d98c8141d96b`: se sustituye la «palpación ecoguiada» por correlación con el punto clínico y se exige describir plano anatómico, maniobras dinámicas y criterios morfológicos antes de asignar etiología.
+
+### UUID cotejados sin cambios de contenido activo
+
+Los siguientes UUID se revisaron y no requirieron modificación en esta tanda: `2900f70a-489d-42ee-b933-aa7fa0b2f45c` (páncreas), `16f968de-bd6c-406f-bbdf-763b91136571` (paratiroides), `e723ff39-e244-4b19-923b-99636dc22ed3` (pelvis transabdominal), `5f0ff94a-dd84-45f9-b714-7ddd6343d569` (tiroides/cuello), `f1a0c001-0001-4000-8000-000000000002` (embarazo temprano transvaginal) y `f1a0c001-0001-4000-8000-000000000003` (Doppler de arterias renales).
+
+### UUID históricos/inactivos cotejados; se conserva su estado
+
+- `ac761238-6a22-4943-9069-2ec61bcf9110` — ecografía abdominal multirregional.
+- `8bca37ec-18d5-4d9c-bbb4-0a02240886d3` — ecocardiograma transtorácico heredado.
+- `5f8fd408-2cda-44d2-a4dd-80222dd39c5f` — ecografía mamaria bilateral/unilateral genérica.
+- `5a73e602-5130-496b-957f-ea1d3e7a1b90` y `32b6981f-0c3e-44e7-8c9a-968dee3e99cf` — paraguas obstétricos por trimestre y múltiples subprotocolos.
+- `00b5c1aa-480a-4c1e-96df-ea4e676014d8` — paraguas MSK/pediátrico multirregional.
+- `4dca4de3-5dad-43d6-b06a-2a6358ee117c` y `be92e619-ea8d-4157-bcc0-b6b4afa6f1a0` — paraguas pélvico/obstétrico de múltiples vías.
+- `e65e1b44-24c0-45ef-934e-206277ccb083` — paraguas urológico/vascular multiterritorio.
+- `c829b4d0-fc8f-4fbe-9760-0c1379baef6f` — Doppler arterial de miembros superiores e inferiores combinado.
+- `1d2290a5-f179-4ecc-87fa-348de5e35497` — Doppler vascular multiterritorio.
+
+### Fuentes externas contrastadas
+
+1. **ACR–AIUM–SPR–SRU Practice Parameter for Ultrasound Examination of the Abdomen and/or Retroperitoneum (revisión 2026).** El alcance depende de la indicación; los órganos no examinados no deben darse por evaluados. El examen renal completo requiere planos longitudinal/transversal y medición renal; la hernia se caracteriza con defecto, contenido y maniobras dinámicas cuando proceda. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=189&ReleaseId=2
+2. **AIUM Practice Parameter for the Performance of Standard Diagnostic Obstetric Ultrasound.** Define los elementos por trimestre, límites de visualización, biometría, anatomía y cervicometría; los elementos no evaluables deben documentarse y el Doppler no se incorpora indiscriminadamente. https://onlinelibrary.wiley.com/doi/10.1002/jum.16406
+3. **ACR Practice Parameter for the Performance of a Breast Ultrasound Examination / AIUM Breast parameter listing.** Sustenta la documentación focal y la integración con BI-RADS y otras modalidades; no corresponde imponer un intervalo universal aislado del contexto. https://www.aium.org/resources/practice-parameters/breast
+4. **AIUM Practice Parameter for the Performance of the Musculoskeletal Ultrasound Examination.** Delimita la exploración musculoesquelética por región e indicación; la ecografía tiene limitaciones para estructuras intraarticulares profundas y la exploración de cuerpos extraños requiere localización y relación con tejidos vecinos. https://onlinelibrary.wiley.com/doi/10.1002/jum.16228
+5. **AIUM Practice Parameter for Diagnostic Ultrasound of the Thyroid and Extracranial Head and Neck.** Exige localización y morfología ganglionar, y distingue evaluación tiroidea, paratiroidea y ganglionar. https://onlinelibrary.wiley.com/doi/10.1002/jum.16251
+6. **ASE Guidelines for Performing a Comprehensive Transthoracic Echocardiographic Examination in Adults (2019).** Recomienda cuantificación volumétrica biplanar de FEVI cuando no se dispone de 3D; las medidas lineales aisladas no sustituyen la cuantificación volumétrica. https://www.asecho.org/wp-content/uploads/2019/01/2019_Comprehensive-TTE.pdf
+7. **AIUM Practice Parameter — Abdomen or Retroperitoneum (2026).** Se usa como referencia complementaria para alcance y documentación de abdomen y riñones. https://www.aium.org/resources/practice-parameters/abdomen-or-retroperitoneum
+
+**Límites:** esta revisión del catálogo no valida por sí sola la calidad de adquisición, la competencia del operador ni los informes clínicos reales. Los protocolos históricos permanecen inactivos; no se reactiva ningún paraguas por el hecho de haber sido revisado.
