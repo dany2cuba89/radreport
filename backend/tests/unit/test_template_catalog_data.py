@@ -3823,3 +3823,34 @@ def test_tanda_236_prosthetic_bypass_mapping_dass_and_arterial_tos_are_complete(
     assert "diámetro mínimo universal" in access_text and "torniquete" in access_text
     assert "índice dedo-brazo" in dass_text and "flujo retrógrado distal aislado" in dass_text
     assert "compresión posicional aislada" in tos_text and "posición provocadora" in tos_text
+
+
+
+def test_tanda_235_bypass_vein_mapping_access_dass_and_tos_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d97c40f5-be62-4085-d8b1-1f9a0e8d7c65",
+        "e18d51a6-3b74-4c90-9d62-7f1a5b3c8e20",
+        "2d8b7a61-4c93-4e20-9f15-6a7b8c9d0e31",
+        "c4e2b791-6f35-4a82-9d10-3b5c7e8f1a62",
+        "4f1d7a92-3c68-4b05-9e21-6a8f2d0c7b43",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    bypass, vein, access, dass, tos = [by_id[i] for i in ids]
+    bypass_text = " ".join(section["placeholder"] for section in bypass["sections"]).lower()
+    vein_text = " ".join(section["placeholder"] for section in vein["sections"]).lower()
+    access_text = " ".join(section["placeholder"] for section in access["sections"]).lower()
+    dass_text = " ".join(section["placeholder"] for section in dass["sections"]).lower()
+    tos_text = " ".join(section["placeholder"] for section in tos["sections"]).lower()
+    assert "no aplicar umbrales de injerto venoso" in bypass_text
+    assert "no aplicar diámetro mínimo universal" in vein_text
+    assert "no aplicar diámetro mínimo universal" in access_text
+    assert "presión digital" in dass_text and "no diagnosticar por presión aislada" in dass_text
+    assert "no diagnosticar tos arterial por compresión asintomática aislada" in tos_text
