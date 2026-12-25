@@ -545,7 +545,7 @@ def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated(
     infection_technique = infection["sections"][0]["placeholder"].lower()
     assert "pre y posgadolinio" in infection_technique
     assert "no realizar solo fase poscontraste aislada" in infection_technique
-    assert "absceso epidural" in infection["sections"][1]["placeholder"].lower()
+    assert "colección epidural" in infection["sections"][1]["placeholder"].lower()
     assert "fuga de lcr" in csf_leak["name"].lower()
     csf_technique = csf_leak["sections"][0]["placeholder"].lower()
     assert "3d fuertemente t2" in csf_technique
