@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 413 UUID únicos y activos; los 413 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 413 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 417 UUID únicos y activos; los 417 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 417 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -126,6 +126,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 3. RadiologyInfo (ACR/RSNA) — *Dysphagia*: resume selección de estudios según disfagia orofaríngea/retrosternal y contexto posquirúrgico. https://www.radiologyinfo.org/en/info/dysphagia
 
 **Límite:** la separación sigue la técnica realmente realizada y la pregunta clínica; no reemplaza la selección individual del protocolo ni la aprobación institucional.
+
+## Tanda 119 — Intervenciones biliares percutáneas (CR)
+
+**Resultado:** la plantilla que combinaba colangiografía transhepática, drenaje y evaluación de catéter se dividió en cinco procedimientos independientes: (1) PTC diagnóstica (`8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56`); (2) drenaje biliar transhepático PTBD (`76b199d3-c370-4b1c-882d-dde4ed8689f4`); (3) colocación de stent biliar (`e47bdc17-8d07-4f72-b9c6-589ece56341e`); (4) extracción percutánea de cálculos (`4b6088fd-4efa-4a1a-abb6-5904c758f7f2`); y (5) colangiografía por catéter biliar existente con recambio (`524ef15e-5750-448e-87b7-f716a6bd8fa4`). La PTC se limita a punción diagnóstica y opacificación; PTBD incorpora guía/catéter y objetivo de descompresión; stent y extracción son intervenciones terapéuticas distintas; el control/recambio se realiza por un drenaje ya existente y no implica nueva punción transhepática. Se añade prueba de regresión para las cinco definiciones.
+
+**Fuentes externas contrastadas:**
+1. Society of Interventional Radiology — *Quality Improvement Standards for Percutaneous Cholecystostomy and Percutaneous Transhepatic Biliary Interventions* (2020): define por separado PTC diagnóstica, PTBD terapéutica, colocación de stent y extracción de cálculos; también contempla manejo longitudinal del catéter. https://www.jvir.org/article/S1051044320305923/pdf
+2. ACR — *Appropriateness Criteria: Radiologic Management of Biliary Obstruction*: indica cuándo puede ser apropiado un catéter biliar percutáneo interno/externo, según etiología y anatomía. https://acsearch.acr.org/docs/69344/Narrative/
+3. *Percutaneous Management of Benign Biliary Strictures* (2021): describe PTC inicial, cruce de estenosis, colocación de drenaje y sesiones posteriores de colangiografía/recambio/upsizing como etapas distintas. https://pmc.ncbi.nlm.nih.gov/articles/PMC8354718/
+
+**Límite:** los informes separados describen procedimientos realmente realizados; no implican que todos deban efectuarse en un mismo paciente ni que la indicación de stent/extracción sea automática.
 
 ## Próximas tandas
 
