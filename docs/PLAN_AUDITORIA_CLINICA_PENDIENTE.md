@@ -127,3 +127,10 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Ejecutar pytest, build y pruebas de integración del selector.
 - Verificar migración Alembic en entorno de prueba.
 - No se ha ejecutado merge ni despliegue.
+
+
+## Estado tras Tanda 84
+
+- Total: **525** definiciones; **378** activas; **147** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
+- Auditoría individual: **446 UUID del catálogo** documentados; **79 pendientes**. Inventario exacto por UUID/modalidad: este archivo.
