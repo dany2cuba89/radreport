@@ -2980,3 +2980,19 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Prueba de no regresión:** verifica que los tres alcances estén separados, que el mapeo ganglionar no se confunda con ecografía tiroidea y que la elastografía no altere el puntaje TI-RADS.
 
 **Límites:** la extensión ganglionar depende de indicación; elastografía no debe presentarse como estándar universal ni como criterio diagnóstico independiente.
+
+
+## Tanda 112 — Gammagrafía tiroidea: I-123 frente a 99mTc-pertecnetato
+
+**Resultado:** se inactiva el paraguas `dade0760-afc5-47c8-a024-6c5c6f807e04` y se crean plantillas independientes para radioyodo I-123 (`f1a0c00a-0001-4000-8000-000000000004`) y 99mTc-pertecnetato (`f1a0c00a-0001-4000-8000-000000000005`).
+
+**Justificación clínica:** ambos trazadores se acumulan mediante NIS, pero el I-123 se organifica y permite RAIU con mediciones temporales; el pertecnetato solo refleja atrapamiento, no organificación, y se adquiere precozmente tras administración IV. La mezcla podía inducir a informar organificación/RAIU con el trazador incorrecto.
+
+**Fuentes externas contrastadas:**
+
+1. **ACR–ACNM–SNMMI–SPR Practice Parameter for Scintigraphy and Uptake Measurements for Benign and Malignant Thyroid Disease.** Diferencia la vía oral y los tiempos de I-123 frente a la administración IV y adquisición precoz de pertecnetato; describe el uso de I-123 para RAIU y la limitación del pertecnetato para organificación. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=60&ReleaseId=2
+2. **EANM Practice Guideline/SNMMI Procedure Standard for RAIU and Thyroid Scintigraphy (2019).** Explica la fisiología distinta: I-123 se organifica, mientras que 99mTc-pertecnetato es atrapado pero no organificado; también diferencia ventanas de adquisición y medición. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2019/EANM%20SNMMI%20Radio%20Iodine%20Uptake%20%28RAIU%29%20and%20Scintigraphy.pdf
+
+**Prueba de no regresión:** verifica la retirada del paraguas, la independencia de los dos trazadores y que el informe de pertecnetato no atribuya organificación ni RAIU de radioyodo.
+
+**Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
