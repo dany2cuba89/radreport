@@ -4612,7 +4612,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y punto sintomático [umbilical/epigástrico/ventral/incisional/lumbar/Spigel], lado [ ], cicatriz/abordaje previo [ ]. Transductor lineal alta resolución; menor frecuencia si defecto profundo. Explorar en reposo y durante Valsalva/tos, en decúbito y de pie si es necesario/tolerado. Identificar capas musculares, línea alba/semilunar, cicatriz y peritoneo; cine dinámico en planos ortogonales. Documentar limitaciones y maniobras realizadas.",
+        "placeholder": "Ecografía dirigida a [pared abdominal/región inguinal/región femoral/Spigel/otra], lado [ ], en reposo y durante Valsalva/tos; explorar en decúbito y de pie incluso si ya se identifica hernia, si tolerado. Transductor lineal alta resolución; documentar referencias anatómicas, vasos epigástricos inferiores, ligamento inguinal, vasos femorales y anillo/canal. Registrar suficiencia de Valsalva, reducibilidad y limitaciones.",
         "order": 0
       },
       {
@@ -4620,7 +4620,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Defecto fascial en [sitio], plano y relación con línea alba/semilunar/cicatriz [ ]; cuello [ ] mm en reposo y [ ] mm con Valsalva; saco [ ] y contenido [grasa/omento/asa/otro], movimiento/peristalsis [ ], reducibilidad [espontánea/manual/no reducible/no evaluable], cambios de tamaño con posición [ ], dolor provocado [ ]. Diástasis de rectos si presente [ ]. Piel/tejidos y estructuras vecinas [ ]. Si no se demuestra defecto, describir hallazgos alternativos sin diagnosticar hernia.",
+        "placeholder": "Defecto en [sitio], cuello en reposo [ ] mm y con maniobra/de pie [ ] mm; saco y contenido [grasa/omento/asa/otro], movimiento con Valsalva [ ], reducibilidad espontánea/manual/no reducible/no evaluable, dolor provocado [ ]. Inguinal indirecta [lateral a vasos epigástricos inferiores], directa [medial], femoral [inferior al ligamento inguinal/medial a vasos femorales] solo si relaciones demostradas. Pared/saco [engrosamiento, líquido], peristalsis y perfusión del contenido [si evaluables]; signos preocupantes [ ]. Documentar relación con cordón espermático/ligamento redondo si pertinente.",
         "order": 1
       },
       {
@@ -4628,7 +4628,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hernia de pared abdominal [tipo y sitio si anatomía permite], defecto [ ] mm, contenido [ ], reducibilidad [ ], relación con cicatriz/estructuras [ ]. / No se demuestra hernia en las condiciones del examen. Limitaciones [ ]. No clasificar hernia inguinal/femoral en este protocolo.",
+        "placeholder": "Hernia [tipo y lado solo si anatomía permite clasificar], defecto/cuello [ ] mm, contenido [ ], reducibilidad [ ], cambio con bipedestación/Valsalva [ ]. / No se demuestra hernia en las condiciones y maniobras realizadas; indicar si examen fue limitado. No diagnosticar estrangulación por ecografía aislada.",
         "order": 2
       },
       {
@@ -4666,7 +4666,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [quística/complexa] en [localización], dimensiones [ ] x [ ] x [ ] mm, forma [ ], pared [ ], contenido [anecoico/ecos internos/septos], refuerzo posterior [ ], compresibilidad [ ], vascularidad interna [ausente/presente] y periférica [ ]. Cuello/comunicación con articulación/vaina [demostrado/no demostrado/no valorable]. Relación con nervios, vasos y tendones [ ]. Cambios inflamatorios [ ].",
+        "placeholder": "Lesión [quística/complexa] en [localización y relación con articulación/vaina], dimensiones 3 ejes [ ] mm, forma [ ], pared [ ], contenido [anecoico/ecos internos/septos], refuerzo posterior [ ], compresibilidad [ ], Doppler interno [ausente/presente] y periférico [ ]. Cuello/comunicación con articulación/vaina [demostrado/no demostrado/no valorable]; maniobra dinámica y cambio de volumen [ ]. Relación con nervios, vasos y tendones [ ]. Diferenciar de bursitis, quiste sinovial y lesión sólida vascular.",
         "order": 1
       },
       {
@@ -4704,7 +4704,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal alta frecuencia; mano [derecha/izquierda], dedo(s) [ ], superficie palmar/dorsal. Evaluar flexores/extensores, poleas A1–A5, placas volares, ligamentos colaterales, articulaciones MCP/IP y tejidos blandos según indicación. Maniobras dinámicas de flexoextensión para deslizamiento/atrapamiento de tendones y poleas; Doppler si sospecha inflamatoria/vascular. No extender conclusiones a muñeca/carpianos no examinados.",
+        "placeholder": "Sonda lineal de alta frecuencia; explorar mano [derecha/izquierda], dedo(s) [ ], superficies palmar y dorsal, tendones flexores/extensores, poleas A1–A5, placas volares, ligamentos colaterales, bandas sagitales/hood extensor, articulaciones MCP/IP y tejidos blandos. Maniobras dinámicas de flexoextensión, deslizamiento tendinoso, estabilidad de banda sagital y atrapamiento A1 según indicación. Doppler si sospecha inflamatoria/lesión vascular; documentar estructuras no evaluadas.",
         "order": 0
       },
       {
@@ -4712,7 +4712,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendones flexores/extensores [continuidad, tenosinovitis, rotura, deslizamiento]; poleas A1–A5 [engrosamiento/rotura/atrapamiento dinámico]; placas volares/ligamentos colaterales [ ]; articulaciones MCP/IP [derrame/sinovitis/erosión]; masas/quistes/cuerpos extraños [localización, dimensiones y relación]; nervios digitales solo si evaluados [ ]. Dinámica anormal [ ] y maniobra [ ].",
+        "placeholder": "Tendones flexores/extensores [continuidad, tenosinovitis, rotura, deslizamiento]; poleas A1–A5 [engrosamiento/rotura/atrapamiento dinámico]; bandas sagitales/hood extensor [subluxación/rotura]; placas volares y ligamentos colaterales [ ]; articulaciones MCP/IP [derrame/sinovitis/erosión]; masas, quistes o cuerpos extraños [localización, dimensiones y relación]; nervios digitales solo si evaluados [ ].",
         "order": 1
       },
       {
@@ -4750,7 +4750,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal alta frecuencia; pie [derecho/izquierdo], región sintomática [antepié/mediopié/retropié]. Explorar planos longitudinal/transversal fascia plantar, tendones distales, articulaciones tarsometatarsianas/metatarsofalángicas, placas plantares y tejidos blandos según indicación. Maniobras dinámicas de carga, dorsiflexión/plantarflexión y compresión cuando proceda. No incluir evaluación completa del tobillo ni protocolos neuromusculares de nervios interdigitales; esos estudios tienen plantillas propias.",
+        "placeholder": "Sonda lineal alta frecuencia; evaluar pie [derecho/izquierdo] dorsal y plantar en planos longitudinal/transversal: fascia plantar desde tubérculo calcáneo hasta inserción distal, tendones distales, articulaciones tarsometatarsianas/MTP, placas plantares, espacios intermetatarsianos y tejidos blandos. Para neuroma/bursitis intermetatarsiana, compresión transversal del antepié (Mulder) y presión focal; para placa plantar, estrés en dorsiflexión MTP. Maniobras dinámicas de carga/compresión cuando proceda. No incluir evaluación completa del tobillo ni protocolo neuromuscular de nervios interdigitales.",
         "order": 0
       },
       {
@@ -4758,7 +4758,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fascia plantar [espesor en origen, ecogenicidad, desgarro, entesofito]; tendones [continuidad/tenosinovitis/rotura]; articulaciones/placas plantares [ ]; espacios intermetatarsianos [solo si evaluados, sin etiquetar neuroma sin protocolo dedicado]; masas/quistes/cuerpo extraño [ ]; corticales accesibles [ ]; tejidos blandos [ ]. Hallazgo dinámico con maniobra [ ]. Limitaciones [ ].",
+        "placeholder": "Fascia plantar [espesor en origen, ecogenicidad, desgarro, entesofito]; tendones distales [ ]; articulaciones y placas plantares [integridad/rotura con estrés]; espacios intermetatarsianos [neuroma vs bursitis, dimensiones, compresibilidad, Mulder]; articulaciones MTP [ ]; masas/quistes/cuerpo extraño [ ]; corticales accesibles [ ]; tejidos blandos [ ]. Diferenciar neuroma (masa fusiforme no compresible asociada al nervio) de bursa (estructura compresible dorsal al nervio).",
         "order": 1
       },
       {
@@ -4797,7 +4797,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación/fenotipo [HbSS/HbSβ0/otro], edad, estado clínico basal, última transfusión, hemoglobina/hematocrito si disponibles y tratamiento. Técnica [TCD no imagen/TCCD con imagen], equipo/protocolo validado y método de velocidad media máxima [TAMMV/TAMX]. Insonar ACI distal y ACM proximal bilateral, profundidad, ventana y calidad de envolvente. Documentar fiebre, anemia aguda, hipoxemia, transfusión reciente u otros factores que alteren velocidades. No intercambiar umbrales entre técnicas ni usar PSV.",
+        "placeholder": "Cribado en niños con HbSS o HbSβ0, habitualmente desde 24 meses hasta 16 años; documentar edad, fenotipo, estado basal, transfusión en últimos 3 meses, hemoglobina/hematocrito y tratamiento. Registrar técnica [TCD no imagen / TCCD con imagen], equipo y protocolo validado. Insonar ACI distal y ACM proximal bilateral, profundidad, ventana y método TAMMV o TAMX. Realizar en estado clínico basal y sin transfusión reciente si es posible; documentar fiebre, anemia aguda, hipoxemia o dolor. No extrapolar a HbSC ni intercambiar umbrales entre técnicas.",
         "order": 0
       },
       {
@@ -4805,7 +4805,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado/segmento ACI distal y ACM proximal: TAMMV o TAMX según técnica, cm/s, profundidad, ventana, calidad de envolvente y comparabilidad [ ]. Registrar todos los valores individuales y comparación con previos. TCD no imagen: umbral alto riesgo según protocolo STOP/ASH (≥200 cm/s, confirmar en mediciones repetidas según criterio); TCCD: umbral distinto (TAMX ≥185 cm/s en mediciones repetidas). No usar PSV ni arterias no validadas para estratificación.",
+        "placeholder": "Por lado y segmento (ACM proximal / ACI distal): TAMMV (TCD no imagen) o TAMX (TCCD) en cm/s, profundidad y calidad de envolvente; registrar valor máximo medio y comparabilidad con estudios previos. No sustituir por PSV. Anotar transfusión reciente, fiebre, anemia aguda, hipoxemia u otros factores que alteren velocidades. No usar otras arterias para estratificar riesgo de ictus.",
         "order": 1
       },
       {
@@ -4813,7 +4813,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cribado TCD [normal/condicional/anormal/no concluyente] según técnica validada [TCD no imagen/TCCD], vasos y valores [ ]. Indicar si cumple umbral de alto riesgo específico de la técnica. No emitir diagnóstico de infarto ni decisión transfusional desde el informe radiológico.",
+        "placeholder": "Categoría según técnica y vasos validados: TCD no imagen — normal <170 cm/s; condicional 170–199; anormal ≥200 (confirmar con mediciones repetidas; umbral terapéutico ASH: 2 mediciones >200/TAMMV ≥200 o una >220). TCCD — umbral equivalente TAMX ≥185 en dos mediciones o >205 en una. Inadecuado si ventanas/vasos requeridos no obtenidos. Indicar valores y técnica; nunca usar PSV. No emitir diagnóstico de infarto ni decisión transfusional desde informe radiológico.",
         "order": 2
       },
       {
@@ -4821,7 +4821,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En HbSS/HbSβ0 entre 2–16 años, cribado anual según ASH/NHLBI y programa local; otros genotipos requieren individualización. Comunicar resultado anormal o no concluyente al equipo de hematología/neurología pediátrica. Confirmación, repetición y prevención primaria deben seguir guía vigente; no indicar transfusión ni hidroxiurea automáticamente.",
+        "placeholder": "Comunicar resultado condicional/anormal/inadecuado al equipo de hematología/neurología pediátrica. Intervalo de repetición y prevención primaria según ASH/guía vigente y programa especializado; el TCD anormal requiere confirmación y manejo hematológico. No indicar transfusión ni hidroxiurea automáticamente.",
         "order": 3
       }
     ],
