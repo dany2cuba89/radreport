@@ -785,23 +785,23 @@
     "modality": "NM",
     "body_part": "RIÑONES Y VÍAS URINARIAS",
     "version": "1.0",
-    "description": "Evaluación de perfusión, captación y drenaje. MAG3 es preferible para renografía diurética, especialmente con función renal reducida; DTPA puede usarse para filtración glomerular con extracción adecuada.",
+    "description": "Renografía dinámica para perfusión, captación, función renal relativa y tránsito/excreción urinaria; MAG3 es preferente para evaluación tubular y drenaje, especialmente con función reducida, mientras DTPA permite estimar filtración glomerular. La renografía diurética se incorpora solo cuando la pregunta clínica es obstrucción.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "99mTc-MAG3 preferente para evaluación de drenaje/obstrucción, especialmente si función renal reducida; 99mTc-DTPA puede utilizarse según pregunta y función. Registrar actividad, hidratación, micción previa, posición, adquisición dinámica, función renal, diurético [dosis/hora] y protocolo captopril solo si se realizó."
+        "text": "Indicación y pregunta funcional [perfusión / función diferencial / tránsito cortical / drenaje / sospecha de obstrucción / seguimiento]. Registrar edad, peso, creatinina/eGFR, anatomía renal (ortotópica, ectópica, herradura, trasplante), cirugía, stent, nefrostomía y estado de sonda vesical. Radiofármaco [99mTc-MAG3 preferente para función tubular/drenaje, sobre todo con función reducida / 99mTc-DTPA cuando interesa filtración glomerular o GFR]; actividad real [ ], hora, bolo y sitio de inyección, extravasación [ ]. Hidratación y contraindicaciones [ ]; evitar ayuno/deshidratación; micción inmediatamente antes. Posición/proyección [supina posterior / anterior para trasplante o riñón pélvico / otra]. Adquisición dinámica [perfusión inicial si indicada; fase funcional/excretora y duración], colimador, matriz, frecuencia de frames y calidad. Si se evalúa obstrucción, especificar protocolo diurético [F−15 / F=0 / F+10 sentado / F+20 / otro], dosis/vía/hora de furosemida ajustada por función renal y protocolo local, carga hídrica y postura. Documentar si hubo adquisición postmicción/upright y manejo de nefrostomía/catéter coordinado con el equipo tratante. No asumir que todos los protocolos incluyen diurético ni mezclar aquí un estudio ACEI/captopril para hipertensión renovascular."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Por riñón: perfusión, captación, función diferencial, calidad de curvas, tiempo al pico, tránsito cortical si evaluable, respuesta al diurético y drenaje. Documentar hidratación, vejiga llena/vacía, micción y/upright postvoid si se adquirieron. Considerar función reducida, pelvis muy dilatada y efecto reservorio (bathtub effect). No usar T½ aislado."
+        "text": "Por cada riñón: perfusión (si adquirida), captación, morfología/posición, función diferencial y método de cálculo/ROI, corrección de fondo, tránsito cortical, curvas tiempo-actividad y aclaramiento/excreción. Describir actividad en pelvis/uréter y vaciamiento vesical; respuesta al diurético solo si administrado, protocolo y adecuación de diuresis. Registrar imágenes tardías postmicción y en bipedestación si obtenidas, residuo vesical si medido y factores que alteran drenaje (vejiga llena, deshidratación, función reducida, pelvis muy dilatada/efecto reservorio, movimiento, extravasación). En trasplante, valorar perfusión y función del injerto con proyección anterior. No extrapolar curvas o umbrales entre trazadores/protocolos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Función diferencial [ ]/[ ]%. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado], integrando curvas, respuesta al diurético, función renal, tamaño de pelvis, vaciamiento vesical e imágenes postmicción. No concluir obstrucción con un único parámetro."
+        "text": "Función renal diferencial derecha [ ]% e izquierda [ ]% [método/ROI]; perfusión y tránsito cortical [ ]. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado] únicamente si se realizó protocolo apropiado, integrando curva, respuesta al diurético, función renal, tamaño de pelvis, postura y vaciamiento vesical/postmicción. No diagnosticar obstrucción por T½ aislado: una curva prolongada puede reflejar función reducida, dilatación/efecto reservorio o condiciones técnicas. Evitar el término ambiguo «obstrucción parcial»; si la evidencia no discrimina, concluir indeterminado y explicar la causa. Si no hubo diurético, no emitir conclusión diurética."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con ecografía/TC, creatinina, síntomas y evolución. Si el estudio es indeterminado por función reducida, dilatación marcada, hidratación o vaciamiento vesical, explicitarlo y considerar reevaluación adecuada."
+        "text": "Correlacionar con ecografía/TC/RM, creatinina, síntomas y antecedentes urológicos. Ante resultado indeterminado, identificar si se debe a función reducida, hidratación insuficiente, diuresis inadecuada, vejiga llena, dilatación marcada o ausencia de imágenes postmicción; proponer repetición o modalidad alternativa solo si puede resolver la pregunta clínica. En neonatos y lactantes, considerar maduración renal y protocolo pediátrico específico; no aplicar automáticamente criterios adultos. Si la pregunta es hipertensión renovascular, solicitar/interpretar un protocolo ACEI específico, no inferirla de una renografía diurética convencional."
       }
     },
     "sections": [
@@ -810,7 +810,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "99mTc-MAG3 preferente para evaluación de drenaje/obstrucción, especialmente si función renal reducida; 99mTc-DTPA puede utilizarse según pregunta y función. Registrar actividad, hidratación, micción previa, posición, adquisición dinámica, función renal, diurético [dosis/hora] y protocolo captopril solo si se realizó.",
+        "placeholder": "Indicación y pregunta funcional [perfusión / función diferencial / tránsito cortical / drenaje / sospecha de obstrucción / seguimiento]. Registrar edad, peso, creatinina/eGFR, anatomía renal (ortotópica, ectópica, herradura, trasplante), cirugía, stent, nefrostomía y estado de sonda vesical. Radiofármaco [99mTc-MAG3 preferente para función tubular/drenaje, sobre todo con función reducida / 99mTc-DTPA cuando interesa filtración glomerular o GFR]; actividad real [ ], hora, bolo y sitio de inyección, extravasación [ ]. Hidratación y contraindicaciones [ ]; evitar ayuno/deshidratación; micción inmediatamente antes. Posición/proyección [supina posterior / anterior para trasplante o riñón pélvico / otra]. Adquisición dinámica [perfusión inicial si indicada; fase funcional/excretora y duración], colimador, matriz, frecuencia de frames y calidad. Si se evalúa obstrucción, especificar protocolo diurético [F−15 / F=0 / F+10 sentado / F+20 / otro], dosis/vía/hora de furosemida ajustada por función renal y protocolo local, carga hídrica y postura. Documentar si hubo adquisición postmicción/upright y manejo de nefrostomía/catéter coordinado con el equipo tratante. No asumir que todos los protocolos incluyen diurético ni mezclar aquí un estudio ACEI/captopril para hipertensión renovascular.",
         "order": 0
       },
       {
@@ -818,7 +818,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por riñón: perfusión, captación, función diferencial, calidad de curvas, tiempo al pico, tránsito cortical si evaluable, respuesta al diurético y drenaje. Documentar hidratación, vejiga llena/vacía, micción y/upright postvoid si se adquirieron. Considerar función reducida, pelvis muy dilatada y efecto reservorio (bathtub effect). No usar T½ aislado.",
+        "placeholder": "Por cada riñón: perfusión (si adquirida), captación, morfología/posición, función diferencial y método de cálculo/ROI, corrección de fondo, tránsito cortical, curvas tiempo-actividad y aclaramiento/excreción. Describir actividad en pelvis/uréter y vaciamiento vesical; respuesta al diurético solo si administrado, protocolo y adecuación de diuresis. Registrar imágenes tardías postmicción y en bipedestación si obtenidas, residuo vesical si medido y factores que alteran drenaje (vejiga llena, deshidratación, función reducida, pelvis muy dilatada/efecto reservorio, movimiento, extravasación). En trasplante, valorar perfusión y función del injerto con proyección anterior. No extrapolar curvas o umbrales entre trazadores/protocolos.",
         "order": 1
       },
       {
@@ -826,7 +826,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Función diferencial [ ]/[ ]%. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado], integrando curvas, respuesta al diurético, función renal, tamaño de pelvis, vaciamiento vesical e imágenes postmicción. No concluir obstrucción con un único parámetro.",
+        "placeholder": "Función renal diferencial derecha [ ]% e izquierda [ ]% [método/ROI]; perfusión y tránsito cortical [ ]. Drenaje [no obstructivo / sugestivo de obstrucción / indeterminado] únicamente si se realizó protocolo apropiado, integrando curva, respuesta al diurético, función renal, tamaño de pelvis, postura y vaciamiento vesical/postmicción. No diagnosticar obstrucción por T½ aislado: una curva prolongada puede reflejar función reducida, dilatación/efecto reservorio o condiciones técnicas. Evitar el término ambiguo «obstrucción parcial»; si la evidencia no discrimina, concluir indeterminado y explicar la causa. Si no hubo diurético, no emitir conclusión diurética.",
         "order": 2
       },
       {
@@ -834,14 +834,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con ecografía/TC, creatinina, síntomas y evolución. Si el estudio es indeterminado por función reducida, dilatación marcada, hidratación o vaciamiento vesical, explicitarlo y considerar reevaluación adecuada.",
+        "placeholder": "Correlacionar con ecografía/TC/RM, creatinina, síntomas y antecedentes urológicos. Ante resultado indeterminado, identificar si se debe a función reducida, hidratación insuficiente, diuresis inadecuada, vejiga llena, dilatación marcada o ausencia de imágenes postmicción; proponer repetición o modalidad alternativa solo si puede resolver la pregunta clínica. En neonatos y lactantes, considerar maduración renal y protocolo pediátrico específico; no aplicar automáticamente criterios adultos. Si la pregunta es hipertensión renovascular, solicitar/interpretar un protocolo ACEI específico, no inferirla de una renografía diurética convencional.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -854,19 +854,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Administración IV de 99mTc-DMSA; registrar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, función renal, indicación y antecedentes de infección urinaria/trauma/anomalía congénita. Adquirir imágenes planares corticales tras el intervalo de captación establecido por protocolo (habitualmente varias horas después), con proyecciones posterior y oblicuas; utilizar colimador de alta o ultra-alta resolución y pinhole cuando esté disponible. SPECT o SPECT/CT si aporta información adicional ante defectos dudosos, anatomía compleja o localización incierta, con CT de baja dosis cuando corresponda. Registrar movimiento, calidad, cobertura y limitaciones."
+        "text": "Indicación [sospecha de pielonefritis en contexto seleccionado / evaluación de cicatriz cortical / función cortical diferencial / anomalía morfológica]. Registrar edad, peso, fecha y curso de infección urinaria, reflujo vesicoureteral conocido, función renal, cirugía/anomalías y estudios previos. Administrar 99mTc-DMSA IV; documentar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, sitio y extravasación. Imágenes corticales habitualmente a las 2–4 h; considerar demora adicional (p. ej., hasta 24 h) si función reducida o retención significativa en sistema colector. Proyecciones posterior y oblicuas posteriores; anterior cuando anatomía/posición lo requiera. Colimador de alta resolución y pinhole si apropiado; SPECT selectivo si defectos pequeños/dudosos o anatomía compleja. SPECT/CT solo cuando añada correlación anatómica que cambie la interpretación, ponderando radiación. Registrar movimiento, calidad, cobertura y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir tamaño, posición, contorno y morfología renal; captación cortical global y distribución; defectos focales (número, tamaño, localización, forma y márgenes), deformidad/retracción del contorno o pérdida de volumen, heterogeneidad difusa y variantes anatómicas. Informar función cortical diferencial derecha/izquierda si el método y calidad permiten calcularla, indicando método/ROI. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz cortical madura (defecto bien delimitado asociado a adelgazamiento, pérdida de volumen o retracción). Correlacionar con ecografía para variantes como lobulación fetal o defecto de unión. No interpretar un defecto aislado como cicatriz definitiva durante infección aguda."
+        "text": "Describir tamaño, posición, orientación, contorno y morfología renal; distribución cortical global y defectos focales (número, tamaño, localización, forma, márgenes y profundidad), heterogeneidad, deformidad/retracción del contorno y pérdida de volumen. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz madura (defecto bien delimitado con adelgazamiento, pérdida de volumen o retracción); la distinción puede ser incierta en un estudio aislado. Identificar variantes como lobulación fetal, defecto de unión o riñón rotado/ectópico y correlacionar con ecografía. Informar función cortical diferencial solo si técnicamente fiable, indicando ROI, corrección de fondo y método; usar media geométrica anterior/posterior cuando la posición/anatomía o hidronefrosis produzca asimetría de profundidad. No interpretar automáticamente un defecto agudo como cicatriz."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Distribución cortical conservada / defecto(s) cortical(es) en ... / asimetría o reducción funcional relativa], con función diferencial derecha [ ]% e izquierda [ ]% si es calculable. En contexto de infección urinaria aguda, describir defectos compatibles con afectación cortical aguda sin etiquetarlos automáticamente como cicatrices permanentes. Si se evalúan secuelas, la persistencia de defectos al menos 6 meses después de la infección apoya cicatriz; indicar incertidumbre si el intervalo es menor o no se conoce."
+        "text": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria febril es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con antecedentes y fecha de infección urinaria, clínica, ecografía y función renal. Para valorar cicatriz permanente después de pielonefritis, realizar/interpretar el estudio de seguimiento al menos 6 meses tras el episodio agudo; si el estudio se hizo durante la infección y muestra defectos, considerar control según indicación clínica para valorar resolución. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para función de drenaje utilizar renograma dinámico apropiado y para reflujo la prueba anatómica/funcional correspondiente."
+        "text": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria febril; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA."
       }
     },
     "sections": [
@@ -875,7 +875,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración IV de 99mTc-DMSA; registrar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, función renal, indicación y antecedentes de infección urinaria/trauma/anomalía congénita. Adquirir imágenes planares corticales tras el intervalo de captación establecido por protocolo (habitualmente varias horas después), con proyecciones posterior y oblicuas; utilizar colimador de alta o ultra-alta resolución y pinhole cuando esté disponible. SPECT o SPECT/CT si aporta información adicional ante defectos dudosos, anatomía compleja o localización incierta, con CT de baja dosis cuando corresponda. Registrar movimiento, calidad, cobertura y limitaciones.",
+        "placeholder": "Indicación [sospecha de pielonefritis en contexto seleccionado / evaluación de cicatriz cortical / función cortical diferencial / anomalía morfológica]. Registrar edad, peso, fecha y curso de infección urinaria, reflujo vesicoureteral conocido, función renal, cirugía/anomalías y estudios previos. Administrar 99mTc-DMSA IV; documentar actividad real ajustada a edad/peso y protocolo pediátrico o adulto, hora, sitio y extravasación. Imágenes corticales habitualmente a las 2–4 h; considerar demora adicional (p. ej., hasta 24 h) si función reducida o retención significativa en sistema colector. Proyecciones posterior y oblicuas posteriores; anterior cuando anatomía/posición lo requiera. Colimador de alta resolución y pinhole si apropiado; SPECT selectivo si defectos pequeños/dudosos o anatomía compleja. SPECT/CT solo cuando añada correlación anatómica que cambie la interpretación, ponderando radiación. Registrar movimiento, calidad, cobertura y limitaciones.",
         "order": 0
       },
       {
@@ -883,7 +883,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir tamaño, posición, contorno y morfología renal; captación cortical global y distribución; defectos focales (número, tamaño, localización, forma y márgenes), deformidad/retracción del contorno o pérdida de volumen, heterogeneidad difusa y variantes anatómicas. Informar función cortical diferencial derecha/izquierda si el método y calidad permiten calcularla, indicando método/ROI. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz cortical madura (defecto bien delimitado asociado a adelgazamiento, pérdida de volumen o retracción). Correlacionar con ecografía para variantes como lobulación fetal o defecto de unión. No interpretar un defecto aislado como cicatriz definitiva durante infección aguda.",
+        "placeholder": "Describir tamaño, posición, orientación, contorno y morfología renal; distribución cortical global y defectos focales (número, tamaño, localización, forma, márgenes y profundidad), heterogeneidad, deformidad/retracción del contorno y pérdida de volumen. Diferenciar defecto agudo potencialmente reversible (margen menos definido, sin retracción ni pérdida de volumen) de cicatriz madura (defecto bien delimitado con adelgazamiento, pérdida de volumen o retracción); la distinción puede ser incierta en un estudio aislado. Identificar variantes como lobulación fetal, defecto de unión o riñón rotado/ectópico y correlacionar con ecografía. Informar función cortical diferencial solo si técnicamente fiable, indicando ROI, corrección de fondo y método; usar media geométrica anterior/posterior cuando la posición/anatomía o hidronefrosis produzca asimetría de profundidad. No interpretar automáticamente un defecto agudo como cicatriz.",
         "order": 1
       },
       {
@@ -891,7 +891,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) en ... / asimetría o reducción funcional relativa], con función diferencial derecha [ ]% e izquierda [ ]% si es calculable. En contexto de infección urinaria aguda, describir defectos compatibles con afectación cortical aguda sin etiquetarlos automáticamente como cicatrices permanentes. Si se evalúan secuelas, la persistencia de defectos al menos 6 meses después de la infección apoya cicatriz; indicar incertidumbre si el intervalo es menor o no se conoce.",
+        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria febril es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje.",
         "order": 2
       },
       {
@@ -899,7 +899,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con antecedentes, fecha de infección urinaria, clínica, ecografía y función renal. En infección aguda, no etiquetar defectos como cicatrices permanentes. Si la pregunta clínica es documentar cicatriz cortical residual, la persistencia de defectos en un estudio realizado al menos 6 meses después del episodio apoya secuela; el momento y necesidad de repetir el estudio deben individualizarse. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para ello se requieren pruebas específicas.",
+        "placeholder": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria febril; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA.",
         "order": 3
       }
     ],
