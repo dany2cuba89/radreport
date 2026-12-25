@@ -2,7 +2,7 @@
 
 Rama de continuación: `feat/hardcoded-radiology-catalog`  
 PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98`).
-Última actualización: Tanda 181 (2026-12-25). Segunda pasada semántica: **130/425**; pendientes: **295/425**. CR: **85/117** completadas; **32/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
+Última actualización: Tanda 182 (2026-12-25). Segunda pasada semántica: **135/425**; pendientes: **290/425**. CR: **90/117** completadas; **27/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,8 +11,8 @@ PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; mer
 - Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **130/425** (PT: 3; DX: 5; NM: 37; CR: 85).
-- Pendientes de segunda pasada semántica: **295/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **135/425** (PT: 3; DX: 5; NM: 37; CR: 85).
+- Pendientes de segunda pasada semántica: **290/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
@@ -399,7 +399,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ### Actualización tras Tanda 179 (2026-12-25)
 - Segunda pasada semántica completa: **120/425**; pendientes: **305/425**.
-- CR: **85/117** completadas; **32/117** pendientes.
+- CR: **90/117** completadas; **27/117** pendientes.
 - Uretrografía retrógrada: se especifica técnica masculina, oblicua aproximada de 30°, volumen adulto típico según protocolo, contraste no forzado y RUG antes de instrumentación ciega; se distingue de VCUG y de evaluación endoscópica femenina.
 - Urografía intravenosa: se documenta que ha sido casi completamente sustituida por TC-urografía en adultos y uro-RM en niños; se limita a escenarios seleccionados y se explicitan indicaciones/limitaciones y seguridad del contraste.
 - DICC: se separan cavernosometría funcional y cavernosografía anatómica; se reconoce su uso infrecuente, se evita umbral universal y se desaconseja inferir fuga o indicar tratamiento por parámetro aislado.
@@ -430,3 +430,15 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Muñeca: se documentan compartimentos radiocarpiano, mediocarpiano y radiocubital distal realmente inyectados. La indicación se restringe a sospecha de lesión de ligamentos intrínsecos/CFCT/cartílago; la elección entre RM convencional y artro-RM considera campo magnético (3 T frente a 1,5 T o inferior). Una comunicación intercompartimental aislada no equivale automáticamente a rotura clínicamente significativa.
 - Fuentes: SSR, *Guidelines for utilization and performance of direct MR arthrography* (https://pmc.ncbi.nlm.nih.gov/articles/PMC10730654/; https://pubmed.ncbi.nlm.nih.gov/37566148/); ACR *Chronic Shoulder Pain* (https://acsearch.acr.org/docs/3101482/narrative/); ACR *Chronic Hip Pain* (https://acsearch.acr.org/docs/69425/Narrative/); ACR *Chronic Knee Pain* 2026 (https://acsearch.acr.org/docs/69432/Narrative/); ACR *Chronic Ankle Pain* 2026 (https://acsearch.acr.org/docs/69422/Narrative/); ACR *Chronic Hand and Wrist Pain* (https://acsearch.acr.org/docs/69427/Narrative/); RSNA/ACR/ASRT RadiologyInfo *Direct Arthrography* (https://www.radiologyinfo.org/en/info/arthrog).
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T181; estructura y defaults sincronizados. Validación independiente final y aprobación clínica permanecen en **0/425**. El test T181 se añade, no se declara ejecutado; la revisión documental no sustituye validación institucional.
+
+
+### Actualización tras Tanda 182 (2026-12-25)
+- Segunda pasada semántica completa: **135/425**; pendientes: **290/425**.
+- CR: **90/117** completadas; **27/117** pendientes. DX 5/5, NM 37/37 y PT 3/3 completas; CT 0/64, MG 0/10, MR 0/83 y US 0/106 pendientes.
+- Angiografía de miembro superior: se acota a indicaciones en las que la anatomía vaya a modificar manejo o se planee intervención; se documentan vasos realmente cateterizados hasta mano, runoff, variantes, espasmo y territorios no evaluados. No retrasar reperfusión urgente por imagen no decisiva.
+- Angiografía de miembro inferior: se refuerza documentación de inflow, niveles y runoff distal, sincronización del bolus y limitaciones; no realizar cartografía invasiva de PAD cuando no se contempla revascularización.
+- Flebografía de miembro superior: dúplex como prueba inicial periférica; CTV/MRV para eje central; catéter para discordancia o intervención. La compresión con abducción puede verse en asintomáticos y no diagnostica por sí sola síndrome de salida torácica.
+- Flebografía de miembro inferior: dúplex como estudio inicial de TVP; venografía invasiva selectiva para obstrucción/planificación; reflujo solo si el protocolo dinámico lo evalúa.
+- CPRE: se separan canulación, colangiograma, pancreatograma, terapéutica y drenaje final. Se documentan conductos realmente opacificados, intentos, intervenciones y stents. Se incorporan salvaguardas frente a pancreatitis pos-CPRE sin convertir medidas preventivas en órdenes automáticas.
+- Fuentes: ACC/AHA 2024 PAD guideline (https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.013); ACR *Sudden Onset of Cold, Painful Leg* 2023 (https://acsearch.acr.org/docs/3083061/Narrative/); CIRSE *Acute Lower Limb Ischaemia* 2026 (https://link.springer.com/article/10.1007/s00270-026-04622-0); CIRSE *Acute Arterial Upper Limb Ischaemia* 2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13841713/); ACR *Suspected Upper Extremity Deep Vein Thrombosis* (https://pubmed.ncbi.nlm.nih.gov/32370975/); ACR *Thoracic Venous Occlusions / SVC Syndrome* (https://acsearch.acr.org/docs/3196043/Narrative); ACR *Suspected Lower Extremity Deep Vein Thrombosis* (https://acsearch.acr.org/docs/69416/Narrative/); ASGE *Post-ERCP Pancreatitis Prevention Strategies* 2023 (https://www.asge.org/docs/default-source/guidelines/asge-guideline-on-post-ercp-pancreatitis-prevention-strategies-summary-2023-february-gie-471d67691d27683997ebff000074820c.pdf); ESGE *Papillary Cannulation and Sphincterotomy Techniques at ERCP* (https://www.esge.com/assets/downloads/pdfs/guidelines/2016_s_0042_108641.pdf); ESGE *ERCP-related Adverse Events* (https://www.esge.com/ercp-related-adverse-events-esge-guideline).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T182; estructura y defaults sincronizados. Validación independiente final y aprobación clínica permanecen en **0/425**. Test T182 añadido; no se declara ejecutado hasta CI.
