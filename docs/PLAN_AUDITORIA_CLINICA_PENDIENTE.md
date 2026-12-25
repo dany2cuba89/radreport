@@ -705,3 +705,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se eliminaron defaults prellenados en las cinco plantillas pendientes de MG; cuatro secciones con placeholders y sin default_text.
 - Fuentes: ACR Practice Parameter Screening and Diagnostic Mammography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=8); ACR Practice Parameter for Performance of CEM (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=114); ACR Breast Implant Evaluation revised 2025 (https://acsearch.acr.org/docs/3100728/Narrative/); ACR Stereotactic/Tomosynthesis-Guided Breast Interventional Procedures (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=65); ACR BI-RADS v2025 (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS).
 - Test de regresión T203 añadido. Validación independiente final y aprobación clínica institucional siguen **0/425**.
+
+
+### Actualización tras Tanda 204 (2026-12-25)
+- Segunda pasada semántica: **241/425**; pendientes **184/425**.
+- MR: **5/83** revisadas en esta tanda; 78 pendientes. Las 6 modalidades ya completadas (CR, CT, DX, MG, NM, PT) permanecen sin pendientes de segunda pasada; US 0/106.
+- MRCP: se mantiene como colangiografía dedicada; secuencias T2 fuertemente ponderadas 2D/3D y contraste IV solo cuando la pregunta incluye masa, inflamación o complicación. Se evita extender el informe a LI-RADS o caracterización pancreática dedicada.
+- ATM: se retiran defaults que asumían disco normal y excursión normal. PD/T1 en boca cerrada y abierta para disco; T2 si se sospecha derrame. MRI para disco/tejidos blandos; CT/CBCT para hueso. No se exige cine de múltiples fases ni se asigna Wilkes sin criterios completos.
+- Mandíbula: protocolo orientado a médula y extensión a partes blandas; contraste según sospecha de tumor/infección. Se advierte que CT/CBCT es superior para cortical y detalle dentoalveolar; artefactos dentales limitan RM.
+- Cadera nativa: se retiran defaults normales y recomendaciones de artroscopia/control. Se diferencia RM sin inyección intraarticular de artro-RM; radiografía precede en dolor crónico y la selección depende de pregunta labral/extraarticular.
+- Ictus: se eliminan defaults genéricos y contraste rutinario. DWI/ADC, FLAIR y SWI/GRE; MRA/PWI solo si ayudan a selección y no retrasan reperfusión. Documentar última vez conocido bien y comunicar hallazgos agudos.
+- Fuentes: ACR Jaundice (https://acsearch.acr.org/docs/69497/Narrative/); ACR Abnormal Liver Function Tests/Cholestasis (https://acsearch.acr.org/docs/3158167/Narrative/); AAOMR/AAOP TMJ Imaging Position Statement 2023 (https://pmc.ncbi.nlm.nih.gov/articles/PMC12539345/); ACR Suspected Primary Bone Tumors revised 2024 (https://acsearch.acr.org/docs/69421/Narrative/); ACR Chronic Hip Pain (https://acsearch.acr.org/docs/69425/Narrative/); AHA/ASA 2026 Acute Ischemic Stroke Guideline (https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000513).
+- Test de regresión T204 añadido. Validación independiente final y aprobación clínica institucional siguen **0/425**.
