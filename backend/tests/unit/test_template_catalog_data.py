@@ -2374,3 +2374,29 @@ def test_tanda_188_removes_shared_legacy_defaults_from_distinct_mr_protocols():
         signatures.add(signature)
         assert [item["defaults"][section["label"]]["text"] for section in item["sections"]] == [section["placeholder"] for section in item["sections"]]
     assert len(signatures) == len(ids)
+
+
+def test_tanda_189_abdominal_ct_protocols_are_distinct_and_phase_limited():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["2b33af14-a9ad-49d5-84a3-b1126b2cfa38","6daa2090-f5b8-4e97-9f62-d2b6dfadf55a","88d5ce51-211d-4a48-8543-c471f875b6c7","526d38a7-aef1-41ff-ab28-1436dd9a002a","6cfd1027-fa6d-4674-aacc-01c3269bd83a"]
+    names = set()
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+        assert item["name"] not in names
+        names.add(item["name"])
+    stone = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    single = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    liver = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    pancreas = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    renal = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "sin contraste iv" in stone and "no concluir ausencia de lesión visceral" in stone
+    assert "una fase seleccionada" in single and "no inferir lavado" in single
+    assert "li-rads solo si" in liver and "fase portal y tardía" in liver
+    assert "fase pancreática" in pancreas and "relación vascular" in pancreas
+    assert "bosniak solo" in renal and "fase corticomedular" in renal
