@@ -215,6 +215,21 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** CTP no determina por sí sola elegibilidad terapéutica; CTA arterial no sustituye CTV; la TC contrastada convencional no excluye trombosis venosa. Los parámetros técnicos se validan por equipo/protocolo.
 
+## Tanda 126 — Protocolos de TC torácica y nódulos pulmonares (CT)
+
+**Alcance:** ocho plantillas revisadas: mediastino, trauma, cribado LDCT, nódulo incidental, HRCT, TC simple convencional, TC contrastada de fase única y TC oncológica.
+
+**Resultado:** se corrigió una mezcla relevante entre dos vías de detección. La plantilla de nódulo incidental queda regida por Fleischner Society 2017, solo en adultos elegibles (≥35 años, sin cáncer primario conocido ni inmunosupresión, fuera de programa de cribado); se eliminan Lung-RADS, probabilidades Brock/Mayo no calculadas y frases de normalidad no verificadas. Lung-RADS v2026 permanece únicamente en la plantilla de cribado LDCT. También se elimina de la TC torácica convencional la selección de HRCT/espiración/prono, que corresponde a la plantilla HRCT dedicada. Los demás protocolos se mantienen diferenciados por objetivo y contraste/fase.
+
+**Fuentes externas contrastadas:**
+1. Fleischner Society — *Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images* (2017): aplica a nódulos incidentales en adultos ≥35 años; excluye cribado, cáncer conocido e inmunosupresión; recomienda secciones finas contiguas para caracterización. https://pubs.rsna.org/doi/pdf/10.1148/radiol.2017161659
+2. ACR — *Lung-RADS v2026*: sistema de clasificación y manejo para TC de cribado de cáncer pulmonar, no para nódulos incidentales. https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/lung-rads
+3. ACR — *Appropriateness Criteria: Major Blunt Trauma, Update 2025*: contexto para diferenciar protocolo torácico de trauma con contraste de TC torácica convencional. https://acsearch.acr.org/docs/3102405/Narrative/
+
+**Prueba de no regresión:** confirma que la plantilla incidental no emita Lung-RADS, que el cribado mantenga v2026 y que la TC convencional no ofrezca HRCT/espiración/prono como alternativas.
+
+**Límite:** Fleischner no se aplica a cáncer conocido, inmunosupresión, menores de 35 años ni cribado; en estos escenarios la conducta requiere guía específica y contexto clínico.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
