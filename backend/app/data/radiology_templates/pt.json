@@ -30,7 +30,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Neoplasia/indicación [ ], histología y estado clínico [ ], pregunta [diagnóstico/estadificación/reestadificación/respuesta/planificación]. Tratamientos previos/actuales y fechas [quimioterapia/inmunoterapia/radioterapia/cirugía/G-CSF u otros]. Estudios comparativos [fecha y modalidad]. Peso [ ], talla [ ], glucemia [ ], ayuno [ ], FDG actividad neta [ ], hora [ ], captación [ ] min. Cobertura [vertex-muslos/cuerpo entero/regional], posición [ ], equipo [ ], CT [baja dosis/diagnóstica, con/sin contraste], reconstrucción y corrección de atenuación [ ], disponibilidad de PET no corregido [ ], calidad y co-registro [ ].",
+        "placeholder": "Neoplasia/indicación [ ], histología y estado clínico [ ], pregunta [diagnóstico/estadificación/reestadificación/respuesta/planificación]. Tratamientos previos/actuales y fechas [quimioterapia/inmunoterapia/radioterapia/cirugía/G-CSF u otros]. Estudios comparativos [fecha y modalidad]. Peso [ ], talla [ ], glucemia [ ], ayuno [ ], FDG actividad administrada y residual para actividad neta [ ], vía/sitio de inyección y posible extravasación [ ], hora [ ], captación [ ] min. Para cuantificación, documentar normalización SUVbw/SUL, calibración y reconstrucción cuantitativa armonizada si disponible. Cobertura [vertex-muslos/cuerpo entero/regional], posición [ ], equipo [ ], CT [baja dosis/diagnóstica, con/sin contraste], reconstrucción y corrección de atenuación [ ], disponibilidad de PET no corregido [ ], calidad y co-registro [ ].",
         "order": 0
       },
       {
@@ -38,7 +38,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución fisiológica [ ]. Por región/órgano: lesiones [localización precisa, número, tamaño CT, patrón/intensidad FDG, SUVmax/SUVpeak/SUL si válido], ganglios [estación/tamaño/captación], enfermedad extranodal [ ], médula ósea [ ], hallazgos incidentales/diferenciales [ ]. Lesiones diana/no diana [ ] y nuevas [ ]. Comparación con basal [fecha/protocolo] y cambios [ ]. Si respuesta, criterio aplicado [PERCIST / Deauville-Lugano / otro validado para tumor] y parámetros requeridos [ ]. Revisar CT, PET corregido/no corregido, artefactos, cambios postratamiento e inflamación.",
+        "placeholder": "Distribución fisiológica [ ]. Por región/órgano: lesiones [localización precisa, número, tamaño CT, patrón/intensidad FDG, SUVmax/SUVpeak/SUL si válido], ganglios [estación/tamaño/captación], enfermedad extranodal [ ], médula ósea [ ], hallazgos incidentales/diferenciales [ ]. Lesiones diana/no diana [ ] y nuevas [ ]. Comparación con basal [fecha/protocolo] y cambios [ ]. Si respuesta, criterio aplicado [PERCIST 1.0 / Deauville-Lugano para linfoma / otro validado para tumor] y parámetros requeridos [ ]. PERCIST: SULpeak de lesión diana y referencia hepática/mediastínica, umbrales y condiciones técnicas completas; no aplicar Deauville fuera de linfoma ni PERCIST sin cumplir requisitos de comparabilidad. Para cuantificación seriada, misma normalización, equipo/reconstrucción armonizada, intervalo de captación y condiciones de preparación; documentar desviaciones. Revisar CT, PET corregido/no corregido, artefactos, cambios postratamiento e inflamación.",
         "order": 1
       },
       {
@@ -46,7 +46,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión respecto a [pregunta clínica]: enfermedad metabólicamente [no identificable / presente / progresiva / en respuesta / indeterminada] en [localización y extensión]. Comparación [ ]. Estadio/categoría [solo si aplicable], sistema utilizado [ ] y limitaciones [ ]. No equiparar captación con histología ni excluir enfermedad en tumores poco ávidos, lesiones pequeñas o regiones limitadas.",
+        "placeholder": "Conclusión respecto a [pregunta clínica]: enfermedad metabólicamente [no identificable / presente / progresiva / en respuesta / indeterminada] en [localización y extensión]. Comparación [ ]. Estadio/categoría [solo si aplicable], sistema utilizado [ ] y limitaciones [ ]. No equiparar captación con histología ni excluir enfermedad en tumores poco ávidos, lesiones pequeñas o regiones limitadas. No comparar cambios de SUV/SUL como respuesta si difieren trazador, intervalo de captación, preparación, calibración o reconstrucción de forma que invalide la cuantificación.",
         "order": 2
       },
       {
@@ -119,7 +119,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con cultivos/microbiología, CRP/VSG, exploración y evolución. Considerar muestreo dirigido o modalidad específica si el hallazgo es accesible y cambiaría manejo. En prótesis/injerto vascular, integrar criterios y pruebas específicas. Explicitar impacto potencial de glucocorticoides, antibióticos, cirugía reciente o supresión miocárdica inadecuada. No indicar tratamiento ni control con intervalo fijo. En sospecha de infección de injerto vascular, la FDG-PET/CT puede ser falsamente positiva por inflamación estéril durante los primeros 4 meses; preferir gammagrafía de leucocitos marcados en esa ventana cuando esté disponible (puede realizarse en cualquier momento) y considerar FDG-PET/CT preferentemente desde los 4 meses, según contexto y guía.",
+        "placeholder": "Correlacionar con cultivos/microbiología, CRP/VSG, exploración y evolución. Considerar muestreo dirigido o modalidad específica si el hallazgo es accesible y cambiaría manejo. En prótesis/injerto vascular, integrar criterios y pruebas específicas. Explicitar impacto potencial de glucocorticoides, antibióticos, cirugía reciente o supresión miocárdica inadecuada. No indicar tratamiento ni control con intervalo fijo. En sospecha de infección de injerto/endoprótesis vascular, CTA es la modalidad anatómica inicial; si es negativa/equívoca y persiste sospecha, completar con imagen nuclear. En los primeros 4 meses posquirúrgicos, preferir leucocitos autólogos marcados con SPECT/CT cuando estén disponibles; la FDG-PET/CT puede realizarse, pero la captación positiva requiere especial cautela por inflamación estéril. Desde los 4 meses puede ser útil FDG-PET/CT, sin asumir que toda captación periprotésica equivale a infección.",
         "order": 3
       }
     ],
@@ -160,7 +160,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "PET/TC con trazador SSTR [68Ga-DOTATATE / 64Cu-DOTATATE u otro aprobado]. Registrar actividad, hora de administración, intervalo hasta adquisición, cobertura, preparación, glucemia si procede, contraste y estudios comparativos. Documentar tratamiento con análogos de somatostatina y su intervalo respecto al estudio.",
+        "placeholder": "PET/TC con trazador SSTR [68Ga-DOTATATE / 64Cu-DOTATATE u otro aprobado]. Registrar actividad, hora de administración, intervalo hasta adquisición, cobertura, preparación, glucemia si procede, contraste y estudios comparativos. Para un objetivo de 60 min, documentar ventana real: 55–75 min para 68Ga-DOTATATE y 45–90 min para 64Cu-DOTATATE; 64Cu puede requerir mayor tiempo por posición y reconstrucción/protocolo ajustados a su menor fracción de positrones. Documentar tratamiento con análogos de somatostatina y su intervalo respecto al estudio.",
         "order": 0
       },
       {
@@ -168,7 +168,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Correlacionar con TC/RM y, si existe, FDG-PET. No asignar Krenning de SPECT a PET sin aclarar el método.",
+        "placeholder": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Señalar captación fisiológica en proceso uncinado pancreático y posibles falsos positivos en inflamación, fractura/cicatrización, meningioma, bazo accesorio y otros tejidos SSTR-positivos. Correlacionar con TC/RM y, si existe, FDG-PET. Puede describirse puntuación Krenning adaptada a PET si se declara explícitamente el método y órgano de referencia; no equipararla sin más a la puntuación histórica de gammagrafía SPECT.",
         "order": 1
       },
       {
@@ -176,7 +176,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos compatibles con enfermedad [SSTR-positiva / heterogénea / sin expresión demostrable] en [sitios], con extensión [ ]. La captación apoya expresión del blanco terapéutico, pero no sustituye histología ni gradación tumoral.",
+        "placeholder": "Hallazgos compatibles con enfermedad [SSTR-positiva / heterogénea / sin expresión demostrable] en [sitios], con extensión [ ]. La captación apoya expresión del blanco terapéutico, pero no sustituye histología ni gradación tumoral. Los SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables; no inferir respuesta/progresión cuantitativa al cambiar de trazador.",
         "order": 2
       },
       {
@@ -184,7 +184,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con anatomía, histología, grado y contexto clínico. Si se considera PRRT, valorar elegibilidad en equipo multidisciplinario y conforme al protocolo terapéutico vigente.",
+        "placeholder": "Correlacionar con anatomía, histología, grado y contexto clínico. Si se considera PRRT, valorar elegibilidad en equipo multidisciplinario y conforme al protocolo terapéutico vigente. En comparaciones seriadas, utilizar el mismo trazador, equipo/configuración, reconstrucción, intervalo de captación y método VOI cuando sea posible; si cambian, explicitar que los SUV no son directamente comparables.",
         "order": 3
       }
     ],
