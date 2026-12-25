@@ -475,7 +475,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [isquemia cuando no puede ejercitarse / viabilidad / reserva contráctil / otra]. Contraindicaciones y evaluación basal [ ]. Dobutamina en etapas según protocolo institucional, con dosis, duración y respuesta registradas; atropina solo si indicada. ECG, PA, FC, síntomas y eventos continuamente. Imágenes 2D en reposo y cada etapa, dosis pico y recuperación; contraste ecográfico si la ventana impide valorar segmentos. Para viabilidad, incluir etapas de dosis bajas y describir respuesta bifásica cuando corresponda; no aplicar protocolo de dosis altas como sustituto de la pregunta de viabilidad.",
+        "placeholder": "Indicación [isquemia cuando no puede ejercitarse / viabilidad / reserva contráctil]. Evaluar contraindicaciones y estado basal [ ]. Dobutamina IV en etapas según protocolo (habitualmente 5→10→20→30→40 μg/kg/min cada 3 min para isquemia); para viabilidad, etapas de dosis bajas (p. ej., 2,5–5–10 μg/kg/min) antes de escalar si procede. Registrar dosis/tiempo reales; atropina solo si indicada para alcanzar objetivo. ECG, PA, FC, síntomas y eventos durante todo el estudio. Imágenes 2D en reposo, cada etapa, pico y recuperación; contraste si ventana insuficiente. No intercambiar protocolo de dosis altas de isquemia con pregunta de viabilidad.",
         "order": 0
       },
       {
@@ -483,7 +483,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "FC/PA basal y por etapa [ ]; dosis máxima y motivo de terminación [ ]; síntomas/ECG/arritmias [ ]. Motilidad de los 17 segmentos en reposo, dosis baja, intermedia, pico y recuperación [ ]. Isquemia: aparición/progresión de alteraciones segmentarias [ ]. Viabilidad: mejoría de engrosamiento con dosis bajas y posible deterioro a dosis altas (respuesta bifásica) [ ]. FEVI, respuesta de cavidad y calidad/limitaciones [ ].",
+        "placeholder": "FC/PA basal y por etapa [ ]; dosis máxima y tiempo [ ]; atropina [ ]; motivo de terminación [ ]; síntomas/ECG/arritmias [ ]. Motilidad de 17 segmentos en reposo, dosis bajas, intermedias, pico y recuperación [ ]. Isquemia: aparición/progresión de alteración segmentaria [ ]. Viabilidad: mejoría a dosis bajas y posible deterioro a dosis altas (respuesta bifásica) [ ]. FEVI, respuesta de cavidad, calidad y limitaciones [ ]. Objetivo de FC alcanzado [sí/no]; si no, sensibilidad reducida para descartar isquemia.",
         "order": 1
       },
       {
@@ -491,7 +491,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión [negativo / positivo / no concluyente] para isquemia inducible, con territorios [ ]; o respuesta compatible con [viabilidad / ausencia de reserva contráctil / respuesta bifásica] en segmentos [ ]. Adecuación y limitaciones [ ].",
+        "placeholder": "Conclusión [negativo / positivo / no concluyente] para isquemia inducible, territorios [ ]; o respuesta [viabilidad / ausencia de reserva contráctil / bifásica] en segmentos [ ]. Adecuación, objetivo de FC, dosis y limitaciones [ ]. No declarar negativo si no se alcanzó estrés suficiente o imágenes adecuadas.",
         "order": 2
       },
       {
@@ -506,7 +506,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma Fetal Dirigido a Arritmias y Hemodinamia",
@@ -521,7 +521,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [bradicardia / taquicardia / ritmo irregular / sospecha de bloqueo / disfunción / hidrops / seguimiento]. Edad gestacional [ ], estudios previos y tratamiento materno [ ]. Modo M y Doppler pulsado/color simultáneo en vasos/cavidades para relación auriculoventricular y ventriculoarterial; Doppler tisular u otras técnicas solo si disponibles y validadas. Registrar FC fetal, regularidad, relación A-V, intervalos medidos, calidad y limitaciones.",
+        "placeholder": "Indicación [bradicardia / taquicardia / ritmo irregular / sospecha de bloqueo / disfunción / hidrops / seguimiento], edad gestacional [ ], estudios previos y tratamiento materno [ ]. Modo M simultáneo aurícula-ventrículo y Doppler pulsado/color simultáneo en vasos/cavidades (p. ej., SVC-aorta, mitral-aorta, vena pulmonar-arteria pulmonar) para relación A:V, VA y conducción mecánica; TDI solo si disponible/validado. Registrar FC, regularidad, patrón, intervalos mecánicos con método/trazado, anatomía conocida y limitaciones.",
         "order": 0
       },
       {
@@ -529,7 +529,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Frecuencia y patrón [ ]; regularidad [ ]; relación A:V [ ]; mecanismo probable [taquicardia supraventricular / flutter / ectopia / bloqueo AV / no clasificable]. Intervalos mecánicos AV/VA solo con método y trazados adecuados [ ]. Función ventricular, dimensiones, regurgitación valvular, Doppler venoso/arterial pertinente, derrame, hidrops y signos de insuficiencia cardíaca [ ]. Anatomía estructural relevante conocida [ ]. Limitaciones [ ].",
+        "placeholder": "Frecuencia, regularidad y relación A:V [ ]; mecanismo [extrasístoles auriculares/ventriculares, taquicardia sinusal, SVT de VA corto/largo, flutter, TV, bloqueo AV, bigeminismo auricular bloqueado, no clasificable]. Intervalo AV mecánico [ms] solo con técnica y trazado adecuados; contexto anti-Ro/La o sospecha de QT largo [ ]. Función VI/VD, cardiomegalia/área cardiotorácica, regurgitación AV, Doppler venoso/arterial, ductus venoso/vena umbilical, derrame e hidrops [ ]. Advertir que la arritmia puede alterar patrones venosos y simular compromiso hemodinámico. Anatomía estructural relevante [ ].",
         "order": 1
       },
       {
@@ -537,7 +537,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Alteración del ritmo [ ], mecanismo probable y certeza [ ]; repercusión hemodinámica [ausente/presente, hallazgos]; función y signos de hidrops [ ]; limitaciones [ ].",
+        "placeholder": "Alteración del ritmo [ ], mecanismo probable y certeza [ ]; frecuencia/relación A:V [ ]; conducción mecánica [si medible]; repercusión hemodinámica [ausente/presente con evidencia: disfunción, regurgitación AV, cardiomegalia, hidrops]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -545,14 +545,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación y coordinación con medicina materno-fetal/cardiología fetal. Decisiones de tratamiento transplacentario, vigilancia y momento/lugar del parto dependen del mecanismo, repercusión y evaluación especializada; no indicar fármacos ni intervalos automáticos.",
+        "placeholder": "Coordinación con medicina materno-fetal/cardiología fetal. Si mecanismo o repercusión no quedan definidos, valoración especializada y modalidades complementarias según disponibilidad. Tratamiento transplacentario, vigilancia y momento/lugar del parto dependen del mecanismo, persistencia y compromiso fetal; no indicar fármacos ni intervalos automáticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma Transtorácico Completo Pediátrico y de Cardiopatías Congénitas",
@@ -567,7 +567,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y pregunta clínica [ ]. Edad cronológica/gestacional, edad corregida en prematuro, peso [ ], talla [ ], superficie corporal [ ], FC, PA, saturación y soporte respiratorio/hemodinámico [ ]. Transductores adaptados al tamaño y ventanas subcostal, paraesternal, apical, suprasternal y derechas según anatomía. Registrar imágenes y barridos completos 2D, M-mode cuando útil, Doppler color, pulsado y continuo; TDI, strain o 3D solo si indicados. Aplicar análisis segmentario secuencial: situs visceral/atrial, posición y eje cardíaco, retorno venoso sistémico y pulmonar, conexiones AV y VA, morfología y tamaño de cámaras, septos, válvulas, tractos de salida, grandes arterias, arco aórtico, coronarias cuando la pregunta lo requiera y pericardio. Usar referencias y puntuaciones Z pediátricas validadas para edad/tamaño; documentar método y nomograma.",
+        "placeholder": "Indicación [ ]. Edad gestacional al nacer, edad cronológica/corregida, peso, talla, superficie corporal, FC, PA, saturación y soporte [ ]. Ventanas subcostal, paraesternal, apical, supraesternal y derechas según anatomía; transductores adaptados. 2D y barridos secuenciales, Doppler color/pulsado/continuo; TDI/strain/3D solo si pregunta y calidad lo justifican. Abordaje segmentario secuencial: situs visceral/atrial, posición/eje, retornos venosos sistémico/pulmonar, conexiones AV/VA, cámaras, septos, válvulas, tractos, grandes arterias, arco, ductus, coronarias según pregunta, pericardio. Para cada medida, registrar nomograma/Z-score, versión, BSA y método; no mezclar modelos.",
         "order": 0
       },
       {
@@ -575,7 +575,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs/posición [ ]; conexiones venosas sistémicas [ ] y pulmonares [ ]; concordancia/discordancia AV [ ] y VA [ ]; relaciones ventriculoarteriales [ ]. Aurículas y septo interauricular: foramen oval permeable vs defecto septal [ ], dirección/velocidad del shunt [ ]. Ventrículos: dimensiones, Z-scores, geometría y función sistólica/diastólica [ ]; FEVI por método [ ] solo si aplicable. Septo interventricular [integridad/defecto, localización, dimensiones, gradiente y dirección del shunt]. Válvulas AV y semilunares: morfología, estenosis/insuficiencia, gradientes y regurgitación [ ]. Tractos de salida [ ]; aorta y arco [ ]; ductus arterioso [diámetro, dirección/velocidad, contexto de transición neonatal]; arterias pulmonares [ ]; coronarias [si evaluadas]. Presión pulmonar estimada: método, señal TR, presión auricular derecha asumida/estimada, gradientes y limitaciones [ ]; no estimable si señal insuficiente. Función VD/VI, TAPSE/otros índices con referencias pediátricas [ ]. Pericardio/pleura [ ]. Estudios previos y cambios [ ].",
+        "placeholder": "Situs/posición [ ]; venas cavas, hepáticas y pulmonares [ ]; conexiones AV/VA y concordancia [ ]; aurículas/septo interauricular y shunt [ ]; ventrículos: dimensiones, Z-scores, geometría y función [ ]; septo interventricular/shunt [ ]; válvulas AV/semilunares: morfología, gradientes, regurgitación [ ]; tractos de salida [ ]; aorta/arco [ ]; ductus [diámetro/dirección/velocidad según transición neonatal]; arterias pulmonares [ ]; coronarias proximales [si evaluadas]. Presión pulmonar estimada solo con método y señales adecuados; consignar señal TR, estimación AD, gradientes y limitaciones [ ]. TAPSE/índices VD con referencias pediátricas [ ]. Pericardio [ ]. Comparación [ ].",
         "order": 1
       },
       {
@@ -583,7 +583,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecocardiograma pediátrico [normal / anomalías segmentarias descritas]. Resumen secuencial de situs, conexiones, anatomía septal, válvulas, tractos de salida, grandes vasos y función ventricular [ ]. Lesiones/shunts con repercusión hemodinámica [ ]. Presión pulmonar [estimada por método y limitaciones/no estimable]. Las dimensiones se interpretan con Z-scores y referencias apropiadas; no aplicar umbrales adultos ni valores normales fijos a todas las edades.",
+        "placeholder": "Resumen segmentario de situs, conexiones, septos, válvulas, tractos, grandes vasos y función [ ]; lesiones/shunts y repercusión [ ]; presión pulmonar [estimada por método/limitaciones/no estimable]. Dimensiones interpretadas con Z-score y nomograma identificados; no aplicar umbrales adultos ni valores fijos entre edades.",
         "order": 2
       },
       {
@@ -591,14 +591,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se sospecha cardiopatía congénita compleja, hipertensión pulmonar o lesión crítica, asegurar revisión por cardiología pediátrica. TNE se reserva a evaluación fisiológica/hemodinámica neonatal especializada y cPOCUS es limitado: no usarlo como cribado ni como sustituto de ecocardiograma diagnóstico completo. No inferir hipertensión pulmonar solo por una cifra aislada ni generar tratamiento o seguimiento automático.",
+        "placeholder": "Cardiología pediátrica ante cardiopatía compleja, hipertensión pulmonar o lesión crítica. TNE neonatal es una evaluación hemodinámica especializada y cPOCUS es limitado; no sustituye el estudio diagnóstico completo. No inferir hipertensión pulmonar por una cifra aislada ni generar tratamiento/seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía MSK de Codo (Tendones, Ligamentos y Bursa)",
@@ -606,14 +606,14 @@
     "id": "6020281f-2216-46ed-bded-c7fe7d13e288",
     "body_part": "CODO",
     "version": "1.0",
-    "description": "Evaluación musculoesquelética del codo. La visualización del nervio cubital puede ser complementaria; ante sospecha primaria de neuropatía cubital o inestabilidad dinámica, utilizar el protocolo dedicado de nervio cubital en el codo.",
+    "description": "Ecografía musculoesquelética del codo por regiones anterior, lateral, medial y posterior. Incluye evaluación del nervio cubital y su movilidad dinámica en el túnel cubital cuando procede; si la pregunta es neuropatía focal compleja, añadir protocolo neuromuscular dirigido.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia, en decúbito supino o sentado; evaluación del epicóndilo lateral (extensor radial corto, extensor común, supinador) y medial (pronador redondo, flexor común, cubital anterior); tendón distal del bíceps, tríceps, bursa olecraniana, recesos y ligamentos colaterales con estrés en valgo/varo cuando esté indicado. Puede identificarse el nervio cubital como estructura adyacente, pero la evaluación diagnóstica de neuropatía requiere protocolo dedicado.",
+        "placeholder": "Sonda lineal de alta frecuencia; lado y pregunta [ ]. Evaluación anterior: receso articular, tendón distal del bíceps, braquial y nervios/vasos visibles. Lateral: epicóndilo, tendón extensor común (incluido ECRB), ligamento colateral lateral y supinador. Medial: flexor-pronador común, ligamento colateral cubital y nervio cubital en túnel cubital; evaluar nervio/tríceps dinámicamente con flexoextensión y ligamento con estrés en valgo si indicado. Posterior: tríceps distal, olécranon, bursa y receso. Registrar maniobras, limitaciones y Doppler si indicado.",
         "order": 0
       },
       {
@@ -621,7 +621,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Epicóndilo lateral: tendones extensores [ ]. Epicóndilo medial: pronador/flexor común [ ]. Bíceps distal y tríceps [ ]. Bursa olecraniana y recesos [ ]. Ligamentos colaterales [ ]. Estructuras óseas/articulares accesibles [ ]. Si se observa incidentalmente el nervio cubital, describir solo hallazgo evidente y no clasificar neuropatía sin estudio dirigido.",
+        "placeholder": "Anterior: tendón distal del bíceps/braquial, receso/derrame/sinovitis [ ]. Lateral: origen extensor/ECRB, ligamento colateral lateral, supinador y cortical [ ]. Medial: tendón flexor-pronador, ligamento colateral cubital y respuesta a estrés en valgo [ ]; nervio cubital: área/ecotextura/fascículos, posición en reposo y subluxación/luxación con flexoextensión [ ]. Posterior: tríceps, bursa olecraniana, cortical y receso [ ]. Describir lado, localización, rotura/tendinosis, hiperemia, colección, artefactos y limitaciones.",
         "order": 1
       },
       {
@@ -629,7 +629,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos musculotendinosos, ligamentarios, bursales y articulares del codo [ ]. Hallazgo incidental del nervio cubital, si existe [ ], sin sustituir evaluación neuromuscular dedicada.",
+        "placeholder": "Hallazgos por compartimento [ ]; lesión tendinosa/ligamentaria/bursal/articular [ ]; nervio cubital y estabilidad dinámica [si evaluados]; lado y extensión [ ]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -637,14 +637,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con exploración y mecanismo. Si se sospecha neuropatía cubital, integrar clínica y considerar evaluación electrodiagnóstica u otro estudio dirigido; no clasificar severidad neurológica solo por ecografía. No generar tratamiento ni seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Musculoesquelética de Cuello (Músculos Cervicales)",
@@ -659,7 +659,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y región sintomática [ ]. Sonda lineal de alta frecuencia y transductor de menor frecuencia si la profundidad lo exige. Evaluar bilateralmente, según indicación, esternocleidomastoideo, escalenos anterior/medio/posterior, trapecio, elevador de la escápula y músculos superficiales accesibles. Cortes transversal y longitudinal, comparación contralateral, maniobras dinámicas solo si están indicadas (contracción, rotación/flexión cervical) y Doppler color si se sospecha lesión vascular o masa hipervascular. Registrar planos no evaluables y limitaciones.",
+        "placeholder": "Indicación y región sintomática [ ]. Sonda lineal alta frecuencia; menor frecuencia si profundidad. Identificar y evaluar bilateralmente músculos superficiales accesibles según pregunta: ECM (porción esternal/clavicular), escalenos, trapecio, elevador de escápula, esplenios y musculatura paravertebral superficial. Cortes transversal/longitudinal, comparación contralateral, medidas solo con plano y punto anatómico reproducibles. Maniobras dinámicas (contracción, rotación/flexión) si indicadas; Doppler si masa/lesión hipervascular. Registrar músculos profundos o estructuras no evaluables y limitaciones.",
         "order": 0
       },
       {
@@ -667,7 +667,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por músculo y lado: espesor/volumen si medido, arquitectura fibrilar, ecogenicidad, continuidad, desgarro, hematoma, calcificación, atrofia, edema, colección o masa [ ]. Relación con fascia y estructuras adyacentes [ ]. Durante maniobra indicada: movilidad, contracción, dolor reproducido o alteración dinámica [ ]. No atribuir síntomas neurológicos a una alteración muscular inespecífica.",
+        "placeholder": "Por músculo/lado: espesor y método [si medido], arquitectura fibrilar, ecogenicidad, continuidad, atrofia, edema, desgarro, hematoma, calcificación, colección o masa [ ]. Relación con fascia/estructuras adyacentes [ ]. Dinámica: contracción, desplazamiento, dolor reproducido [si explorado]. Describir asimetría y limitaciones; no inferir denervación/etiología neurológica por ecogenicidad aislada.",
         "order": 1
       },
       {
@@ -675,7 +675,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos musculares/partes blandas [normales / alteración descrita], músculo y lado [ ], extensión [ ], signos de lesión aguda/crónica [ ]. Limitaciones [ ].",
+        "placeholder": "Alteración muscular/partes blandas [ ], músculo y lado [ ], extensión [ ], signos agudos/crónicos [ ], correlación dinámica [ ], limitaciones [ ]. No atribuir síntomas radiculares o plexopáticos a alteración muscular inespecífica.",
         "order": 2
       },
       {
@@ -683,14 +683,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con mecanismo de lesión, exploración física y evolución. Si la pregunta clínica es plexopatía, ganglios cervicales o enfermedad vascular, utilizar el protocolo específico correspondiente; esta plantilla no evalúa esas estructuras.",
+        "placeholder": "Correlacionar con mecanismo, exploración y evolución. Si la pregunta es plexo braquial, raíces, ganglios, tiroides o vasos cervicales, solicitar protocolo específico; esta plantilla evalúa músculo/tejido blando musculoesquelético y no excluye patología de esas estructuras.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Neurosonografía Neonatal e Infantil (Hemorragia, Ventriculomegalia, Sustancia Blanca y Fosa Posterior)",
