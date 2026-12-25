@@ -217,3 +217,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **RM codo simple/contraste:** nombre agrupado no implica dos estudios. La RM estándar es sin contraste; gadolinio IV solo en indicaciones específicas. Artro-RM es procedimiento separado, no confundir con contraste IV. FABS es secuencia selectiva, no protocolo completo independiente.
 - **RM columna postquirúrgica:** distinta de RM de columna rutinaria por necesidad de datos quirúrgicos, comparación, artefactos de hardware y potencial contraste para fibrosis/disco/infección. No convertir todo postoperatorio en protocolo con gadolinio ni usar calendario universal.
 - **Defaults retirados:** no prellenar normalidad cerebral, integridad tendinosa/ligamentosa, neuropatía ausente, fibrosis/disco ni recomendación terapéutica.
+
+
+## Triage de duplicados — Tanda 207 (mielopatía, neuroeje, columna segmentaria)
+
+- **RM de mielopatía vs RM cervical/dorsal:** comparten secuencias sagitales/axiales, pero la plantilla de mielopatía responde a lesión medular (localización y señal intramedular, posible contraste); cervical/dorsal cubren anatomía segmentaria y enfermedad degenerativa. Mantener como indicación especializada; no exigir cobertura completa en todo caso.
+- **Mielopatía vs neuroeje completo metastásico:** distintas preguntas. La primera estudia región medular sospechosa y etiología amplia; la segunda busca enfermedad metastásica multisegmentaria y extensión epidural, con cobertura de toda la columna. No fusionar.
+- **Neuroeje completo vs suma de RM cervical+dorsal+lumbar:** no son equivalentes automáticamente. El protocolo whole-spine debe asegurar continuidad de cobertura, secuencias sagitales y axiales dirigidas; no debe generar tres informes redundantes ni inferir detalle axial en todos los niveles.
+- **Cervical/dorsal/lumbar:** mantener tres plantillas por segmento anatómico. La técnica y hallazgos se solapan, pero la cobertura, niveles, anatomía neural y patrones de enfermedad son diferentes. Contraste no forma parte rutinaria de las tres.
+- **Variantes simple/contraste:** nombre agrupado no debe provocar administración automática de gadolinio. Se conserva un único estudio segmentario con elección de protocolo según pregunta clínica; contraste IV y angiografía son decisiones distintas.
+- **Defaults retirados:** alineación normal, canal amplio, médula normal, discos normales, ausencia de metástasis/infección, diagnósticos por nivel y recomendaciones automáticas de cirugía, rehabilitación, vertebroplastia o control.
