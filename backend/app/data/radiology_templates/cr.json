@@ -910,28 +910,28 @@
     "content_source": "template_data"
   },
   {
-    "name": "Cistografía Miccional / Retrógrada",
+    "name": "Cistouretrografía Miccional (VCUG)",
     "modality": "CR",
     "id": "ca505a56-2d59-4ce7-94b2-029638d9df97",
     "body_part": "CISTOGRAFÍA",
     "version": "1.0",
-    "description": "Estudio contrastado de vejiga",
+    "description": "Estudio fluoroscópico de vejiga durante llenado y micción para valorar reflujo vesicoureteral, vaciamiento y uretra posterior; no sustituye la cistografía retrógrada de llenado para fuga vesical.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Tras sondaje vesical atraumático, instilación retrógrada de contraste hidrosoluble diluido por gravedad hasta distensión adecuada/tolerancia; documentar volumen instilado, proyecciones durante llenado, fase miccional y residuo posmiccional si evaluable. Registrar si el estudio se limita por dolor, espasmo o imposibilidad de micción."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vejiga de capacidad, contornos y pared normales. Sin reflujo vesicouretéral. Uretra de calibre normal. Vaciamiento completo. Sin divertículos ni fístulas."
+        "text": "Vejiga durante llenado: capacidad/contorno, trabeculación, divertículos, defecto de repleción o extravasación [ ]. Reflujo vesicoureteral [ausente/presente: lado, grado y fase]; uretra durante micción [segmentos opacificados, calibre, válvulas/estenosis]; vaciamiento [completo/incompleto] y residuo [ ]. No afirmar normalidad de uretra si no se obtuvo fase miccional adecuada."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cistografía: [Normal / Reflujo vesicoureteral / Litiasis / Divertículo / Tumor / Extravasación]."
+        "text": "Cistouretrografía miccional: [sin reflujo / reflujo vesicoureteral derecho-izquierdo-bilateral, grado / alteración vesical / hallazgo uretral / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Graduar reflujo si presente (I-V)."
+        "text": "Correlacionar con indicación urológica. Si la pregunta es fuga vesical traumática o posoperatoria, realizar/interpretar protocolo específico de cistografía retrógrada con distensión vesical adecuada; no sustituirlo por llenado pasivo ni por una VCUG incompleta."
       }
     },
     "sections": [
@@ -940,7 +940,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Tras sondaje vesical atraumático, instilación retrógrada de contraste hidrosoluble diluido por gravedad hasta distensión adecuada/tolerancia; documentar volumen instilado, proyecciones durante llenado, fase miccional y residuo posmiccional si evaluable. Registrar si el estudio se limita por dolor, espasmo o imposibilidad de micción.",
         "order": 0
       },
       {
@@ -948,7 +948,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga de capacidad, contornos y pared normales. Sin reflujo vesicouretéral. Uretra de calibre normal. Vaciamiento completo. Sin divertículos ni fístulas.",
+        "placeholder": "Vejiga durante llenado: capacidad/contorno, trabeculación, divertículos, defecto de repleción o extravasación [ ]. Reflujo vesicoureteral [ausente/presente: lado, grado y fase]; uretra durante micción [segmentos opacificados, calibre, válvulas/estenosis]; vaciamiento [completo/incompleto] y residuo [ ]. No afirmar normalidad de uretra si no se obtuvo fase miccional adecuada.",
         "order": 1
       },
       {
@@ -956,7 +956,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cistografía: [Normal / Reflujo vesicoureteral / Litiasis / Divertículo / Tumor / Extravasación].",
+        "placeholder": "Cistouretrografía miccional: [sin reflujo / reflujo vesicoureteral derecho-izquierdo-bilateral, grado / alteración vesical / hallazgo uretral / estudio limitado].",
         "order": 2
       },
       {
@@ -964,15 +964,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Graduar reflujo si presente (I-V).",
+        "placeholder": "Correlacionar con indicación urológica. Si la pregunta es fuga vesical traumática o posoperatoria, realizar/interpretar protocolo específico de cistografía retrógrada con distensión vesical adecuada; no sustituirlo por llenado pasivo ni por una VCUG incompleta.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Clavícula",
@@ -1435,23 +1435,23 @@
     "id": "50db81bc-5a0b-4bc2-ad0d-0d93ad4cd9f1",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Columna Total (Escaneograma)",
+    "description": "Radiografía de columna completa en bipedestación para evaluación de escoliosis/deformidad espinal y balance coronal/sagital. No combina escaneograma de longitud de miembros ni survey óseo.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía PA (preferida para reducir dosis) y lateral de columna completa en bipedestación, incluyendo pelvis y cabezas femorales según protocolo de deformidad. Registrar edad, postura, carga, uso de corsé, cirugías previas y si se utilizaron imágenes ensambladas o sistema biplanar. Proyecciones adicionales solo si indicadas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Longitud miembros: [simétrica / asimetría X cm]. Columna: [alineación normal / escoliosis Cobb X°]. Eje mecánico: [normal / varo / valgo]. [Survey]: cráneo, columna, cinturas, extremidades, costillas [sin lesiones líticas/blásticas / lesiones: número, localización, tipo]."
+        "text": "Curvatura principal y compensatorias [ ], convexidad [ ], vértebras límite [ ], ángulo de Cobb [ ]°. Balance coronal/plomada C7 [ ]; balance sagital/SVA [ ] mm; cifosis torácica [ ]° y lordosis lumbar [ ]° cuando medibles. Rotación vertebral, oblicuidad pélvica, madurez esquelética/Risser si evaluable, acuñamiento o anomalías congénitas [ ]. Calidad, postura y limitaciones [ ]. No reportar longitud de miembros ni lesiones líticas de survey."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Scanograma/Survey: [Normal / Disimetría X cm / Escoliosis X° / Lesiones líticas/blásticas - Mieloma/Metástasis/Displasia]"
+        "text": "Deformidad espinal: [sin escoliosis significativa / escoliosis ...], Cobb [ ]°, balance coronal [ ] y sagital [ ] según medición disponible. Cambios respecto al estudio previo [ ] con técnica comparable."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ortopedia alargamiento/acortamiento. Cirugía escoliosis >40-45°. TAC/RMN/PET-CT lesiones. Marcadores tumorales. Biopsia accesible."
+        "text": "Correlacionar con evaluación clínica/ortopédica. Las mediciones seriadas requieren postura y técnica comparables. No inferir indicación quirúrgica a partir de un umbral aislado."
       }
     },
     "sections": [
@@ -1460,7 +1460,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía PA (preferida para reducir dosis) y lateral de columna completa en bipedestación, incluyendo pelvis y cabezas femorales según protocolo de deformidad. Registrar edad, postura, carga, uso de corsé, cirugías previas y si se utilizaron imágenes ensambladas o sistema biplanar. Proyecciones adicionales solo si indicadas.",
         "order": 0
       },
       {
@@ -1468,7 +1468,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Longitud miembros: [simétrica / asimetría X cm]. Columna: [alineación normal / escoliosis Cobb X°]. Eje mecánico: [normal / varo / valgo]. [Survey]: cráneo, columna, cinturas, extremidades, costillas [sin lesiones líticas/blásticas / lesiones: número, localización, tipo].",
+        "placeholder": "Curvatura principal y compensatorias [ ], convexidad [ ], vértebras límite [ ], ángulo de Cobb [ ]°. Balance coronal/plomada C7 [ ]; balance sagital/SVA [ ] mm; cifosis torácica [ ]° y lordosis lumbar [ ]° cuando medibles. Rotación vertebral, oblicuidad pélvica, madurez esquelética/Risser si evaluable, acuñamiento o anomalías congénitas [ ]. Calidad, postura y limitaciones [ ]. No reportar longitud de miembros ni lesiones líticas de survey.",
         "order": 1
       },
       {
@@ -1476,7 +1476,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Scanograma/Survey: [Normal / Disimetría X cm / Escoliosis X° / Lesiones líticas/blásticas - Mieloma/Metástasis/Displasia]",
+        "placeholder": "Deformidad espinal: [sin escoliosis significativa / escoliosis ...], Cobb [ ]°, balance coronal [ ] y sagital [ ] según medición disponible. Cambios respecto al estudio previo [ ] con técnica comparable.",
         "order": 2
       },
       {
@@ -1484,15 +1484,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ortopedia alargamiento/acortamiento. Cirugía escoliosis >40-45°. TAC/RMN/PET-CT lesiones. Marcadores tumorales. Biopsia accesible.",
+        "placeholder": "Correlacionar con evaluación clínica/ortopédica. Las mediciones seriadas requieren postura y técnica comparables. No inferir indicación quirúrgica a partir de un umbral aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Columna Cervical (AP, Lateral y Odontoides)",
@@ -2860,12 +2860,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Densitometría Ósea DEXA (Columna / Cadera / Cuello Femoral / Antebrazo / Femur / Vertebral / Cuerpo Total / Ultrasónica)",
+    "name": "Densitometría DEXA multisitio (retirada: mezcla DXA y ultrasonido cuantitativo)",
     "modality": "CR",
     "id": "be9bf3cb-d580-48d4-9ccf-c95410149bae",
     "body_part": "DENSITOMETRÍA",
     "version": "1.0",
-    "description": "DEXA por segmentos / ultrasonido cuantitativo",
+    "description": "Registro histórico retirado del selector: mezclaba DXA, sitios/ROIs no equivalentes y ultrasonido cuantitativo. Sustituido por protocolos separados de DXA central, DXA con VFA/TBS y QUS de calcáneo.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2918,11 +2918,11 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Densitometría Ósea DEXA (Columna Lumbar / Cadera / Cuello Femoral / Antebrazo / Cuerpo Total / VFA / TBS)",
@@ -3905,23 +3905,23 @@
     "id": "a201d5f4-bf87-4ab1-ad4e-a75e99519675",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Extremidad para Longitud (Escaneograma)",
+    "description": "Radiografía de miembros inferiores en carga o scanogram segmentario para cuantificar discrepancia de longitud y, cuando el protocolo lo permita, alineación mecánica. No es un survey óseo ni una radiografía de extremidad para trauma.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Adquisición de miembros inferiores según protocolo local: teleorradiografía AP en bipedestación con carga simétrica y rótulas al frente para eje mecánico, o scanogram con exposiciones calibradas de caderas, rodillas y tobillos. Registrar posición, carga, calibración/magnificación, lado sintomático y si se adquirió imagen completa o segmentaria."
       },
       "Hallazgos": {
         "required": true,
-        "text": "[Articulación/hueso]: alineación conservada. Espacio articular: preservado. Corticales: continuas. Tejidos blandos: normales. Sin fracturas, luxaciones, artrosis severa, lesiones focales, cuerpos extraños."
+        "text": "Longitud anatómica derecha [ ] mm e izquierda [ ] mm, método y puntos de referencia [ ]; discrepancia total [ ] mm y segmento responsable [fémur/tibia/mixto]. Alineación mecánica: eje cadera-rodilla-tobillo [ ], desviación en valgo/varo [ ]°, si el protocolo incluye carga y permite medirla. Contractura, rotación, oblicuidad pélvica, prótesis o limitación de posicionamiento [ ]. No incluir survey de lesiones óseas ni describir articulaciones no adquiridas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía [región]: [Normal / Fractura / Luxación / Artrosis / Lesión ósea / Cuerpo extraño]"
+        "text": "Discrepancia de longitud de miembros inferiores [ausente/presente: lado y magnitud], predominio [femoral/tibial/mixto]. Eje mecánico [neutro/varo/valgo] si evaluable."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC fractura compleja/intraarticular. RMN ligamentos/meniscos/cartílago."
+        "text": "Correlacionar con examen clínico y método de medición. La planificación ortopédica debe considerar madurez esquelética, postura y protocolo de adquisición; no inferir indicación quirúrgica a partir de la medición aislada."
       }
     },
     "sections": [
@@ -3930,7 +3930,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Adquisición de miembros inferiores según protocolo local: teleorradiografía AP en bipedestación con carga simétrica y rótulas al frente para eje mecánico, o scanogram con exposiciones calibradas de caderas, rodillas y tobillos. Registrar posición, carga, calibración/magnificación, lado sintomático y si se adquirió imagen completa o segmentaria.",
         "order": 0
       },
       {
@@ -3938,7 +3938,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "[Articulación/hueso]: alineación conservada. Espacio articular: preservado. Corticales: continuas. Tejidos blandos: normales. Sin fracturas, luxaciones, artrosis severa, lesiones focales, cuerpos extraños.",
+        "placeholder": "Longitud anatómica derecha [ ] mm e izquierda [ ] mm, método y puntos de referencia [ ]; discrepancia total [ ] mm y segmento responsable [fémur/tibia/mixto]. Alineación mecánica: eje cadera-rodilla-tobillo [ ], desviación en valgo/varo [ ]°, si el protocolo incluye carga y permite medirla. Contractura, rotación, oblicuidad pélvica, prótesis o limitación de posicionamiento [ ]. No incluir survey de lesiones óseas ni describir articulaciones no adquiridas.",
         "order": 1
       },
       {
@@ -3946,7 +3946,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía [región]: [Normal / Fractura / Luxación / Artrosis / Lesión ósea / Cuerpo extraño]",
+        "placeholder": "Discrepancia de longitud de miembros inferiores [ausente/presente: lado y magnitud], predominio [femoral/tibial/mixto]. Eje mecánico [neutro/varo/valgo] si evaluable.",
         "order": 2
       },
       {
@@ -3954,15 +3954,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC fractura compleja/intraarticular. RMN ligamentos/meniscos/cartílago.",
+        "placeholder": "Correlacionar con examen clínico y método de medición. La planificación ortopédica debe considerar madurez esquelética, postura y protocolo de adquisición; no inferir indicación quirúrgica a partir de la medición aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Mastoides (Ley y Schuller)",
@@ -4095,28 +4095,28 @@
     "content_source": "template_data"
   },
   {
-    "name": "Fistulografía / Senografía",
+    "name": "Fistulografía / Sinografía de Trayectos Cutáneos",
     "modality": "CR",
     "id": "06c3d27d-87a5-45ad-a4e9-ac47e37c0f70",
     "body_part": "FÍSTULA",
     "version": "1.0",
-    "description": "Plantilla estándar para Fistulografía / Senografía",
+    "description": "Opacificación fluoroscópica de un trayecto con orificio cutáneo. La comunicación con víscera/órgano define fistulografía; un trayecto ciego se describe como sinografía. Es la misma familia técnica, pero el informe debe distinguir ambos resultados.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Cateterización del orificio fistuloso y opacificación con contraste yodado bajo fluoroscopia, proyecciones AP/lateral/oblicuas."
+        "text": "Radiografía de referencia con marcador cutáneo; asepsia y canulación suave del orificio externo con catéter fino sin forzar ni crear falsa vía. Inyección lenta de contraste hidrosoluble bajo fluoroscopia y proyecciones AP/oblicuas/lateral según anatomía. Registrar localización del orificio, tipo de acceso, volumen aproximado, tolerancia y si existe drenaje/catéter previo. No realizar inyección forzada; valorar abortar si dolor intenso, resistencia o sospecha de sepsis no controlada."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Trayecto fistuloso único/múltiple de [longitud] cm, sin cavidad abscedada ni comunicación con cuerpos extraños. Sin extravasación de contraste. Drenaje completo."
+        "text": "Trayecto [origen cutáneo, dirección, longitud, calibre, ramificaciones y cavidades]. Comunicación demostrada con [órgano/asa intestinal/vejiga/otra estructura] [sí/no/no concluyente]. Si termina ciegamente, describirlo como seno/sinus; colección o absceso asociado [ ]. Reflujo a estructuras adyacentes, obstrucción por detritos o limitación por falta de opacificación [ ]. No afirmar ausencia de comunicación si el estudio es técnicamente limitado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Fistulografía: [Trayecto fistuloso simple / Fístula compleja / Absceso asociado / Sin fistulización]."
+        "text": "[Fistulografía: trayecto con comunicación demostrada con ... / Sinografía: trayecto ciego sin comunicación demostrada / estudio no concluyente]. Extensión y complicaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Curación dirigida y control clínico. RMN de partes blandas si fístula compleja o recidivante. Cirugía si persistencia."
+        "text": "Correlacionar con cirugía y clínica. TC o RM puede ser necesaria si se requiere valorar extensión extraluminal, absceso o anatomía no opacificada. No recomendar cirugía ni tratamiento específico de forma automática."
       }
     },
     "sections": [
@@ -4125,7 +4125,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cateterización del orificio fistuloso y opacificación con contraste yodado bajo fluoroscopia, proyecciones AP/lateral/oblicuas.",
+        "placeholder": "Radiografía de referencia con marcador cutáneo; asepsia y canulación suave del orificio externo con catéter fino sin forzar ni crear falsa vía. Inyección lenta de contraste hidrosoluble bajo fluoroscopia y proyecciones AP/oblicuas/lateral según anatomía. Registrar localización del orificio, tipo de acceso, volumen aproximado, tolerancia y si existe drenaje/catéter previo. No realizar inyección forzada; valorar abortar si dolor intenso, resistencia o sospecha de sepsis no controlada.",
         "order": 0
       },
       {
@@ -4133,7 +4133,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Trayecto fistuloso único/múltiple de [longitud] cm, sin cavidad abscedada ni comunicación con cuerpos extraños. Sin extravasación de contraste. Drenaje completo.",
+        "placeholder": "Trayecto [origen cutáneo, dirección, longitud, calibre, ramificaciones y cavidades]. Comunicación demostrada con [órgano/asa intestinal/vejiga/otra estructura] [sí/no/no concluyente]. Si termina ciegamente, describirlo como seno/sinus; colección o absceso asociado [ ]. Reflujo a estructuras adyacentes, obstrucción por detritos o limitación por falta de opacificación [ ]. No afirmar ausencia de comunicación si el estudio es técnicamente limitado.",
         "order": 1
       },
       {
@@ -4141,7 +4141,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fistulografía: [Trayecto fistuloso simple / Fístula compleja / Absceso asociado / Sin fistulización].",
+        "placeholder": "[Fistulografía: trayecto con comunicación demostrada con ... / Sinografía: trayecto ciego sin comunicación demostrada / estudio no concluyente]. Extensión y complicaciones [ ].",
         "order": 2
       },
       {
@@ -4149,15 +4149,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Curación dirigida y control clínico. RMN de partes blandas si fístula compleja o recidivante. Cirugía si persistencia.",
+        "placeholder": "Correlacionar con cirugía y clínica. TC o RM puede ser necesaria si se requiere valorar extensión extraluminal, absceso o anatomía no opacificada. No recomendar cirugía ni tratamiento específico de forma automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Sialografía (Glándulas Salivales)",
@@ -7605,28 +7605,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Uretrografía Retrógrada / Antegradada",
+    "name": "Uretrografía Retrógrada (RUG)",
     "modality": "CR",
     "id": "0bb8b701-3cc2-430c-adc8-7a610597c40c",
     "body_part": "URETRA",
     "version": "1.0",
-    "description": "Plantilla estándar para Uretrografía Retrógrada / Antegradada",
+    "description": "Opacificación retrógrada de la uretra mediante instilación de contraste a través del meato, principalmente para evaluar lesión, estenosis y falsa vía. La evaluación miccional/anterógrada corresponde a cistouretrografía miccional (VCUG).",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Uretrografía retrógrada con cateterización del meato uretral e instilación de contraste yodado bajo fluoroscopia; proyección AP/oblicua. Antegrada si tallo suprapúbico."
+        "text": "Con asepsia, colocar adaptador/catéter de punta apropiada en fosa navicular o meato sin avanzar a través de una lesión sospechada; instilar suavemente contraste hidrosoluble bajo fluoroscopia, con proyección oblicua posterior adecuada y pene extendido en varón. Documentar segmento uretral opacificado, volumen aproximado y limitaciones. Evitar sondaje uretral ciego previo si se sospecha lesión traumática."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Uretra anterior y posterior de calibre uniforme, sin estenosis, defectos de repleción ni extravasación. Cuello vesical y vejiga sin alteraciones. Reflujo vesicoureteral [no]."
+        "text": "Uretra anterior: meato, fosa navicular, uretra peneana y bulbar [calibre/continuidad]. Estenosis [sitio, longitud y calibre mínimo]; extravasación [sitio y extensión], falsa vía, divertículo o defecto de repleción [ ]. Uretra posterior/cuello vesical [solo si opacificados]. Documentar si no se demuestra paso proximal por espasmo, obstrucción o técnica limitada; no inferir evaluación miccional ni reflujo vesicoureteral."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Uretrografía: [Normal / Estenosis uretral / Urétra falsa / Litiasis uretral / Fístula / Reflujo vesicoureteral]."
+        "text": "Uretrografía retrógrada: [sin alteración demostrable / estenosis: sitio y longitud / lesión parcial / disrupción completa / falsa vía / otra]. Segmentos no evaluados [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Uretrocistoscopia y urología si estenosis. TAC/RMN si trauma uretral complejo."
+        "text": "Ante sospecha de lesión uretral traumática, comunicar hallazgos y correlacionar con urología; evitar instrumentación uretral ciega previa al estudio. La fase miccional para uretra posterior y reflujo requiere VCUG separada cuando esté indicada."
       }
     },
     "sections": [
@@ -7635,7 +7635,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Uretrografía retrógrada con cateterización del meato uretral e instilación de contraste yodado bajo fluoroscopia; proyección AP/oblicua. Antegrada si tallo suprapúbico.",
+        "placeholder": "Con asepsia, colocar adaptador/catéter de punta apropiada en fosa navicular o meato sin avanzar a través de una lesión sospechada; instilar suavemente contraste hidrosoluble bajo fluoroscopia, con proyección oblicua posterior adecuada y pene extendido en varón. Documentar segmento uretral opacificado, volumen aproximado y limitaciones. Evitar sondaje uretral ciego previo si se sospecha lesión traumática.",
         "order": 0
       },
       {
@@ -7643,7 +7643,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Uretra anterior y posterior de calibre uniforme, sin estenosis, defectos de repleción ni extravasación. Cuello vesical y vejiga sin alteraciones. Reflujo vesicoureteral [no].",
+        "placeholder": "Uretra anterior: meato, fosa navicular, uretra peneana y bulbar [calibre/continuidad]. Estenosis [sitio, longitud y calibre mínimo]; extravasación [sitio y extensión], falsa vía, divertículo o defecto de repleción [ ]. Uretra posterior/cuello vesical [solo si opacificados]. Documentar si no se demuestra paso proximal por espasmo, obstrucción o técnica limitada; no inferir evaluación miccional ni reflujo vesicoureteral.",
         "order": 1
       },
       {
@@ -7651,7 +7651,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Uretrografía: [Normal / Estenosis uretral / Urétra falsa / Litiasis uretral / Fístula / Reflujo vesicoureteral].",
+        "placeholder": "Uretrografía retrógrada: [sin alteración demostrable / estenosis: sitio y longitud / lesión parcial / disrupción completa / falsa vía / otra]. Segmentos no evaluados [ ].",
         "order": 2
       },
       {
@@ -7659,15 +7659,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Uretrocistoscopia y urología si estenosis. TAC/RMN si trauma uretral complejo.",
+        "placeholder": "Ante sospecha de lesión uretral traumática, comunicar hallazgos y correlacionar con urología; evitar instrumentación uretral ciega previa al estudio. La fase miccional para uretra posterior y reflujo requiere VCUG separada cuando esté indicada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Urografía Intravenosa (IVU)",
@@ -10705,6 +10705,71 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar sangrado activo o lesión vascular urgente al equipo responsable. Embolización o cirugía solo si se realizó o se decidió por el equipo tratante; no sugerir intervención automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Cistografía Retrógrada (Llenado Vesical)",
+    "modality": "CR",
+    "id": "d9e8f7a6-b5c4-4321-9876-5a4b3c2d1e0f",
+    "body_part": "VEJIGA",
+    "version": "1.0",
+    "description": "Opacificación retrógrada activa de la vejiga para valorar integridad vesical, fuga urinaria, fístula o alteraciones de pared. Diferente de la cistouretrografía miccional (VCUG), que evalúa reflujo y uretra durante la micción.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Cistografía fluoroscópica con sondaje vesical y llenado retrógrado activo con contraste hidrosoluble diluido por gravedad hasta volumen adecuado/tolerancia; registrar volumen, proyecciones y fase postdrenaje si realizada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Vejiga: distensión [adecuada/limitada], contorno [ ], pared [ ], defectos de repleción [ ]. Extravasación [ausente/presente: sitio, patrón intraperitoneal/extraperitoneal y extensión]. Fístula [ ]. Documentar volumen instilado y si se obtuvieron imágenes postdrenaje."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Cistografía retrógrada: [sin fuga demostrable / extravasación intraperitoneal / extraperitoneal / lesión combinada / fístula / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Ante sospecha de lesión vesical, asegurar distensión retrógrada adecuada y correlacionar con trauma/cirugía. No considerar un llenado pasivo con contraste excretado como sustituto de la cistografía retrógrada."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cistografía fluoroscópica con sondaje vesical y llenado retrógrado activo con contraste hidrosoluble diluido por gravedad hasta volumen adecuado/tolerancia; registrar volumen, proyecciones y fase postdrenaje si realizada.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vejiga: distensión [adecuada/limitada], contorno [ ], pared [ ], defectos de repleción [ ]. Extravasación [ausente/presente: sitio, patrón intraperitoneal/extraperitoneal y extensión]. Fístula [ ]. Documentar volumen instilado y si se obtuvieron imágenes postdrenaje.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cistografía retrógrada: [sin fuga demostrable / extravasación intraperitoneal / extraperitoneal / lesión combinada / fístula / estudio limitado].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Ante sospecha de lesión vesical, asegurar distensión retrógrada adecuada y correlacionar con trauma/cirugía. No considerar un llenado pasivo con contraste excretado como sustituto de la cistografía retrógrada.",
         "order": 3
       }
     ],
