@@ -2942,3 +2942,22 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Prueba de no regresión:** verifica que el paraguas quede inactivo, que las tres modalidades de adquisición se seleccionen por separado y que las referencias no se intercambien.
 
 **Límites:** los valores de referencia dependen de comida, edad, trazador, vía y protocolo validado; no se fijan umbrales universales para estudios líquidos o pediátricos.
+
+
+## Tanda 110 — RM cerebral general frente a RM dedicada de pares craneales/meninges
+
+**Plantillas:** `8fa79cf2-1624-4aba-84e2-4bf3b6c28d95` (RM cerebral general) y `44c0ec85-c107-45bd-b0b4-030b11fee599` (RM dedicada de pares craneales/meninges); ambas permanecen activas con alcance diferenciado.
+
+**Hallazgo:** ambas plantillas activas solapaban realce meníngeo, pares craneales, hipófisis y estructuras vasculares; la general también sugería perfusión/angio-RM opcionales y la dedicada fijaba dosis/velocidad/tiempos de contraste. Además, los campos heredados `defaults` contenían un menú genérico de diagnósticos, afirmaciones de normalidad y recomendaciones terapéuticas no coherentes con las secciones actuales.
+
+**Corrección:** la RM general queda limitada a parénquima y caracterización convencional de lesión/infección/neoplasia, con secuencias avanzadas solo si se adquirieron mediante protocolo indicado. La RM dedicada exige documentar el nervio/segmento y cobertura anatómica, secuencias de alta resolución y evaluación meníngea cuando proceda; no presume angiografía/venografía ni normalidad de segmentos no cubiertos. Se vacían los campos heredados `defaults` en ambas para evitar contenido residual contradictorio.
+
+**Fuentes externas contrastadas:**
+
+1. **ACR–ASNR–SPR Practice Parameter for MRI of the Brain (revisión vigente).** Describe secuencias base, individualización por pregunta clínica, contraste cuando está indicado y valor potencial de FLAIR postcontraste para enfermedad meníngea. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=67
+2. **ACR Appropriateness Criteria — Cranial Neuropathy: 2022 Update.** Señala que la evaluación debe cubrir el trayecto completo del nervio y que MRI con/sin contraste suele ser la modalidad de elección. https://pubmed.ncbi.nlm.nih.gov/36436957/
+3. **ACR MRI Exam-Specific Parameters: Head and Neck Module (revisado 2026).** Detalla secuencias de alta resolución y cobertura específica para IAC/pares VII-VIII, lo que respalda no sustituirlas por un protocolo cerebral rutinario. https://accreditationsupport.acr.org/support/solutions/articles/11000061019-mri-exam-specific-parameters-head-and-neck-module-revised-4-6-2026-
+
+**Prueba de no regresión:** verifica la separación del alcance, cobertura específica de pares craneales, ausencia de afirmaciones vasculares no evaluadas y eliminación de campos heredados contradictorios.
+
+**Límites:** la cobertura y secuencias dependen del nervio, segmento, indicación, equipo y protocolo local; no se fijan dosis ni tiempos universales de gadolinio.
