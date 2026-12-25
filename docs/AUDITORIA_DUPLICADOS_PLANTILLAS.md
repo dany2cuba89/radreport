@@ -130,3 +130,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **CTA aortoilíaca/femoropoplítea vs CTA runoff de miembros inferiores:** pueden solaparse, pero no son equivalentes si la primera termina en poplíteas y la segunda incluye tibiales/pedales; nunca declarar vasos distales normales si no están cubiertos/opacificados.
 - **CTA de aorta abdominal nativa vs CTA post-EVAR:** no duplicadas. La primera caracteriza anatomía nativa/aneurisma/disección; la segunda debe evaluar endoprótesis, endoleak, sac size y complicaciones con protocolo de vigilancia específico.
 - **CTA aorta abdominal vs CTA aorta torácica:** segmentos y preguntas distintas; en síndrome aórtico o planificación de novo puede requerirse evaluación de toda la aorta. No atribuir Stanford A/B desde un estudio abdominal aislado ni declarar extensión distal normal desde una CTA torácica que no incluya abdomen/pelvis.
+
+## Triage de duplicados — Tanda 197
+
+- **CTA supraaórtica vs CTA cerebral:** no duplicadas. Una evalúa arco y vasos cervicales, la otra circulación intracraneal; pueden ser complementarias en ictus, pero no asumir que una cubre el territorio de la otra.
+- **CTA cerebral vs CTV/MRV:** no duplicadas; fase arterial para arterias y fase venosa/protocolo específico para senos venosos.
+- **TC tórax contrastada vs CTPA:** no duplicadas. La fase venosa no excluye TEP; CTPA temporiza el bolo al árbol pulmonar.
+- **CTA pelvis/ilíacas vs CTA aortoilíaca-femoropoplítea/runoff:** el solapamiento proximal no autoriza conclusiones sobre muslos, vasos tibiales o pedal si no están cubiertos.
+- **CTA mesentérica vs CTA renal:** territorios y pregunta clínica diferentes; no agregar arterias renales como evaluación rutinaria en CTA mesentérica ni inferir normalidad de vasos fuera de cobertura.
