@@ -2212,15 +2212,32 @@
     "id": "f1a0c00a-0001-4000-8000-000000000004",
     "body_part": "TIROIDES",
     "version": "1.0",
-    "description": "Gammagrafía tiroidea con radioyodo oral para evaluar captación y organificación del yodo; incluir medición RAIU solo si se realizó con tiempos y método validados. No sustituir por protocolo de pertecnetato.",
-    "defaults": {},
+    "description": "Gammagrafía tiroidea con ¹²³I oral para evaluar distribución funcional, captación y, cuando se realiza el protocolo correspondiente, organificación del yodo. La medición cuantitativa de RAIU requiere adquisición, tiempos y método de referencia validados; no sustituir por protocolo de pertecnetato.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Gammagrafía tiroidea con ¹²³I oral; documentar preparación, tiempos de imagen y RAIU solo si medida."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir localización, tamaño, morfología funcional, distribución, nódulos y captación; cuantificar RAIU solo con método validado."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón funcional tiroideo y RAIU cuando se haya medido; integrar con estado hormonal y ecografía."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación clínica, bioquímica y ecográfica; no inferir malignidad por hipofunción ni indicar terapia automáticamente."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración oral de ¹²³I [cápsula/líquido], actividad neta [ ], hora [ ]; indicación y TSH/T4 [ ]; medicación, exposición a yodo/contraste y preparación relevante [ ]; imágenes planares/pinhole y proyecciones [ ], adquiridas a [tiempo real, habitualmente 3–4 h y/o 24 h según protocolo]; RAIU [no realizada/realizada: mediciones 4–6 h, 24 h u otros tiempos], método de cuantificación, calibración y referencia local [ ]; SPECT/TC solo si adquirido.",
+        "placeholder": "Administración oral de ¹²³I [cápsula/líquido], actividad neta [ ] MBq, hora [ ]; indicación, TSH/T4 y estado funcional [ ]; verificar embarazo y lactancia conforme a protocolo institucional. Registrar fármacos/suplementos que alteran la captación y exposición reciente a yodo (contraste yodado, amiodarona, suplementos); cualquier suspensión debe coordinarse con el prescriptor, no indicarse automáticamente. Documentar preparación/ayuno solo según protocolo local. Adquisición planar/pinhole anterior y oblicuas [ ], a [2–6 h y/o 24 h según indicación/protocolo; hora real]; posición supina y extensión cervical, marcadores anatómicos y SPECT/TC solo si indicado y realizado. RAIU [no realizada/realizada]: mediciones [4–6 h/24 h/otros tiempos], sonda o cámara, geometría/distancia, patrón/phantom, fondo, corrección y cálculo [ ]; usar referencias locales validadas. Diferenciar imagen funcional de medición cuantitativa de RAIU.",
         "order": 0
       },
       {
@@ -2228,7 +2245,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Localización, tamaño y morfología funcional de la glándula [ ]; distribución del trazador [ ]; captación focal/difusa y supresión del parénquima [ ]; nódulos hiper/isofuncionantes/hipofuncionantes [ ]; tejido ectópico [ ]; RAIU porcentual por tiempo [solo si medida], método y rango de referencia local. No confundir captación tiroidea con organificación si no se adquirió un protocolo que la evalúe.",
+        "placeholder": "Localización (ortotópica/ectópica), tamaño, extensión retroesternal y morfología funcional [ ]; distribución global [homogénea/heterogénea], captación focal/difusa [ ], supresión del parénquima [ ]; nódulos hiperfuncionantes/isofuncionantes/hipofuncionantes y correlación con ecografía [ ]; tejido ectópico/piramidal [ ]; captación salival y actividad de fondo [ ]. RAIU porcentual por cada tiempo [solo si medida], método, control de calidad y rango de referencia local ajustado a ingesta de yodo. No equiparar intensidad visual con RAIU cuantitativa ni inferir organificación anómala sin protocolo específico.",
         "order": 1
       },
       {
@@ -2236,7 +2253,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón funcional tiroideo [difuso aumentado/disminuido, autonomía focal/multinodular, foco hipofuncionante, tejido ectópico u otro] según imágenes y contexto. RAIU [valor y comparación con referencia local] solo si medida. Un nódulo hipofuncionante no establece malignidad.",
+        "placeholder": "Patrón funcional [difuso aumentado/disminuido, autonomía focal/multinodular, hipofunción focal, tejido ectópico u otro], con distribución y extensión [ ]. RAIU [valor/tiempo] [alta/normal/baja respecto al rango local] solo si medida y técnicamente válida. Integrar TSH y hormonas tiroideas, medicación/exposición a yodo y ecografía. Un nódulo hipofuncionante no establece malignidad; la gammagrafía no sustituye la estratificación ecográfica.",
         "order": 2
       },
       {
@@ -2244,7 +2261,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con TSH, hormonas tiroideas, medicación, ingesta/exposición a yodo y ecografía. PAAF según criterios ecográficos y clínicos, no por carácter frío aislado. No recomendar terapia con I-131 automáticamente.",
+        "placeholder": "Correlacionar con TSH, T4/T3, medicación, suplementos, exposición a yodo/contraste y ecografía. La indicación de PAAF debe basarse en criterios ecográficos y clínicos, no en el carácter frío aislado. Si la pregunta requiere captación cuantitativa, verificar que se realizó RAIU con tiempos, calibración y referencias locales apropiadas. No recomendar terapia con ¹³¹I automáticamente.",
         "order": 3
       }
     ],
@@ -2260,15 +2277,32 @@
     "id": "f1a0c00a-0001-4000-8000-000000000005",
     "body_part": "TIROIDES",
     "version": "1.0",
-    "description": "Gammagrafía tiroidea con pertecnetato IV para valorar atrapamiento y distribución funcional. El ⁹⁹ᵐTc-pertecnetato no se organifica; no interpreta organificación del yodo ni equivale a RAIU con radioyodo.",
-    "defaults": {},
+    "description": "Gammagrafía tiroidea con ⁹⁹ᵐTc-pertecnetato IV para valorar atrapamiento y distribución funcional del trazador por el NIS. El pertecnetato no se organifica ni queda retenido como el yodo; no evalúa organificación y su captación no equivale a RAIU con radioyodo.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Gammagrafía tiroidea con ⁹⁹ᵐTc-pertecnetato IV; documentar preparación, tiempo postinyección y cuantificación solo si realizada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir localización, tamaño, distribución del atrapamiento, nódulos y supresión del parénquima; no informar organificación."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Patrón de atrapamiento tiroideo; no inferir organificación ni RAIU con radioyodo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación bioquímica y ecográfica; usar radioyodo si se necesita medir RAIU u organificación."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración IV de ⁹⁹ᵐTc-pertecnetato, actividad neta [ ], hora [ ]; indicación, TSH/T4 [ ]; medicación y exposición a yodo/contraste [ ]; adquisición planar/pinhole y proyecciones [ ], habitualmente 5–30 min postinyección según protocolo; marcadores anatómicos y SPECT/TC solo si realizados. Captación cuantitativa de pertecnetato [solo si se midió con método validado localmente], geometría, fondo y referencia [ ].",
+        "placeholder": "Administración IV de ⁹⁹ᵐTc-pertecnetato, actividad neta [ ] MBq, hora [ ]; indicación, TSH/T4 y estado funcional [ ]; verificar embarazo/lactancia según protocolo institucional. Registrar fármacos/suplementos interferentes y exposición reciente a yodo/contraste; cualquier suspensión se coordina con el prescriptor. Adquisición planar/pinhole anterior y oblicuas [ ], habitualmente 5–30 min postinyección (frecuentemente 15–20 min según protocolo); posición supina, extensión cervical, marcadores anatómicos y cobertura desde glándulas salivales hasta entrada torácica/mediastino superior. SPECT/TC solo si sospecha de tejido ectópico/retrosternal o pregunta anatómica y efectivamente realizado. Captación cuantitativa de pertecnetato [no realizada/realizada], método, medición pre/postinyección de jeringa, geometría, ROI tiroidea, fondo y referencia local [ ]; no denominarla RAIU de radioyodo.",
         "order": 0
       },
       {
@@ -2276,7 +2310,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Localización, tamaño y morfología funcional de la glándula [ ]; distribución del pertecnetato [ ]; captación focal/difusa y supresión del parénquima [ ]; nódulos hiper/isofuncionantes/hipofuncionantes [ ]; tejido ectópico [ ]; correlación ecográfica [ ]. No informar organificación del yodo ni RAIU con radioyodo a partir de esta prueba.",
+        "placeholder": "Localización (ortotópica/ectópica), tamaño, extensión retroesternal y morfología funcional [ ]; distribución del atrapamiento [homogénea/heterogénea], captación focal/difusa [ ], supresión del parénquima [ ]; nódulos hiperfuncionantes/isofuncionantes/hipofuncionantes y correlación ecográfica [ ]; tejido ectópico/piramidal [ ]; actividad salival y fondo [ ]. Si se cuantificó TcTU, informar valor, método y rango local validado. No informar organificación del yodo ni RAIU con radioyodo a partir de esta prueba: el pertecnetato no se organifica y puede existir discordancia con radioyodo en enfermedad nodular.",
         "order": 1
       },
       {
@@ -2284,7 +2318,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón de atrapamiento tiroideo [difuso aumentado/disminuido, autonomía focal/multinodular, foco hipofuncionante, tejido ectópico u otro] según imágenes y contexto. No inferir organificación ni cinética del yodo. Un nódulo hipofuncionante no establece malignidad.",
+        "placeholder": "Patrón de atrapamiento tiroideo [difuso aumentado/disminuido, autonomía focal/multinodular, foco hipofuncionante, tejido ectópico u otro], con distribución y extensión [ ]. Captación cuantitativa [valor] solo si se midió con método validado y referencia local. No inferir organificación, retención/cinética del yodo ni RAIU. Un nódulo hipofuncionante no establece malignidad; integrar con ecografía y bioquímica.",
         "order": 2
       },
       {
@@ -2292,7 +2326,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con TSH, hormonas tiroideas, medicación y ecografía. Si la pregunta clínica requiere evaluación de organificación o RAIU, considerar radioyodo con protocolo específico. No recomendar terapia con I-131 automáticamente.",
+        "placeholder": "Correlacionar con TSH, T4/T3, medicación, suplementos, exposición a yodo/contraste y ecografía. Si la pregunta clínica requiere evaluación de organificación, cinética o RAIU con radioyodo, considerar ¹²³I con protocolo específico. La PAAF se decide por criterios ecográficos/clínicos, no por carácter frío aislado. No recomendar terapia con ¹³¹I automáticamente.",
         "order": 3
       }
     ],
