@@ -1436,3 +1436,40 @@ def test_tanda_157_meckel_gi_bleeding_and_solid_gastric_emptying():
     assert "no indicar suspensión universal" in gastric_tech
     assert "medición directa a 4 h" in gastric["sections"][1]["placeholder"].lower()
     assert "no equivale a un protocolo completo de 4 h" in gastric_impression
+
+
+def test_tanda_158_hemangioma_and_bone_scans_follow_acr_snmmI_scope_and_acquisition():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    hemangioma = by_id["6e3a4ca7-5272-4579-8c7d-941e38a576af"]
+    whole_body = by_id["2fe70a1d-4f45-421e-9832-1cf7ee297811"]
+    regional = by_id["1bd4ab07-d5ff-490c-b2d6-1320d90556c8"]
+
+    hem_tech = hemangioma["sections"][0]["placeholder"].lower()
+    hem_findings = hemangioma["sections"][1]["placeholder"].lower()
+    assert "1–2 s/frame durante 60 s" in hem_tech
+    assert "30–120 min" in hem_tech and "hasta 24 h" in hem_tech
+    assert "llenado progresivo centrípeto" in hem_findings
+    assert "lesiones pequeñas" in hem_tech
+    assert "no caracteriza por sí solo la lesión" in hemangioma["sections"][2]["placeholder"].lower()
+
+    wb_tech = whole_body["sections"][0]["placeholder"].lower()
+    wb_findings = whole_body["sections"][1]["placeholder"].lower()
+    assert "2–4 h" in wb_tech
+    assert "todo el esqueleto axial y apendicular" in wb_tech
+    assert "micción inmediatamente antes" in wb_tech
+    assert "6–24 h" in wb_tech
+    assert "predominantemente lítica" in whole_body["sections"][2]["placeholder"].lower()
+    assert "no afirmar ausencia de enfermedad" in whole_body["sections"][3]["placeholder"].lower()
+
+    regional_tech = regional["sections"][0]["placeholder"].lower()
+    regional_impression = regional["sections"][2]["placeholder"].lower()
+    assert "estudio regional inicial" in regional_tech
+    assert "no permite afirmar ausencia de enfermedad" in regional_impression
+    assert "survey corporal" in regional["sections"][3]["placeholder"].lower()
+
+    for item in (hemangioma, whole_body, regional):
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
