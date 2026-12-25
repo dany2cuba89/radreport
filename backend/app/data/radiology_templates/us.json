@@ -1810,14 +1810,14 @@
     "id": "5f0ff94a-dd84-45f9-b714-7ddd6343d569",
     "body_part": "TIROIDES",
     "version": "1.0",
-    "description": "Evaluación ecográfica de la glándula tiroides y sus nódulos. Incluye una revisión cervical breve; el mapeo ganglionar cervical completo para estadificación o vigilancia oncológica tiene una plantilla independiente.",
+    "description": "Evaluación ecográfica de la glándula tiroides y sus nódulos, con elastografía complementaria solo cuando se adquiere y existe indicación/protocolo validado. La elastografía no forma parte del puntaje ACR TI-RADS y no tiene un umbral universal de malignidad. Incluye revisión cervical breve; el mapeo ganglionar completo tiene plantilla independiente.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía tiroidea con transductor lineal alta frecuencia; ambos lóbulos e istmo en planos longitudinal/transversal; dimensiones 3 ejes, volumen si se calcula, posición y extensión retroesternal si visible. Doppler color/power si pregunta por tiroiditis/vascularidad. Revisión cervical breve; mapeo ganglionar completo solo con plantilla dedicada. Documentar cirugía previa, radioyodo y limitaciones.",
+        "placeholder": "Ecografía tiroidea B-mode con transductor lineal alta frecuencia; ambos lóbulos e istmo en planos longitudinal/transversal; dimensiones 3 ejes, volumen si se calcula, posición y extensión retroesternal si visible. Doppler color/power si pregunta por tiroiditis/vascularidad. Elastografía [strain/SWE] solo si realizada: fabricante/equipo/software, técnica, ROI, número de mediciones, calidad y limitaciones. Revisión cervical breve; mapeo ganglionar completo solo con plantilla dedicada.",
         "order": 0
       },
       {
@@ -1825,7 +1825,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tiroides: dimensiones/volumen, ecotextura difusa, vascularidad [si evaluada], cambios postquirúrgicos [ ]. Cada nódulo: lóbulo/tercio, tres dimensiones, composición, ecogenicidad, forma (más alto que ancho), márgenes, focos ecogénicos y extensión extratiroidea. Asignar puntos/categoría ACR TI-RADS solo con los cinco dominios B-mode completos; identificar nódulos de mayor categoría y medidas. Ganglios visibles sospechosos [si evaluados], con nivel y morfología; no sustituye mapeo completo.",
+        "placeholder": "Tiroides: dimensiones/volumen, ecotextura difusa, vascularidad [si evaluada], cambios postquirúrgicos [ ]. Cada nódulo: lóbulo/tercio, tres dimensiones, composición, ecogenicidad, forma, márgenes, focos ecogénicos y extensión extratiroidea. Asignar puntos/categoría ACR TI-RADS solo con cinco dominios B-mode completos. Elastografía [strain/SWE, valor/ratio, unidades, ROI y calidad] en apartado separado, solo si procesada; no aplicar cortes universales ni sustituir morfología. Ganglios visibles sospechosos [si evaluados]; mapeo completo por separado.",
         "order": 1
       },
       {
@@ -1833,7 +1833,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo tiroideo principal [ ]; nódulo(s) [localización, dimensiones, puntuación/categoría TR1–TR5] si criterios completos; bocio/tiroiditis/cambios postquirúrgicos [ ]; ganglios sospechosos [si demostrados]. No aplicar TI-RADS a ganglios ni a patrón difuso sin nódulo.",
+        "placeholder": "Hallazgo tiroideo [ ]; nódulo(s) con puntuación/categoría ACR TI-RADS [ ] basada solo en B-mode si dominios completos; elastografía [resultado y limitaciones] como complemento sin categoría de malignidad propia; bocio/tiroiditis/cambios postquirúrgicos [ ]. No concluir malignidad por elastografía aislada.",
         "order": 2
       },
       {
@@ -1841,7 +1841,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Aplicar recomendaciones ACR TI-RADS al nódulo tiroideo y según categoría/tamaño, sistema vigente y contexto clínico; no convertir un hallazgo aislado en PAAF/seguimiento automático. Si se requiere estadificación ganglionar cervical completa, realizar estudio dedicado.",
+        "placeholder": "Aplicar conducta ACR TI-RADS al nódulo según categoría/tamaño/contexto. La elastografía no modifica el puntaje ACR TI-RADS ni genera por sí sola PAAF/seguimiento; utilidad clínica y umbrales no están estandarizados. Mapeo ganglionar completo mediante plantilla dedicada.",
         "order": 3
       }
     ],
@@ -1864,7 +1864,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía cervical con transductor lineal de alta frecuencia y barrido bilateral sistemático de niveles II-VI, identificando referencias anatómicas y lado. Ampliar a nivel I, VII o regiones específicas solo si la indicación lo requiere. Doppler color/power cuando aporte. Registrar si se evaluó tiroides/lecho tiroideo como complemento y las limitaciones.",
+        "placeholder": "Ecografía cervical para mapeo ganglionar oncológico bilateral con sonda lineal alta frecuencia; niveles II–VI y nivel I/VII si tumor primario o indicación lo requiere. Barrido sistemático por compartimentos, identificando referencias vasculares, musculares y viscerales; documentar lado/nivel y guardar mapa/imagen. Tiroides/lecho tiroideo [evaluado/no evaluado]; Doppler color/power para ganglios sospechosos. Registrar cirugía, radioyodo, tumor primario, lateralidad y estudios previos.",
         "order": 0
       },
       {
@@ -1872,7 +1872,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ganglios por nivel y lado: número, localización precisa, ejes largo/corto, forma, hilio graso, grosor cortical, ecogenicidad, necrosis/quistes, calcificaciones, focos ecogénicos y patrón vascular. Relación con vasos y estructuras vecinas [ ]. Describir ganglios no visualizados o áreas no exploradas. Tiroides/lecho tiroideo solo si evaluados; no asumir que forman parte del protocolo ganglionar.",
+        "placeholder": "Ganglios por nivel/lado: número y localización precisa, eje largo/corto, forma, hilio graso, grosor/heterogeneidad cortical, focos ecogénicos/calcificaciones, componente quístico/necrosis, vascularidad hilar/periférica y relación con estructuras [ ]. Medir los ganglios anormales en 3 ejes; no medir rutinariamente todos los ganglios normales. Lecho tiroideo/nódulos residuales [solo si evaluados]. Describir áreas no exploradas y limitaciones.",
         "order": 1
       },
       {
@@ -1880,7 +1880,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Adenopatías [sin características sospechosas / con características sospechosas] por nivel y lado, indicando los criterios morfológicos y el ganglio más representativo. Hallazgos tiroideos solo si se evaluaron y deben informarse por separado. No aplicar ACR TI-RADS a ganglios.",
+        "placeholder": "Mapeo ganglionar cervical: adenopatías [ausentes/presentes] por nivel y lado, ganglio índice [ ], rasgos sospechosos [ ]; hallazgos en lecho tiroideo [si evaluado]. No aplicar ACR TI-RADS a ganglios ni clasificar malignidad por tamaño aislado.",
         "order": 2
       },
       {
@@ -1888,61 +1888,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con antecedente oncológico, localización del tumor primario y contexto clínico. PAAF/core o imagen complementaria solo si morfología, accesibilidad y pregunta clínica lo justifican; no indicar biopsia ni tratamiento automáticamente.",
+        "placeholder": "Correlacionar con histología/tipo de tumor, tratamiento y localización del primario. PAAF/core de ganglio accesible cuando morfología y pregunta lo justifiquen; TC/RM si extensión profunda o enfermedad multiespacial. No recomendar biopsia ni tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {}
-  },
-  {
-    "name": "Ecografía Tiroidea con Elastografía Complementaria (cuando realizada)",
-    "modality": "US",
-    "id": "9b54072b-0c93-41be-8a81-d78efa33a3b2",
-    "body_part": "TIROIDES/CUELLO",
-    "version": "1.0",
-    "description": "Ecografía tiroidea B-mode con elastografía como complemento solo cuando se adquiere y existe indicación/protocolo validado. La elastografía no forma parte del puntaje ACR TI-RADS y no tiene un umbral universal de malignidad.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía tiroidea B-mode con transductor lineal de alta frecuencia; registrar lóbulos, istmo y nódulos en tres ejes. Elastografía [strain/SWE] solo si efectivamente realizada: fabricante/equipo/software, transductor, técnica, ROI, número de mediciones, calidad y limitaciones. Registrar sistema de riesgo usado; no asumir que elastografía está disponible ni que se realizó.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Describir nódulos por localización, tres dimensiones, composición, ecogenicidad, forma, márgenes, focos ecogénicos/calcificaciones y extensión extratiroidea. ACR TI-RADS se calcula solo con dominios B-mode. Elastografía [técnica, valor/ratio, unidades, ROI y calidad] en apartado separado, solo si procesada; no aplicar cortes universales ni sustituir características morfológicas. Ganglios solo si incidentalmente evaluados; mapeo completo por separado.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Nódulo(s) tiroideo(s): ACR TI-RADS [ ] y puntuación [ ] basada solo en B-mode, si aplicable. Elastografía complementaria [resultado y limitaciones] sin convertirla en categoría de malignidad. No concluir malignidad por elastografía aislada.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Aplicar conducta de PAAF/seguimiento según sistema de estratificación adoptado, tamaño y contexto clínico. La elastografía no debe modificar el puntaje ACR TI-RADS ni generar una indicación terapéutica aislada; su utilidad clínica aún no está establecida de forma definitiva.",
-        "order": 3
-      }
-    ],
-    "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "defaults": {}
   },
   {
@@ -1958,7 +1911,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia; evaluar tobillo [derecho/izquierdo] en planos longitudinal/transversal: tendones anteriores, tibial posterior y flexores, peroneos, Aquiles, ligamentos laterales y deltoideo, recesos tibiotalar/subtalar. Maniobras dinámicas de dorsiflexión/eversión según indicación. No incluir fascia plantar ni articulaciones metatarsofalángicas.",
+        "placeholder": "Ecografía de tobillo [derecho/izquierdo] con sonda lineal alta frecuencia; evaluación anterior, medial, lateral y posterior según pregunta. Registrar posición, maniobras dinámicas/estrés y limitaciones. No incluir fascia plantar, antepié ni articulaciones MTP; protocolo específico de pie.",
         "order": 0
       },
       {
@@ -1966,7 +1919,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendones [calibre, patrón fibrilar, tendinosis, tenosinovitis, rotura]; Aquiles [ ]; peroneos [ ]; tibial posterior/flexores [ ]; ligamentos [ ]; recesos articulares [derrame/sinovitis]; bursas [ ]; estructuras neurovasculares y limitaciones [ ].",
+        "placeholder": "Anterior: tibial anterior, extensor largo del hallux/dedos, peroneo tercero si presente, receso tibiotalar anterior, cápsula y cartílago accesible [ ]. Medial: tibial posterior, flexor largo de dedos/hallux, retináculo flexor, ligamento deltoideo y túnel tarsiano [ ]. Lateral: peroneos largo/corto, retináculos, ligamentos ATFL/CFL/PTFL y sindesmosis distal en segmentos accesibles [ ]; subluxación dinámica [ ]. Posterior: Aquiles, bursa retrocalcánea/superficial, grasa de Kager y flexor largo del hallux [ ]. Recesos/derrame/sinovitis [ ]; nervios/vasos solo si indicados. No afirmar integridad de ligamentos profundos/intraarticulares no visibles.",
         "order": 1
       },
       {
@@ -1974,7 +1927,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos ecográficos del tobillo [ ], con lado, tendón/ligamento/articulación y extensión.",
+        "placeholder": "Hallazgos por región del tobillo [ ], lado [ ], tendón/ligamento/receso/bursa y extensión [ ]; inestabilidad dinámica [si demostrada]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -1982,14 +1935,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos.",
+        "placeholder": "Correlacionar con mecanismo y exploración. Si sospecha lesión osteocondral, sindesmótica profunda o intraarticular no evaluable, considerar RM/TC según pregunta. No generar tratamiento ni seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Transrectal Diagnóstica de Próstata",
@@ -2004,7 +1957,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transrectal con transductor endocavitario; próstata en planos axial y sagital; mediciones AP, transversal y longitudinal; volumen por fórmula elipsoide; evaluación de zona periférica, transición, central, cápsula y vesículas seminales. No incluir biopsia si no se realizó.",
+        "placeholder": "Ecografía transrectal con transductor endocavitario; próstata completa desde ápex a base en planos axial y sagital/longitudinal y coronal; mediciones transversal, AP y longitudinal, volumen elipsoide (L×A×T×0,52) o planimetría. Evaluar zona periférica/transicional/central, cápsula, grasa periprostática, uretra prostática, haces neurovasculares y vesículas seminales. Doppler color/power si aporta. No incluir biopsia si no realizada.",
         "order": 0
       },
       {
@@ -2012,7 +1965,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Volumen prostático [ ]; lóbulo medio/protrusión intravesical [ ]; ecogenicidad y calcificaciones; lesiones focales [localización, dimensiones, ecogenicidad, vascularidad]; cápsula; vesículas seminales y conductos eyaculadores. La ecografía convencional no confirma ni excluye cáncer ni sustituye PI-RADS en RM.",
+        "placeholder": "Volumen prostático [ ]; dimensiones [ ]; lóbulo medio/protrusión intravesical [ ]; simetría, ecogenicidad y lesiones focales [localización, 3 dimensiones, ecogenicidad, márgenes, vascularidad]; continuidad capsular/plano graso periprostático [ ]; uretra prostática [ ]; vesículas seminales [tamaño, simetría, ecogenicidad], conductos eyaculadores/quistes [ ]. Vasa deferentia si indicación de infertilidad [ ]. No atribuir histología ni extensión tumoral definitiva por ecografía.",
         "order": 1
       },
       {
@@ -2020,7 +1973,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transrectal: [volumen y morfología / hiperplasia / lesión focal inespecífica / absceso / hallazgo].",
+        "placeholder": "Ecografía transrectal: volumen y morfología [ ]; hiperplasia/protrusión intravesical [ ]; lesión focal inespecífica [ ]; absceso [ ]; vesículas seminales/ductos [ ]; limitaciones [ ]. No confirmar ni excluir cáncer ni asignar PI-RADS por ecografía.",
         "order": 2
       },
       {
@@ -2028,14 +1981,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con PSA, tacto rectal y RM multiparamétrica cuando esté indicada. Histología solo mediante biopsia; no asignar PI-RADS por ecografía.",
+        "placeholder": "Correlacionar con PSA/densidad de PSA, tacto rectal y RM multiparamétrica cuando indicada. Si sospecha de cáncer, diagnóstico tisular mediante biopsia dirigida/sistemática según guías; la ecografía TRUS convencional no sustituye RM ni histología.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2061,14 +2014,14 @@
     "id": "2dc050af-b66f-48b8-a3c8-75ffc51b4aad",
     "body_part": "TRANSRECTAL",
     "version": "1.0",
-    "description": "Procedimiento de biopsia prostática con guía ecográfica transrectal y/o fusión RM-ecografía.",
+    "description": "Procedimiento de biopsia prostática guiada por ecografía transrectal (aguja transrectal o transperineal con guía TRUS), con o sin fusión RM-US. Registrar explícitamente vía de la aguja, tipo de muestreo y estrategia de prevención infecciosa; no mezclar ambos abordajes como si fueran idénticos.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]; abordaje [transrectal/transperineal]; guía [TRUS/fusión RM-US]; identificación de lesión diana [sector, lado, zona]; anestesia/bloqueo [ ]; preparación y medidas de prevención infecciosa según protocolo; aguja/dispositivo [ ].",
+        "placeholder": "Indicación [PSA/PSAD/tacto/RM], RM previa [fecha, PI-RADS y lesiones/sector], biopsia previa [ ]. Vía de aguja [transperineal/transrectal]; sonda TRUS [ ]; guía [sistemática / cognitiva / fusión RM-US / dirigida]; sistema de fusión y registro [ ]. Lesión diana [sector, lado, zona, PI-RADS de RM]; bloqueo/anestesia [ ]; posición, plantilla/guía, aguja y dispositivo [ ]. Preparación antiséptica y profilaxis según vía/protocolo local, alergias/cultivo rectal si aplicable; no precargar antibiótico universal.",
         "order": 0
       },
       {
@@ -2076,7 +2029,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Registro de aguja y trayectoria; muestreo sistemático [número de cilindros por lado/sector]; muestreo dirigido [lesión y número de cilindros]; cilindros enviados por frasco y rotulación; complicaciones inmediatas [sangrado/vasovagal/retención/otras]. No describir histología en informe de imagen.",
+        "placeholder": "Trayectoria y visualización de aguja [ ]; muestreo sistemático [número de cilindros por lado/sector]; muestreo dirigido [lesión/sector y cilindros por objetivo]; frascos separados/rotulación [ ]; calidad/complicaciones inmediatas [sangrado, hematuria, hematospermia, dolor, vasovagal, retención, infección/otras] y manejo [ ]. Documentar si procedimiento se completó y si hubo muestras insuficientes. No describir histología en informe de imagen.",
         "order": 1
       },
       {
@@ -2084,7 +2037,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia prostática: [técnicamente completada / parcial / no completada]; número de cilindros sistemáticos [ ]; dirigidos [ ]; complicaciones [ ].",
+        "placeholder": "Biopsia prostática guiada por TRUS [completada/parcial/no completada], vía de aguja [TP/TR], guía [sistemática/dirigida/fusión], cilindros [ ], objetivos [ ], complicaciones [ ]. Histología pendiente de anatomía patológica.",
         "order": 2
       },
       {
@@ -2092,14 +2045,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Enviar muestras a anatomía patológica y asegurar correlación radiológico-patológica. La vía transrectal o transperineal depende de indicación, riesgo infeccioso, anatomía y protocolo; no indicar repetición/terapia por resultado ecográfico.",
+        "placeholder": "Enviar muestras a anatomía patológica; correlación radiológico-patológica tras resultado. La vía transperineal suele preferirse por menor riesgo infeccioso, pero la elección depende de indicación, anatomía, experiencia y protocolo; si transrectal, seguir prevención infecciosa local. No indicar repetición/terapia por resultado ecográfico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "defaults": {
       "Técnica": {
         "required": true,
