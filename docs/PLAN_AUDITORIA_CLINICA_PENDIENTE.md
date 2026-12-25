@@ -2,16 +2,16 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 76.
+Última actualización: Tanda 77.
 
 ## Estado global
 
-- Definiciones hardcoded: **516**.
-- Activas: **382**.
-- Inactivas/históricas: **134**.
-- UUID únicos: **516**.
-- UUID con revisión individual documentada: **386**.
-- Pendientes de revisión individual: **130**.
+- Definiciones hardcoded: **521**.
+- Activas: **383**.
+- Inactivas/históricas: **138**.
+- UUID únicos: **521**.
+- UUID con revisión individual documentada: **398**.
+- Pendientes de revisión individual: **123**.
 
 «Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
 
@@ -19,20 +19,20 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–76 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–77 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 74: separación de paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy; corrección de TIPS/vertebroplastia.
 - Tanda 75: depuración de duplicados de fluoroscopia gastrointestinal y separación del tránsito oral frente a enteroclisis.
-- Tanda 76: corrección de contaminación entre cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón, vistas de tórax y abdomen; retirada de angiografías paraguas redundantes.
+- Tanda 76: corrección de contaminación entre cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón, vistas de tórax y abdomen.
+- Tanda 77: separación de cavografía superior/inferior y arteriografía renal/mesentérica/celíaca; IVU separada de KUB; esplenoportografía sin recomendación automática de TIPS.
 
 ## Pendientes por UUID
 
-### CR — 66 pendientes
+### CR — 59 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
 - `a4f2514d-2c9f-4b4c-acb7-c61dd72cb897` — Radiografía Simple de Abdomen (Erecto y Decúbito)
 - `97e3ed5a-9211-4376-939c-a148512de33c` — Radiografía de Antebrazo (AP y Lateral)
 - `0b55450b-3262-47a9-844c-d45df8ac7a1c` — Artrografía multirregional (retirada del selector; sustituida por protocolos articulares individuales) (inactiva/histórica)
 - `3204ff79-b1ad-4380-b62b-40bf9e1ecfc2` — Radiografía de Articulación Temporomandibular (Boca Abierta/Cerrada)
-- `59e12175-5ab3-4fcb-8150-d43a88c47eba` — Esplenoportografía (± Prueba Hemodinámica)
 - `6d0e31f3-fb2c-4efe-ae68-12391af43b8b` — Radiografía de Cadera (AP y Rana/Lauenstein)
 - `4f2be252-9874-4db8-b383-bd3453e5ee6e` — Radiografía de Calcáneo (Axilar)
 - `ca505a56-2d59-4ce7-94b2-029638d9df97` — Cistografía Miccional / Retrógrada
@@ -71,8 +71,6 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `bc0f2589-7fad-4ec5-8204-1874a11cdca1` — Radiografía de Senos Paranasales (Waters y Lateral)
 - `05ba1048-5658-45e2-8b16-df131477edbd` — Radiografía de Senos Paranasales (Waters, Caldwell, Lateral)
 - `4bfd7516-2234-44c0-b59b-5cf63b2eb780` — Radiografía de Pierna / Tibia-Peroné (AP y Lateral)
-- `ae073379-7025-4faa-8b12-c95ff93033bc` — Tractus Urinario Simple (Con/Sin Preparación) / Riñón-Uréter-Vejiga (KUB)
-- `121ead60-a48e-4f54-9091-93534805ebbb` — Urografía Excretora (IVU) / Tractus Urinario Simple
 - `cf005ab6-cca7-4b2b-93b3-8f8c61a69c90` — Radiografía Simple Tórax (PA/Lateral / AP Portátil / Lordótica / Telecardiograma Simple/Completo/Perfilograma / Distancia) (inactiva/histórica)
 - `9e0714ba-02d0-41e6-a860-31f881e089d9` — Radiografía de Tórax (AP Portátil)
 - `3dd1a38a-695e-44f4-9411-3378242be041` — Radiografía de Tórax (Lordótica) (inactiva/histórica)
@@ -81,12 +79,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `413059e6-64fc-474e-948a-6051043aa99b` — Radiografía de Tórax Lordótica (inactiva/histórica)
 - `464b646c-3c78-4e6e-b326-7776dce38839` — Radiografía de Tórax PA y Lateral (inactiva/histórica)
 - `0bb8b701-3cc2-430c-adc8-7a610597c40c` — Uretrografía Retrógrada / Antegradada
-- `44a5107c-974f-4abb-8f2e-9c8a3e0ef6c7` — Urografía Excretora (IVU)
 - `6b845034-8813-4b43-b643-3e645f3c242a` — Estudios Urológicos Contrastados (IVU, Pielografía Retrógrada/Percutánea, Ureteropielografía, Cistografía, Uretrografía) (inactiva/histórica)
-- `f70fa995-add2-4d54-8c63-4cf922f0f7b4` — Cavografía (Superior / Inferior)
 - `028937ff-6ec8-464c-b18f-309450c1673b` — Angiografía Pulmonar
-- `5d94cb56-2447-4798-8758-c2fe7981131b` — Angiografía Visceral / Renal / Mesentérica / Celíaca
-- `7224365e-4d7c-40f9-b883-f8b2825d9fa2` — Cavografía (Vena Cava Superior / Inferior)
 - `35c73634-6bdb-4203-b87f-a0635e08601b` — Dacriocistografía
 - `5482689e-ebdf-441b-8e88-ebffda950b3e` — Colangiografía (Endoscópica CPRE / Percutánea / Transoperatoria) (inactiva/histórica)
 - `53dd4f68-a4ed-4098-b66c-a8fe6a86ca66` — Colangiografía (Endoscópica/PerCutánea/Transoperatoria) (inactiva/histórica)
