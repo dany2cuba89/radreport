@@ -240,6 +240,8 @@ def test_tanda_102_separates_cavernosometry_from_cavernosography():
     assert "combinado" in combined["description"].lower()
     assert cavernosometry["name"] == "Cavernosometría Dinámica (Presión / Flujo Intracavernoso)"
     assert cavernosography["name"] == "Cavernosografía Dinámica (Venografía de Cuerpos Cavernosos)"
+    assert cavernosometry["id"] != cavernosography["id"]
+    assert cavernosometry["body_part"] == cavernosography["body_part"] == "PENE / CUERPOS CAVERNOSOS"
 
     manometry = " ".join(section["placeholder"] for section in cavernosometry["sections"]).lower()
     venography = " ".join(section["placeholder"] for section in cavernosography["sections"]).lower()
