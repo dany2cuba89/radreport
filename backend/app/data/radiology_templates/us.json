@@ -2513,7 +2513,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [varices / edema / cambios cutáneos / úlcera / planificación de tratamiento]. Registrar lado, síntomas, antecedentes de trombosis/intervención y CEAP clínico si está disponible. Evaluar preferiblemente de pie; si no es posible, sentado o en Trendelenburg inverso. Modo B, compresión, color y espectral. Valsalva para femoral común/unión safenofemoral y aumento distal manual o con manguito para segmentos distales. Registrar duración del reflujo con calipers, diámetro y posición dependiente; seguir el origen y trayecto de cada fuente de reflujo. Documentar segmentos no evaluables.",
+        "placeholder": "Indicación [varices/síntomas venosos/edema/cambios cutáneos/úlcera/planificación de tratamiento]. Registrar lado, síntomas, antecedentes de TVP/intervención y CEAP clínico solo si disponible. Dúplex preferentemente de pie; sentado o Trendelenburg inverso si no puede estar de pie. Modo B, color y espectral. Valsalva para CFV/SFJ y aumento distal manual/manguito para segmentos distales. Medir duración del reflujo y diámetro con posición, nivel y maniobra documentados; trazar origen (unión, troncular, tributaria, perforante o pélvico). Documentar segmentos no evaluables.",
         "order": 0
       },
       {
@@ -2521,7 +2521,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado: sistema profundo (femoral común, femoral por niveles, poplítea y segmentos adicionales indicados); unión safenofemoral, safena mayor por niveles, safena anterior accesoria/posterior accesoria, unión safenopoplítea y safena menor; tributarias y perforantes cuando indicadas. Registrar duración de reflujo por segmento y diámetro con extremidad dependiente, sitio de medición, continuidad y fuente del reflujo. Umbrales orientativos de guía: >1 s en femoral común/femoral/poplítea; >0,5 s en safenas, tibiales, femoral profunda y perforantes. Para perforante patológica en contexto CEAP C2, considerar además flujo hacia afuera >0,5 s y diámetro >3,5 mm. No inferir enfermedad por diámetro aislado. Documentar relación con varices/úlcera y permeabilidad/trombosis incidental.",
+        "placeholder": "Por lado: sistema profundo (CFV, femoral, poplítea y segmentos adicionales); SFJ, GSV por niveles, AAGSV/PAGSV, SPJ/SSV; tributarias y perforantes si indicadas. Reflujo >1 s en CFV/femoral/poplítea; >0,5 s en safenas, tibiales, femoral profunda y perforantes. Axial GSV: reflujo continuo ingle–pantorrilla proximal; SSV: rodilla–tobillo; accesorias: dos puntos ≥5 cm. Perforante patológica en CEAP C2: flujo hacia afuera >0,5 s y diámetro >3,5 mm. No existe diámetro mínimo de tronco que por sí solo defina reflujo patológico. Registrar diámetro de venas/tributarias, posición, sitio, fuente y conexión con varices/úlcera; cambios postrombóticos y obstrucción.",
         "order": 1
       },
       {
@@ -2529,7 +2529,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Reflujo [superficial/profundo/mixto], lado, fuente y extensión axial/segmentaria, duración por segmento y diámetros relevantes [ ]; tributarias/perforantes [ ]; cartografía anatómica para enfermedad varicosa [ ]; trombosis/obstrucción concomitante [ ]; limitaciones [ ]. CEAP solo si se dispone de datos clínicos suficientes. No declarar aptitud terapéutica ni indicar procedimiento automáticamente.",
+        "placeholder": "Reflujo [superficial/profundo/mixto], lado, fuente y extensión axial/segmentaria, duración por vaso y diámetros relevantes [ ]; tributarias/perforantes [ ]; cartografía anatómica [ ]; trombosis/obstrucción [ ]; limitaciones [ ]. CEAP solo si datos clínicos suficientes. No declarar aptitud terapéutica por ecografía aislada.",
         "order": 2
       },
       {
@@ -2537,14 +2537,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "El dúplex es el estudio de elección para caracterizar reflujo en enfermedad venosa crónica. El mapa debe revisarse con el equipo tratante; no prescribir ablación, escleroterapia ni técnica de tratamiento desde la plantilla. Si se identifica trombosis aguda, priorizar el protocolo clínico de trombosis y no interpretar el examen como cartografía electiva de reflujo. No confundir este mapeo para varices con el mapeo de safena para bypass arterial.",
+        "placeholder": "Dúplex es estudio de elección para reflujo venoso crónico; mapa se revisa con equipo tratante. No prescribir ablación/escleroterapia ni elegir técnica desde plantilla. Si trombosis aguda, usar protocolo de TVP; si objetivo es conducto para bypass, usar mapeo venoso preoperatorio dedicado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Venoso de Miembros Superiores (TVP y Permeabilidad)",
@@ -2559,7 +2559,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, síntomas, fecha de inicio y contexto [catéter venoso central/PICC, marcapasos o electrodos, edema, dolor, sospecha TVP, seguimiento]. Registrar antecedentes de acceso vascular, cirugía, venopunciones y trombosis. Modo B con compresión transversal seriada donde sea anatómicamente posible, Doppler color y espectral. Evaluar yugular interna, subclavia, axilar, venas braquiales pareadas, cefálica y basílica; incluir venas radiales/ulnares o territorios adicionales si la indicación lo requiere. En subclavia y otros segmentos centrales no compresibles, valorar color y espectro, sin forzar compresión. Documentar flujo espontáneo, fasicidad respiratoria y aumento distal. En examen unilateral obtener espectros de ambas subclavias para comparación. Registrar segmentos no visualizados y limitaciones.",
+        "placeholder": "Indicación/lado/síntomas/fecha y contexto [catéter/PICC/marcapasos/electrodos/edema/dolor/TVP]. Antecedentes de acceso, cirugía y trombosis [ ]. Modo B con compresión transversal donde posible, color y espectral. Evaluar segmentos accesibles de yugular interna, subclavia, braquiocefálica (innominada), axilar y venas braquiales pareadas; cefálica/basílica y antebrazo según indicación. Subclavia/braquiocefálica no compresibles: color/espectral sin forzar presión. Documentar flujo espontáneo/fasicidad y aumento distal. En estudio unilateral, comparar ambas subclavias y yugulares si accesibles. Registrar segmentos no visualizados y limitaciones.",
         "order": 0
       },
       {
@@ -2567,7 +2567,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por vena y segmento: compresibilidad cuando sea posible, permeabilidad, material intraluminal, calibre, flujo color y espectro (espontaneidad, fasicidad, respuesta a aumento distal). Incluir yugular interna, subclavia, axilar, braquiales, cefálica y basílica; describir venas del antebrazo si examinadas. Si trombosis: lado, vena, segmento, extensión, oclusividad, relación con catéter/electrodo y confluencias centrales; diferenciar hallazgos agudos, crónicos/postrombóticos o indeterminados sin fechar por ecogenicidad aislada. Registrar colaterales, pérdida de fasicidad, asimetría de flujo y otros signos indirectos de obstrucción central. La ecografía puede no visualizar adecuadamente venas braquiocefálicas y cava superior.",
+        "placeholder": "Por vena/segmento: compresibilidad donde posible, permeabilidad, material intraluminal, calibre, color/espectral, espontaneidad/fasicidad y aumento distal. TVP: lado/vena/segmento/extensión/oclusión, relación con catéter/electrodo y confluencias centrales; diferenciar agudo/postrombótico/indeterminado sin fechar por ecogenicidad aislada. Yugular/subclavia/braquiocefálica [ ]; colaterales, pérdida de fasicidad, asimetría y signos indirectos de obstrucción central. La ecografía puede no visualizar adecuadamente braquiocefálicas/VCI superior; documentar límites.",
         "order": 1
       },
       {
@@ -2575,7 +2575,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TVP [presente/ausente/no concluyente] en [lado, vena y extensión], [oclusiva/no oclusiva]; cambios postrombóticos [ ]; relación con catéter/electrodo [ ]; permeabilidad y patrón espectral central [ ]; signos indirectos de obstrucción [ ]; limitaciones [ ]. No excluir obstrucción central si los segmentos proximales no fueron visualizados. No informar mapeo para creación de acceso, maduración de FAV, flujo de acceso ni aptitud para punción en este protocolo.",
+        "placeholder": "TVP [presente/ausente/no concluyente] en [lado, vena y extensión], oclusividad [ ]; cambios postrombóticos [ ]; relación con catéter/electrodo [ ]; permeabilidad y patrón central [ ]; signos indirectos de obstrucción [ ]; limitaciones [ ]. No excluir obstrucción central si braquiocefálicas/VC superior no visualizadas. No informar mapeo/flujo/aptitud FAV/AVG.",
         "order": 2
       },
       {
@@ -2590,7 +2590,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Vías Biliares / Vesícula Biliar (Ayuno)",
@@ -2598,14 +2598,14 @@
     "id": "8f6409d9-4998-4ffc-b395-36458bb727af",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía de Vías Biliares / Vesícula Biliar (Ayuno)",
+    "description": "Ecografía dirigida de vesícula y vía biliar en ayuno para litiasis, colecistitis y dilatación/obstrucción biliar. Si no se cumple ayuno o la vesícula está contraída, documentar la limitación; un estudio limitado no excluye litiasis.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía hepatobiliar en ayuno [ ]; posición y ventanas [ ]; evaluación de vesícula, vía biliar intrahepática y colédoco a lo largo del trayecto hasta cabeza pancreática si visible. Medir colédoco inner-to-inner en porta hepatis y distal si posible.",
+        "placeholder": "Ecografía hepatobiliar con ayuno ideal ≥4 h (edad-adecuado en pediatría); registrar tiempo de ayuno, posición y ventanas. Evaluar vesícula en longitudinal/transversal supino y decúbito lateral/otras posiciones para movilidad de cálculos; Murphy ecográfico. Vía biliar intrahepática, hepático común y colédoco a lo largo del trayecto hasta cabeza pancreática si visible. Medir pared anterior perpendicular al haz y colédoco inner-to-inner en nivel anatómico indicado. Registrar segmentos no visualizados y limitaciones.",
         "order": 0
       },
       {
@@ -2613,7 +2613,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vesícula: distensión, pared, contenido/litiasis móvil con sombra, Murphy ecográfico, líquido perivesicular. Vía biliar: calibre y pared; colédoco medido [ ] mm en [nivel]; segmentos visualizados y causa obstructiva [ ]. Interpretar calibre según edad, colecistectomía, opioides, síntomas y pruebas hepáticas; no aplicar 6 mm como corte universal. Hígado/páncreas solo según cobertura.",
+        "placeholder": "Vesícula: distensión, dimensiones, pared anterior [mm], capas/hiperemia si Doppler, litiasis (móvil/impactada, sombra), barro, pólipo/masa, Murphy ecográfico, líquido perivesicular [ ]. Vía biliar: dilatación intrahepática [ ], hepático común/colédoco [diámetro mm, nivel, técnica], cálculo/masa/estenosis visible [ ]; segmento distal [visualizado/no]. Interpretar calibre según edad, colecistectomía, opioides y contexto clínico; no aplicar 6 mm como corte universal. Hígado/páncreas solo según cobertura. Si vesícula contraída/no ayuno, consignar.",
         "order": 1
       },
       {
@@ -2621,7 +2621,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía hepatobiliar: [colelitiasis / colecistitis probable / dilatación biliar / coledocolitiasis visible / sin hallazgo obstructivo demostrado / estudio limitado].",
+        "placeholder": "Ecografía hepatobiliar [colelitiasis / hallazgos que apoyan colecistitis / dilatación biliar / coledocolitiasis visible / sin obstrucción demostrada / estudio limitado], con medidas y estructuras visualizadas [ ]. No excluir coledocolitiasis si colédoco distal no visualizado ni colecistitis si examen limitado.",
         "order": 2
       },
       {
@@ -2629,32 +2629,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y pruebas hepáticas. Si sospecha de obstrucción persiste con ecografía negativa, considerar MRCP/EUS/TC según escenario. El diámetro aislado no determina intervención.",
+        "placeholder": "Correlacionar con clínica, leucocitos y pruebas hepáticas. Si sospecha de obstrucción persiste con US negativa/limitada, considerar MRCP/EUS/TC según riesgo y escenario; no indicar intervención por diámetro aislado. Si hallazgos clínicos y ecográficos discordantes, valorar imagen complementaria según ACR.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía hepatobiliar en ayuno [ ]; posición y ventanas [ ]; evaluación de vesícula, vía biliar intrahepática y colédoco a lo largo del trayecto hasta cabeza pancreática si visible. Medir colédoco inner-to-inner en porta hepatis y distal si posible."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Vesícula: distensión, pared, contenido/litiasis móvil con sombra, Murphy ecográfico, líquido perivesicular. Vía biliar: calibre y pared; colédoco medido [ ] mm en [nivel]; segmentos visualizados y causa obstructiva [ ]. Interpretar calibre según edad, colecistectomía, opioides, síntomas y pruebas hepáticas; no aplicar 6 mm como corte universal. Hígado/páncreas solo según cobertura."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía hepatobiliar: [colelitiasis / colecistitis probable / dilatación biliar / coledocolitiasis visible / sin hallazgo obstructivo demostrado / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con clínica y pruebas hepáticas. Si sospecha de obstrucción persiste con ecografía negativa, considerar MRCP/EUS/TC según escenario. El diámetro aislado no determina intervención."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "id": "f1a0c001-0001-4000-8000-000000000001",
@@ -2670,7 +2653,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transvaginal con vejiga preferentemente vacía. Registrar abordaje y limitaciones; evaluar útero en planos sagital y transversal, endometrio, miometrio, cérvix, ambos ovarios y regiones anexiales; Doppler color/espectral cuando esté indicado. Complementar vía abdominal si la cobertura es incompleta.",
+        "placeholder": "Ecografía transvaginal ginecológica con vejiga vacía; registrar edad, estado menstrual/menopáusico, FUR/ciclo, terapia hormonal, síntomas, embarazo posible y cirugía [ ]. Evaluar útero en sagital/transversal, endometrio completo, miometrio, cérvix, ovarios/anexos y fondo de saco. Doppler color/espectral en lesión focal cuando aporte. Complementar vía abdominal si útero/anexo no entra completo en campo. Registrar calidad y estructuras no visualizadas.",
         "order": 0
       },
       {
@@ -2678,7 +2661,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Útero: posición, dimensiones y morfología. Miometrio: ecotextura, lesiones (localización FIGO cuando proceda, medidas). Endometrio: grosor, ecogenicidad, regularidad y lesiones focales; indicar si no se visualiza completo. Ovarios: dimensiones/volumen, folículos y lesiones; masas anexiales con componente sólido/quístico, septos, papilas y vascularidad. Trompas si visibles; fondo de saco y líquido libre. Describir DIU y posición si presente.",
+        "placeholder": "Útero: posición, dimensiones 3 ejes, contorno; miometrio [lesiones, localización FIGO y 3 medidas si mioma; signos MUSA de adenomiosis si presentes]; endometrio [espesor doble capa en plano medio sagital, aspecto/regularidad, ciclo/menopausia, líquido intracavitario; medir solo si visualizado completo]; cérvix [ ]. Ovarios D/I [visualizado/no], dimensiones/volumen, folículos y lesiones; masa anexial [origen probable, 3 medidas, composición, forma, orientación, márgenes, septos, papilas, componente sólido, vascularidad/color score si usado]. O-RADS US [solo si lesión apropiada y lexicón completo]. Trompas si visibles, DIU [posición], fondo de saco/líquido [ ].",
         "order": 1
       },
       {
@@ -2686,7 +2669,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos ginecológicos: [sin alteraciones / lesión uterina / alteración endometrial / lesión anexial], describiendo localización y características. No asignar categoría O-RADS si no se ha evaluado con los criterios completos.",
+        "placeholder": "Hallazgos ginecológicos [ ]; mioma(s) [FIGO/localización/medidas], adenomiosis [signos], endometrio [medida/contexto], lesión anexial [descriptores y O-RADS US si aplicable], DIU [ ], líquido libre [ ]. No aplicar O-RADS a embarazo ectópico, torsión, PID ni lesiones uterinas; no asignar categoría si evaluación incompleta.",
         "order": 2
       },
       {
@@ -2694,14 +2677,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar endometrio con edad/ciclo/menopausia y síntomas. Manejo de lesión anexial según O-RADS y contexto clínico; recomendaciones de O-RADS se desarrollaron para riesgo promedio y sin síntomas agudos, por lo que no sustituyen valoración urgente en torsión/PID/ectópico. No generar intervalos ni tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -2718,7 +2701,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transvaginal con vejiga vacía; documentar fecha de última menstruación, síntomas y β-hCG si está disponible. Examinar útero, cavidad endometrial, anexos y fondo de saco. Registrar saco gestacional, saco vitelino, embrión y actividad cardiaca solo si se identifican y son evaluables; complementar vía abdominal cuando proceda.",
+        "placeholder": "Ecografía transvaginal con vejiga vacía; documentar FUR, síntomas/dolor/sangrado, β-hCG seriada con fecha/hora, reproducción asistida y riesgo ectópico. Evaluar útero/cavidad, cérvix, ambos ovarios/anexos, regiones intersticiales/cicatriz de cesárea y fondo de saco. Registrar si existe embarazo intrauterino definitivo (saco con saco vitelino/embrión) o solo colección líquida. Complementar vía abdominal si sospecha de masa alta/hemoperitoneo o ventana limitada.",
         "order": 0
       },
       {
@@ -2726,7 +2709,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Localización de saco gestacional (intrauterino, extrauterino o no identificado); diámetro medio del saco cuando corresponda; saco vitelino; longitud cráneo-rabadilla y actividad cardiaca embrionaria si visibles. Describir anexos, masa extraovárica, cuerpo lúteo y líquido libre/hemoperitoneo. Documentar limitaciones y hallazgos de alarma. No establecer inviabilidad basándose en una sola medición no concluyente.",
+        "placeholder": "Localización: embarazo intrauterino confirmado [saco + saco vitelino/embrión], extrauterino [localización y estructuras embrionarias], o PUL (sin embarazo intra/extrauterino identificado). Saco [sitio, forma, MSD 3 ejes/media], saco vitelino [ ], embrión [CRL], actividad cardiaca [ ]. Si criterios de pérdida: CRL ≥7 mm sin actividad cardiaca o MSD ≥25 mm sin embrión; criterios temporales: ≥11 días tras saco con saco vitelino sin embrión con actividad, o ≥14 días tras saco sin saco vitelino. Hallazgos menores son sospechosos/no diagnósticos. Anexos: masa separada del ovario, anillo tubárico, saco extrauterino/yolk sac/embrión [ ]; cuerpo lúteo [ ]; líquido libre/hemoperitoneo [ ]. Documentar ectópico intersticial/cervical/cicatriz/ovárico si sospechado y limitaciones.",
         "order": 1
       },
       {
@@ -2734,7 +2717,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Embarazo intrauterino confirmado / embarazo de localización desconocida / hallazgos sospechosos de ectópico / criterios diagnósticos de pérdida gestacional cumplidos], con mediciones y criterios efectivamente observados. Evitar conclusiones definitivas si los criterios no se cumplen.",
+        "placeholder": "[Embarazo intrauterino confirmado / PUL / ectópico definitivo o probable / embarazo intrauterino de pronóstico incierto / criterios conservadores de pérdida gestacional cumplidos], con mediciones/criterios observados. No usar β-hCG discriminatoria aislada ni hallazgo de anillo vascular («ring of fire») como diagnóstico definitivo. Si no cumple criterios de inviabilidad, no declarar pérdida.",
         "order": 2
       },
       {
@@ -2742,14 +2725,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "PUL o hallazgos no concluyentes: correlación clínica y β-hCG seriada con nueva TVUS según estabilidad y protocolo; no fijar intervalo universal. Si dolor intenso, inestabilidad, hemoperitoneo o ectópico sospechado, valoración ginecológica urgente; no retrasar manejo por estudio adicional. Si CRL <7 mm sin actividad o MSD <25 mm sin embrión, seguimiento/segunda opinión antes de declarar pérdida.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
