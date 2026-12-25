@@ -2281,7 +2281,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación: hemorragia subaracnoidea [fecha de inicio/ictus], grado clínico/radiológico si disponible, día de evolución y motivo de vigilancia. Ventanas acústicas, vasos y lados, profundidad, PSV/EDV/velocidad media, índice de pulsatilidad; obtener velocidad de carótida interna extracraneal ipsilateral para relación de Lindegaard cuando técnicamente posible. Registrar PA, FC, hematocrito, fiebre, sedación y factores de hiperemia/hiperdinamia relevantes. Comparar con TCD previos y condiciones equivalentes.",
+        "placeholder": "Indicación: HSA aneurismática [fecha de ictus/aneurisma tratado], día de evolución, grado clínico/radiológico si disponible y motivo de vigilancia. Ventanas acústicas/vasos/lados/profundidad; PSV/EDV/velocidad media/PI. Registrar MFV de ACM y ACI extracraneal ipsilateral para índice de Lindegaard; basilar y vertebrales si pregunta por circulación posterior. Documentar PA, FC, Hto, fiebre, sedación, CO₂/ventilación y factores de hiperemia/hiperdinamia. Comparar con TCD previos bajo condiciones similares; ángulo no corregido en protocolo TCD estándar.",
         "order": 0
       },
       {
@@ -2289,7 +2289,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por vaso y lado: velocidades sistólica, diastólica y media, profundidad y morfología espectral. En ACM, consignar relación de Lindegaard (VM ACM/VM ACI extracraneal ipsilateral) si se calculó. Documentar tendencia respecto a estudios previos, asimetría, ventanas ausentes y factores de confusión. No clasificar vasoespasmo por velocidad aislada ni usar umbrales sin contexto clínico/hemodinámico.",
+        "placeholder": "Por vaso/lado/profundidad: PSV/EDV/MFV/PI, morfología y tendencia. ACM: índice de Lindegaard (MFV ACM/MFV ACI extracraneal ipsilateral) [ ]; arterias posteriores [velocidades y criterios locales]. Documentar hiperemia sistémica, anemia, fiebre, hipertensión/hiperdinamia, ventilación/CO₂ y ventana ausente. No aplicar umbrales sin contexto ni clasificar vasoespasmo por velocidad aislada.",
         "order": 1
       },
       {
@@ -2297,7 +2297,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vigilancia Doppler post-HSA: [sin cambios hemodinámicos relevantes / aumento de velocidades y relación compatible con vasoespasmo / patrón no concluyente por hiperemia, ventana o limitación]. Indicar territorio, gravedad según criterios validados del laboratorio, tendencia y limitaciones. No diagnosticar isquemia cerebral tardía solo por Doppler.",
+        "placeholder": "Vigilancia post-HSA: [sin cambios / aumento de velocidades con índice de Lindegaard compatible con vasoespasmo / hiperemia probable / no concluyente], territorio, MFV/índice y tendencia [ ]; criterios de laboratorio [ ]. No diagnosticar isquemia cerebral tardía solo por TCD.",
         "order": 2
       },
       {
@@ -2305,32 +2305,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con exploración neurológica y evolución clínica. Si hay deterioro neurológico, discordancia clínica-Doppler o sospecha de vasoespasmo significativo, valorar CTA/CTP y/o angiografía según equipo neurovascular. No recomendar terapia ni escalada hemodinámica automáticamente.",
+        "placeholder": "Integrar con examen neurológico y evolución. Si deterioro clínico, discordancia o sospecha significativa, valorar CTA/CTP/DSA por equipo neurovascular. No indicar terapia ni escalada hemodinámica automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ventanas acústicas [transtemporal/suboccipital/transorbitaria]; arterias insonadas [ACM/ACA/ACP/basilar/vertebrales/otras]; profundidad y lado; velocidades PSV/EDV/VM e índice de pulsatilidad; ángulo/dirección; contexto [edad, Hto, fiebre, anemia, CO2, sedación] cuando relevante."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Registrar valores medidos por vaso, lado y profundidad; relación de Lindegaard si se calcula (VM ACM/VM carótida extracraneal ipsilateral); simetría, dirección, turbulencia, ventana ausente y limitaciones. No insertar rangos normales universales ni diagnosticar vasoespasmo por velocidad aislada; interpretar según edad y contexto hemodinámico."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Doppler transcraneal: [flujo y velocidades dentro de referencia del laboratorio / patrón compatible con vasoespasmo / hiperemia / aumento de resistencia / ventana inadecuada]. Incluir valores y criterios empleados."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Comparar con estudios seriados bajo técnica y condiciones comparables. En HSA, correlacionar con clínica y otros estudios; CTA/DSA si sospecha de vasoespasmo clínicamente significativo o discordancia."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Eco-Doppler de Troncos Supraaórticos (Carótidas, Vertebrales y Subclavias)",
@@ -2338,14 +2321,14 @@
     "id": "9d0ac14e-7ceb-450c-8d09-120976e097f0",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias cuando estén indicadas; clasificar estenosis con criterios IAC modificados 2023 si adoptados por el laboratorio, o con criterios locales escritos y validados.",
+    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias para estenosis, placa, oclusión y robo subclavio. Clasificar estenosis de ICA con criterios IAC 2021 actualizados si adoptados por el laboratorio, o con criterios locales escritos y validados.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Eco-Doppler bilateral con modo B, color y espectral de carótidas comunes, bulbos, internas/externas, vertebrales y subclavias cuando proceda. Ángulo de insonación ≤60°; documentar PSV/EDV de ICA y CCA, ratio ICA/CCA, placa/morfología, dirección de flujo vertebral y signos de robo subclavio. Registrar segmentos no visualizados, calidad y limitaciones.",
+        "placeholder": "Eco-Doppler bilateral modo B, color y espectral de carótidas comunes, bulbos, internas/externas, vertebrales y subclavias cuando proceda. Ángulo ≤60°; documentar PSV/EDV de ICA, PSV de CCA y ratio ICA/CCA. Registrar presión braquial bilateral/diferencia si disponible, placa/morfología, dirección vertebral y signos de robo. IMT solo con técnica estandarizada, no para graduar estenosis. Documentar stent/endarterectomía, segmentos no visualizados y limitaciones.",
         "order": 0
       },
       {
@@ -2353,7 +2336,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado/segmento: placa (localización, espesor, composición/superficie); ICA PSV/EDV, CCA PSV y ratio ICA/CCA; aliasing/turbulencia y flujo distal; vertebrales (dirección, patrón, velocidad); subclavias (velocidad, patrón y gradiente si medido). IMT solo con técnica estandarizada y no para graduar estenosis. Si se utiliza IAC 2023: ≥50% suele requerir PSV ≥180 cm/s o PSV 125–180 con ratio ≥2 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, integrando escala de grises y espectro. Registrar stent/endarterectomía y limitaciones.",
+        "placeholder": "Por lado/segmento: placa (localización, espesor, composición/superficie), ICA PSV/EDV, CCA PSV, ratio ICA/CCA, aliasing/turbulencia y flujo distal. IAC 2021 si adoptado: ≥50% suele requerir PSV ≥180 cm/s o PSV 125–180 con ratio ≥2 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, integrando escala de grises y espectro. Near-occlusion puede presentar velocidades altas, bajas o indetectables; no aplicar criterios lineales. Vertebrales: dirección/patrón/velocidad; subclavias: PSV/patrón/estenosis. Documentar presión interbraquial y respuesta a hiperemia si se realizó.",
         "order": 1
       },
       {
@@ -2361,7 +2344,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión por vaso/lado: [sin estenosis hemodinámicamente significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], con categoría según criterios escritos y validados del laboratorio [IAC modificados 2023 si adoptados / criterio local]. Citar parámetros que sustentan la categoría; describir vertebrales y subclavias. Si hay discordancia, declarar limitación en lugar de forzar porcentaje.",
+        "placeholder": "Conclusión por vaso/lado [sin estenosis significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], categoría según criterios IAC 2021 o estándar validado del laboratorio; citar parámetros. Vertebrales/subclavias [flujo anterógrado / pre-robo / bidireccional / retrógrado], correlación y limitaciones. Si discordancia, no forzar porcentaje.",
         "order": 2
       },
       {
@@ -2376,7 +2359,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "defaults": {}
   },
   {
@@ -2392,7 +2375,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado y extensión [ ]. Modo B, color y espectral de femoral común, femoral profunda proximal, femoral superficial, poplítea, tibiales y peronea; incluir aorta/ilíacas si se solicita y son accesibles. Registrar ángulo, velocidades, ondas, segmentos no visualizados, injertos y stents. ABI/ITB con presiones braquiales y de tobillo si se realiza, tras reposo y con técnica documentada.",
+        "placeholder": "Indicación, lado y extensión [ ]. Dúplex modo B/color/espectral de femoral común, profunda proximal, femoral, poplítea, tibiales/peronea; incluir aorta/ilíacas si solicitado y accesible. Registrar ángulo, velocidades, relación de velocidades, onda distal, estenosis/oclusión, injertos/stents. ABI/ITB si realizado, con presiones braquiales y de tobillo, reposo y arteria usada; si ABI >1,40/no compresible, considerar TBI/presión digital y ondas según protocolo.",
         "order": 0
       },
       {
@@ -2400,7 +2383,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por segmento: permeabilidad, placa, estenosis (PSV y relación de velocidades conforme a criterio validado), oclusión, longitud, reconstitución y patrón distal. En injertos/stents documentar anastomosis y segmentos proximal, medio y distal. ABI por lado y arteria usada; si arterias no compresibles o ABI no fiable, consignar y considerar presión de dedo/TBI según protocolo. No incluir valores de velocidad universalmente normales.",
+        "placeholder": "Por segmento: permeabilidad, placa, PSV y ratio según criterio validado, aliasing, turbulencia, estenosis/oclusión, longitud, reconstitución y onda distal (trifásica/bifásica/monofásica). Injerto/stent: anastomosis y segmentos proximal/medio/distal. ABI por lado [ ]; interpretar como anormal ≤0,90, borderline 0,91–0,99, normal 1,00–1,40, no compresible >1,40 según ACC/AHA 2024; TBI/presión digital si medidos [ ]. No confundir ABI/TBI (pruebas fisiológicas) con dúplex anatómico.",
         "order": 1
       },
       {
@@ -2408,7 +2391,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enfermedad arterial [ ], lado y segmentos, gravedad según criterio validado del laboratorio, repercusión distal [ ]. ABI [ ] con categoría fisiológica conforme a estándar local; indicar no compresibilidad/limitaciones. No asignar Fontaine, Rutherford o WIfI sin información clínica y de heridas/perfusión requerida.",
+        "placeholder": "Enfermedad arterial [ ], lado/segmentos, gravedad según criterio validado, repercusión distal [ ]. ABI [ ] y categoría fisiológica [ ]; TBI/presión digital [si medida]; no compresibilidad/limitaciones [ ]. No asignar Fontaine/Rutherford/WIfI sin datos clínicos, heridas y perfusión requeridos.",
         "order": 2
       },
       {
@@ -2423,7 +2406,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Arterial de Miembros Superiores (Enfermedad Arterial)",
@@ -2438,7 +2421,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, síntomas, lado y pregunta clínica [isquemia / embolia / enfermedad arterial / sospecha de robo subclavio / trauma / otra]. Registrar presión arterial bilateral si disponible y diferencia interbraquial. Modo B, color y Doppler espectral de arterias subclavia, axilar y braquial; incluir radial, cubital, tronco braquiocefálico y comparación contralateral según indicación. En sospecha de robo subclavio, documentar segmento subclavio proximal a vertebral cuando accesible y arteria vertebral ipsilateral, con dirección de flujo en reposo (antegrado, bidireccional o retrógrado), morfología espectral y respuesta a hiperemia reactiva inducida por manguito si es apropiada y se realiza conforme al protocolo del laboratorio. Registrar velocidades, relación de velocidades, ángulo, calidad y segmentos no visualizados. No realizar maniobras posicionales de salida torácica salvo solicitud/protocolo específico.",
+        "placeholder": "Indicación, síntomas, lado y pregunta [isquemia / embolia / estenosis / lesión / robo subclavio / otra]. Registrar presión arterial bilateral/diferencia interbraquial si disponible. Modo B/color/espectral de subclavia, axilar, braquial; radial/cubital y tronco braquiocefálico según indicación. En sospecha de robo, documentar subclavia proximal a vertebral y vertebral ipsilateral con dirección/patrón en reposo; hiperemia reactiva con manguito si apropiada y realizada. Velocidades/ratio/ángulo/ondas y limitaciones. No hacer maniobras de salida torácica salvo protocolo específico.",
         "order": 0
       },
       {
@@ -2446,7 +2429,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por vaso y lado: permeabilidad, placa, estenosis con PSV y relación según criterios validados para ese segmento, oclusión, aneurisma, disección/lesión, onda distal y colaterales. Para sospecha de robo subclavio: describir lesión proximal (localización, extensión, PSV/relación), dirección y patrón del flujo vertebral en reposo, y cambio con hiperemia provocada si se realizó; diferenciar flujo antegrado con muesca, bidireccional y completamente retrógrado. Registrar presión arterial de ambos brazos y diferencia si disponible. Si hay síntomas posicionales, consignar que no se evaluó síndrome de salida torácica si no se realizó protocolo provocador dedicado. No incluir evaluación de FAV/AVG, flujo de acceso ni compresión de acceso.",
+        "placeholder": "Por vaso/lado: permeabilidad, placa, PSV/ratio, estenosis/oclusión, aneurisma/disección/lesión, onda distal y colaterales. Robo: lesión proximal, dirección/patrón vertebral en reposo (anterógrado con muesca/bidireccional/retrógrado) y cambio con hiperemia si realizada. Presión de ambos brazos/diferencia [ ]. Presiones digitales/PPG [solo si protocolo fisiológico realizado]. Si síntomas posicionales, consignar que TOS no se evaluó sin protocolo provocador. No incluir FAV/AVG.",
         "order": 1
       },
       {
@@ -2454,7 +2437,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enfermedad arterial [ ], lado/segmento [ ], severidad y parámetros hemodinámicos [ ], repercusión distal [ ]. Robo subclavio [sin evidencia / patrón pre-robo / parcial-bidireccional / completo-retrógrado / no concluyente], correlacionado con lesión subclavia y respuesta vertebral documentada. Limitaciones [ ]. No inferir síndrome clínico únicamente por inversión vertebral sin integrar síntomas y contexto.",
+        "placeholder": "Enfermedad arterial [ ], lado/segmento, severidad y parámetros [ ], repercusión distal [ ]. Robo subclavio [sin evidencia/pre-robo/parcial-bidireccional/completo-retrógrado/no concluyente] y correlación [ ]. Limitaciones [ ]. No inferir síndrome clínico solo por inversión vertebral.",
         "order": 2
       },
       {
@@ -2469,7 +2452,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Escrotal No Urgente (Varicocele, Epidídimo y Lesiones)",
@@ -2484,7 +2467,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia; modo B bilateral comparativo de ambos testículos, epidídimos, cordones y pared escrotal. Doppler color/power y espectral según indicación. Para varicocele, evaluar plexos pampiniformes en decúbito y bipedestación, en reposo y con Valsalva; documentar diámetros y reflujo con duración. Registrar limitaciones técnicas y maniobras no realizadas.",
+        "placeholder": "Sonda lineal alta frecuencia; modo B bilateral comparativo de testículos, epidídimos, cordones y pared escrotal. Doppler color/power y espectral; registrar perfusión intratesticular comparativa. Para varicocele: estudiar supino y de pie, respiración espontánea y Valsalva; medir mayor vena en bipedestación durante Valsalva y registrar sitio/posición; espectral para duración de reflujo. Medir ambos testículos en 3 ejes y volumen con fórmula declarada (Lambert: L×W×H×0,71). No usar para escroto agudo.",
         "order": 0
       },
       {
@@ -2492,7 +2475,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Testículo derecho [dimensiones y volumen] e izquierdo [dimensiones y volumen], con posición, contornos y ecogenicidad [conservados/alterados]. Epidídimos [descripción]; lesión focal [localización, tres dimensiones, composición, márgenes, vascularidad]. Plexos pampiniformes [diámetro máximo por lado y posición], reflujo con Valsalva [ausente/presente, duración]. Hidrocele/varicocele/quiste epididimario [descripción]. Si se identifica hallazgo sospechoso, describirlo sin asignar histología por ecografía. No utilizar esta plantilla para escroto agudo ni para descartar torsión.",
+        "placeholder": "Testículos D/I: dimensiones L×W×H, volumen (fórmula Lambert) y ecotextura/perfusión [ ]; lesión focal intra/extratesticular [localización, 3 dimensiones, composición, márgenes, vascularidad]. Epidídimos [ ]; hidrocele/hematocele [ ]. Plexos pampiniformes: mayor diámetro por lado, sitio y posición [supino/de pie], reposo/Valsalva [ ]; reflujo espectral y duración [s]. Como referencia, diámetro ≥3 mm de pie con Valsalva y reflujo >2 s son criterios de varicocele, integrados con técnica y clínica. Documentar maniobras no realizadas.",
         "order": 1
       },
       {
@@ -2500,7 +2483,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo principal: [varicocele y lado / quiste epididimario / hidrocele / lesión intratesticular indeterminada o sospechosa / otro]. Lateralidad y características relevantes. Evitar conclusión de benignidad/malignidad no sustentada por imagen.",
+        "placeholder": "Hallazgo principal [varicocele/lado y parámetros / epididimitis / quiste / hidrocele / lesión testicular / otro]. Volumen testicular bilateral [ ], asimetría [ ]; lesión [ ]. No asignar benignidad/malignidad por US aislada ni usar este protocolo para excluir torsión aguda.",
         "order": 2
       },
       {
@@ -2508,14 +2491,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendación individualizada según hallazgos y contexto clínico; no generar seguimiento automático. Si durante el estudio aparece dolor agudo o sospecha de torsión, activar evaluación urgente según protocolo institucional y no retrasar valoración quirúrgica.",
+        "placeholder": "Correlacionar varicocele con examen físico, síntomas y espermiograma cuando pertinente; diámetro/reflujo aislados no determinan intervención. Lesión intratesticular sospechosa requiere valoración urológica prioritaria. Si dolor agudo o sospecha de torsión, activar protocolo urgente sin retrasar cirugía.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Venoso de Miembros Inferiores para Reflujo (Insuficiencia Venosa y Cartografía para Varices)",
