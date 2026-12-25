@@ -1506,3 +1506,39 @@ def test_tanda_159_renal_dynamic_and_dmsa_scintigraphy_follow_acr_snmmI_eanm_sco
         assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+
+
+def test_tanda_160_brain_perfusion_dat_and_parathyroid_scintigraphy_are_procedure_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    brain = by_id["f1a0c004-0001-4000-8000-000000000001"]
+    dat = by_id["f1a0c004-0001-4000-8000-000000000002"]
+    parathyroid = by_id["f1a0c004-0001-4000-8000-000000000003"]
+
+    brain_tech = brain["sections"][0]["placeholder"].lower()
+    brain_findings = brain["sections"][1]["placeholder"].lower()
+    assert "≥45 min" in brain_tech and ">90 min" in brain_tech
+    assert "≤30 s" in brain_tech and "≥24 h" in brain_tech
+    assert "acetazolamida" in brain_tech and "no equiparar" not in brain_tech
+    assert "no establece por sí solo etiología" in brain["sections"][2]["placeholder"].lower()
+
+    dat_tech = dat["sections"][0]["placeholder"].lower()
+    dat_findings = dat["sections"][1]["placeholder"].lower()
+    assert "bupropión" in dat_tech and "sin suspender medicación automáticamente" in dat_tech
+    assert "3–6 h" in dat_tech and "159 kev" in dat_tech
+    assert "no aplicar puntos de corte universales" in dat_findings
+    assert "no distingue por sí solo" in dat["sections"][2]["placeholder"].lower()
+
+    para_tech = parathyroid["sections"][0]["placeholder"].lower()
+    para_findings = parathyroid["sections"][1]["placeholder"].lower()
+    assert "hiperparatiroidismo bioquímicamente establecido" in para_tech
+    assert "10–30 min" in para_tech and "90–180 min" in para_tech
+    assert "base cardíaca" in para_tech and "doble trazador" in para_tech
+    assert "no diagnostica hiperparatiroidismo" in parathyroid["sections"][2]["placeholder"].lower()
+    assert "no es cribado" in parathyroid["description"].lower() or "no es cribado" in para_tech
+
+    for item in (brain, dat, parathyroid):
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
