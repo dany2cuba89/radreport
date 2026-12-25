@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-Estado de la rama `feat/hardcoded-radiology-catalog`: **516 definiciones**, de las cuales **385 están activas** y **131 inactivas**. El catálogo conserva UUID históricos; los registros inactivos no aparecen en el selector de nuevos estudios, pero siguen disponibles para resolver informes anteriores. Las plantillas oficiales son contenido versionado en código, no filas SQL.
+Estado de la rama `feat/hardcoded-radiology-catalog`: **516 definiciones**, de las cuales **382 están activas** y **134 inactivas**. El catálogo conserva UUID históricos; los registros inactivos no aparecen en el selector de nuevos estudios, pero siguen disponibles para resolver informes anteriores. Las plantillas oficiales son contenido versionado en código, no filas SQL.
 
 La aplicación carga los JSON al iniciar. La validación no depende de un total fijo de plantillas: comprueba que el catálogo exista, que los UUID sean únicos y que cada registro mantenga cuatro secciones. Así, las tandas futuras pueden ampliar el catálogo sin dejar obsoleto el cargador.
 
@@ -76,3 +76,10 @@ UUID históricos de otras plantillas.
 - Total: **516** definiciones; **385** activas; **131** inactivas.
 - Modalidades: CR 160 (106 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
 - Auditoría individual: **368 UUID** documentados; **148 pendientes**. Inventario: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+
+
+## Estado tras Tanda 76
+
+- Total: **516** definiciones; **382** activas; **134** inactivas.
+- Modalidades: CR 160 (103 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
+- Auditoría individual: **386 UUID** documentados; **130 pendientes**. Inventario: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
