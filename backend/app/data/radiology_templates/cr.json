@@ -655,23 +655,23 @@
     "id": "a83bd84f-ce0e-46e1-86c9-54a17ddbc38c",
     "body_part": "CLAVÍCULA",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Clavícula",
+    "description": "Radiografía de clavícula para trauma o lesión focal, con proyecciones adaptadas al tercio afectado. Una AP aislada puede subestimar desplazamiento; la sospecha de lesión esternoclavicular posterior requiere evaluación dirigida.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de clavícula [derecha/izquierda] en AP y AP angulada/axial según protocolo; lateralidad y marcador; incluir articulaciones AC/SC solo si el campo las cubre."
+        "text": "Clavícula [derecha/izquierda], AP y AP con inclinación cefálica de 15–30° (o proyección específica disponible) según protocolo y localización. Documentar lateralidad, marcador, posición (preferiblemente erecta si es tolerada), cobertura de toda la clavícula y si se incluyeron articulaciones AC/SC. En lesión medial, añadir vista serendipity si está indicada y técnicamente posible. Registrar limitaciones por dolor, rotación o superposición."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Clavícula por tercios [medial/medio/lateral]: cortical, alineación, acortamiento, desplazamiento, angulación, fractura, callo o lesión focal. Articulación AC/SC solo si está incluida y es evaluable; tejidos blandos solo si hay hallazgo."
+        "text": "Describir por tercios medial, medio y lateral: corticales, continuidad, trazo, conminución, angulación, desplazamiento, acortamiento/solapamiento y relación con articulaciones. Evaluar articulación AC, extremo distal y relación coracoclavicular solo si están incluidos y son valorables. En extremo medial, valorar posición respecto al manubrio y posible desplazamiento posterior; buscar tenting cutáneo, fragmentos y hallazgos torácicos incidentales visibles. No inferir estabilidad ligamentaria por radiografía simple."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Clavícula: [sin lesión ósea aguda visible / fractura en tercio... con desplazamiento... / lesión focal / estudio limitado]."
+        "text": "Clavícula [sin lesión ósea aguda visible / fractura del tercio..., con desplazamiento, angulación y acortamiento / alteración AC o SC visible / estudio limitado]. Si hay sospecha de desplazamiento posterior medial o lesión esternoclavicular, explicitarla y no clasificarla como simple fractura sin evaluación adicional."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC si fractura medial compleja, desplazamiento posterior o extensión articular no definida. No afirmar alineación AC/SC si no se incluyeron."
+        "text": "TC para fractura medial compleja, sospecha de luxación esternoclavicular posterior, desplazamiento retroesternal, compromiso mediastínico/neurovascular o extensión articular no definida; valoración urgente si compromiso respiratorio, vascular, neurológico o piel amenazada. TC no es rutinaria para fractura diafisaria simple. Correlacionar con exploración clínica y neurovascular."
       }
     },
     "sections": [
@@ -680,7 +680,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de clavícula [derecha/izquierda] en AP y AP angulada/axial según protocolo; lateralidad y marcador; incluir articulaciones AC/SC solo si el campo las cubre.",
+        "placeholder": "Clavícula [derecha/izquierda], AP y AP con inclinación cefálica de 15–30° (o proyección específica disponible) según protocolo y localización. Documentar lateralidad, marcador, posición (preferiblemente erecta si es tolerada), cobertura de toda la clavícula y si se incluyeron articulaciones AC/SC. En lesión medial, añadir vista serendipity si está indicada y técnicamente posible. Registrar limitaciones por dolor, rotación o superposición.",
         "order": 0
       },
       {
@@ -688,7 +688,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Clavícula por tercios [medial/medio/lateral]: cortical, alineación, acortamiento, desplazamiento, angulación, fractura, callo o lesión focal. Articulación AC/SC solo si está incluida y es evaluable; tejidos blandos solo si hay hallazgo.",
+        "placeholder": "Describir por tercios medial, medio y lateral: corticales, continuidad, trazo, conminución, angulación, desplazamiento, acortamiento/solapamiento y relación con articulaciones. Evaluar articulación AC, extremo distal y relación coracoclavicular solo si están incluidos y son valorables. En extremo medial, valorar posición respecto al manubrio y posible desplazamiento posterior; buscar tenting cutáneo, fragmentos y hallazgos torácicos incidentales visibles. No inferir estabilidad ligamentaria por radiografía simple.",
         "order": 1
       },
       {
@@ -696,7 +696,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Clavícula: [sin lesión ósea aguda visible / fractura en tercio... con desplazamiento... / lesión focal / estudio limitado].",
+        "placeholder": "Clavícula [sin lesión ósea aguda visible / fractura del tercio..., con desplazamiento, angulación y acortamiento / alteración AC o SC visible / estudio limitado]. Si hay sospecha de desplazamiento posterior medial o lesión esternoclavicular, explicitarla y no clasificarla como simple fractura sin evaluación adicional.",
         "order": 2
       },
       {
@@ -704,7 +704,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC si fractura medial compleja, desplazamiento posterior o extensión articular no definida. No afirmar alineación AC/SC si no se incluyeron.",
+        "placeholder": "TC para fractura medial compleja, sospecha de luxación esternoclavicular posterior, desplazamiento retroesternal, compromiso mediastínico/neurovascular o extensión articular no definida; valoración urgente si compromiso respiratorio, vascular, neurológico o piel amenazada. TC no es rutinaria para fractura diafisaria simple. Correlacionar con exploración clínica y neurovascular.",
         "order": 3
       }
     ],
@@ -720,15 +720,32 @@
     "id": "deee4639-7a1f-49cc-97fe-f8cf9e3ca139",
     "body_part": "CODO",
     "version": "1.0",
-    "description": "Radiografía de codo con vistas AP y lateral; proyecciones adicionales según trauma, tolerancia y pregunta clínica.",
-    "defaults": {},
+    "description": "Radiografía de codo AP y lateral para dolor o trauma agudo; las proyecciones adicionales dependen de la sospecha y tolerancia. La presencia de derrame traumático sin fractura visible puede indicar lesión oculta, especialmente en población pediátrica.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografías de codo [derecho/izquierdo] AP y lateral verdadera, con flexión/posición adaptadas al dolor; oblicuas o vista dirigida de cabeza radial solo si indicadas y realizadas. Registrar inmovilización, limitación, calidad y si se obtuvo lateral adecuada. En niños, consignar edad y considerar centros de osificación; comparar con el lado contralateral solo si está clínicamente justificado, no como rutina."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Alineación humeroulnar y radiocapitelar; línea radiocapitelar en AP/lateral y línea humeral anterior en lateral. Corticales de húmero distal, cóndilos, cabeza/cuello radial, coronoides y olécranon. En pediatría, centros de osificación y fisis según edad. Almohadillas grasas anterior y posterior, derrame, edema de partes blandas y cuerpos libres. Un signo de derrame postraumático sin fractura visible debe describirse como posible lesión oculta; no asignar un hueso fracturado sin evidencia."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Codo [derecho/izquierdo]: [sin fractura ni derrame / fractura de..., con desplazamiento / derrame traumático sin fractura identificada, sospecha de lesión oculta / luxación o malalineación / estudio limitado]. Señalar alteración de líneas de alineación y si la evaluación está limitada por posición."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si radiografías normales o indeterminadas con sospecha persistente de fractura, considerar repetición en 10–14 días o TC sin contraste según edad y pregunta clínica; RM si se sospecha lesión osteocondral o de partes blandas. En niño con derrame traumático, seguimiento/inmovilización y valoración clínica según protocolo local. Documentar examen neurovascular y comunicar luxación/fractura desplazada."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías de codo [derecho/izquierdo] AP y lateral; documentar inmovilización/limitación de movimiento y si la lateral es verdadera. Proyecciones oblicuas o vista dirigida de cabeza radial [solo si indicadas y realizadas]. En pediatría, considerar edad y centros de osificación.",
+        "placeholder": "Radiografías de codo [derecho/izquierdo] AP y lateral verdadera, con flexión/posición adaptadas al dolor; oblicuas o vista dirigida de cabeza radial solo si indicadas y realizadas. Registrar inmovilización, limitación, calidad y si se obtuvo lateral adecuada. En niños, consignar edad y considerar centros de osificación; comparar con el lado contralateral solo si está clínicamente justificado, no como rutina.",
         "order": 0
       },
       {
@@ -736,7 +753,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación humeroulnar y radiocapitelar [ ]; línea radiocapitelar y línea humeral anterior en lateral [ ]. Corticales de húmero distal, cabeza/cuello radial, coronoides y olécranon [ ]. Almohadilla grasa anterior [normal/elevada] y posterior [visible/no visible]; derrame [ ]. Partes blandas [ ]. Si hay derrame sin fractura visible, considerar lesión oculta.",
+        "placeholder": "Alineación humeroulnar y radiocapitelar; línea radiocapitelar en AP/lateral y línea humeral anterior en lateral. Corticales de húmero distal, cóndilos, cabeza/cuello radial, coronoides y olécranon. En pediatría, centros de osificación y fisis según edad. Almohadillas grasas anterior y posterior, derrame, edema de partes blandas y cuerpos libres. Un signo de derrame postraumático sin fractura visible debe describirse como posible lesión oculta; no asignar un hueso fracturado sin evidencia.",
         "order": 1
       },
       {
@@ -744,7 +761,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Codo [derecho/izquierdo]: [sin fractura ni derrame / fractura: hueso y desplazamiento / derrame sin fractura visible, posible lesión oculta / luxación o malalineación].",
+        "placeholder": "Codo [derecho/izquierdo]: [sin fractura ni derrame / fractura de..., con desplazamiento / derrame traumático sin fractura identificada, sospecha de lesión oculta / luxación o malalineación / estudio limitado]. Señalar alteración de líneas de alineación y si la evaluación está limitada por posición.",
         "order": 2
       },
       {
@@ -752,7 +769,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si existe derrame traumático o sospecha persistente con radiografías negativas, considerar seguimiento radiográfico o TC según edad y pregunta clínica. Correlacionar con examen neurovascular.",
+        "placeholder": "Si radiografías normales o indeterminadas con sospecha persistente de fractura, considerar repetición en 10–14 días o TC sin contraste según edad y pregunta clínica; RM si se sospecha lesión osteocondral o de partes blandas. En niño con derrame traumático, seguimiento/inmovilización y valoración clínica según protocolo local. Documentar examen neurovascular y comunicar luxación/fractura desplazada.",
         "order": 3
       }
     ],
@@ -768,15 +785,32 @@
     "id": "e9a123ef-5120-406b-bb9b-d587d5fb6481",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Enema fluoroscópico de contraste único para opacificación luminal del colon. Usar contraste hidrosoluble cuando el contexto clínico lo requiera, como sospecha de fuga/perforación, obstrucción/volvulus o evaluación posquirúrgica.",
-    "defaults": {},
+    "description": "Enema fluoroscópico de contraste único para opacificación luminal del colon, evaluación anatómica seleccionada, obstrucción/volvulus o fuga/anastomosis. La elección entre bario de baja densidad y contraste yodado hidrosoluble depende de la indicación y el riesgo de perforación.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación, síntomas, antecedentes quirúrgicos/endoscópicos, anastomosis, ostomía y pregunta clínica [ ]. Revisar imagen previa y riesgo de perforación, colitis aguda o megacolon tóxico. Preparación intestinal [ ]; omitir o limitar preparación ante obstrucción/volvulus y en derivación intestinal cuando corresponda. Contraste [bario de baja densidad 15–25% p/v / yodado hidrosoluble y dilución según indicación], volumen, concentración, vía y segmentos. En sospecha de fuga/perforación, posoperatorio temprano, obstrucción/volvulus o segmento residual/ostomía, preferir hidrosoluble según contexto. Documentar catéter, uso de balón y precauciones anastomóticas, fluoroscopia, proyecciones, tolerancia y dosis."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Segmentos opacificados y completitud; calibre, distensibilidad, contorno, haustras, estenosis (nivel/longitud), divertículos, defectos de repleción, masa, fístula o extravasación solo si demostrada. Describir anastomosis/ostomía y paso de contraste proximal/distal. Documentar segmentos superpuestos/no visualizados, fuga contenida, limitaciones y evacuación posestudio si realizada. No afirmar evaluación mucosa fina propia del doble contraste ni excluir lesión si el colon no se opacificó por completo."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Enema de contraste único: [anatomía colónica sin alteración luminal significativa / estenosis..., nivel y longitud / obstrucción o volvulus / diverticulosis / fuga demostrada / anatomía posquirúrgica / estudio limitado]. Indicar segmentos evaluados y tipo de contraste; especificar si no se demostró fuga en un examen técnicamente adecuado, sin extrapolar a segmentos no opacificados."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con TC, endoscopia u otros estudios según indicación. Si se sospecha fuga posoperatoria y el examen es negativo o incompleto pese a alta sospecha, valorar TC u otra evaluación dirigida; un enema negativo no excluye toda fuga. No usar como cribado colorrectal rutinario cuando colonoscopia o colonografía por TC sean apropiadas y disponibles. En ostomía/fístula, utilizar técnica de contraste único y catéter adecuado; evitar distensión o balón no indicado."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y antecedentes clínicos/quirúrgicos [ ]; ostomía o anastomosis [ ]; preparación y limitaciones [ ]. Contraste [bario de baja densidad / hidrosoluble y concentración según protocolo]; vía de administración [rectal / ostomía]; documentar segmentos a opacificar. Registrar fluoroscopia, compresión/rotación, proyecciones y tolerancia. En sospecha de fuga/perforación, obstrucción/volvulus o evaluación posquirúrgica, documentar la elección de contraste hidrosoluble cuando corresponda.",
+        "placeholder": "Indicación, síntomas, antecedentes quirúrgicos/endoscópicos, anastomosis, ostomía y pregunta clínica [ ]. Revisar imagen previa y riesgo de perforación, colitis aguda o megacolon tóxico. Preparación intestinal [ ]; omitir o limitar preparación ante obstrucción/volvulus y en derivación intestinal cuando corresponda. Contraste [bario de baja densidad 15–25% p/v / yodado hidrosoluble y dilución según indicación], volumen, concentración, vía y segmentos. En sospecha de fuga/perforación, posoperatorio temprano, obstrucción/volvulus o segmento residual/ostomía, preferir hidrosoluble según contexto. Documentar catéter, uso de balón y precauciones anastomóticas, fluoroscopia, proyecciones, tolerancia y dosis.",
         "order": 0
       },
       {
@@ -784,7 +818,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Colon opacificado [segmentos]; calibre, distensibilidad, contorno y haustras; estenosis [nivel/longitud]; divertículos [ ]; defectos de repleción [ ]; masa [ ]; fístula o fuga/extravasación [solo si demostrada]; anatomía posquirúrgica/ostomía [ ]. Documentar segmentos no visualizados, preparación, superposición y limitaciones. No afirmar evaluación mucosa fina propia del doble contraste.",
+        "placeholder": "Segmentos opacificados y completitud; calibre, distensibilidad, contorno, haustras, estenosis (nivel/longitud), divertículos, defectos de repleción, masa, fístula o extravasación solo si demostrada. Describir anastomosis/ostomía y paso de contraste proximal/distal. Documentar segmentos superpuestos/no visualizados, fuga contenida, limitaciones y evacuación posestudio si realizada. No afirmar evaluación mucosa fina propia del doble contraste ni excluir lesión si el colon no se opacificó por completo.",
         "order": 1
       },
       {
@@ -792,7 +826,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enema de contraste único: [hallazgos luminales / estenosis / obstrucción o volvulus / diverticulosis / fuga demostrada / anatomía posquirúrgica / estudio limitado].",
+        "placeholder": "Enema de contraste único: [anatomía colónica sin alteración luminal significativa / estenosis..., nivel y longitud / obstrucción o volvulus / diverticulosis / fuga demostrada / anatomía posquirúrgica / estudio limitado]. Indicar segmentos evaluados y tipo de contraste; especificar si no se demostró fuga en un examen técnicamente adecuado, sin extrapolar a segmentos no opacificados.",
         "order": 2
       },
       {
@@ -800,7 +834,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con endoscopia, TC u otros estudios según indicación y hallazgos. No usar como cribado colorrectal rutinario cuando existen alternativas apropiadas ni inferir histología de defectos de repleción.",
+        "placeholder": "Correlacionar con TC, endoscopia u otros estudios según indicación. Si se sospecha fuga posoperatoria y el examen es negativo o incompleto pese a alta sospecha, valorar TC u otra evaluación dirigida; un enema negativo no excluye toda fuga. No usar como cribado colorrectal rutinario cuando colonoscopia o colonografía por TC sean apropiadas y disponibles. En ostomía/fístula, utilizar técnica de contraste único y catéter adecuado; evitar distensión o balón no indicado.",
         "order": 3
       }
     ],
@@ -816,15 +850,32 @@
     "id": "391952be-6cd5-41cf-ba9a-2328f75770ee",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Enema fluoroscópico con bario de alta densidad y aire para recubrimiento mucoso y distensión colónica. Requiere preparación y criterios de calidad propios; no sustituye el enema de contraste único para escenarios como fuga, obstrucción o evaluación posquirúrgica.",
-    "defaults": {},
+    "description": "Enema fluoroscópico de doble contraste con bario de alta densidad y aire para evaluación de recubrimiento mucoso y distensión colónica en pacientes seleccionados. No es intercambiable con el enema de contraste único y debe evitarse cuando la distensión o el doble contraste estén contraindicados.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir recubrimiento y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización/extensión. Documentar visualización de cada segmento en doble contraste y distintas posiciones, ciego/válvula ileocecal/íleon terminal si alcanzados, residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si preparación, cobertura, recubrimiento o distensión son inadecuados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Enema de doble contraste: [sin lesión mucosa/luminal identificable en segmentos adecuadamente evaluados / defecto de repleción... / pólipo sospechoso / diverticulosis / estenosis / estudio limitado]. Especificar calidad y segmentos evaluables; no equiparar estudio incompleto con resultado negativo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con colonoscopia o colonografía por TC según hallazgos e indicación. Si existe lesión focal sospechosa, la caracterización histológica requiere endoscopia/biopsia cuando sea apropiada. No usar esta técnica ante sospecha de fuga/perforación, colitis aguda/megacolon tóxico, obstrucción maligna aguda o contraindicación a distensión; seleccionar contraste único hidrosoluble u otra modalidad según escenario. Respetar intervalo tras biopsia/polipectomía según parámetro ACR y protocolo institucional."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación clínica [ ]; antecedentes quirúrgicos/endoscópicos [ ]; preparación colónica [ ]; tolerancia [ ]. Documentar suspensión baritada de alta densidad según protocolo, insuflación de aire, vía rectal y dispositivo. Registrar calidad de recubrimiento mucoso y distensión, segmentos examinados bajo fluoroscopia, proyecciones/pronación-supinación/decúbitos y limitaciones. No utilizar esta técnica si el contexto contraindica la distensión o el doble contraste; individualizar la selección del estudio.",
+        "placeholder": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble.",
         "order": 0
       },
       {
@@ -832,7 +883,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir recubrimiento baritado y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización y extensión. Indicar si cada segmento fue adecuadamente visualizado en doble contraste y en distintas posiciones; documentar residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si la preparación, cobertura o distensión son inadecuadas.",
+        "placeholder": "Describir recubrimiento y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización/extensión. Documentar visualización de cada segmento en doble contraste y distintas posiciones, ciego/válvula ileocecal/íleon terminal si alcanzados, residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si preparación, cobertura, recubrimiento o distensión son inadecuados.",
         "order": 1
       },
       {
@@ -840,7 +891,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enema de doble contraste: [hallazgos mucosos y luminales / defecto de repleción / pólipo sospechoso / diverticulosis / estenosis / estudio limitado]. Precisar calidad diagnóstica y segmentos adecuadamente evaluados.",
+        "placeholder": "Enema de doble contraste: [sin lesión mucosa/luminal identificable en segmentos adecuadamente evaluados / defecto de repleción... / pólipo sospechoso / diverticulosis / estenosis / estudio limitado]. Especificar calidad y segmentos evaluables; no equiparar estudio incompleto con resultado negativo.",
         "order": 2
       },
       {
@@ -848,7 +899,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con endoscopia, TC u otros estudios según hallazgos e indicación. No inferir histología ni emitir recomendaciones de tratamiento o vigilancia automática.",
+        "placeholder": "Correlacionar con colonoscopia o colonografía por TC según hallazgos e indicación. Si existe lesión focal sospechosa, la caracterización histológica requiere endoscopia/biopsia cuando sea apropiada. No usar esta técnica ante sospecha de fuga/perforación, colitis aguda/megacolon tóxico, obstrucción maligna aguda o contraindicación a distensión; seleccionar contraste único hidrosoluble u otra modalidad según escenario. Respetar intervalo tras biopsia/polipectomía según parámetro ACR y protocolo institucional.",
         "order": 3
       }
     ],
@@ -864,23 +915,23 @@
     "id": "50db81bc-5a0b-4bc2-ad0d-0d93ad4cd9f1",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "Radiografía de columna completa en bipedestación para evaluación de escoliosis/deformidad espinal y balance coronal/sagital. No combina escaneograma de longitud de miembros ni survey óseo.",
+    "description": "Radiografía de columna completa para evaluación de escoliosis/deformidad y balance coronal/sagital, preferentemente en bipedestación. La proyección, postura y cobertura deben ser comparables en controles; no combinar con escaneograma de longitud de miembros ni survey óseo.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía PA (preferida para reducir dosis) y lateral de columna completa en bipedestación, incluyendo pelvis y cabezas femorales según protocolo de deformidad. Registrar edad, postura, carga, uso de corsé, cirugías previas y si se utilizaron imágenes ensambladas o sistema biplanar. Proyecciones adicionales solo si indicadas."
+        "text": "Radiografía PA de columna completa en bipedestación (preferida para reducir dosis) y lateral inicial o cuando esté indicada por evaluación sagital; si no puede mantenerse de pie, documentar posición sentada/supina y motivo. Campo desde unión craneocervical hasta fémures proximales, incluyendo pelvis y cartílagos trirradiados cuando corresponda. Registrar postura, posición de brazos, apoyo/calzado/realce, uso de corsé/ortesis, cirugías, edad y técnica de adquisición/ensamblado o sistema biplanar. Revisar imágenes fuente y uniones de stitching para artefactos o niveles omitidos. En controles, colimar al área pertinente y mantener técnica comparable."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Curvatura principal y compensatorias [ ], convexidad [ ], vértebras límite [ ], ángulo de Cobb [ ]°. Balance coronal/plomada C7 [ ]; balance sagital/SVA [ ] mm; cifosis torácica [ ]° y lordosis lumbar [ ]° cuando medibles. Rotación vertebral, oblicuidad pélvica, madurez esquelética/Risser si evaluable, acuñamiento o anomalías congénitas [ ]. Calidad, postura y limitaciones [ ]. No reportar longitud de miembros ni lesiones líticas de survey."
+        "text": "Enumerar vértebras y variantes transicionales; número, patrón, convexidad, vértebras límite y ápice de cada curva; ángulo de Cobb con vértebras terminales y método reproducible. Rotación vertebral, balance coronal (plomada C7/línea sacra central), balance sagital (SVA) solo si la lateral y referencias lo permiten; cifosis torácica/lordosis lumbar, oblicuidad/inclinación pélvica, altura de hombros, anomalías congénitas, acuñamiento, fracturas y material quirúrgico. Madurez esquelética (Risser/Sanders) solo si evaluable y pertinente. Consignar postura y limitaciones; no informar longitud de miembros ni lesiones líticas de survey."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Deformidad espinal: [sin escoliosis significativa / escoliosis ...], Cobb [ ]°, balance coronal [ ] y sagital [ ] según medición disponible. Cambios respecto al estudio previo [ ] con técnica comparable."
+        "text": "Deformidad espinal: [sin escoliosis radiográfica / curva..., patrón..., Cobb...° / deformidad multiplanar], con balance coronal/sagital solo si medibles. Comparación con previo [fecha], diferencia angular [ ]° y comparabilidad de postura/proyección [ ]. Indicar limitaciones que afecten medición o balance."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con evaluación clínica/ortopédica. Las mediciones seriadas requieren postura y técnica comparables. No inferir indicación quirúrgica a partir de un umbral aislado."
+        "text": "Correlacionar con examen clínico/ortopédico y madurez esquelética. Las mediciones seriadas deben usar postura y técnica comparables; evitar radiografías repetidas sin indicación de progresión. En ausencia de progresión clínica, no realizar controles más frecuentes que anualmente; durante periodos de mayor riesgo puede requerirse intervalo menor, pero no más frecuente que cada seis meses según parámetro ACR y contexto. Vistas de inclinación, en corsé o supinas solo para preguntas específicas; no inferir indicación quirúrgica de un umbral aislado."
       }
     },
     "sections": [
@@ -889,7 +940,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía PA (preferida para reducir dosis) y lateral de columna completa en bipedestación, incluyendo pelvis y cabezas femorales según protocolo de deformidad. Registrar edad, postura, carga, uso de corsé, cirugías previas y si se utilizaron imágenes ensambladas o sistema biplanar. Proyecciones adicionales solo si indicadas.",
+        "placeholder": "Radiografía PA de columna completa en bipedestación (preferida para reducir dosis) y lateral inicial o cuando esté indicada por evaluación sagital; si no puede mantenerse de pie, documentar posición sentada/supina y motivo. Campo desde unión craneocervical hasta fémures proximales, incluyendo pelvis y cartílagos trirradiados cuando corresponda. Registrar postura, posición de brazos, apoyo/calzado/realce, uso de corsé/ortesis, cirugías, edad y técnica de adquisición/ensamblado o sistema biplanar. Revisar imágenes fuente y uniones de stitching para artefactos o niveles omitidos. En controles, colimar al área pertinente y mantener técnica comparable.",
         "order": 0
       },
       {
@@ -897,7 +948,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Curvatura principal y compensatorias [ ], convexidad [ ], vértebras límite [ ], ángulo de Cobb [ ]°. Balance coronal/plomada C7 [ ]; balance sagital/SVA [ ] mm; cifosis torácica [ ]° y lordosis lumbar [ ]° cuando medibles. Rotación vertebral, oblicuidad pélvica, madurez esquelética/Risser si evaluable, acuñamiento o anomalías congénitas [ ]. Calidad, postura y limitaciones [ ]. No reportar longitud de miembros ni lesiones líticas de survey.",
+        "placeholder": "Enumerar vértebras y variantes transicionales; número, patrón, convexidad, vértebras límite y ápice de cada curva; ángulo de Cobb con vértebras terminales y método reproducible. Rotación vertebral, balance coronal (plomada C7/línea sacra central), balance sagital (SVA) solo si la lateral y referencias lo permiten; cifosis torácica/lordosis lumbar, oblicuidad/inclinación pélvica, altura de hombros, anomalías congénitas, acuñamiento, fracturas y material quirúrgico. Madurez esquelética (Risser/Sanders) solo si evaluable y pertinente. Consignar postura y limitaciones; no informar longitud de miembros ni lesiones líticas de survey.",
         "order": 1
       },
       {
@@ -905,7 +956,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Deformidad espinal: [sin escoliosis significativa / escoliosis ...], Cobb [ ]°, balance coronal [ ] y sagital [ ] según medición disponible. Cambios respecto al estudio previo [ ] con técnica comparable.",
+        "placeholder": "Deformidad espinal: [sin escoliosis radiográfica / curva..., patrón..., Cobb...° / deformidad multiplanar], con balance coronal/sagital solo si medibles. Comparación con previo [fecha], diferencia angular [ ]° y comparabilidad de postura/proyección [ ]. Indicar limitaciones que afecten medición o balance.",
         "order": 2
       },
       {
@@ -913,7 +964,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con evaluación clínica/ortopédica. Las mediciones seriadas requieren postura y técnica comparables. No inferir indicación quirúrgica a partir de un umbral aislado.",
+        "placeholder": "Correlacionar con examen clínico/ortopédico y madurez esquelética. Las mediciones seriadas deben usar postura y técnica comparables; evitar radiografías repetidas sin indicación de progresión. En ausencia de progresión clínica, no realizar controles más frecuentes que anualmente; durante periodos de mayor riesgo puede requerirse intervalo menor, pero no más frecuente que cada seis meses según parámetro ACR y contexto. Vistas de inclinación, en corsé o supinas solo para preguntas específicas; no inferir indicación quirúrgica de un umbral aislado.",
         "order": 3
       }
     ],
