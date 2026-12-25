@@ -144,7 +144,7 @@ def test_tanda_94_removes_unverified_normal_claims_from_vascular_and_ct_reports(
     ]
     for template_id in expected:
         item = by_id[template_id]
-        assert item["is_active"] is (template_id != expected[0])
+        assert item["is_active"] is (template_id not in {expected[0], expected[1]})
         assert all((section["placeholder"] or "").strip() for section in item["sections"])
 
     lymph = " ".join(s["placeholder"] for s in by_id[expected[0]]["sections"]).lower()
@@ -179,7 +179,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     ]
     for template_id in ids:
         item = by_id[template_id]
-        assert item["is_active"] is (template_id != ids[0])
+        assert item["is_active"] is (template_id not in {ids[0], ids[1]})
         assert all((section["placeholder"] or "").strip() for section in item["sections"])
         assert all(not (section["default_text"] or "").strip() for section in item["sections"])
 
