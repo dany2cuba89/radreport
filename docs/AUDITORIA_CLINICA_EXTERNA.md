@@ -3749,3 +3749,18 @@ Se añadió prueba de regresión T162 para verificar separación de procedimient
 ## Tanda 163 — revisión de nueve protocolos NM (2026-12-25)
 
 Se cotejaron las cuatro secciones de nueve plantillas: ²²³Ra (DailyMed XOFIGO y ACR); mapeo MAA y terapia/imagen ⁹⁰Y (EANM SOP, EANM liver radioembolization guideline, AAPM MPPG 14.a); ganglio centinela y linfedema (SNMMI AUC); gammagrafía ósea trifásica (SNMMI Bone Scintigraphy 4.0); vaciamiento líquido y dual (ACR–ACNM–SNMMI–SPR GI Practice Parameter y SNMMI GI Transit AUC). Se corrigen umbrales hematológicos y advertencia de combinación para ²²³Ra; similitud catéter/flujo MAA-terapia y límites de predicción; medición de actividad neta; exigencia de imágenes cuantitativas para dosimetría absoluta; descripción de drenaje linfático; tiempos por fase ósea; y referencias separadas para fases líquida/sólida. Nueve UUID marcados REVISADA_Y_CORREGIDA_T163. Total 43/425; 382 pendientes; NM 35/37 completadas, 2 pendientes. Validación final independiente y aprobación clínica: 0/425.
+
+
+## Tanda 164 — gammagrafía tiroidea con ¹²³I y ⁹⁹ᵐTc-pertecnetato (2026-12-25)
+
+Se revisaron individualmente las cuatro secciones de ambas plantillas y se completaron sus resúmenes defaults. Se mantiene sections[].default_text vacío.
+
+- **Gammagrafía tiroidea con ¹²³I** (f1a0c00a-0001-4000-8000-000000000004): se especifican administración oral, ventanas de imagen 2–6 h y/o 24 h, documentación de medicación/exposición a yodo, verificación de embarazo/lactancia, y separación entre imagen cualitativa y RAIU cuantitativa. Si se mide RAIU se documentan tiempos (habitualmente 4–6 h y 24 h), instrumento/geometría, phantom, fondo, cálculo y rango local. Se evita equiparar intensidad visual a RAIU y se limita la evaluación de organificación a protocolos apropiados.
+- **Gammagrafía tiroidea con ⁹⁹ᵐTc-pertecnetato** (f1a0c00a-0001-4000-8000-000000000005): se precisan administración IV y adquisición 5–30 min (habitualmente 15–20 min), cobertura cervical/entrada torácica, medición opcional de TcTU y referencias locales. Se refuerza que el pertecnetato no se organifica, no equivale a RAIU con radioyodo y puede discordar con el radioyodo en enfermedad nodular.
+
+**Fuentes externas contrastadas:**
+1. ACR–ACNM–SNMMI–SPR, Practice Parameter for the Performance of Scintigraphy and Uptake Measurements for Benign and Malignant Thyroid Disease: radiofármacos, actividades, interferencias, posiciones, ventanas ¹²³I y ⁹⁹ᵐTc, y medición de captación. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=60&ReleaseId=2
+2. EANM/SNMMI, Practice Guideline for Radio-Iodine Uptake (RAIU) and Thyroid Scintigraphy: mecanismos distintos de captación/organificación, adquisición, interpretación, cuantificación y referencias locales. https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2019/EANM%20SNMMI%20Radio%20Iodine%20Uptake%20%28RAIU%29%20and%20Scintigraphy.pdf
+3. EANM Technologist's Guide, capítulo 10: adquisición tiroidea con pertecnetato y radioyodo, ventanas y consideraciones técnicas. https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf
+
+Se añade regresión T164 para separación de trazadores, tiempos, RAIU/TcTU, organificación y defaults. Ledger actualizado para ambos UUID. Estado global: **45/425** con segunda pasada semántica completa; **380/425** pendientes. NM **37/37** completadas. Validación final independiente y aprobación clínica para liberación: **0/425**. La revisión documental no sustituye validación institucional.
