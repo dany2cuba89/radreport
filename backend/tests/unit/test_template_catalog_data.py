@@ -523,6 +523,25 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_123_cephalometric_projections_and_sinus_radiography_are_scoped_correctly():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    lateral = by_id["a8d26dd9-61cb-4d75-8252-dca508094df5"]
+    pa = by_id["64e71b27-0f8a-4c4b-bf8b-396440500975"]
+    sinus = by_id["05ba1048-5658-45e2-8b16-df131477edbd"]
+
+    assert "lateral" in lateral["name"].lower()
+    assert "no incluir proyección pa" in lateral["sections"][0]["placeholder"].lower()
+    assert "pa" in pa["name"].lower() and "transversal" in pa["name"].lower()
+    pa_findings = pa["sections"][1]["placeholder"].lower()
+    assert "anchura y posición transversal" in pa_findings
+    assert "no aplicar sna/snb/anb" in pa_findings
+    assert "no indicada" in sinus["description"].lower()
+    sinus_text = " ".join(s["placeholder"] for s in sinus["sections"]).lower()
+    assert "no solicitar como imagen inicial" in sinus_text
+    assert "no se recomienda imagen rutinaria" in sinus_text
+
+
 def test_tanda_122_lower_extremity_radiography_templates_remain_anatomically_specific():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     hip = by_id["6d0e31f3-fb2c-4efe-ae68-12391af43b8b"]
