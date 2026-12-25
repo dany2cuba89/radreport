@@ -680,3 +680,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Trauma abdomen/pelvis: ACR Major Blunt Trauma Update 2025; fase portovenosa con contraste IV en trauma contuso estable; arterial/CTA, excretora o cistografía retrógrada según sospecha; evitar contraste oral rutinario que retrase diagnóstico.
 - Fuentes: ACR Acute Trauma to the Foot (https://acsearch.acr.org/docs/70546/Narrative/); ACR AAA/Dissection Interventional Planning and Follow-Up Update 2025 (https://acsearch.acr.org/docs/70548/narrative/; https://www.jacr.org/article/S1546-1440%2826%2900077-3/pdf); SVS AAA follow-up (https://vascular.org/node/87); ACR Major Blunt Trauma Update 2025 (https://acsearch.acr.org/docs/3102405/Narrative/).
 - Prueba de regresión T201 añadida. Validación independiente final y aprobación clínica institucional siguen **0/425**; no declarar CI verde sin resultado de Actions.
+
+
+### Actualización tras Tanda 202 (2026-12-25)
+- Segunda pasada semántica: **231/425**; pendientes **194/425**.
+- MG: **5/10** revisadas; galactografía, DBT, mamografía de cribado, CNB estereotáxica/DBT y mamografía postratamiento.
+- Galactografía: ACR Evaluation of Nipple Discharge 2022 no la recomienda como imagen inicial; mamografía/DBT diagnóstica y ecografía son el estudio inicial según edad. Se conserva como procedimiento selectivo, no como primera línea ni como test que excluya malignidad.
+- DBT: se separa de mamografía 2D y CEM; la indicación de tamizaje o diagnóstico debe quedar explícita. Mamografía de cribado se limita a pacientes asintomáticas; síntomas/hallazgos pasan a diagnóstico.
+- CNB: se especifica aguja de corte y se diferencia de VAB; exige verificación de diana, espécimen para calcificaciones, marcador cuando proceda y concordancia radiológico-patológica.
+- Postratamiento: distingue cirugía conservadora/radioterapia de mastectomía total y cirugía benigna; no presupone mamografía ipsilateral tras mastectomía total ni un intervalo fijo universal.
+- Defaults heredados eliminados en las cinco plantillas: se conservan placeholders clínicos para evitar texto normal predeterminado inseguro.
+- Fuentes: ACR BI-RADS v2025 (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS); ACR Evaluation of Nipple Discharge (https://acsearch.acr.org/docs/3099312/Narrative/); ACR Practice Parameter for Screening and Diagnostic Mammography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=8); ACR Stereotactic/Tomosynthesis-Guided Breast Interventional Procedures (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=65); ACR Imaging after Breast Surgery (https://acsearch.acr.org/docs/3178300/Narrative/); ASCO Breast Cancer Follow-Up and Surveillance After Primary Treatment 2026 (https://ascopubs.org/doi/10.1200/JCO-26-01700).
+- Test de regresión T202 añadido. Validación independiente final y aprobación clínica institucional siguen **0/425**.
