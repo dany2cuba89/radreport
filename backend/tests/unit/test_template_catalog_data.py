@@ -3730,3 +3730,34 @@ def test_tanda_234_pediatric_emergency_and_transplant_ultrasound_templates_are_c
     assert "flujo arterial conservado no descarta torsión" in scrotal_text
     assert "irrigación dual" in adnexal_text and "signo del remolino" in adnexal_text
     assert "arterias múltiples" in transplant_text and "no diagnosticar rechazo por ri" in transplant_text
+
+
+
+def test_tanda_234_pylorus_pediatric_urinary_torsion_and_transplant_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "a7b8c901-3d2e-4f60-8a10-000000000001",
+        "a7b8c901-3d2e-4f60-8a10-000000000002",
+        "b8c9d012-4e3f-4a61-9b20-000000000001",
+        "b8c9d013-4e3f-4a61-9b20-000000000001",
+        "c6d4e2a1-9f73-4b85-a2c1-6e8f0d3b7a91",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    pylorus, urinary, scrotum, adnexa, transplant = [by_id[i] for i in ids]
+    pylorus_text = " ".join(section["placeholder"] for section in pylorus["sections"]).lower()
+    urinary_text = " ".join(section["placeholder"] for section in urinary["sections"]).lower()
+    scrotum_text = " ".join(section["placeholder"] for section in scrotum["sections"]).lower()
+    adnexa_text = " ".join(section["placeholder"] for section in adnexa["sections"]).lower()
+    transplant_text = " ".join(section["placeholder"] for section in transplant["sections"]).lower()
+    assert "piloroespasmo" in pylorus_text and "no basar diagnóstico en una sola medición" in pylorus_text
+    assert "utd p1" in urinary_text and "utd p2" in urinary_text and "utd p3" in urinary_text
+    assert "signo del remolino" in scrotum_text and "no descarta torsión" in scrotum_text
+    assert "no predice viabilidad ovárica" in adnexa_text and "flujo arterial conservado" in adnexa_text
+    assert "ri elevado (>0,80) es inespecífico" in transplant_text and "no diagnosticar rechazo" in transplant_text
