@@ -2535,14 +2535,14 @@
     "id": "00793d08-412b-4528-be20-1e672a85e2b8",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Rodilla (Cuádriceps, Rotuliano, Colaterales, Cruzados, Meniscos, Quiste Baker, Bursas)",
+    "description": "Evaluación musculoesquelética de rodilla: tendones, ligamentos accesibles, recesos, bursas y estructuras periarticulares. No es un protocolo neuromuscular del nervio fibular común en la cabeza/cuello del peroné; ante sospecha de neuropatía focal, utilizar el estudio dedicado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino con rodilla en extensión y flexión de 30°, planos longitudinal y transversal de cuádriceps, rotuliano, colaterales, cruzados (visualización indirecta), meniscos, quiste poplíteo y bursas; maniobras dinámicas y compresión; transductor convexo para la articulación posterior en pacientes obesos; comparación contralateral.",
+        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino con rodilla en extensión y flexión de 30°, planos longitudinal y transversal de cuádriceps, rotuliano, colaterales, cruzados (visualización indirecta), meniscos, quiste poplíteo y bursas; maniobras dinámicas y compresión; transductor convexo para la articulación posterior en pacientes obesos; comparación contralateral. La evaluación del nervio fibular común no forma parte de este protocolo.",
         "order": 0
       },
       {
@@ -2550,7 +2550,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendón del cuádriceps y rotuliano [fibrilares, espesor normal, sin rotura / tendinosis rotuliana proximal con engrosamiento y neovascularización]. Ligamento colateral medial [intacto / engrosado, desgarro parcial]; colateral lateral [intacto]. Meniscos [sin rotura / extrusión con rotura horizontal en cuerno posterior]. Cruzados [no visualizados adecuadamente / LCA con aspecto de discontinuidad]. Bursa suprapatelar [sin derrame / derrame de 10 mm]. Quiste de Baker [ausente / en pedículo entre gastrocnemio y semimembranoso de 3 cm]. Cartílago femorotibial [conservado], sin osteofitos.",
+        "placeholder": "Tendón del cuádriceps y rotuliano [fibrilares, espesor normal, sin rotura / tendinosis rotuliana proximal con engrosamiento y neovascularización]. Ligamento colateral medial [intacto / engrosado, desgarro parcial]; colateral lateral [intacto]. Meniscos [sin rotura / extrusión con rotura horizontal en cuerno posterior]. Cruzados [no visualizados adecuadamente / LCA con aspecto de discontinuidad]. Bursa suprapatelar [sin derrame / derrame de 10 mm]. Quiste de Baker [ausente / en pedículo entre gastrocnemio y semimembranoso de 3 cm]. Cartílago femorotibial [conservado], sin osteofitos. No clasificar neuropatía del nervio fibular común a partir de una visualización incidental.",
         "order": 1
       },
       {
@@ -2558,7 +2558,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rodilla con [tendinopatía rotuliana proximal; derrame articular; quiste de Baker; gonartrosis leve; rotura del LCA a confirmar por RM; rotura meniscal]. [Estructuras sanas sin derrame].",
+        "placeholder": "Rodilla con [tendinopatía rotuliana proximal; derrame articular; quiste de Baker; gonartrosis leve; rotura del LCA a confirmar por RM; rotura meniscal]. [Estructuras sanas sin derrame]. La evaluación neuromuscular del nervio fibular común requiere protocolo dedicado.",
         "order": 2
       },
       {
@@ -5356,7 +5356,7 @@
     "id": "b5f9d320-8e64-4c71-a023-7d4b9f6e2c85",
     "body_part": "NERVIO TIBIAL / TÚNEL TARSIANO Y RAMAS PLANTARES",
     "version": "1.0",
-    "description": "Estudio dirigido del nervio tibial distal y su paso por el túnel tarsiano, con evaluación de ramas plantares y posibles causas de atrapamiento. No sustituye el estudio general de tendones, ligamentos y articulaciones del tobillo/pie.",
+    "description": "Estudio dirigido complementario del nervio tibial distal y su paso por el túnel tarsiano, para caracterización estructural y búsqueda de causas anatómicas de compresión. La evidencia para usar ecografía como prueba diagnóstica rutinaria inicial del síndrome del túnel tarsiano es limitada; no sustituye evaluación clínica, electrodiagnóstico ni RM cuando proceda.",
     "sections": [
       {
         "id": "technique",
@@ -5387,7 +5387,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y estudios electrodiagnósticos cuando estén indicados; los resultados pueden ser normales o no concluyentes en neuropatías distales. Si se sospecha lesión profunda, masa sólida o extensión proximal no accesible, considerar RM/neurografía por RM. No aplicar umbrales universales de área transversal.",
+        "placeholder": "La evidencia disponible no respalda usar ecografía como prueba rutinaria inicial o aislada para diagnosticar síndrome del túnel tarsiano. Considerar el estudio de forma selectiva para valorar anatomía, masas/variantes, localización estructural o como complemento de clínica y electrodiagnóstico. Si hay discordancia, lesión profunda o masa no caracterizada, considerar RM/neurografía por RM. No aplicar umbrales universales de área transversal ni atribuir síntomas a una medida aislada.",
         "order": 3
       }
     ],
