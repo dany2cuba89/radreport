@@ -2837,3 +2837,25 @@ La plantilla «Angiografía Aorto-Ilio-Femoro-Poplítea (± Runoff Distal)» mez
 Se protege la retirada de la plantilla combinada, la separación del territorio aortoilíaco frente al runoff distal, la medición condicional del gradiente y la prohibición de asumir evaluación distal o bilateral no adquirida.
 
 **Límites:** la angiografía invasiva no es estudio inicial de rutina. El territorio y la necesidad de mediciones hemodinámicas dependen de la pregunta clínica, estudios previos y estrategia vascular.
+
+
+## Tanda 105 — retiro de esplenoportografía diagnóstica histórica y separación del acceso transesplénico moderno
+
+La plantilla activa «Esplenoportografía (± Prueba Hemodinámica)» mezclaba una técnica diagnóstica histórica de punción esplénica para opacificar el sistema portal con el acceso transesplénico percutáneo contemporáneo, utilizado de forma selectiva para portografía directa y procedimientos endovasculares. También dejaba abiertos accesos transhepático y otros sin distinguir sus riesgos ni el objetivo del procedimiento.
+
+### Plantillas resultantes
+
+- `59e12175-5ab3-4fcb-8150-d43a88c47eba` — Esplenoportografía percutánea histórica; se conserva inactiva para compatibilidad, sin ofrecerla para nuevos estudios.
+- `f1a0c005-0005-4000-8000-000000000001` — **Portografía transesplénica percutánea**: acceso guiado por imagen, portografía directa, intervenciones portales cuando se realizan, mediciones de presión solo si se obtienen y documentación del cierre del trayecto esplénico.
+
+### Fuentes externas cotejadas
+
+1. **A Review of Transsplenic Access for Portal Vein Interventions (2022).** Revisa el acceso transesplénico moderno como vía para intervenciones del sistema portal, sus indicaciones y consideraciones técnicas/complicaciones. https://pmc.ncbi.nlm.nih.gov/articles/PMC9671679/
+2. **The Role of Imaging in Portal Vein Thrombosis: From the Diagnosis to the Interventional Radiological Management (2022).** Distingue portografía directa transhepática y transesplénica y describe su papel en caracterización de trombosis, extensión y medición directa de presión cuando se realiza. https://pmc.ncbi.nlm.nih.gov/articles/PMC9689990/
+3. **Radiological Diagnosis of Portal/Mesenteric Vein Occlusion (2015).** Describe la esplenoportografía directa clásica por punción del parénquima esplénico como técnica abandonada y diferencia los abordajes portográficos directos modernos. https://pmc.ncbi.nlm.nih.gov/articles/PMC4513838/
+
+### Pruebas añadidas
+
+Se protege la inactivación del procedimiento histórico, la identificación del acceso transesplénico guiado por ecografía, la documentación del cierre del trayecto y la separación entre presión portal directa y gradiente hepático venoso. La plantilla no presupone trombectomía, trombólisis, angioplastia, stent ni embolización si no se realizaron.
+
+**Límites:** el acceso transesplénico es invasivo y se reserva a escenarios intervencionistas seleccionados. No equivale a un estudio de cribado ni establece por sí solo indicación de TIPS, anticoagulación o tratamiento de hipertensión portal.
