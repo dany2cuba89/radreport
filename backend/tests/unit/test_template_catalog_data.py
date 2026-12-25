@@ -2356,5 +2356,5 @@ def test_tanda_187_aortoiliac_portal_and_biliary_interventions_remain_distinct()
     exchange = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
     assert "alternativas consideradas" in ptbd and "no asumir stent" in ptbd
     assert "catéter de drenaje" in stent and "infección biliar activa" in stent
-    assert "erсp" not in stones and "erCP" not in stones
+    assert "no declarar limpieza completa" in stones and "alternativa seleccionada" in stones
     assert "catéter preexistente" in exchange and "nueva punción" in exchange
