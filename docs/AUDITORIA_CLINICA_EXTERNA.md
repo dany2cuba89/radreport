@@ -3311,6 +3311,25 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 148 — RM cardíaca: separación de MCH/miocardiopatía arritmogénica y flujos congénitos (MR)
+
+**Resultado:** la plantilla genérica de miocardiopatías no debe absorber fenotipos con elementos de reporte específicos. Se añadieron dos plantillas independientes y activas: RM para miocardiopatía hipertrófica (MCH) y RM para miocardiopatía arritmogénica (VD/VI). Se conserva la plantilla general para otros fenotipos y se refuerza la plantilla congénita existente.
+
+**MCH — nueva plantilla:** espesor máximo telediastólico por segmento y nivel, patrón de hipertrofia, segmentos no hipertróficos, volúmenes/FE/masa VI y VD, aparato papilar, criptas, SAM, LVOT, insuficiencia mitral, aurícula izquierda, aneurisma apical/trombo y LGE. Se advierte que el gradiente por RM puede infraestimar Doppler y que la RM no establece etiología genética ni reemplaza evaluación hemodinámica.
+
+**Miocardiopatía arritmogénica — nueva plantilla:** volúmenes indexados y FE del VD, anomalías regionales (acinesia/discinesia/abombamiento) con localización, función VI y LGE/afectación biventricular cuando evaluable. La grasa aislada no se trata como criterio diagnóstico; no se fuerza un diagnóstico por RM aislada y se requiere integración con ECG, arritmias, familia y genética.
+
+**Cardiopatía congénita — refuerzo:** se exige documentar VENC, frecuencia cardíaca, plano, corrección de fondo/aliasing, dirección y calidad de las medidas de contraste de fase; flujos netos/anterógrados/retrógrados, volumen y fracción regurgitante cuando proceda; método y limitaciones de Qp/Qs, especialmente ante shunts múltiples, colaterales o regurgitación.
+
+**Fuentes externas contrastadas:**
+1. SCMR, *Guidelines for Reporting Cardiovascular Magnetic Resonance Examinations* (2022), protocolo específico MCH y miocardiopatía arritmogénica; incluye distribución de hipertrofia, espesor, SAM/LVOT, papilares, aneurisma apical, volúmenes/función VD y criterios de reporte ARVC. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+2. ESC, *2023 Guidelines for the Management of Cardiomyopathies*: fenotipos MCH/DCM/ARVC/NDLVC y rol de cine, T2, T1 pre/postcontraste, LGE y T2* cuando se sospecha sobrecarga férrica. https://academic.oup.com/eurheartj/article/44/37/3503/7246608
+3. SCMR, *Reporting Templates*: plantillas separadas para cardiomiopatía, MCH, Fontan y Tetralogía de Fallot, entre otras. https://scmr.org/scmr-reporting-templates/
+4. SCMR, *Guidelines for reporting CMR examinations in patients with congenital heart disease* (2024): requisitos de reporte de anatomía, flujo, estrés y lesiones congénitas. https://www.journalofcmr.com/article/S1097-6647%2824%2901089-5/fulltext
+5. SCMR FLIICR Workgroup (2026), *4D flow CMR postprocessing in congenital heart disease*: flujo neto/anterógrado/retrógrado, volumen/fracción regurgitante, VENC, corrección de aliasing y cálculo de Qp:Qs. https://www.journalofcmr.com/article/S1097-6647%2826%2900107-9/fulltext
+
+**Conteo:** se añaden dos plantillas específicas, no se reemplaza ni elimina la genérica. Total de MR pasa de 76 a 78; total del catálogo pasa de 418 a 420, sujeto a validación automatizada del inventario completo. Sin cambios de base de datos, main o producción.
+
 ## Tanda 147 — RM cardíaca isquémica: viabilidad y perfusión de estrés (MR)
 
 **Resultado:** revisión de las dos plantillas existentes de cardiopatía isquémica/viabilidad y perfusión de estrés. Se confirma que son protocolos diferentes: la primera caracteriza cicatriz, extensión transmural, función y potencial de recuperación; la segunda evalúa isquemia inducible bajo estrés farmacológico. La presencia de cine y LGE en ambas no justifica fusionarlas.
