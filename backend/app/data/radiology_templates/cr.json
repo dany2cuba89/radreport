@@ -946,7 +946,7 @@
     "id": "a33d93bb-071f-4b6d-8eff-664c4a616cee",
     "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Radiografía cervical con vistas AP y lateral; odontoides y proyecciones adicionales solo si se adquirieron y están indicadas. No sustituye TC/RM cuando la sospecha clínica exige imagen avanzada.",
+    "description": "Radiografía cervical AP y lateral, con odontoides/oblicuas/nadador solo cuando estén indicadas y adquiridas. Las proyecciones dinámicas de flexión-extensión tienen plantilla propia.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -971,7 +971,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías cervicales [AP/PA] y lateral; incluir unión craneocervical y transición C7-T1 si evaluables. Odontoides boca abierta, oblicuas, nadador o flexión-extensión [solo si realizadas, con motivo]. Registrar lateralidad/marcadores, posicionamiento, limitación de movilidad, inmovilización y segmentos no visualizados. En trauma de alto riesgo, no usar una serie incompleta para excluir lesión.",
+        "placeholder": "Radiografías cervicales [AP/PA] y lateral; incluir unión craneocervical y transición C7-T1 si evaluables. Odontoides boca abierta, oblicuas o nadador [solo si realizadas, con motivo]. Flexión-extensión no incluida en este protocolo; documentar posicionamiento, inmovilización, segmentos no visualizados y limitaciones. En trauma de alto riesgo, no usar una serie incompleta para excluir lesión.",
         "order": 0
       },
       {
@@ -1141,7 +1141,7 @@
     "id": "8abc3ff0-6958-4866-bcde-fccdd2f7c825",
     "body_part": "COLUMNA LUMBAR",
     "version": "1.0",
-    "description": "Radiografía lumbar en AP y lateral; oblicuas y vistas dinámicas únicamente cuando se soliciten y se realicen.",
+    "description": "Radiografía lumbar estática AP y lateral; oblicuas o cono L5-S1 solo si se solicitan y realizan. Las proyecciones dinámicas de flexión-extensión se informan en una plantilla separada.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1166,7 +1166,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías AP y lateral de columna lumbar; documentar cobertura desde unión toracolumbar hasta sacro, numeración de niveles y variantes transicionales. Oblicuas, cono L5-S1 o flexión-extensión [solo si realizadas e indicadas]. Registrar rotación, calidad y limitaciones.",
+        "placeholder": "Radiografías AP y lateral de columna lumbar; documentar cobertura desde unión toracolumbar hasta sacro, numeración de niveles y variantes transicionales. Oblicuas o cono L5-S1 [solo si realizadas e indicadas]. Las proyecciones dinámicas de flexión-extensión no forman parte de este protocolo. Registrar rotación, calidad y limitaciones.",
         "order": 0
       },
       {
@@ -1199,6 +1199,54 @@
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
+  },
+  {
+    "name": "Radiografía de Columna Lumbar en Flexión-Extensión (Evaluación Dinámica)",
+    "modality": "CR",
+    "id": "d97107fd-91f2-4e13-9d90-ba9108ae9570",
+    "body_part": "COLUMNA LUMBAR",
+    "version": "1.0",
+    "description": "Proyecciones laterales lumbares dinámicas para evaluar movilidad segmentaria cuando existe sospecha clínica seleccionada de inestabilidad; no forman parte de la serie lumbar estática rutinaria.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Radiografías laterales de columna lumbar en posición [de pie / otra según protocolo], neutra [si adquirida], flexión activa y extensión activa. Registrar niveles incluidos, cooperación, excursión lograda, dolor/limitación, postura y calidad. No forzar el movimiento ni realizar ante contraindicación clínica o sospecha de lesión aguda no aclarada.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Comparar alineación, traslación y angulación intersegmentaria entre posiciones, con nivel exacto [ ]. Describir espondilolistesis/retrolistesis, cambios dinámicos y limitaciones por excursión insuficiente, dolor, rotación o técnica. Registrar mediciones reproducibles y método utilizado; no aplicar un umbral universal aislado para definir inestabilidad.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio dinámico lumbar: [sin movilidad anómala demostrable / cambio de traslación o angulación en nivel ... / no concluyente por excursión limitada]. Distinguir hallazgo radiográfico de diagnóstico clínico de inestabilidad.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Reservar para sospecha seleccionada cuando el resultado pueda modificar la evaluación o manejo. Correlacionar con síntomas y examen. La movilidad no demostrada en un estudio limitado no excluye inestabilidad; TC/RM u otras comparaciones posicionales según pregunta clínica, sin recomendar cirugía automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   },
   {
     "name": "Radiografía de Columna Lumbosacra (AP y Lateral)",
