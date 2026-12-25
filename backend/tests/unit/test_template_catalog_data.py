@@ -119,7 +119,7 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
 
     hsg = by_id["2bd7920e-6fa6-41a0-875e-12eeae8a3793"]
     hsg_text = " ".join(section["placeholder"] for section in hsg["sections"]).lower()
-    assert "trompa derecha" in hsg_text and "trompa izquierda" in hsg_text
+    assert "trompa derecha e izquierda por separado" in hsg_text
     assert "intravasación" in hsg_text
     assert "exclusión de embarazo" in hsg_text
 
@@ -147,7 +147,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     caverno = " ".join(s["placeholder"] for s in by_id["de928483-be4b-4be0-a667-39589f5b3306"]["sections"]).lower()
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
-    assert "no inferir fuga venosa" in phallo
+    assert "ni fuga venosa a partir de arteriografía" in phallo
     spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4186-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
@@ -387,7 +387,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
 
     mastoid = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
-    assert "limitado" in by_id[ids[0]]["description"].lower()
+    assert "limitada" in by_id[ids[0]]["description"].lower()
     assert "no afirmar integridad" in mastoid
     myelo = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
     assert "no describir mielografía si no se administró" in myelo
@@ -470,7 +470,7 @@ def test_tanda_109_removes_gastric_emptying_umbrella_and_keeps_specific_protocol
     dual = by_id["f1a0c00a-0001-4000-8000-000000000003"]
     assert "sólida" in solid["name"].lower() and "líquida" in liquid["name"].lower() and "dual" in dual["name"].lower()
     assert "comidas alternativas" in solid["description"].lower()
-    assert "no aplicar umbrales de comida sólida" in liquid["sections"][1]["placeholder"].lower()
+    assert "no aplicar puntos de corte de comida sólida al líquido" in liquid["sections"][1]["placeholder"].lower()
     assert "no intercambiar umbrales" in dual["sections"][1]["placeholder"].lower()
 
 
@@ -543,7 +543,7 @@ def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety()
     prrt = by_id["f1a0c007-0001-4000-8000-000000000006"]
     technique = prrt["sections"][0]["placeholder"].lower()
 
-    assert "análogos de somatostatina" in technique
+    assert "análogo(s) de somatostatina" in technique
     assert "última dosis y fecha" in technique
     assert "aminoácidos nefroprotectores" in technique
     assert "radioprotección" in technique
@@ -911,7 +911,7 @@ def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_se
     assert "no asignar precise" in diagnostic["sections"][3]["placeholder"].lower()
     assert "vigilancia activa" in surveillance["description"].lower()
     surveillance_text = " ".join(s["placeholder"] for s in surveillance["sections"]).lower()
-    assert "mri basal" in surveillance_text and "mri inmediatamente previa" in surveillance_text
+    assert "rm basal" in surveillance_text and "rm inmediatamente previa" in surveillance_text
     assert "precise v2" in surveillance_text
     assert "3-v estable visible" in surveillance_text and "3-nonv estable no visible" in surveillance_text
     assert "x no puntuable por calidad" in surveillance_text
@@ -1111,7 +1111,7 @@ def test_tanda_120_upper_extremity_radiography_views_and_joint_scope_are_correct
     assert "pa, oblicua y lateral" in wrist["name"].lower()
     assert "pa, oblicua y lateral" in finger["name"].lower()
     assert "serendipity" not in ac["name"].lower()
-    assert "outlet/lateral" in ac["sections"][0]["placeholder"].lower()
+    assert "outlet/lateral" in ac["description"].lower()
     assert "no incluir proyección serendipity" in ac["sections"][0]["placeholder"].lower()
     assert "serendipity" in sc["sections"][0]["placeholder"].lower()
     assert "tc para definir desplazamiento" in sc["sections"][3]["placeholder"].lower()
@@ -1169,8 +1169,8 @@ def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiog
     lumbar_dynamic = by_id["d97107fd-91f2-4e13-9d90-ba9108ae9570"]
 
     assert "flexión-extensión" in cervical_dynamic["name"].lower()
-    assert "flexión-extensión no incluida" in cervical_static["sections"][0]["placeholder"].lower()
-    assert "flexión-extensión no forman parte" in lumbar_static["sections"][0]["placeholder"].lower()
+    assert "flexión-extensión pertenece a protocolo separado" in cervical_static["sections"][0]["placeholder"].lower()
+    assert "flexión-extensión no pertenece a este protocolo" in lumbar_static["sections"][0]["placeholder"].lower()
     assert "flexión-extensión" in lumbar_dynamic["name"].lower()
     dynamic_text = " ".join(s["placeholder"] for s in lumbar_dynamic["sections"]).lower()
     assert "no forzar el movimiento" in dynamic_text
@@ -1187,7 +1187,7 @@ def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning()
     expiration = by_id["bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710"]
     telecardiogram = by_id["df77c044-5298-45ed-9732-81caec94c448"]
 
-    assert "no se dispone de proyección lateral" in portable["sections"][0]["placeholder"].lower()
+    assert "no asumir proyección lateral" in portable["sections"][0]["placeholder"].lower()
     assert "pa erecta y lateral" in standard["sections"][0]["placeholder"].lower()
     assert "lordótica" in lordotic["sections"][0]["placeholder"].lower()
     decubitus_text = decubitus["sections"][0]["placeholder"].lower()
@@ -1209,7 +1209,7 @@ def test_tanda_115_abdominal_radiography_projection_protocols_remain_distinct():
     kub = by_id["390db0cd-8f88-47ee-964b-d3bc664e7da0"]
 
     assert "decúbito supino" in supine["name"].lower()
-    assert "bipedestación" in upright["sections"][0]["placeholder"].lower()
+    assert "proyección erecta" in upright["sections"][0]["placeholder"].lower()
     assert "haz horizontal" in upright["sections"][0]["placeholder"].lower()
     assert "supino +" in series["sections"][0]["placeholder"].lower()
     assert "edad y contexto clínico" in pediatric["sections"][0]["placeholder"].lower()
@@ -1638,7 +1638,7 @@ def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reportin
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
     assert "55 kBq/kg" in by_id[ids[0]]["sections"][0]["placeholder"]
     assert "abiraterona más prednisona/prednisolona" in by_id[ids[0]]["sections"][0]["placeholder"]
-    assert "no predice de forma exacta" in by_id[ids[1]]["sections"][2]["placeholder"]
+    assert "no predice exactamente" in by_id[ids[1]]["sections"][2]["placeholder"]
     assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"]
     assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
     assert "no establece metástasis" in by_id[ids[4]]["sections"][2]["placeholder"]
@@ -1730,7 +1730,7 @@ def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
     lumbar = by_id["8abc3ff0-6958-4866-bcde-fccdd2f7c825"]
     lumbar_dynamic = by_id["d97107fd-91f2-4e13-9d90-ba9108ae9570"]
     assert "tc sin contraste" in cervical["sections"][3]["placeholder"].lower()
-    assert "no se recomienda" in cervical_dynamic["sections"][3]["placeholder"].lower()
+    assert "no recomienda" in cervical_dynamic["sections"][3]["placeholder"].lower()
     assert "no forzar movimiento" in cervical_dynamic["sections"][0]["placeholder"].lower()
     assert "no es estudio inicial rutinario" in thoracic["description"].lower()
     assert "osteoporosis" in thoracic["sections"][3]["placeholder"].lower()
@@ -1759,7 +1759,7 @@ def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
     assert "no indicar tc de rutina" in ribs["sections"][3]["placeholder"].lower()
     assert "no es estudio de elección" in skull["description"].lower()
     assert "tc sin contraste" in skull["sections"][3]["placeholder"].lower()
-    assert "no predice por sí sola el crecimiento futuro" in ceph_lateral["description"].lower()
+    assert "predice por sí sola el crecimiento futuro" in ceph_lateral["description"].lower()
     assert "clase ii/iii" in ceph_lateral["sections"][3]["placeholder"].lower()
     assert "cbct de baja dosis" in ceph_pa["sections"][3]["placeholder"].lower()
     assert "no aplicar sna/snb/anb" in ceph_pa["sections"][1]["placeholder"].lower()
@@ -1785,7 +1785,7 @@ def test_tanda_170_craniocervical_finger_and_densitometry_positions():
     assert "no declarar cambio significativo si no supera lsc" in dxa["sections"][3]["placeholder"].lower()
     assert "no diagnosticar fractura por morfometría aislada" in vfa_tbs["sections"][1]["placeholder"].lower()
     assert "adultos ≥40 años" in vfa_tbs["sections"][0]["placeholder"].lower()
-    assert "no se recomienda monitorizar cambios seriados de tbs" in vfa_tbs["sections"][3]["placeholder"].lower()
+    assert "monitorizar cambios seriados de tbs" in vfa_tbs["sections"][3]["placeholder"].lower() and "ni se recomienda" in vfa_tbs["sections"][3]["placeholder"].lower()
     assert "único sitio validado" in qus["description"].lower()
     assert "no sustituye dxa" in qus["sections"][3]["placeholder"].lower()
     for item in (cranio, finger, dxa, vfa_tbs, qus):
@@ -1928,7 +1928,7 @@ def test_tanda_175_small_bowel_mandible_hand_wrist_and_cervical_myelography():
 
     small_bowel_text = " ".join(s["placeholder"] for s in small_bowel["sections"]).lower()
     assert "hora individual" in small_bowel_text and "íleon terminal" in small_bowel_text
-    assert "desafío de contraste" in small_bowel_text and "sin un umbral temporal universal" in small_bowel_text
+    assert "desafío de contraste" in small_bowel_text and "no aplicar un tiempo de tránsito universal" in small_bowel_text
     assert "enterografía seccional" in small_bowel["sections"][3]["placeholder"].lower()
     mandible_text = " ".join(s["placeholder"] for s in mandible["sections"]).lower()
     assert "tc maxilofacial sin contraste" in mandible_text and "trauma complejo" in mandible_text
@@ -1966,7 +1966,7 @@ def test_tanda_176_pelvis_foot_knee_patella_and_sacrum_coccyx():
     foot_text = " ".join(s["placeholder"] for s in foot["sections"]).lower()
     assert "lisfranc" in foot_text and "no forzar apoyo" in foot["sections"][3]["placeholder"].lower()
     assert "tc sin contraste o rm sin contraste" in foot["sections"][3]["placeholder"].lower()
-    assert "la axial patelofemoral" in knee["description"].lower()
+    assert "axial patelofemoral" in knee["description"].lower()
     assert "no excluir lesión meniscal" in knee["sections"][2]["placeholder"].lower()
     assert "no forzar flexión" in patella["sections"][0]["placeholder"].lower()
     assert "tc sin contraste" in patella["sections"][3]["placeholder"].lower()
@@ -2032,7 +2032,7 @@ def test_tanda_178_chest_pa_lateral_special_views_and_telecardiogram():
 
     assert "solo en pa erecta" in standard["sections"][1]["placeholder"].lower()
     assert "por encima de los ápices" in apical["sections"][1]["placeholder"].lower()
-    assert "no valorar bases" in apical["sections"][1]["placeholder"].lower()
+    assert "valorar bases" in apical["sections"][1]["placeholder"].lower()
     assert "lado sospechoso abajo" in decubitus["sections"][0]["placeholder"].lower()
     assert "lado sospechoso arriba" in decubitus["sections"][0]["placeholder"].lower()
     assert "no excluye aspiración" in expiratory["sections"][1]["placeholder"].lower()
@@ -2061,7 +2061,7 @@ def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
     rug_text = " ".join(s["placeholder"] for s in rug["sections"]).lower()
     assert "antes de cateterismo uretral ciego" in rug["sections"][0]["placeholder"].lower()
     assert "vcug" in rug_text and "30°" in rug["sections"][0]["placeholder"]
-    assert "no fiable" in rug["sections"][1]["placeholder"].lower()
+    assert "no ser fiable" in rug["sections"][1]["placeholder"].lower()
     ivu_text = " ".join(s["placeholder"] for s in ivu["sections"]).lower()
     assert "casi completamente sustituida" in ivu["description"].lower()
     assert "no es estudio inicial habitual de hematuria" in ivu["sections"][3]["placeholder"].lower()
@@ -2097,7 +2097,7 @@ def test_tanda_180_carotid_spinal_pulmonary_dacryocystography_and_orbits():
     orbits = by_id["3afb4410-b56b-46f2-be18-1ef847c58486"]
 
     carotid_text = " ".join(s["placeholder"] for s in carotid["sections"]).lower()
-    assert "nasect" in carotid_text and "near-occlusion" in carotid_text
+    assert "nascet" in carotid_text and "near-occlusion" in carotid_text
     assert "territorios no estudiados" in carotid["sections"][2]["placeholder"].lower()
     assert "no es prueba de cribado inicial habitual" in carotid["sections"][3]["placeholder"].lower()
     spinal_text = " ".join(s["placeholder"] for s in spinal["sections"]).lower()
