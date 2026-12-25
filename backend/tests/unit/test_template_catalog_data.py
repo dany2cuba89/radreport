@@ -1822,3 +1822,33 @@ def test_tanda_171_discography_scapula_sternoclavicular_sternum_and_upper_gi_gua
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+def test_tanda_172_esophagrams_limb_length_mastoid_and_femur_guardrails():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    single = by_id["3948e695-fc22-4144-966f-b59887220691"]
+    biphasic = by_id["eeed4092-ac2f-4927-b951-33daf66dbb1b"]
+    limb = by_id["a201d5f4-bf87-4ab1-ad4e-a75e99519675"]
+    mastoid = by_id["2c6e5d2c-a0ed-45fe-99b7-fe5ae6a61ca9"]
+    femur = by_id["bfc2a448-d60b-466f-b526-6bc94946f525"]
+
+    single_text = " ".join(s["placeholder"] for s in single["sections"]).lower()
+    assert "motilidad" in single_text and "unión gastroesofágica" in single_text
+    assert "sospecha de fuga" in single_text and "deglución modificada" in single_text
+    biphasic_text = " ".join(s["placeholder"] for s in biphasic["sections"]).lower()
+    assert "doble contraste" in biphasic_text and "recubrimiento" in biphasic_text
+    assert "no administrar efervescente" in biphasic_text
+    limb_text = " ".join(s["placeholder"] for s in limb["sections"]).lower()
+    assert "eje mecánico" in limb_text and "scanogram no permite" in limb_text
+    assert "contractura de flexión" in limb_text
+    mastoid_text = " ".join(s["placeholder"] for s in mastoid["sections"]).lower()
+    assert "no es estudio apropiado" in mastoid_text and "erosión ósea" in mastoid_text
+    femur_text = " ".join(s["placeholder"] for s in femur["sections"]).lower()
+    assert "articulación de cadera y rodilla" in femur_text
+    assert "fractura oculta" in femur_text
+    for item in (single, biphasic, limb, mastoid, femur):
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
