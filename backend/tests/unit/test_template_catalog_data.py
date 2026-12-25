@@ -3699,3 +3699,34 @@ def test_tanda_233_renal_mesenteric_neonatal_spine_appendix_and_intussusception_
     assert "filum terminale" in spine_text and ">2,5 cm del ano" in spine_text
     assert "diámetro >6 mm" in appendix_text and "pared >3 mm" in appendix_text
     assert "ileocólica" in intussusception_text and "ileoileal" in intussusception_text
+
+
+
+def test_tanda_234_pediatric_emergency_and_transplant_ultrasound_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "a7b8c901-3d2e-4f60-8a10-000000000001",
+        "a7b8c901-3d2e-4f60-8a10-000000000002",
+        "b8c9d012-4e3f-4a61-9b20-000000000001",
+        "b8c9d013-4e3f-4a61-9b20-000000000001",
+        "c6d4e2a1-9f73-4b85-a2c1-6e8f0d3b7a91",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    pylorus, pediatric_urinary, scrotal, adnexal, transplant = [by_id[i] for i in ids]
+    pylorus_text = " ".join(section["placeholder"] for section in pylorus["sections"]).lower()
+    urinary_text = " ".join(section["placeholder"] for section in pediatric_urinary["sections"]).lower()
+    scrotal_text = " ".join(section["placeholder"] for section in scrotal["sections"]).lower()
+    adnexal_text = " ".join(section["placeholder"] for section in adnexal["sections"]).lower()
+    transplant_text = " ".join(section["placeholder"] for section in transplant["sections"]).lower()
+    assert "piloroespasmo" in pylorus_text and "umbral aislado" in pylorus_text
+    assert "utd p1/p2/p3" in urinary_text and "nivel hiliar" in urinary_text
+    assert "flujo arterial conservado no descarta torsión" in scrotal_text
+    assert "irrigación dual" in adnexal_text and "signo del remolino" in adnexal_text
+    assert "arterias múltiples" in transplant_text and "no diagnosticar rechazo por ri" in transplant_text
