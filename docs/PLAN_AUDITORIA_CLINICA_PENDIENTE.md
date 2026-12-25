@@ -17,7 +17,7 @@ El catálogo distribuido contiene únicamente las 412 plantillas activas. Las 15
 
 ## Corregido / revisado
 
-- Tanda 117: se separa la radiografía lumbar estática AP/lateral de las proyecciones dinámicas de flexión-extensión, creando una plantilla específica de evaluación dinámica. Se retira flexión-extensión de la plantilla lumbar estática y se evita duplicar esta proyección en la cervical estándar, que ya cuenta con plantilla dinámica propia. Cotejo con ACR Appropriateness Criteria y referencias de ACR/NASS; prueba de no regresión. +1 plantilla CR.
+- Tanda 117: revisión de siete plantillas CR de columna (columna total/escoliosis, cervical estática, cervical dinámica, torácica, lumbar estática, lumbosacra y unión craneocervical); se separa la radiografía lumbar estática AP/lateral de las proyecciones dinámicas de flexión-extensión, creando una plantilla específica de evaluación dinámica. Se retira flexión-extensión de la plantilla lumbar estática y se evita duplicar esta proyección en la cervical estándar, que ya cuenta con plantilla dinámica propia. Cotejo con ACR Appropriateness Criteria y referencias de ACR/NASS; prueba de no regresión. +1 plantilla CR.
 
 
 - Tanda 116: revisión de seis protocolos CR torácicos (AP portátil, PA/lateral, lordótica apical, decúbito lateral, inspiración/espiración y telecardiograma). Se corrige orientación dependiente/no dependiente en decúbito, se limita la espiración a evaluación de atrapamiento aéreo (utilidad limitada para neumotórax) y se delimita telecardiograma como PA sin lateral. Los otros tres protocolos conservan su alcance diferenciado. Fuentes ACR–SPR–STR 2023; prueba de no regresión.
