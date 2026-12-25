@@ -2961,3 +2961,22 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Prueba de no regresión:** verifica la separación del alcance, cobertura específica de pares craneales, ausencia de afirmaciones vasculares no evaluadas y eliminación de campos heredados contradictorios.
 
 **Límites:** la cobertura y secuencias dependen del nervio, segmento, indicación, equipo y protocolo local; no se fijan dosis ni tiempos universales de gadolinio.
+
+
+## Tanda 111 — Tiroides, mapeo ganglionar cervical y elastografía
+
+**Plantillas:** `5f0ff94a-dd84-45f9-b714-7ddd6343d569` (tiroides B-mode), `7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee` (mapeo ganglionar II-VI) y `9b54072b-0c93-41be-8a81-d78efa33a3b2` (tiroides con elastografía complementaria). Se mantienen activas, con alcance y títulos diferenciados.
+
+**Hallazgo:** las tres plantillas mezclaban en títulos y/o secciones la evaluación del parénquima tiroideo, el mapeo ganglionar completo y la elastografía. La revisión cervical breve de una ecografía tiroidea no equivale a la estadificación ganglionar sistemática; la elastografía es una técnica complementaria y no debe mezclarse con el puntaje B-mode ACR TI-RADS.
+
+**Corrección:** la plantilla tiroidea se limita a glándula/nódulos y revisión cervical breve; la de ganglios se limita al mapeo por niveles II-VI; la tercera se reserva para elastografía realmente adquirida, separando su resultado del ACR TI-RADS. Se eliminan los campos heredados `defaults` para estas definiciones y se mantienen secciones con placeholders sin hallazgos normales precargados.
+
+**Fuentes externas contrastadas:**
+
+1. **AIUM Practice Parameter for the Performance and Interpretation of Diagnostic Ultrasound of the Thyroid and Extracranial Head and Neck (2023).** Distingue evaluación tiroidea, evaluación ganglionar focal/completa según indicación y señala que el papel de elastografía no está definitivamente establecido. https://onlinelibrary.wiley.com/doi/10.1002/jum.16251
+2. **ACR TI-RADS.** Define el léxico y los dominios B-mode utilizados para estratificar nódulos tiroideos; elastografía no forma parte de los dominios puntuables. https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/ti-rads
+3. **AIUM–ACR–SPR–SRU Practice Parameter for Extracranial Head and Neck Ultrasound.** Describe el examen tiroideo y la necesidad de evaluación ganglionar comprehensiva en pacientes con cáncer tiroideo conocido/sospechado cuando se planifica cirugía. https://www.aium.org/docs/default-source/resources/guidelines/extracranial_head_neck.pdf
+
+**Prueba de no regresión:** verifica que los tres alcances estén separados, que el mapeo ganglionar no se confunda con ecografía tiroidea y que la elastografía no altere el puntaje TI-RADS.
+
+**Límites:** la extensión ganglionar depende de indicación; elastografía no debe presentarse como estándar universal ni como criterio diagnóstico independiente.
