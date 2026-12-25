@@ -2047,3 +2047,39 @@ def test_tanda_178_chest_pa_lateral_special_views_and_telecardiogram():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    rug = by_id["0bb8b701-3cc2-430c-adc8-7a610597c40c"]
+    ivu = by_id["44a5107c-974f-4abb-8f2e-9c8a3e0ef6c7"]
+    dicc = by_id["de928483-be4b-4be0-a667-39589f5b3306"]
+    penile = by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]
+    cerebral = by_id["6855cd08-4a75-41f1-a7c8-ded0cf9c2164"]
+
+    rug_text = " ".join(s["placeholder"] for s in rug["sections"]).lower()
+    assert "antes de cateterismo uretral ciego" in rug["sections"][0]["placeholder"].lower()
+    assert "vcug" in rug_text and "30°" in rug["sections"][0]["placeholder"]
+    assert "no fiable" in rug["sections"][1]["placeholder"].lower()
+    ivu_text = " ".join(s["placeholder"] for s in ivu["sections"]).lower()
+    assert "casi completamente sustituida" in ivu["description"].lower()
+    assert "no es estudio inicial habitual de hematuria" in ivu["sections"][3]["placeholder"].lower()
+    assert "función renal cuantitativa" in ivu["sections"][2]["placeholder"].lower()
+    dicc_text = " ".join(s["placeholder"] for s in dicc["sections"]).lower()
+    assert "infrecuentes" in dicc_text and "no se recomienda" in dicc["sections"][3]["placeholder"].lower()
+    assert "no diagnosticar fuga venosa por un solo valor" in dicc["sections"][1]["placeholder"].lower()
+    penile_text = " ".join(s["placeholder"] for s in penile["sections"]).lower()
+    assert "solo cuando se considera revascularización" in penile["sections"][3]["placeholder"].lower()
+    assert "no evalúa competencia veno-oclusiva" in penile["description"].lower()
+    cerebral_text = " ".join(s["placeholder"] for s in cerebral["sections"]).lower()
+    assert "vasos no cateterizados" in cerebral_text and "parcial" in cerebral["sections"][2]["placeholder"].lower()
+    assert "parámetros de radiación" in cerebral["sections"][0]["placeholder"].lower()
+    for item in (rug, ivu, dicc, penile, cerebral):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
