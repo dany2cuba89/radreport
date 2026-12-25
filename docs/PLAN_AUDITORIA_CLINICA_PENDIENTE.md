@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 81.
+Última actualización: Tanda 82.
 
 ## Estado global
 
@@ -10,8 +10,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Activas: **378**.
 - Inactivas/históricas: **144**.
 - UUID únicos: **522**.
-- UUID del catálogo con revisión individual documentada: **424**.
-- Pendientes de revisión individual: **98**.
+- UUID del catálogo con revisión individual documentada: **440**.
+- Pendientes de revisión individual: **82**.
 
 «Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
@@ -19,7 +19,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–81 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–82 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
 - Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
 - Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
@@ -28,6 +28,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Tanda 79: elastografía hepática sin conversión automática kPa→F-stage y tamaño esplénico sin índice universal.
 - Tanda 80: VCUG, cistografía retrógrada y RUG separadas; fistulografía/sinografía delimitadas; escaneogramas corregidos.
 - Tanda 81: retiradas plantillas genéricas/obsoletas; corregidas arteriografía pulmonar, discografía, cráneo y tórax.
+- Tanda 82: 16 paraguas históricos CT/MR/NM/PET revisados como inactivos sustituidos.
 
 ## Pendientes por UUID
 
@@ -69,11 +70,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `99ca97e4-acaa-4d94-aa58-92d40e6e2c0c` — Colangiografía (Percutánea / Catéter-T / Transoperatoria / Endoscópica-CPRE) (inactiva/histórica)
 - `3afb4410-b56b-46f2-be18-1ef847c58486` — Radiografía de Órbitas
 
-### CT — 4 pendientes
-- `2e1bdbd9-3c54-4d71-8d29-cee00f61493d` — TAC Abdomen (Simple, Trifásico, Enterotac, Urotac, Angio Visceral, Renal-Suprarrenal, PET-CT) (inactiva/histórica)
-- `8e259d95-0f29-4d07-a41e-77f1af325006` — Angio-TAC Cardio/Aórtico (Coronario: Score Calcio/FEVI/Anomalías, Aorta Torácica/Abdominal, Pulmonar/TEP) (inactiva/histórica)
-- `6c5dea9a-603c-4269-b3f0-18756a58724c` — TAC Craneofacial (Cráneo Simple/Contraste, Facial, Órbitas, Silla Turca, Mastoides, Senos, Base Cráneo, Carotídeos) (inactiva/histórica)
-- `ac1b1dc1-e87e-4ee3-9285-3567ce85e355` — TAC Tórax (Simple / Alta Resolución / Contraste / Angio-TAC / Low Dose Nódulo / Pesquisa / Enterotac Torácica) (inactiva/histórica)
+### CT — 0 pendientes
+- Ninguna
 
 ### DX — 0 pendientes
 - Ninguna
@@ -81,25 +79,15 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 ### MG — 0 pendientes
 - Ninguna
 
-### MR — 5 pendientes
-- `dd86589d-41c8-456d-a7e1-405b201c1d76` — RMN Abdominal (Hepática LI-RADS, Pancreática MRCP/IPMN, Renal, Suprarrenal, Vascular Porta/Hepática/Renales) (inactiva/histórica)
-- `31416d8f-7426-414d-964d-21a809bdc650` — RMN Articular (Hombro / Codo / Muñeca / Cadera / Rodilla / Tobillo / Pie / Mandíbula-ATM) (inactiva/histórica)
-- `2c061615-4618-49de-82c2-a0aed294b6cf` — RMN Cerebral (Simple/Contraste, DWI/PWI, Espectroscopía, Angio-RM/Venografía, CSF-Flow, Neurografía, Protocolos Epilepsia/EM) (inactiva/histórica)
-- `687d9aac-06be-4def-a60a-94651f3d45ba` — RMN Columna (Cervical / Dorsal / Lumbar / Lumbosacra / Total / Segmentaria / Craneocervical) (inactiva/histórica)
-- `383bc749-ab02-415c-b595-e480ba5a1da3` — RMN Pélvica (Ginecológica / Rectal / Urológica) (inactiva/histórica)
+### MR — 0 pendientes
+- Ninguna
 
-### NM — 7 pendientes
-- `a12ffdc1-a2a5-465f-b488-49569ce0474a` — Gammagrafía Perfusión Miocárdica (SPECT/CT) / Ventriculografía Nuclear (inactiva/histórica)
-- `b16f5268-a194-4e4f-a602-acb795c78bbd` — Estudios gastrointestinales combinados (retirado del selector) (inactiva/histórica)
-- `b5de0579-d2f3-4194-a538-f8b6e6628a81` — Gammagrafía GI combinada (retirada del selector) (inactiva/histórica)
-- `3c600ce3-e157-43ed-889e-254aaebdeb51` — Estudio renal dinámico y cortical combinado (retirado del selector) (inactiva/histórica)
-- `f787d7b5-7b2d-4ed5-919f-bf1ae76b3193` — Renograma dinámico y DMSA combinados (retirado del selector) (inactiva/histórica)
+### NM — 2 pendientes
 - `f1a0c007-0001-4000-8000-000000000001` — PET/TC de Receptores de Somatostatina (68Ga / 64Cu-DOTATATE)
 - `f1a0c007-0001-4000-8000-000000000002` — Gammagrafía con 123I-MIBG (Feocromocitoma / Paraganglioma / Neuroblastoma)
 
-### PT — 2 pendientes
-- `90f4cf82-3752-46de-a836-f384efc72c4f` — PET/CT con múltiples radiofármacos (plantilla paraguas retirada) (inactiva/histórica)
-- `57fd8eb9-857d-4840-87c2-b411663dd6b9` — PET/CT con radiofármacos específicos múltiples (plantilla paraguas retirada) (inactiva/histórica)
+### PT — 0 pendientes
+- Ninguna
 
 ### US — 44 pendientes
 - `ac761238-6a22-4943-9069-2ec61bcf9110` — Ecografía Abdominal (Completa, Superior, Inferior, Próstata, VB, Hígado-Páncreas-Bazo, Renal, Vejiga, Aorta) (inactiva/histórica)
