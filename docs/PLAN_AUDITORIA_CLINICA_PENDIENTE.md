@@ -2,16 +2,16 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 85.
+Última actualización: Tanda 86.
 
 ## Estado global
 
-- Definiciones hardcoded: **525**.
-- Activas: **378**.
-- Inactivas/históricas: **147**.
-- UUID únicos: **525**.
-- UUID del catálogo con revisión individual documentada: **467**.
-- Pendientes de revisión individual: **58**.
+- Definiciones hardcoded: **528**.
+- Activas: **380**.
+- Inactivas/históricas: **148**.
+- UUID únicos: **528**.
+- UUID del catálogo con revisión individual documentada: **477**.
+- Pendientes de revisión individual: **51**.
 
 «Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
@@ -19,19 +19,11 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–84B documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-- Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
-- Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
-- Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
-- Tanda 77: cavografía superior/inferior y arteriografía renal/mesentérica/celíaca separadas; IVU separada de KUB.
-- Tanda 78: AC/hombro, mano/muñeca, flexión-extensión cervical y DXA/VFA/TBS diferenciadas; duplicados de rodilla/senos retirados.
-- Tanda 79: elastografía hepática sin conversión automática kPa→F-stage y tamaño esplénico sin índice universal.
-- Tanda 80: VCUG, cistografía retrógrada y RUG separadas; fistulografía/sinografía delimitadas; escaneogramas corregidos.
-- Tanda 81: retiradas plantillas genéricas/obsoletas; corregidas arteriografía pulmonar, discografía, cráneo y tórax.
-- Tanda 82: 16 paraguas históricos CT/MR/NM/PET revisados como inactivos sustituidos.
-- Tanda 83: PET SSTR y 123I-MIBG revisados.
-- Tanda 84: drenajes percutáneos separados por órgano; ecografía escrotal, peneana, prostática y de cuello delimitadas; correcciones de riñón/vejiga, abdomen, rodilla y suprarrenales.
-- Tanda 85: radiografías de cadera, calcáneo, codo, antebrazo, sacro/cóccix, dedos y tórax portátil delimitadas a técnica y región realmente adquiridas.
+- Tandas 1–86 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 84A: separación de drenaje de colección, nefrostomía, drenaje pleural y colecistostomía.
+- Tanda 84B: ecografía escrotal, peneana, prostática y cervical delimitadas; correcciones de abdomen, riñón/vejiga, rodilla y suprarrenales.
+- Tanda 85: radiografías de cadera, calcáneo, codo, antebrazo, sacro/cóccix, dedos y tórax portátil delimitadas.
+- Tanda 86: Doppler TCD microémbolos/shunt separado; criterios carotídeos IAC 2023; CBD contextual; elastografía tiroidea separada de TI-RADS; implantes mamarios diferenciados del postratamiento.
 
 ## Pendientes por UUID
 
@@ -82,14 +74,12 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 ### PT — 0 pendientes
 - Ninguna
 
-### US — 31 pendientes
+### US — 24 pendientes
 - `ac761238-6a22-4943-9069-2ec61bcf9110` — Ecografía Abdominal (Completa, Superior, Inferior, Próstata, VB, Hígado-Páncreas-Bazo, Renal, Vejiga, Aorta) (inactiva/histórica)
-- `b4707649-dbb5-4bfe-867c-23ec649e0f6b` — Ecografía Abdominal Superior (Hígado, VB, Páncreas, Bazo)
 - `8bca37ec-18d5-4d9c-bbb4-0a02240886d3` — Ecocardiograma (Bidimensional, Doppler, Color) ± Impresión Color/CD (inactiva/histórica)
 - `84095270-71de-4483-82dc-c165e1c63f9c` — Ecografía Glándulas Salivales (Parótida, Submandibular, Sublingual ± Sialografía US)
 - `4f65a005-efd0-4006-bdd2-7600ce6f91cd` — Ecografía MSK Hombro (Manguito Rotador, Bíceps, Articulación Acromioclavicular, Bursa, Dinámica)
 - `5f8fd408-2cda-44d2-a4dd-80222dd39c5f` — Ecografía Mamaria (Bilateral/Unilateral) (inactiva/histórica)
-- `69cf8295-d09a-4cfd-9ddc-672197ab93c9` — Ecografía Mamaria - Post-Quirúrgica / Post-Radioterapia / Prótesis
 - `5d7ac432-ba7f-43fa-95c7-10f03d0237d7` — Ecografía Mamaria Unilateral (Problema Focal, Seguimiento)
 - `5a73e602-5130-496b-957f-ea1d3e7a1b90` — Ecografía Obstétrica (1er/2do/3er Trimestre) (inactiva/histórica)
 - `32b6981f-0c3e-44e7-8c9a-968dee3e99cf` — Ecografía Obstétrica (1er/2do/3er Trimestre) / Perfil Biofísico / 3D-4D / Marcadores Genéticos / Cervicometría / Piloteo (inactiva/histórica)
@@ -105,13 +95,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `e65e1b44-24c0-45ef-934e-206277ccb083` — Ecografía Urológica/Vascular (Renal, Vejiga, Próstata, Transrectal, Testicular, Pene Doppler, Vascular Miembros/Abdominal) (inactiva/histórica)
 - `5f0ff94a-dd84-45f9-b714-7ddd6343d569` — Ecografía Tiroides y Cuello
 - `7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee` — Ecografía Tiroides y Cuello (Ganglios Cervicales Niveles II-VI)
-- `9b54072b-0c93-41be-8a81-d78efa33a3b2` — Ecografía Tiroides y Cuello (Lóbulos, Istmo, Ganglios Cervicales Niveles II-VI ± Elastografía)
 - `c829b4d0-fc8f-4fbe-9760-0c1379baef6f` — Eco-Doppler Arterial Miembros (Inferiores/Superiores) (inactiva/histórica)
 - `1d2290a5-f179-4ecc-87fa-348de5e35497` — Eco-Doppler Vascular (Carótidas / Miembros / Abdominal) (inactiva/histórica)
-- `d890fa99-e3ab-431c-ae38-e4cd8566b349` — Doppler Transcraneal Espectral (hasta 3 territorios / adicionales)
-- `9d0ac14e-7ceb-450c-8d09-120976e097f0` — Eco-Doppler Carotídeo / Vertebral (Intima-Media, Placas, Estenosis, Flujo)
-- `b7feaa49-9be1-4c14-b635-90ebec3f25bd` — Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO)
-- `8f6409d9-4998-4ffc-b395-36458bb727af` — Ecografía de Vías Biliares / Vesícula Biliar (Ayuno)
 - `f1a0c001-0001-4000-8000-000000000002` — Ecografía Transvaginal de Embarazo Temprano
 - `f1a0c001-0001-4000-8000-000000000003` — Eco-Doppler de Arterias Renales
 
@@ -120,17 +105,3 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Ejecutar pytest, build y pruebas de integración del selector.
 - Verificar migración Alembic en entorno de prueba.
 - No se ha ejecutado merge ni despliegue.
-
-
-## Estado tras Tanda 84
-
-- Total: **525** definiciones; **378** activas; **147** inactivas.
-- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
-- Auditoría individual: **446 UUID del catálogo** documentados; **79 pendientes**. Inventario exacto por UUID/modalidad: este archivo.
-
-
-## Estado tras Tanda 85
-
-- Total: **525** definiciones; **378** activas; **147** inactivas.
-- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
-- Auditoría individual: **467 UUID del catálogo** documentados; **58 pendientes**. Inventario exacto por UUID/modalidad: este archivo.
