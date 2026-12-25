@@ -965,32 +965,15 @@
     "id": "b1b1a340-da92-4ce4-a792-d71325c38e60",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "RM de cuello para masa cervical no tiroidea/no salival, adenopatías, sospecha de tumor de vía aerodigestiva superior o infección profunda seleccionada. No sustituye protocolos dedicados de glándulas salivales, tiroides, órbitas ni plexo braquial.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de cuello desde base de cráneo hasta opérculo torácico (ampliar a cara/base de cráneo según sospecha). T1 y T2 multiplanares, T2/STIR con supresión grasa, DWI/ADC y T1 posgadolinio con supresión grasa; cobertura y planos adaptados a la lesión. Registrar antecedente oncológico, endoscopia/biopsia, cirugía, antibióticos, contraste y limitaciones. En sospecha de masa vascular pulsátil, valorar protocolo vascular específico en vez de asumir que el protocolo convencional la caracteriza."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir lesión por compartimento y nivel cervical, dimensiones en tres ejes, componente sólido/quístico, señal, restricción y patrón de realce; relación con fascia, espacios profundos, vía aerodigestiva, glándulas salivales, vasos, base de cráneo y mediastino superior según cobertura. Ganglios por niveles, número, eje corto, morfología, necrosis, conglomerados y extensión extranodal sospechada. Si infección: edema, flemón, colección con pared/realce, difusión y extensión por espacios; diferenciar colección de necrosis tumoral cuando posible. Identificar posible primario mucoso, pero no declarar ausencia fuera de la cobertura."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Caracterización y extensión de masa [ ], compartimento/nivel [ ]; adenopatías [ ], distribución y rasgos sospechosos [ ]; posible primario [ ]; infección/colección [ ]. Indicar incertidumbre y límites. Una lesión quística cervical adulta no debe etiquetarse como quiste benigno sin evaluación etiológica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con exploración y nasofibrolaringoscopia/biopsia según contexto. Para masa cervical persistente o sospechosa, completar evaluación dirigida y muestreo según equipo tratante. Nódulos tiroideos se evalúan con protocolo tiroideo/ecografía; masas salivales con protocolo dedicado. No recomendar tratamiento ni cirugía automáticamente."
-      }
-    },
+    "description": "RM de cuello para masas cervicales no tiroideas ni salivales, adenopatías, sospecha de tumor de vía aerodigestiva superior o infección profunda. No sustituye protocolos dedicados de glándulas salivales, tiroides, órbitas ni plexo braquial. En masas pulsátiles o sospecha vascular se requiere protocolo vascular específico.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [masa cervical / adenopatía / tumor de vía aerodigestiva / infección profunda]. Lateralidad, evolución, síntomas, antecedente tumoral, endoscopia/biopsia y tratamiento [ ]. Cobertura [base de cráneo-opérculo torácico / ampliada]. T1, T2/STIR FS, DWI/ADC, T1 FS poscontraste [ ]. Calidad y limitaciones [ ].",
+        "placeholder": "RM de cuello con cobertura adaptada a la pregunta (habitualmente base de cráneo a opérculo torácico; ampliar si se sospecha extensión). T1 y T2 multiplanares, T2/STIR con supresión grasa y DWI/ADC según protocolo. Para masa no pulsátil sospechosa, T1 posgadolinio con supresión grasa suele ser útil; documentar agente, administración y fases adquiridas. No realizar ARM de rutina para una masa no pulsátil; si es pulsátil o vascular, definir protocolo MRA/CTA específico. Registrar lateralidad, evolución, exploración, endoscopia/biopsia, tratamiento previo, cobertura, movimiento y limitaciones.",
         "order": 0
       },
       {
@@ -998,7 +981,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa [sitio/compartimento/nivel], dimensiones [ ], señal T1/T2 [ ], componente sólido/quístico [ ], DWI/ADC [ ], realce [ ], relación con espacios profundos, vasos, vía aerodigestiva, base de cráneo y mediastino [ ]. Ganglios por nivel [n, eje corto, morfología, necrosis, conglomerado, extensión extranodal]. Primario mucoso visible [ ]. Si infección: edema/flemón [ ], colección [ ], pared/realce/restricción [ ], espacios afectados y extensión [ ].",
+        "placeholder": "Compartimento y nivel cervical de la lesión [ ]; dimensiones en tres ejes [ ]; componente sólido/quístico, señal T1/T2, DWI/ADC y patrón de realce [ ]; relación con espacios profundos, fascia, vía aerodigestiva, vasos, base de cráneo y mediastino superior según cobertura [ ]; ganglios por niveles con eje corto, morfología, necrosis, conglomerado y posible extensión extranodal [ ]; primario mucoso visible dentro del campo [ ]; si infección: edema/flemón, colección, pared/realce/restricción y espacios afectados [ ]. Diferenciar necrosis tumoral de colección cuando sea posible. No declarar ausencia de primario fuera del campo.",
         "order": 1
       },
       {
@@ -1006,7 +989,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa cervical [ ], adenopatías [ ], posible origen [ ], infección/colección [ ], extensión y limitaciones [ ].",
+        "placeholder": "Masa cervical [compartimento/nivel/lado], dimensiones [ ], características y extensión [ ]; adenopatías [niveles y rasgos]; posible origen [ ]; proceso infeccioso/colección [ ]; limitaciones [ ]. Expresar diferencial e incertidumbre sin asignar benignidad por apariencia quística aislada.",
         "order": 2
       },
       {
@@ -1014,7 +997,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica y endoscópica; biopsia/aspiración según indicación. Considerar protocolos dedicados tiroideo o salival si corresponde.",
+        "placeholder": "Correlación con exploración clínica y evaluación endoscópica; PAAF/biopsia según contexto y equipo tratante. En masa cervical adulta persistente o sospechosa, completar estudio etiológico sin asumir quiste congénito. Si la lesión corresponde a glándula salival o tiroides, utilizar protocolo dedicado. No indicar tratamiento ni cirugía automáticamente.",
         "order": 3
       }
     ],
@@ -1030,32 +1013,15 @@
     "id": "f307d2dc-c636-4620-9d54-646beefe0ff5",
     "body_part": "GLÁNDULAS SALIVALES",
     "version": "1.0",
-    "description": "RM dedicada de glándulas salivales mayores y menores para caracterización de masa, extensión local/perineural y enfermedad ductal/inflamatoria seleccionada. La clasificación histológica no se establece por imagen.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de parótidas, submandibulares y sublinguales con T1 y T2 multiplanares, T2/STIR con supresión grasa, DWI/ADC y T1 posgadolinio con supresión grasa. Ampliar cobertura a base de cráneo y trayectos nerviosos cuando se sospeche extensión perineural. Sialografía-RM 3D fuertemente ponderada en T2 puede añadirse si la pregunta es ductal/obstructiva; registrar estímulo secretor si usado. Contraste dinámico/perfusión solo si protocolo local y pregunta lo justifican. Registrar lateralidad, síntomas, episodios de inflamación, cirugía, radioterapia y biopsia."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Por glándula: tamaño, señal, atrofia/grasa, lesión focal (lado, lóbulo, dimensiones, márgenes, T1/T2, DWI/ADC y realce), relación con nervio facial/espacio parafaríngeo, piel, mandíbula y base de cráneo. Buscar extensión perineural en nervios pertinentes y ganglios regionales. Si enfermedad ductal: conductos visibles, ectasia/estenosis, defectos de señal/cálculos (RM puede no detectar todos), sialectasias y cambios inflamatorios. Distinguir masa sólida, quística y colección; describir absceso si existe."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Lesión salival [glándula/lado/localización/tamaño], características [ ], extensión local/perineural [ ], ganglios [ ]; o enfermedad inflamatoria/ductal [ ]. Hallazgos pueden sugerir diferencial, pero no confirmar subtipo histológico ni benignidad."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con ecografía y PAAF/biopsia cuando indicada. Si sospecha de malignidad o extensión perineural, asegurar cobertura de cuello/base de cráneo y discutir con equipo especializado. Sialografía-RM complementa evaluación ductal; no sustituye histología."
-      }
-    },
+    "description": "RM dedicada de glándulas salivales mayores y menores para caracterización de masas, extensión local/perineural y enfermedad ductal/inflamatoria seleccionada. Diferente de la RM general de cuello: la cobertura y resolución se centran en glándulas y trayectos nerviosos pertinentes. La imagen no establece por sí sola el subtipo histológico.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [masa / sospecha tumoral / sialadenitis recurrente / obstrucción ductal / extensión perineural]. Glándula/lado [ ]. Antecedentes, cirugía, radioterapia, biopsia [ ]. T1, T2/STIR FS, DWI/ADC, T1 FS poscontraste [ ]; cobertura de base de cráneo [ ]; sialografía-RM/estímulo secretor [ ]. Calidad y limitaciones [ ].",
+        "placeholder": "RM de glándula(s) y región(es) de interés con T1, T2, T2/STIR con supresión grasa, DWI/ADC y, para masa sospechosa, T1 posgadolinio con supresión grasa. En masa parotídea, considerar RM sin y con contraste para extensión a lóbulo profundo, invasión local, trayecto perineural y base de cráneo. Extender cobertura al trayecto de nervios relevantes según localización/sospecha. Si la pregunta es ductal/obstructiva, añadir sialografía-RM 3D fuertemente ponderada en T2; no confundirla con sialografía fluoroscópica ni con RM de cuello convencional. Perfusión/dinámica no rutinaria. Registrar glándula/lado, antecedentes, contraste y límites.",
         "order": 0
       },
       {
@@ -1063,7 +1029,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parótida [ ], submandibular [ ], sublingual/glándulas menores [ ]. Lesión [lado, glándula, lóbulo, dimensiones, márgenes, T1/T2, DWI/ADC, realce]. Relación con nervio facial y espacio parafaríngeo [ ]. Extensión perineural/base de cráneo [ ]. Piel/mandíbula [ ]. Ganglios [ ]. Conductos: ectasia/estenosis/defectos de señal, sialectasias [ ]. Inflamación/colección [ ].",
+        "placeholder": "Parótidas, submandibulares, sublinguales y glándulas menores evaluadas [ ]; tamaño, simetría, señal, atrofia/grasa [ ]; lesión por glándula/lado/lóbulo, dimensiones, márgenes, señal T1/T2, DWI/ADC y realce [ ]; relación con nervio facial, espacio parafaríngeo, piel, mandíbula y base de cráneo [ ]; extensión perineural y nervios/segmentos efectivamente cubiertos [ ]; ganglios regionales [ ]; conductos en sialografía-RM: ectasia, estenosis, defectos de señal/cálculos, sialectasias [ ]; inflamación, flemón o colección [ ]. Señalar que la RM puede no detectar todos los cálculos pequeños. No inferir función facial ni histología.",
         "order": 1
       },
       {
@@ -1071,7 +1037,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [ ], extensión [ ], ganglios [ ]; cambios inflamatorios/ductales [ ]. Diferencial radiológico [ ] sin afirmar histología.",
+        "placeholder": "Lesión de [glándula/lado/localización], dimensiones [ ], características [ ], extensión local/perineural [ ]; ganglios [ ]; cambios inflamatorios/ductales [ ]. Diferencial radiológico sin confirmar benignidad o subtipo histológico. Declarar si base de cráneo o trayecto nervioso no quedó cubierto.",
         "order": 2
       },
       {
@@ -1079,7 +1045,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación ecográfica y citohistológica según indicación. Ampliar cobertura si sospecha perineural. Manejo según equipo clínico; no indicar parotidectomía ni tratamiento automáticamente.",
+        "placeholder": "Correlación ecográfica y citohistológica (PAAF/biopsia) según indicación. Si sospecha de malignidad o extensión perineural, confirmar cobertura adecuada de base de cráneo y trayecto nervioso. Sialografía-RM para pregunta ductal seleccionada; no sustituye evaluación histológica. No recomendar parotidectomía ni tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -1095,32 +1061,15 @@
     "id": "ce49695b-391b-4e0d-89d6-5700d0d99170",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "RM convencional de hombro para evaluación de manguito rotador, tendones, hueso y estructuras intraarticulares; la artro-RM directa es un procedimiento separado.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de hombro [derecho/izquierdo] con bobina dedicada; planos oblicuo coronal, oblicuo sagital y axial con T1, T2/DP FS y STIR según protocolo. Registrar si se administró contraste intravenoso y la indicación; no describir distensión intraarticular ni artrografía si no se realizó."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Manguito rotador: supraespinoso [ ], infraespinoso [ ], subescapular [ ], redondo menor [ ]; tipo/extensión/retracción de rotura [ ]; trofismo y reemplazo graso [ ]. Labrum [solo si valorable en el estudio]; cartílago, hueso, articulación AC, bíceps largo, bursa y músculos [ ]. Derrame/sinovitis [ ]. Limitaciones [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos de RM convencional del hombro [ ]. Precisar limitaciones para labrum y estructuras intraarticulares si no hubo distensión artrográfica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con clínica y radiografías. Si la pregunta clínica específica sobre labrum/estabilidad permanece no resuelta, considerar artro-RM solo cuando esté indicada; no recomendar cirugía, rehabilitación ni seguimiento fijo desde la plantilla."
-      }
-    },
+    "description": "RM convencional sin contraste intravenoso del hombro para manguito rotador, tendones, hueso y estructuras articulares. No equivale a artro-RM directa, que requiere inyección intraarticular de contraste diluido y constituye un procedimiento diferente.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de hombro [derecho/izquierdo] con bobina dedicada; planos oblicuo coronal, oblicuo sagital y axial con T1, T2/DP FS y STIR según protocolo. Registrar si se administró contraste intravenoso y la indicación; no describir distensión intraarticular ni artrografía si no se realizó.",
+        "placeholder": "RM del hombro [derecho/izquierdo] con bobina dedicada, en planos axial, oblicuo coronal y oblicuo sagital; secuencias T1 y sensibles a líquido (DP/T2 con supresión grasa o STIR) según protocolo. Sin gadolinio intravenoso. Documentar lado, indicación, cirugía previa, artefactos y limitaciones. No describir distensión articular ni contraste intraarticular si no se realizó artrografía. La artro-RM es un examen separado y se reserva para preguntas seleccionadas, especialmente labroligamentosas en contexto subagudo/crónico.",
         "order": 0
       },
       {
@@ -1128,7 +1077,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Manguito rotador: supraespinoso [ ], infraespinoso [ ], subescapular [ ], redondo menor [ ]; tipo/extensión/retracción de rotura [ ]; trofismo y reemplazo graso [ ]. Labrum [solo si valorable en el estudio]; cartílago, hueso, articulación AC, bíceps largo, bursa y músculos [ ]. Derrame/sinovitis [ ]. Limitaciones [ ].",
+        "placeholder": "Manguito rotador por tendón (supraespinoso, infraespinoso, subescapular y redondo menor): tendinosis/rotura parcial o completa, superficie, dimensiones, retracción [ ]; trofismo y reemplazo graso [ ]; tendón largo del bíceps y anclaje [ ]; labrum [describir solo si valorable; limitaciones de estudio no artrográfico]; cartílago y articulación glenohumeral [ ]; articulación acromioclavicular y morfología acromial [ ]; bursa subacromial-subdeltoidea [ ]; médula ósea, fractura/contusión y músculos/partes blandas [ ]; derrame/sinovitis [ ].",
         "order": 1
       },
       {
@@ -1136,7 +1085,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos de RM convencional del hombro [ ]. Precisar limitaciones para labrum y estructuras intraarticulares si no hubo distensión artrográfica.",
+        "placeholder": "Hallazgos principales [ ]; rotura del manguito por tendón, superficie, extensión y retracción [ ]; atrofia/reemplazo graso [ ]; lesión ósea/articular [ ]; hallazgos labrales con grado de confianza y limitaciones del protocolo no artrográfico [ ]. No afirmar integridad labral si no es adecuadamente valorable.",
         "order": 2
       },
       {
@@ -1144,7 +1093,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y radiografías. Si la pregunta clínica específica sobre labrum/estabilidad permanece no resuelta, considerar artro-RM solo cuando esté indicada; no recomendar cirugía, rehabilitación ni seguimiento fijo desde la plantilla.",
+        "placeholder": "Correlacionar con clínica y radiografías. En sospecha de rotura del manguito, RM sin contraste o ecografía pueden ser alternativas apropiadas según escenario. Si persiste una pregunta labral/estabilidad no resuelta, considerar artro-RM como procedimiento separado cuando esté indicada. No recomendar cirugía, rehabilitación ni seguimiento fijo desde la plantilla.",
         "order": 3
       }
     ],
@@ -1160,7 +1109,7 @@
     "id": "5f57416d-2c33-475f-a855-a62a735ced24",
     "body_part": "HÉPATICA",
     "version": "1.0",
-    "description": "RM hepática multifásica para caracterización de observaciones focales y HCC; LI-RADS CT/MRI v2018 solo en adultos de población de riesgo elegible y con estudio multifásico técnicamente adecuado.",
+    "description": "RM hepática multifásica para caracterización de observaciones focales y evaluación de HCC. Aplicar CT/MRI LI-RADS v2018 solo a adultos de población de riesgo elegible (cirrosis de etiología apropiada, hepatitis B crónica o HCC actual/previo), excluyendo condiciones no elegibles. La asignación requiere evaluar calidad, fases disponibles y algoritmo correspondiente al agente de contraste.",
     "defaults": {},
     "sections": [
       {
@@ -1168,7 +1117,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM hepática multifásica: T1 en/fuera de fase, T2, DWI/ADC, T1 3D FS precontraste y fases dinámicas arterial tardía, portal y transicional con contraste extracelular o hepatobiliar según pregunta; fase hepatobiliar si gadoxetato. Registrar agente, dosis, temporización, calidad y antecedentes de cirrosis, hepatitis B crónica o HCC previo. MRCP solo si existe pregunta biliar adicional; no incluirla como sustituto de MRCP dedicada.",
+        "placeholder": "RM hepática con T1 en/fuera de fase, T2, DWI/ADC y T1 3D precontraste; adquisiciones dinámicas temporizadas según agente: arterial tardía y portal venosa, más fase tardía extracelular para agentes extracelulares; con gadoxetato, fase transicional y hepatobiliar según protocolo. Registrar agente, dosis, tasa/bolus, temporización, calidad de fase arterial, artefactos y fases realmente obtenidas. MRCP solo si existe pregunta biliar adicional. Documentar población de riesgo y antecedentes: cirrosis (etiología), HBV crónica, HCC previo/actual, trasplante y tratamientos locorregionales. No etiquetar como LI-RADS un estudio no multifásico/no diagnóstico ni una población excluida.",
         "order": 0
       },
       {
@@ -1176,7 +1125,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por observación: segmento Couinaud, tamaño, APHE no periférico, lavado no periférico, cápsula, crecimiento umbral, patrón de realce, difusión y fase hepatobiliar si adquirida; relación vascular/invasión tumoral. Describir cirrosis/hipertensión portal y hallazgos adicionales. Aplicar LI-RADS solo en población elegible (cirrosis apropiada, hepatitis B crónica o HCC actual/previo); si no, describir sin asignar categoría.",
+        "placeholder": "Parénquima hepático y signos de cirrosis/hipertensión portal [ ]; por cada observación: segmento Couinaud, tamaño, número, crecimiento umbral, APHE no periférico, lavado no periférico, cápsula, arquitectura, grasa/hemorragia, difusión y señal en fase hepatobiliar si adquirida [ ]; patrón de realce y relación con vasos [ ]; invasión macrovascular [ ]; hallazgos extrahepáticos incluidos en cobertura [ ]. Para gadoxetato, evaluar lavado mayor solo en fase portal venosa; hipointensidad transicional/hepatobiliar puede ser característica auxiliar y no debe confundirse con lavado mayor. Registrar fase omitida o degradada. En hígado tratado, utilizar algoritmo LI-RADS Treatment Response cuando corresponda, no categoría diagnóstica de observación no tratada.",
         "order": 1
       },
       {
@@ -1184,7 +1133,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Observación hepática [LR-1/2/3/4/5/M/TIV/NC] solo si el paciente y el protocolo cumplen criterios LI-RADS CT/MRI v2018; en otro contexto, describir diagnóstico diferencial sin categoría LI-RADS.",
+        "placeholder": "Población elegible para LI-RADS [sí/no/condicional; fundamento]; calidad y suficiencia del estudio [ ]; observaciones por separado con categoría LR-1/2/3/4/5/M/TIV/NC solo si el algoritmo v2018 es aplicable [ ]; invasión macrovascular [ ]; limitaciones [ ]. LR-M indica malignidad probable no específica de HCC; LR-TIV describe tumor en vena; LR-NC si no categorizable. Si no es población elegible, describir hallazgos y diferencial sin asignar categoría. No convertir hallazgos auxiliares aislados en LR-5.",
         "order": 2
       },
       {
@@ -1192,7 +1141,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Conducta según categoría, población de riesgo y comité hepatobiliar. No asignar LR-5 fuera de población elegible ni si fases esenciales faltan; no recomendar trasplante/ablación automáticamente. Seguimiento y AFP según guía HCC y contexto individual.",
+        "placeholder": "Seguimiento, estudio adicional, biopsia o discusión hepatobiliar según categoría, población y contexto. Verificar elegibilidad y fases antes de emitir categoría. En paciente no elegible, usar informe descriptivo y diagnóstico diferencial convencional. No recomendar trasplante, ablación, tratamiento ni AFP/intervalos fijos automáticamente; decisiones según equipo hepatobiliar y guía aplicable.",
         "order": 3
       }
     ],
@@ -1208,32 +1157,15 @@
     "id": "3dcf55f7-c6ca-4920-9ecc-964cfeb2436b",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Biopsia percutánea de lesión sospechosa visible solo por RM, sin correlato accesible en ecografía/mamografía; no incluye marcaje prequirúrgico independiente.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Intervención mamaria por RMN en decúbito prono con bobina bilateral y compresión suave: localización de lesión realzante dudosa, guía reticular, marcaje con clip o semilla magnética/radiactiva bajo control de RMN; secuencias T1 3D dinámicas con contraste en tres fases y sustracción para confirmar colocación. Control mamográfico posterior."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Lesión diana en [cuadrante/unión de cuadrantes] de mama [derecha/izquierda] a [distancia del pezón] cm, [mm], con realce [patrón] y cinética [tipo I-II-III]; clip [colocado/no] a [mm] de la lesión. Posición de aguja/coaxial correcta; lesión realzante residual [sí/no]. Hematoma [pequeño] [...]. Mamografía post-marcaje muestra el clip [estable]. Biopsia de la lesión con [número de muestras] y complicaciones [leve]. Registro de la ubicación quirúrgica [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Biopsia/marcaje por RMN de lesión mamaria [localización, mm] realzante [tipo] con clip confirmado [sí/no]; procedimiento [completado/sin incidencias]; sin complicaciones inmediatas."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Localización preoperatoria y mamografía de control con el clip; resultados anatomopatológicos en 5-7 días y revisión en comité mamario; repetir biopsia si discordancia; control ecográfico si hematoma."
-      }
-    },
+    "description": "Biopsia percutánea de lesión mamaria visible solo por RM, cuando no existe correlato accesible por ecografía/mamografía y la lesión es claramente identificable durante el procedimiento. No incluye marcaje prequirúrgico independiente, localización con semilla ni cirugía. Si el blanco no se visualiza de forma fiable, no realizar biopsia a ciegas.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Intervención mamaria por RMN en decúbito prono con bobina bilateral y compresión suave: localización de lesión realzante dudosa, guía reticular, marcaje con clip o semilla magnética/radiactiva bajo control de RMN; secuencias T1 3D dinámicas con contraste en tres fases y sustracción para confirmar colocación. Control mamográfico posterior.",
+        "placeholder": "Verificación de indicación, consentimiento, lateralidad, alergias, riesgo hemorrágico/medicación y correlación con mamografía/ecografía/RM previas. Paciente en decúbito prono con bobina y dispositivo de biopsia compatibles; confirmar posición y accesibilidad del blanco en imágenes precontraste y secuencias dinámicas poscontraste/sustracción. Documentar anestesia, abordaje, sistema de biopsia (habitualmente asistido por vacío), calibre, número de muestras, clip/marker si colocado y control de posición. Si el blanco no se identifica tras contraste, revisar bolo y compresión, considerar imágenes tardías; si persiste no visible, cancelar/no biopsiar y recomendar seguimiento de intervalo corto según contexto. No usar semilla/alambre como si fueran parte rutinaria de la biopsia.",
         "order": 0
       },
       {
@@ -1241,7 +1173,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión diana en [cuadrante/unión de cuadrantes] de mama [derecha/izquierda] a [distancia del pezón] cm, [mm], con realce [patrón] y cinética [tipo I-II-III]; clip [colocado/no] a [mm] de la lesión. Posición de aguja/coaxial correcta; lesión realzante residual [sí/no]. Hematoma [pequeño] [...]. Mamografía post-marcaje muestra el clip [estable]. Biopsia de la lesión con [número de muestras] y complicaciones [leve]. Registro de la ubicación quirúrgica [...].",
+        "placeholder": "Mama y lado [ ]; lesión diana y localización (cuadrante/reloj, distancia al pezón, profundidad), tamaño y patrón de realce [ ]; visualización del blanco durante el procedimiento [ ]; posición de aguja/cámara de muestreo respecto al blanco [ ]; dispositivo y muestras obtenidas [ ]; clip/marker: tipo, colocado/no colocado, posición respecto al blanco y posible migración [ ]; control mamográfico posbiopsia (proyecciones y posición del clip) [ ]; hematoma/complicaciones [ ]; procedimiento completado o cancelado y motivo [ ]. Diferenciar resultado técnico del procedimiento de resultado histopatológico.",
         "order": 1
       },
       {
@@ -1249,7 +1181,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia/marcaje por RMN de lesión mamaria [localización, mm] realzante [tipo] con clip confirmado [sí/no]; procedimiento [completado/sin incidencias]; sin complicaciones inmediatas.",
+        "placeholder": "Biopsia mamaria guiada por RM [realizada/cancelada], lesión diana [ ]; muestreo [adecuado/limitado/no realizado], número de muestras [ ]; clip [estado y posición] y complicaciones [ ]. Si se canceló por no visualización, indicarlo explícitamente; no declarar biopsia completada ni benignidad.",
         "order": 2
       },
       {
@@ -1257,7 +1189,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Localización preoperatoria y mamografía de control con el clip; resultados anatomopatológicos en 5-7 días y revisión en comité mamario; repetir biopsia si discordancia; control ecográfico si hematoma.",
+        "placeholder": "Enviar muestras a anatomía patológica y emitir addendum de concordancia radiológico-patológica cuando se disponga del resultado; no prometer plazos fijos. Si se colocó clip, documentar su posición y realizar mamografía posprocedimiento según protocolo local. Si el blanco no fue visible y se canceló, recomendar RM de seguimiento a corto intervalo o reprogramación según contexto multidisciplinario. La localización prequirúrgica posterior es un procedimiento separado. No indicar cirugía ni repetir biopsia automáticamente.",
         "order": 3
       }
     ],
