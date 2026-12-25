@@ -330,15 +330,15 @@
     "id": "97e3ed5a-9211-4376-939c-a148512de33c",
     "body_part": "ANTEBRAZO",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Antebrazo (AP y Lateral)",
+    "description": "Radiografía AP y lateral del antebrazo. La evaluación completa de fracturas diafisarias requiere valorar las articulaciones del codo y la muñeca, con proyecciones adicionales dedicadas si no caben en las imágenes del antebrazo.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías AP y lateral del antebrazo [derecho/izquierdo], centradas en el segmento sintomático; incluir articulaciones de codo y muñeca cuando la solicitud o el mecanismo lo requieran. Si existe dolor en muñeca/DRUJ o sospecha de lesión de Essex-Lopresti, obtener imágenes dirigidas de muñeca y documentar la indicación."
+        "text": "Radiografías AP y lateral del antebrazo [derecho/izquierdo], incluyendo articulaciones del codo y muñeca (en la misma imagen o mediante proyecciones dedicadas separadas si es necesario). Registrar centrado, rotación, calidad y si alguna articulación no quedó incluida. Ante trauma, valorar alineación radiocapitelar, radiocubital proximal y distal; documentar dolor en muñeca/codo y mecanismo. Si se sospecha lesión de Essex-Lopresti, añadir evaluación dirigida de muñeca/DRUJ y codo; no inferir normalidad articular si no se adquirió."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Radio y ulna/cúbito: corticales, alineación, angulación, acortamiento, desplazamiento y consolidación [ ]. Partes blandas [ ]. Articulación radiocapitelar, radiocubital proximal y distal y muñeca: describir solo si están incluidas y adecuadamente posicionadas; congruencia/alineación [ ]. No declarar espacios articulares normales si no se muestran en la adquisición."
+        "text": "Radio y ulna/cúbito: corticales, alineación, angulación, acortamiento, desplazamiento, conminución y consolidación [ ]. Alineación radiocapitelar y radiocubital proximal [solo si evaluable]; articulación radiocubital distal, varianza cubital y congruencia de muñeca [solo si incluidas en vistas adecuadas]. Partes blandas/derrame de codo [ ]. Buscar patrones Monteggia/Galeazzi y signos indirectos de lesión asociada; no declarar articulaciones adyacentes normales si no se muestran."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -346,7 +346,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si persiste sospecha de fractura oculta con radiografías iniciales negativas, considerar repetición o TC/RM según región y pregunta clínica. Si se sospecha lesión de Essex-Lopresti, evaluar específicamente muñeca y articulación radiocubital distal."
+        "text": "Si persiste sospecha de fractura oculta con radiografías iniciales negativas o indeterminadas, considerar repetición en 10–14 días o TC sin contraste según localización y pregunta; RM si la pregunta es lesión de partes blandas/estrés. Si se sospecha lesión de Essex-Lopresti, evaluar específicamente muñeca/DRUJ y codo, y correlacionar con clínica; no concluir estabilidad de articulaciones no incluidas."
       }
     },
     "sections": [
@@ -355,7 +355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías AP y lateral del antebrazo [derecho/izquierdo], centradas en el segmento sintomático; incluir articulaciones de codo y muñeca cuando la solicitud o el mecanismo lo requieran. Si existe dolor en muñeca/DRUJ o sospecha de lesión de Essex-Lopresti, obtener imágenes dirigidas de muñeca y documentar la indicación.",
+        "placeholder": "Radiografías AP y lateral del antebrazo [derecho/izquierdo], incluyendo articulaciones del codo y muñeca (en la misma imagen o mediante proyecciones dedicadas separadas si es necesario). Registrar centrado, rotación, calidad y si alguna articulación no quedó incluida. Ante trauma, valorar alineación radiocapitelar, radiocubital proximal y distal; documentar dolor en muñeca/codo y mecanismo. Si se sospecha lesión de Essex-Lopresti, añadir evaluación dirigida de muñeca/DRUJ y codo; no inferir normalidad articular si no se adquirió.",
         "order": 0
       },
       {
@@ -363,7 +363,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Radio y ulna/cúbito: corticales, alineación, angulación, acortamiento, desplazamiento y consolidación [ ]. Partes blandas [ ]. Articulación radiocapitelar, radiocubital proximal y distal y muñeca: describir solo si están incluidas y adecuadamente posicionadas; congruencia/alineación [ ]. No declarar espacios articulares normales si no se muestran en la adquisición.",
+        "placeholder": "Radio y ulna/cúbito: corticales, alineación, angulación, acortamiento, desplazamiento, conminución y consolidación [ ]. Alineación radiocapitelar y radiocubital proximal [solo si evaluable]; articulación radiocubital distal, varianza cubital y congruencia de muñeca [solo si incluidas en vistas adecuadas]. Partes blandas/derrame de codo [ ]. Buscar patrones Monteggia/Galeazzi y signos indirectos de lesión asociada; no declarar articulaciones adyacentes normales si no se muestran.",
         "order": 1
       },
       {
@@ -379,7 +379,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si persiste sospecha de fractura oculta con radiografías iniciales negativas, considerar repetición o TC/RM según región y pregunta clínica. Si se sospecha lesión de Essex-Lopresti, evaluar específicamente muñeca y articulación radiocubital distal.",
+        "placeholder": "Si persiste sospecha de fractura oculta con radiografías iniciales negativas o indeterminadas, considerar repetición en 10–14 días o TC sin contraste según localización y pregunta; RM si la pregunta es lesión de partes blandas/estrés. Si se sospecha lesión de Essex-Lopresti, evaluar específicamente muñeca/DRUJ y codo, y correlacionar con clínica; no concluir estabilidad de articulaciones no incluidas.",
         "order": 3
       }
     ],
@@ -395,7 +395,7 @@
     "id": "3204ff79-b1ad-4380-b62b-40bf9e1ecfc2",
     "body_part": "ATM",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Articulación Temporomandibular (Boca Abierta/Cerrada)",
+    "description": "Proyecciones radiográficas funcionales de ATM en boca cerrada/abierta para valoración ósea y traslación condilar. No evalúan directamente el disco ni excluyen alteración interna; especificar la técnica real porque las proyecciones no son intercambiables.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -476,7 +476,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si persiste sospecha clínica de fractura con radiografías negativas o indeterminadas, considerar TC sin contraste o RM según contexto. No utilizar proyección en rana cuando se sospecha fractura proximal o luxación."
+        "text": "Si persiste sospecha clínica de fractura con radiografías negativas o indeterminadas, considerar RM sin contraste o TC sin contraste según contexto y disponibilidad; una TC negativa con sospecha persistente puede requerir RM. No utilizar proyección en rana cuando se sospecha fractura proximal o luxación. Tras reducción de luxación, obtener AP y lateral para confirmar congruencia."
       }
     },
     "sections": [
@@ -509,7 +509,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si persiste sospecha clínica de fractura con radiografías negativas o indeterminadas, considerar TC sin contraste o RM según contexto. No utilizar proyección en rana cuando se sospecha fractura proximal o luxación.",
+        "placeholder": "Si persiste sospecha clínica de fractura con radiografías negativas o indeterminadas, considerar RM sin contraste o TC sin contraste según contexto y disponibilidad; una TC negativa con sospecha persistente puede requerir RM. No utilizar proyección en rana cuando se sospecha fractura proximal o luxación. Tras reducción de luxación, obtener AP y lateral para confirmar congruencia.",
         "order": 3
       }
     ],
@@ -533,7 +533,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Calcáneo [derecho/izquierdo]: corticales, cuerpo, tuberosidad, sustentaculum tali y faceta posterior [ ]. Fractura [sitio, desplazamiento, conminución y extensión intraarticular]. Articulación subtalar [congruencia/ensanchamiento/depresión]. Ángulos de Böhler [ ]° y Gissane [ ]° solo si medidos y técnicamente válidos. Partes blandas [ ]."
+        "text": "Calcáneo [derecho/izquierdo]: corticales, cuerpo, tuberosidad, sustentaculum tali y faceta posterior [ ]. Fractura [sitio, desplazamiento, conminución y extensión intraarticular]. Articulación subtalar [congruencia/ensanchamiento/depresión]. Ángulos de Böhler [ ]° y Gissane [ ]° solo si medidos y técnicamente válidos; un valor normal no excluye fractura. Partes blandas [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -541,7 +541,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC sin contraste para caracterizar fractura intraarticular, conminución y planificación. Correlacionar con mecanismo y examen clínico; no inferir ausencia de fractura compleja desde una única proyección."
+        "text": "TC sin contraste si se identifica o sospecha fractura intraarticular, conminución, depresión subtalar, ángulo de Böhler reducido o discordancia clínico-radiográfica, para clasificación y planificación. Correlacionar con mecanismo y examen clínico; no inferir ausencia de fractura compleja desde una única proyección."
       }
     },
     "sections": [
@@ -558,7 +558,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calcáneo [derecho/izquierdo]: corticales, cuerpo, tuberosidad, sustentaculum tali y faceta posterior [ ]. Fractura [sitio, desplazamiento, conminución y extensión intraarticular]. Articulación subtalar [congruencia/ensanchamiento/depresión]. Ángulos de Böhler [ ]° y Gissane [ ]° solo si medidos y técnicamente válidos. Partes blandas [ ].",
+        "placeholder": "Calcáneo [derecho/izquierdo]: corticales, cuerpo, tuberosidad, sustentaculum tali y faceta posterior [ ]. Fractura [sitio, desplazamiento, conminución y extensión intraarticular]. Articulación subtalar [congruencia/ensanchamiento/depresión]. Ángulos de Böhler [ ]° y Gissane [ ]° solo si medidos y técnicamente válidos; un valor normal no excluye fractura. Partes blandas [ ].",
         "order": 1
       },
       {
@@ -574,7 +574,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC sin contraste para caracterizar fractura intraarticular, conminución y planificación. Correlacionar con mecanismo y examen clínico; no inferir ausencia de fractura compleja desde una única proyección.",
+        "placeholder": "TC sin contraste si se identifica o sospecha fractura intraarticular, conminución, depresión subtalar, ángulo de Böhler reducido o discordancia clínico-radiográfica, para clasificación y planificación. Correlacionar con mecanismo y examen clínico; no inferir ausencia de fractura compleja desde una única proyección.",
         "order": 3
       }
     ],
@@ -590,23 +590,23 @@
     "id": "ca505a56-2d59-4ce7-94b2-029638d9df97",
     "body_part": "CISTOGRAFÍA",
     "version": "1.0",
-    "description": "Estudio fluoroscópico de vejiga durante llenado y micción para valorar reflujo vesicoureteral, vaciamiento y uretra posterior; no sustituye la cistografía retrógrada de llenado para fuga vesical.",
+    "description": "Estudio fluoroscópico del tracto urinario inferior durante llenado vesical y micción para valorar vejiga, uretra, reflujo vesicoureteral y vaciamiento. El protocolo de VCUG no sustituye la cistografía retrógrada con distensión activa para sospecha de fuga vesical traumática/posoperatoria.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Tras sondaje vesical atraumático, instilación retrógrada de contraste hidrosoluble diluido por gravedad hasta distensión adecuada/tolerancia; documentar volumen instilado, proyecciones durante llenado, fase miccional y residuo posmiccional si evaluable. Registrar si el estudio se limita por dolor, espasmo o imposibilidad de micción."
+        "text": "Indicación clínica, edad/contexto, antecedentes de ITU/reflujo, cirugía/trauma y estudios previos [ ]. Cateterización vesical aséptica y atraumática; tipo/calibre de sonda [ ], vaciamiento vesical inicial [ ], contraste yodado intravesical diluido [concentración], instilación por gravedad, volumen administrado y estimación de capacidad [ ]; detener ante dolor, extravasación o resistencia/complicación. Documentar fase de llenado temprano y progresivo, imágenes oblicuas de vejiga a distensión adecuada, fluoroscopia intermitente de baja dosis/pulsos, fase miccional con uretra completa y proyecciones adecuadas, imágenes de fosas renales y vejiga inmediatamente postmicción; ciclos adicionales solo si indicados. Registrar si no se logró micción o si la uretra no quedó completamente demostrada."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vejiga durante llenado: capacidad/contorno, trabeculación, divertículos, defecto de repleción o extravasación [ ]. Reflujo vesicoureteral [ausente/presente: lado, grado y fase]; uretra durante micción [segmentos opacificados, calibre, válvulas/estenosis]; vaciamiento [completo/incompleto] y residuo [ ]. No afirmar normalidad de uretra si no se obtuvo fase miccional adecuada."
+        "text": "Vejiga: contorno, localización, capacidad/volumen al inicio del reflujo, trabeculación, divertículos, defectos de repleción, ureterocele y extravasación [ ]. Reflujo vesicoureteral [ausente/presente], lado, fase de aparición (llenado/ micción), grado máximo y extensión hasta pelvis/cálices/parénquima; reflujo intrarrenal [ ]. Ureteres y sistemas colectores [dilatación, tortuosidad, drenaje]; uretra completa durante micción [segmentos, calibre, válvulas/estenosis/divertículos]. Vaciamiento [completo/incompleto], residuo posmiccional [ ]. Si coexiste obstrucción, describirla y evitar atribuir toda dilatación al reflujo o sobregraduarlo. Documentar limitaciones de fase miccional/postmiccional."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cistouretrografía miccional: [sin reflujo / reflujo vesicoureteral derecho-izquierdo-bilateral, grado / alteración vesical / hallazgo uretral / estudio limitado]."
+        "text": "Cistouretrografía miccional: [sin reflujo / reflujo vesicoureteral derecho-izquierdo-bilateral, grado máximo y fase / alteración vesical / hallazgo uretral / extravasación / estudio limitado]. Indicar si uretra y fosas renales fueron adecuadamente evaluadas y si el residuo posmiccional fue medible."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con indicación urológica. Si la pregunta es fuga vesical traumática o posoperatoria, realizar/interpretar protocolo específico de cistografía retrógrada con distensión vesical adecuada; no sustituirlo por llenado pasivo ni por una VCUG incompleta."
+        "text": "Correlacionar con indicación urológica, ecografía y antecedentes. Si la pregunta es fuga vesical traumática o posoperatoria, realizar protocolo específico de cistografía retrógrada con distensión vesical activa y adecuada; no sustituirlo por llenado pasivo ni por una VCUG incompleta. Si no se obtuvo micción/uretra completa, considerar completar estudio según criterio clínico."
       }
     },
     "sections": [
@@ -615,7 +615,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tras sondaje vesical atraumático, instilación retrógrada de contraste hidrosoluble diluido por gravedad hasta distensión adecuada/tolerancia; documentar volumen instilado, proyecciones durante llenado, fase miccional y residuo posmiccional si evaluable. Registrar si el estudio se limita por dolor, espasmo o imposibilidad de micción.",
+        "placeholder": "Indicación clínica, edad/contexto, antecedentes de ITU/reflujo, cirugía/trauma y estudios previos [ ]. Cateterización vesical aséptica y atraumática; tipo/calibre de sonda [ ], vaciamiento vesical inicial [ ], contraste yodado intravesical diluido [concentración], instilación por gravedad, volumen administrado y estimación de capacidad [ ]; detener ante dolor, extravasación o resistencia/complicación. Documentar fase de llenado temprano y progresivo, imágenes oblicuas de vejiga a distensión adecuada, fluoroscopia intermitente de baja dosis/pulsos, fase miccional con uretra completa y proyecciones adecuadas, imágenes de fosas renales y vejiga inmediatamente postmicción; ciclos adicionales solo si indicados. Registrar si no se logró micción o si la uretra no quedó completamente demostrada.",
         "order": 0
       },
       {
@@ -623,7 +623,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga durante llenado: capacidad/contorno, trabeculación, divertículos, defecto de repleción o extravasación [ ]. Reflujo vesicoureteral [ausente/presente: lado, grado y fase]; uretra durante micción [segmentos opacificados, calibre, válvulas/estenosis]; vaciamiento [completo/incompleto] y residuo [ ]. No afirmar normalidad de uretra si no se obtuvo fase miccional adecuada.",
+        "placeholder": "Vejiga: contorno, localización, capacidad/volumen al inicio del reflujo, trabeculación, divertículos, defectos de repleción, ureterocele y extravasación [ ]. Reflujo vesicoureteral [ausente/presente], lado, fase de aparición (llenado/ micción), grado máximo y extensión hasta pelvis/cálices/parénquima; reflujo intrarrenal [ ]. Ureteres y sistemas colectores [dilatación, tortuosidad, drenaje]; uretra completa durante micción [segmentos, calibre, válvulas/estenosis/divertículos]. Vaciamiento [completo/incompleto], residuo posmiccional [ ]. Si coexiste obstrucción, describirla y evitar atribuir toda dilatación al reflujo o sobregraduarlo. Documentar limitaciones de fase miccional/postmiccional.",
         "order": 1
       },
       {
@@ -631,7 +631,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cistouretrografía miccional: [sin reflujo / reflujo vesicoureteral derecho-izquierdo-bilateral, grado / alteración vesical / hallazgo uretral / estudio limitado].",
+        "placeholder": "Cistouretrografía miccional: [sin reflujo / reflujo vesicoureteral derecho-izquierdo-bilateral, grado máximo y fase / alteración vesical / hallazgo uretral / extravasación / estudio limitado]. Indicar si uretra y fosas renales fueron adecuadamente evaluadas y si el residuo posmiccional fue medible.",
         "order": 2
       },
       {
@@ -639,7 +639,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con indicación urológica. Si la pregunta es fuga vesical traumática o posoperatoria, realizar/interpretar protocolo específico de cistografía retrógrada con distensión vesical adecuada; no sustituirlo por llenado pasivo ni por una VCUG incompleta.",
+        "placeholder": "Correlacionar con indicación urológica, ecografía y antecedentes. Si la pregunta es fuga vesical traumática o posoperatoria, realizar protocolo específico de cistografía retrógrada con distensión vesical activa y adecuada; no sustituirlo por llenado pasivo ni por una VCUG incompleta. Si no se obtuvo micción/uretra completa, considerar completar estudio según criterio clínico.",
         "order": 3
       }
     ],
