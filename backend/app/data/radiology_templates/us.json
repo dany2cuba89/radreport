@@ -1989,24 +1989,7 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía transrectal con transductor endocavitario; próstata en planos axial y sagital; mediciones AP, transversal y longitudinal; volumen por fórmula elipsoide; evaluación de zona periférica, transición, central, cápsula y vesículas seminales. No incluir biopsia si no se realizó."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Volumen prostático [ ]; lóbulo medio/protrusión intravesical [ ]; ecogenicidad y calcificaciones; lesiones focales [localización, dimensiones, ecogenicidad, vascularidad]; cápsula; vesículas seminales y conductos eyaculadores. La ecografía convencional no confirma ni excluye cáncer ni sustituye PI-RADS en RM."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía transrectal: [volumen y morfología / hiperplasia / lesión focal inespecífica / absceso / hallazgo]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con PSA, tacto rectal y RM multiparamétrica cuando esté indicada. Histología solo mediante biopsia; no asignar PI-RADS por ecografía."
-      }
-    }
+    "defaults": {}
   },
   {
     "name": "Biopsia Prostática Guiada por Ecografía Transrectal (Sistemática y/o Dirigida)",
@@ -2053,24 +2036,7 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación [ ]; abordaje [transrectal/transperineal]; guía [TRUS/fusión RM-US]; identificación de lesión diana [sector, lado, zona]; anestesia/bloqueo [ ]; preparación y medidas de prevención infecciosa según protocolo; aguja/dispositivo [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Registro de aguja y trayectoria; muestreo sistemático [número de cilindros por lado/sector]; muestreo dirigido [lesión y número de cilindros]; cilindros enviados por frasco y rotulación; complicaciones inmediatas [sangrado/vasovagal/retención/otras]. No describir histología en informe de imagen."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Biopsia prostática: [técnicamente completada / parcial / no completada]; número de cilindros sistemáticos [ ]; dirigidos [ ]; complicaciones [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Enviar muestras a anatomía patológica y asegurar correlación radiológico-patológica. La vía transrectal o transperineal depende de indicación, riesgo infeccioso, anatomía y protocolo; no indicar repetición/terapia por resultado ecográfico."
-      }
-    }
+    "defaults": {}
   },
   {
     "name": "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)",
