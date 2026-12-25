@@ -1092,3 +1092,19 @@ def test_tanda_138_renal_and_bladder_ultrasound_has_one_template_with_optional_t
     assert "no asignar bosniak" in findings
     assert "no asignar categoría bosniak" in renal["sections"][2]["placeholder"].lower()
     assert "no sustituye la evaluación especializada" in renal["sections"][3]["placeholder"].lower()
+
+
+def test_tanda_139_head_ct_noncontrast_postcontrast_and_paired_phases_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    noncontrast = by_id["cf8d1d77-42b2-4917-ac71-f12888030d39"]
+    paired = by_id["a80b9f54-8323-4010-a535-6babea61cd23"]
+    postcontrast = by_id["b74a6a9a-115d-4f28-9f39-d799e1580c8b"]
+
+    assert "sin contraste" in noncontrast["name"].lower()
+    assert "fase simple y postcontraste" in paired["sections"][0]["placeholder"].lower()
+    assert "no es protocolo inicial rutinario" in paired["description"].lower()
+    assert "postcontraste iv (fase única" in postcontrast["name"].lower()
+    assert "no presupone fase simple previa" in postcontrast["description"].lower()
+    assert "no afirmar permeabilidad" in postcontrast["sections"][1]["placeholder"].lower()
+    assert "no es estudio de primera línea rutinario" in postcontrast["description"].lower()
+
