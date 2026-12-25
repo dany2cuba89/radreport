@@ -2223,3 +2223,25 @@ Se revisaron los dos protocolos NM activos pendientes de auditoría individual:
 3. **EANM Technologist Guide — MIBG Imaging.** Diferencia ¹²³I diagnóstico de ¹³¹I terapéutico y describe adquisición planar/SPECT-CT y usos en neuroblastoma/PPGL. https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf
 
 **Resultado:** ambos UUID quedan revisados y se mantienen activos sin cambios; sus protocolos ya separan radiotrazadores, indicaciones y criterios de interpretación.
+
+## Tanda 82 — separación de drenajes percutáneos por órgano y objetivo
+
+La plantilla genérica de drenaje mezclaba abscesos/colecciones, drenaje biliar, nefrostomía y toracostomía. Se mantuvieron los UUID históricos y se separaron los procedimientos con acceso, anatomía, dispositivos y cuidados distintos:
+
+- **Drenaje percutáneo de absceso o colección** `a8c9523a-1dc2-46f5-8786-a520052a4c25`: conservado y limitado a aspiración/drenaje de colecciones. Ahora documenta caracterización, ruta segura, aspiración diagnóstica, técnica de colocación, calibre/posición, muestras y seguimiento individualizado; se eliminaron el umbral universal de retirada y el plazo fijo.
+- **Nefrostomía percutánea (colocación o recambio)** `e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f`: nueva plantilla para acceso calicial, sistema colector, posición del catéter, orina/cultivo, obstrucción y complicaciones propias.
+- **Drenaje percutáneo del espacio pleural** `f1a2b3c4-d5e6-4789-a012-4b5c6d7e8f90`: nueva plantilla para catéter pleural, lateralidad, compartimento/loculaciones, posición, sistema de drenaje, volumen y control de neumotórax/expansión cuando se obtiene imagen.
+- **Colecistostomía percutánea** `a2b3c4d5-e6f7-4890-b123-5c6d7e8f9012`: nueva plantilla independiente para drenaje de vesícula, con ruta transhepática/transperitoneal, posición del catéter, bilis/cultivo y colecistografía solo si se realizó.
+- Se mantiene **colangiografía transhepática percutánea/drenaje biliar** `8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56` como protocolo específico de vía biliar; no se fusiona con colecistostomía ni nefrostomía.
+
+### Fuentes externas contrastadas
+
+1. **ACR–SIR–SPR Practice Parameter for Image-Guided Drainage/Aspiration of Abscesses and Fluid Collections.** Define aspiración y drenaje de colecciones, exige adaptar la técnica a indicación/ruta, documentar localización del catéter y prever seguimiento de débito e imagen. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=2
+2. **CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange (2025).** Describe nefrostomía como procedimiento propio para descompresión del sistema colector, con acceso calicial, planificación de trayecto, monitorización, cultivo y seguimiento del catéter. https://link.springer.com/article/10.1007/s00270-025-04328-9
+3. **SIR Quality Improvement Standards for Percutaneous Cholecystostomy and Percutaneous Transhepatic Biliary Interventions.** Distingue colecistostomía (drenaje vesicular) de acceso/drenaje transhepático de los conductos biliares. https://www.jvir.org/article/S1051044320305923/pdf
+4. **RadiologyInfo — Biliary Interventions.** Diferencia drenaje biliar externo, interno-externo y colocación de catéter en vesícula mediante colecistostomía. https://www.radiologyinfo.org/en/info/biliary
+5. **Percutaneous Chest Tube for Pleural Effusion and Pneumothorax.** Describe el catéter pleural guiado por imagen, elección de trayectoria/posición según aire, líquido y loculaciones, y uso de ecografía como guía habitual para colecciones pleurales. https://pmc.ncbi.nlm.nih.gov/articles/PMC9433150/
+6. **Thoracostomy FAQ — ACEP.** Distingue aspiración pleural, drenaje percutáneo con catéter permanente y toracostomía abierta; no deben documentarse como si fueran el mismo procedimiento. https://www.acep.org/administration/reimbursement/reimbursement-faqs/thoracostomy-faq
+
+**Límites:** la plantilla de colección no debe usarse para nefrostomía, drenaje pleural ni colecistostomía. La PTC/PTBD no equivale a drenaje vesicular. El débito, irrigación, succión, recambio y retirada de catéter se individualizan según órgano, dispositivo, evolución e instrucciones del equipo tratante; no se fijan automáticamente en la plantilla.
+
