@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 86.
+Última actualización: Tanda 87.
 
 ## Estado global
 
@@ -10,8 +10,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Activas: **380**.
 - Inactivas/históricas: **148**.
 - UUID únicos: **528**.
-- UUID del catálogo con revisión individual documentada: **477**.
-- Pendientes de revisión individual: **51**.
+- UUID del catálogo con revisión individual documentada: **504**.
+- Pendientes de revisión individual: **24**.
 
 «Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
@@ -19,42 +19,17 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–86 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–87 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 84A: separación de drenaje de colección, nefrostomía, drenaje pleural y colecistostomía.
 - Tanda 84B: ecografía escrotal, peneana, prostática y cervical delimitadas; correcciones de abdomen, riñón/vejiga, rodilla y suprarrenales.
 - Tanda 85: radiografías de cadera, calcáneo, codo, antebrazo, sacro/cóccix, dedos y tórax portátil delimitadas.
 - Tanda 86: Doppler TCD microémbolos/shunt separado; criterios carotídeos IAC 2023; CBD contextual; elastografía tiroidea separada de TI-RADS; implantes mamarios diferenciados del postratamiento.
+- Tanda 87: radiografía de extremidades/orbitas, sialografía, dacriocistografía y biopsia percutánea corregidas; paraguas históricos sustituidos revisados.
 
 ## Pendientes por UUID
 
-### CR — 27 pendientes
-- `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
-- `0b55450b-3262-47a9-844c-d45df8ac7a1c` — Artrografía multirregional (retirada del selector; sustituida por protocolos articulares individuales) (inactiva/histórica)
-- `a83bd84f-ce0e-46e1-86c9-54a17ddbc38c` — Radiografía de Clavícula
-- `64c5bc31-85bf-4613-92dd-098635f67fda` — Radiografía Simple Columna (Cervical, Dorsal, Lumbar, Dorsolumbar, Lumbosacra, Total, Odontoides) (inactiva/histórica)
-- `f7143b95-7388-40f5-a94a-cdedcff0f5ab` — Radiografía de Cráneo AP y Lateral (inactiva/histórica)
-- `7ec24268-c987-4f7c-9c5c-a7b559950656` — Radiografía de Cráneo Carrasquilla (Base de Cráneo) (inactiva/histórica)
-- `51aab183-e30f-4e92-aedc-76bbac45ab32` — Radiografía de Escápula
-- `b11defb6-6efd-45dc-94b6-7865633c79b3` — Radiografía Simple Extremidad (Hombro, Codo, Muñeca, Mano, Rodilla, Tobillo, Pie, Dedo, Clavícula, Escápula, Mortise, Túnel) (inactiva/histórica)
-- `bfc2a448-d60b-466f-b526-6bc94946f525` — Radiografía de Fémur (AP y Lateral)
-- `27ad66c1-05cb-4697-98a7-6f28286da1ce` — Sialografía (Glándulas Salivales)
-- `cce02fb9-1044-40f5-97e3-52ecfeb0aa98` — Radiografía de Brazo / Húmero (AP y Lateral)
-- `3df016d0-2f95-467b-96e7-73f30cf54f79` — Biopsia Percutánea (TAC / US / RMN guiada) - Órgano / Lesión
-- `45345550-177d-42a5-b132-5cda1601f625` — Mamografía Bilateral (CC y MLO) / Unilateral / Estereotáctica con BAAF (inactiva/histórica)
-- `fdb6d6da-f951-4a1c-a931-9ffb0de3de5a` — Radiografía de Mandíbula (AP, Lateral, Towne)
-- `3f3c1ff2-3ae4-4825-99ff-831c71d2ea94` — Radiografía de Muñeca (AP, Lateral, Oblicua)
-- `4bfd7516-2234-44c0-b59b-5cf63b2eb780` — Radiografía de Pierna / Tibia-Peroné (AP y Lateral)
-- `cf005ab6-cca7-4b2b-93b3-8f8c61a69c90` — Radiografía Simple Tórax (PA/Lateral / AP Portátil / Lordótica / Telecardiograma Simple/Completo/Perfilograma / Distancia) (inactiva/histórica)
-- `3dd1a38a-695e-44f4-9411-3378242be041` — Radiografía de Tórax (Lordótica) (inactiva/histórica)
-- `f0bd089b-1b23-4e09-a660-393b309a24ad` — Radiografía de Tórax AP Portátil (inactiva/histórica)
-- `413059e6-64fc-474e-948a-6051043aa99b` — Radiografía de Tórax Lordótica (inactiva/histórica)
-- `464b646c-3c78-4e6e-b326-7776dce38839` — Radiografía de Tórax PA y Lateral (inactiva/histórica)
-- `6b845034-8813-4b43-b643-3e645f3c242a` — Estudios Urológicos Contrastados (IVU, Pielografía Retrógrada/Percutánea, Ureteropielografía, Cistografía, Uretrografía) (inactiva/histórica)
-- `35c73634-6bdb-4203-b87f-a0635e08601b` — Dacriocistografía
-- `5482689e-ebdf-441b-8e88-ebffda950b3e` — Colangiografía (Endoscópica CPRE / Percutánea / Transoperatoria) (inactiva/histórica)
-- `53dd4f68-a4ed-4098-b66c-a8fe6a86ca66` — Colangiografía (Endoscópica/PerCutánea/Transoperatoria) (inactiva/histórica)
-- `99ca97e4-acaa-4d94-aa58-92d40e6e2c0c` — Colangiografía (Percutánea / Catéter-T / Transoperatoria / Endoscópica-CPRE) (inactiva/histórica)
-- `3afb4410-b56b-46f2-be18-1ef847c58486` — Radiografía de Órbitas
+### CR — 0 pendientes
+- Ninguna
 
 ### CT — 0 pendientes
 - Ninguna
