@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 560
-    assert len(ids) == len(set(ids)) == 560
+    assert len(records) == 561
+    assert len(ids) == len(set(ids)) == 561
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -54,7 +54,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     inactive = [item for item in records if not item.get("is_active", True)]
 
     assert len(active) == 407
-    assert len(inactive) == 153
+    assert len(inactive) == 154
     assert len(active) + len(inactive) == len(records)
 
 
@@ -229,6 +229,29 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_105_retires_legacy_splenoportography_and_adds_transsplenic_portography():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    legacy = by_id["59e12175-5ab3-4fcb-8150-d43a88c47eba"]
+    transsplenic = by_id["f1a0c005-0005-4000-8000-000000000001"]
+
+    assert legacy["is_active"] is False
+    assert "plantilla histórica inactiva" in legacy["description"].lower()
+    assert transsplenic["is_active"] is True
+    assert transsplenic["name"] == "Portografía Transesplénica Percutánea (Acceso Portal Directo / Intervención)"
+    assert "no equivale a la antigua esplenoportografía" in transsplenic["description"].lower()
+
+    technique = transsplenic["sections"][0]["placeholder"].lower()
+    findings = transsplenic["sections"][1]["placeholder"].lower()
+    impression = transsplenic["sections"][2]["placeholder"].lower()
+    recommendations = transsplenic["sections"][3]["placeholder"].lower()
+    assert "guiado por ecografía" in technique and "cierre del trayecto" in technique
+    assert "vena mesentérica superior" in findings and "hemoperitoneo" in findings
+    assert "no medidos" in impression
+    assert "vigilancia hemostática" in recommendations
+    assert "no indicar automáticamente" in recommendations
+    assert all(not (section["default_text"] or "").strip() for section in transsplenic["sections"])
+
 
 def test_tanda_104_separates_aortoiliac_angiography_from_lower_limb_runoff():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
