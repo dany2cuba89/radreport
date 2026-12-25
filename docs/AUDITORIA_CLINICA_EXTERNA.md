@@ -174,6 +174,20 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** esta tanda confirma alcance y separación anatómica; no sustituye la evaluación clínica ni la selección individual de proyecciones.
 
+## Tanda 123 — Cráneo, cefalometría y estudios craneofaciales (CR)
+
+**Alcance:** diez plantillas revisadas: cráneo AP/lateral, cefalometría lateral, cefalometría PA, mastoides, mandíbula, senos paranasales, órbitas, ATM, costillas y esternón.
+
+**Resultado:** se corrigieron tres alcances. La telerradiografía cefalométrica de ortodoncia/cirugía ortognática queda exclusivamente lateral, con mediciones sagitales y verticales (SNA/SNB/ANB/Wits solo si trazadas). La segunda plantilla queda como PA para asimetría y dimensión transversal; se eliminan de ella las medidas sagitales que no corresponden a esa proyección. La radiografía simple de senos paranasales se limita a indicaciones excepcionales y se prohíbe como imagen inicial rutinaria para rinosinusitis aguda no complicada o enfermedad crónica; se explicita que no distingue etiología viral/bacteriana ni debe guiar antibióticos. Las plantillas de cráneo, mastoides, mandíbula, órbitas, ATM, costillas y esternón mantienen sus objetivos específicos y las limitaciones ya documentadas.
+
+**Fuentes externas contrastadas:**
+1. NCBI Bookshelf — *Orthodontics, Cephalometric Analysis*: lateral cephalometry evaluates sagittal/vertical dimensions; PA cephalometry evaluates transverse dimensions and asymmetry. https://www.ncbi.nlm.nih.gov/books/NBK594272/
+2. ACR — *Appropriateness Criteria: Sinonasal Disease*: radiography of paranasal sinuses is usually not appropriate for acute uncomplicated rhinosinusitis and is not recommended as routine imaging for chronic disease; CT is preferred for selected chronic/complicated/surgical scenarios. https://acsearch.acr.org/docs/69502/Narrative/
+3. AAO-HNS — *Clinical Practice Guideline: Adult Sinusitis Update*: imaging is not indicated for uncomplicated acute rhinosinusitis; sinus X-rays are not clinically indicated and CT is used for selected chronic disease. https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1002/ohn.1344
+4. British Orthodontic Society — *Orthodontic Radiographs*: lateral cephalometry should be clinically justified and not used to predict facial growth; PA views are selected for facial asymmetry. https://www.bos.org.uk/wp-content/uploads/2022/03/Orthodontic-Radiographs-2016-2.pdf
+
+**Límite:** las proyecciones cefalométricas son bidimensionales y dependientes de trazado/posicionamiento; no predicen crecimiento ni reemplazan evaluación clínica. La radiografía simple de senos no diagnostica etiología bacteriana.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
