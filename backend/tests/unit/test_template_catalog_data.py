@@ -3885,3 +3885,34 @@ def test_tanda_237_venous_tos_and_peripheral_neurosonography_templates_are_compl
     assert "umbral universal aislado" in median_text
     assert "aanem recomienda medir csa o diámetro" in ulnar_text
     assert "trayecto intrapélvico" in sciatic_text and "síndrome piriforme" in sciatic_text
+
+
+
+def test_tanda_236_venous_tos_brachial_plexus_and_peripheral_nerve_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "5a2e8c13-7d49-4f60-a3b2-9c1e6d8f4a75",
+        "6a8f2d0c-7b43-4f1d-9a21-3c5e7b8d0f42",
+        "7b9e3c14-8d52-4a60-b1f7-2e9c6d0a5f83",
+        "8c2f4d15-9e63-4b71-a2f8-3d0e7c1b6a94",
+        "9d3f7a21-6b84-4c50-8e12-5a7b9c2d4f61",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    venous_tos, plexus, median, ulnar, sciatic = [by_id[i] for i in ids]
+    vtos_text = " ".join(section["placeholder"] for section in venous_tos["sections"]).lower()
+    plexus_text = " ".join(section["placeholder"] for section in plexus["sections"]).lower()
+    median_text = " ".join(section["placeholder"] for section in median["sections"]).lower()
+    ulnar_text = " ".join(section["placeholder"] for section in ulnar["sections"]).lower()
+    sciatic_text = " ".join(section["placeholder"] for section in sciatic["sections"]).lower()
+    assert "no realizar provocación si trombosis aguda" in vtos_text
+    assert "raíces intraforaminales" in plexus_text
+    assert "12 cm proximal" in median_text and "no aplicar punto de corte" in median_text
+    assert "inestabilidad dinámica aislada puede existir en asintomáticos" in ulnar_text
+    assert "no evalúa adecuadamente el trayecto intrapélvico" in sciatic_text
