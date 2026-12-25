@@ -2570,12 +2570,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Aorta Abdominal (Aneurisma / Dissección / Endoprótesis)",
+    "name": "Angio-TC de Aorta Abdominal Nativa (Aneurisma / Disección / Planificación)",
     "modality": "CT",
     "id": "dd8a2d08-82af-41cc-9a20-1613700bea82",
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Aorta Abdominal (Aneurisma / Dissección / Endoprótesis)",
+    "description": "Angio-TC de aorta abdominal nativa para caracterización de aneurisma, síndrome aórtico o planificación vascular. La vigilancia post-EVAR dispone de plantilla multipásica independiente.",
     "defaults": {},
     "sections": [
       {
@@ -2583,7 +2583,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de aorta abdominal para aneurisma, síndrome aórtico, planificación o seguimiento de endoprótesis según indicación. Registrar cobertura (incluyendo ramas y accesos cuando se planifique intervención), fase(s) realmente adquiridas, sincronización/retardo, contraste, reconstrucciones centerline/doble oblicuas y 3D, dosis y limitaciones. En vigilancia de endoprótesis, seleccionar fases sin contraste, arterial y/o tardía conforme a pregunta clínica y protocolo validado; no asumir que una sola fase arterial excluye endofuga.",
+        "placeholder": "Angio-TC de aorta abdominal nativa. Registrar cobertura, fase(s) realmente adquiridas, sincronización/retardo del bolo, contraste, reconstrucciones centerline/doble oblicuas y 3D, dosis y limitaciones. Extender a tórax/pelvis cuando la pregunta clínica requiera valorar enfermedad toracoabdominal o síndrome aórtico agudo; no asumir cobertura fuera del campo.",
         "order": 0
       },
       {
@@ -2591,7 +2591,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Medir diámetros aórticos máximos en planos ortogonales al eje central y consignar nivel anatómico, extensión y morfología del aneurisma; describir trombo mural, ramas viscerales/renales, ilíacas y signos de rotura o malperfusión según cobertura. Si existe endoprótesis: posición, fijación, sellado, componentes, permeabilidad de ramas/miembros, diámetro del saco comparado con previos y signos de endofuga; indicar fase en la que se identifica y limitaciones. No afirmar permeabilidad de ramas no cubiertas ni ausencia de endofuga si no se adquirieron fases adecuadas.",
+        "placeholder": "Medir diámetros aórticos máximos en planos ortogonales al eje central y consignar nivel anatómico, extensión y morfología del aneurisma; describir trombo mural, ramas viscerales/renales, ilíacas y signos de rotura o malperfusión según cobertura. Si existe reparación previa, identificarla y remitir la valoración detallada del dispositivo a protocolo de seguimiento post-reparación; no mezclar con evaluación de aorta nativa.",
         "order": 1
       },
       {
@@ -2599,7 +2599,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir diámetro máximo, localización y extensión del aneurisma o síndrome aórtico. En endoprótesis, informar integridad/posición, permeabilidad, evolución del saco y presencia/ausencia de endofuga en las fases disponibles; si la fase no permite excluirla, declararlo. Usar clasificación anatómica pertinente solo cuando los datos estén disponibles. Crawford se reserva para aneurismas toracoabdominales y no se aplica a aneurisma abdominal aislado.",
+        "placeholder": "Resumir diámetro máximo, localización y extensión del aneurisma o síndrome aórtico. Para disección, indicar Stanford A/B solo si la cobertura permite clasificarla y describir la extensión anatómica demostrada. Si la cobertura no incluye tórax/pelvis, declarar que la extensión fuera del campo no fue evaluada. Crawford se reserva para aneurismas toracoabdominales.",
         "order": 2
       },
       {
@@ -3664,6 +3664,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Radiografías son la imagen inicial. CT sin contraste es útil para caracterizar fracturas complejas y lesión ósea de Lisfranc tras radiografías normales/equívocas; RM evalúa mejor ligamentos y médula. No emitir recomendaciones terapéuticas automáticas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Angio-TC de Aorta Abdominal Post-EVAR (Seguimiento / Endofuga)",
+    "modality": "CT",
+    "id": "f1a0c003-0001-4000-8000-000000000013",
+    "body_part": "VASCULAR AÓRTICA",
+    "version": "1.0",
+    "description": "Angio-TC multipásica dedicada a vigilancia de reparación endovascular de aneurisma aórtico abdominal (EVAR), con evaluación de endofuga, saco y dispositivo. No es el protocolo de caracterización de aneurisma nativo.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angio-TC de abdomen y pelvis para seguimiento post-EVAR. Registrar cobertura completa del saco y dispositivo, fase(s) realmente adquiridas [sin contraste / arterial / tardía], sincronización y retardo del bolo, contraste, reconstrucciones centerline, doble oblicuas y 3D, dosis y limitaciones. El protocolo puede ser bifásico o trifásico según pregunta, hallazgos previos, función renal y protocolo institucional; no asumir que una sola fase arterial excluye endofuga.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Endoprótesis: tipo/componentes visibles, posición, zonas de sellado proximal/distal, apposition, migración, angulación/kinking, fractura o separación de componentes; permeabilidad de cuerpo y ramas/miembros, estenosis u oclusión. Saco aneurismático: diámetro máximo ortogonal y volumen si se calcula, comparación con estudios previos. Endofuga [ausente / presente: tipo si clasificable, localización, fase de detección y fuente probable]; otras complicaciones [infección, pseudoaneurisma, rotura, fístula] solo si demostradas. Evaluar arterias renales/ilíacas y ramas cubiertas según cobertura. Declarar segmentos no evaluables y limitación de fase; no excluir endofuga si el protocolo no permite detectarla.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estado post-EVAR: [dispositivo íntegro y permeable / complicación ...]. Saco aneurismático [estable / disminución / aumento] respecto a [fecha/medida]. Endofuga [no identificada en las fases disponibles / tipo ... / indeterminada por limitación técnica]. Resumir migración, kinking, oclusión de rama o signos de rotura si existen. No afirmar ausencia de endofuga cuando no se adquirieron fases adecuadas.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comparar con estudios previos técnicamente comparables y con el protocolo de vigilancia vascular. No imponer intervalos de seguimiento automáticos: frecuencia y modalidad dependen de hallazgos, riesgo de complicación, función renal y equipo tratante. Si se sospecha endofuga no caracterizada, recomendar fase o modalidad complementaria solo cuando esté justificado.",
         "order": 3
       }
     ],
