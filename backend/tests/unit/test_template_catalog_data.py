@@ -3263,3 +3263,34 @@ def test_tanda_219_spine_rectal_and_cardiac_mr_templates_have_no_hidden_defaults
     assert "respuesta casi completa" in rectal_text
     assert "gradiente por rm no sustituye doppler" in hcm_text
     assert "criterio mayor morfofuncional de padua" in arrhythmogenic_text
+
+
+
+def test_tanda_220_congenital_and_infiltrative_cardiac_mr_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0004-4000-8000-000000000003",
+        "f1a0c002-0004-4000-8000-000000000004",
+        "f1a0c002-0004-4000-8000-000000000005",
+        "f1a0c002-0004-4000-8000-000000000006",
+        "f1a0c002-0004-4000-8000-000000000007",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    fontan, tof, iron, amyloid, sarcoid = [by_id[i] for i in ids]
+    fontan_text = " ".join(section["placeholder"] for section in fontan["sections"]).lower()
+    tof_text = " ".join(section["placeholder"] for section in tof["sections"]).lower()
+    iron_text = " ".join(section["placeholder"] for section in iron["sections"]).lower()
+    amyloid_text = " ".join(section["placeholder"] for section in amyloid["sections"]).lower()
+    sarcoid_text = " ".join(section["placeholder"] for section in sarcoid["sections"]).lower()
+    assert "no forzar qp/qs" in fontan_text
+    assert "no recomendar reemplazo valvular por un único parámetro" in tof_text
+    assert "no extrapolar esos umbrales a 3 t" in iron_text
+    assert "no distingue de forma definitiva al de attr" in amyloid_text
+    assert "fdg-pet" in sarcoid_text and "cmr normal" in sarcoid_text
