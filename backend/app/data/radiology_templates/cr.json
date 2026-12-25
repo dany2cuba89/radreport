@@ -6487,19 +6487,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Ecografía torácica previa para localizar y caracterizar líquido/loculaciones; para neumotórax, seleccionar guía por imagen apropiada. Acceso [intercostal/lateral], lado [ ], sitio [ ], técnica [Seldinger/trocar], guía [US/TC/fluoroscopia], catéter [tipo/calibre], dirección y posición final [ ]. Conexión a [sello de agua/sistema de drenaje/succión solo si prescrita]. Aspiración inicial [volumen] y muestras [ ]."
+        "text": "Indicación [derrame/empiema/hemotórax/neumotórax/otra], estabilidad y estudios previos [ ]. Para líquido pleural, utilizar ecografía torácica en la posición del procedimiento, salvo emergencia; documentar ventana, profundidad, pulmón/diáfragma y órganos adyacentes. En neumotórax, la ecografía no es obligatoria de rutina; puede ayudar en neumotórax loculado o pulmón adherido. Elegir calibre según indicación: drenajes pequeños (<14 F) sirven para la mayoría, incluido empiema; considerar mayor calibre en trauma inestable, neumotórax con ventilación mecánica o fuga aérea importante, hemotórax y pleurodesis. Registrar lateralidad, sitio, acceso sobre borde superior de costilla, técnica, guía, calibre, fenestraciones, posición final, fijación con sutura y sistema de sello de agua. Aspiración inicial y muestras [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Espacio pleural [derecho/izquierdo], indicación [derrame/empiema/hemotórax/neumotórax/otro], distribución [libre/loculada], características [ ]. Catéter y extremo [posición, trayecto, fenestraciones]; volumen y aspecto inicial del drenaje [ ]; muestras [ ]. Reexpansión pulmonar y residuo pleural/neumotórax en control si adquirido [ ]. Complicaciones [sangrado, lesión pulmonar, malposición, enfisema subcutáneo, otras]."
+        "text": "Documentar distribución pleural y loculaciones, posición de todo el catéter y fenestraciones dentro de la cavidad, trayecto, drenaje inicial y aspecto, fuga aérea, expansión pulmonar, residuo y complicaciones. Diferenciar hallazgos observados de imagen de control; no afirmar reexpansión ni ausencia de neumotórax si no se adquirió control."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Catéter pleural percutáneo [derecho/izquierdo] [colocado/no colocado], posición [ ], drenaje inicial [ ], resultado técnico [ ]. Hallazgos de control [solo si imagen postprocedimiento realizada]."
+        "text": "Catéter pleural [derecho/izquierdo] [colocado/no colocado], posición [ ], indicación [ ], drenaje inicial [ ] y resultado técnico [ ]. Complicaciones [ ]. Hallazgos de control solo si imagen postprocedimiento fue realizada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Monitorizar estado respiratorio, débito y funcionamiento del sistema; control radiográfico/ecográfico según indicación y protocolo local. El sello de agua, succión, pinzamiento y retirada deben quedar a cargo del equipo tratante; no asumir una pauta universal."
+        "text": "Monitorizar respiración, débito, fuga aérea y funcionamiento del sistema. Obtener radiografía de tórax de control dentro de las primeras horas para verificar posición según BTS/protocolo; individualizar si hay otra estrategia de control. En drenaje por derrame, tos repetitiva o dolor torácico requieren pinzamiento temporal y valoración para evitar edema de reexpansión. No prescribir succión, pinzamiento prolongado ni retirada de forma automática: decisión del equipo tratante. El límite orientativo de 1,5 L de BTS corresponde a una sesión de aspiración pleural, no debe trasladarse sin más al manejo de un drenaje torácico continuo."
       }
     },
     "sections": [
@@ -6508,7 +6508,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía torácica previa para localizar y caracterizar líquido/loculaciones; para neumotórax, seleccionar guía por imagen apropiada. Acceso [intercostal/lateral], lado [ ], sitio [ ], técnica [Seldinger/trocar], guía [US/TC/fluoroscopia], catéter [tipo/calibre], dirección y posición final [ ]. Conexión a [sello de agua/sistema de drenaje/succión solo si prescrita]. Aspiración inicial [volumen] y muestras [ ].",
+        "placeholder": "Indicación [derrame/empiema/hemotórax/neumotórax/otra], estabilidad y estudios previos [ ]. Para líquido pleural, utilizar ecografía torácica en la posición del procedimiento, salvo emergencia; documentar ventana, profundidad, pulmón/diáfragma y órganos adyacentes. En neumotórax, la ecografía no es obligatoria de rutina; puede ayudar en neumotórax loculado o pulmón adherido. Elegir calibre según indicación: drenajes pequeños (<14 F) sirven para la mayoría, incluido empiema; considerar mayor calibre en trauma inestable, neumotórax con ventilación mecánica o fuga aérea importante, hemotórax y pleurodesis. Registrar lateralidad, sitio, acceso sobre borde superior de costilla, técnica, guía, calibre, fenestraciones, posición final, fijación con sutura y sistema de sello de agua. Aspiración inicial y muestras [ ].",
         "order": 0
       },
       {
@@ -6516,7 +6516,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Espacio pleural [derecho/izquierdo], indicación [derrame/empiema/hemotórax/neumotórax/otro], distribución [libre/loculada], características [ ]. Catéter y extremo [posición, trayecto, fenestraciones]; volumen y aspecto inicial del drenaje [ ]; muestras [ ]. Reexpansión pulmonar y residuo pleural/neumotórax en control si adquirido [ ]. Complicaciones [sangrado, lesión pulmonar, malposición, enfisema subcutáneo, otras].",
+        "placeholder": "Documentar distribución pleural y loculaciones, posición de todo el catéter y fenestraciones dentro de la cavidad, trayecto, drenaje inicial y aspecto, fuga aérea, expansión pulmonar, residuo y complicaciones. Diferenciar hallazgos observados de imagen de control; no afirmar reexpansión ni ausencia de neumotórax si no se adquirió control.",
         "order": 1
       },
       {
@@ -6524,7 +6524,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Catéter pleural percutáneo [derecho/izquierdo] [colocado/no colocado], posición [ ], drenaje inicial [ ], resultado técnico [ ]. Hallazgos de control [solo si imagen postprocedimiento realizada].",
+        "placeholder": "Catéter pleural [derecho/izquierdo] [colocado/no colocado], posición [ ], indicación [ ], drenaje inicial [ ] y resultado técnico [ ]. Complicaciones [ ]. Hallazgos de control solo si imagen postprocedimiento fue realizada.",
         "order": 2
       },
       {
@@ -6532,7 +6532,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Monitorizar estado respiratorio, débito y funcionamiento del sistema; control radiográfico/ecográfico según indicación y protocolo local. El sello de agua, succión, pinzamiento y retirada deben quedar a cargo del equipo tratante; no asumir una pauta universal.",
+        "placeholder": "Monitorizar respiración, débito, fuga aérea y funcionamiento del sistema. Obtener radiografía de tórax de control dentro de las primeras horas para verificar posición según BTS/protocolo; individualizar si hay otra estrategia de control. En drenaje por derrame, tos repetitiva o dolor torácico requieren pinzamiento temporal y valoración para evitar edema de reexpansión. No prescribir succión, pinzamiento prolongado ni retirada de forma automática: decisión del equipo tratante. El límite orientativo de 1,5 L de BTS corresponde a una sesión de aspiración pleural, no debe trasladarse sin más al manejo de un drenaje torácico continuo.",
         "order": 3
       }
     ],
@@ -6552,19 +6552,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Guía ecográfica y/o fluoroscópica; vesícula y ruta de acceso [transhepática/transperitoneal] identificadas; punción con técnica estéril, aspiración de bilis, muestra para cultivo si indicada y colocación de catéter [tipo/calibre] mediante guía. Documentar posición de punta y fenestraciones, volumen aspirado, contraste y colecistografía si se realizó."
+        "text": "Indicación y contexto [colecistitis aguda grave/alto riesgo quirúrgico/emp em a/otra]; confirmar que se ha valorado colecistectomía como tratamiento de primera línea cuando sea factible y que la colecistostomía está indicada como alternativa o puente. Ecografía y/o TC para planificar vesícula, hígado, colon y órganos interpuestos; documentar coagulopatía, ascitis y anatomía. Seleccionar ruta transhepática o transperitoneal según anatomía y riesgo; la ruta transhepática suele preferirse por estabilidad del catéter, pero ponderar enfermedad hepática y riesgo hemorrágico. Guía [US/fluoroscopia/TC], técnica [Seldinger/trocar], calibre/tipo, fijación, aspiración, muestras y contraste solo si indicado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vesícula [dimensiones, distensión, pared, cálculos/barro], contenido [bilis/pus], ruta de acceso [ ], catéter [posición intraluminal, asa y fenestraciones], volumen/aspecto del aspirado [ ], cultivo [ ]. Opacificación del conducto cístico y vía biliar [solo si colecistografía realizada]; fuga/extravasación [ ]. Complicaciones [ ]."
+        "text": "Vesícula y pared, contenido [bilis/pus], cálculos/barro, ruta real de acceso, trayecto, punta y fenestraciones completamente intraluminales, volumen/aspecto aspirado y cultivo si obtenido. Documentar fuga biliar, sangrado, lesión de hígado/intestino, posición no satisfactoria y complicaciones. Opacificación de cístico, colédoco y duodeno solo si se realizó colecistografía; no inferir permeabilidad por el drenaje bilioso."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Colecistostomía percutánea [derecha/izquierda según acceso] técnicamente [exitosa/no completada], catéter [calibre] en luz vesicular, drenaje inicial [ ]."
+        "text": "Colecistostomía percutánea [transhepática/transperitoneal] [completada/no completada], catéter [calibre] con extremo/fenestraciones [ ], drenaje [ ] y complicaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cuidados y débito del catéter según protocolo local y equipo hepatobiliar; plan de control, colecistografía, recambio o retirada individualizado tras evolución clínica. No asumir permeabilidad del cístico ni indicar retirada automáticamente."
+        "text": "Cuidados, lavados, débito y seguimiento según protocolo local y equipo hepatobiliar. Antes de retirar, valorar resolución clínica, madurez del trayecto y permeabilidad biliar; la colangiografía por el tubo puede documentar cístico, colédoco y paso al duodeno. El consenso publicado en 2026 favorece mantener drenajes generalmente 4–6 semanas y realizar colangiografía antes de retirada; para vía transperitoneal recomienda al menos 6 semanas. Son recomendaciones de consenso, no un plazo universal: individualizar según ruta, evolución, plan de colecistectomía y protocolo local. No asumir que una prueba de pinzamiento es obligatoria ni suficiente por sí sola."
       }
     },
     "sections": [
@@ -6573,7 +6573,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Guía ecográfica y/o fluoroscópica; vesícula y ruta de acceso [transhepática/transperitoneal] identificadas; punción con técnica estéril, aspiración de bilis, muestra para cultivo si indicada y colocación de catéter [tipo/calibre] mediante guía. Documentar posición de punta y fenestraciones, volumen aspirado, contraste y colecistografía si se realizó.",
+        "placeholder": "Indicación y contexto [colecistitis aguda grave/alto riesgo quirúrgico/emp em a/otra]; confirmar que se ha valorado colecistectomía como tratamiento de primera línea cuando sea factible y que la colecistostomía está indicada como alternativa o puente. Ecografía y/o TC para planificar vesícula, hígado, colon y órganos interpuestos; documentar coagulopatía, ascitis y anatomía. Seleccionar ruta transhepática o transperitoneal según anatomía y riesgo; la ruta transhepática suele preferirse por estabilidad del catéter, pero ponderar enfermedad hepática y riesgo hemorrágico. Guía [US/fluoroscopia/TC], técnica [Seldinger/trocar], calibre/tipo, fijación, aspiración, muestras y contraste solo si indicado.",
         "order": 0
       },
       {
@@ -6581,7 +6581,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vesícula [dimensiones, distensión, pared, cálculos/barro], contenido [bilis/pus], ruta de acceso [ ], catéter [posición intraluminal, asa y fenestraciones], volumen/aspecto del aspirado [ ], cultivo [ ]. Opacificación del conducto cístico y vía biliar [solo si colecistografía realizada]; fuga/extravasación [ ]. Complicaciones [ ].",
+        "placeholder": "Vesícula y pared, contenido [bilis/pus], cálculos/barro, ruta real de acceso, trayecto, punta y fenestraciones completamente intraluminales, volumen/aspecto aspirado y cultivo si obtenido. Documentar fuga biliar, sangrado, lesión de hígado/intestino, posición no satisfactoria y complicaciones. Opacificación de cístico, colédoco y duodeno solo si se realizó colecistografía; no inferir permeabilidad por el drenaje bilioso.",
         "order": 1
       },
       {
@@ -6589,7 +6589,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colecistostomía percutánea [derecha/izquierda según acceso] técnicamente [exitosa/no completada], catéter [calibre] en luz vesicular, drenaje inicial [ ].",
+        "placeholder": "Colecistostomía percutánea [transhepática/transperitoneal] [completada/no completada], catéter [calibre] con extremo/fenestraciones [ ], drenaje [ ] y complicaciones [ ].",
         "order": 2
       },
       {
@@ -6597,7 +6597,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cuidados y débito del catéter según protocolo local y equipo hepatobiliar; plan de control, colecistografía, recambio o retirada individualizado tras evolución clínica. No asumir permeabilidad del cístico ni indicar retirada automáticamente.",
+        "placeholder": "Cuidados, lavados, débito y seguimiento según protocolo local y equipo hepatobiliar. Antes de retirar, valorar resolución clínica, madurez del trayecto y permeabilidad biliar; la colangiografía por el tubo puede documentar cístico, colédoco y paso al duodeno. El consenso publicado en 2026 favorece mantener drenajes generalmente 4–6 semanas y realizar colangiografía antes de retirada; para vía transperitoneal recomienda al menos 6 semanas. Son recomendaciones de consenso, no un plazo universal: individualizar según ruta, evolución, plan de colecistectomía y protocolo local. No asumir que una prueba de pinzamiento es obligatoria ni suficiente por sí sola.",
         "order": 3
       }
     ],
@@ -6617,19 +6617,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja/cánula [ ]; balón [fabricante/modelo si relevante, volumen y presión máximos registrados]; altura/cavidad obtenida [ ]; cemento [tipo/viscosidad/volumen por nivel]."
+        "text": "Indicación [fractura osteoporótica dolorosa refractaria / lesión vertebral neoplásica / otra lesión dolorosa seleccionada]; correlación clínica e imagen avanzada [RM/TC], nivel y concordancia con dolor [ ]. Registrar duración y respuesta a tratamiento conservador, déficit neurológico, estado infeccioso y hemostasia. Contraindicaciones absolutas: septicemia, osteomielitis activa del nivel, infección del trayecto y coagulopatía no corregible. Considerar con cautela retropulsión con compromiso neurológico, extensión epidural tumoral, radiculopatía no atribuible a fractura y fractura estable en mejoría. Nivel(es), abordaje [uni/bipedicular], guía [fluoroscopia/TC], cánulas y dispositivo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Morfología y altura vertebral antes/después si medida; posición de cánulas y balón; expansión y retirada del balón; distribución del cemento en cavidad; fuga [disco/venosa/epidural/paravertebral/foramen]; relación con estructuras neurales; niveles adyacentes y limitaciones."
+        "text": "Documentar posición de cánulas y balón en proyecciones AP/lateral, volumen y presión máximos de inflado, altura/cavidad obtenida y si se detuvo por contacto con platillos o pared cortical. Cemento [tipo/viscosidad/volumen por nivel], distribución y relleno. Vigilar fuga venosa, discal, epidural, foraminal o paravertebral, compromiso neural y extravasación; registrar nivel y extensión. No interpretar aumento de altura como resultado clínico garantizado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cifoplastia con balón en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Cavidad/expansión [ ]; distribución del cemento [ ]; fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ]."
+        "text": "Cifoplastia con balón en [niveles]: [completada/parcial/no completada]; expansión/cavidad [ ]; cemento [ ]; fuga extraósea [localización/ausente]; complicaciones inmediatas [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vigilancia clínica y cuidados postprocedimiento según protocolo institucional. No inferir restauración anatómica completa ni recomendar tratamiento adicional automáticamente."
+        "text": "Vigilancia clínica y neurológica postprocedimiento según protocolo. La inyección de cemento debe realizarse bajo fluoroscopia en tiempo real y detenerse ante fuga posterior o extraósea significativa; no continuar para alcanzar un volumen predeterminado. Correlacionar evolución con dolor, función y calidad de vida; no recomendar otra intervención ni atribuir alivio clínico solo a la imagen."
       }
     },
     "sections": [
@@ -6638,7 +6638,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja/cánula [ ]; balón [fabricante/modelo si relevante, volumen y presión máximos registrados]; altura/cavidad obtenida [ ]; cemento [tipo/viscosidad/volumen por nivel].",
+        "placeholder": "Indicación [fractura osteoporótica dolorosa refractaria / lesión vertebral neoplásica / otra lesión dolorosa seleccionada]; correlación clínica e imagen avanzada [RM/TC], nivel y concordancia con dolor [ ]. Registrar duración y respuesta a tratamiento conservador, déficit neurológico, estado infeccioso y hemostasia. Contraindicaciones absolutas: septicemia, osteomielitis activa del nivel, infección del trayecto y coagulopatía no corregible. Considerar con cautela retropulsión con compromiso neurológico, extensión epidural tumoral, radiculopatía no atribuible a fractura y fractura estable en mejoría. Nivel(es), abordaje [uni/bipedicular], guía [fluoroscopia/TC], cánulas y dispositivo.",
         "order": 0
       },
       {
@@ -6646,7 +6646,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Morfología y altura vertebral antes/después si medida; posición de cánulas y balón; expansión y retirada del balón; distribución del cemento en cavidad; fuga [disco/venosa/epidural/paravertebral/foramen]; relación con estructuras neurales; niveles adyacentes y limitaciones.",
+        "placeholder": "Documentar posición de cánulas y balón en proyecciones AP/lateral, volumen y presión máximos de inflado, altura/cavidad obtenida y si se detuvo por contacto con platillos o pared cortical. Cemento [tipo/viscosidad/volumen por nivel], distribución y relleno. Vigilar fuga venosa, discal, epidural, foraminal o paravertebral, compromiso neural y extravasación; registrar nivel y extensión. No interpretar aumento de altura como resultado clínico garantizado.",
         "order": 1
       },
       {
@@ -6654,7 +6654,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cifoplastia con balón en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Cavidad/expansión [ ]; distribución del cemento [ ]; fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ].",
+        "placeholder": "Cifoplastia con balón en [niveles]: [completada/parcial/no completada]; expansión/cavidad [ ]; cemento [ ]; fuga extraósea [localización/ausente]; complicaciones inmediatas [ ].",
         "order": 2
       },
       {
@@ -6662,7 +6662,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia clínica y cuidados postprocedimiento según protocolo institucional. No inferir restauración anatómica completa ni recomendar tratamiento adicional automáticamente.",
+        "placeholder": "Vigilancia clínica y neurológica postprocedimiento según protocolo. La inyección de cemento debe realizarse bajo fluoroscopia en tiempo real y detenerse ante fuga posterior o extraósea significativa; no continuar para alcanzar un volumen predeterminado. Correlacionar evolución con dolor, función y calidad de vida; no recomendar otra intervención ni atribuir alivio clínico solo a la imagen.",
         "order": 3
       }
     ],
@@ -6682,19 +6682,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación del recambio [disfunción/obstrucción/desplazamiento/recambio programado/otro]; lado [ ]; fecha y tipo/calibre del catéter previo [ ]; guía fluoroscópica [ ]; opacificación del sistema colector si realizada; retirada sobre guía y colocación de nuevo catéter [tipo/calibre]; posición del asa; contraste, radiación y complicaciones."
+        "text": "Indicación [recambio programado/obstrucción/encrustación/desplazamiento/fuga/otro], lado, síntomas y estado infeccioso [ ]; fecha, tipo y calibre del catéter previo [ ]. Revisar función renal, hemograma/coagulación y cultivos cuando estén indicados. Acceso al trayecto maduro bajo fluoroscopia; asegurar guía intraluminal antes de retirar catéter previo y mantener acceso. Documentar catéter nuevo, calibre, material, asa y fijación. Si existe pus/pyonefrosis o infección activa, evitar inyección de contraste y manipulaciones innecesarias que aumenten presión intrarrenal y riesgo de bacteriemia; obtener muestra si procede."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Catéter previo [posición/estado/permeabilidad]; sistema colector [grado de dilatación/contenido]; trayecto existente [ ]; paso de contraste a uréter/vejiga solo si evaluado; posición final del nuevo catéter [ ]; extravasación, sangrado o lesión [ ]."
+        "text": "Catéter previo [posición, permeabilidad, incrustación, desplazamiento]; trayecto [ ]; sistema colector [ ]; nuevo catéter y asa [posición]; drenaje inicial [aspecto/volumen]; paso a uréter/vejiga solo si se evaluó. Registrar sangrado, extravasación, pérdida de acceso, lesión y complicaciones. No afirmar permeabilidad distal si no se opacificó o comprobó."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Recambio de nefrostomía [derecha/izquierda]: [exitoso/no completado], nuevo catéter [tipo/calibre] con asa en [ ]. Permeabilidad inicial [ ]. Complicaciones inmediatas [ ]."
+        "text": "Recambio de nefrostomía [derecha/izquierda] [exitoso/no completado], nuevo catéter [tipo/calibre] con asa en [ ], drenaje [ ], complicaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados y calendario de recambio según indicación clínica y protocolo institucional, sin intervalo universal."
+        "text": "Vigilar débito, hematuria, fiebre, dolor, fuga pericatéter y permeabilidad; ante fiebre, dolor en flanco, fuga o ausencia de drenaje, valorar recambio urgente. CIRSE 2025 propone recambios cada 6–8 semanas inicialmente y ampliar a 8–12 semanas si no hay incrustación; durante embarazo, 4–6 semanas. Si hay obstrucción/malposición sintomática, recambio urgente (idealmente dentro de 24 h). Usar estos intervalos como referencia adaptable a incrustación, indicación y protocolo, no como calendario rígido para todos."
       }
     },
     "sections": [
@@ -6703,7 +6703,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación del recambio [disfunción/obstrucción/desplazamiento/recambio programado/otro]; lado [ ]; fecha y tipo/calibre del catéter previo [ ]; guía fluoroscópica [ ]; opacificación del sistema colector si realizada; retirada sobre guía y colocación de nuevo catéter [tipo/calibre]; posición del asa; contraste, radiación y complicaciones.",
+        "placeholder": "Indicación [recambio programado/obstrucción/encrustación/desplazamiento/fuga/otro], lado, síntomas y estado infeccioso [ ]; fecha, tipo y calibre del catéter previo [ ]. Revisar función renal, hemograma/coagulación y cultivos cuando estén indicados. Acceso al trayecto maduro bajo fluoroscopia; asegurar guía intraluminal antes de retirar catéter previo y mantener acceso. Documentar catéter nuevo, calibre, material, asa y fijación. Si existe pus/pyonefrosis o infección activa, evitar inyección de contraste y manipulaciones innecesarias que aumenten presión intrarrenal y riesgo de bacteriemia; obtener muestra si procede.",
         "order": 0
       },
       {
@@ -6711,7 +6711,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Catéter previo [posición/estado/permeabilidad]; sistema colector [grado de dilatación/contenido]; trayecto existente [ ]; paso de contraste a uréter/vejiga solo si evaluado; posición final del nuevo catéter [ ]; extravasación, sangrado o lesión [ ].",
+        "placeholder": "Catéter previo [posición, permeabilidad, incrustación, desplazamiento]; trayecto [ ]; sistema colector [ ]; nuevo catéter y asa [posición]; drenaje inicial [aspecto/volumen]; paso a uréter/vejiga solo si se evaluó. Registrar sangrado, extravasación, pérdida de acceso, lesión y complicaciones. No afirmar permeabilidad distal si no se opacificó o comprobó.",
         "order": 1
       },
       {
@@ -6719,7 +6719,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Recambio de nefrostomía [derecha/izquierda]: [exitoso/no completado], nuevo catéter [tipo/calibre] con asa en [ ]. Permeabilidad inicial [ ]. Complicaciones inmediatas [ ].",
+        "placeholder": "Recambio de nefrostomía [derecha/izquierda] [exitoso/no completado], nuevo catéter [tipo/calibre] con asa en [ ], drenaje [ ], complicaciones [ ].",
         "order": 2
       },
       {
@@ -6727,7 +6727,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados y calendario de recambio según indicación clínica y protocolo institucional, sin intervalo universal.",
+        "placeholder": "Vigilar débito, hematuria, fiebre, dolor, fuga pericatéter y permeabilidad; ante fiebre, dolor en flanco, fuga o ausencia de drenaje, valorar recambio urgente. CIRSE 2025 propone recambios cada 6–8 semanas inicialmente y ampliar a 8–12 semanas si no hay incrustación; durante embarazo, 4–6 semanas. Si hay obstrucción/malposición sintomática, recambio urgente (idealmente dentro de 24 h). Usar estos intervalos como referencia adaptable a incrustación, indicación y protocolo, no como calendario rígido para todos.",
         "order": 3
       }
     ],
@@ -6747,19 +6747,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [yugular derecha/izquierda]; cateterización selectiva del TIPS existente; venografía inicial; medición de presiones portal y sistémica y gradiente portosistémico; cruce de estenosis/oclusión [ ]; angioplastia con balón [diámetro/presión]; extensión o nuevo stent [si realizado]; trombectomía/embolización de colaterales [solo si realizada]. Registrar contraste, radiación y sedación."
+        "text": "Indicación [Doppler sugestivo de disfunción / ascitis o hidrotórax recurrente / resangrado / trombosis portal / otra]; motivo del TIPS original y fecha [ ]; síntomas, complicaciones de hipertensión portal y Doppler/TC previos [ ]. La venografía con manometría se indica cuando hallazgos clínicos o Doppler justifican evaluación invasiva; no es control rutinario para todo paciente. Acceso [yugular/femoral/otro], cateterización del shunt, venografía y presiones directas portal y sistémica (VCI a nivel de salida del shunt, o sitio alternativo claramente especificado). Registrar sedación, ventilación y condiciones hemodinámicas que afectan medición."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Permeabilidad del TIPS [ ]; localización y longitud de estenosis/oclusión [ ]; angulación/kinking o mala alineación [ ]; trombo [ ]; colaterales y varices [ ]; presiones y gradiente antes/después; resultado angiográfico y hemodinámico tras maniobras; extravasación u otras complicaciones."
+        "text": "Describir permeabilidad, estenosis (sitio, longitud y porcentaje aproximado), trombo, angulación/kinking, hiperplasia, mala alineación, colaterales y flujo; documentar presión portal, presión VCI/auricular, gradiente portosistémico antes y después de cada dilatación o embolización. Registrar maniobras y diámetros de balón/stent. Diferenciar estenosis morfológica de repercusión hemodinámica y anotar limitaciones de medición."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Revisión de TIPS [diagnóstica/terapéutica], con disfunción [confirmada/no demostrada]; maniobras realizadas [ ]; gradiente pre [ ] y post [ ] mmHg; permeabilidad final [ ]; complicaciones [ ]."
+        "text": "Revisión de TIPS [diagnóstica/terapéutica], disfunción [confirmada/no demostrada], lesión [ ], intervención [ ], gradiente portosistémico pre [ ] y post [ ] mmHg, permeabilidad final [ ] y complicaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con síntomas, Doppler y contexto portal. No aplicar un umbral único de velocidad o gradiente como indicación automática de nueva revisión; documentar si la intervención fue realizada y su resultado."
+        "text": "Correlacionar con indicación original y respuesta clínica. EASL 2025 recomienda evaluación morfológica y medición de gradiente durante revisión; estenosis ≥50% se usa a menudo pero no define por sí sola disfunción. En sangrado variceal, objetivo de PPG <12 mmHg; en ascitis refractaria no existe objetivo óptimo tan definido, y gradientes <8 mmHg se asocian con mayor riesgo de encefalopatía. Evitar umbral universal para todas las indicaciones; interpretar con clínica, Doppler, mediciones y sedación."
       }
     },
     "sections": [
@@ -6768,7 +6768,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [yugular derecha/izquierda]; cateterización selectiva del TIPS existente; venografía inicial; medición de presiones portal y sistémica y gradiente portosistémico; cruce de estenosis/oclusión [ ]; angioplastia con balón [diámetro/presión]; extensión o nuevo stent [si realizado]; trombectomía/embolización de colaterales [solo si realizada]. Registrar contraste, radiación y sedación.",
+        "placeholder": "Indicación [Doppler sugestivo de disfunción / ascitis o hidrotórax recurrente / resangrado / trombosis portal / otra]; motivo del TIPS original y fecha [ ]; síntomas, complicaciones de hipertensión portal y Doppler/TC previos [ ]. La venografía con manometría se indica cuando hallazgos clínicos o Doppler justifican evaluación invasiva; no es control rutinario para todo paciente. Acceso [yugular/femoral/otro], cateterización del shunt, venografía y presiones directas portal y sistémica (VCI a nivel de salida del shunt, o sitio alternativo claramente especificado). Registrar sedación, ventilación y condiciones hemodinámicas que afectan medición.",
         "order": 0
       },
       {
@@ -6776,7 +6776,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Permeabilidad del TIPS [ ]; localización y longitud de estenosis/oclusión [ ]; angulación/kinking o mala alineación [ ]; trombo [ ]; colaterales y varices [ ]; presiones y gradiente antes/después; resultado angiográfico y hemodinámico tras maniobras; extravasación u otras complicaciones.",
+        "placeholder": "Describir permeabilidad, estenosis (sitio, longitud y porcentaje aproximado), trombo, angulación/kinking, hiperplasia, mala alineación, colaterales y flujo; documentar presión portal, presión VCI/auricular, gradiente portosistémico antes y después de cada dilatación o embolización. Registrar maniobras y diámetros de balón/stent. Diferenciar estenosis morfológica de repercusión hemodinámica y anotar limitaciones de medición.",
         "order": 1
       },
       {
@@ -6784,7 +6784,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Revisión de TIPS [diagnóstica/terapéutica], con disfunción [confirmada/no demostrada]; maniobras realizadas [ ]; gradiente pre [ ] y post [ ] mmHg; permeabilidad final [ ]; complicaciones [ ].",
+        "placeholder": "Revisión de TIPS [diagnóstica/terapéutica], disfunción [confirmada/no demostrada], lesión [ ], intervención [ ], gradiente portosistémico pre [ ] y post [ ] mmHg, permeabilidad final [ ] y complicaciones [ ].",
         "order": 2
       },
       {
@@ -6792,7 +6792,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas, Doppler y contexto portal. No aplicar un umbral único de velocidad o gradiente como indicación automática de nueva revisión; documentar si la intervención fue realizada y su resultado.",
+        "placeholder": "Correlacionar con indicación original y respuesta clínica. EASL 2025 recomienda evaluación morfológica y medición de gradiente durante revisión; estenosis ≥50% se usa a menudo pero no define por sí sola disfunción. En sangrado variceal, objetivo de PPG <12 mmHg; en ascitis refractaria no existe objetivo óptimo tan definido, y gradientes <8 mmHg se asocian con mayor riesgo de encefalopatía. Evitar umbral universal para todas las indicaciones; interpretar con clínica, Doppler, mediciones y sedación.",
         "order": 3
       }
     ],
