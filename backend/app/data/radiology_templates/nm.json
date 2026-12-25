@@ -38,7 +38,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad y artefactos [movimiento / atenuación / actividad extracardíaca / ninguno]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad entre estrés y reposo. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional en reposo y/o postestrés según gating y calidad. ECG/estrés: síntomas, capacidad funcional, FC, TA, respuesta cronotrópica, arritmias y cambios ST [ ].",
+        "placeholder": "Calidad y artefactos [movimiento / atenuación / actividad extracardíaca / ninguno]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad entre estrés y reposo. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional en reposo y/o postestrés según gating y calidad. Método de estrés finalmente utilizado, motivo de cambio o terminación precoz y eventos adversos [ ]. ECG/estrés: síntomas, capacidad funcional, FC, TA, respuesta cronotrópica, arritmias y cambios ST [ ].",
         "order": 1
       },
       {
