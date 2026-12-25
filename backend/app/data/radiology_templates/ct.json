@@ -2645,7 +2645,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000007",
     "body_part": "MUÑECA",
     "version": "1.0",
-    "description": "TC dedicada de muñeca sin contraste para fracturas del radio/ulna distales y carpo, extensión intraarticular o planificación; no sustituye RM para lesión ligamentaria o fractura oculta con edema medular.",
+    "description": "TC dedicada de muñeca sin contraste para caracterizar fracturas del radio distal y carpo, extensión intraarticular, alineación carpiana o planificación ósea. No evalúa de forma fiable TFCC ni ligamentos; MRI/US/artro-TC se seleccionan según la pregunta.",
     "defaults": {},
     "sections": [
       {
@@ -2653,7 +2653,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de muñeca [derecha/izquierda] sin contraste IV, cortes finos y reconstrucciones multiplanares alineadas con radio y carpo; 3D opcional para fractura compleja. Registrar cobertura, posición, inmovilización, artefactos y estudios previos.",
+        "placeholder": "TC de muñeca [derecha/izquierda] sin contraste IV, cortes finos y reconstrucciones multiplanares alineadas con radio y carpo; 3D opcional para fractura intraarticular compleja. Registrar mecanismo, radiografías previas, cobertura, posición/inmovilización, artefactos y si se incluye articulación radiocubital distal. No utilizar como imagen inicial de trauma; radiografías primero.",
         "order": 0
       },
       {
@@ -2661,7 +2661,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Radio y ulna distales, estiloides, superficie articular radiocarpiana, escafoides y demás huesos del carpo, alineación y arcos carpianos, articulaciones radiocubital distal y carpometacarpianas incluidas. Describir trazo, conminución, desplazamiento, escalón/depresión articular, fragmentos, subluxación y cuerpos libres. No inferir lesión TFCC o ligamentaria si no se demuestra indirectamente.",
+        "placeholder": "Describir radio y ulna distales, estiloides, superficie articular radiocarpiana, escafoides y demás huesos del carpo; articulaciones radiocubital distal, mediocarpiana y carpometacarpianas incluidas. Precisar trazo, fragmentación, desplazamiento, depresión, gap/escalón articular, alineación y arcos carpianos, subluxación/luxación y cuerpos libres. Comparar lado contralateral solo si adquirido. No inferir integridad del TFCC ni ligamentos.",
         "order": 1
       },
       {
@@ -2669,7 +2669,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de muñeca: [sin fractura / fractura de radio distal ... / fractura carpiana ... / incongruencia ... / estudio limitado], indicando extensión articular y alineación.",
+        "placeholder": "Concluir fractura por hueso y segmento, extensión articular, desplazamiento/depresión, congruencia y alineación; señalar limitaciones y estructuras no incluidas.",
         "order": 2
       },
       {
@@ -2677,7 +2677,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son la imagen inicial. CT sin contraste puede caracterizar fracturas carpianas o extensión articular tras radiografías negativas/equívocas; RM puede ser preferible para fractura oculta con edema o lesión ligamentaria. No emitir tratamiento automático.",
+        "placeholder": "Radiografías son la evaluación inicial. Tras radiografías negativas/equívocas con sospecha persistente, CT sin contraste y MRI sin contraste son opciones apropiadas; MRI detecta edema/fractura oculta y lesión ligamentaria. Para sospecha TFCC/ligamentos, considerar MRI, MR-artrografía o US según estructura; CT simple no excluye esas lesiones.",
         "order": 3
       }
     ],
@@ -2693,7 +2693,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000008",
     "body_part": "MANO",
     "version": "1.0",
-    "description": "TC dedicada de mano sin contraste para fracturas complejas, intraarticulares o luxofracturas de metacarpianos/falanges; no es estudio inicial rutinario y no sustituye evaluación radiográfica.",
+    "description": "TC dedicada de mano sin contraste para caracterizar fracturas complejas, intraarticulares o luxofracturas carpometacarpianas y cuerpos extraños radiopacos. Radiografías son la evaluación inicial; TC no es rutinaria para fracturas simples de metacarpianos/falanges.",
     "defaults": {},
     "sections": [
       {
@@ -2701,7 +2701,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de mano [derecha/izquierda] sin contraste IV, cortes finos con reconstrucciones multiplanares y 3D opcional para fractura compleja. Registrar dedos y región incluidos, posición, férula, artefactos y si la muñeca está fuera del campo.",
+        "placeholder": "TC de mano [derecha/izquierda] sin contraste IV, cortes finos con reconstrucciones multiplanares; 3D opcional para luxofractura compleja. Registrar mecanismo, dedo/región de interés, radiografías previas, cobertura, posición/férula, artefactos y si incluye muñeca. No usar como estudio inicial rutinario del trauma; no añadir contraste IV.",
         "order": 0
       },
       {
@@ -2709,7 +2709,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Metacarpianos, bases, diáfisis y cabezas; falanges proximales, medias y distales; articulaciones carpometacarpianas, metacarpofalángicas e interfalángicas incluidas. Describir fractura, desplazamiento, rotación, angulación, conminución, escalón articular, luxación/subluxación, cuerpos libres y cuerpo extraño radiopaco. No inferir lesión tendinosa o ligamentaria.",
+        "placeholder": "Describir metacarpianos (bases, diáfisis, cabezas), falanges y articulaciones carpometacarpianas, metacarpofalángicas e interfalángicas incluidas. Precisar trazo, desplazamiento, rotación/angulación, conminución, escalón articular, fragmentos, luxación/subluxación y alineación CMC; localizar cuerpo extraño radiopaco si visible. CT puede aclarar luxofractura CMC; no inferir lesión tendinosa/ligamentaria.",
         "order": 1
       },
       {
@@ -2717,7 +2717,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de mano: [sin lesión ósea aguda / fractura de ... / luxofractura ... / cuerpo extraño ... / estudio limitado], con dedo, lado y articulación precisos.",
+        "placeholder": "Concluir hueso, dedo/lado, patrón, desplazamiento, extensión articular, alineación/luxación y cuerpo extraño si presente. Limitar conclusión a anatomía incluida.",
         "order": 2
       },
       {
@@ -2725,7 +2725,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son la imagen inicial. Considerar CT para fractura compleja, luxofractura carpometacarpiana o extensión articular no caracterizada; la RM/US se selecciona para tendones y tejidos blandos. No recomendar reducción/cirugía automáticamente.",
+        "placeholder": "Radiografías de mano son la evaluación inicial. CT se reserva para fractura compleja o luxofractura CMC cuya anatomía no queda definida; en fracturas agudas simples de metacarpianos/falanges suele no estar indicada. MRI/US son preferibles para tendones y tejidos blandos. No recomendar reducción o cirugía automáticamente.",
         "order": 3
       }
     ],
@@ -2741,7 +2741,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000009",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "TC dedicada de cadera sin contraste para caracterización de fractura proximal femoral o acetabular y sospecha de fractura oculta tras radiografías negativas/indeterminadas; no equivale a TC de pelvis completa.",
+    "description": "TC de cadera sin contraste para caracterizar fractura proximal femoral/acetabular, alineación o fragmentos intraarticulares, y como alternativa rápida a MRI ante sospecha de fractura oculta tras radiografías negativas/equívocas. No equivale a TC de pelvis completa.",
     "defaults": {},
     "sections": [
       {
@@ -2749,7 +2749,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de cadera [derecha/izquierda] sin contraste IV, cortes finos con reconstrucciones axial, coronal y sagital; 3D opcional en fractura compleja. Registrar cobertura acetabular y femoral, lateralidad, artefactos, prótesis si existe y comparación.",
+        "placeholder": "TC de cadera [derecha/izquierda] sin contraste IV, cortes finos con reconstrucciones axial, coronal y sagital; 3D opcional para fractura compleja. Registrar mecanismo, radiografías previas, lateralidad, cobertura acetabular/femoral, artefactos y prótesis. Definir si se trata de cadera aislada o pelvis; no extender/interpretar como pelvis completa si cobertura no lo permite.",
         "order": 0
       },
       {
@@ -2757,7 +2757,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cabeza/cuello femoral, trocánteres, acetábulo por columnas y paredes, techo, fosa y articulación coxofemoral. Describir trazo, desplazamiento, impactación, conminución, extensión articular, fragmentos intraarticulares, congruencia y luxación. Anillo pélvico y sacro solo si incluidos; no declarar pelvis íntegra fuera de cobertura.",
+        "placeholder": "Describir cabeza/cuello femoral, región intertrocantérica/subtrocantérica, trocánteres y acetábulo (columnas, paredes, techo, fosa) incluidos. Precisar trazo, extensión, desplazamiento, impactación, conminución, alineación, escalón articular, fragmentos intraarticulares y congruencia/luxación. Anillo pélvico, sacro y cadera contralateral solo si incluidos. No inferir integridad tendinosa/ligamentaria.",
         "order": 1
       },
       {
@@ -2765,7 +2765,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de cadera: [sin fractura identificable / fractura femoral ... / fractura acetabular ... / luxación ... / estudio limitado], especificando lado, extensión y desplazamiento.",
+        "placeholder": "Concluir fractura por lado, hueso/segmento, extensión y desplazamiento; describir congruencia, luxación y fragmentos intraarticulares. Si no se identifica fractura, indicar cobertura y limitaciones.",
         "order": 2
       },
       {
@@ -2773,7 +2773,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son la imagen inicial. En sospecha de fractura con radiografías negativas, RM suele ser apropiada y CT sin contraste puede ser alternativa según disponibilidad/contexto. No presentar CT de cadera como evaluación de pelvis completa ni emitir conducta terapéutica automática.",
+        "placeholder": "Radiografías AP pelvis y cadera son la evaluación inicial. Ante sospecha persistente con radiografías negativas/equívocas, CT sin contraste es una opción apropiada; MRI sin contraste también es apropiada y debe realizarse si persiste sospecha clínica tras CT negativa. CT focal de cadera no excluye lesiones del resto de pelvis.",
         "order": 3
       }
     ],
@@ -2789,7 +2789,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000010",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "TC dedicada de rodilla sin contraste para caracterización de fractura, especialmente meseta tibial, rótula o lesión osteocondral; no es imagen inicial rutinaria de trauma ni estudio de ligamentos/meniscos.",
+    "description": "TC de rodilla sin contraste para caracterizar fracturas de meseta tibial, cóndilos femorales, rótula y lesiones osteocondrales, especialmente extensión articular, depresión y fragmentación. No es estudio inicial rutinario ni evalúa adecuadamente meniscos/ligamentos.",
     "defaults": {},
     "sections": [
       {
@@ -2797,7 +2797,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de rodilla [derecha/izquierda] sin contraste IV, cortes finos y reconstrucciones multiplanares; 3D opcional para fracturas complejas. Registrar cobertura de fémur distal y tibia/peroné proximal, posición, férula, artefactos y comparación.",
+        "placeholder": "TC de rodilla [derecha/izquierda] sin contraste IV, cortes finos y reconstrucciones multiplanares; 3D opcional para fractura compleja. Registrar mecanismo, radiografías previas, cobertura de fémur distal/tibia-peroné proximal, posición/férula, artefactos y prótesis si existe. Radiografía inicial según criterios clínicos; CT no es cribado de todo trauma.",
         "order": 0
       },
       {
@@ -2805,7 +2805,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cóndilos femorales, meseta tibial medial/lateral, eminencias intercondíleas, rótula, cabeza del peroné y superficies articulares. Describir trazo, depresión, separación, escalón, conminución, fragmentos, alineación, subluxación/luxación y lipohemartrosis si visible. No inferir integridad de meniscos/ligamentos; RM es superior para lesiones internas.",
+        "placeholder": "Describir cóndilos femorales, meseta tibial medial/lateral, eminencias, rótula y cabeza del peroné incluidos. Detallar trazos, separación, depresión, escalón, conminución, fragmentos, extensión articular, alineación, subluxación/luxación y lipohemartrosis si visible. Cuantificar depresión/separación cuando reproducible y útil. No inferir integridad meniscal, ligamentaria ni tendinosa.",
         "order": 1
       },
       {
@@ -2813,7 +2813,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de rodilla: [sin fractura identificable / fractura de meseta tibial ... / fractura rotuliana ... / lesión osteocondral ... / estudio limitado], con depresión, separación y extensión articular.",
+        "placeholder": "Concluir localización y patrón de fractura, extensión articular, depresión/separación, desplazamiento y alineación; identificar lesión osteocondral/fragmentos y limitaciones.",
         "order": 2
       },
       {
@@ -2821,7 +2821,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son la evaluación inicial habitual. CT sin contraste puede caracterizar fractura radiográficamente visible o sospecha de fractura oculta seleccionada; RM es superior para médula ósea, meniscos y ligamentos. No emitir indicaciones quirúrgicas automáticas.",
+        "placeholder": "Radiografías son iniciales cuando trauma y criterios clínicos lo indican. CT sin contraste caracteriza fractura conocida (p. ej., meseta tibial) y planificación ósea; MRI sin contraste es preferible para fractura oculta e injury interna, y puede complementar fractura de meseta cuando se sospecha lesión ósea o de tejidos blandos adicional. No inferir estabilidad ligamentaria por CT.",
         "order": 3
       }
     ],
@@ -2837,7 +2837,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000011",
     "body_part": "TOBILLO",
     "version": "1.0",
-    "description": "TC dedicada de tobillo sin contraste para caracterización de fracturas maleolares, plafond tibial, astrágalo y lesiones osteocondrales; no es imagen inicial rutinaria ni sustituye RM para lesión ligamentaria aislada.",
+    "description": "TC de tobillo sin contraste para caracterizar fracturas maleolares, plafond tibial, astrágalo y lesión osteocondral, o definir alineación/sindesmosis. La radiografía guiada por criterios clínicos es inicial; TC no evalúa estabilidad ligamentaria aislada.",
     "defaults": {},
     "sections": [
       {
@@ -2845,7 +2845,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de tobillo [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones axial, coronal y sagital alineadas con mortaja; 3D opcional. Registrar cobertura, posición, inmovilización, artefactos y si el pie/retropié queda fuera del campo.",
+        "placeholder": "TC de tobillo [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones axial/coronal/sagital alineadas con mortaja; 3D opcional en fractura compleja. Registrar mecanismo, Ottawa Ankle Rules si aplicables, radiografías previas, cobertura, posición/inmovilización, artefactos y si pie/retropié quedan fuera. No utilizar como cribado inicial si radiografía no está indicada por criterios clínicos.",
         "order": 0
       },
       {
@@ -2853,7 +2853,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Maléolos medial, lateral y posterior; plafond tibial, astrágalo, articulaciones tibiotalar/subtalar, sindesmosis y calcáneo solo si incluidos. Describir fractura, fragmentación, desplazamiento, escalón articular, impactación, alineación de mortaja, subluxación/luxación y cuerpos libres. No concluir estabilidad ligamentaria solo por CT.",
+        "placeholder": "Describir maléolos medial/lateral/posterior, plafond tibial, astrágalo y articulaciones tibiotalar/subtalar; calcáneo, mediopié y sindesmosis solo según cobertura. Precisar trazo, fragmentación, desplazamiento, escalón, impactación, lesión osteocondral, alineación de mortaja, ensanchamiento/incongruencia, subluxación/luxación y cuerpos libres. No concluir estabilidad ligamentaria por TC aislada.",
         "order": 1
       },
       {
@@ -2861,7 +2861,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de tobillo: [sin fractura / fractura maleolar ... / fractura del plafond ... / fractura astragalina ... / lesión osteocondral ... / estudio limitado], con compromiso articular y alineación.",
+        "placeholder": "Concluir fractura por hueso y segmento, extensión articular, desplazamiento/impactación, alineación de mortaja y lesión osteocondral; declarar anatomía no cubierta.",
         "order": 2
       },
       {
@@ -2869,7 +2869,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías y criterios clínicos son la evaluación inicial. CT sin contraste se considera para fractura compleja, lesión osteocondral o radiografías negativas/equívocas con sospecha persistente; RM puede ser preferible para lesión osteocondral/ligamentaria. No recomendar cirugía automáticamente.",
+        "placeholder": "Aplicar criterios clínicos (p. ej., Ottawa) y radiografías como evaluación inicial. CT sin contraste es útil para fractura compleja/ya demostrada, lesión osteocondral y sospecha persistente tras radiografías negativas/equívocas; MRI es alternativa para lesión osteocondral oculta y preferible para lesión ligamentaria. No inferir estabilidad de sindesmosis solo por TC.",
         "order": 3
       }
     ],
