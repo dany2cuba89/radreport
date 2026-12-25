@@ -1355,3 +1355,27 @@ def test_tanda_154_dental_radiography_selection_matches_2026_ada_aaomr_guidance(
     assert "no imponer 6–12 meses" in endodontic["sections"][3]["placeholder"].lower()
     assert "no recomendar repetición automática" in mixed["sections"][3]["placeholder"].lower()
     assert "no indicar controles a intervalos fijos" in bitewing["sections"][3]["placeholder"].lower()
+
+
+def test_tanda_155_nuclear_cardiology_uses_2026_stress_and_amyloidosis_safeguards():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    for template_id in (
+        "5095d0fa-109b-4c5d-a8c9-0a20fc2fcf0f",
+        "6faa8471-71a6-4a78-912c-ca2cb23c1fdc",
+    ):
+        template = by_id[template_id]
+        technique = template["sections"][0]["placeholder"].lower()
+        findings = template["sections"][1]["placeholder"].lower()
+        assert "cafeína" in technique
+        assert "medicación cardiovascular" in technique
+        assert "lactancia" in technique
+        assert "convulsiones" in technique
+        assert "terminación precoz" in findings
+        assert "capacidad funcional" in findings
+
+    attr = by_id["f1a0c009-0001-4000-8000-000000000001"]
+    recommendations = attr["sections"][3]["placeholder"].lower()
+    assert "no utilizar esta gammagrafía para diagnosticar al" in recommendations
+    assert "no retrasar la biopsia tisular" in recommendations
+    assert "historia familiar" in recommendations
+    assert "asesoramiento genético" in recommendations
