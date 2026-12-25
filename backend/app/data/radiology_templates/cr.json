@@ -204,7 +204,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Edad y contexto [neonato/lactante/niño], edad gestacional y edad posnatal si neonato, indicación y sospecha [ ]. Proyecciones adaptadas [AP supina / erecta / decúbito lateral con haz horizontal], incluir hemidiafragmas cuando se busque aire libre; documentar si no fue posible. Técnica pediátrica optimizada, colimación, exposición, protección y mínima dosis compatible con diagnóstico; registrar dispositivos, soporte y limitaciones."
+        "text": "Edad y contexto [neonato/lactante/niño], edad gestacional y edad posnatal si neonato, indicación y sospecha [ ]. Proyecciones adaptadas [AP supina / erecta / decúbito lateral con haz horizontal], incluir hemidiafragmas cuando se busque aire libre; documentar si no fue posible. Técnica pediátrica optimizada, colimación, exposición, protección y mínima dosis compatible con diagnóstico; registrar dispositivos, soporte y limitaciones. Registrar edad y contexto clínico, edad gestacional/posnatal si neonato, indicación y sospecha."
       },
       "Hallazgos": {
         "required": true,
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Edad y contexto [neonato/lactante/niño], edad gestacional y edad posnatal si neonato, indicación y sospecha [ ]. Proyecciones adaptadas [AP supina / erecta / decúbito lateral con haz horizontal], incluir hemidiafragmas cuando se busque aire libre; documentar si no fue posible. Técnica pediátrica optimizada, colimación, exposición, protección y mínima dosis compatible con diagnóstico; registrar dispositivos, soporte y limitaciones.",
+        "placeholder": "Edad y contexto [neonato/lactante/niño], edad gestacional y edad posnatal si neonato, indicación y sospecha [ ]. Proyecciones adaptadas [AP supina / erecta / decúbito lateral con haz horizontal], incluir hemidiafragmas cuando se busque aire libre; documentar si no fue posible. Técnica pediátrica optimizada, colimación, exposición, protección y mínima dosis compatible con diagnóstico; registrar dispositivos, soporte y limitaciones. Registrar edad y contexto clínico, edad gestacional/posnatal si neonato, indicación y sospecha.",
         "order": 0
       },
       {
@@ -858,7 +858,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir recubrimiento y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización/extensión. Documentar visualización de cada segmento en doble contraste y distintas posiciones, ciego/válvula ileocecal/íleon terminal si alcanzados, residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si preparación, cobertura, recubrimiento o distensión son inadecuados."
+        "text": "Describir recubrimiento y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización/extensión. Documentar visualización de cada segmento en doble contraste y distintas posiciones, ciego/válvula ileocecal/íleon terminal si alcanzados, residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si preparación, cobertura, recubrimiento o distensión son inadecuados. Describir el recubrimiento mucoso y su suficiencia, distribución de bario y aire, segmentos con recubrimiento insuficiente y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -883,7 +883,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir recubrimiento y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización/extensión. Documentar visualización de cada segmento en doble contraste y distintas posiciones, ciego/válvula ileocecal/íleon terminal si alcanzados, residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si preparación, cobertura, recubrimiento o distensión son inadecuados.",
+        "placeholder": "Describir recubrimiento y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización/extensión. Documentar visualización de cada segmento en doble contraste y distintas posiciones, ciego/válvula ileocecal/íleon terminal si alcanzados, residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si preparación, cobertura, recubrimiento o distensión son inadecuados. Describir el recubrimiento mucoso y su suficiencia, distribución de bario y aire, segmentos con recubrimiento insuficiente y limitaciones.",
         "order": 1
       },
       {
@@ -1256,7 +1256,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Reservar para sospecha seleccionada de movilidad dinámica, por ejemplo espondilolistesis sintomática cuando la información pueda modificar evaluación o planificación. No realizar de rutina en dolor lumbar inespecífico. Considerar que las vistas dinámicas pueden ser limitadas y no siempre añaden información a la comparación entre radiografía de pie y RM supina; integrar síntomas, examen y estudios previos. No recomendar cirugía automáticamente por un valor aislado."
+        "text": "Reservar para sospecha seleccionada de movilidad dinámica, por ejemplo espondilolistesis sintomática cuando la información pueda modificar evaluación o planificación. No realizar de rutina en dolor lumbar inespecífico. Considerar que las vistas dinámicas pueden ser limitadas y no siempre añaden información a la comparación entre radiografía de pie y RM supina; integrar síntomas, examen y estudios previos. No recomendar cirugía automáticamente por un valor aislado. No aplicar un umbral universal de excursión para definir inestabilidad; correlacionar con síntomas, técnica y contexto clínico."
       }
     },
     "sections": [
@@ -1289,7 +1289,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Reservar para sospecha seleccionada de movilidad dinámica, por ejemplo espondilolistesis sintomática cuando la información pueda modificar evaluación o planificación. No realizar de rutina en dolor lumbar inespecífico. Considerar que las vistas dinámicas pueden ser limitadas y no siempre añaden información a la comparación entre radiografía de pie y RM supina; integrar síntomas, examen y estudios previos. No recomendar cirugía automáticamente por un valor aislado.",
+        "placeholder": "Reservar para sospecha seleccionada de movilidad dinámica, por ejemplo espondilolistesis sintomática cuando la información pueda modificar evaluación o planificación. No realizar de rutina en dolor lumbar inespecífico. Considerar que las vistas dinámicas pueden ser limitadas y no siempre añaden información a la comparación entre radiografía de pie y RM supina; integrar síntomas, examen y estudios previos. No recomendar cirugía automáticamente por un valor aislado. No aplicar un umbral universal de excursión para definir inestabilidad; correlacionar con síntomas, técnica y contexto clínico.",
         "order": 3
       }
     ],
@@ -1833,7 +1833,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "DXA por ROI válida: BMD, T/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA: vértebras evaluables/no evaluables; deformidades y compatibilidad con fractura; evaluación visual y grado/severidad si valorable; patología vertebral/extra-vertebral no explicada. No diagnosticar fractura por morfometría aislada. TBS: valor L1-L4 sin exclusiones; informar solo si calidad y rango válidos; no reportar ante artefacto estructural/patológico severo."
+        "text": "DXA por ROI válida: BMD, T/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA: vértebras evaluables/no evaluables; deformidades y compatibilidad con fractura; evaluación visual y grado/severidad si valorable; patología vertebral/extra-vertebral no explicada. No diagnosticar fractura por morfometría aislada. TBS: valor L1-L4 sin exclusiones; informar solo si calidad y rango válidos; no reportar ante artefacto estructural/patológico severo. Registrar artefacto estructural o patológico severo (fractura, deformidad, lesión focal, material) que invalide la región y justificar exclusión de vértebras según criterios ISCD."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -1858,7 +1858,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA por ROI válida: BMD, T/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA: vértebras evaluables/no evaluables; deformidades y compatibilidad con fractura; evaluación visual y grado/severidad si valorable; patología vertebral/extra-vertebral no explicada. No diagnosticar fractura por morfometría aislada. TBS: valor L1-L4 sin exclusiones; informar solo si calidad y rango válidos; no reportar ante artefacto estructural/patológico severo.",
+        "placeholder": "DXA por ROI válida: BMD, T/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA: vértebras evaluables/no evaluables; deformidades y compatibilidad con fractura; evaluación visual y grado/severidad si valorable; patología vertebral/extra-vertebral no explicada. No diagnosticar fractura por morfometría aislada. TBS: valor L1-L4 sin exclusiones; informar solo si calidad y rango válidos; no reportar ante artefacto estructural/patológico severo. Registrar artefacto estructural o patológico severo (fractura, deformidad, lesión focal, material) que invalide la región y justificar exclusión de vértebras según criterios ISCD.",
         "order": 1
       },
       {
@@ -2281,24 +2281,7 @@
     "body_part": "ESÓFAGO",
     "version": "1.0",
     "description": "Esofagograma fluoroscópico de contraste único para evaluación estructural y funcional del esófago; permite valorar motilidad y se adapta a pacientes que no toleran el protocolo bifásico. La selección del contraste depende de sospecha de fuga y riesgo de aspiración.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor (incluida acalasia), estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir distensión de columna y vistas de relieve mucoso; calibre, distensibilidad y contorno; peristalsis, aclaramiento y vaciamiento; unión gastroesofágica/hiato; estenosis, anillos, membranas, divertículos, hernia, defectos de repleción, úlcera o fuga. Reflujo solo si observado durante el examen. Registrar visualización de todo el esófago y unión GE, segmentos no evaluados, calidad técnica, aspiración y limitaciones. Si existe aspiración de volumen importante, considerar terminar el examen y recomendar estudio funcional de deglución."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Esofagograma de contraste único: [sin alteración estructural/motora significativa / estenosis / anillo / divertículo / hernia / trastorno motor / fuga / estudio limitado]. Especificar si el estudio de motilidad y la unión GE fueron evaluables; describir hallazgos por segmento."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con endoscopia o manometría según pregunta clínica. Ante disfagia orofaríngea con sospecha funcional, considerar videofluoroscopia de deglución modificada; el esofagograma no la sustituye. Ante sospecha persistente de fuga con estudio hidrosoluble negativo/inconcluso, valorar bario fino adicional según protocolo y riesgo. No inferir normalidad de segmentos no evaluados ni indicar tratamiento automáticamente."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2346,24 +2329,7 @@
     "body_part": "ESÓFAGO",
     "version": "1.0",
     "description": "Esofagograma bifásico con fases de contraste único y doble contraste; aporta mayor detalle mucoso y requiere cooperación. No es intercambiable con el protocolo de contraste único ni apropiado ante sospecha de fuga sin protocolo específico.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación [disfagia retroesternal, sospecha de lesión mucosa, anillo, estenosis u otra]. Confirmar cooperación, movilidad y capacidad para seguir instrucciones; evaluar riesgo de aspiración. Registrar fases realizadas: contraste único y doble contraste; bario de alta densidad y agente efervescente solo si indicado y seguro; posiciones/proyecciones, observación fluoroscópica y calidad de distensión. La fase única evalúa columna completa y motilidad; la fase doble optimiza recubrimiento mucoso. No administrar efervescente ante sospecha de fuga/perforación ni en contexto posoperatorio/traumático reciente sin decisión específica del radiólogo."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir por separado columna completa y fase de motilidad, distensión y recubrimiento mucoso de cada segmento; irregularidad, erosiones/úlceras, placas, anillos, membranas, estenosis, divertículos, hernia, defectos de repleción y unión GE. Documentar segmentos no recubiertos, espasmo, superposición, aspiración, tolerancia y limitaciones. No declarar mucosa normal donde el recubrimiento o la distensión sean insuficientes."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Esofagograma bifásico: [sin alteración estructural/mucosa significativa / irregularidad o lesión mucosa / anillo / estenosis / divertículo / hernia / trastorno motor observado / estudio limitado]. Indicar calidad de recubrimiento y distensión, y si ambas fases se completaron."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con endoscopia/manometría según hallazgos y pregunta. Si no tolera el doble contraste, documentar fase efectivamente realizada y considerar protocolo de contraste único. Si la pregunta es disfagia orofaríngea funcional, solicitar videofluoroscopia de deglución modificada. No concluir normalidad de mucosa insuficientemente recubierta ni recomendar pruebas/tratamiento automáticamente."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3776,7 +3742,24 @@
     "body_part": "RÓTULA / ARTICULACIÓN PATELOFEMORAL",
     "version": "1.0",
     "description": "Estudio dirigido de rótula y articulación patelofemoral con proyección lateral y axial (Merchant/Skyline/Laurin) según indicación y tolerancia. Es complementario, no sustituto, de la serie estándar de rodilla.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografías de rótula [derecha/izquierda]: lateral verdadera y proyección axial patelofemoral [Merchant/Skyline/Laurin u otra] [realmente obtenidas]. Registrar flexión/posición lograda, carga [sí/no], marcador, dolor/limitación y si se omitió alguna vista. No forzar flexión ante trauma agudo, sospecha de fractura o dolor intenso; añadir AP de rodilla solo si realizada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Rótula: corticales, fractura/fragmentación, altura y posición [ ]; alineación y congruencia patelofemoral, inclinación/desplazamiento lateral y subluxación [ ]; facetas, espacio articular y morfología troclear visible [ ]; fragmento osteocondral/calcificación [ ]; derrame y partes blandas [ ]. Describir limitaciones por proyección, rotación o flexión insuficiente. La radiografía no caracteriza por completo cartílago, retináculos ni ligamentos estabilizadores."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Rótula/articulación patelofemoral [derecha/izquierda]: [alineación conservada / inclinación o subluxación / fractura / fragmento osteocondral visible / cambios degenerativos / estudio limitado], con hallazgo específico y proyecciones que lo sustentan."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TC sin contraste si se requiere caracterizar fractura, conminución o fragmento óseo; RM sin contraste si la pregunta incluye cartílago, lesión osteocondral, retináculo o estabilizadores mediales. Para maltracking, RM caracteriza cartílago y tejidos blandos; TC puede aportar morfología ósea y mediciones para planificación. No inferir integridad ligamentaria o cartilaginosa desde radiografía simple."
+      }
+    },
     "sections": [
       {
         "id": "technique",
@@ -3904,7 +3887,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "En rinosinusitis aguda no complicada no se recomienda imagen. Ante complicación orbitaria/intracraneal, masa o diagnóstico alternativo, seleccionar TC maxilofacial/senos o RM según la pregunta clínica; para enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada. La radiografía simple no debe retrasar la evaluación."
+        "text": "En rinosinusitis aguda no complicada no se recomienda imagen. Ante complicación orbitaria/intracraneal, masa o diagnóstico alternativo, seleccionar TC maxilofacial/senos o RM según la pregunta clínica; para enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada. La radiografía simple no debe retrasar la evaluación. No se recomienda imagen rutinaria de senos paranasales para rinosinusitis no complicada; si persiste sospecha de complicación o enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada."
       }
     },
     "sections": [
@@ -3937,7 +3920,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En rinosinusitis aguda no complicada no se recomienda imagen. Ante complicación orbitaria/intracraneal, masa o diagnóstico alternativo, seleccionar TC maxilofacial/senos o RM según la pregunta clínica; para enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada. La radiografía simple no debe retrasar la evaluación.",
+        "placeholder": "En rinosinusitis aguda no complicada no se recomienda imagen. Ante complicación orbitaria/intracraneal, masa o diagnóstico alternativo, seleccionar TC maxilofacial/senos o RM según la pregunta clínica; para enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada. La radiografía simple no debe retrasar la evaluación. No se recomienda imagen rutinaria de senos paranasales para rinosinusitis no complicada; si persiste sospecha de complicación o enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada.",
         "order": 3
       }
     ],
@@ -4416,7 +4399,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración."
+        "text": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración o cuerpo extraño; integrar con clínica y considerar evaluación adicional si persiste sospecha."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -4441,7 +4424,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración.",
+        "placeholder": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración o cuerpo extraño; integrar con clínica y considerar evaluación adicional si persiste sospecha.",
         "order": 1
       },
       {
@@ -4940,7 +4923,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios efectivamente estudiados / estudio incompleto o técnicamente limitado [ ]. Una fase venosa aparentemente normal no excluye por sí sola una malformación ni justifica interrumpir una exploración indicada. No declarar estudio negativo completo si faltan pedículos relevantes o la calidad/selectividad es insuficiente."
+        "text": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios efectivamente estudiados / estudio incompleto o técnicamente limitado [ ]. Una fase venosa aparentemente normal no excluye por sí sola una malformación ni justifica interrumpir una exploración indicada. No declarar estudio negativo completo si faltan pedículos relevantes o la calidad/selectividad es insuficiente. Un estudio negativo con cateterización incompleta no justifica interrumpir la investigación si persiste sospecha clínica de fístula o malformación vascular espinal."
       },
       "Recomendaciones": {
         "required": false,
@@ -4969,7 +4952,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios efectivamente estudiados / estudio incompleto o técnicamente limitado [ ]. Una fase venosa aparentemente normal no excluye por sí sola una malformación ni justifica interrumpir una exploración indicada. No declarar estudio negativo completo si faltan pedículos relevantes o la calidad/selectividad es insuficiente.",
+        "placeholder": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios efectivamente estudiados / estudio incompleto o técnicamente limitado [ ]. Una fase venosa aparentemente normal no excluye por sí sola una malformación ni justifica interrumpir una exploración indicada. No declarar estudio negativo completo si faltan pedículos relevantes o la calidad/selectividad es insuficiente. Un estudio negativo con cateterización incompleta no justifica interrumpir la investigación si persiste sospecha clínica de fístula o malformación vascular espinal.",
         "order": 2
       },
       {
@@ -6030,7 +6013,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Para sospecha inicial aguda o crónica de obstrucción VCS, CT con contraste/CTV o MRV/MRA suelen ser apropiadas; la venografía por catéter no es estudio inicial rutinario. Reservar para casos seleccionados con diagnóstico no invasivo insuficiente o cuando se planifica intervención. No indicar anticoagulación, trombólisis, angioplastia o stent automáticamente; integrar causa, síntomas, anatomía y plan multidisciplinario."
+        "text": "Para sospecha inicial aguda o crónica de obstrucción VCS, CT con contraste/CTV o MRV/MRA suelen ser apropiadas; la venografía por catéter no es estudio inicial rutinario. Reservar para casos seleccionados con diagnóstico no invasivo insuficiente o cuando se planifica intervención. No indicar anticoagulación, trombólisis, angioplastia o stent automáticamente; integrar causa, síntomas, anatomía y plan multidisciplinario. CT/CTV o MRV/MRA suelen ser apropiadas como imagen inicial para sospecha de obstrucción de VCS; reservar venografía por catéter para casos seleccionados o intervención."
       }
     },
     "sections": [
@@ -6063,7 +6046,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Para sospecha inicial aguda o crónica de obstrucción VCS, CT con contraste/CTV o MRV/MRA suelen ser apropiadas; la venografía por catéter no es estudio inicial rutinario. Reservar para casos seleccionados con diagnóstico no invasivo insuficiente o cuando se planifica intervención. No indicar anticoagulación, trombólisis, angioplastia o stent automáticamente; integrar causa, síntomas, anatomía y plan multidisciplinario.",
+        "placeholder": "Para sospecha inicial aguda o crónica de obstrucción VCS, CT con contraste/CTV o MRV/MRA suelen ser apropiadas; la venografía por catéter no es estudio inicial rutinario. Reservar para casos seleccionados con diagnóstico no invasivo insuficiente o cuando se planifica intervención. No indicar anticoagulación, trombólisis, angioplastia o stent automáticamente; integrar causa, síntomas, anatomía y plan multidisciplinario. CT/CTV o MRV/MRA suelen ser apropiadas como imagen inicial para sospecha de obstrucción de VCS; reservar venografía por catéter para casos seleccionados o intervención.",
         "order": 3
       }
     ],
@@ -6158,7 +6141,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "La evaluación inicial suele ser no invasiva (dúplex, CTA o MRA según función renal y contexto). Reservar arteriografía para casos seleccionados con estudios equívocos o cuando se contempla intervención. La revascularización debe individualizarse por etiología, síndrome clínico, función renal y datos hemodinámicos; no recomendar stent automáticamente por estenosis visible."
+        "text": "La evaluación inicial suele ser no invasiva (dúplex, CTA o MRA según función renal y contexto). Reservar arteriografía para casos seleccionados con estudios equívocos o cuando se contempla intervención. La revascularización debe individualizarse por etiología, síndrome clínico, función renal y datos hemodinámicos; no recomendar stent automáticamente por estenosis visible. La arteriografía renal no es prueba inicial rutinaria; registrar gradiente translesional si se mide y distinguir estenosis anatómica de repercusión hemodinámica."
       }
     },
     "sections": [
@@ -6191,7 +6174,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La evaluación inicial suele ser no invasiva (dúplex, CTA o MRA según función renal y contexto). Reservar arteriografía para casos seleccionados con estudios equívocos o cuando se contempla intervención. La revascularización debe individualizarse por etiología, síndrome clínico, función renal y datos hemodinámicos; no recomendar stent automáticamente por estenosis visible.",
+        "placeholder": "La evaluación inicial suele ser no invasiva (dúplex, CTA o MRA según función renal y contexto). Reservar arteriografía para casos seleccionados con estudios equívocos o cuando se contempla intervención. La revascularización debe individualizarse por etiología, síndrome clínico, función renal y datos hemodinámicos; no recomendar stent automáticamente por estenosis visible. La arteriografía renal no es prueba inicial rutinaria; registrar gradiente translesional si se mide y distinguir estenosis anatómica de repercusión hemodinámica.",
         "order": 3
       }
     ],
