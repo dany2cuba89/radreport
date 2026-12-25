@@ -456,3 +456,15 @@ El CI de `main` sobre el merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98` ejecut
 - **Pruebas ajustadas por semántica:** se cambiaron comprobaciones rígidas para aceptar equivalentes clínicos correctos sin retirar la salvaguarda que se pretende probar.
 
 La rama original `feat/hardcoded-radiology-catalog` sigue siendo la única rama activa de continuación. Los runs intermedios se cancelaron por commits consecutivos; no se interpretan como fallos de pruebas. La ejecución más reciente debe completarse antes de declarar CI verde. No se ha realizado validación clínica independiente ni aprobación institucional.
+
+
+### Actualización tras Tanda 183 (2026-12-25)
+- Segunda pasada semántica: **140/425**; pendientes: **285/425**.
+- CR: **95/117** completadas; **22/117** pendientes. DX 5/5, NM 37/37 y PT 3/3 completas; CT 0/64, MG 0/10, MR 0/83 y US 0/106 pendientes.
+- PTC diagnóstica: se refuerza selección tras evaluación no invasiva/endoscópica, riesgo hemorrágico e infeccioso, segmentos realmente opacificados y distinción frente a drenaje terapéutico.
+- Colangiografía intraoperatoria: se documentan anatomía, variantes, segmentos no opacificados, defectos, fuga y paso duodenal; uso selectivo, sin prometer prevención de lesión biliar por uso rutinario.
+- Enteroclisis fluoroscópica: se delimita su uso invasivo y selectivo, la posición de sonda y distensión; CT/MR enterografía son preferibles en muchas preguntas actuales y se evita en pacientes agudos/inestables o intolerantes.
+- Cavografía VCS: CT/CTV o MRV/MRA como imagen inicial habitual; catéter para casos seleccionados o intervención. Documentación de braquiocefálicas, VCS, colaterales, dispositivos y gradiente solo si medido.
+- Cavografía VCI: documentación de cobertura, variantes, trombo y filtro (posición, inclinación, integridad, penetración y trombo asociado); TC/RM preprocedimiento y cavografía en contexto de intervención/recuperación.
+- Fuentes: PTC StatPearls actualizado 2025 (https://www.ncbi.nlm.nih.gov/books/NBK493190/), SIR/JVIR Quality Improvement Guidelines (https://www.jvir.org/article/S1051044310000916/pdf), WSES 2020 bile duct injury guideline (https://link.springer.com/article/10.1186/s13017-021-00369-w), ACR CT/MR Enterography parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=75&ReleaseId=2), ACR suspected low-grade SBO (https://acsearch.acr.org/docs/69476/Narrative/), ACR Thoracic Venous Occlusions—SVC Syndrome 2025 (https://acsearch.acr.org/docs/3196043/Narrative), ACR IVC filter management (https://acsearch.acr.org/docs/69342/narrative/), ACR Venography practice parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=1).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T183; defaults sincronizados; prueba T183 añadida. Validación independiente final y aprobación clínica siguen en **0/425**.
