@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 128 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
+Última actualización: Tanda 129 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 419 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 419 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 129: revisión de tres plantillas de RM prostática. Se separan mpMRI diagnóstica prebiopsia, mapeo de blancos para fusión y vigilancia activa; se limita PI-RADS a caracterización inicial/lesiones y se actualiza PRECISE v2 (3-V/3-NonV/X, comparación basal y previa). Se eliminan recomendaciones de biopsia/seguimiento automático y defaults contradictorios. Fuentes ACR/ESUR PI-RADS v2.1 y PRECISE v2 2024. Prueba de no regresión; sin cambio en conteo.
+
 
 - Tanda 128: se desagrupan tres plantillas de RM mamaria que mezclaban cribado de alto riesgo, problema diagnóstico bilateral, estadificación y respuesta neoadyuvante. Cada una queda con indicación, campos, BI-RADS y recomendaciones propias; se conserva la plantilla unilateral para problema focal. Cotejo con ACR Breast Cancer Screening 2025, ACR Monitoring Response to Neoadjuvant Therapy y BI-RADS v2025. Prueba de no regresión; sin cambio en conteo.
 
