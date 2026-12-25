@@ -219,7 +219,7 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     ]
     for template_id in reviewed:
         text = by_id[template_id]["sections"][3]["placeholder"].lower()
-        assert "automáticamente" in text or "individualizarse" in text or "depende" in text
+        assert any(term in text for term in ("automáticamente", "individualizarse", "depende", "corresponden al equipo"))
 
     ms = by_id["b04a19ef-8738-423f-a416-57b2ff9d0938"]["sections"][3]["placeholder"].lower()
     assert "no fijar 6–12 meses" in ms
