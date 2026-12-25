@@ -10,8 +10,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Activas: **381**.
 - Inactivas/históricas: **141**.
 - UUID únicos: **522**.
-- UUID con revisión individual documentada: **418**.
-- Pendientes de revisión individual: **104**.
+- UUID del catálogo con revisión individual documentada: **417**.
+- Pendientes de revisión individual: **105**.
 
 «Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
 
@@ -165,3 +165,6 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Modalidades: CR 166 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
 - Auditoría individual: **418 UUID** documentados; **104 pendientes**. Inventario por UUID: este archivo.
 - La cifra se calcula por UUID únicos mencionados en la auditoría; los registros inactivos/históricos también requieren revisión cuando están en la lista pendiente.
+
+
+Nota de conteo: se excluyen identificadores con forma de UUID que aparecen solo dentro de URLs de fuentes externas; únicamente cuentan IDs presentes en los ocho JSON.
