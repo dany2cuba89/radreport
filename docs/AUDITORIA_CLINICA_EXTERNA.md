@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 75):** auditoría en curso. Hay 368 UUID únicos con revisión individual documentada, de un catálogo de 516 definiciones; quedan 148 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 76):** auditoría en curso. Hay 386 UUID únicos con revisión individual documentada, de un catálogo de 516 definiciones; quedan 130 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2025,3 +2025,27 @@ La revisión de CR identificó varias plantillas activas duplicadas para enema o
 5. **ACR Manual on Contrast Media — GI Contrast Media in Adults.** Diferencia medios baritados e hidrosolubles y explica su selección según la pregunta y sospecha de perforación. https://cs.acr.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf
 
 **Límites:** no se presuponen segmentos visualizados, tránsito normal, reflujo ausente, competencia valvular ni ausencia de fuga si el protocolo no los evaluó. El estudio fluoroscópico no sustituye TC/RM enterografía cuando la pregunta requiere valoración mural o extramural.
+
+
+## Tanda 76 — Corrección de contaminación cruzada en radiografía simple y densitometría
+
+La revisión por grupos de placeholders idénticos encontró contaminación entre estudios de anatomía distinta: las dos telerradiografías cefalométricas contenían hallazgos de unión craneocervical; la radiografía de articulaciones esternoclaviculares describía esternón; la densitometría ultrasónica de calcáneo contenía T-scores y criterios OMS propios de DXA; y varias vistas de tórax/abdomen repetían hallazgos normales que no podían establecerse con la proyección solicitada.
+
+### Correcciones aplicadas
+
+- **Cefalometría:** UUID `a8d26dd9-61cb-4d75-8252-dca508094df5` y `64e71b27-0f8a-4c4b-bf8b-396440500975` ahora documentan relaciones maxilomandibulares, dentoalveolares y tejidos blandos, con medidas solo cuando se trazan. Se corrigió por separado la unión craneocervical `c7bd9950-bda5-427f-ad91-cef39ef77c74`, que ahora se limita a estructuras óseas C0–C2 y alineación.
+- **Ultrasonido cuantitativo óseo:** `f5833a4e-0039-466f-b9e6-8ca63e95fd91` queda limitado al calcáneo. Se sustituyeron T-score/FRAX/BMD DXA por SOS, BUA e índices propios del equipo; no se aplica la clasificación OMS de T-scores no DXA ni se usa QUS para monitorizar tratamiento.
+- **Articulación esternoclavicular:** `fffd6534-e808-4224-97a6-2cbfa3e0bfc5` ahora describe congruencia, alineación, anchura, desplazamiento y cambios degenerativos de ambas articulaciones esternoclaviculares. La radiografía de esternón `8072a324-1d28-4e55-a099-a5f87b2fbfaf` se limita a manubrio, cuerpo y xifoides; se retiró el duplicado `4f9eb2dc-1e8c-4943-8514-695f4b0f9e6a`.
+- **Tórax:** se diferenciaron las vistas lordótica/apical (`ea6ea632-1406-486a-ae9d-b292b58cc07c`), decúbito lateral (`ec099914-9c89-447a-bb51-4f499929b29c`), inspiración/espiración (`bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710`) y telecardiograma PA a distancia (`df77c044-5298-45ed-9732-81caec94c448`). Se limita el cálculo del índice cardiotorácico a una PA adecuada; no se extrapola a AP portátil.
+- **Abdomen:** se individualizaron las plantillas supina (`f8887bce-2bc5-4740-8de2-f27a5fe3f3c1`), erecta (`c53f9af5-ed3c-4626-905c-3b9ac578335a`), serie (`c6c08c83-2228-43af-b54c-0cad7e610c35`), pediátrica obstructiva (`c2d30e06-9b96-4c7c-acd8-a713a63277b1`) y KUB para litiasis (`390db0cd-8f88-47ee-964b-d3bc664e7da0`). La vista supina aislada ya no afirma excluir neumoperitoneo; KUB ya no afirma excluir litiasis radiolúcida.
+- **Angiografía:** se retiraron del selector la plantilla paraguas de arteriografía de miembro superior/inferior (`c6b003ea-74b6-478a-8719-cdb4214c5123`) y la angiografía carotídea genérica (`613c9789-d86f-4089-98b4-c171d9e1ad69`), sustituidas por protocolos específicos de territorio ya presentes.
+
+### Fuentes externas contrastadas
+
+1. **ISCD Official Positions 2023.** La clasificación OMS por T-score se limita a sitios y técnicas DXA apropiados; los T-scores QUS no son equivalentes a DXA. El calcáneo es el único sitio QUS validado para uso clínico en manejo de osteoporosis; QUS no debe utilizarse para monitorizar el efecto del tratamiento. https://iscd.org/official-positions-2023/
+2. **ACR Practice Parameter for Chest Radiography.** La radiografía estándar incluye PA erecta y lateral; las vistas decúbito pueden ayudar a detectar neumotórax y diferenciar derrame móvil de loculado. La proyección debe constar en el informe. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=129
+3. **ADA/AAOMR Patient Selection for Dental Radiography and CBCT (2026).** La telerradiografía lateral puede indicarse para valorar severidad de maloclusión clase II/III y planificación dentofacial; la PA cefalométrica puede usarse en escenarios de asimetría cuando CBCT de baja dosis no está disponible. https://pmc.ncbi.nlm.nih.gov/articles/PMC13580382/
+4. **Cephalometric Analysis — StatPearls.** Describe el análisis de radiografía lateral para relaciones sagitales/verticales maxilomandibulares, base craneal y dientes; advierte de variabilidad de medición y dependencia del operador. https://www.ncbi.nlm.nih.gov/books/NBK594272/
+5. **Gundersen Health System — Sternoclavicular Joint Radiographic Protocol.** Ejemplo técnico de vistas PA y oblicuas bilaterales para demostrar articulaciones esternoclaviculares; se utiliza como referencia de posicionamiento local, no como norma universal. https://www.gundersenhealth.org/sites/default/files/imaging-protocol/Imaging-Protocol-XR-Thorax-Sterno-Clavicular-Joints.pdf
+
+**Límites:** los hallazgos se limitan a anatomía y proyecciones realmente adquiridas. QUS no se informa como DXA; la radiografía simple no excluye patología cuando la técnica o proyección no permite evaluarla. La plantilla no debe generar indicaciones terapéuticas automáticas.
