@@ -110,5 +110,5 @@ UUID históricos de otras plantillas.
 
 - Total: **522** definiciones; **381** activas; **141** inactivas.
 - Modalidades: CR 166 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
-- Auditoría individual: **418 UUID** documentados; **104 pendientes**. Inventario exacto: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+- Auditoría individual: **417 UUID del catálogo** documentados; **105 pendientes**. Inventario exacto: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 - Tanda 80: VCUG/cistografía retrógrada/RUG separadas; escaneogramas de miembros y columna delimitados; plantilla DXA/QUS paraguas retirada.
