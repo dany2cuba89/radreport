@@ -2289,3 +2289,19 @@ def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrail
     assert "intraperitoneal" in cyst_text and "extraperitoneal" in cyst_text
     neph_text = " ".join(s["placeholder"] for s in nephrostomy["sections"]).lower()
     assert "obstrucción infectada" in neph_text and "cáliz objetivo" in neph_text and "no fijar fecha universal" in neph_text
+
+
+def test_builtin_catalog_has_unique_normalized_active_template_names():
+    """Prevent exact-name duplicates across modalities and catalog files."""
+    records = [item for _, item in _catalog_records() if item.get("is_active", True) is not False]
+
+    def normalize_name(value):
+        import unicodedata
+
+        value = unicodedata.normalize("NFKD", value or "")
+        value = "".join(char for char in value if not unicodedata.combining(char))
+        return " ".join("".join(char.lower() if char.isalnum() else " " for char in value).split())
+
+    names = [normalize_name(item.get("name")) for item in records]
+    assert all(names), "Every active built-in template must have a name"
+    assert len(names) == len(set(names)), "Active built-in template names must be unique after normalization"
