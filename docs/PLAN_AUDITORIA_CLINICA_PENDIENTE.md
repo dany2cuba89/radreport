@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 163 (2026-12-25). Segunda pasada semántica: 43/425; pendientes: 382/425. NM: 35/37 completadas; 2/37 pendientes.
+Última actualización: Tanda 177 (2026-12-25). Segunda pasada semántica: 110/425; pendientes: 315/425. CR: 65/117 completadas; 52/117 pendientes.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,10 +11,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto solo demuestra trazabilidad de la revisión inicial por tandas.
-- Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **43/425** (PT: 3; DX: 5; NM: 35).
-- Pendientes de segunda pasada semántica: **382/425**
-- Validación final independiente completada: **0/425**.
-- Plantillas aprobadas para liberación clínica: **0/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **110/425** (PT: 3; DX: 5; NM: 37; CR: 65).ndientes de segunda pasada semántica: **315/425**
+- Validación final independiente completada: **0/425**.ntillas aprobadas para liberación clínica: **0/425**.
 
 El catálogo distribuido contiene únicamente las 425 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad.
 
@@ -238,7 +236,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 
 ### Tanda 163 (2026-12-25)
-- Segunda pasada semántica: **43/425**; pendientes **382/425**. NM **35/37**; pendientes NM **2/37**.
+- Segunda pasada semántica: **110/425**; pendientes **315/425**. NM **35/37**; pendientes NM **2/37**.
 - Nueve plantillas revisadas: ²²³Ra; mapeo ⁹⁹ᵐTc-MAA; administración ⁹⁰Y; imagen/dosimetría postratamiento ⁹⁰Y; ganglio centinela; linfedema; gammagrafía ósea trifásica; vaciamiento líquido; vaciamiento dual sólido/líquido. Se precisan seguridad hematológica/medicación de ²²³Ra, posición de catéter y discrepancia MAA/terapia, actividad neta y dosimetría cuantitativa, drenaje linfático, fases óseas y referencias propias de fases gástricas.
 - Fuentes: FDA DailyMed XOFIGO (https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a398400e-bd31-41a9-9696-4f7c06569ede); ACR Radium-223 (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=47&ReleaseId=2); EANM radioembolization SOP (https://pmc.ncbi.nlm.nih.gov/articles/PMC8589932/); EANM liver radioembolization guideline (https://pmc.ncbi.nlm.nih.gov/articles/PMC8940802/); AAPM MPPG 14.a (https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/); SNMMI lymphoscintigraphy AUC (https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Appropriate%20Use%20Criteria/Appropriate%20Use%20Criteria%20for%20Lymphoscintigraphy%201.11.23.pdf); SNMMI Bone Scintigraphy 4.0 (https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf); ACR GI Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2); SNMMI GI Transit AUC (https://sites.snmmi.org/common/Uploaded%20files/AUC%20Factsheets/GI_Transit_Booklet.pdf).
 - Validación independiente y aprobación clínica permanecen en **0/425**. Prueba T163 añadida, no declarada ejecutada.
@@ -373,3 +371,14 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Sacro/cóccix: se aclara el papel limitado de radiografía, TC en trauma de alta energía, RM en sospecha de fractura por insuficiencia, infección o neoplasia, y vistas dinámicas solo en coccigodinia persistente seleccionada.
 - Fuentes: ACR Acute Hip Pain 2024 (https://acsearch.acr.org/docs/3082587/Narrative/); ACR Acute Trauma to the Foot (https://acsearch.acr.org/docs/70546/Narrative/); ACR Chronic Knee Pain 2026 (https://acsearch.acr.org/docs/69432/Narrative/); consenso multidisciplinario RSNA/SABR *Optimizing Radiography Utilization* (https://pubs.rsna.org/doi/10.1148/radiol.252309); revisión de imagen patelofemoral (https://www.sciencedirect.com/science/article/pii/S0899707125000683).
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T176. Validación independiente final y aprobación clínica permanecen en **0/425**; test T176 añadido, no declarado ejecutado.
+
+
+### Actualización tras Tanda 177 (2026-12-25)
+- Segunda pasada semántica completa: **110/425**; pendientes: **315/425**.
+- CR: **65/117** completadas; **52/117** pendientes.
+- Senos paranasales: ACR y AAO-HNS desaconsejan imagen rutinaria en rinosinusitis aguda no complicada; radiografía simple no distingue etiología viral/bacteriana. Se restringe a indicación excepcional y se orienta TC/RM según complicación, masa o planificación quirúrgica.
+- Tibia-peroné: se exige cobertura de ambos huesos en toda su longitud y articulaciones adyacentes, o vistas adicionales; se incorpora sospecha de Maisonneuve ante lesión distal/sindesmótica y revisión del peroné proximal.
+- Tobillo: se documentan AP/mortaja/lateral, carga real y aplicación clínica apropiada de Ottawa; se precisan límites de radiografía para ligamentos, fractura oculta y sindesmosis, y extensión de imagen para descartar Maisonneuve.
+- KUB: se explicita sensibilidad limitada y dependencia de radiopacidad; se reserva su valor principal para comparación/seguimiento de cálculos radiopacos conocidos. Se diferencia de la evaluación inicial de cólico renal, donde TC sin contraste o ecografía según contexto son preferibles.
+- Tórax AP portátil: se documentan posición, rotación, inspiración, penetración y dispositivos; se advierte magnificación cardiomediastínica y menor sensibilidad para derrames/neumotórax pequeños en supino.
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T177; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T177 se añade, no se declara ejecutado.
