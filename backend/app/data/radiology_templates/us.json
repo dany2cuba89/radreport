@@ -2749,7 +2749,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía dúplex en tiempo real con modo B, Doppler color y espectral. Identificar aorta y arterias renales principales a lo largo de su trayecto, ostia y ramas accesibles; obtener espectros con corrección angular ≤60°. Documentar calidad técnica, variantes y segmentos no visualizados.",
+        "placeholder": "Indicación [HTA resistente/renovascular sospechada/riñón asimétrico/función renal deteriorada/otra]. Ayuno 6–8 h si posible para reducir gas; registrar limitaciones. Sonda convexa; Doppler color y espectral con ángulo ≤60°. Identificar origen y trayecto de ambas arterias renales principales y buscar arterias accesorias; medir aorta a nivel de origen renal para RAR. Registrar PSV en origen/proximal, medio, distal/hiliar, aliasing y espectros intrarrenales segmentarios. Documentar ambos riñones.",
         "order": 0
       },
       {
@@ -2757,7 +2757,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arterias renales derecha e izquierda: origen, trayecto, permeabilidad, velocidades sistólicas y diastólicas en segmentos evaluados, relación renal-aórtica cuando se utilice el criterio validado localmente. Señalar aliasing, turbulencia y aceleración. Riñones: longitud, grosor cortical y asimetría. Arterias intrarrenales: índices de resistencia y morfología de onda cuando se hayan medido. Identificar limitaciones por gas, habitus o ventana.",
+        "placeholder": "Aorta: PSV en nivel de origen [ ]. Arteria renal D/I: origen/proximal, medio, distal/hiliar; PSV máxima [cm/s], EDV, RAR (PSV renal/aórtica), turbulencia postestenótica [ ]. Criterios frecuentes de laboratorio para estenosis ≥60%: PSV ≥180 cm/s + RAR ≥3,5 + turbulencia postestenótica; no aplicar de forma aislada ni si aorta anormal. Intrarrenal: aceleración/tiempo de aceleración y onda tardus-parvus [ ]. Arterias accesorias [ ]. Riñones: longitud bipolar, asimetría, cortical/atrofia [ ]; vena renal [si evaluada]. Documentar segmentos no visualizados y calidad.",
         "order": 1
       },
       {
@@ -2765,7 +2765,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin criterios Doppler de estenosis significativa / hallazgos sugestivos de estenosis en ... / estudio limitado], con los datos hemodinámicos que sustentan la conclusión. No extrapolar criterios de un laboratorio a otro sin validación.",
+        "placeholder": "Dúplex renal [sin criterios hemodinámicos de estenosis / estenosis probable / oclusión / no concluyente], lado y segmento, PSV/RAR y criterios aplicados [ ]; repercusión intrarrenal [tardus-parvus/normal/no evaluable]; tamaño/asimetría renal [ ]; limitaciones [ ]. No concluir ausencia de estenosis si origen o arteria accesoria no se visualiza.",
         "order": 2
       },
       {
@@ -2773,14 +2773,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con función renal, presión arterial, contexto clínico y estudios previos. Si alta sospecha clínica con US limitada/discordante, considerar CTA/MRA u otra evaluación según función renal/contraindicaciones. No recomendar revascularización por velocidad aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -2797,7 +2797,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [sospecha de isquemia mesentérica crónica / enfermedad oclusiva conocida / seguimiento de stent / sospecha de compresión extrínseca del tronco celíaco / otra]. Preparación y ayuno según protocolo validado del laboratorio; documentar duración real del ayuno y limitaciones por gas/biotipo. Modo B, color y espectral. Identificar aorta abdominal adyacente, origen y segmentos accesibles del tronco celíaco, arteria mesentérica superior (AMS) y arteria mesentérica inferior (AMI); incluir arteria hepática como referencia anatómica/color cuando proceda. Documentar ángulo Doppler ≤60° y corrección paralela al eje del vaso; obtener PSV y EDV en aorta y sitios protocolizados, además de espectros proximales y distales a lesiones. Si hay stent, documentar arteria nativa proximal, extremo proximal, segmento medio, extremo distal y arteria nativa distal. Ante sospecha de compresión del tronco celíaco, obtener espectros y velocidades durante inspiración y espiración y, si el protocolo local lo contempla, en posición supina y erecta; documentar maniobra/posición. No aplicar criterios de estenosis fija a una alteración exclusivamente dinámica.",
+        "placeholder": "Ayuno 6–8 h si posible; registrar ingesta reciente, posición y limitaciones. Sonda convexa; Doppler color/espectral de tronco celíaco, AMS e AMI desde origen y segmentos visibles; medir PSV/EDV con ángulo ≤60°, sitio, respiración y PSV aórtica para ratio si protocolo lo utiliza. Evaluar inspiración/espiración para sospecha de compresión del ligamento arcuato medio; prueba postprandial solo si pregunta y protocolo funcional. Documentar gas/habitus y vasos no visualizados.",
         "order": 0
       },
       {
@@ -2805,7 +2805,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta adyacente: calibre, permeabilidad y PSV [ ]. Tronco celíaco: permeabilidad, origen/trayecto, placa, calcificación, aliasing, turbulencia, PSV/EDV y morfología espectral [ ]; cambio con inspiración/espiración y posición [ ]. AMS: origen y segmentos proximal/medio accesibles, permeabilidad, placa/estenosis/oclusión, PSV/EDV y espectro distal [ ]. AMI: visualización, permeabilidad y espectro/velocidad si medidos [ ]. Arteria hepática: permeabilidad/color cuando sea relevante [ ]. Stent(s): localización, permeabilidad y espectros/velocidades en vaso nativo proximal, stent proximal/medio/distal y vaso nativo distal [ ]. Colaterales, flujo retrógrado u otros signos indirectos [ ]. Registrar segmentos no visualizados, calidad técnica, ayuno y limitaciones.",
+        "placeholder": "Tronco celíaco: PSV/EDV en inspiración y espiración, dirección/patrón y turbulencia [ ]; AMS: PSV/EDV y patrón de alta/baja resistencia [ ]; AMI [si evaluada]. Criterios de uso frecuente para estenosis >70% en ayuno: celíaca PSV >200 cm/s/EDV >55 cm/s; AMS PSV >275 cm/s/EDV >45 cm/s; interpretar con técnica, respiración, anatomía y protocolo del laboratorio. Ratio aorta [si calculado]. Compresión dinámica celíaca [ ]; colaterales [ ]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -2813,7 +2813,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sistema arterial mesentérico [sin alteración Doppler significativa / hallazgos sugestivos de estenosis u oclusión en ... / estudio limitado]. Diferenciar enfermedad fija aterosclerótica de patrón dinámico del tronco celíaco dependiente de respiración/posición cuando los hallazgos lo permitan. En stent, describir alteración intrastent o en bordes y comparación con estudios previos. Interpretar PSV/EDV y relaciones solo con criterios validados por el laboratorio y la técnica empleada; no asignar grado a partir de una cifra aislada.",
+        "placeholder": "Doppler mesentérico [sin estenosis hemodinámicamente significativa / sospecha de estenosis celíaca/AMS/AMI / compresión dinámica celíaca / no concluyente], vaso y valores [ ]; patrón respiratorio [ ]; limitaciones [ ]. No diagnosticar síndrome del ligamento arcuato medio por velocidad espiratoria aislada ni isquemia mesentérica crónica sin clínica concordante.",
         "order": 2
       },
       {
@@ -2821,14 +2821,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si hay sospecha clínica persistente de isquemia mesentérica y el Doppler es limitado/no concluyente, sugerir correlación clínica y angio-TC o angio-RM según contexto. Hallazgos compatibles con isquemia aguda, oclusión significativa o complicación de stent requieren comunicación urgente. Para patrón dinámico del tronco celíaco, correlacionar con clínica y protocolo multidisciplinario; el hallazgo Doppler aislado no establece síndrome de compresión del ligamento arcuato.",
+        "placeholder": "Correlacionar con síntomas posprandiales, pérdida de peso, factores ateroscleróticos y otras causas. CTA/MRA para confirmar anatomía y planificación cuando sospecha relevante. En compresión celíaca, integrar clínica, variación respiratoria y exclusión de otras causas; no indicar cirugía por Doppler aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -2844,7 +2844,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia; convexa/microconvexa si la profundidad o campo lo requieren. Decúbito prono o lateral, flexión suave sin comprometer respiración. Barridos sagitales medio y parasagitales, transversales desde región lumbosacra hasta cóccix; ampliar cranealmente según indicación. Identificar referencias vertebrales para asignar nivel del cono, idealmente contando desde L5/unión lumbosacra; documentar edad gestacional/corregida, edad cronológica, indicación y ventana acústica. Cine de movilidad de cono y raíces; Doppler solo si pregunta vascular concreta.",
+        "placeholder": "Ecografía neonatal/infantil de columna con transductor lineal alta frecuencia y microconvexo; ventana acústica antes de osificación posterior (habitualmente primeros meses). Prono o decúbito lateral, flexión suave; barridos sagital medio/parasagital y transversales. Evaluar canal completo o región lumbosacra según indicación, piel y estigmas cutáneos. Identificar nivel vertebral por referencias reproducibles (contar desde L5/sacro), no asumir por última costilla. Documentar edad gestacional/corregida, edad cronológica y motivo (hoyuelo, mechón, hemangioma, masa, disrafismo, punción traumática).",
         "order": 0
       },
       {
@@ -2852,7 +2852,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cono medular: nivel vertebral y morfología [ ]; posición dentro del canal [ ]. Movilidad del cono/raíces con pulsación y cambios posicionales [ ]. Cauda equina [ ]. Filum terminale: trayecto, ecogenicidad y grosor medido [ ] mm. Saco tecal: nivel de terminación [ ]. Canal, espacio subaracnoideo, dura/epidural [ ]. Vértebras y elementos posteriores [ ]. Médula dividida/diastematomielia, siringe/hidromielia, lipoma, quiste, hematoma o masa [ ]. Piel y tejido subcutáneo: localización del estigma, distancia al ano, base visible, trayecto/seno y comunicación con canal [ ]. Limitaciones por osificación/edad/ventana [ ].",
+        "placeholder": "Cono medular: nivel vertebral y morfología [ ]; normalmente termina a nivel L2-L3 o más craneal; puede llegar a mitad de L3 en prematuros, interpretar edad corregida y método de conteo. Movimiento de raíces/cono [ ]; posición central/dependiente [ ]; filum terminale [grosor mm, normalmente <2 mm, ecogenicidad]; saco tecal (habitualmente S2) [ ]; canal/elementos posteriores [ ]; lipoma/masa/seno dérmico/tracto [ ]; diastematomielia/siringe [ ]; colección/hematoma [ ]. Dimple: distancia al ano, base visible y otros estigmas; alto riesgo si base no visible, >2,5 cm del ano o asociado a otras anomalías. Documentar limitaciones.",
         "order": 1
       },
       {
@@ -2860,7 +2860,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio [sin anomalía demostrable en los segmentos evaluados / hallazgo descrito]. Nivel del cono [ ] con movilidad [ ]. Filum [ ]. Estigma cutáneo y eventual trayecto [ ]. Si nivel o anatomía no se identifican de forma fiable, declarar estudio limitado/no concluyente; no diagnosticar médula anclada por un único signo aislado.",
+        "placeholder": "Neurosonografía espinal [sin anomalía detectada / cono bajo-límite / filum engrosado/hiperecogénico / disrafismo/masa/tracto / otro], nivel y medidas [ ]; movilidad [ ]; limitaciones [ ]. Un cono en mitad de L3 en prematuro puede estar en límite inferior; no diagnosticar médula anclada por nivel aislado sin integrar edad, morfología y movilidad.",
         "order": 2
       },
       {
@@ -2868,14 +2868,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La ecografía es más útil antes de la osificación posterior avanzada; si la ventana es insuficiente o persiste sospecha clínica, valorar RM. Un hoyuelo coccígeo simple, bajo, con base visible y sin otros estigmas no exige automáticamente ecografía. Hoyuelos atípicos (base no visible, >2,5 cm del ano o asociados a otros estigmas), masas, mechón piloso, hemangioma o anomalía anorrectal requieren evaluación según protocolo clínico. No indicar cirugía ni seguimiento automático desde el informe.",
+        "placeholder": "Si nivel/morfología del cono dudosos, estigmas cutáneos de alto riesgo o hallazgo de disrafismo/masa, valoración especializada y RM según edad/ventana. En prematuro con cono a mitad de L3, puede considerarse control tras edad corregida 40 semanas–4 meses para documentar ascenso según AIUM. Hoyuelo simple bajo con base visible y sin otros estigmas tiene bajo rendimiento; no recomendar estudio/seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "hardcoded"
   },
   {
@@ -2891,7 +2891,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia; convexa complementaria si profundidad o habitus lo requieren. Localizar ciego y válvula ileocecal, explorar fosa ilíaca derecha con compresión graduada y barridos sistemáticos; identificar apéndice desde su base hasta extremo distal cuando sea posible. Doppler color con ajustes de bajo flujo para hiperemia, sin sustituir criterios morfológicos. Registrar tolerancia, compresibilidad, sitio de máximo dolor, calidad y segmentos no visualizados.",
+        "placeholder": "Ecografía dirigida de fosa ilíaca derecha con transductor lineal alta frecuencia; compresión gradual y barrido desde ciego hacia base apendicular, siguiendo apéndice hasta punta. Registrar localización, técnica, tolerancia, limitaciones por gas/habitus y si se visualiza completamente. Examinar ciego/íleon terminal, grasa mesentérica, ganglios y pelvis; Doppler color con ajustes de bajo flujo. En niñas/adolescentes evaluar anexos si corresponde.",
         "order": 0
       },
       {
@@ -2899,7 +2899,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Apéndice [visualizado completamente / parcialmente / no visualizado], origen [ ], diámetro externo máximo [ ] mm, compresibilidad [ ], pared/estratificación [ ], contenido [ ], apendicolito [ ], hiperemia [ ], cambios inflamatorios periappendiculares [grasa hiperecogénica, líquido, flemón, colección], líquido libre [ ]. Ciego/íleon terminal [ ]. Signos de complicación [absceso, perforación sospechada, obstrucción]. Hallazgos alternativos [ ]. Punto de máximo dolor y correlación sonográfica [ ]. Limitaciones [ ].",
+        "placeholder": "Apéndice [visualizado completo/parcial/no visualizado]; origen/base y punta [ ]; diámetro externo-externo máximo [mm], pared [mm], compresibilidad [ ], peristalsis [ ], contenido/apendicolito [ ], hiperemia Doppler [ ]. Hallazgos secundarios: grasa periappendicular hiperecogénica, líquido/colección, flemón/absceso, engrosamiento cecal, ganglios, íleo [ ]. Si no visualizado, documentar hallazgos secundarios y región explorada. Diámetro >6 mm aislado no basta sin otros signos; no visualización sin secundarios reduce probabilidad, pero no equivale siempre a exclusión.",
         "order": 1
       },
       {
@@ -2907,7 +2907,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Hallazgos compatibles con apendicitis aguda / sin signos ecográficos de apendicitis en apéndice completamente visualizado / estudio indeterminado por apéndice no visualizado o visualización parcial]. Si sospecha de complicación, describirla específicamente. No considerar un apéndice no visualizado como resultado negativo; integrar signos secundarios y limitaciones.",
+        "placeholder": "Ecografía RLQ [positiva para apendicitis / sin signos secundarios con apéndice no visualizado / no concluyente / negativa con apéndice normal completamente visualizado], con diámetro, compresibilidad y signos secundarios [ ]. Complicación [ ]. No declarar apendicitis ni descartarla por un diámetro aislado o por no visualizar el apéndice.",
         "order": 2
       },
       {
@@ -2915,14 +2915,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si ecografía no concluyente y persiste sospecha clínica, recomendar reevaluación clínica y considerar RM o TC según disponibilidad, urgencia y protocolo pediátrico; evitar repetir ecografías no diagnósticas de forma automática. Comunicar de inmediato signos de perforación, absceso o peritonitis. La indicación de imagen depende también del riesgo clínico; no sustituye valoración quirúrgica.",
+        "placeholder": "Si US no diagnóstica y persiste sospecha clínica, correlacionar con riesgo clínico/laboratorio y considerar MRI o CT según edad, disponibilidad y sospecha de complicación; observación/reexamen solo según equipo clínico. No retrasar valoración quirúrgica si signos clínicos de peritonitis/complicación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "hardcoded"
   },
   {
@@ -2938,7 +2938,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia y convexa según edad/profundidad. Barrido sistemático de abdomen, especialmente región ileocecal y colon; documentar localización, extensión y movilidad de la lesión. Evaluar en dos planos, con Doppler color para perfusión de pared y mesenterio cuando técnicamente posible. Explorar líquido libre, obstrucción y posibles puntos guía. No retrasar comunicación urgente si hay sospecha de compromiso vascular/perforación.",
+        "placeholder": "Ecografía abdominal pediátrica completa con sonda convexa y lineal; barrido sistemático transversal/longitudinal de todo abdomen, especialmente FID, y extensión a pelvis si necesario. Registrar edad, síntomas, cirugía previa y limitaciones. Doppler color con ajustes para bajo flujo; no requiere ayuno para diagnóstico. Buscar invaginación, punto guía, obstrucción y complicaciones; documentar localización y si se resolvió durante el examen.",
         "order": 0
       },
       {
@@ -2946,7 +2946,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Invaginación [ausente/presente/no concluyente], localización [ ], tipo probable [ileocólica/ile ileal/colo-colónica/otra], diámetro transversal [ ] mm, longitud [ ] mm, extensión [ ], signo de diana/pseudorriñón [ ], grasa/vasos mesentéricos incluidos [ ], flujo mural [conservado/disminuido/ausente/no evaluable]. Líquido atrapado o libre [ ], edema mural [ ], dilatación proximal [ ], punto guía [ ], perforación/complicación sospechada [ ]. Hallazgos alternativos [ ].",
+        "placeholder": "Invaginación [ileocólica/ileorrectal/enteroentérica/ile ileal/otra], localización y extensión; signo en diana/transversal y pseudorriñón/sándwich longitudinal; diámetro externo y longitud [ ]; capas/edema de pared, grasa y vasos mesentéricos incluidos [ ]; ganglios/punto guía (Meckel, duplicación, pólipo/masa) [ ]; peristalsis [ ]; Doppler: flujo mural/mesentérico [ ]; líquido atrapado/peritoneal, engrosamiento, obstrucción proximal, perforación [ ]. Si sospecha de invaginación transitoria de intestino delgado, repetir barrido durante observación para documentar resolución o persistencia; no clasificar solo por tamaño.",
         "order": 1
       },
       {
@@ -2954,7 +2954,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin evidencia ecográfica de invaginación en el examen actual / invaginación [tipo y extensión] / estudio indeterminado]. Describir signos de sufrimiento intestinal o complicación; la ausencia de flujo detectable debe interpretarse con ajustes técnicos y contexto, no aisladamente.",
+        "placeholder": "Invaginación [ileocólica confirmada / intestino delgado probable-transitoria / persistente / no identificada], sitio, diámetro/longitud [ ], punto guía [ ], perfusión [ ], signos de obstrucción/complicación [ ]. La ausencia de flujo Doppler aislada no determina necrosis; integrar B-mode, técnica y clínica.",
         "order": 2
       },
       {
@@ -2962,14 +2962,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicación inmediata con urgencias/cirugía pediátrica ante invaginación persistente, sospecha de isquemia, perforación u obstrucción. Si la clínica persiste y el examen es negativo o limitado, valorar reevaluación según evolución. La reducción neumática/hidrostática es una intervención guiada por protocolo y equipo especializado, no una recomendación automática del informe.",
+        "placeholder": "Invaginación ileocólica confirmada: comunicación urgente con radiología pediátrica/cirugía para reducción neumática/hidrostática si no hay contraindicaciones; procedimiento terapéutico se documenta en protocolo separado. Si intestino delgado pequeño/transitorio, correlacionar con clínica y documentar resolución si se observa; persistencia, punto guía, obstrucción o signos de compromiso requieren valoración urgente. No indicar reducción por ecografía sin diagnóstico y evaluación clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "hardcoded"
   },
   {
