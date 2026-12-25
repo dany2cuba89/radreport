@@ -492,3 +492,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Torsión anexial vs TVUS ginecológica no urgente:** mantener separadas por pregunta urgente, protocolo Doppler de bajo flujo/pedículo y comunicación quirúrgica inmediata.
 - **Injerto renal vs Doppler de arterias renales nativas:** mantener separados por anatomía de anastomosis/vasos receptores, múltiples arterias, vena del injerto y complicaciones periinjerto.
 - No se justifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 235
+
+- **Doppler TIPS vs Doppler portal/hepático general:** mantener separados. El TIPS exige muestreo del stent por segmentos, anastomosis/venas de salida, comparación con basal y sospecha de disfunción de derivación; no es un Doppler portal general.
+- **Vigilancia post-EVAR vs ecografía de aorta/AAA:** mantener separadas. El control EVAR evalúa saco excluido, endofuga, ramas y dispositivo; no sustituye CTA de sellado/solapamiento ni es cribado de aneurisma nativo.
+- **FAV nativa vs AVG protésico:** mantener separadas por conducto, anastomosis, patrones de estenosis y complicaciones. No trasladar criterios hemodinámicos de una a otra.
+- **Bypass autógeno infrainguinal vs bypass protésico:** mantener diferenciados. El beneficio de vigilancia dúplex rutinaria está mejor respaldado para conductos venosos autólogos; para prótesis la efectividad es incierta. El registro/protocolo de la prótesis no debe heredar automáticamente el calendario ni criterios de la vena.
+- No crear variantes por intervalos de seguimiento o por indicación aislada; son controles del mismo dispositivo/procedimiento y se registran fecha, indicación y comparación temporal dentro de la plantilla correspondiente.
