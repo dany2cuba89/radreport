@@ -527,6 +527,33 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_127_mammography_templates_keep_screening_diagnostic_and_interventions_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mg"}
+    ductography = by_id["09acd410-0fe5-430a-b53e-548a5e32e045"]
+    tomo = by_id["be1fb0a1-1d49-4700-b564-44318ba4a7bc"]
+    screening = by_id["748df0e9-4e44-49f8-ad9d-1de1f8452923"]
+    core = by_id["10238549-36d6-470f-9185-ffaf011ce44d"]
+    vacuum = by_id["3240b4b3-7ff7-4b4d-b207-05443a62fd54"]
+    post_treatment = by_id["0772e1c4-0d15-481b-b09f-c4409cdb7c27"]
+    diagnostic = by_id["b13072d2-9142-4a21-b85f-617b2d464c1c"]
+    cem = by_id["91d25915-31ab-4fbe-a454-c6e96bc172f8"]
+    additional = by_id["485008db-5b8a-4f75-bd95-aa9143dbf645"]
+    implants = by_id["16d138f0-9773-4eee-9146-45b87bf8e2e7"]
+
+    assert "secreción patológica activa" in ductography["sections"][0]["placeholder"].lower()
+    assert "tomosíntesis" in tomo["name"].lower()
+    assert "paciente asintomática" in screening["sections"][0]["placeholder"].lower()
+    assert "síntoma/hallazgo previo" in diagnostic["sections"][0]["placeholder"].lower()
+    assert "aguja de corte" in core["name"].lower()
+    assert "asistida por vacío" in vacuum["name"].lower()
+    assert "postratamiento" in post_treatment["sections"][1]["placeholder"].lower()
+    assert "imágenes recombinadas" in cem["sections"][1]["placeholder"].lower()
+    assert "proyecciones complementarias" in additional["sections"][0]["placeholder"].lower()
+    assert "no es una prueba fiable para descartar rotura intracapsular" in implants["sections"][0]["placeholder"].lower()
+    assert "ecografía o rm sin contraste" in implants["sections"][3]["placeholder"].lower()
+
+
 def test_tanda_126_incidental_lung_nodule_ct_uses_fleischner_not_lung_rads():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
     nodule = by_id["3828ab9d-5ef6-4bc7-b133-d49928c88fbc"]
