@@ -1168,7 +1168,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana e indicación. Documentar FUR, gestación espontánea o reproducción asistida (fecha de transferencia/edad embrionaria), estudios previos y número de fetos. Confirmar localización y viabilidad; medir CRL en plano medio-sagital verdadero, feto en posición neutra y calipers en extremos craneal y caudal; obtener tres mediciones discretas cuando sea posible y utilizar la mejor calidad/media según protocolo. Registrar actividad cardiaca y corionicidad/amnionicidad si múltiple. No realizar ni informar TN/cribado de aneuploidía en esta plantilla.",
+        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana e indicación. Documentar FUR, certeza del ciclo, gestación espontánea o ART (edad embrionaria/fecha de transferencia), estudios previos y número de fetos. Confirmar localización y viabilidad. Medir CRL en plano medio-sagital verdadero, feto neutro (ni flexionado ni hiperextendido), línea recta entre extremos craneal/caudal; obtener tres mediciones discretas y utilizar media si técnicamente adecuadas (si discordantes, priorizar la mejor imagen válida según protocolo). En ART, la edad gestacional/EDD se asigna por edad embrionaria y transferencia, no por CRL. No usar diámetro medio del saco como único método de datación. Registrar actividad cardiaca y corionicidad/amnionicidad si múltiple. No realizar TN/cribado de aneuploidía en esta plantilla.",
         "order": 0
       },
       {
@@ -1176,7 +1176,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Localización [intrauterina/extrauterina/no determinada], número de sacos/embriones/fetos [ ], actividad cardiaca [ ]. CRL [ ] mm (mediciones [ ] mm; media [ ]) y edad gestacional por CRL [ ]; referencia FIV [ ] si aplica. Saco vitelino, anatomía visible para edad gestacional, placenta/útero/anexos [ ]; corionicidad/amnionicidad [ ] si múltiple. Limitaciones [ ]. No incluir translucencia nucal, hueso nasal ni Doppler de ductus venoso.",
+        "placeholder": "Localización [intrauterina/extrauterina/no determinada], número de sacos/embriones/fetos [ ], actividad cardiaca [ ]. CRL [ ] mm (mediciones [ ], media [ ]) y edad gestacional por CRL solo si embarazo espontáneo y CRL dentro del rango validado [ ]; ART: edad gestacional por transferencia [ ]. Saco vitelino, anatomía visible para edad gestacional, útero/anexos [ ]; corionicidad/amnionicidad [ ] si múltiple. Si CRL >84 mm, no utilizar para datación; recurrir a biometría apropiada. Limitaciones [ ]. No incluir TN, hueso nasal ni Doppler ductus venoso.",
         "order": 1
       },
       {
@@ -1184,7 +1184,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Embarazo [localización], número [ ], viabilidad [si evaluable] y datación [ ] basada en CRL [ ] mm/FIV [ ]. FPP [ ]. No diagnosticar aneuploidía ni calcular riesgo cromosómico a partir de esta ecografía de datación.",
+        "placeholder": "Embarazo [localización], número [ ], viabilidad [si evaluable] y datación/EDD [ ] basada en CRL válido o ART [ ]. Si CRL >84 mm o medición no fiable, no asignar datación por CRL. No diagnosticar aneuploidía ni calcular riesgo cromosómico con este examen.",
         "order": 2
       },
       {
@@ -1192,14 +1192,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Asignar/confirmar FPP con CRL y datos de reproducción asistida; no redatar si existe ecografía previa temprana técnicamente adecuada y confiable. Si corresponde cribado de 11–14 semanas, utilizar plantilla específica de TN/anatomía temprana y algoritmo validado. No recomendar pruebas invasivas ni tratamiento automáticamente.",
+        "placeholder": "Establecer y documentar EDD con el primer estudio fiable; cambios posteriores solo en circunstancias justificadas. ART: utilizar edad embrionaria y fecha de transferencia. No redatar por ecografías posteriores sin criterios. Si corresponde cribado 11–14 semanas, utilizar plantilla específica de TN/anatomía temprana y algoritmo validado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "defaults": {}
   },
   {
@@ -1215,7 +1215,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía obstétrica de segundo trimestre, habitualmente entre 18 y 22 semanas (ajustar a protocolo local), con sonda convexa y vía complementaria si se requiere. Evaluación sistemática de cráneo/cerebro, cara, columna, tórax, corazón (cuatro cámaras y tractos de salida cuando técnicamente posibles), abdomen, pared abdominal, estómago, riñones/vejiga, extremidades, cordón, placenta, líquido amniótico y anatomía materna visible. Registrar biometría (DBP, CC, CA, LF) y edad gestacional de referencia. Doppler de arterias uterinas/umbilical y longitud cervical solo si existe indicación o protocolo de cribado definido; documentar consentimiento y vía si se mide cérvix.",
+        "placeholder": "Ecografía obstétrica de segundo trimestre, habitualmente 18–22 semanas según protocolo. Registrar edad gestacional/EDD establecida por datación temprana, FUR, gestación única/múltiple y limitaciones. Evaluación sistemática de cráneo/cerebro, cara/labio, cuello, columna, tórax, corazón (cuatro cámaras, LVOT/RVOT y 3 vasos/3VT cuando técnicamente posibles), diafragma, abdomen, pared abdominal, estómago/intestino, riñones/vejiga, extremidades, cordón/inserción, placenta, líquido y cérvix según protocolo. Biometría DBP/CC/CA/LF y curva identificada. Doppler uterino/umbilical y cervicometría solo por indicación/protocolo; no cribado Doppler universal de bajo riesgo.",
         "order": 0
       },
       {
@@ -1223,7 +1223,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Feto [único/múltiple], situación/presentación [ ], actividad cardiaca [ ]. Biometría: DBP [ ], CC [ ], CA [ ], LF [ ]; percentiles según curva [ ]; edad gestacional de referencia [ ]. Anatomía por estructuras: cerebro/cráneo [ ], cara [ ], columna [ ], corazón y tractos de salida [ ], tórax/diafragma [ ], pared abdominal/estómago/intestino [ ], riñones/vejiga [ ], extremidades [ ]. Estructuras no visualizadas o limitadas [ ]. Placenta [localización y relación con OCI si evaluable], cordón/inserción [ ], líquido [bolsillo vertical máximo/ILA y método]. Cérvix [no evaluado/longitud transvaginal ...]. Doppler [no indicado/no realizado/valores y vasos examinados].",
+        "placeholder": "Feto [único/múltiple], situación/presentación [ ], actividad cardiaca [ ]. Biometría: DBP [ ], CC [ ], CA [ ], LF [ ]; percentiles/curva [ ]; edad gestacional de referencia [ ]. Anatomía por estructuras: cráneo/cerebro [ ], cara/labio [ ], cuello [ ], columna [ ], corazón 4 cámaras/tractos/3VT [ ], tórax/diafragma [ ], pared abdominal/estómago/intestino [ ], riñones/vejiga [ ], extremidades [ ]. Vistas no obtenidas/limitadas [ ]. Placenta [localización y relación con OCI], cordón/inserción [ ], líquido [bolsillo vertical máximo/ILA y método]. Cérvix [no evaluado/longitud y vía si medido]. Doppler [no indicado/no realizado/vasos y valores].",
         "order": 1
       },
       {
@@ -1231,7 +1231,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Evaluación anatómica [sin anomalías detectables en las estructuras adecuadamente visualizadas / hallazgos descritos], con limitaciones [ ]. Biometría y crecimiento estimado [ ] para edad gestacional según curva [ ]. Placenta [ ], líquido amniótico [ ]. La visualización incompleta no equivale a anatomía normal ni excluye anomalías.",
+        "placeholder": "Evaluación anatómica [sin anomalías detectables en estructuras adecuadamente visualizadas / hallazgos], limitaciones [ ]. Biometría [ ] para edad gestacional establecida, curva [ ]. Placenta [ ], líquido [ ]. No declarar anatomía normal si hay vistas esenciales incompletas; no inferir exclusión de anomalías fuera del alcance/ventana.",
         "order": 2
       },
       {
@@ -1246,7 +1246,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Obstétrica - 3er Trimestre (Crecimiento, Líquido, Placenta y Doppler según indicación)",
@@ -1261,7 +1261,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía obstétrica de tercer trimestre según indicación clínica y edad gestacional. Documentar fecha probable de parto/edad gestacional basada en datación temprana; no redatar por biometría tardía aislada. Obtener DBP, CC, CA y LF, calcular peso fetal estimado con fórmula declarada y percentil en curva identificada. Evaluar presentación, placenta y líquido amniótico mediante bolsillo vertical máximo o ILA (indicar método). Doppler de arteria umbilical, cerebral media/relación cerebroplacentaria y ductus venoso solo cuando esté indicado por sospecha de restricción del crecimiento, enfermedad placentaria u otra condición; perfil biofísico solo si se realizó y deben consignarse sus componentes.",
+        "placeholder": "Ecografía de tercer trimestre según indicación y edad gestacional basada en datación temprana/EDD [ ]; no redatar por biometría tardía aislada. Obtener DBP, CC, CA, LF y PFE con fórmula/curva declaradas; comparar con estudios previos y calcular intervalo de crecimiento si disponible. Evaluar presentación, placenta y líquido (bolsillo vertical máximo o ILA, indicar método). Doppler UA, ACM/relación cerebroplacentaria y DV solo si indicado por FGR/enfermedad placentaria u otra condición; BPP solo si realizado, con componentes. Documentar indicación y limitaciones.",
         "order": 0
       },
       {
@@ -1269,7 +1269,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Feto [único/múltiple] vivo, presentación [ ]. Edad gestacional por datación establecida [ ]. DBP [ ], CC [ ], CA [ ], LF [ ]; PFE [ ] g por fórmula [ ] y percentil [ ] en curva [ ]. Comparación con biometría previa/intervalo [ ] si disponible. Líquido por [bolsillo vertical máximo/ILA] [ ]. Placenta [localización y relación con OCI], cordón/inserción [si evaluados]. Doppler: arteria umbilical [ ], ACM [ ], relación cerebroplacentaria [ ], ductus venoso [ ] solo si adquiridos, con índices/percentiles y curva [ ]. Perfil biofísico [ ]/10 o componentes efectivamente evaluados [ ]. Calidad/limitaciones [ ].",
+        "placeholder": "Feto [único/múltiple] vivo, presentación [ ]. Edad gestacional/EDD [ ] de datación fiable. DBP [ ], CC [ ], CA [ ], LF [ ]; PFE [ ] g por fórmula [ ] y percentil en curva [ ]. Comparación con previa [fecha, PFE/percentil, intervalo] y velocidad/tendencia [ ]. Líquido por [bolsillo vertical máximo/ILA] [ ]. Placenta [localización/OCI], cordón [ ]. Doppler UA [ ], ACM-PSV/PI [ ], CPR [ ], DV [ ] solo si adquiridos, con índices/percentiles y curva. BPP [ ]/10 o componentes realmente evaluados. Calidad/limitaciones [ ].",
         "order": 1
       },
       {
@@ -1277,7 +1277,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biometría/PFE [ ] (percentil [ ], curva [ ]), con/sin criterios ecográficos de alteración del crecimiento según datos disponibles; no diagnosticar restricción del crecimiento por una cifra aislada sin contexto, curva y criterios clínicos. Líquido amniótico [ ], placenta [ ], presentación [ ]. Doppler [normal/alterado/no realizado/no indicado] y perfil biofísico [resultado/no realizado]. Consignar limitaciones.",
+        "placeholder": "Biometría/PFE [ ] (percentil [ ], curva [ ]), evolución [ ], con/sin criterios ecográficos que apoyen alteración del crecimiento según contexto; no diagnosticar FGR por cifra aislada sin datación fiable, tendencia y criterios clínicos. Líquido [ ], placenta [ ], presentación [ ]. Doppler [normal/alterado/no realizado/no indicado], BPP [resultado/no realizado]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -1292,7 +1292,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Obstétrica - Gemelar / Múltiple (Corionicidad, Crecimiento y Complicaciones)",
@@ -1307,7 +1307,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía obstétrica de gestación múltiple. Identificar y etiquetar de forma consistente cada feto (A/B, posición y rasgos), número de placentas y membranas; determinar corionicidad/amnionicidad preferentemente antes de 13+6 semanas mediante inserción de membrana (signo lambda/T), grosor y número de capas, conservando imagen demostrativa. Si no puede establecerse, consignar incertidumbre y solicitar segunda valoración experta. En cada feto obtener biometría/PFE con misma curva y método, líquido por saco (bolsillo vertical máximo), placenta e inserciones de cordón. Doppler umbilical de ambos según edad gestacional/protocolo; en monocoriales, añadir vigilancia de ACM-PSV para TAPS desde 20 semanas y parámetros de TTTS; otros Doppler solo por indicación.",
+        "placeholder": "Ecografía de gestación múltiple. Identificar y etiquetar consistentemente cada feto (A/B, posición y rasgos). Determinar corionicidad/amnionicidad preferentemente antes de 13+6 semanas mediante evaluación completa de membrana/interfase placentaria (lambda/T, grosor y capas); no basarse solo en número de masas placentarias. Archivar imagen demostrativa. Si indeterminada, segunda opinión experta. Para cada feto: biometría/PFE con misma curva/método, DVP por saco, placenta e inserción de cordón. En monocoriales: DVP/vejiga y Doppler UA; ACM-PSV desde 20 semanas para TAPS; otras medidas según sospecha TTTS/sFGR. Documentar protocolo y edad gestacional.",
         "order": 0
       },
       {
@@ -1315,7 +1315,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Corionicidad [DCDA/MCDA/MCMA/no determinada], amnionicidad [ ], edad gestacional [ ], método y evidencia [lambda/T, membranas, masas placentarias]; imagen archivada [sí/no]. Identificación constante: feto A [posición/sexo/rasgo], feto B [posición/sexo/rasgo]. Para cada feto: biometría [ ], PFE [ ] g y percentil [ ] en curva [ ], líquido [bolsillo vertical máximo] [ ], placenta/inserción de cordón [ ], Doppler umbilical [ ] y ACM-PSV [si indicado]. Discordancia de PFE = diferencia entre PFE mayor y menor / PFE mayor × 100: [ ]%. En MCDA: vejiga de cada feto [ ], bolsillo vertical máximo por saco [ ], signos de TTTS [ ], Doppler/criterios de TAPS [ ]. Hallazgos de restricción selectiva, anomalía, muerte fetal o complicación [ ].",
+        "placeholder": "Corionicidad [DCDA/MCDA/MCMA/no determinada], amnionicidad [ ], edad gestacional [ ], evidencia [lambda/T, membrana, capas]; imagen archivada [ ]. Identificación constante feto A [posición/rasgos], B [ ]. Por feto: biometría [ ], PFE [ ] g/percentil/curva [ ], DVP [ ], placenta/inserción [ ], UA Doppler [ ], ACM-PSV [MoM/percentil] si indicado. Discordancia PFE = (mayor-menor)/mayor ×100 [ ]%. MCDA: vejiga de cada feto [ ], DVP por saco [ ], UA [ ], ACM-PSV ambos [ ], signos TTTS/TAPS [ ]. Restricción selectiva, anomalía, muerte fetal u otra complicación [ ].",
         "order": 1
       },
       {
@@ -1323,7 +1323,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gestación múltiple [corionicidad/amnionicidad] con identificación fetal [ ]. PFE y percentiles por feto [ ]; discordancia [ ]% (fórmula consignada); líquido y Doppler por saco/feto [ ]. Complicación [ausente/presente/no evaluable]. Asignar estadio de Quintero únicamente si se cumplen y documentan criterios de TTTS en gestación monocorial; no extrapolarlo a otras complicaciones. Limitaciones [ ].",
+        "placeholder": "Gestación múltiple [corionicidad/amnionicidad] con identificación fetal [ ]. PFE/percentiles por feto [ ]; discordancia [ ]% (fórmula); líquido y Doppler por saco/feto [ ]. Complicación [ausente/presente/no evaluable]. Asignar Quintero solo si criterios completos de TTTS en MC; TAPS y sFGR requieren criterios específicos. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -1331,14 +1331,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Seguimiento según corionicidad y hallazgos por medicina materno-fetal; la plantilla no fija intervalos. En gestación monocorial no complicada, las guías ISUOG recomiendan vigilancia ecográfica cada 2 semanas desde 16 semanas; en dicorial no complicada, cada 4 semanas tras el estudio morfológico, ajustado a protocolo local. No concluir TTTS/TAPS ni restricción selectiva sin los criterios completos.",
+        "placeholder": "Seguimiento por medicina materno-fetal según corionicidad/complicaciones. Como referencia ISUOG: DC no complicada, ecografía cada 4 semanas tras primer trimestre/anatomía; MC no complicada, cada 2 semanas desde 16 semanas para TTTS, con UA y ACM-PSV según edad gestacional. Ajustar a protocolo local y hallazgos; no generar calendario automático en casos complicados.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Obstétrica 3D/4D (Complementaria de Superficie Fetal)",
@@ -1353,7 +1353,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía 3D/4D con sonda volumétrica, documentando indicación y estructura de interés. Registrar edad gestacional, posición fetal, ventana acústica, volumen adquirido, plano de referencia, modo de renderizado y calidad. La evaluación anatómica diagnóstica debe realizarse con ecografía 2D multiplanar y vistas estándar; usar 3D/4D como complemento cuando aporte información y no como sustituto.",
+        "placeholder": "Ecografía 3D/4D complementaria con sonda volumétrica; documentar indicación concreta (superficie facial/otra estructura) y edad gestacional, posición fetal, ventana, volumen, plano de referencia, modo de renderizado y calidad. La anatomía diagnóstica debe evaluarse en 2D multiplanar con vistas estándar; 3D/4D no sustituye la evaluación 2D ni el cribado anatómico.",
         "order": 0
       },
       {
@@ -1361,7 +1361,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Región/estructura evaluada [rostro/perfil/labio/paladar/superficie/otra], edad gestacional [ ], posición fetal y ventana acústica [ ]. Reconstrucción 3D/4D [adecuada/limitada], hallazgos de superficie [ ]. Evaluación 2D dirigida y vistas anatómicas relevantes [ ]. Artefactos por sombra, movimiento, líquido o posición [ ].",
+        "placeholder": "Región/estructura [rostro/perfil/labio/superficie/otra], edad gestacional [ ], posición y ventana [ ]. Reconstrucción 3D/4D [adecuada/limitada], hallazgos de superficie [ ]. Hallazgo anatómico sospechoso confirmado/descartado en planos 2D [ ]. Artefactos por sombra, movimiento, líquido o posición [ ].",
         "order": 1
       },
       {
@@ -1369,7 +1369,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Reconstrucción 3D/4D [descripción] como complemento de la evaluación 2D. Hallazgo [ ] confirmado/no confirmado en planos 2D. Calidad y limitaciones [ ]. No excluir ni diagnosticar anomalías estructurales basándose exclusivamente en renderizado de superficie.",
+        "placeholder": "Reconstrucción 3D/4D [descripción] como complemento de 2D. Hallazgo [ ] confirmado/no confirmado en planos 2D; calidad/limitaciones [ ]. Una superficie normal no excluye anomalía interna ni permite descartar malformación estructural.",
         "order": 2
       },
       {
@@ -1377,14 +1377,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se sospecha anomalía, completar evaluación anatómica 2D y derivar a medicina fetal/estudio dirigido según indicación. No recomendar intervenciones ni controles automáticos por calidad estética de la imagen.",
+        "placeholder": "Si se sospecha anomalía, completar anatomía 2D y derivar a estudio fetal dirigido/medicina fetal según indicación. No usar calidad estética de la imagen como criterio diagnóstico ni recomendar intervención/controles automáticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Pancreática (Cabeza, Cuerpo, Cola, Conducto de Wirsung)",
