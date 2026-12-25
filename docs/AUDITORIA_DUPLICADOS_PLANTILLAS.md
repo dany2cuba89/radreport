@@ -306,3 +306,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Venografía torácica central vs iliocava:** desagrupación real. SVC/braquiocefálicas y eje IVC/ilíacas requieren coberturas, temporización y descripciones segmentarias diferentes. El registro original queda como venografía torácica central; se crea una plantilla independiente iliocava (f1a0c002-0002-4000-8000-000000000004).
 - **Venografía iliocava vs portal/hepática:** mantener separadas. El flujo portal/esplénico/mesentérico y venas hepáticas corresponde a evaluación hepatovascular, no a obstrucción del retorno venoso sistémico.
 - **Defaults ocultos:** se vacían los objetos `defaults` de angio-RM renal, angio-RM mesentérica, artro-RM de cadera, venografía central y sistema portal/hepático; los placeholders quedan como guía editable, no como contenido preseleccionado.
+
+
+## Triage de agrupaciones y duplicados — Tanda 216
+
+- Endometriosis vs leiomiomas/adenomiosis: mantener separadas; mapeo de implantes por compartimentos y planificación multiorgánica no es equivalente a cartografía miometrial/FIGO de leiomiomas.
+- Cáncer cervical vs endometrial: mantener separadas; órganos de origen, planos de adquisición y criterios de extensión local difieren. No asignar estadificación completa solo desde RM.
+- Masa anexial O-RADS MRI: mantener independiente; algoritmo multiparamétrico de riesgo para lesión anexial indeterminada, con requisitos específicos de DCE/no-DCE. No fusionar con estadificación ginecológica.
+- No hubo desagrupación genuina adicional en esta tanda; no se infló el número de registros.
+- Se vaciaron los cinco objetos `defaults` ocultos y se preservaron cuatro secciones editables con placeholders, sin hallazgos precargados.
