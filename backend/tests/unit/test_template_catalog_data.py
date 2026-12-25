@@ -525,6 +525,30 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_125_cranial_ct_protocols_remain_distinct_and_avoid_fixed_cta_parameters():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    noncontrast = by_id["cf8d1d77-42b2-4917-ac71-f12888030d39"]
+    pre_post = by_id["a80b9f54-8323-4010-a535-6babea61cd23"]
+    contrast_only = by_id["b74a6a9a-115d-4f28-9f39-d799e1580c8b"]
+    ctp = by_id["759e759d-c52a-4048-92ca-3cf1e7d5c075"]
+    spectral = by_id["d0ece97e-97e6-4cf3-955e-6a87189c67d8"]
+    cta = by_id["212c4a66-08c3-4d3f-8e4a-e8cfc9aeb114"]
+    ctv = by_id["f1a0c003-0001-4000-8000-000000000001"]
+
+    assert "sin contraste" in noncontrast["name"].lower()
+    assert "simple y con contraste" in pre_post["name"].lower()
+    assert "postcontraste" in contrast_only["description"].lower()
+    assert "fase simple si no se adquirió" in contrast_only["sections"][0]["placeholder"].lower()
+    assert "perfusión cerebral dinámica" in ctp["sections"][0]["placeholder"].lower()
+    assert "mapas de yodo" in spectral["sections"][0]["placeholder"].lower()
+    cta_technique = cta["sections"][0]["placeholder"].lower()
+    assert "fase arterial" in cta_technique and "bolus tracking" in cta_technique
+    assert "1,5 mm" in cta_technique and "no fijar 0,6 mm" in cta_technique
+    assert "venografía-tac" in ctv["name"].lower()
+    assert "fase arterial de cta como sustituto de ctv" in ctv["sections"][0]["placeholder"].lower()
+
+
 def test_tanda_124_noncontrast_urolithiasis_ct_is_separate_from_abdominal_trauma_ct():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
     noncontrast = by_id["2b33af14-a9ad-49d5-84a3-b1126b2cfa38"]
