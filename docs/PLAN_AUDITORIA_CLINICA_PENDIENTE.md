@@ -2,37 +2,33 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 75.
+Última actualización: Tanda 76.
 
 ## Estado global
 
 - Definiciones hardcoded: **516**.
-- Activas: **385**.
-- Inactivas/históricas: **131**.
+- Activas: **382**.
+- Inactivas/históricas: **134**.
 - UUID únicos: **516**.
-- UUID con revisión individual documentada: **368**.
-- Pendientes de revisión individual: **148**.
+- UUID con revisión individual documentada: **386**.
+- Pendientes de revisión individual: **130**.
 
 «Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
 
 ## Corregido
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
-- UUID históricos conservados y estructura de cuatro secciones por plantilla.
-- Tandas 1–75 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-- Tanda 74: procedimientos intervencionistas y colangiografía separados; SIS/HyCoSy diferenciados de HSG; placeholders TIPS/vertebroplastia corregidos.
-- Tanda 75: duplicados GI fluoroscópicos retirados; enema, gastroduodenal y esofagograma depurados; tránsito oral de intestino delgado separado de enteroclisis.
+- UUID históricos conservados y cuatro secciones estables por plantilla.
+- Tandas 1–76 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 74: separación de paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy; corrección de TIPS/vertebroplastia.
+- Tanda 75: depuración de duplicados de fluoroscopia gastrointestinal y separación del tránsito oral frente a enteroclisis.
+- Tanda 76: corrección de contaminación entre cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón, vistas de tórax y abdomen; retirada de angiografías paraguas redundantes.
 
 ## Pendientes por UUID
 
-### CR — 84 pendientes
+### CR — 66 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
 - `a4f2514d-2c9f-4b4c-acb7-c61dd72cb897` — Radiografía Simple de Abdomen (Erecto y Decúbito)
-- `f8887bce-2bc5-4740-8de2-f27a5fe3f3c1` — Radiografía Simple de Abdomen Decúbito Supino
-- `c53f9af5-ed3c-4626-905c-3b9ac578335a` — Radiografía Simple de Abdomen Erecto
-- `c6c08c83-2228-43af-b54c-0cad7e610c35` — Radiografía Simple de Abdomen Serie (Erecto + Decúbito)
-- `c2d30e06-9b96-4c7c-acd8-a713a63277b1` — Radiografía de Abdomen en Pediatría (Serie Obstructiva)
-- `390db0cd-8f88-47ee-964b-d3bc664e7da0` — Radiografía de Abdomen para Cálculos (KUB)
 - `97e3ed5a-9211-4376-939c-a148512de33c` — Radiografía de Antebrazo (AP y Lateral)
 - `0b55450b-3262-47a9-844c-d45df8ac7a1c` — Artrografía multirregional (retirada del selector; sustituida por protocolos articulares individuales) (inactiva/histórica)
 - `3204ff79-b1ad-4380-b62b-40bf9e1ecfc2` — Radiografía de Articulación Temporomandibular (Boca Abierta/Cerrada)
@@ -48,19 +44,12 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `9afcc4d7-bf5c-43de-8301-e0bf47b0444b` — Radiografía de Cráneo (AP y Lateral)
 - `f7143b95-7388-40f5-a94a-cdedcff0f5ab` — Radiografía de Cráneo AP y Lateral (inactiva/histórica)
 - `7ec24268-c987-4f7c-9c5c-a7b559950656` — Radiografía de Cráneo Carrasquilla (Base de Cráneo) (inactiva/histórica)
-- `a8d26dd9-61cb-4d75-8252-dca508094df5` — Telerradiografía Cefalométrica (Ortodoncia / Cirugía Ortognática)
-- `64e71b27-0f8a-4c4b-bf8b-396440500975` — Telerradiografía de Cráneo (Cefalometría)
-- `c7bd9950-bda5-427f-ad91-cef39ef77c74` — Unión Cráneo-Encefálica por Proyección
 - `a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be` — Radiografía de Dedo(s) (AP, Lateral, Oblicua)
 - `7477c241-938f-4ccc-a60b-dfbd0161036f` — Densitometría Ósea (DEXA - Columna / Cadera / Cuerpo Total)
 - `be9bf3cb-d580-48d4-9ccf-c95410149bae` — Densitometría Ósea DEXA (Columna / Cadera / Cuello Femoral / Antebrazo / Femur / Vertebral / Cuerpo Total / Ultrasónica)
 - `52590944-9bc6-40a6-b499-b77085428f12` — Densitometría Ósea DEXA (Columna Lumbar / Cadera / Cuello Femoral / Antebrazo / Cuerpo Total / VFA / TBS)
-- `f5833a4e-0039-466f-b9e6-8ca63e95fd91` — Densitometría Ósea Ultrasónica (Calcáneo / Tibia)
 - `11296449-734d-4be5-b33a-fa5492fa8fba` — Discoografía / Discografía
 - `51aab183-e30f-4e92-aedc-76bbac45ab32` — Radiografía de Escápula
-- `fffd6534-e808-4224-97a6-2cbfa3e0bfc5` — Radiografía de Articulación Esternoclavicular
-- `8072a324-1d28-4e55-a099-a5f87b2fbfaf` — Radiografía de Esternón (Lateral y Oblicua)
-- `4f9eb2dc-1e8c-4943-8514-695f4b0f9e6a` — Radiografía de Esternón (Lateral y Oblicua)
 - `b11defb6-6efd-45dc-94b6-7865633c79b3` — Radiografía Simple Extremidad (Hombro, Codo, Muñeca, Mano, Rodilla, Tobillo, Pie, Dedo, Clavícula, Escápula, Mortise, Túnel) (inactiva/histórica)
 - `c26861eb-d456-4af9-bef0-05107c8939cd` — Radiografía de Extremidad (AP y Lateral) - Genérica
 - `a201d5f4-bf87-4ab1-ad4e-a75e99519675` — Radiografía de Extremidad para Longitud (Escaneograma)
@@ -89,17 +78,11 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `3dd1a38a-695e-44f4-9411-3378242be041` — Radiografía de Tórax (Lordótica) (inactiva/histórica)
 - `2b560cb1-85b7-4580-b894-191384164a6b` — Radiografía de Tórax (PA y Lateral)
 - `f0bd089b-1b23-4e09-a660-393b309a24ad` — Radiografía de Tórax AP Portátil (inactiva/histórica)
-- `ea6ea632-1406-486a-ae9d-b292b58cc07c` — Radiografía de Tórax Apical (Lordótica)
-- `ec099914-9c89-447a-bb51-4f499929b29c` — Radiografía de Tórax Decúbito Lateral
 - `413059e6-64fc-474e-948a-6051043aa99b` — Radiografía de Tórax Lordótica (inactiva/histórica)
 - `464b646c-3c78-4e6e-b326-7776dce38839` — Radiografía de Tórax PA y Lateral (inactiva/histórica)
-- `bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710` — Radiografía de Tórax en Inspiración/Expiración Forzada
-- `df77c044-5298-45ed-9732-81caec94c448` — Telecardiograma / Perfilograma Torácico
 - `0bb8b701-3cc2-430c-adc8-7a610597c40c` — Uretrografía Retrógrada / Antegradada
 - `44a5107c-974f-4abb-8f2e-9c8a3e0ef6c7` — Urografía Excretora (IVU)
 - `6b845034-8813-4b43-b643-3e645f3c242a` — Estudios Urológicos Contrastados (IVU, Pielografía Retrógrada/Percutánea, Ureteropielografía, Cistografía, Uretrografía) (inactiva/histórica)
-- `613c9789-d86f-4089-98b4-c171d9e1ad69` — Angiografía de Carótida
-- `c6b003ea-74b6-478a-8719-cdb4214c5123` — Arteriografía de Miembro (Superior/Inferior)
 - `f70fa995-add2-4d54-8c63-4cf922f0f7b4` — Cavografía (Superior / Inferior)
 - `028937ff-6ec8-464c-b18f-309450c1673b` — Angiografía Pulmonar
 - `5d94cb56-2447-4798-8758-c2fe7981131b` — Angiografía Visceral / Renal / Mesentérica / Celíaca
