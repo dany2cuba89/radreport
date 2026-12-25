@@ -3919,7 +3919,7 @@ def test_tanda_238_fibular_tarsal_morton_radial_and_lateral_femoral_nerve_templa
 
 
 
-def test_tanda_239_sural_saphenous_sis_hycosy_and_mes_tcd_are_complete():
+def test_tanda_237_sural_saphenous_sis_hycosy_and_mes_tcd_are_complete():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     ids = [
         "3f6a9c12-4d83-4ba5-be37-9c4a8f2d6b13",
