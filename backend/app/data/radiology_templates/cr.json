@@ -2955,7 +2955,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% [solo si indicado/adquirido]. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión]. Equipo/fabricante/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [si disponible]. TBS solo dentro del rango de IMC validado por fabricante.",
+        "placeholder": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% [solo si indicado/adquirido]. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión; solo adultos ≥40 años]. Equipo/fabricante/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [si disponible]. TBS solo en adultos ≥40 años y dentro del rango de IMC validado por fabricante.",
         "order": 0
       },
       {
@@ -2963,7 +2963,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA por ROI válida: BMD g/cm², T-score/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA, si realizada: vértebras evaluables/no evaluables; deformidades y si son compatibles con fractura; grado semicuantitativo si valorable; hallazgos vertebrales o extra vertebrales no explicados. TBS, si procesado: valor, población/uso aplicable y validez; no informar si existe artefacto estructural o patológico severo (p. ej., vertebra plana, laminectomía, material, metástasis).",
+        "placeholder": "DXA por ROI válida: BMD g/cm², T-score/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA, si realizada: vértebras evaluables/no evaluables; deformidades y si son compatibles con fractura; grado semicuantitativo si valorable; hallazgos vertebrales o extra vertebrales no explicados. TBS, si procesado: analizar L1-L4 sin exclusiones; informar valor, población/uso aplicable y validez; no informar si existe artefacto estructural o patológico severo (p. ej., vertebra plana, laminectomía, material, metástasis).",
         "order": 1
       },
       {
@@ -2979,7 +2979,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si VFA muestra hallazgo dudoso, atípico o vértebra no evaluable cuya caracterización cambie conducta, considerar radiografía/TC/RM según contexto. TBS puede complementar la estimación de riesgo (p. ej., FRAX ajustado cuando corresponda), pero no debe determinar tratamiento por sí solo ni utilizarse para monitorización rutinaria del cambio. Seguimiento DXA según riesgo y LSC local.",
+        "placeholder": "Si VFA muestra hallazgo dudoso, atípico o vértebra no evaluable cuya caracterización cambie conducta, considerar radiografía/TC/RM según contexto. TBS puede complementar la estimación de riesgo (p. ej., FRAX ajustado cuando corresponda), pero no debe determinar tratamiento por sí solo ni utilizarse para monitorización rutinaria del cambio (no informar cambio seriado de TBS en práctica clínica habitual). Seguimiento DXA según riesgo y LSC local.",
         "order": 3
       }
     ],
