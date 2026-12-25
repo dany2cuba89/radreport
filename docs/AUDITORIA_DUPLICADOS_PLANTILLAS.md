@@ -501,3 +501,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **FAV nativa vs AVG protésico:** mantener separadas por conducto, anastomosis, patrones de estenosis y complicaciones. No trasladar criterios hemodinámicos de una a otra.
 - **Bypass autógeno infrainguinal vs bypass protésico:** mantener diferenciados. El beneficio de vigilancia dúplex rutinaria está mejor respaldado para conductos venosos autólogos; para prótesis la efectividad es incierta. El registro/protocolo de la prótesis no debe heredar automáticamente el calendario ni criterios de la vena.
 - No crear variantes por intervalos de seguimiento o por indicación aislada; son controles del mismo dispositivo/procedimiento y se registran fecha, indicación y comparación temporal dentro de la plantilla correspondiente.
+
+
+## Triage de agrupaciones y duplicados — Tanda 236
+
+- **Bypass autógeno vs protésico:** mantener separados por material, patrones de lesión y evidencia de vigilancia; el calendario del bypass venoso no se extrapola a prótesis.
+- **Mapeo venoso para bypass de EEII vs mapeo de acceso de hemodiálisis:** mantener separados. El primero selecciona conducto venoso para revascularización arterial de pierna; el segundo mapea arterias/venas de brazo, alternativas de anastomosis y drenaje central para FAV/AVG.
+- **Mapeo de acceso vs estudio de FAV/AVG existente:** mantener separados. La cartografía preoperatoria selecciona vasos nativos y alternativas; el estudio posoperatorio evalúa flujo, estenosis, trombosis y complicaciones del acceso creado.
+- **DASS/DHIS vs TOS arterial vs Doppler arterial convencional de EESS:** mantener separados. DASS examina perfusión digital en presencia de acceso y respuesta a compresión; TOS arterial requiere maniobras posicionales y busca compresión/lesión de salida torácica; el Doppler arterial convencional evalúa enfermedad arterial segmentaria sin esas maniobras.
+- **No crear plantillas separadas para FAV y AVG dentro del estudio DASS:** la pregunta clínica (hipoperfusión distal asociada al acceso) y la evaluación fisiológica son compartidas; el tipo/configuración de acceso queda documentado como variable del protocolo.
