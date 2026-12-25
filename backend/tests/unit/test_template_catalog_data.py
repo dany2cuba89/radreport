@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 420
-    assert len(ids) == len(set(ids)) == 420
+    assert len(records) == 422
+    assert len(ids) == len(set(ids)) == 422
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 420
+    assert len(records) == 422
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -604,7 +604,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "ct": (64, 64),
         "dx": (5, 5),
         "mg": (10, 10),
-        "mr": (78, 78),
+        "mr": (80, 80),
         "nm": (37, 37),
         "pt": (3, 3),
         "us": (106, 106),
