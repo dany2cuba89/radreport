@@ -58,7 +58,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía abdominal completa con sonda convexa 3,5-5 MHz, paciente en ayuno de 6-8 horas en decúbito supino y lateral derecho; barrido sistemático de hígado, vías biliares, páncreas, bazo, riñones, aorta, vena cava, vejiga y pelvis; Doppler color de porta y venas hepáticas; llenado vesical previo para valorar pelvis.",
+        "placeholder": "Ecografía abdominal completa en planos longitudinal/transversal; ayuno [ ]; transductor [ ]; limitaciones por gas/habitus [ ]; órganos realmente evaluados [hígado, vesícula/vías biliares, páncreas, bazo, riñones, aorta/VCI, vejiga si solicitada].",
         "order": 0
       },
       {
@@ -66,7 +66,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado de bordes lisos, [14 cm en línea medioclavicular], ecogenicidad [normal]. Vesícula biliar [alitiásica, pared 2 mm], colédoco [4 mm]. Páncreas [cabeza 2,5 cm, cuerpo 1,8 cm], sin dilatación del conducto [1,5 mm]. Bazo [11 x 5 cm, homogéneo]. Riñones [10,5/10 cm, diferencia 1-2 cm], sin litiasis ni dilatación de vía. Aorta [2,0 cm]; IVC [1,7 cm]. Vejiga [distendida, pared fina]; útero/próstata [normal]. Sin líquido libre.",
+        "placeholder": "Hígado: tamaño, contorno, ecogenicidad y lesiones; vesícula/vía biliar: pared, litiasis, colédoco; páncreas: segmentos visualizados y conducto; bazo: dimensiones y parénquima; riñones: tamaño, parénquima y sistema colector; aorta/VCI solo si visualizadas. Vejiga solo si incluida. Útero/ovarios o próstata no se consideran parte del protocolo abdominal completo estándar; documentar por separado si se amplía la exploración.",
         "order": 1
       },
       {
@@ -74,7 +74,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía abdominal completa sin hallazgos patológicos significativos [o: esteatosis hepática leve; riñón derecho con quiste simple; sin litiasis biliar ni dilatación de la vía urinaria].",
+        "placeholder": "Ecografía abdominal completa: [hallazgos por órgano / sin alteración significativa en órganos adecuadamente visualizados / estudio limitado].",
         "order": 2
       },
       {
@@ -82,14 +82,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con síntomas y pruebas de laboratorio. Ecografía pélvica o prostática debe solicitarse/documentarse como evaluación adicional cuando corresponda; no inferir normalidad de órganos no visualizados.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía abdominal completa en planos longitudinal/transversal; ayuno [ ]; transductor [ ]; limitaciones por gas/habitus [ ]; órganos realmente evaluados [hígado, vesícula/vías biliares, páncreas, bazo, riñones, aorta/VCI, vejiga si solicitada]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Hígado: tamaño, contorno, ecogenicidad y lesiones; vesícula/vía biliar: pared, litiasis, colédoco; páncreas: segmentos visualizados y conducto; bazo: dimensiones y parénquima; riñones: tamaño, parénquima y sistema colector; aorta/VCI solo si visualizadas. Vejiga solo si incluida. Útero/ovarios o próstata no se consideran parte del protocolo abdominal completo estándar; documentar por separado si se amplía la exploración."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía abdominal completa: [hallazgos por órgano / sin alteración significativa en órganos adecuadamente visualizados / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con síntomas y pruebas de laboratorio. Ecografía pélvica o prostática debe solicitarse/documentarse como evaluación adicional cuando corresponda; no inferir normalidad de órganos no visualizados."
+      }
+    }
   },
   {
     "name": "Ecografía abdominal completa (duplicado histórico retirado)",
@@ -1336,7 +1354,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento estéril con sonda lineal 10-14 MHz y guía de biopsia. BAGB con aguja 14G de [ ] cm y pistola automática, abordaje [paralelo/perpendicular] en tiempo real, [ ] pases a lo largo del eje del nódulo; posterior marcaje con clip metálico [tipo] en el lecho. Documentación de la posición final y control ecográfico inmediato.",
+        "placeholder": "Lesión diana [lado, cuadrante/reloj, distancia al pezón, profundidad, dimensiones]; tipo de biopsia [core/vacuum/otra]; guía ecográfica; anestesia local; número de pases y calibre; clip [tipo/posición] si colocado; imágenes de aguja en lesión.",
         "order": 0
       },
       {
@@ -1344,7 +1362,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión diana de [ ] mm en [cuadrante/profundidad]. Aguja introducida y confirmada en el centro de la lesión en [ ] pases; se obtuvieron [ ] cilindros de tejido de apariencia [sólida/heterogénea]. Clip metálico desplegado en el sitio de la biopsia, sin desplazamiento. No se observan hematoma [ ] ni neumotórax; hemostasia adecuada.",
+        "placeholder": "Confirmación de posición de aguja; número de cilindros y aspecto macroscópico; clip y localización final si colocado; hematoma/hemorragia o reacción vasovagal. Neumotórax no es hallazgo rutinario y solo se registra si ocurrió en una lesión muy posterior con extensión pleural.",
         "order": 1
       },
       {
@@ -1352,7 +1370,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia percutánea con aguja gruesa de nódulo mamario BI-RADS [ ], guiada por ecografía, técnicamente exitosa con [ ] muestras representativas; clip de marcaje colocado. Estudio histopatológico pendiente.",
+        "placeholder": "Biopsia mamaria guiada por US: [muestra obtenida / procedimiento parcial/no completado]; clip [colocado/no colocado]; complicaciones [ ].",
         "order": 2
       },
       {
@@ -1360,14 +1378,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Enviar muestras a anatomía patológica; documentar concordancia radiológico-patológica y plan de manejo tras resultado. No presuponer benignidad ni indicar cirugía/seguimiento antes de correlación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Lesión diana [lado, cuadrante/reloj, distancia al pezón, profundidad, dimensiones]; tipo de biopsia [core/vacuum/otra]; guía ecográfica; anestesia local; número de pases y calibre; clip [tipo/posición] si colocado; imágenes de aguja en lesión."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Confirmación de posición de aguja; número de cilindros y aspecto macroscópico; clip y localización final si colocado; hematoma/hemorragia o reacción vasovagal. Neumotórax no es hallazgo rutinario y solo se registra si ocurrió en una lesión muy posterior con extensión pleural."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Biopsia mamaria guiada por US: [muestra obtenida / procedimiento parcial/no completado]; clip [colocado/no colocado]; complicaciones [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Enviar muestras a anatomía patológica; documentar concordancia radiológico-patológica y plan de manejo tras resultado. No presuponer benignidad ni indicar cirugía/seguimiento antes de correlación."
+      }
+    }
   },
   {
     "name": "Ecografía Mamaria - Post-Quirúrgica / Post-Radioterapia / Prótesis",
@@ -2106,19 +2142,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Partes Blandas Cuello (Ganglios, Quistes, Masas, Vascular Cervical)",
+    "name": "Ecografía de Partes Blandas del Cuello (Masas, Quistes y Ganglios)",
     "modality": "US",
     "id": "d73d55b1-bad1-4723-8999-5876b372e71f",
     "body_part": "PARTES BLANDAS CUELLO",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Partes Blandas Cuello (Ganglios, Quistes, Masas, Vascular Cervical)",
+    "description": "Ecografía dirigida de tejidos blandos cervicales y cadenas ganglionares; no sustituye Doppler carotídeo/yugular.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de partes blandas del cuello con sonda lineal 12-18 MHz y convexa para lesiones profundas, desde línea mandibular hasta clavículas; se evalúan triángulo submandibular, submentoniano, laterocervical, región tiroidea y vasos cervicales (carótida común, bulbo, yugular interna, arteria vertebral); Doppler color y pulsado en lesiones y vasos.",
+        "placeholder": "Región cervical y lado [ ]; transductor lineal de alta frecuencia; barrido en planos longitudinal/transversal; correlación con marcador palpable [ ]; cadenas ganglionares exploradas [ ].",
         "order": 0
       },
       {
@@ -2126,7 +2162,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo en [región] de [ ] x [ ] mm, [quístico/sólido/mixto], pared [ ], contenido [ ], septos [ ], vascularidad [ ], relación con [borde mandibular/músculo esternocleidomastoideo/vaso ]. Carótidas [ ] con íntima-media de [ ] mm, sin estenosis significativa; yugulares [permeables/trombosis]. Adenopatías de [ ] mm con hilio [conservado/ausente].",
+        "placeholder": "Lesión [localización anatómica, dimensiones en 3 ejes, profundidad, composición sólida/quística, márgenes, vascularidad, relación con fascia/músculos/glándulas]. Ganglios por nivel [ ], eje corto, forma, hilio, corteza, necrosis/calcificación y vascularidad. No incluir IMT carotídea ni permeabilidad yugular salvo solicitud de estudio vascular independiente.",
         "order": 1
       },
       {
@@ -2134,7 +2170,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa o colección cervical de [ ] mm compatible con [quiste branquial/quiste tirogloso/adenopatía reactiva/linfadenopatía patológica/lipoma]. Vascular cervical [sin/con alteraciones].",
+        "placeholder": "Ecografía de partes blandas cervicales: [masa/quiste/adenopatía reactiva/sospechosa/colección/estudio sin lesión focal].",
         "order": 2
       },
       {
@@ -2142,14 +2178,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si hallazgo sospechoso, correlacionar con clínica y considerar PAAF/biopsia o imagen seccional según localización. Para estenosis carotídea o trombosis yugular, solicitar Doppler vascular específico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Región cervical y lado [ ]; transductor lineal de alta frecuencia; barrido en planos longitudinal/transversal; correlación con marcador palpable [ ]; cadenas ganglionares exploradas [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Lesión [localización anatómica, dimensiones en 3 ejes, profundidad, composición sólida/quística, márgenes, vascularidad, relación con fascia/músculos/glándulas]. Ganglios por nivel [ ], eje corto, forma, hilio, corteza, necrosis/calcificación y vascularidad. No incluir IMT carotídea ni permeabilidad yugular salvo solicitud de estudio vascular independiente."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía de partes blandas cervicales: [masa/quiste/adenopatía reactiva/sospechosa/colección/estudio sin lesión focal]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si hallazgo sospechoso, correlacionar con clínica y considerar PAAF/biopsia o imagen seccional según localización. Para estenosis carotídea o trombosis yugular, solicitar Doppler vascular específico."
+      }
+    }
   },
   {
     "name": "Ecografía MSK/Pediátrica (Hombro, Codo, Muñeca, Cadera, Rodilla, Tobillo, Pie, Cuello, Cadera Graf, Fontanela, Prenatal)",
@@ -2336,7 +2390,7 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Pene (Doppler Cavernoso, Prostaglandina, Índice Rigidez, Fotopletismografía)",
+    "name": "Eco-Doppler Dinámico de Pene (Disfunción Eréctil / Enfermedad de Peyronie)",
     "modality": "US",
     "id": "e2d330c4-2919-43f0-a576-03de3da4e291",
     "body_part": "PENE",
@@ -2348,7 +2402,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de pene para disfunción eréctil: sonda lineal 7-12 MHz, decúbito supino; se evalúan cuerpos cavernosos y esponjoso en reposo y tras estímulo con prostaglandina E1 [ ] mcg intracavernosa o estimulación audiovisual; Doppler color y pulsado de arterias cavernosas (PSV, EDV, índice de resistencia) a los 5, 10, 15 y 20 minutos; se registra el índice de rigidez.",
+        "placeholder": "Ecografía de cuerpos cavernosos, esponjoso y túnica albugínea en reposo; Doppler color/espectral basal y tras vasodilatador intracavernoso [fármaco/dosis/tiempos según protocolo]; mediciones seriadas PSV/EDV/RI bilateral; respuesta clínica y grado de rigidez. Fotopletismografía solo si se realizó como prueba separada.",
         "order": 0
       },
       {
@@ -2356,7 +2410,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos cavernosos simétricos, sin placas [o placas calcificadas en túnica albugínea compatibles con Peyronie], ecogenicidad [ ]. Flujo arterial cavernoso basal de [ ] cm/s y posestímulo PSV [ ] cm/s, EDV [ ] cm/s, IR [ ]. Respuesta clínica erectiva [ ] con rigidez [ ]. Se observan fugas venosas [ ].",
+        "placeholder": "Cuerpos cavernosos y albugínea: placa/fibrosis/calcificación, localización y tamaño; curvatura si evaluada. Arterias cavernosas: PSV/EDV/RI en cada tiempo y lado; respuesta tras estímulo; persistencia de flujo diastólico y patrón de drenaje venoso solo si el protocolo permite valorarlo. Registrar respuesta insuficiente o limitaciones.",
         "order": 1
       },
       {
@@ -2364,7 +2418,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Disfunción eréctil de etiología [arteriogénica/venogénica/mixta]. Función arterial [conservada con PSV >30 cm/s / insuficiencia arterial con PSV <25 cm/s]; EDV [ ] sugiere fuga venosa. Respuesta [ ].",
+        "placeholder": "Eco-Doppler peneano: [respuesta arterial adecuada / posible insuficiencia arterial / posible disfunción veno-oclusiva / placa compatible con Peyronie / estudio no concluyente].",
         "order": 2
       },
       {
@@ -2372,14 +2426,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Interpretar velocidades según protocolo validado local y respuesta farmacológica; valores aislados no determinan etiología ni tratamiento. Correlacionar con evaluación urológica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía de cuerpos cavernosos, esponjoso y túnica albugínea en reposo; Doppler color/espectral basal y tras vasodilatador intracavernoso [fármaco/dosis/tiempos según protocolo]; mediciones seriadas PSV/EDV/RI bilateral; respuesta clínica y grado de rigidez. Fotopletismografía solo si se realizó como prueba separada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Cuerpos cavernosos y albugínea: placa/fibrosis/calcificación, localización y tamaño; curvatura si evaluada. Arterias cavernosas: PSV/EDV/RI en cada tiempo y lado; respuesta tras estímulo; persistencia de flujo diastólico y patrón de drenaje venoso solo si el protocolo permite valorarlo. Registrar respuesta insuficiente o limitaciones."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Eco-Doppler peneano: [respuesta arterial adecuada / posible insuficiencia arterial / posible disfunción veno-oclusiva / placa compatible con Peyronie / estudio no concluyente]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Interpretar velocidades según protocolo validado local y respuesta farmacológica; valores aislados no determinan etiología ni tratamiento. Correlacionar con evaluación urológica."
+      }
+    }
   },
   {
     "name": "Ecografía prenatal/fetal genérica (retirada del selector)",
@@ -2486,7 +2558,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía renal, vesical y prostática por vía abdominal con sonda convexa 3-5 MHz y vejiga llena; se miden riñones, parénquima, seno y pelvis; se evalúan pared vesical, residuo y volumen; la próstata se mide en transversal y sagital y su volumen se calcula como elipsoide (0.52 × transverso × anteroposterior × longitudinal), con atención al lóbulo medio intravesical.",
+        "placeholder": "Ecografía renal y vesical; en varón, próstata transabdominal si indicada. Riñones en planos longitudinal/transversal; mediciones bilaterales; vejiga pre y posmiccional si corresponde; volumen prostático si evaluado.",
         "order": 0
       },
       {
@@ -2494,7 +2566,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones de [ ] mm con parénquima de [ ] mm, sin dilatación [o pelvis de ] mm. Vejiga con pared de [ ] mm, volumen de [ ] mL y residuo de [ ] mL. Próstata de [ ] x [ ] x [ ] mm, volumen aproximado de [ ] mL, [ ] a la vejiga, seno prostático [ ]; sin adenopatías. Testículos [ ].",
+        "placeholder": "Riñones: dimensiones, grosor cortical, diferenciación corticomedular, litiasis, quistes y dilatación. Vejiga: volumen, pared, divertículos, residuo posmiccional. Próstata: tres diámetros/volumen y protrusión intravesical solo si se evaluó. No incluir testículos ni hallazgos escrotales en este estudio.",
         "order": 1
       },
       {
@@ -2502,7 +2574,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata de [ ] mL ([leve/moderada/severa] prostatomegalia), [crecimiento benigno/sospecha de neoplasia]. Riñones sin/con hidronefrosis. Vejiga [ ].",
+        "placeholder": "Ecografía renal/vesical [y prostática si realizada]: [hallazgo renal] / [hallazgo vesical] / [volumen prostático y hallazgo].",
         "order": 2
       },
       {
@@ -2510,14 +2582,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con función renal y clínica urológica; ecografía no excluye litiasis ureteral ni obstrucción temprana. Si se requiere evaluación escrotal, realizar estudio independiente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía renal y vesical; en varón, próstata transabdominal si indicada. Riñones en planos longitudinal/transversal; mediciones bilaterales; vejiga pre y posmiccional si corresponde; volumen prostático si evaluado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Riñones: dimensiones, grosor cortical, diferenciación corticomedular, litiasis, quistes y dilatación. Vejiga: volumen, pared, divertículos, residuo posmiccional. Próstata: tres diámetros/volumen y protrusión intravesical solo si se evaluó. No incluir testículos ni hallazgos escrotales en este estudio."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía renal/vesical [y prostática si realizada]: [hallazgo renal] / [hallazgo vesical] / [volumen prostático y hallazgo]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con función renal y clínica urológica; ecografía no excluye litiasis ureteral ni obstrucción temprana. Si se requiere evaluación escrotal, realizar estudio independiente."
+      }
+    }
   },
   {
     "name": "Ecografía Urológica/Vascular (Renal, Vejiga, Próstata, Transrectal, Testicular, Pene Doppler, Vascular Miembros/Abdominal)",
@@ -2578,7 +2668,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino con rodilla en extensión y flexión de 30°, planos longitudinal y transversal de cuádriceps, rotuliano, colaterales, cruzados (visualización indirecta), meniscos, quiste poplíteo y bursas; maniobras dinámicas y compresión; transductor convexo para la articulación posterior en pacientes obesos; comparación contralateral. La evaluación del nervio fibular común no forma parte de este protocolo.",
+        "placeholder": "Ecografía de rodilla [derecha/izquierda]; transductor lineal; evaluación anterior, medial, lateral y posterior; maniobras dinámicas [ ]; comparación contralateral [si realizada].",
         "order": 0
       },
       {
@@ -2586,7 +2676,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendón del cuádriceps y rotuliano [fibrilares, espesor normal, sin rotura / tendinosis rotuliana proximal con engrosamiento y neovascularización]. Ligamento colateral medial [intacto / engrosado, desgarro parcial]; colateral lateral [intacto]. Meniscos [sin rotura / extrusión con rotura horizontal en cuerno posterior]. Cruzados [no visualizados adecuadamente / LCA con aspecto de discontinuidad]. Bursa suprapatelar [sin derrame / derrame de 10 mm]. Quiste de Baker [ausente / en pedículo entre gastrocnemio y semimembranoso de 3 cm]. Cartílago femorotibial [conservado], sin osteofitos. No clasificar neuropatía del nervio fibular común a partir de una visualización incidental.",
+        "placeholder": "Tendón cuadricipital y rotuliano; retináculos; ligamentos colaterales en segmentos accesibles; receso suprapatelar/derrame; bursas; tendones periarticulares; quiste de Baker y fosa poplítea. Meniscos solo en porciones periféricas visibles; LCA/LCP no se valoran de forma fiable mediante ecografía convencional. Cartílago y superficies óseas solo en ventanas accesibles.",
         "order": 1
       },
       {
@@ -2594,7 +2684,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rodilla con [tendinopatía rotuliana proximal; derrame articular; quiste de Baker; gonartrosis leve; rotura del LCA a confirmar por RM; rotura meniscal]. [Estructuras sanas sin derrame]. La evaluación neuromuscular del nervio fibular común requiere protocolo dedicado.",
+        "placeholder": "Ecografía de rodilla: [tendinopatía / lesión colateral superficial / derrame / bursitis / quiste de Baker / hallazgo periarticular]. No diagnosticar rotura meniscal o cruzada profunda por hallazgo ecográfico aislado.",
         "order": 2
       },
       {
@@ -2602,14 +2692,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "RM si se sospecha lesión meniscal, cruzados, cartílago o lesión intraarticular profunda. Correlacionar con examen físico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía de rodilla [derecha/izquierda]; transductor lineal; evaluación anterior, medial, lateral y posterior; maniobras dinámicas [ ]; comparación contralateral [si realizada]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Tendón cuadricipital y rotuliano; retináculos; ligamentos colaterales en segmentos accesibles; receso suprapatelar/derrame; bursas; tendones periarticulares; quiste de Baker y fosa poplítea. Meniscos solo en porciones periféricas visibles; LCA/LCP no se valoran de forma fiable mediante ecografía convencional. Cartílago y superficies óseas solo en ventanas accesibles."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía de rodilla: [tendinopatía / lesión colateral superficial / derrame / bursitis / quiste de Baker / hallazgo periarticular]. No diagnosticar rotura meniscal o cruzada profunda por hallazgo ecográfico aislado."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "RM si se sospecha lesión meniscal, cruzados, cartílago o lesión intraarticular profunda. Correlacionar con examen físico."
+      }
+    }
   },
   {
     "name": "Ecografía de Glándulas Suprarrenales",
@@ -2624,7 +2732,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de suprarrenales con sonda convexa 3-5 MHz y lineal en recién nacido, en decúbito supino y lateral; se localizan respecto al polo superior renal, la derecha retrohepática entre hígado y columna y la izquierda entre aorta, bazo y páncreas; se miden longitud, ancho y espesor, valorando forma, ecogenicidad, calcificaciones y vascularidad con Doppler color.",
+        "placeholder": "Ecografía suprarrenal [derecha/izquierda], indicación [pediátrica/masa conocida/otra]; ventanas [ ]; transductor [ ]; evaluación de ambas glándulas y estructuras adyacentes; limitaciones por gas/habitus.",
         "order": 0
       },
       {
@@ -2632,7 +2740,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Suprarrenal derecha de [ ] mm de longitud y espesor de [ ] mm, forma [ ]; izquierda de [ ] mm y espesor de [ ] mm, forma [ ]. Se observa [ ] en suprarrenal [ ] de [ ] x [ ] mm, [hipoecoica/hiperecoica], [calcificada], con [ ] vascularidad. Riñones [ ] de [ ] mm con diferenciación [ ]. Sin/sí masas hepáticas o adrenales adyacentes.",
+        "placeholder": "Glándula suprarrenal visualizada [sí/no]; localización, dimensiones y morfología; lesión [tres dimensiones, ecogenicidad, homogeneidad, calcificación, vascularidad]; relación con riñón, hígado, bazo, páncreas y vasos. Si no se identifica, no afirmar normalidad.",
         "order": 1
       },
       {
@@ -2640,7 +2748,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Suprarrenales [de tamaño y morfología normales / lesión focal en [ ] sugestiva de adenoma, mielolipoma, hematoma, hemorragia neonatal, feocromocitoma o metástasis]. [ ].",
+        "placeholder": "Ecografía suprarrenal: [lesión identificada / glándula visualizada sin lesión focal / no visualizada / estudio limitado].",
         "order": 2
       },
       {
@@ -2648,14 +2756,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "En adultos, la ecografía tiene sensibilidad limitada para caracterizar suprarrenales; TC/RM según hallazgo e indicación. No usar una ecografía negativa para excluir masa suprarrenal.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía suprarrenal [derecha/izquierda], indicación [pediátrica/masa conocida/otra]; ventanas [ ]; transductor [ ]; evaluación de ambas glándulas y estructuras adyacentes; limitaciones por gas/habitus."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Glándula suprarrenal visualizada [sí/no]; localización, dimensiones y morfología; lesión [tres dimensiones, ecogenicidad, homogeneidad, calcificación, vascularidad]; relación con riñón, hígado, bazo, páncreas y vasos. Si no se identifica, no afirmar normalidad."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía suprarrenal: [lesión identificada / glándula visualizada sin lesión focal / no visualizada / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "En adultos, la ecografía tiene sensibilidad limitada para caracterizar suprarrenales; TC/RM según hallazgo e indicación. No usar una ecografía negativa para excluir masa suprarrenal."
+      }
+    }
   },
   {
     "name": "Ecografía Escrotal / Testicular (Tumor, Varicocele, Hidrocele, Epididimitis, Doppler Testicular)",
@@ -2670,7 +2796,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino con testículos elevados; modo B en planos longitudinal y transversal de testículos, epidídimos, cordones y escroto; Doppler color y pulsado de arterias testiculares y del cordón con Valsalva, y en bipedestación si se estudia varicocele; volumen por elipsoide (largo × alto × ancho × 0,52).",
+        "placeholder": "Ecografía escrotal bilateral en planos longitudinal y transversal; Doppler color/power y espectral cuando indicado (obligatorio ante dolor agudo); comparar ambos testículos con ajustes equivalentes. Posición supina y de pie/Valsalva si sospecha de varicocele.",
         "order": 0
       },
       {
@@ -2678,7 +2804,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Testículo derecho [4,0 x 2,6 x 2,2 cm, volumen 12 mL] e izquierdo [4,1 x 2,7 x 2,3 cm, 13 mL], parénquima homogéneo, sin lesiones focales [ni microcalcificaciones]. Epidídimos [simétricos, cabeza 1,1 cm], [quiste de 5 mm en epidídimo derecho / engrosamiento e hiperemia en cola izquierda]. [Hidrocele de 30 mL con líquido homogéneo]. Plexo pampiniforme [≤2 mm sin reflujo; varicocele izquierdo con dilatación 3,5 mm y reflujo en Valsalva]. Flujo testicular [simétrico, IR 0,65, sin torsión]. Sin colecciones ni engrosamiento cutáneo.",
+        "placeholder": "Testículos: tamaño/volumen, ecogenicidad, lesiones focales y perfusión arterial/venosa comparativa. Epidídimo (cabeza/cuerpo/cola), cordones espermáticos, túnicas, hidrocele, varicocele (diámetro y reflujo con Valsalva/posición), pared escrotal y hernias si evaluadas. En torsión, documentar flujo, cordón/whirlpool y limitaciones; flujo conservado no excluye torsión parcial/intermitente.",
         "order": 1
       },
       {
@@ -2686,7 +2812,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía escrotal [sin alteraciones significativas / hidrocele simple derecho; quiste epididimario; varicocele izquierdo grado II; epididimitis izquierda con testículo conservado]. Flujo testicular [conservado].",
+        "placeholder": "Ecografía escrotal: [sin alteración significativa / torsión sospechada / epididimo-orquitis / masa intratesticular / hidrocele / varicocele / otra].",
         "order": 2
       },
       {
@@ -2694,14 +2820,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si sospecha clínica alta de torsión, comunicar de inmediato; no retrasar valoración urológica por estudio equívoco. Correlacionar masa intratesticular con urología; el Doppler no debe retrasar cirugía en cuadro clínico típico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía escrotal bilateral en planos longitudinal y transversal; Doppler color/power y espectral cuando indicado (obligatorio ante dolor agudo); comparar ambos testículos con ajustes equivalentes. Posición supina y de pie/Valsalva si sospecha de varicocele."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Testículos: tamaño/volumen, ecogenicidad, lesiones focales y perfusión arterial/venosa comparativa. Epidídimo (cabeza/cuerpo/cola), cordones espermáticos, túnicas, hidrocele, varicocele (diámetro y reflujo con Valsalva/posición), pared escrotal y hernias si evaluadas. En torsión, documentar flujo, cordón/whirlpool y limitaciones; flujo conservado no excluye torsión parcial/intermitente."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía escrotal: [sin alteración significativa / torsión sospechada / epididimo-orquitis / masa intratesticular / hidrocele / varicocele / otra]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si sospecha clínica alta de torsión, comunicar de inmediato; no retrasar valoración urológica por estudio equívoco. Correlacionar masa intratesticular con urología; el Doppler no debe retrasar cirugía en cuadro clínico típico."
+      }
+    }
   },
   {
     "name": "Ecografía Escrotal/Testicular",
@@ -2709,7 +2853,7 @@
     "id": "df8d2b94-3b87-49b6-909a-f223b26e5ae8",
     "body_part": "TESTÍCULO",
     "version": "1.0",
-    "description": "Ecografía de testículos y escroto",
+    "description": "Ecografía de testículos y escroto Retirada del selector en Tanda 84: duplicado de ecografía escrotal/testicular con Doppler; se conserva la plantilla más completa con torsión, epidídimo, hidrocele y varicocele. Se conserva el UUID para informes históricos.",
     "sections": [
       {
         "id": "technique",
@@ -2744,7 +2888,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -2934,19 +3078,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Transrectal Próstata (Volumen, Zonas, Lesiones, Biopsia Guiada)",
+    "name": "Ecografía Transrectal Diagnóstica de Próstata",
     "modality": "US",
     "id": "91d23331-5076-4b8a-b273-6ae745dcf265",
     "body_part": "TRANSRECTAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Transrectal Próstata (Volumen, Zonas, Lesiones, Biopsia Guiada)",
+    "description": "Ecografía transrectal para anatomía, volumen y lesiones focales de próstata; la biopsia se informa con plantilla de procedimiento independiente.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transrectal prostática con sonda biplanar 5-10 MHz y guía de biopsia, en decúbito lateral izquierdo con preparación rectal; se miden los tres ejes y el volumen por elipsoide (0.52 × largo × anteroposterior × transverso); se evalúan zona periférica, transición, central y vesículas seminales; Doppler color y, si procede, biopsia por sextantes o dirigida a la lesión.",
+        "placeholder": "Ecografía transrectal con transductor endocavitario; próstata en planos axial y sagital; mediciones AP, transversal y longitudinal; volumen por fórmula elipsoide; evaluación de zona periférica, transición, central, cápsula y vesículas seminales. No incluir biopsia si no se realizó.",
         "order": 0
       },
       {
@@ -2954,7 +3098,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata de [ ] x [ ] x [ ] mm, volumen de [ ] mL; lóbulo medio de [ ] mm, [ ] a la vejiga. Zona periférica [homogénea/hipoecoica] con lesión de [ ] mm en [lóbulo/base/ápex], [vascularidad aumentada/necrosis/calcificación]; zona de transición [ ] con estrías [ ]; cápsula [ ]. Vesículas seminales simétricas [ ]. Orificios eyaculadores [ ]. Biopsia: [ ] cilindros de [lóbulo/segmento], sin complicaciones inmediatas.",
+        "placeholder": "Volumen prostático [ ]; lóbulo medio/protrusión intravesical [ ]; ecogenicidad y calcificaciones; lesiones focales [localización, dimensiones, ecogenicidad, vascularidad]; cápsula; vesículas seminales y conductos eyaculadores. La ecografía convencional no confirma ni excluye cáncer ni sustituye PI-RADS en RM.",
         "order": 1
       },
       {
@@ -2962,7 +3106,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata de [ ] mL con [ ] nódulos [ ]; hallazgo [sospechoso de neoplasia/sugestivo de hiperplasia benigna]. Biopsia prostática transrectal [realizada/no realizada], muestras [ ].",
+        "placeholder": "Ecografía transrectal: [volumen y morfología / hiperplasia / lesión focal inespecífica / absceso / hallazgo].",
         "order": 2
       },
       {
@@ -2970,29 +3114,47 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con PSA, tacto rectal y RM multiparamétrica cuando esté indicada. Histología solo mediante biopsia; no asignar PI-RADS por ecografía.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía transrectal con transductor endocavitario; próstata en planos axial y sagital; mediciones AP, transversal y longitudinal; volumen por fórmula elipsoide; evaluación de zona periférica, transición, central, cápsula y vesículas seminales. No incluir biopsia si no se realizó."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Volumen prostático [ ]; lóbulo medio/protrusión intravesical [ ]; ecogenicidad y calcificaciones; lesiones focales [localización, dimensiones, ecogenicidad, vascularidad]; cápsula; vesículas seminales y conductos eyaculadores. La ecografía convencional no confirma ni excluye cáncer ni sustituye PI-RADS en RM."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía transrectal: [volumen y morfología / hiperplasia / lesión focal inespecífica / absceso / hallazgo]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con PSA, tacto rectal y RM multiparamétrica cuando esté indicada. Histología solo mediante biopsia; no asignar PI-RADS por ecografía."
+      }
+    }
   },
   {
-    "name": "Ecografía Transrectal de Próstata (+/- Biopsia)",
+    "name": "Biopsia Prostática Guiada por Ecografía Transrectal (Sistemática y/o Dirigida)",
     "modality": "US",
     "id": "2dc050af-b66f-48b8-a3c8-75ffc51b4aad",
     "body_part": "TRANSRECTAL",
     "version": "1.0",
-    "description": "Ecografía prostática transrectal",
+    "description": "Procedimiento de biopsia prostática con guía ecográfica transrectal y/o fusión RM-ecografía.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transrectal con sonda 5-9 MHz y guía metálica; paciente en decúbito lateral izquierdo con preparación mediante enema y profilaxis antibiótica; valoración prostática basal en dos planos y, cuando está indicado, biopsia sistemática de 12 cilindros (sextantes ampliados) con aguja 18G y pistola automática; se registra la localización de cada cilindro y el número de pases.",
+        "placeholder": "Indicación [ ]; abordaje [transrectal/transperineal]; guía [TRUS/fusión RM-US]; identificación de lesión diana [sector, lado, zona]; anestesia/bloqueo [ ]; preparación y medidas de prevención infecciosa según protocolo; aguja/dispositivo [ ].",
         "order": 0
       },
       {
@@ -3000,7 +3162,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata de [ ] mL con zonas [ ]. Lesiones focales: [ ] en zona [ ] de [ ] mm, hipoecoica, con [ ] vascularidad. Vesículas seminales [ ]. Durante el procedimiento: aguja visualizada en la lesión [ ] y en los [ ] sectores sistemáticos; se obtuvieron [ ] cilindros de tejido [ ]; [ ] complicaciones, hemostasia [ ].",
+        "placeholder": "Registro de aguja y trayectoria; muestreo sistemático [número de cilindros por lado/sector]; muestreo dirigido [lesión y número de cilindros]; cilindros enviados por frasco y rotulación; complicaciones inmediatas [sangrado/vasovagal/retención/otras]. No describir histología en informe de imagen.",
         "order": 1
       },
       {
@@ -3008,7 +3170,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata con hallazgos [ ]. Biopsia transrectal de [ ] cilindros realizada sin complicaciones inmediatas; [sospecha de cáncer de próstata/hiperplasia benigna]. Resultado anatomopatológico pendiente.",
+        "placeholder": "Biopsia prostática: [técnicamente completada / parcial / no completada]; número de cilindros sistemáticos [ ]; dirigidos [ ]; complicaciones [ ].",
         "order": 2
       },
       {
@@ -3016,14 +3178,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Enviar muestras a anatomía patológica y asegurar correlación radiológico-patológica. La vía transrectal o transperineal depende de indicación, riesgo infeccioso, anatomía y protocolo; no indicar repetición/terapia por resultado ecográfico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [ ]; abordaje [transrectal/transperineal]; guía [TRUS/fusión RM-US]; identificación de lesión diana [sector, lado, zona]; anestesia/bloqueo [ ]; preparación y medidas de prevención infecciosa según protocolo; aguja/dispositivo [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Registro de aguja y trayectoria; muestreo sistemático [número de cilindros por lado/sector]; muestreo dirigido [lesión y número de cilindros]; cilindros enviados por frasco y rotulación; complicaciones inmediatas [sangrado/vasovagal/retención/otras]. No describir histología en informe de imagen."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Biopsia prostática: [técnicamente completada / parcial / no completada]; número de cilindros sistemáticos [ ]; dirigidos [ ]; complicaciones [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Enviar muestras a anatomía patológica y asegurar correlación radiológico-patológica. La vía transrectal o transperineal depende de indicación, riesgo infeccioso, anatomía y protocolo; no indicar repetición/terapia por resultado ecográfico."
+      }
+    }
   },
   {
     "name": "Ecografía transvaginal ginecológica/obstétrica combinada (retirada)",
@@ -3123,7 +3303,7 @@
     "id": "c3348bc9-73ad-4552-a65f-29f01da3e03d",
     "body_part": "UROLÓGICA",
     "version": "1.0",
-    "description": "Ecografía vascular pene y testicular",
+    "description": "Ecografía vascular pene y testicular Retirada del selector en Tanda 84: mezclaba Doppler testicular y Doppler peneano/fotopletismografía, que son exploraciones con objetivos y adquisiciones diferentes; existen plantillas específicas. Se conserva el UUID para informes históricos.",
     "sections": [
       {
         "id": "technique",
@@ -3158,7 +3338,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -3675,7 +3855,7 @@
     "id": "9da8c6d1-d64d-4b83-bd20-229d96b1ce4d",
     "body_part": "VASCULAR PENEANA",
     "version": "1.0",
-    "description": "Plantilla estándar para Eco-Doppler Pene (Prostaglandina, Cavernoso, Índice Rigidez, Fotopletismografía, Enfermedad Peyronie)",
+    "description": "Plantilla estándar para Eco-Doppler Pene (Prostaglandina, Cavernoso, Índice Rigidez, Fotopletismografía, Enfermedad Peyronie) Retirada del selector en Tanda 84: duplicado de Eco-Doppler dinámico de pene; se conserva el protocolo dedicado actualizado. Se conserva el UUID para informes históricos.",
     "sections": [
       {
         "id": "technique",
@@ -3710,7 +3890,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
