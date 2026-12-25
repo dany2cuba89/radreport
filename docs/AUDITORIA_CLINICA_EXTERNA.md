@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 84):** auditoría en curso. Hay 459 UUID del catálogo con revisión individual documentada, de 525 definiciones; quedan 66 por cotejar individualmente.
+**Estado global (24-12-2026, tras Tanda 86):** auditoría en curso. Hay 477 UUID del catálogo con revisión individual documentada, de 528 definiciones; quedan 51 por cotejar individualmente.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2300,3 +2300,30 @@ Se revisaron nueve plantillas CR pendientes para corregir afirmaciones no susten
 
 **Límites:** la radiografía simple de ATM no evalúa de forma definitiva disco articular; el ángulo calcáneo solo se informa si la imagen lo permite; la ausencia de fractura en radiografías iniciales no excluye lesión oculta si la sospecha clínica persiste. En tórax AP no se usa el índice cardiotorácico de PA ni se atribuye toda prominencia a magnificación. La plantilla no debe rellenar hallazgos normales por defecto.
 
+
+
+## Tanda 86 — Separación de Doppler transcraneal y precisión de ecografía vascular/mamaria
+
+Se detectaron protocolos que agrupaban adquisiciones TCD diferentes, criterios carotídeos desactualizados, un umbral biliar rígido y elastografía tiroidea incorporada al riesgo TI-RADS. También se mezclaban ecografía mamaria postratamiento e integridad de implantes.
+
+### Cambios aplicados
+
+- **Doppler transcraneal espectral** `d890fa99-e3ab-431c-ae38-e4cd8566b349`: se eliminan rangos normales universales por vaso; ahora se registran valores medidos, profundidad, ventana, relación de Lindegaard si calculada y contexto (edad, hematocrito, CO₂, fiebre, etc.).
+- Se retira el paraguas `b7feaa49-9be1-4c14-b635-90ebec3f25bd`, que mezclaba vasoespasmo, señales microembólicas y prueba de shunt derecha-izquierda. Se crean:
+  - **Monitorización de Señales Microembólicas por Doppler Transcraneal** — `c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4`: vaso/lado, profundidad, duración, HITS/MES y revisión de artefactos.
+  - **Prueba de Shunt Derecha-Izquierda con Microburbujas por TCD** — `d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6`: inyección, reposo/Valsalva, HITS y escala validada; no localiza por sí sola el shunt ni diagnostica anatomía de PFO.
+- **Doppler carotídeo/vertebral** `9d0ac14e-7ceb-450c-8d09-120976e097f0`: se actualiza a criterios IAC 2023. Para 50–69% se utiliza PSV 180–230 cm/s o 125–180 con ratio ICA/CCA ≥2,0 y placa; se interpreta el conjunto de parámetros. Se abandona el umbral SRU antiguo de 125 cm/s como criterio aislado.
+- **Vesícula/vías biliares** `8f6409d9-4998-4ffc-b395-36458bb727af`: el colédoco se mide inner-to-inner y en el nivel indicado; el calibre se interpreta con edad, colecistectomía, opioides, síntomas y pruebas hepáticas, sin usar 6 mm como corte universal.
+- **Tiroides con elastografía** `9b54072b-0c93-41be-8a81-d78efa33a3b2`: se separa elastografía de la puntuación ACR TI-RADS. El puntaje se calcula solo con composición, ecogenicidad, forma, márgenes y focos ecogénicos; los valores de elastografía dependen de técnica/equipo y no tienen corte universal.
+- **Abdomen superior** `b4707649-dbb5-4bfe-867c-23ec649e0f6b`: el flujo hepatópeto de la porta solo se describe si se adquirió Doppler; no se infiere por B-mode.
+- **Mama postratamiento** `69cf8295-d09a-4cfd-9ddc-672197ab93c9`: se limita a cambios posquirúrgicos, radioterapia, colecciones y recurrencia local. Se añade **Ecografía de Implantes Mamarios (Integridad/Complicaciones)** `e8f90123-4567-4c89-9d01-f2a3b4c5d6e7`, que especifica tipo de implante y escenario clínico, con MRI sin contraste como prueba preferida en muchos escenarios de sospecha de ruptura intracapsular de silicona.
+
+### Fuentes externas contrastadas
+
+1. **IAC Vascular Testing — Updated Recommendations for Carotid Stenosis Interpretation Criteria (2023).** Recomienda PSV ≥180 cm/s para 50% de estenosis; casos con PSV 125–180 pueden corresponder a 50–69% si ratio ICA/CCA ≥2,0 y placa significativa. Se deben valorar parámetros combinados. https://intersocietal.org/wp-content/uploads/2023/11/IAC-Updated-Recommendations-for-Carotid-Stenosis-Interpretation-Criteria_11.1.23.pdf
+2. **AIUM Practice Parameter for the Performance of Transcranial Doppler Ultrasound.** Define monitorización de MES/HITS, inspección manual de señales, duración de monitorización y prueba con contraste agitado/Valsalva para shunt derecha-izquierda; son procedimientos diferenciados. https://onlinelibrary.wiley.com/doi/10.1002/jum.16234
+3. **ACR TI-RADS White Paper.** La elastografía no forma parte del puntaje ACR TI-RADS; la clasificación y las recomendaciones de PAAF/seguimiento se basan en características B-mode y tamaño. https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/TI-RADS_white_paper.pdf
+4. **ACR Appropriateness Criteria — Breast Implant Evaluation (revised 2025).** La modalidad depende de tipo de implante, edad y sospecha clínica; MRI sin contraste suele ser apropiada ante sospecha de ruptura de implante de silicona, mientras US puede ser apropiada en escenarios seleccionados. https://acsearch.acr.org/docs/3100728/Narrative/
+5. **Ultrasound of Bile Ducts—An Update on Measurements, Reference Values, and Their Influencing Factors (2025).** El calibre biliar varía con edad y colecistectomía; se debe medir y contextualizar, no aplicar un umbral único aislado. https://pmc.ncbi.nlm.nih.gov/articles/PMC11988351/
+
+**Límites:** el Doppler TCD no localiza por sí solo un shunt ni sustituye ecocardiografía para anatomía de PFO. Los umbrales carotídeos dependen de validación del laboratorio. La elastografía no se suma al TI-RADS. La ecografía de implantes no se presenta como cribado universal de asintomáticas.
