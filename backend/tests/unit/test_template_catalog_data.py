@@ -1406,3 +1406,33 @@ def test_tanda_156_pulmonary_scintigraphy_respects_2026_vq_standards():
     assert "riesgo de transmisión aérea" in q_technique
     assert "pisaped o pioped ii modificado" in q_impression
     assert "no clasificar como mismatch" in q_impression
+
+
+def test_tanda_157_meckel_gi_bleeding_and_solid_gastric_emptying():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    meckel = by_id["e21a6a10-9c3d-4a5b-8f21-001000000002"]
+    bleeding = by_id["e21a6a10-9c3d-4a5b-8f21-001000000003"]
+    gastric = by_id["f1a0c00a-0001-4000-8000-000000000001"]
+
+    meckel_tech = meckel["sections"][0]["placeholder"].lower()
+    meckel_findings = meckel["sections"][1]["placeholder"].lower()
+    assert "al menos 30 min" in meckel_tech
+    assert "no es obligatorio ni universal" in meckel_tech
+    assert "foco intestinal de aparición tardía" in meckel_findings
+    assert "no excluye divertículo" in meckel["sections"][2]["placeholder"].lower()
+
+    bleed_tech = bleeding["sections"][0]["placeholder"].lower()
+    bleed_findings = bleeding["sections"][1]["placeholder"].lower()
+    assert "no usar de rutina para sangrado oculto crónico" in bleed_tech
+    assert "marcaje in vitro" in bleed_tech
+    assert "al menos 60 min" in bleed_tech
+    assert "los tres criterios" in bleed_findings
+    assert "primer sitio" in bleed_findings
+    assert "reimagen tardía" in bleeding["sections"][2]["placeholder"].lower()
+
+    gastric_tech = gastric["sections"][0]["placeholder"].lower()
+    gastric_impression = gastric["sections"][2]["placeholder"].lower()
+    assert "agonistas glp-1" in gastric_tech
+    assert "no indicar suspensión universal" in gastric_tech
+    assert "medición directa a 4 h" in gastric["sections"][1]["placeholder"].lower()
+    assert "no equivale a un protocolo completo de 4 h" in gastric_impression
