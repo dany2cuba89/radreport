@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 557 UUID; 557 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–102. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 559 UUID; 559 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–103. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2790,3 +2790,27 @@ La plantilla «Cavernosografía y/o Cavernosometría» agrupaba dos componentes 
 Se verifica que los dos procedimientos individuales no mezclen campos manométricos y venográficos, que exista una plantilla DICC combinada y que no se incluyan umbrales o tratamientos automáticos.
 
 **Límites:** las pruebas son invasivas y de uso especializado; los parámetros dependen del protocolo validado local. La revisión no recomienda su uso rutinario ni determina elegibilidad para intervención.
+
+
+## Tanda 103 — separación de linfangiografía transpedal e intranodal
+
+La plantilla «Linfangiografía (Convencional / Intranodal según técnica)» mezclaba dos accesos invasivos distintos. Se retira como plantilla activa y se crean dos protocolos específicos: transpedal con disección/canulación de un vaso linfático del pie e intranodal mediante punción percutánea ecoguiada de ganglio.
+
+### Plantillas resultantes
+
+- `02b045b8-e65e-4b27-911d-e9a3d72727df` — UUID paraguas histórico conservado inactivo.
+- `f1a0c005-0003-4000-8000-000000000001` — Linfangiografía transpedal convencional: acceso periférico, canulación del vaso linfático del pie y seguimiento del contraste oleoso.
+- `f1a0c005-0003-4000-8000-000000000002` — Linfangiografía intranodal ecoguiada: punción de ganglio (habitualmente inguinal), inyección directa y seguimiento de vasos eferentes/linfáticos centrales.
+
+### Fuentes externas cotejadas
+
+1. **Lymphatic Imaging: Current Noninvasive and Invasive Techniques (2020).** Revisa linfangiografía pedal e intranodal como accesos invasivos diferenciados y sus aplicaciones en fugas/intervenciones linfáticas. https://pmc.ncbi.nlm.nih.gov/articles/PMC7394578/
+2. **Lymphangiography to Treat Postoperative Lymphatic Leakage: A Technical Review (Korean Journal of Radiology).** Describe la disección y canulación pedal frente a la punción ecoguiada intranodal, con diferencias en invasividad, tiempo y territorio de evaluación. https://www.kjronline.org/DOIx.php?id=10.3348%2Fkjr.2014.15.6.724
+3. **Lymphatic Intervention, the Frontline of Modern Lymphatic Medicine: Part I (2022).** Describe la evolución hacia el acceso intranodal ecoguiado y mantiene indicaciones específicas para la vía pedal, especialmente fugas infrainguinales. https://www.kjronline.org/DOIx.php?id=10.3348%2Fkjr.2022.0688
+4. **Nodal Lymphangiography and Embolization for Postoperative Lymphatic Leakage (2025).** Revisa la técnica intranodal contemporánea y su papel en el mapeo/intervención de fugas linfáticas. https://www.jstage.jst.go.jp/article/interventionalradiology/10/0/10_2024-0012/_article
+
+### Pruebas añadidas
+
+Se protege el retiro de la plantilla paraguas, los accesos técnicos diferenciados y la prohibición de atribuir opacificación o normalidad a territorios no visualizados.
+
+**Límites:** la selección del acceso depende de la localización de la fuga, anatomía, experiencia y objetivo intervencionista. La plantilla no indica automáticamente embolización ni sustituye la planificación del equipo de radiología intervencionista.
