@@ -531,3 +531,22 @@ def test_tanda_107_separates_transcranial_doppler_indications():
         for item in (general, vasospasm, shunt, sickle)
         for section in item["sections"]
     )
+
+
+def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    pelvic = by_id["2c4c884b-8d07-4f34-9935-7fa7b198eb9a"]
+    extended = by_id["5c095ef1-59a4-4d2b-8b91-38ef4571b114"]
+
+    assert pelvic["is_active"] is True
+    assert pelvic["name"] == "Angio-TC de Pelvis e Ilíacas (Evaluación Vascular Dirigida)"
+    assert "no incluye por defecto" in pelvic["description"].lower()
+    technique = pelvic["sections"][0]["placeholder"].lower()
+    findings = pelvic["sections"][1]["placeholder"].lower()
+    impression = pelvic["sections"][2]["placeholder"].lower()
+    assert "no asumir cobertura" in technique
+    assert "no precargar normalidad" in findings
+    assert "no asignar rutherford" in impression
+    assert extended["is_active"] is True
+    assert "femoropoplíteo" in extended["name"].lower()
+    assert all(not (section["default_text"] or "").strip() for section in pelvic["sections"])
