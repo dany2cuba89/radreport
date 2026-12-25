@@ -2857,14 +2857,14 @@
     "id": "6f47d85b-f825-4fe5-b6be-f4a497e4c19a",
     "body_part": "TOBILLO/PIE",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Tobillo/Pie (Aquiles, Peroneos, Tibial Posterior, Fascitis Plantar, Morton, Articulaciones)",
+    "description": "Estudio musculoesquelético de tendones, fascia, ligamentos y articulaciones del tobillo/pie. La evaluación diagnóstica de neuropatía tibial/túnel tarsiano o neuroma interdigital requiere sus protocolos neuromusculares dedicados; no se clasifica atrapamiento neural dentro de este examen general.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino y prono; tendón de Aquiles (longitudinal y axial), peroneos, tibial posterior y flexores; fascia plantar; nervios tibial posterior y de Morton (espacios interdigitales con maniobra de compresión); articulaciones tibiotalar, subtalar y metatarsofalángicas con ligamentos laterales; maniobras dinámicas de dorsiflexión y eversión.",
+        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino y prono; tendón de Aquiles (longitudinal y axial), peroneos, tibial posterior y flexores como tendones; fascia plantar; articulaciones tibiotalar, subtalar y metatarsofalángicas con ligamentos laterales; maniobras dinámicas de dorsiflexión y eversión. No incluye evaluación diagnóstica del nervio tibial/túnel tarsiano ni de nervios interdigitales.",
         "order": 0
       },
       {
@@ -2872,7 +2872,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aquiles [fibrilar, espesor 5 mm, sin bursitis retrocalcánea / engrosamiento de 8 mm con tendinosis y neovascularización, desgarro parcial]. Peroneos y tibial posterior [normales / tendinopatía tibial posterior con insuficiencia del tendón]. Fascia plantar [3 mm, normal / engrosada 6 mm con hipoecogenicidad y espolón calcáneo de 4 mm]. Nervio tibial posterior [sin atrapamiento en túnel tarsiano]. [Neuroma de Morton en tercer espacio interdigital de 8 mm, móvil a la compresión]. Ligamentos laterales [íntegros / engrosados, compatible con esguince]. Sin derrame articular significativo.",
+        "placeholder": "Aquiles [fibrilar, espesor 5 mm, sin bursitis retrocalcánea / engrosamiento de 8 mm con tendinosis y neovascularización, desgarro parcial]. Peroneos y tendones flexores/tibial posterior [normales / tendinopatía o rotura]. Fascia plantar [3 mm, normal / engrosada 6 mm con hipoecogenicidad y espolón calcáneo de 4 mm]. Ligamentos laterales [íntegros / engrosados, compatible con esguince]. Articulaciones [ ]. Sin derrame articular significativo. Si la indicación es neuropatía tibial o dolor interdigital, realizar protocolo neuromuscular específico.",
         "order": 1
       },
       {
@@ -2880,7 +2880,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tobillo y pie con [tendinosis aquílea con neovascularización; fascitis plantar; neuroma de Morton; tendinopatía tibial posterior con soporte insuficiente; esguince ligamentario lateral; sin hallazgos].",
+        "placeholder": "Hallazgos musculotendinosos, fasciales, ligamentarios y articulares de tobillo/pie [tendinosis aquílea; fascitis plantar; tendinopatía tibial posterior; esguince ligamentario lateral; sin hallazgos]. La evaluación de túnel tarsiano y neuroma interdigital no forma parte de este protocolo.",
         "order": 2
       },
       {
@@ -5250,6 +5250,190 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con exploración neurológica y estudios de conducción nerviosa/electromiografía según contexto. La medición ecográfica del área transversal o diámetro puede confirmar y localizar neuropatía cubital (guía AANEM nivel B); utilizar técnica y referencias del laboratorio. No usar un umbral universal sin contexto clínico.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Ciático",
+    "modality": "US",
+    "id": "9d3f7a21-6b84-4c50-8e12-5a7b9c2d4f61",
+    "body_part": "NERVIO CIÁTICO / REGIÓN GLÚTEA Y MUSLO POSTERIOR",
+    "version": "1.0",
+    "description": "Estudio dirigido del nervio ciático en su segmento extrapelviano accesible, desde la región glútea/subglútea hasta el muslo posterior y la bifurcación cuando sea visible. No equivale a ecografía de cadera ni evalúa adecuadamente el trayecto intrapélvico, raíces o plexo lumbosacro.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lateralidad, motivo clínico, distribución de síntomas, antecedentes de trauma/cirugía y resultados electrodiagnósticos disponibles. Utilizar transductor lineal de alta frecuencia, gel abundante y presión mínima; explorar en eje corto siguiendo el nervio proximal y distalmente (técnica de rastreo), con imágenes longitudinales de los segmentos anormales. Documentar niveles anatómicos exactos, medidas con método reproducible y comparación contralateral cuando aporte valor. Posición prona o lateral según tolerancia. Identificar el nervio en la región glútea profunda, próximo a la tuberosidad isquiática y profundo al glúteo mayor; seguirlo distalmente por el muslo posterior hasta la bifurcación tibial/fibular cuando sea accesible. Explorar el punto de máxima sensibilidad y el trayecto relacionado con piriforme/rotadores cortos, isquion, cicatrices o prótesis. Registrar segmentos no visualizados por profundidad o constitución.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio ciático por lado y segmento: visualización/continuidad [ ], calibre y área transversal solo en nivel anatómico reproducible [ ] mm², ecogenicidad y patrón fascicular [ ], engrosamiento, aplanamiento, hiperemia persistente, discontinuidad, neuroma o desplazamiento [ ]. Relación con piriforme/rotadores cortos, tuberosidad isquiática, tendones isquiotibiales, masas, colecciones, cicatriz o material quirúrgico [ ]. Bifurcación y ramas tibial/fibular visibles [ ]. Comparación contralateral [ ]. Limitaciones por profundidad [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio [sin alteración ecográfica visible / con alteración focal] del nervio ciático en [lado, nivel y extensión], caracterizada por [ ]. Causa extrínseca identificable [ ]. Segmentos no evaluables [ ]. La ecografía no excluye neuropatía si la morfología es normal.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con distribución clínica y electrodiagnóstico. Si se sospecha lesión intrapélvica, plexopatía lumbosacra, radiculopatía, lesión profunda no accesible o masa, considerar RM/neurografía por RM según contexto. No atribuir síntomas al síndrome piriforme por proximidad anatómica aislada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Fibular (Peroneo) Común",
+    "modality": "US",
+    "id": "a4e8c219-7d53-4b60-9f12-6c3a8e5d1b74",
+    "body_part": "NERVIO FIBULAR COMÚN / CABEZA Y CUELLO DEL PERONÉ",
+    "version": "1.0",
+    "description": "Protocolo focal para neuropatía/lesión del nervio fibular común, especialmente alrededor de la cabeza y cuello del peroné. Diferente de la ecografía musculoesquelética de rodilla y de la evaluación tendinosa de tobillo/pie.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lateralidad, motivo clínico, distribución de síntomas, antecedentes de trauma/cirugía y resultados electrodiagnósticos disponibles. Utilizar transductor lineal de alta frecuencia, gel abundante y presión mínima; explorar en eje corto siguiendo el nervio proximal y distalmente (técnica de rastreo), con imágenes longitudinales de los segmentos anormales. Documentar niveles anatómicos exactos, medidas con método reproducible y comparación contralateral cuando aporte valor. Posición lateral o supina con rodilla ligeramente flexionada. Identificar el nervio en la fosa poplítea, seguirlo alrededor de la cabeza y cuello del peroné y hasta su división en ramas fibular superficial y profunda, en la medida técnicamente posible. Explorar el cuello fibular en eje corto y largo, el punto de compresión/trauma y la articulación tibiofibular proximal; valorar estructuras vecinas y comparación contralateral.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio fibular común: calibre/área transversal en cuello fibular y niveles de referencia proximal/distal [ ] mm², método y nivel exactos [ ]; ecogenicidad, fascículos, continuidad, aplanamiento/engrosamiento focal, hiperemia [ ]. Sitio y longitud de alteración [ ]. Relación con cabeza/cuello fibular, articulación tibiofibular proximal, quiste/ganglión (incluida posible continuidad articular), cicatriz, fractura, masa o compresión externa [ ]. Ramas superficial y profunda [ ] si evaluables. Músculos del compartimento anterior/lateral: cambios de denervación/atrofia visibles [ ]. Comparación contralateral [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [sin alteración / compatibles con neuropatía estructural focal] del nervio fibular común en [lado y nivel], con [medidas y características]. Causa compresiva/lesión asociada [ ]. Ramas [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración motora/sensitiva y electrodiagnóstico para localizar y graduar la lesión funcional. Si se identifica masa sólida, extensión profunda o lesión no caracterizada, considerar RM. No diagnosticar neuropatía ni graduar severidad únicamente por una medida aislada; emplear referencias validadas localmente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Tibial y Túnel Tarsiano",
+    "modality": "US",
+    "id": "b5f9d320-8e64-4c71-a023-7d4b9f6e2c85",
+    "body_part": "NERVIO TIBIAL / TÚNEL TARSIANO Y RAMAS PLANTARES",
+    "version": "1.0",
+    "description": "Estudio dirigido del nervio tibial distal y su paso por el túnel tarsiano, con evaluación de ramas plantares y posibles causas de atrapamiento. No sustituye el estudio general de tendones, ligamentos y articulaciones del tobillo/pie.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lateralidad, motivo clínico, distribución de síntomas, antecedentes de trauma/cirugía y resultados electrodiagnósticos disponibles. Utilizar transductor lineal de alta frecuencia, gel abundante y presión mínima; explorar en eje corto siguiendo el nervio proximal y distalmente (técnica de rastreo), con imágenes longitudinales de los segmentos anormales. Documentar niveles anatómicos exactos, medidas con método reproducible y comparación contralateral cuando aporte valor. Paciente en decúbito supino con rotación externa de cadera o prono, según acceso. Identificar el nervio tibial proximal al retináculo flexor, seguirlo en eje corto a través del túnel tarsiano posterior al maléolo medial y distalmente hasta la bifurcación en nervios plantares medial y lateral cuando sea visible. Documentar nivel de medición reproducible, túnel, retináculo y estructuras acompañantes; explorar con Doppler vasos y variantes, evitando compresión excesiva. Maniobras dinámicas solo si la sospecha clínica lo justifica y se documentan.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio tibial: calibre/área transversal en niveles proximal, dentro y distal al túnel [ ] mm², método y sitio [ ]; patrón fascicular, ecogenicidad, aplanamiento/engrosamiento focal, hiperemia [ ]. Retináculo flexor y espacio del túnel [ ]. Arteria/venas tibiales posteriores y variantes [ ]; tendones flexores, músculo accesorio, varices, ganglión, masa, osteofito o fibrosis [ ]. Nervios plantares medial/lateral y ramas visibles [ ]. Comparación contralateral [ ]. Segmentos no visualizados [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [sin alteración / engrosamiento o cambio focal del nervio tibial] en [lado y nivel], con [medidas]. Causa potencial de compresión [ ]. Ramas plantares [ ]. No inferir síndrome de túnel tarsiano exclusivamente por morfología o medida aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica y estudios electrodiagnósticos cuando estén indicados; los resultados pueden ser normales o no concluyentes en neuropatías distales. Si se sospecha lesión profunda, masa sólida o extensión proximal no accesible, considerar RM/neurografía por RM. No aplicar umbrales universales de área transversal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular de Nervios Interdigitales Plantares (Neuroma de Morton)",
+    "modality": "US",
+    "id": "c6a0e431-9f75-4d82-b134-8e5c0a7f3d96",
+    "body_part": "NERVIOS INTERDIGITALES PLANTARES / ANTEPIÉ",
+    "version": "1.0",
+    "description": "Estudio focal de dolor/parestesias del antepié y sospecha de neuroma interdigital. Se separa del examen MSK general de tobillo/pie; debe distinguirse neuroma de Morton de bursitis intermetatarsiana.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar espacio(s) sintomático(s), lateralidad, irradiación a dedos, calzado/desencadenantes, cirugía/infiltración previa y punto de máximo dolor. Sonda lineal de alta frecuencia; explorar espacios intermetatarsianos plantares y dorsales en planos longitudinal y transversal, con presión graduada. Realizar compresión mediolateral del antepié (maniobra de Mulder) si es tolerada, correlacionando el hallazgo con síntomas y clic palpable. Comparar espacios adyacentes/contralaterales cuando sea útil.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Espacio intermetatarsiano [1.º/2.º/3.º/4.º], lado [ ]; lesión fusiforme/hipoecoica en continuidad con nervio interdigital [ ], dimensiones en tres ejes [ ] mm, localización respecto a cabezas metatarsianas y ligamento transverso [ ]. Movilidad/desplazamiento plantar con compresión y reproducción de síntomas/clic [ ]. Bursa intermetatarsiana dorsal: [normal/distendida], compresibilidad [ ]. Doppler y otras masas [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [sin lesión / compatibles con neuroma interdigital] en espacio [ ] del pie [ ], de [ ] mm. Bursa intermetatarsiana [ ]. Correlación con síntomas provocados [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Diferenciar neuroma de Morton de bursitis intermetatarsiana y correlacionar con clínica; un hallazgo estructural aislado puede ser incidental. Considerar RM si ecografía no concluyente, lesión atípica o discordancia clínico-radiológica. No recomendar tratamiento automáticamente.",
         "order": 3
       }
     ],
