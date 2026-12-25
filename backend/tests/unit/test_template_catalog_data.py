@@ -583,3 +583,20 @@ def test_tanda_110_brain_mri_general_and_cranial_nerve_protocols_are_distinct():
     assert "no inferir permeabilidad" in cranial["sections"][1]["placeholder"].lower()
     assert general["defaults"] == {} and cranial["defaults"] == {}
     assert all(not (section["default_text"] or "").strip() for item in (general, cranial) for section in item["sections"])
+
+
+def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
+    thyroid = by_id["5f0ff94a-dd84-45f9-b714-7ddd6343d569"]
+    nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
+    elast = by_id["9b54072b-0c93-41be-8a81-d78efa33a3b2"]
+
+    assert thyroid["is_active"] and nodes["is_active"] and elast["is_active"]
+    assert "tiroides" in thyroid["name"].lower() and "ganglios" not in thyroid["name"].lower()
+    assert "ganglios cervicales" in nodes["name"].lower()
+    assert "elastografía" in elast["name"].lower()
+    assert "mapeo ganglionar completo" in thyroid["sections"][0]["placeholder"].lower()
+    assert "niveles ii-vi" in nodes["name"].lower()
+    assert "no está establecida de forma definitiva" in elast["sections"][3]["placeholder"].lower()
+    assert all(item["defaults"] == {} for item in (thyroid, nodes, elast))
+    assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
