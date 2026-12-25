@@ -33,7 +33,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 ## Pendientes técnicos y de integración
 
-- Ejecutar `pytest` del backend y pruebas de catálogo.
+- Ejecutar `pytest` del backend y pruebas de catálogo. Se añadió `backend/tests/unit/test_template_catalog_data.py` para verificar los ocho JSON, UUID únicos, secciones/orden/required/placeholders, conteos 380/148 y guardrails clínicos de Tanda 88; todavía no se ha ejecutado.
 - Ejecutar build del frontend/backend según el proyecto.
 - Ejecutar pruebas de integración del selector y resolución de UUID históricos.
 - Verificar migración Alembic en entorno de prueba.
