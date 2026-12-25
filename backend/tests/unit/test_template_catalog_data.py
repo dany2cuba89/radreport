@@ -2075,6 +2075,8 @@ def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
     cerebral_text = " ".join(s["placeholder"] for s in cerebral["sections"]).lower()
     assert "vasos no cateterizados" in cerebral_text and "parcial" in cerebral["sections"][2]["placeholder"].lower()
     assert "parámetros de radiación" in cerebral["sections"][0]["placeholder"].lower()
+    assert "sistema biplano si disponible" in cerebral["sections"][0]["placeholder"].lower()
+    assert "lavado continuo o doble" in cerebral["sections"][0]["placeholder"].lower()
     for item in (rug, ivu, dicc, penile, cerebral):
         assert item["is_active"]
         assert len(item["sections"]) == 4
