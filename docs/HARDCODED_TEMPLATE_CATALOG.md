@@ -14,9 +14,9 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-El catálogo contiene 439 identificadores estables (410 del export original + 29 protocolos añadidos durante la auditoría). Hay 364 activos para selección y 75 inactivos que se conservan como duplicados, plantillas paraguas sustituidas o registros históricos. Las plantillas paraguas se sustituyen por definiciones específicas; no se consideran una reducción del catálogo clínico.
-La aplicación carga estos archivos al iniciar y no consulta SQL para obtener el catálogo
-oficial. El Dockerfile copia `app/` completo, por lo que los JSON viajan dentro de la imagen.
+Estado de la rama `feat/hardcoded-radiology-catalog`: **502 definiciones**, de las cuales **392 están activas** y **110 inactivas**. El catálogo conserva UUID históricos; los registros inactivos no aparecen en el selector de nuevos estudios, pero siguen disponibles para resolver informes anteriores. Las plantillas oficiales son contenido versionado en código, no filas SQL.
+
+La aplicación carga los JSON al iniciar. La validación no depende de un total fijo de plantillas: comprueba que el catálogo exista, que los UUID sean únicos y que cada registro mantenga cuatro secciones. Así, las tandas futuras pueden ampliar el catálogo sin dejar obsoleto el cargador.
 
 ## Plantillas personalizadas
 
@@ -33,8 +33,8 @@ históricos que la referencian sigan pudiendo recuperar su definición.
 `studies.template_id` conserva el UUID de la plantilla, pero ya no tiene una clave
 foránea hacia `templates`. Así, un estudio puede referenciar una plantilla oficial
 que solo existe en el paquete de la aplicación. Los estudios existentes conservan sus
-UUID y sus informes; la migración elimina únicamente las filas correspondientes a los 414 UUID oficiales
-de SQL y deja las plantillas personalizadas.
+UUID y sus informes; la migración elimina únicamente las filas SQL cuyos UUID figuran
+en el catálogo oficial incluido en la versión desplegada, y deja las plantillas personalizadas.
 
 La migración está en
 `backend/alembic/versions/7d8a9b0c1e2f_hardcode_official_template_catalog.py`.
@@ -48,25 +48,18 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 - Para personalizar una plantilla oficial, duplicarla; no editar el catálogo en producción.
 - Las plantillas archivadas o retiradas siguen resolviéndose por UUID al abrir informes
   antiguos.
-- Los contenidos marcados como heredados del export no se consideran validados por el
-  mero hecho de estar incluidos en el catálogo.
+- Los contenidos heredados del export no se consideran validados por el mero hecho de
+  estar incluidos en el catálogo.
 
-## Estado de cobertura del contenido
-
-De las 410 definiciones originales del export, 263 reutilizan contenido del conjunto
-`template_content_v2`; las otras 147 conservan los textos heredados del documento de
-exportación como guía/placeholder, nunca como contenido precargado del informe. Esto
-El catálogo final contiene 416 definiciones (410 originales y 6 protocolos añadidos durante la auditoría), pero la integración no significa
-que las 416 hayan superado una revisión clínica individual contra tres fuentes.
-Esa auditoría debe completarse por modalidad y estudio, con las variantes agrupadas
-separadas cuando representan protocolos distintos.
-
-Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
-correspondiente, conservar el UUID y mantener cuatro secciones (`technique`,
-`findings`, `impression`, `recommendations`). El servicio comprueba al iniciar
-que existen exactamente 416 IDs únicos y cuatro secciones por registro.
-
-## Auditoría clínica externa
+## Estado de auditoría clínica
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-A fecha de esta revisión hay 119/416 registros con revisión individual documentada; quedan 297 por cotejar. La tanda CR 19 retiró cinco plantillas paraguas que mezclaban procedimientos o regiones anatómicas incompatibles. Las fuentes y decisiones por UUID están en el documento de auditoría. La integración en código no equivale a validación clínica.
+En la última actualización de la PR, 325 UUID únicos aparecen en la documentación de
+revisión individual y quedan 177 de 502 por cotejar. El contador representa UUID con
+mención individual en la auditoría, no número de ediciones ni una certificación global.
+La integración en código no equivale a validación clínica.
+
+Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
+correspondiente, conservar el UUID de los registros existentes y mantener cuatro
+secciones (`technique`, `findings`, `impression`, `recommendations`). No reutilizar
+UUID históricos de otras plantillas.
