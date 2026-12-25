@@ -2,20 +2,22 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 111 (separación de tiroides, mapeo ganglionar cervical y elastografía).
+Última actualización: Tanda 112 (separación de gammagrafía tiroidea con I-123 y 99mTc-pertecnetato).
 
 ## Estado global verificado desde los ocho JSON
 
-- Definiciones hardcoded: **565**.
-- Activas: **409**.
-- Inactivas/históricas: **156**.
-- UUID únicos: **565**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **565**.
+- Definiciones hardcoded: **567**.
+- Activas: **410**.
+- Inactivas/históricas: **157**.
+- UUID únicos: **567**; duplicados: **0**.
+- UUID del catálogo con revisión individual documentada: **567**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 409 plantillas activas sigue en curso y no se considera completada por el mero hecho de que cada UUID tenga una entrada documental.
+El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 410 plantillas activas sigue en curso y no se considera completada por el mero hecho de que cada UUID tenga una entrada documental.
 
 ## Corregido / revisado
+
+- Tanda 112: se retira el paraguas de gammagrafía tiroidea y se separan I-123 (organificación/RAIU) y 99mTc-pertecnetato (atrapamiento sin organificación), con vías y tiempos de adquisición propios. Fuentes ACR–ACNM–SNMMI–SPR y EANM/SNMMI 2019; prueba de no regresión.
 
 - Tanda 111: se separan ecografía tiroidea B-mode, mapeo ganglionar cervical II-VI y elastografía complementaria. Se evita confundir revisión cervical breve con estadificación nodal y se excluye elastografía del puntaje ACR TI-RADS. Fuentes AIUM 2023, ACR TI-RADS y parámetro AIUM–ACR–SPR–SRU; prueba de no regresión.
 
