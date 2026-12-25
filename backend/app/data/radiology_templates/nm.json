@@ -2264,7 +2264,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con antecedentes, fecha de infección urinaria, clínica, ecografía y función renal. En infección aguda, no etiquetar defectos como cicatrices permanentes. Si la pregunta clínica es documentar cicatriz cortical residual, la persistencia de defectos en un estudio realizado al menos 4–6 meses después del episodio apoya secuela; el momento y necesidad de repetir el estudio deben individualizarse. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para ello se requieren pruebas específicas.",
+        "placeholder": "Correlacionar con antecedentes, fecha de infección urinaria, clínica, ecografía y función renal. En infección aguda, no etiquetar defectos como cicatrices permanentes. Si la pregunta clínica es documentar cicatriz cortical residual, la persistencia de defectos en un estudio realizado al menos 6 meses después del episodio apoya secuela; el momento y necesidad de repetir el estudio deben individualizarse. DMSA no determina reflujo vesicoureteral ni drenaje/obstrucción: para ello se requieren pruebas específicas.",
         "order": 3
       }
     ],
