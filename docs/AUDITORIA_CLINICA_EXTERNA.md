@@ -3311,6 +3311,22 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 151 — RM cardíaca para sospecha de sarcoidosis cardíaca (MR)
+
+**Resultado:** se añade una plantilla dedicada para sarcoidosis cardíaca, separada de miocarditis, miocardiopatía genérica y amiloidosis.
+
+**Elementos de reporte:** contexto clínico y extracardíaco, bloqueo AV/arritmias/síncope, ECG/Holter/eco, dispositivos implantables, función y volúmenes VI/VD, alteraciones regionales, adelgazamiento septal basal/aneurismas, patrón y distribución de LGE (midwall/subepicárdico, septo basal/RV insertion, VD, multifocal) y secuencias de edema/mapping cuando adquiridas.
+
+**Guardarraíles clínicos:** el patrón de LGE no es patognomónico y no confirma sarcoidosis por sí solo; no se impone un umbral universal de carga de LGE. Una CMR normal no excluye sarcoidosis cuando la probabilidad clínica es moderada/alta, especialmente enfermedad temprana. CMR caracteriza principalmente fibrosis/estructura; FDG-PET es complementaria para actividad inflamatoria y seguimiento según indicación. No se infiere diagnóstico histológico ni riesgo arrítmico solo por RM.
+
+**Fuentes externas contrastadas:**
+1. AHA, *Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement* (2024): CMR y FDG-PET como modalidades fundamentales y complementarias; LGE aporta información diagnóstica/prognóstica, pero ningún patrón aislado es suficiente y ausencia de LGE no excluye enfermedad temprana. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001240
+2. SCMR, *Guidelines for Reporting Cardiovascular Magnetic Resonance Examinations* (2022): elementos recomendados para sarcoidosis cardíaca, función/volúmenes, adelgazamiento/aneurismas, LGE, mapping y función auricular. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+3. ACC, *Management of Cardiac Sarcoidosis: Key Points* (2024): distribución habitual pero inespecífica de LGE y papel complementario de FDG-PET. https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/08/19/15/18/management-of-cardiac-sarcoidosis
+4. Delphi internacional de expertos (2025): consenso sobre valor pronóstico de LGE, sin umbral universal de carga ni acuerdo definitivo de cuantificación; CMR negativa no descarta enfermedad con probabilidad pretest moderada/alta. https://www.jacc.org/doi/full/10.1016/j.jcmg.2025.02.010
+
+**Conteo:** una plantilla específica adicional; MR 83, total 425, pendiente de validación automatizada del inventario completo.
+
 ## Tanda 150 — RM cardíaca: sobrecarga férrica y amiloidosis (MR)
 
 **Resultado:** se separan dos indicaciones de caracterización tisular que no deben quedar absorbidas por la plantilla genérica de miocardiopatías: cuantificación de hierro miocárdico mediante T2* y sospecha de amiloidosis cardíaca.
