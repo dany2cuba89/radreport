@@ -669,3 +669,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Tobillo: selección inicial por Ottawa Ankle Rules y radiografía según criterios; CT para fractura compleja/osteocondral y alineación; MRI para lesión ligamentaria u osteocondral oculta.
 - Fuentes: ACR Acute Hand and Wrist Trauma (https://acsearch.acr.org/docs/69418/Narrative); ACR Acute Hip Pain revised 2024 (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=189); ACR Acute Trauma to the Knee (https://acsearch.acr.org/docs/69419/narrative/); ACR Acute Trauma to the Ankle (https://acsearch.acr.org/docs/69436/Narrative/).
 - Prueba de regresión T200 añadida. Validación independiente final y aprobación clínica institucional siguen **0/425**. No se atribuye ejecución local ni CI verde sin evidencia.
+
+
+### Actualización tras Tanda 201 (2026-12-25)
+- Segunda pasada semántica: **226/425**; pendientes: **199/425**.
+- CT **64/64** completadas en segunda pasada. CR 117/117, DX 5/5, NM 37/37 y PT 3/3 completas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- TC de pie: ACR Acute Trauma to the Foot; radiografías iniciales; CT sin contraste o MRI tras radiografías normales/equívocas cuando persiste sospecha de Lisfranc/fractura oculta. CT ósea no determina estabilidad ligamentaria.
+- Post-EVAR: ACR AAA/Dissection Update 2025; CTA abdomen/pelvis evalúa endofuga, saco y dispositivo; fases según indicación y protocolo, considerar volumen además de diámetro; alternativas no ionizantes/contraste adaptadas a función renal. No imponer calendario automático.
+- Trauma aórtico torácico: ACR Major Blunt Trauma Update 2025; CTA arterial para lesión aórtica/grandes vasos, no TC simple; documentar cobertura/calidad y clasificar grado SVS solo si morfología suficiente.
+- Trauma abdomen/pelvis: ACR Major Blunt Trauma Update 2025; fase portovenosa con contraste IV en trauma contuso estable; arterial/CTA, excretora o cistografía retrógrada según sospecha; evitar contraste oral rutinario que retrase diagnóstico.
+- Fuentes: ACR Acute Trauma to the Foot (https://acsearch.acr.org/docs/70546/Narrative/); ACR AAA/Dissection Interventional Planning and Follow-Up Update 2025 (https://acsearch.acr.org/docs/70548/narrative/; https://www.jacr.org/article/S1546-1440%2826%2900077-3/pdf); SVS AAA follow-up (https://vascular.org/node/87); ACR Major Blunt Trauma Update 2025 (https://acsearch.acr.org/docs/3102405/Narrative/).
+- Prueba de regresión T201 añadida. Validación independiente final y aprobación clínica institucional siguen **0/425**; no declarar CI verde sin resultado de Actions.
