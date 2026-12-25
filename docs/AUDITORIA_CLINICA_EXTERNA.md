@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 86):** auditoría en curso. Hay 477 UUID del catálogo con revisión individual documentada, de 528 definiciones; quedan 51 por cotejar individualmente.
+**Estado global (24-12-2026, tras Tanda 87):** auditoría en curso. Hay 504 UUID del catálogo con revisión individual documentada, de 528 definiciones; quedan 24 por cotejar individualmente.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2327,3 +2327,45 @@ Se detectaron protocolos que agrupaban adquisiciones TCD diferentes, criterios c
 5. **Ultrasound of Bile Ducts—An Update on Measurements, Reference Values, and Their Influencing Factors (2025).** El calibre biliar varía con edad y colecistectomía; se debe medir y contextualizar, no aplicar un umbral único aislado. https://pmc.ncbi.nlm.nih.gov/articles/PMC11988351/
 
 **Límites:** el Doppler TCD no localiza por sí solo un shunt ni sustituye ecocardiografía para anatomía de PFO. Los umbrales carotídeos dependen de validación del laboratorio. La elastografía no se suma al TI-RADS. La ecografía de implantes no se presenta como cribado universal de asintomáticas.
+
+
+## Tanda 87 — Radiografía de extremidades, órbitas y estudios contrastados lacrimales/salivales
+
+Se revisaron los protocolos CR activos pendientes de extremidades y estudios contrastados. Se corrigieron afirmaciones de normalidad de articulaciones no incluidas, campos anatómicos asumidos y técnicas obsoletas o de indicación seleccionada.
+
+### Plantillas activas corregidas
+
+- **Clavícula** `a83bd84f-ce0e-46e1-86c9-54a17ddbc38c`: se limita a clavícula y tercios; articulaciones AC/SC solo si se incluyen.
+- **Escápula** `51aab183-e30f-4e92-aedc-76bbac45ab32`: se informa cuerpo, espina, acromion, coracoides y glenoides según vistas; no se presume articulación glenohumeral normal.
+- **Fémur** `bfc2a448-d60b-466f-b526-6bc94946f525`: cadera y rodilla solo si el campo/proyecciones las incluyen; se evitan afirmaciones sobre cabeza femoral y cóndilos no visualizados.
+- **Húmero** `cce02fb9-1044-40f5-97e3-52ecfeb0aa98`: se exige documentar si hombro y codo quedaron incluidos.
+- **Mandíbula** `fdb6d6da-f951-4a1c-a931-9ffb0de3de5a`: se limita a sínfisis, cuerpo, ángulo, rama y cóndilos; se eliminan senos maxilares/dentición como hallazgos rutinarios.
+- **Muñeca** `3f3c1ff2-3ae4-4825-99ff-831c71d2ea94`: PA, oblicua y lateral; alineación carpiana, intervalo escafolunar y DRUJ si medibles; una radiografía negativa no excluye lesión ligamentaria o fractura oculta.
+- **Pierna/tibia-peroné** `4bfd7516-2234-44c0-b59b-5cf63b2eb780`: rodilla y tobillo solo si incluidos; se documentan proyecciones y limitaciones.
+- **Órbitas** `3afb4410-b56b-46f2-be18-1ef847c58486`: título y contenido limitados a indicaciones seleccionadas/cribado de material radiopaco; se aclara que radiografía no sustituye CT en trauma ni excluye cuerpos extraños no radiopacos.
+- **Sialografía** `27ad66c1-05cb-4697-98a7-6f28286da1ce`: se especifica glándula y conducto canulado, contraste, ramas opacificadas, estenosis, sialectasias, defectos y evacuación solo si medida; se describe como técnica de uso seleccionado.
+- **Dacriocistografía** `35c73634-6bdb-4203-b87f-a0635e08601b`: se documentan puntos/canalículos, saco, conducto nasolagrimal, nivel de obstrucción, reflujo y paso nasal; contraste hidrosoluble y tiempos reales, sin umbral temporal universal.
+- **Biopsia percutánea** `3df016d0-2f95-467b-96e7-73f30cf54f79`: se limita a biopsia percutánea guiada por imagen; se excluyen vías transrectal/transvaginal y biopsias mamaria/prostática con protocolos propios. Se eliminan porcentajes universales de complicación y recomendaciones automáticas.
+
+### UUID históricos inactivos revisados como sustituidos
+
+- `90d1d854-3649-46aa-93bd-65c92dadcb9e`: serie abdominal genérica, sustituida por proyecciones abdominales específicas.
+- `0b55450b-3262-47a9-844c-d45df8ac7a1c`: artrografía multirregional, sustituida por protocolos articulares individuales.
+- `64c5bc31-85bf-4613-92dd-098635f67fda`: columna multisegmentaria, sustituida por columna cervical, dorsal, lumbar y protocolos especiales.
+- `f7143b95-7388-40f5-a94a-cdedcff0f5ab` y `7ec24268-c987-4f7c-9c5c-a7b559950656`: cráneo genérico/base de cráneo, conservados inactivos por indicación limitada y sustitución por protocolos anatómicos/CT.
+- `b11defb6-6efd-45dc-94b6-7865633c79b3`: extremidad genérica, sustituida por protocolos de cada hueso/articulación.
+- `45345550-177d-42a5-b132-5cda1601f625`: mamografía que mezclaba screening, diagnóstico y estereotaxia/BAAF, sustituida por mamografía y biopsia dedicadas.
+- `cf005ab6-cca7-4b2b-93b3-8f8c61a69c90`: tórax multi-proyección, sustituido por PA/lateral, AP portátil, lordótica, decúbito y telecardiograma.
+- `3dd1a38a-695e-44f4-9411-3378242be041`, `f0bd089b-1b23-4e09-a660-393b309a24ad`, `413059e6-64fc-474e-948a-6051043aa99b` y `464b646c-3c78-4e6e-b326-7776dce38839`: variantes históricas de tórax duplicadas o sustituidas por protocolos actuales específicos.
+- `6b845034-8813-4b43-b643-3e645f3c242a`: paraguas de estudios urológicos contrastados, sustituido por IVU, pielografía, cistografía y uretrografía independientes.
+- `5482689e-ebdf-441b-8e88-ebffda950b3e`, `53dd4f68-a4ed-4098-b66c-a8fe6a86ca66` y `99ca97e4-acaa-4d94-aa58-92d40e6e2c0c`: colangiografías paraguas, sustituidas por CPRE, PTC y colangiografía intraoperatoria.
+
+### Fuentes externas contrastadas
+
+1. **ACR–SPR–SSR Practice Parameter for Radiography of the Extremities.** Define vistas mínimas recomendadas: clavícula AP/AP angulada, escápula AP/lateral, húmero AP/lateral, muñeca PA/oblicua/lateral, fémur AP/lateral, tibia-peroné AP/lateral y calcáneo lateral/axial; el campo debe adaptarse al escenario clínico. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12
+2. **ACR Appropriateness Criteria — Vision Loss/Orbital Trauma (2025).** En trauma orbitario, CT de órbitas/maxilofacial sin contraste es usualmente apropiada; radiografía de órbitas suele ser no apropiada y no excluye patología. https://acsearch.acr.org/docs/3196640/Narrative
+3. **Diagnostic Work-up in Obstructive and Inflammatory Salivary Gland Disorders.** La sialografía convencional requiere canulación de Stenon/Wharton y contraste para visualizar conductos/ramas; hoy se utiliza selectivamente por la disponibilidad de US, CT y MR. https://pmc.ncbi.nlm.nih.gov/articles/PMC5463527/
+4. **Dacryocystography: From Theory to Current Practice.** Describe la inyección intraductal, visualización anatómica y funcional, estenosis/obstrucción y variabilidad del tiempo de tránsito; el tiempo nasal no es un umbral fijo universal. https://pubmed.ncbi.nlm.nih.gov/30954539/
+5. **AAO EyeWiki — Secondary Acquired Nasolacrimal Duct Obstruction.** Dacriocistografía es hoy poco frecuente; CT/MR se prefieren ante sospecha traumática, mecánica o tumoral. https://eyewiki.aao.org/Secondary_Acquired_Nasolacrimal_Duct_Obstruction
+
+**Límites:** una radiografía de extremidad solo informa anatomía incluida; no se declaran normales articulaciones fuera del campo. La radiografía orbital no descarta trauma ni cuerpo extraño no radiopaco. Sialografía y dacriocistografía son procedimientos contrastados seleccionados, no estudios de cribado.
