@@ -532,6 +532,33 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_132_mr_angiography_and_venography_territories_are_separated():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    neck = by_id["389df291-578c-4c56-b4d2-2af63faabe43"]
+    intracranial = by_id["b02c50d0-b0a1-4183-ac18-f1aa33d05b66"]
+    cerebral_venous = by_id["82e2ac30-ed18-4414-8c90-f41848348dfa"]
+    runoff = by_id["eab5c02a-fe2a-4762-854e-48c97791cd8b"]
+    renal = by_id["f1a0c002-0002-4000-8000-000000000001"]
+    mesenteric = by_id["f1a0c002-0002-4000-8000-000000000002"]
+    central_venous = by_id["f1a0c002-0001-4000-8000-000000000007"]
+    portal_venous = by_id["f1a0c002-0001-4000-8000-000000000008"]
+    aorta = by_id["f1a0c002-0003-4000-8000-000000000001"]
+
+    assert "no incluye el polígono de willis" in neck["description"].lower()
+    assert "no incluye evaluación completa de bifurcaciones carotídeas" in intracranial["description"].lower()
+    assert "venografía-rm" in cerebral_venous["name"].lower()
+    assert "hipoplasia/flujo lento" in cerebral_venous["sections"][1]["placeholder"].lower()
+    assert "sin intervalo fijo universal" in cerebral_venous["sections"][3]["placeholder"].lower()
+    assert cerebral_venous["defaults"] == {}
+    assert "runoff" in runoff["name"].lower() and "no sustituye una angio-rm aórtica" in runoff["description"].lower()
+    assert "arterias renales" in renal["name"].lower() and "no incluye arterias mesentéricas" in renal["description"].lower()
+    assert "mesentérica" in mesenteric["name"].lower() and "no incluir arterias renales" in mesenteric["sections"][1]["placeholder"].lower()
+    assert "central e iliocavo" in central_venous["name"].lower()
+    assert "portal y hepático" in portal_venous["name"].lower()
+    assert "no incluye runoff arterial" in aorta["description"].lower()
+
+
 def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
     ischemic = by_id["f1a0c002-0001-4000-8000-000000000001"]
