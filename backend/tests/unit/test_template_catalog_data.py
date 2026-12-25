@@ -3232,3 +3232,34 @@ def test_tanda_218_shoulder_arthrography_and_hand_foot_mri_have_no_hidden_defaul
     assert "no informar estructuras carpianas no incluidas" in hand_text
     assert "mortaja tibiotalar fuera del campo" in foot_text
     assert "contraste iv no es rutinario" in foot_text
+
+
+
+def test_tanda_219_spine_rectal_and_cardiac_mr_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "3dfa4f0a-883f-4c49-9b3a-0b2aec7da327",
+        "17e64cc2-38d7-4c3b-8dce-107f5454f8d4",
+        "4c1fc7fa-a233-427d-88f4-2c1f0bc00ee7",
+        "f1a0c002-0004-4000-8000-000000000001",
+        "f1a0c002-0004-4000-8000-000000000002",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    infection, csf_leak, rectal, hcm, arrhythmogenic = [by_id[i] for i in ids]
+    infection_text = " ".join(section["placeholder"] for section in infection["sections"]).lower()
+    leak_text = " ".join(section["placeholder"] for section in csf_leak["sections"]).lower()
+    rectal_text = " ".join(section["placeholder"] for section in rectal["sections"]).lower()
+    hcm_text = " ".join(section["placeholder"] for section in hcm["sections"]).lower()
+    arrhythmogenic_text = " ".join(section["placeholder"] for section in arrhythmogenic["sections"]).lower()
+    assert "no usar solo fase poscontraste" in infection_text
+    assert "t2 axial fs" in leak_text
+    assert "respuesta casi completa" in rectal_text
+    assert "gradiente por rm no sustituye doppler" in hcm_text
+    assert "criterio mayor morfofuncional de padua" in arrhythmogenic_text
