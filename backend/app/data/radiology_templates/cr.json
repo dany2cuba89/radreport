@@ -715,12 +715,12 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Esplenoportografía (± Prueba Hemodinámica)",
+    "name": "Esplenoportografía Percutánea Histórica (Plantilla Retirada)",
     "modality": "CR",
     "id": "59e12175-5ab3-4fcb-8150-d43a88c47eba",
     "body_part": "BAZO/PORTA",
     "version": "1.0",
-    "description": "Esplenoportografía percutánea con presión portal",
+    "description": "Plantilla histórica inactiva. La punción esplénica diagnóstica clásica para opacificar el sistema portal no debe confundirse con el acceso transesplénico contemporáneo, guiado por imagen y utilizado selectivamente para intervenciones portales. No usar en nuevos estudios.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -773,7 +773,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -11530,6 +11530,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "La angiografía invasiva se reserva para escenarios en que la anatomía detallada pueda cambiar la estrategia de revascularización o resolver incertidumbre tras imagen no invasiva; no usar como cribado inicial rutinario. Documentar las intervenciones realizadas, si las hubo. La decisión de revascularizar corresponde al equipo vascular según síntomas, hemodinámica, riesgo y anatomía completa.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Portografía Transesplénica Percutánea (Acceso Portal Directo / Intervención)",
+    "modality": "CR",
+    "id": "f1a0c005-0005-4000-8000-000000000001",
+    "body_part": "BAZO / SISTEMA PORTAL",
+    "version": "1.0",
+    "description": "Acceso percutáneo transesplénico guiado por imagen al sistema venoso portal para portografía directa y, cuando esté indicado, tratamiento endovascular de trombosis/oclusión portal o facilitar recanalización. No equivale a la antigua esplenoportografía diagnóstica por punción esplénica ni a la medición indirecta HVPG.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y objetivo [mapeo portal / trombosis / recanalización / intervención]. Acceso transesplénico percutáneo guiado por ecografía [lado, sitio y vaso esplénico/ramo seleccionado]; calibre y sistema de acceso [ ]; cateterización y portografía directa [territorio opacificado, proyecciones, contraste]. Presiones [sitio, valor, unidad y referencia] solo si se midieron. Maniobras realizadas [cruce de oclusión / trombectomía / trombólisis / angioplastia / stent / embolización de colaterales / otras]; material y resultado técnico. Cierre del trayecto esplénico [método/material] y comprobación final. Registrar dosis, sedación, anticoagulación/trombólisis concomitante y limitaciones; no asumir que todas las maniobras se realizaron.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vena esplénica, confluencia esplenoportal, vena porta principal y ramas intrahepáticas: permeabilidad, calibre, estenosis/oclusión, trombo y extensión; vena mesentérica superior y confluencia si opacificadas. Colaterales portosistémicas, cavernomatosis, varices y dirección de flujo cuando demostrable. Describir paso del contraste, recanalización y flujo tras intervención. Presión portal y presión de referencia/gradiente solo si medidos, con sitio y método; no equiparar presión portal directa con HVPG. Trayecto transesplénico y hemostasia/cierre; extravasación, hematoma, hemoperitoneo u otras complicaciones si presentes. Territorios no visualizados y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Portografía transesplénica: [anatomía portal y permeabilidad / trombosis u oclusión con extensión]. Intervención [no realizada / realizada: maniobra y resultado]. Presión/gradiente [valor, unidades, referencia y método / no medidos]. Cierre del acceso [resultado] y complicaciones [ ]. No inferir éxito clínico a largo plazo a partir de permeabilidad angiográfica inmediata.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Vigilancia hemostática del acceso esplénico y seguimiento clínico/imágenes según protocolo del equipo intervencionista. Comunicar inmediatamente sospecha de sangrado o complicación del acceso. Anticoagulación, trombólisis adicional, seguimiento y nuevas intervenciones dependen de etiología, riesgo hemorrágico y equipo hepatovascular; no indicar automáticamente.",
         "order": 3
       }
     ],
