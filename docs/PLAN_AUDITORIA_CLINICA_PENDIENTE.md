@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 137 (auditoría de nueve protocolos MRA/MRV por territorio).
+Última actualización: Tanda 138 (consolidación de ecografía renal/vesical y medición prostática opcional).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **421**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 76; NM 40; PT 2; US 107.
+- Plantillas oficiales distribuidas: **420**, todas activas.
+- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 76; NM 40; PT 2; US 106.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **421**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **421**.
+- UUID únicos: **420**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **420**.
 - Pendientes de revisión individual por UUID: **0**.
 
 El catálogo distribuido contiene únicamente las 421 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 138: se consolida la duplicidad de ecografía renal y vesical con/sin medición prostática transabdominal. Una sola plantilla cubre el tracto urinario; la próstata se añade solo si se solicita y se visualiza. Se mantiene separado el estudio prostático transrectal dedicado y la biopsia. Cotejo con AIUM 2026 abdomen/retroperitoneo y AIUM 2025 prostate parameter. -1 plantilla US.
+
 
 - Tanda 137: se separa ecografía de datación del primer trimestre de ecografía específica de 11–14 semanas para translucencia nucal/anatomía temprana. Se delimitan CRL 45–84 mm, técnica estandarizada de TN, marcadores opcionales solo en algoritmo validado y exclusión de diagnóstico cromosómico por marcadores aislados. Cotejo ISUOG 2023 y ACOG/AIUM. +1 plantilla US.
 
