@@ -332,3 +332,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **RM de pie vs RM de tobillo:** mantener separadas. Pie se centra en tarso distal, metatarsianos, falanges, placas plantares y espacios intermetatarsianos; no incluye por defecto mortaja ni ligamentos del tobillo.
 - **Simple vs con contraste IV:** no crear plantillas separadas solo por contraste; la indicación clínica determina si se añade. El contraste no es rutinario en estudios musculoesqueléticos de mano/pie sin sospecha de infección, masa o sinovitis específica.
 - **Defaults ocultos:** retirados de las tres entradas T218; placeholders conservan captura de procedimiento, región y limitaciones sin precargar hallazgos.
+
+
+## Triage de agrupaciones y duplicados — Tanda 219
+
+- **Infección espinal vs RM posoperatoria por fibrosis/recurrencia:** mantener separadas. La pregunta de infección exige evaluación discal, platillos, epidural y colecciones, con uso de contraste según escenario; no es equivalente al estudio posquirúrgico de recurrencia discal/fibrosis.
+- **Mielografía-RM por fuga de LCR vs RM espinal convencional:** mantener separadas. La secuencia 3D fuertemente T2 y la evaluación de SLEC/divertículos orientan a mielografía dinámica; no es un simple protocolo de columna ni confirma siempre el punto de fuga.
+- **Restadificación rectal vs estadificación inicial:** mantener separadas por tratamiento previo, interpretación de fibrosis/respuesta, ycMRF/ycEMVI y decisión de preservación de órgano. No fusionar con plantilla de estadificación primaria.
+- **MCH vs miocardiopatía arritmogénica:** mantener separadas por fenotipo, mediciones/criterios, secuencias y pregunta clínica diferentes. No usar una plantilla genérica de miocardiopatía para ambos.
+- **Defaults ocultos:** retirados de las dos plantillas cardíacas T219; contenido útil se transfirió a placeholders. Las tres plantillas restantes ya tenían defaults vacíos.
+- No se identifica un split adicional justificado ni duplicados clínicos entre las cinco entradas.
