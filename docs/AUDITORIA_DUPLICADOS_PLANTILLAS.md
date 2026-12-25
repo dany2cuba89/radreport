@@ -48,3 +48,11 @@ Esta primera pasada detecta **cero duplicados exactos por identidad** y varios g
 - **Linfangiografía transpedal vs intranodal:** no duplicadas; son accesos diferentes. La intranodal suele preferirse para mapeo central; la transpedal mantiene usos periféricos seleccionados.
 
 Las seis permanecen activas. La decisión se basa en procedimiento, acceso, función y territorio, no en similitud de términos.
+
+
+
+## Triage adicional de duplicados — Tanda 187
+
+- **Arteriografía aortoilíaca vs angiografía de miembro inferior/runoff:** no duplicadas si la primera se limita a inflow aortoilíaco y la segunda documenta el árbol femoropoplíteo/infrapoplíteo y runoff. Debe quedar explícita la cobertura real.
+- **Portografía transesplénica vs otras portografías/accesos portales:** no duplicada por cambiar el acceso y el escenario técnico; el acceso transesplénico es una vía alternativa especializada, no sinónimo de portografía transhepática.
+- **PTBD, stent biliar, extracción de cálculos y colangiografía/recambio:** procedimientos relacionados en una vía terapéutica, pero no duplicados: drenaje/descompresión, prótesis, extracción y evaluación/intercambio de un catéter existente son actos distintos. Mantenerlos separados en el selector.
