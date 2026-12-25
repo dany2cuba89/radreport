@@ -97,3 +97,10 @@ UUID históricos de otras plantillas.
 - Total: **521** definiciones; **381** activas; **140** inactivas.
 - Modalidades: CR 165 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
 - Auditoría individual: **408 UUID** documentados; **113 pendientes**. Inventario: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+
+
+## Estado tras Tanda 79
+
+- Total: **521** definiciones; **381** activas; **140** inactivas.
+- Modalidades: CR 165 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
+- Auditoría individual: **411 UUID** documentados; **111 pendientes**. Inventario: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
