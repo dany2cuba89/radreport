@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 119 (separación de procedimientos biliares percutáneos).
+Última actualización: Tanda 120 (separación de procedimientos biliares percutáneos).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 417 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 417 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 120: auditoría de diez plantillas de miembro superior. Se corrigen proyecciones mínimas de mano, muñeca y dedos (PA, oblicua y lateral), se limita la serie de codo a AP/lateral con vistas adicionales según indicación, se aclara mínimo de dos vistas de hombro, y se corrige la confusión entre articulaciones AC y SC: Serendipity pertenece a SC, no a AC; se añade como vista selectiva en la plantilla esternoclavicular y se indica TC ante sospecha de luxación. Prueba de no regresión; sin cambio en conteo.
+
 
 - Tanda 119: se desagrupa el bloque de intervenciones biliares percutáneas en cinco plantillas: PTC diagnóstica, drenaje PTBD, colocación de stent, extracción percutánea de cálculos y colangiografía/recambio de catéter existente. Se separan punción diagnóstica, drenaje terapéutico, prótesis, extracción y mantenimiento del catéter. Cotejo con estándares SIR y ACR para obstrucción biliar. +4 plantillas CR.
 
