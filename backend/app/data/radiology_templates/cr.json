@@ -724,19 +724,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Acceso [ ]; técnica de esplenoportografía [percutánea/transhepática/otra]; contraste [ ]; territorio opacificado [vena esplénica/porta/ramas]; proyecciones [ ]; medición hemodinámica [sí/no, sitio y método]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vena porta: calibre [normal / dilatado], flujo [hepatofugo / normal]. Vena esplénica: [normal / dilatada]. Colaterales portosistémicas: [ausentes / coronarias / gástricas / rectales]. Presión portal: [X] mmHg (normal 5-10). Gradiente: [X] mmHg."
+        "text": "Vena esplénica y porta: calibre, permeabilidad, dirección y velocidad solo si medidos; ramas portales; colaterales portosistémicas por territorio; varices; shunts; parénquima esplénico/hepático si opacificado. Presión medida [sitio/valor/unidad]; gradiente [presión de referencia y método]. No asumir rango normal universal ni equiparar presión portal directa con HVPG."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Esplenoportografía: [Normal / Hipertensión portal - Gradiente X mmHg]"
+        "text": "Esplenoportografía: [permeabilidad conservada / trombosis / obstrucción / colaterales / hipertensión portal sospechada o medida]. Hemodinámica: [gradiente medido y método / no realizada]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TIPS si gradiente >12 mmHg sangrado varices. Betabloqueadores profilaxis."
+        "text": "Interpretar con contexto de cirrosis, trombosis, cirugía y hemodinámica. La indicación de TIPS, betabloqueo o intervención requiere evaluación clínica/hepatológica y no se decide por un umbral aislado de esta plantilla."
       }
     },
     "sections": [
@@ -745,7 +745,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Acceso [ ]; técnica de esplenoportografía [percutánea/transhepática/otra]; contraste [ ]; territorio opacificado [vena esplénica/porta/ramas]; proyecciones [ ]; medición hemodinámica [sí/no, sitio y método].",
         "order": 0
       },
       {
@@ -753,7 +753,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vena porta: calibre [normal / dilatado], flujo [hepatofugo / normal]. Vena esplénica: [normal / dilatada]. Colaterales portosistémicas: [ausentes / coronarias / gástricas / rectales]. Presión portal: [X] mmHg (normal 5-10). Gradiente: [X] mmHg.",
+        "placeholder": "Vena esplénica y porta: calibre, permeabilidad, dirección y velocidad solo si medidos; ramas portales; colaterales portosistémicas por territorio; varices; shunts; parénquima esplénico/hepático si opacificado. Presión medida [sitio/valor/unidad]; gradiente [presión de referencia y método]. No asumir rango normal universal ni equiparar presión portal directa con HVPG.",
         "order": 1
       },
       {
@@ -761,7 +761,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esplenoportografía: [Normal / Hipertensión portal - Gradiente X mmHg]",
+        "placeholder": "Esplenoportografía: [permeabilidad conservada / trombosis / obstrucción / colaterales / hipertensión portal sospechada o medida]. Hemodinámica: [gradiente medido y método / no realizada].",
         "order": 2
       },
       {
@@ -769,7 +769,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TIPS si gradiente >12 mmHg sangrado varices. Betabloqueadores profilaxis.",
+        "placeholder": "Interpretar con contexto de cirrosis, trombosis, cirugía y hemodinámica. La indicación de TIPS, betabloqueo o intervención requiere evaluación clínica/hepatológica y no se decide por un umbral aislado de esta plantilla.",
         "order": 3
       }
     ],
@@ -6830,7 +6830,7 @@
     "id": "121ead60-a48e-4f54-9091-93534805ebbb",
     "body_part": "TRACTO URINARIO",
     "version": "1.0",
-    "description": "Urografía intravenosa / simple",
+    "description": "Urografía intravenosa / simple Retirada del selector en Tanda 77: mezclaba urografía intravenosa con radiografía simple KUB; ambas tienen protocolos dedicados. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6883,7 +6883,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -7670,28 +7670,28 @@
     "content_source": "template_data"
   },
   {
-    "name": "Urografía Excretora (IVU)",
+    "name": "Urografía Intravenosa (IVU)",
     "modality": "CR",
     "id": "44a5107c-974f-4abb-8f2e-9c8a3e0ef6c7",
-    "body_part": "UROGRAMA",
+    "body_part": "RIÑONES, URÉTERES Y VEJIGA",
     "version": "1.0",
-    "description": "Urografía intravenosa completa",
+    "description": "Urografía intravenosa para evaluación del nefrograma, sistemas colectores, uréteres y vejiga.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Contraste yodado intravenoso [tipo/volumen]; imágenes [nefrográfica/excretora/tardía/postmiccional] y tiempos [ ]; compresión abdominal [sí/no]; proyecciones [ ]; función renal/antecedentes relevantes [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Riñones de tamaño, forma y posición normales. Nefrograma simétrico y homogéneo. Cálices y pelvis renales de calibre normal. Uréteres no visualizados (normales). Vesícula de capacidad y contornos normales. Vaciamiento vesical completo posmiccional."
+        "text": "Riñones: tamaño, posición, nefrograma y simetría; sistemas pielocaliciales y uréteres opacificados por segmentos; tiempo de excreción; defectos de repleción, estenosis, dilatación o extravasación; vejiga [contorno/capacidad/defecto] y residuo posmiccional si evaluado. No asumir normalidad de uréteres no visualizados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Urografía excretora: [Normal / Litiasis / Hidronefrosis / Tumor urotelial / Vejiga neurogénica / Reflujo]."
+        "text": "Urografía intravenosa: [excreción bilateral / retraso o ausencia de excreción / hidronefrosis / defecto de repleción / extravasación / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente."
+        "text": "Uro-TC, ecografía o evaluación urológica según hallazgos. No inferir función renal cuantitativa ni excluir litiasis radiolúcida con urografía simple."
       }
     },
     "sections": [
@@ -7700,7 +7700,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Contraste yodado intravenoso [tipo/volumen]; imágenes [nefrográfica/excretora/tardía/postmiccional] y tiempos [ ]; compresión abdominal [sí/no]; proyecciones [ ]; función renal/antecedentes relevantes [ ].",
         "order": 0
       },
       {
@@ -7708,7 +7708,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones de tamaño, forma y posición normales. Nefrograma simétrico y homogéneo. Cálices y pelvis renales de calibre normal. Uréteres no visualizados (normales). Vesícula de capacidad y contornos normales. Vaciamiento vesical completo posmiccional.",
+        "placeholder": "Riñones: tamaño, posición, nefrograma y simetría; sistemas pielocaliciales y uréteres opacificados por segmentos; tiempo de excreción; defectos de repleción, estenosis, dilatación o extravasación; vejiga [contorno/capacidad/defecto] y residuo posmiccional si evaluado. No asumir normalidad de uréteres no visualizados.",
         "order": 1
       },
       {
@@ -7716,7 +7716,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Urografía excretora: [Normal / Litiasis / Hidronefrosis / Tumor urotelial / Vejiga neurogénica / Reflujo].",
+        "placeholder": "Urografía intravenosa: [excreción bilateral / retraso o ausencia de excreción / hidronefrosis / defecto de repleción / extravasación / estudio limitado].",
         "order": 2
       },
       {
@@ -7724,7 +7724,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "Uro-TC, ecografía o evaluación urológica según hallazgos. No inferir función renal cuantitativa ni excluir litiasis radiolúcida con urografía simple.",
         "order": 3
       }
     ],
@@ -8130,7 +8130,7 @@
     "id": "f70fa995-add2-4d54-8c63-4cf922f0f7b4",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Venografía de vena cava superior/inferior",
+    "description": "Venografía de vena cava superior/inferior Retirada del selector en Tanda 77: mezclaba cava superior e inferior, con territorios y afluentes diferentes. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8183,7 +8183,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -9040,7 +9040,7 @@
     "id": "5d94cb56-2447-4798-8758-c2fe7981131b",
     "body_part": "VASCULAR VISCERAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Angiografía Visceral / Renal / Mesentérica / Celíaca",
+    "description": "Plantilla estándar para Angiografía Visceral / Renal / Mesentérica / Celíaca Retirada del selector en Tanda 77: mezclaba angiografía renal, mesentérica y celíaca, con objetivos anatómicos y criterios de interpretación distintos. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9093,7 +9093,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -9105,7 +9105,7 @@
     "id": "7224365e-4d7c-40f9-b883-f8b2825d9fa2",
     "body_part": "VENA CAVA",
     "version": "1.0",
-    "description": "Plantilla estándar para Cavografía (Vena Cava Superior / Inferior)",
+    "description": "Plantilla estándar para Cavografía (Vena Cava Superior / Inferior) Retirada del selector en Tanda 77: duplicaba la plantilla paraguas de cavografía superior/inferior. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9158,7 +9158,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -10390,6 +10390,321 @@
         "required": false,
         "default_text": "",
         "placeholder": "TC/RM enterografía, endoscopia o evaluación adicional según indicación. La enteroclisis es invasiva y se reserva para escenarios seleccionados; no es intercambiable con el tránsito oral ni con enterografía por TC/RM.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Cavografía de Vena Cava Superior",
+    "modality": "CR",
+    "id": "d1e2f3a4-b5c6-4789-8a01-2b3c4d5e6f70",
+    "version": "1.0",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso venoso [femoral/yugular/braquial]; catéter [ ]; inyección de contraste en cava superior o selectiva [ ]; proyecciones AP/oblicuas/lateral [ ]; indicación [síndrome de vena cava superior/obstrucción/catéter/dispositivo/otra]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Venas braquiocefálicas derecha e izquierda y vena cava superior: calibre, permeabilidad, estenosis/oclusión, trombo, compresión extrínseca y colaterales [azigos/hemiazigos/mamarias internas/vertebrales/otras]. Relación con catéter, electrodo o dispositivo [ ]. Extensión a aurícula derecha solo si opacificada."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Cavografía superior: [permeabilidad conservada / estenosis / oclusión / trombosis / compresión extrínseca / circulación colateral]. Nivel y extensión [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica y TC/RM venosa cuando sea necesario. La anticoagulación, trombólisis o colocación de stent depende de etiología, síntomas y plan terapéutico; no es automática."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso venoso [femoral/yugular/braquial]; catéter [ ]; inyección de contraste en cava superior o selectiva [ ]; proyecciones AP/oblicuas/lateral [ ]; indicación [síndrome de vena cava superior/obstrucción/catéter/dispositivo/otra].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Venas braquiocefálicas derecha e izquierda y vena cava superior: calibre, permeabilidad, estenosis/oclusión, trombo, compresión extrínseca y colaterales [azigos/hemiazigos/mamarias internas/vertebrales/otras]. Relación con catéter, electrodo o dispositivo [ ]. Extensión a aurícula derecha solo si opacificada.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavografía superior: [permeabilidad conservada / estenosis / oclusión / trombosis / compresión extrínseca / circulación colateral]. Nivel y extensión [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica y TC/RM venosa cuando sea necesario. La anticoagulación, trombólisis o colocación de stent depende de etiología, síntomas y plan terapéutico; no es automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Cavografía de Vena Cava Inferior",
+    "modality": "CR",
+    "id": "e2f3a4b5-c6d7-4890-9a12-3c4d5e6f7081",
+    "version": "1.0",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso venoso [femoral/yugular]; catéter [ ]; inyección de contraste en VCI [infrarrenal/suprarrenal]; proyecciones AP/lateral/oblicuas [ ]; indicación [trombosis/filtro/obstrucción/compresión/planificación intervencionista/otra]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Vena cava inferior desde confluencia ilíaca hasta segmento suprahepático [según cobertura]; calibre, permeabilidad, trombo, estenosis, membrana, compresión extrínseca y colaterales [ ]; venas ilíacas comunes [ ]; venas renales y hepáticas solo si opacificadas. Filtro de VCI [posición, inclinación, integridad, penetración, trombo asociado] si presente."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Cavografía inferior: [permeabilidad conservada / trombosis / estenosis / membrana / compresión / hallazgo de filtro]. Extensión y segmentos evaluados [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con TC/RM venosa y contexto clínico. Anticoagulación, trombectomía, angioplastia o manejo del filtro dependen de indicación y equipo tratante; no automatizar."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso venoso [femoral/yugular]; catéter [ ]; inyección de contraste en VCI [infrarrenal/suprarrenal]; proyecciones AP/lateral/oblicuas [ ]; indicación [trombosis/filtro/obstrucción/compresión/planificación intervencionista/otra].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vena cava inferior desde confluencia ilíaca hasta segmento suprahepático [según cobertura]; calibre, permeabilidad, trombo, estenosis, membrana, compresión extrínseca y colaterales [ ]; venas ilíacas comunes [ ]; venas renales y hepáticas solo si opacificadas. Filtro de VCI [posición, inclinación, integridad, penetración, trombo asociado] si presente.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavografía inferior: [permeabilidad conservada / trombosis / estenosis / membrana / compresión / hallazgo de filtro]. Extensión y segmentos evaluados [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con TC/RM venosa y contexto clínico. Anticoagulación, trombectomía, angioplastia o manejo del filtro dependen de indicación y equipo tratante; no automatizar.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Arteriografía Selectiva de Arterias Renales",
+    "modality": "CR",
+    "id": "f3a4b5c6-d7e8-4901-ab23-4d5e6f708192",
+    "version": "1.0",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso arterial [ ]; aortografía [si realizada]; cateterización selectiva de arteria renal derecha/izquierda y ramas [ ]; proyecciones [ ]; contraste [ ]; medición de gradiente translesional [sitio, reposo/estimulación, método] si realizada; IVUS/OCT [si realizado]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Orígenes, arterias principales y accesorias, ramas segmentarias opacificadas; estenosis [sitio, longitud, diámetro]; displasia fibromuscular [patrón]; aneurisma, disección, trombo, fístula o malformación; perfusión parenquimatosa y nefrograma; asimetría renal si evaluable. Registrar vasos no cateterizados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Arteriografía renal: [sin lesión significativa / estenosis aterosclerótica / displasia fibromuscular / aneurisma / disección / otra]. Gradiente hemodinámico [valor y método/no medido]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "La angiografía invasiva se reserva para escenarios seleccionados tras imagen no invasiva equívoca o planificación/intervención; no es prueba inicial rutinaria. La revascularización requiere correlación clínica y hemodinámica; no indicar stent automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso arterial [ ]; aortografía [si realizada]; cateterización selectiva de arteria renal derecha/izquierda y ramas [ ]; proyecciones [ ]; contraste [ ]; medición de gradiente translesional [sitio, reposo/estimulación, método] si realizada; IVUS/OCT [si realizado].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Orígenes, arterias principales y accesorias, ramas segmentarias opacificadas; estenosis [sitio, longitud, diámetro]; displasia fibromuscular [patrón]; aneurisma, disección, trombo, fístula o malformación; perfusión parenquimatosa y nefrograma; asimetría renal si evaluable. Registrar vasos no cateterizados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteriografía renal: [sin lesión significativa / estenosis aterosclerótica / displasia fibromuscular / aneurisma / disección / otra]. Gradiente hemodinámico [valor y método/no medido].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La angiografía invasiva se reserva para escenarios seleccionados tras imagen no invasiva equívoca o planificación/intervención; no es prueba inicial rutinaria. La revascularización requiere correlación clínica y hemodinámica; no indicar stent automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Arteriografía Mesentérica Selectiva",
+    "modality": "CR",
+    "id": "a4b5c6d7-e8f9-4012-bc34-5e6f708192a3",
+    "version": "1.0",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso arterial [ ]; aortografía lateral [si realizada]; vasos selectivamente cateterizados [celíaco/AMS/AMI/ramas]; proyecciones y fases [arterial/capilar/venosa]; contraste [ ]; indicación [hemorragia digestiva/isquemia/otra]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Orígenes y trayecto de vasos opacificados; estenosis/oclusión/trombo/embolia; extravasación activa, pseudoaneurisma, fístula o malformación; arcadas y colaterales; perfusión intestinal indirecta y retorno venoso si adquirido. Registrar ausencia de extravasación solo en fase y territorio examinados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Arteriografía mesentérica: [sin lesión demostrada / sangrado activo / estenosis / oclusión / embolia / pseudoaneurisma / otra]. Territorio y fase positivos [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "En sospecha de isquemia mesentérica aguda, CTA multifásica es la prueba inicial habitual; DSA se reserva para escenarios seleccionados o terapéuticos. No inferir ausencia de sangrado intermitente por angiografía negativa."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso arterial [ ]; aortografía lateral [si realizada]; vasos selectivamente cateterizados [celíaco/AMS/AMI/ramas]; proyecciones y fases [arterial/capilar/venosa]; contraste [ ]; indicación [hemorragia digestiva/isquemia/otra].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Orígenes y trayecto de vasos opacificados; estenosis/oclusión/trombo/embolia; extravasación activa, pseudoaneurisma, fístula o malformación; arcadas y colaterales; perfusión intestinal indirecta y retorno venoso si adquirido. Registrar ausencia de extravasación solo en fase y territorio examinados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteriografía mesentérica: [sin lesión demostrada / sangrado activo / estenosis / oclusión / embolia / pseudoaneurisma / otra]. Territorio y fase positivos [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "En sospecha de isquemia mesentérica aguda, CTA multifásica es la prueba inicial habitual; DSA se reserva para escenarios seleccionados o terapéuticos. No inferir ausencia de sangrado intermitente por angiografía negativa.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Arteriografía Selectiva del Tronco Celíaco y Ramas Hepatoesplénicas",
+    "modality": "CR",
+    "id": "b5c6d7e8-f901-4123-cd45-6f708192a3b4",
+    "version": "1.0",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso arterial [ ]; cateterización de tronco celíaco y ramas [hepática común/propia/derecha/izquierda/esplénica/gástrica izquierda]; proyecciones [ ]; contraste [ ]; fases [ ]; indicación [sangrado/trauma/tumor/planificación vascular/otra]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Anatomía y variantes del tronco celíaco; origen y trayecto de ramas; arterias hepáticas y esplénica opacificadas; extravasación, pseudoaneurisma, lesión, estenosis, trombosis, fístula o tumor hipervascular; colaterales y perfusión parenquimatosa según fase. Registrar territorios no opacificados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Arteriografía celíaca/hepatoesplénica: [sin lesión demostrada / sangrado activo / pseudoaneurisma / lesión traumática / variante anatómica / tumor hipervascular / otra]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar sangrado activo o lesión vascular urgente al equipo responsable. Embolización o cirugía solo si se realizó o se decidió por el equipo tratante; no sugerir intervención automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso arterial [ ]; cateterización de tronco celíaco y ramas [hepática común/propia/derecha/izquierda/esplénica/gástrica izquierda]; proyecciones [ ]; contraste [ ]; fases [ ]; indicación [sangrado/trauma/tumor/planificación vascular/otra].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Anatomía y variantes del tronco celíaco; origen y trayecto de ramas; arterias hepáticas y esplénica opacificadas; extravasación, pseudoaneurisma, lesión, estenosis, trombosis, fístula o tumor hipervascular; colaterales y perfusión parenquimatosa según fase. Registrar territorios no opacificados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteriografía celíaca/hepatoesplénica: [sin lesión demostrada / sangrado activo / pseudoaneurisma / lesión traumática / variante anatómica / tumor hipervascular / otra].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar sangrado activo o lesión vascular urgente al equipo responsable. Embolización o cirugía solo si se realizó o se decidió por el equipo tratante; no sugerir intervención automáticamente.",
         "order": 3
       }
     ],
