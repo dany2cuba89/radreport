@@ -3172,3 +3172,35 @@ def test_tanda_216_gynecologic_mr_templates_have_no_hidden_defaults_and_respect_
     assert "lvsi" in endometrium["sections"][1]["placeholder"].lower()
     assert "no-dce" in adnexal["sections"][0]["placeholder"].lower()
     assert "sin forzar score" in adnexal["sections"][2]["placeholder"].lower()
+
+
+
+def test_tanda_217_mrs_aortic_and_urethral_mr_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0001-4000-8000-000000000014",
+        "f1a0c002-0001-4000-8000-000000000015",
+        "f1a0c002-0001-4000-8000-000000000016",
+        "f1a0c002-0003-4000-8000-000000000001",
+        "f1a0c002-0003-4000-8000-000000000002",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    tumor, epilepsy, metabolic, aorta, urethra = [by_id[i] for i in ids]
+    tumor_text = " ".join(section["placeholder"] for section in tumor["sections"]).lower()
+    epilepsy_text = " ".join(section["placeholder"] for section in epilepsy["sections"]).lower()
+    metabolic_text = " ".join(section["placeholder"] for section in metabolic["sections"]).lower()
+    aorta_text = " ".join(section["placeholder"] for section in aorta["sections"]).lower()
+    urethra_text = " ".join(section["placeholder"] for section in urethra["sections"]).lower()
+    assert "no establece por sí sola histología" in tumor_text
+    assert "zona epileptógena confirmada" in epilepsy_text
+    assert "pico aislado" in metabolic_text
+    assert "perpendicular al eje central" in aorta_text
+    assert "divertículo uretral femenino" in urethra["description"].lower()
+    assert "uretra femenina completa" in urethra_text
