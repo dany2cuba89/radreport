@@ -1082,7 +1082,7 @@ def test_tanda_138_renal_and_bladder_ultrasound_has_one_template_with_optional_t
     assert "c5f35fbc-1ee4-46df-993e-e437a8662b21" not in by_id
     renal = by_id["195d715b-1c96-4b6c-b00a-c877dd8ee2eb"]
 
-    assert "evaluación prostática transabdominal" in renal["description"].lower()
+    assert "estimación transabdominal del volumen prostático" in renal["description"].lower()
     assert "no sustituye ecografía prostática transrectal" in renal["description"].lower()
     technique = renal["sections"][0]["placeholder"].lower()
     findings = renal["sections"][1]["placeholder"].lower()
