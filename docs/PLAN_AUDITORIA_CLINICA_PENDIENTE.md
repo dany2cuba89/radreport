@@ -1144,8 +1144,8 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
 
 
-### Tanda 238 — hernia dinámica, ganglión, mano/pie MSK y drepanocitosis (2026-12-25)
-- Segunda pasada acumulada: **424/430 entradas de auditoría**; pendientes **6/430**. US: **100/106 entradas revisadas**; **6 pendientes**. Catálogo activo: **429 plantillas**.
+### Tanda 241 — hernia dinámica, ganglión, mano/pie MSK y drepanocitosis (2026-12-25)
+- Segunda pasada acumulada: **431/431 filas de auditoría**; pendientes **0/431**. US: **107/107 filas de auditoría revisadas**; **0 pendientes**. Catálogo activo: **430 plantillas**, de ellas **106 US**.
 - Hernia pared/inguinal: se explicita examen en reposo, Valsalva y bipedestación; cuello, contenido, reducibilidad, relación con vasos epigástricos para directa/indirecta y vasos femorales/ligamento para femoral. No diagnosticar estrangulación por US aislada.
 - Ganglión: se detallan tres ejes, contenido/pared/septos, compresibilidad, vascularidad interna/periférica y cuello/comunicación solo si demostrado; diferenciar bursitis y lesión sólida vascular.
 - Mano MSK: se amplía a poleas A1–A5, flexores/extensores, placas volares, ligamentos colaterales, bandas sagitales/hood extensor y dinámica.
