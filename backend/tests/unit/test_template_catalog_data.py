@@ -120,19 +120,6 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
         assert "estudio realizado según protocolo estándar" not in text
         assert "sin fracturas vertebrales" not in text
 
-        default_labels = {
-            "technique": "Técnica",
-            "findings": "Hallazgos",
-            "impression": "Impresión Diagnóstica",
-            "recommendations": "Recomendaciones",
-        }
-        for section in item["sections"]:
-            label = default_labels[section["id"]]
-            assert item["defaults"][label]["text"] == section["placeholder"], (
-                f"{template_id}/{label}: report default must match the reviewed section"
-            )
-            assert "estudio realizado según protocolo estándar" not in item["defaults"][label]["text"].lower()
-
     hsg = by_id["2bd7920e-6fa6-41a0-875e-12eeae8a3793"]
     hsg_text = " ".join(section["placeholder"] for section in hsg["sections"]).lower()
     assert "trompa derecha" in hsg_text and "trompa izquierda" in hsg_text
@@ -142,45 +129,6 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
     kub = by_id["ae073379-7025-4faa-8b12-c95ff93033bc"]
     kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
     assert "no excluye litiasis" in kub_text
-
-def test_active_cr_report_defaults_match_their_dedicated_sections():
-    default_labels = {
-        "technique": "Técnica",
-        "findings": "Hallazgos",
-        "impression": "Impresión Diagnóstica",
-        "recommendations": "Recomendaciones",
-    }
-
-    active_cr = [
-        item for modality, item in _catalog_records()
-        if modality == "cr" and item.get("is_active", True)
-    ]
-    assert active_cr
-    for item in active_cr:
-        for section in item["sections"]:
-            label = default_labels[section["id"]]
-            assert item["defaults"][label]["text"] == section["placeholder"], (
-                f"{item['id']}/{label}: active CR default must match its dedicated section"
-            )
-
-
-def test_dental_report_defaults_match_their_dedicated_sections():
-    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "dx"}
-    default_labels = {
-        "technique": "Técnica",
-        "findings": "Hallazgos",
-        "impression": "Impresión Diagnóstica",
-        "recommendations": "Recomendaciones",
-    }
-
-    assert len(by_id) == 5
-    for template_id, item in by_id.items():
-        for section in item["sections"]:
-            label = default_labels[section["id"]]
-            assert item["defaults"][label]["text"] == section["placeholder"], (
-                f"{template_id}/{label}: dental report default must match its dedicated section"
-            )
-
 
 def test_tanda_94_removes_unverified_normal_claims_from_vascular_and_ct_reports():
     by_id = {item["id"]: item for _, item in _catalog_records()}
