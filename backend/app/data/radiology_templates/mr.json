@@ -1205,7 +1205,7 @@
     "id": "0f7ff885-7506-4b77-a8ae-0671def71814",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RM mamaria bilateral de resolución diagnóstica para hallazgos bilaterales o problema clínico no resuelto por mamografía/ecografía; no es cribado de alto riesgo ni estadificación/respuesta de cáncer conocido.",
+    "description": "RM mamaria bilateral de evaluación diagnóstica para hallazgo clínico o radiológico seleccionado que permanece indeterminado tras la evaluación convencional y no es susceptible de biopsia guiada por mamografía/ecografía. No es cribado de alto riesgo ni estadificación o seguimiento de respuesta de cáncer conocido. No debe utilizarse para sustituir biopsia de un hallazgo sospechoso accesible.",
     "defaults": {},
     "sections": [
       {
@@ -1213,7 +1213,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM mamaria bilateral con y sin gadolinio para problema diagnóstico bilateral seleccionado, tras correlación con mamografía/ecografía. Registrar indicación, lateralidad, estudios previos, secuencias T2, T1 precontraste, DWI/ADC y T1 3D dinámico postcontraste con sustracción/MIP según protocolo del equipo. Documentar BPE, artefactos, implantes y limitaciones. No usar esta plantilla para cribado de alto riesgo ni estadificación/respuesta neoadyuvante.",
+        "placeholder": "RM mamaria bilateral con y sin gadolinio, solo tras correlación con exploración, mamografía/DBT y ecografía dirigidas. Registrar la pregunta concreta, lateralidad, localización y estudios previos. T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP. Documentar BPE, fase del ciclo si pertinente, implantes, artefactos y limitaciones. No emplear como prueba inicial de masa palpable con mamografía/ecografía negativas ni para evitar biopsia accesible.",
         "order": 0
       },
       {
@@ -1221,7 +1221,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir por separado ambas mamas: composición de tejido fibroglandular, BPE, masas/no masa/focos, distribución, morfología, márgenes, realce interno y cinética; DWI/ADC cuando evaluable; localización por reloj/cuadrante/profundidad y tamaño. Correlación con mamografía/ecografía, piel, pezón, pared torácica y ganglios incluidos. No incluir respuesta a neoadyuvancia ni asumir carcinoma multicéntrico sin lesiones demostrables.",
+        "placeholder": "Describir ambas mamas por separado: composición fibroglandular, BPE, masas, focos o realce no masa; morfología, distribución, márgenes, patrón interno, cinética, tamaño y localización por reloj/cuadrante/profundidad. Comparar con mamografía/DBT/ecografía y RM previas; correlato y discordancia [ ]. Piel, pezón, pared torácica y ganglios regionales incluidos [ ]. No inferir malignidad por cinética aislada ni describir respuesta terapéutica.",
         "order": 1
       },
       {
@@ -1229,7 +1229,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM mamaria bilateral por problema diagnóstico: hallazgos por mama y localización, categoría BI-RADS MRI final [0-6 según evaluación completa], con limitaciones. No utilizar BI-RADS 6 salvo malignidad ya confirmada histológicamente.",
+        "placeholder": "Resolver la pregunta diagnóstica indicada [ ]; hallazgo por mama y localización [ ]; evaluación final BI-RADS MRI 0–6 según evaluación completa, con fundamento y limitaciones. BI-RADS 6 solo para malignidad ya confirmada. Si el hallazgo sospechoso es accesible por modalidad convencional, recomendar biopsia guiada por esa modalidad en lugar de usar RM como sustituto.",
         "order": 2
       },
       {
@@ -1237,7 +1237,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Completar evaluación dirigida o biopsia según BI-RADS; si la lesión solo es visible en RM, considerar biopsia guiada por RM cuando esté disponible. Correlacionar con mamografía/ecografía y patología. No recomendar cirugía/neoadyuvancia sin diagnóstico histológico y comité.",
+        "placeholder": "Completar evaluación dirigida o biopsia según BI-RADS y correlato. Para lesión MRI-only sospechosa, considerar second-look US/mamografía y biopsia guiada por RM si no hay correlato; no recomendar biopsia MRI si no está disponible sin definir alternativa. No recomendar control de BI-RADS 3 para hallazgos mamográficos/ecográficos ni cirugía/neoadyuvancia sin diagnóstico histológico.",
         "order": 3
       }
     ],
@@ -1253,7 +1253,7 @@
     "id": "a4582f70-d1f7-42a4-8f40-c3d7f7b5bc36",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RM mamaria de cribado en mujeres con riesgo elevado definido por modelo validado o condición genética/radioterapia torácica; no mezcla estadificación ni respuesta a neoadyuvancia.",
+    "description": "RM mamaria bilateral con contraste para cribado suplementario de personas asintomáticas con riesgo elevado de cáncer de mama según riesgo calculado, predisposición genética, radioterapia torácica previa u otra indicación de guía vigente. No es estudio diagnóstico de síntomas, estadificación ni respuesta neoadyuvante.",
     "defaults": {},
     "sections": [
       {
@@ -1261,7 +1261,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM mamaria bilateral de cribado en paciente asintomática con riesgo elevado documentado mediante modelo validado (riesgo vitalicio aproximado ≥20%), variante genética patogénica/síndrome de alto riesgo o radioterapia torácica a edad joven. Protocolo con y sin gadolinio: T2, T1 precontraste, DWI/ADC, T1 3D dinámico postcontraste, sustracción y MIP; protocolo abreviado solo si validado localmente. Registrar riesgo, antecedentes, estudios previos, BPE y limitaciones. No incluir estadificación ni respuesta a neoadyuvancia.",
+        "placeholder": "RM mamaria bilateral de cribado con y sin gadolinio en paciente asintomática; documentar motivo de alto riesgo, modelo y estimación de riesgo cuando se use, variante genética/antecedentes y radioterapia torácica previa, edad de inicio, estudios previos y fecha de última mamografía. T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP. Protocolo abreviado solo si validado. Registrar BPE, artefactos, implantes y limitaciones. No utilizar para síntomas o seguimiento de lesión conocida.",
         "order": 0
       },
       {
@@ -1269,7 +1269,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "BPE, tejido fibroglandular y hallazgos por mama: masas, focos, realce no masa, morfología, distribución, cinética, DWI/ADC, localización y tamaño. Ganglios axilares/intramamarios y hallazgos incidentales solo si evaluables. No incluir medidas de lesión conocida, respuesta residual, clips ni enfermedad de extensión como parte del cribado.",
+        "placeholder": "Composición fibroglandular y BPE; hallazgos por mama: masas, focos y realce no masa, morfología, distribución, cinética, tamaño y localización. Ganglios axilares/intramamarios y hallazgos extra-mamarios solo si evaluables. Comparación con estudios previos [ ]. No incorporar lesión índice conocida, clips de tratamiento ni evaluación de respuesta.",
         "order": 1
       },
       {
@@ -1277,7 +1277,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de cribado de alto riesgo: [BI-RADS 1/2 si negativa/benigna; BI-RADS 0 si incompleta; BI-RADS 3 solo tras evaluación diagnóstica completa y justificación; BI-RADS 4/5 si hallazgo sospechoso]. Precisar localización y hallazgo dominante. No asignar categoría de estadificación ni respuesta.",
+        "placeholder": "RM de cribado en paciente con indicación de alto riesgo documentada [ ]; evaluación final BI-RADS MRI 1–6 según hallazgos y completitud. BI-RADS 0 si requiere evaluación adicional; 3 solo tras evaluación diagnóstica completa y con justificación; 6 solo si existe malignidad confirmada. Indicar hallazgos que requieren correlación.",
         "order": 2
       },
       {
@@ -1285,7 +1285,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Continuar cribado anual con RM más mamografía/DBT según riesgo y guía vigente; la RM no sustituye automáticamente la mamografía. En BI-RADS 0 completar estudio; en BI-RADS 4/5 recomendar biopsia según modalidad de mejor correlato. No recomendar PET/TC ni control de neoadyuvancia en esta plantilla.",
+        "placeholder": "Continuar estrategia de cribado suplementario según nivel de riesgo, edad y guía vigente; coordinar con mamografía/DBT, que no queda sustituida automáticamente por RM. En BI-RADS 0 completar evaluación; en BI-RADS 4/5 obtener tejido. No recomendar PET/TC, estadificación, tratamiento ni seguimiento neoadyuvante en esta plantilla.",
         "order": 3
       }
     ],
@@ -1296,12 +1296,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RM Mamaria Bilateral (Estadificación / Respuesta Neoadyuvante)",
+    "name": "RM Mamaria Bilateral para Estadificación Locorregional (Cáncer Conocido)",
     "modality": "MR",
     "id": "f55add54-2558-4bbb-9bb1-af9e01b66ef7",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RM mamaria para extensión locorregional de cáncer conocido y evaluación de respuesta a terapia neoadyuvante; no se utiliza como cribado de alto riesgo.",
+    "description": "RM mamaria bilateral basal para determinar extensión locorregional de cáncer de mama histológicamente confirmado antes del tratamiento definitivo o neoadyuvante. No incluye evaluación seriada de respuesta durante/después de neoadyuvancia, que dispone de plantilla separada.",
     "defaults": {},
     "sections": [
       {
@@ -1309,7 +1309,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM mamaria bilateral con y sin gadolinio en paciente con cáncer de mama histológicamente confirmado [lado, histología, fecha de diagnóstico], para estadificación locorregional basal o evaluación de respuesta a terapia neoadyuvante [fase de tratamiento/fecha]. Registrar estudios previos, secuencias T2, T1 precontraste, DWI/ADC, T1 3D dinámico postcontraste, sustracción/MIP y clips. No usar como cribado de alto riesgo ni como estudio genérico de problema diagnóstico.",
+        "placeholder": "RM mamaria bilateral con y sin gadolinio en paciente con cáncer histológicamente confirmado. Registrar lado, histología, grado, fecha de diagnóstico, biopsias/clips, cirugía/tratamiento previo y pregunta clínica. T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP. Comparar con mamografía/DBT/ecografía y estudios previos. Documentar BPE, artefactos y limitaciones. Este examen es basal de extensión; no consignar respuesta a tratamiento no iniciado.",
         "order": 0
       },
       {
@@ -1317,7 +1317,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión índice [lado, cuadrante, tamaño, distancia al pezón], morfología y extensión; componente intraductal/no masa, multifocalidad/multicentricidad, piel/pezón/ pared torácica, mama contralateral y ganglios regionales. En neoadyuvancia, comparar con basal: tamaño del lecho tumoral, extensión residual de realce, patrón concéntrico/fragmentado, lesiones satélite y ganglios. Distinguir ausencia de realce residual de respuesta patológica completa, que requiere histología.",
+        "placeholder": "Lesión índice: lado, cuadrante/reloj, distancia al pezón, tamaño en tres dimensiones, morfología y extensión del realce [ ]; componente intraductal/no masa [ ]; multifocalidad/multicentricidad y distancia entre focos [ ]; piel, complejo areola-pezón, fascia/músculo pectoral y pared torácica [ ]; mama contralateral [ ]; ganglios axilares, interpectorales y mamarios internos incluidos [ ]. Identificar clips y correlación con sitio biopsiado. No inferir invasión ni enfermedad ganglionar solo por realce o tamaño.",
         "order": 1
       },
       {
@@ -1325,7 +1325,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cáncer de mama conocido (BI-RADS 6): extensión locorregional y hallazgos contralaterales. En evaluación post-neoadyuvante: respuesta radiológica [completa aparente / parcial / estable / progresión] según tamaño y realce residual, con limitaciones. No declarar respuesta patológica completa por RM.",
+        "placeholder": "Cáncer de mama conocido, BI-RADS 6: extensión ipsilateral [ ], multifocalidad/multicentricidad [ ], relación con piel/pezón/pared torácica [ ], mama contralateral [ ] y ganglios regionales [ ]. Precisar limitaciones y discrepancias con imagen convencional. No asignar respuesta terapéutica ni respuesta patológica.",
         "order": 2
       },
       {
@@ -1333,7 +1333,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación multidisciplinaria con mamografía, ecografía, patología y exploración. Utilizar hallazgos de RM para planificación locorregional; biopsiar lesiones adicionales si el resultado modifica cirugía/terapia. La respuesta patológica se determina en la pieza quirúrgica, no por RM. No recomendar cribado anual ni intervalos de seguimiento de BI-RADS 3 en esta plantilla.",
+        "placeholder": "Correlación multidisciplinaria con patología, mamografía/DBT, ecografía y exploración. Considerar biopsia de lesiones adicionales o contralaterales si modifica manejo. La RM puede cambiar planificación, pero no debe modificar cirugía/tratamiento basándose solo en hallazgos adicionales no confirmados. No indicar cribado anual ni evaluación de respuesta.",
         "order": 3
       }
     ],
@@ -1344,37 +1344,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RM Mamaria Unilateral (Problema Diagnóstico / Seguimiento Focal)",
+    "name": "RM Mamaria Unilateral Diagnóstica (Hallazgo Focal)",
     "modality": "MR",
     "id": "6f73529b-35c7-452c-b396-f690653e64ac",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RM focal de una mama en indicaciones seleccionadas; incluir comparación contralateral disponible y correlación con mamografía/ecografía.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN mamaria unilateral (con opción de comparación contralateral) en decúbito prono: T1/T2 axial, DWI/ADC, T1 3D dinámico con contraste en 5 fases y sustracción, cinética asistida por CAD; reconstrucciones sagitales; protocolo dirigido a correlacionar con mamografía/ecografía previas (BI-RADS 0/3) y resolver un hallazgo equívoco."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Mama [derecha/izquierda] con realce de fondo [mínimo/leve]; lesión diana en [cuadrante] a [cm del pezón], [mm], morfología [ovalada/lobulada/irregular], márgenes [circunscritos/irregulares/espiculados], realce interno [homogéneo/heterogéneo/rim], cinética [persistente/plateau/lavado], restricción [sí/no], ADC [valor]; correlato con mamografía/ecografía [fibroadenoma/ carcinoma/cicatriz radial]. Cambios postquirúrgicos con realce en pared [sí/no]; mastitis/absceso [colección con rim y restricción]; papiloma intraductal con captación ductal [sí/no]; realce [foco/segmentario/lineal]. Piel, pezón y axila [normal/adenopatías]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgo mamario [unilateral] [BI-RADS 2/3/4/5] compatible con [fibroadenoma/papiloma/carcinoma/realce benigno]; distorsión con realce [sospechosa] [...]; sin hallazgo adicional en axila ni piel."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Biopsia percutánea con aguja gruesa (preferible ecoguiada si hay correlato) y clip; RMN de seguimiento a 6-12 meses si BI-RADS 3; interconsulta con cirugía mamaria; revisión anatomopatológica si discordancia."
-      }
-    },
+    "description": "RM unilateral dirigida a una pregunta diagnóstica focal seleccionada, cuando la mama contralateral no requiere evaluación completa o existe una razón clínica/anatómica documentada. No incluye vigilancia seriada de hallazgo probablemente benigno visible solo por RM ni estadificación de cáncer conocido.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN mamaria unilateral (con opción de comparación contralateral) en decúbito prono: T1/T2 axial, DWI/ADC, T1 3D dinámico con contraste en 5 fases y sustracción, cinética asistida por CAD; reconstrucciones sagitales; protocolo dirigido a correlacionar con mamografía/ecografía previas (BI-RADS 0/3) y resolver un hallazgo equívoco.",
+        "placeholder": "RM de mama [derecha/izquierda] con bobina dedicada; justificar protocolo unilateral y documentar antecedentes quirúrgicos/mastectomía o razón por la que no se realiza estudio bilateral. T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico posgadolinio con sustracción según indicación. Correlacionar con mamografía/DBT y ecografía dirigidas. Registrar BPE, artefactos, implantes, estudios previos y limitaciones. No usar para vigilancia de BI-RADS 3 MRI-only ni para estadificación bilateral de cáncer.",
         "order": 0
       },
       {
@@ -1382,7 +1365,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Mama [derecha/izquierda] con realce de fondo [mínimo/leve]; lesión diana en [cuadrante] a [cm del pezón], [mm], morfología [ovalada/lobulada/irregular], márgenes [circunscritos/irregulares/espiculados], realce interno [homogéneo/heterogéneo/rim], cinética [persistente/plateau/lavado], restricción [sí/no], ADC [valor]; correlato con mamografía/ecografía [fibroadenoma/ carcinoma/cicatriz radial]. Cambios postquirúrgicos con realce en pared [sí/no]; mastitis/absceso [colección con rim y restricción]; papiloma intraductal con captación ductal [sí/no]; realce [foco/segmentario/lineal]. Piel, pezón y axila [normal/adenopatías].",
+        "placeholder": "Mama y lado estudiados [ ]; composición fibroglandular y BPE [ ]; hallazgo focal con localización, tamaño, morfología, márgenes, patrón/distribución de realce y cinética [ ]; DWI/ADC si adquirido [ ]; correlación con mamografía/ecografía [ ]; piel, pezón, pared torácica y ganglios incluidos [ ]. Indicar explícitamente qué estructuras no se evaluaron por protocolo unilateral. No preseleccionar fibroadenoma, papiloma, carcinoma, mastitis o absceso.",
         "order": 1
       },
       {
@@ -1390,7 +1373,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo mamario [unilateral] [BI-RADS 2/3/4/5] compatible con [fibroadenoma/papiloma/carcinoma/realce benigno]; distorsión con realce [sospechosa] [...]; sin hallazgo adicional en axila ni piel.",
+        "placeholder": "Hallazgo focal en mama [lado], localización y características [ ]; categoría BI-RADS MRI final 0–6 según evaluación completa y contexto; explicar limitación por protocolo unilateral. BI-RADS 6 solo para malignidad confirmada. No asignar estabilidad ni cambio temporal si no existe comparación adecuada.",
         "order": 2
       },
       {
@@ -1398,7 +1381,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Biopsia percutánea con aguja gruesa (preferible ecoguiada si hay correlato) y clip; RMN de seguimiento a 6-12 meses si BI-RADS 3; interconsulta con cirugía mamaria; revisión anatomopatológica si discordancia.",
+        "placeholder": "Second-look ecográfico/mamográfico y biopsia según BI-RADS y accesibilidad. Para hallazgo sospechoso accesible por modalidad convencional, preferir biopsia guiada por esa modalidad; para MRI-only, biopsia guiada por RM si está disponible. No indicar intervalos seriados de seguimiento BI-RADS 3 en esta plantilla; usar plantilla específica de seguimiento cuando corresponda.",
         "order": 3
       }
     ],
@@ -1409,37 +1392,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RM de Muñeca (Simple / Contraste IV según indicación)",
+    "name": "RM de Muñeca sin Contraste Intravenoso",
     "modality": "MR",
     "id": "9e3b1235-d09d-46e4-9794-30543d9a45e7",
     "body_part": "MUÑECA/MANO",
     "version": "1.0",
-    "description": "RM dedicada de muñeca y carpo; excluye mano/metacarpianos y falanges, que tienen protocolo independiente.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de muñeca [derecha/izquierda] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de radio/ulna distales y carpo; contraste IV solo si la pregunta clínica lo requiere. Artro-RM directa únicamente si se solicita y se realiza como procedimiento separado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Alineación carpiana y arcos de Gilula [ ]; TFCC [ ]; ligamentos escafolunar y lunotriquetral [ ]; huesos del carpo, escafoides y semilunar [fractura/edema/osteonecrosis]; articulaciones y sinovial [ ]; tendones flexores/extensores [ ]; túnel carpiano y canal de Guyon [solo si evaluados]; gangliones/masas [ ]; limitaciones [ ]. No describir metacarpianos ni falanges fuera del campo."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos de muñeca [ ], con localización y estructuras afectadas. Lesión ligamentaria [ ] y TFCC [ ] si demostrados; cambios óseos/articulares [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con clínica y radiografías. La necesidad de estudio adicional o valoración especializada depende de los hallazgos y la pregunta clínica; no indicar férula, cirugía ni controles fijos automáticamente."
-      }
-    },
+    "description": "RM convencional de muñeca sin gadolinio intravenoso para evaluación osteoarticular, ligamentaria, tendinosa, fractura oculta y neuropatía seleccionada. No incluye artro-RM directa ni protocolo poscontraste para masa, infección o sinovitis seleccionada.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de muñeca [derecha/izquierda] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de radio/ulna distales y carpo; contraste IV solo si la pregunta clínica lo requiere. Artro-RM directa únicamente si se solicita y se realiza como procedimiento separado.",
+        "placeholder": "RM de muñeca [derecha/izquierda] con bobina dedicada, planos axial, coronal y sagital; T1 y secuencias sensibles a líquido (PD/T2 con supresión grasa o STIR). Sin gadolinio IV. Cobertura de radio/ulna distales y carpo, ajustada a la pregunta. Documentar radiografías previas, trauma/cirugía, material, calidad y limitaciones. Artro-RM directa requiere punción e inyección intraarticular y es un procedimiento separado.",
         "order": 0
       },
       {
@@ -1447,7 +1413,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación carpiana y arcos de Gilula [ ]; TFCC [ ]; ligamentos escafolunar y lunotriquetral [ ]; huesos del carpo, escafoides y semilunar [fractura/edema/osteonecrosis]; articulaciones y sinovial [ ]; tendones flexores/extensores [ ]; túnel carpiano y canal de Guyon [solo si evaluados]; gangliones/masas [ ]; limitaciones [ ]. No describir metacarpianos ni falanges fuera del campo.",
+        "placeholder": "Alineación carpiana y arcos de Gilula [ ]; huesos del carpo, escafoides y semilunar: edema, fractura, unión, osteonecrosis [ ]; cartílago y articulaciones [ ]; TFCC [ ]; ligamentos escafolunar y lunotriquetral [ ]; tendones flexores/extensores y vainas [ ]; túnel carpiano y canal de Guyon si evaluables [ ]; gangliones/masas [ ]; partes blandas [ ]. No afirmar caracterización de realce, absceso ni sinovitis activa por ausencia de contraste.",
         "order": 1
       },
       {
@@ -1455,7 +1421,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos de muñeca [ ], con localización y estructuras afectadas. Lesión ligamentaria [ ] y TFCC [ ] si demostrados; cambios óseos/articulares [ ].",
+        "placeholder": "Hallazgos de muñeca [ ], estructura y lado [ ]; lesión ósea/ligamentaria/tendinosa [ ]; TFCC [ ]; masa o colección solo según señal y limitaciones [ ]. Indicar si se requiere caracterización poscontraste según sospecha clínica; no inferir histología.",
         "order": 2
       },
       {
@@ -1463,7 +1429,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y radiografías. La necesidad de estudio adicional o valoración especializada depende de los hallazgos y la pregunta clínica; no indicar férula, cirugía ni controles fijos automáticamente.",
+        "placeholder": "Correlacionar con clínica y radiografías. Si existe sospecha de infección, tumor o proceso sinovial/masa que requiera caracterización, considerar RM sin y con contraste IV como estudio distinto según pregunta clínica. Para lesión ligamentaria seleccionada, artro-RM es otro procedimiento. No indicar férula, cirugía ni controles fijos automáticamente.",
         "order": 3
       }
     ],
@@ -4645,5 +4611,149 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "name": "RM Mamaria Bilateral para Evaluación de Respuesta a Terapia Neoadyuvante",
+    "modality": "MR",
+    "id": "f1a0c00b-0001-4000-8000-000000000001",
+    "body_part": "MAMA",
+    "version": "1.0",
+    "description": "RM mamaria bilateral seriada para monitorizar respuesta radiológica de cáncer de mama conocido durante o después de terapia neoadyuvante. Requiere RM basal pretratamiento comparable; no sustituye evaluación patológica de la pieza quirúrgica.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM mamaria bilateral con y sin gadolinio. Registrar histología y lado del tumor, régimen y fechas de terapia neoadyuvante, ciclos administrados, fecha de última dosis y pregunta (respuesta intermedia/final). Comparar obligatoriamente con RM basal pretratamiento y, si existe, estudios intermedios; procurar protocolo, equipo y técnica comparables: T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP. Documentar BPE, artefactos, clips y limitaciones. Si no existe RM basal comparable, declarar limitación para cuantificar respuesta.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Comparación explícita con basal: lesión/lecho tumoral por lado y localización; dimensiones actuales y previas, extensión del realce residual y cambio porcentual solo si medición reproducible [ ]; patrón de respuesta (concéntrico, fragmentado/disperso, mixto) [ ]; focos residuales/satélites [ ]; cambios en componente no masa [ ]; piel, pezón, pared torácica y ganglios regionales [ ]; cambios contralaterales [ ]. Considerar que realce residual disperso y patrón no masa dificultan estimación. Ausencia de realce no equivale a respuesta patológica completa.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Respuesta radiológica respecto al basal [respuesta completa aparente/parcial/estable/progresión/indeterminada], con medidas comparativas y limitaciones [ ]. Hallazgo residual [ ]; ganglios [ ]. Cáncer conocido, BI-RADS 6. No declarar respuesta patológica completa ni ausencia de enfermedad microscópica por RM.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con exploración, mamografía/ecografía, patología y equipo oncológico. La respuesta patológica se determina en pieza quirúrgica; la RM estima respuesta radiológica. No recomendar cambio de régimen, cirugía ni intervalo de control automáticamente. Si falta estudio basal o hay discordancia, explicitar limitación y discutir estrategia con equipo tratante.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM Mamaria de Seguimiento de Hallazgo Probablemente Benigno Visible Solo por RM",
+    "modality": "MR",
+    "id": "f1a0c00b-0001-4000-8000-000000000002",
+    "body_part": "MAMA",
+    "version": "1.0",
+    "description": "RM mamaria para seguimiento temporal de hallazgo probablemente benigno BI-RADS 3 identificado exclusivamente por RM, tras evaluación diagnóstica completa y sin indicación actual de biopsia. No se utiliza para seguimiento de hallazgos BI-RADS 3 de mamografía/ecografía ni para sustituir biopsia de hallazgo sospechoso.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM mamaria con y sin gadolinio, preferentemente bilateral según protocolo local, para seguimiento de hallazgo MRI-only previamente clasificado BI-RADS 3. Registrar lado/localización, fecha y medidas del estudio índice, categoría y justificación original, estudios intermedios, ciclo/BPE y cualquier cambio clínico. Repetir protocolo dinámico comparable (T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP). Si la lesión inicial ya no se visualiza, documentarlo sin asumir benignidad definitiva; declarar limitaciones de comparación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Comparar directamente el hallazgo índice: visibilidad actual [ ]; lado, cuadrante/reloj, profundidad y tamaño actual frente al basal [ ]; morfología, márgenes, distribución, realce interno y cinética [ ]; cambio de tamaño/extensión/conspicuidad [ ]; nuevos hallazgos [ ]; BPE y factores técnicos que puedan explicar variación [ ]. Señalar estabilidad solo con comparación suficiente y técnica adecuada. No atribuir estabilidad a hallazgo distinto ni comparar medidas no equivalentes.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Evolución del hallazgo MRI-only BI-RADS 3 [estable/disminuido/resuelto/aumentado/cambiado/no visualizado]; duración y calidad de seguimiento [ ]; evaluación final BI-RADS MRI [ ]. Si aumenta o desarrolla rasgos sospechosos, reclasificar BI-RADS 4/5 y recomendar biopsia. La estabilidad en un solo control no confirma benignidad.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si persiste probablemente benigno, continuar seguimiento corto conforme al algoritmo BI-RADS MRI local (habitualmente controles a 6, 12 y 24 meses desde el basal, ajustados a hallazgo y riesgo); tras estabilidad suficiente, reclasificar según criterios vigentes. Si progresa o adquiere rasgos sospechosos, biopsia. No aplicar este calendario a BI-RADS 3 mamográfico/ecográfico ni usar RM para diferir biopsia indicada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM de Muñeca sin y con Contraste Intravenoso",
+    "modality": "MR",
+    "id": "f1a0c00b-0001-4000-8000-000000000003",
+    "body_part": "MUÑECA/MANO",
+    "version": "1.0",
+    "description": "RM de muñeca antes y después de gadolinio IV para caracterización seleccionada de masa, infección, osteomielitis, sinovitis inflamatoria o complicación posquirúrgica. No es protocolo rutinario para dolor crónico, lesión ligamentaria o fractura oculta; no equivale a artro-RM.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM de muñeca [derecha/izquierda] con bobina dedicada, T1 y secuencias sensibles a líquido en planos axial, coronal y sagital; secuencias T1 pre y posgadolinio con supresión grasa en planos apropiados. Indicar pregunta clínica específica (masa, infección, sinovitis, tumor, posoperatorio) y documentar agente/dosis, función renal/riesgo según política local, hora y calidad de administración. Añadir DWI si está disponible y es pertinente. No confundir gadolinio IV con contraste intraarticular de artro-RM.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Alineación y huesos del carpo [ ]; edema medular, erosiones, destrucción cortical o trayecto [ ]; sinovial: engrosamiento y patrón de realce [ ]; tenosinovitis [ ]; masa: localización, dimensiones, señal, realce y relación neurovascular/tendinosa [ ]; colección: dimensiones, pared, realce y restricción si DWI adquirida [ ]; TFCC y ligamentos [ ]; tendones, túnel carpiano y canal de Guyon [ ]; material quirúrgico/artefactos [ ]. Diferenciar inflamación, absceso y tumor con prudencia; no inferir etiología solo por realce.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Proceso focal/inflamatorio/infeccioso/neoplásico [ ], localización, dimensiones y patrón de realce [ ]; signos de osteomielitis/absceso [ ]; sinovitis/tenosinovitis [ ]; limitaciones [ ]. No convertir realce sinovial aislado en diagnóstico etiológico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica, laboratorio y aspiración/cultivo cuando se sospeche artritis séptica o colección accesible. Biopsia/seguimiento según lesión y contexto. Contraste IV no sustituye aspiración ni estudio histológico. No recomendar antibiótico, cirugía o seguimiento fijo automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   }
 ]
