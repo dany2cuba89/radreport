@@ -7,12 +7,14 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 ## Estado global verificado desde los ocho JSON
 
 - Plantillas oficiales distribuidas: **425**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 83; NM 37; PT 3; US 106.
-- Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
+- Distribución: CR 117; CT 64; DX 5; MG 10; MR 83; NM 37; PT 3; US 106.
+- Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
-- UUID con entrada histórica en la auditoría documental: **425/425**. Esto solo demuestra trazabilidad de la revisión inicial por tandas.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **110/425** (PT: 3; DX: 5; NM: 37; CR: 65).ndientes de segunda pasada semántica: **315/425**
-- Validación final independiente completada: **0/425**.ntillas aprobadas para liberación clínica: **0/425**.
+- UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **110/425** (PT: 3; DX: 5; NM: 37; CR: 65).
+- Pendientes de segunda pasada semántica: **315/425**.
+- Validación final independiente completada: **0/425**.
+- Plantillas aprobadas para liberación clínica: **0/425**.
 
 El catálogo distribuido contiene únicamente las 425 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad.
 
