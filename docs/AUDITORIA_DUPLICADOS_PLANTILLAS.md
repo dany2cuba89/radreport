@@ -97,3 +97,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TC cráneo simple + postcontraste vs TC cráneo postcontraste aislada:** no son duplicados exactos: una contempla dos adquisiciones justificadas; la otra solo fase contrastada. Ambas son protocolos seleccionados y no de uso rutinario; evitar doble fase sin indicación.
 - **TC maxilofacial sin contraste vs con contraste:** no duplicadas. Trauma/fractura ósea requiere protocolo sin contraste; infección/masa necesita realce de partes blandas y extensión profunda.
 - **TC maxilofacial contrastada vs TC cuello contrastada:** pueden solaparse anatómicamente, pero la primera se centra en espacios faciales/dentales y la segunda en compartimentos cervicales, niveles ganglionares, vía aérea y espacios profundos del cuello. Ampliar cobertura según pregunta, sin fusionar plantillas.
+
+
+
+## Triage de duplicados — Tanda 193
+
+- **TC articular preoperatoria vs TC de prótesis/complicación:** no duplicadas; planificación ósea preoperatoria requiere medidas específicas por articulación, mientras evaluación de implante requiere interfaz hueso-prótesis, aflojamiento, fractura periprotésica y artefactos.
+- **Enterografía por TC vs TC abdomen-pelvis rutinaria:** no duplicadas; CTE requiere distensión con contraste oral neutro y protocolo de pared intestinal; la TC rutinaria se adapta a urgencia/complicaciones y no reemplaza la sensibilidad de CTE para inflamación sutil.
+- **TC peñascos vs TC cráneo:** no duplicadas; FOV pequeño, alta resolución y planos orientados a anatomía del oído; TC cráneo no sustituye el estudio otológico dedicado.
+- **TC mediastino vs TC tórax convencional:** pueden compartir adquisición, pero la plantilla mediastinal enfoca compartimentos, composición y relaciones de masa; no se justifica duplicar protocolo si una TC tórax adecuada ya responde la pregunta.
+- **TC pelvis con contraste vs TC abdomen-pelvis con contraste:** no duplicadas si la cobertura y la pregunta clínica son diferentes; nunca extrapolar hallazgos a abdomen no incluido. Fase única no implica CTA, CTV ni excretora.
