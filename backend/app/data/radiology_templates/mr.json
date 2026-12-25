@@ -245,32 +245,15 @@
     "id": "bb399104-2010-442b-9989-c0a3625a9996",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Estudio dinámico cine de flujo de LCR, principalmente acueductal; cisternografía para fuga de LCR se informa en plantilla separada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de flujo y cisternografía: secuencias 3D CISS/FIESTA/DRIVE de alta resolución en T2 (cortes sub-milimétricos) en bloque del tronco y acueducto, cine de flujo con gradiente ecoplanar/SSFP cardiac-gateado en plano sagital medio para cuantificar flujo acueductal y de agujeros de Luschka/Magendie, y T1/T2 convencionales."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Acueducto de Silvio permeable [sí/no], flujo anterógrado conservado [sí/no], flujo pulsátil [ml/min] [...]; membrana/estenosis acueductal o tumor tectal [sí/no]. Cuarto ventrículo [mm] y salidas de Luschka-Magendie [permeables/obstruidas]. Cisternas supraselar, prepontina y ambiens con aracnoidocele intrasupraselar [grado] y silla turca vacía [parcial/total]. Ventrículos [mm], transependimario en FLAIR [sí/no]. Senos esfenoidales con líquido/encefalocele [sí/no]. Fosa posterior con Chiari I (tonsilas [mm]) [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hidrocefalia triventricular con [estenosis acueductal/obstrucción de salida] [confirmada/probable]; aracnoidocele intrasupraselar [grado] sin efecto de masa [no]; flujo acueductal [conservado/descendido]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cine de flujo y cisternografía para planificar ventriculostomía endoscópica del tercer ventrículo; cisternografía con contraste intratecal si rinorrea/otorrea; control post-derivación."
-      }
-    },
+    "description": "RM cine de flujo de LCR mediante contraste de fase sincronizado al ciclo cardíaco, habitualmente a través del acueducto de Silvio o unión craneocervical según la pregunta clínica. Complementa la evaluación morfológica en escenarios seleccionados (estenosis acueductal, Chiari/siringomielia, hidrocefalia o control de ventriculostomía). No es cisternografía para localizar fugas ni cuantifica por sí sola la producción global de LCR.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de flujo y cisternografía: secuencias 3D CISS/FIESTA/DRIVE de alta resolución en T2 (cortes sub-milimétricos) en bloque del tronco y acueducto, cine de flujo con gradiente ecoplanar/SSFP cardiac-gateado en plano sagital medio para cuantificar flujo acueductal y de agujeros de Luschka/Magendie, y T1/T2 convencionales.",
+        "placeholder": "RM cerebral/craneocervical según indicación, con secuencias anatómicas T1/T2 y secuencia cine de contraste de fase (PC-MRI) sincronizada por ECG o pulso. Indicar sitio y orientación del plano de medición (perpendicular al flujo), VENC, resolución temporal/espacial y calidad técnica; describir si se adquirió en acueducto, foramen magno o estoma de ventriculostomía. Añadir 3D T2 de alta resolución si se requiere anatomía de cisternas/obstrucción. No incluir contraste IV ni intratecal de rutina. No afirmar mediciones en Luschka/Magendie ni cisternografía si no se realizaron.",
         "order": 0
       },
       {
@@ -278,7 +261,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Acueducto de Silvio permeable [sí/no], flujo anterógrado conservado [sí/no], flujo pulsátil [ml/min] [...]; membrana/estenosis acueductal o tumor tectal [sí/no]. Cuarto ventrículo [mm] y salidas de Luschka-Magendie [permeables/obstruidas]. Cisternas supraselar, prepontina y ambiens con aracnoidocele intrasupraselar [grado] y silla turca vacía [parcial/total]. Ventrículos [mm], transependimario en FLAIR [sí/no]. Senos esfenoidales con líquido/encefalocele [sí/no]. Fosa posterior con Chiari I (tonsilas [mm]) [...].",
+        "placeholder": "Describir anatomía y calibre del acueducto, morfología ventricular, espacios subaracnoideos y unión craneocervical según cobertura. En cine PC: patrón bidireccional/pulsátil, presencia de flujo detectable, aliasing, artefactos y curva/valores cuantitativos solo si la adquisición y posprocesamiento son técnicamente válidos; consignar velocidad pico sistólica/diastólica y volumen sistólico si medidos, con localización. Señalar limitaciones por plano no perpendicular, VENC inadecuado, turbulencia o movimiento. No aplicar umbrales universales ni concluir permeabilidad funcional absoluta por una curva aislada.",
         "order": 1
       },
       {
@@ -286,7 +269,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hidrocefalia triventricular con [estenosis acueductal/obstrucción de salida] [confirmada/probable]; aracnoidocele intrasupraselar [grado] sin efecto de masa [no]; flujo acueductal [conservado/descendido].",
+        "placeholder": "Hallazgos morfológicos [describir] y evaluación cine de flujo [conservada/alterada/no concluyente] en [sitio]. Interpretar como información funcional complementaria; no diagnosticar hidrocefalia ni predecir respuesta a derivación/ETV únicamente por parámetros de flujo.",
         "order": 2
       },
       {
@@ -294,7 +277,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cine de flujo y cisternografía para planificar ventriculostomía endoscópica del tercer ventrículo; cisternografía con contraste intratecal si rinorrea/otorrea; control post-derivación.",
+        "placeholder": "Correlacionar con clínica y morfología convencional. En sospecha de hidrocefalia normotensiva, la selección para prueba de drenaje o derivación requiere valoración clínica multidisciplinaria; flujo acueductal aislado no selecciona pacientes. Cisternografía para fuga de LCR es otro procedimiento y requiere indicación/protocolo separado. Para seguimiento de ventriculostomía, comparar técnica y sitio de medición.",
         "order": 3
       }
     ],
@@ -310,32 +293,15 @@
     "id": "c1554187-3913-4a39-8cd6-8e7b2e15c213",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Protocolo Demencia / Atrofia (Volumetría hipocampo)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN cerebral protocolo demencia: 3D T1 MPRAGE/IR-SPGR isotrópico volumétrico para reformateo sagital, coronal y axial y volumetría hipocampal y cortical; T2 y FLAIR axial, DWI y SWI; opciones de espesor cortical y morfometría automatizada (FreeSurfer/volBrain). Angio-RM de troncos si componente vascular."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Atrofia cortical generalizada [leve/moderada/severa] con predominio [frontal/temporal/parietal/postcentral]; escala MTA bilateral [grado 0-4] y atrofia cortical global [GCA]; atrofia parietotemporal [sí/no], signo del surco [...]. Volumen hipocampal y parahipocampal [mL/mm3] [normal/límite/bajo] con asimetría [...]. Pérdida de señal del claustro [...]; ventrículos laterales [mm], índice de Evans [%]. Leucoaraiosis Fazekas [grado], infartos lacunares [n], microhemorragias en SWI [n]. Sin lesión expansiva ni hidrocefalia obstructiva [...]; realce patológico [no/sí]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Atrofia cerebral con patrón [temporal-mesial compatible con enfermedad de Alzheimer; frontotemporal; mixta]; MTA [grado] en rango [leve/moderado/avanzado] para edad; microangiopatía Fazekas [grado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación neuropsicológica y del perfil de demencia; valorar hidrocefalia normotensiva si Evans >0,3 con desproporción; control con RMN anual en demencia rápidamente progresiva; considerar PET-FDG/amiloide y biomarcadores en LCR."
-      }
-    },
+    "description": "RM cerebral estructural en evaluación de deterioro cognitivo/demencia, para excluir causas estructurales y caracterizar patrones de atrofia y enfermedad vascular. Puede incluir escalas visuales (MTA, GCA, Fazekas); volumetría automatizada solo cuando exista software validado, referencias normativas apropiadas y control de calidad. Los patrones no establecen por sí solos etiología molecular.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN cerebral protocolo demencia: 3D T1 MPRAGE/IR-SPGR isotrópico volumétrico para reformateo sagital, coronal y axial y volumetría hipocampal y cortical; T2 y FLAIR axial, DWI y SWI; opciones de espesor cortical y morfometría automatizada (FreeSurfer/volBrain). Angio-RM de troncos si componente vascular.",
+        "placeholder": "RM cerebral preferentemente sin contraste IV salvo sospecha de lesión, inflamación, infección, neoplasia u otra indicación. Secuencias estructurales: 3D T1 isotrópica (o T1 multiplanar), T2, FLAIR, DWI/ADC y GRE/SWI; plano coronal útil para lóbulo temporal medial. Registrar cobertura, calidad, movimiento, comparación y si se realizó volumetría automatizada (software/versión y disponibilidad de normas ajustadas por edad/sexo). Angio-RM solo si hay pregunta vascular específica; no es parte rutinaria del protocolo.",
         "order": 0
       },
       {
@@ -343,7 +309,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Atrofia cortical generalizada [leve/moderada/severa] con predominio [frontal/temporal/parietal/postcentral]; escala MTA bilateral [grado 0-4] y atrofia cortical global [GCA]; atrofia parietotemporal [sí/no], signo del surco [...]. Volumen hipocampal y parahipocampal [mL/mm3] [normal/límite/bajo] con asimetría [...]. Pérdida de señal del claustro [...]; ventrículos laterales [mm], índice de Evans [%]. Leucoaraiosis Fazekas [grado], infartos lacunares [n], microhemorragias en SWI [n]. Sin lesión expansiva ni hidrocefalia obstructiva [...]; realce patológico [no/sí].",
+        "placeholder": "Describir atrofia global y regional con distribución y asimetría, incluyendo MTA derecha/izquierda y GCA cuando se utilicen escalas, considerando edad; no equiparar puntuación con diagnóstico etiológico. Valorar atrofia parietal/frontal/temporal, ventrículos y patrón de surcos; enfermedad de pequeño vaso (Fazekas si apropiado), infartos, microhemorragias, siderosis, hidrocefalia u otras lesiones estructurales. Si hay volumetría, consignar método, unidades, percentil o z-score y base normativa; no inventar medidas ni interpretar sin control de calidad. Evitar marcadores inespecíficos como pérdida de señal del claustro.",
         "order": 1
       },
       {
@@ -351,7 +317,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Atrofia cerebral con patrón [temporal-mesial compatible con enfermedad de Alzheimer; frontotemporal; mixta]; MTA [grado] en rango [leve/moderado/avanzado] para edad; microangiopatía Fazekas [grado].",
+        "placeholder": "Resumir patrón de atrofia [global/regional], escalas aplicadas y carga vascular/lesiones estructurales. Usar lenguaje probabilístico (patrón que puede asociarse con...) y correlación clínica; no diagnosticar Alzheimer, demencia frontotemporal ni etiología específica solo por morfología. Indicar limitaciones y hallazgos que requieren evaluación adicional.",
         "order": 2
       },
       {
@@ -359,7 +325,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación neuropsicológica y del perfil de demencia; valorar hidrocefalia normotensiva si Evans >0,3 con desproporción; control con RMN anual en demencia rápidamente progresiva; considerar PET-FDG/amiloide y biomarcadores en LCR.",
+        "placeholder": "Correlacionar con evaluación clínica/neuropsicológica y antecedentes. Considerar biomarcadores o PET solo cuando la pregunta clínica y guías de evaluación lo justifiquen; no recomendar PET amiloide/FDG ni RM anual de rutina. Si hay sospecha de hidrocefalia normotensiva, valorar patrón DESH/ángulo calloso y correlación clínica; no usar índice de Evans aislado como criterio diagnóstico.",
         "order": 3
       }
     ],
@@ -375,32 +341,15 @@
     "id": "51c52205-3e95-4d0d-a329-d997d128b8b5",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Protocolo Epilepsia (Hipocampo, T2 coronal oblicuo, FLAIR, DWI)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN protocolo epilepsia: T1 3D isotrópico volumétrico, T2 coronal oblicuo orientado perpendicular al eje longitudinal del hipocampo (cortes de 2-3 mm), FLAIR coronal de alta resolución, DWI/ADC y GRE/SWI; opcional secuencia con contraste IV y 3D T1 poscontraste. Planos axial y sagital oblicuos paralelos al plano AC-PC."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hipocampo derecho/izquierdo con tamaño y señal T2/FLAIR [normal/hiperintenso] y pérdida de la arquitectura laminar/colapso del asta temporal [grado]; asimetría de volumen [%] y rotación [sí/no]; esclerosis mesial [grado I-IV]. Corteza: malformación cortical del desarrollo, heterotopía nodular, polimicrogiria o displasia en [región/lóbulo] [no/sí]. Esclerosis tuberosa, hamartoma, cavernoma con hemosiderina en SWI [...]; lesión temporal/extrahipocampal de bajo grado [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Esclerosis mesial hipocampal [grado] [derecha/izquierda]; sin lesión epileptógena estructural extrahipocampal [no valorable/confirmada]; hallazgo [displasia cortical/cavernoma/MCD] [...]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Comité de cirugía de epilepsia y video-EEG; RMN de alta resolución repetida y correlación anatomopatológica en esclerosis mesial; secuencia con contraste si hay lesión atípica; evitar conclusiones en RMN no dedicada."
-      }
-    },
+    "description": "RM cerebral de alta resolución para evaluación de epilepsia, con protocolo estructural HARNESS-MRI de ILAE cuando esté disponible. Evalúa esclerosis hipocampal y lesiones epileptógenas estructurales; la indicación de contraste depende de sospecha de tumor, infección, inflamación o lesión vascular.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN protocolo epilepsia: T1 3D isotrópico volumétrico, T2 coronal oblicuo orientado perpendicular al eje longitudinal del hipocampo (cortes de 2-3 mm), FLAIR coronal de alta resolución, DWI/ADC y GRE/SWI; opcional secuencia con contraste IV y 3D T1 poscontraste. Planos axial y sagital oblicuos paralelos al plano AC-PC.",
+        "placeholder": "Protocolo HARNESS-MRI: T1 3D isotrópico de alta resolución, FLAIR 3D isotrópico y T2 2D coronal de alta resolución perpendicular al eje longitudinal hipocampal. Añadir DWI/ADC y SWI/GRE según contexto y protocolo local. Registrar campo magnético, resolución, movimiento y limitaciones; contraste IV no es rutinario, se añade ante lesión sospechosa o indicación clínica. Evitar imponer angulaciones AC-PC no pertinentes a las secuencias HARNESS.",
         "order": 0
       },
       {
@@ -408,7 +357,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hipocampo derecho/izquierdo con tamaño y señal T2/FLAIR [normal/hiperintenso] y pérdida de la arquitectura laminar/colapso del asta temporal [grado]; asimetría de volumen [%] y rotación [sí/no]; esclerosis mesial [grado I-IV]. Corteza: malformación cortical del desarrollo, heterotopía nodular, polimicrogiria o displasia en [región/lóbulo] [no/sí]. Esclerosis tuberosa, hamartoma, cavernoma con hemosiderina en SWI [...]; lesión temporal/extrahipocampal de bajo grado [...].",
+        "placeholder": "Evaluar simetría, volumen, señal y arquitectura interna de ambos hipocampos; alteración de señal T2/FLAIR, pérdida de digitaciones y atrofia compatibles con esclerosis hipocampal solo si se cumplen criterios. Revisar sistemáticamente corteza para displasia cortical, heterotopías, polimicrogiria, gliosis, secuelas, cavernomas y tumores; describir localización y correlato en todas las secuencias. Señalar asimetrías, artefactos y lesiones no concluyentes. No asignar grados I-IV no estandarizados ni confirmar lateralidad epileptógena sin correlación electroclínica.",
         "order": 1
       },
       {
@@ -416,7 +365,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esclerosis mesial hipocampal [grado] [derecha/izquierda]; sin lesión epileptógena estructural extrahipocampal [no valorable/confirmada]; hallazgo [displasia cortical/cavernoma/MCD] [...].",
+        "placeholder": "[Lesión estructural epileptógena identificada / sin lesión estructural identificable / estudio limitado], con localización y características. Si hay hallazgos hipocampales, describirlos sin inferir foco clínico exclusivo. Diferenciar hallazgo incidental de lesión potencialmente relacionada con epilepsia.",
         "order": 2
       },
       {
@@ -424,7 +373,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comité de cirugía de epilepsia y video-EEG; RMN de alta resolución repetida y correlación anatomopatológica en esclerosis mesial; secuencia con contraste si hay lesión atípica; evitar conclusiones en RMN no dedicada.",
+        "placeholder": "Correlacionar con semiología, EEG/video-EEG y lateralización clínica; discutir en equipo de epilepsia si se evalúa cirugía. Si el estudio previo fue negativo o no dedicado y persiste sospecha, considerar protocolo HARNESS optimizado y revisión por neurorradiología. Contraste solo si la lesión o contexto lo justifican; no recomendar repetición ni anatomía patológica automáticamente.",
         "order": 3
       }
     ],
@@ -440,32 +389,15 @@
     "id": "b04a19ef-8738-423f-a416-57b2ff9d0938",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Protocolo Esclerosis Múltiple (McDonald, médula cervical/dorsal)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de esclerosis múltiple protocolo McDonald: T2/FLAIR sagital (3D) y axial de cráneo, T1 3D pre y post-gadolinio (0,1 mmol/kg), DWI; opcional T1 con realce en fosa posterior; médula espinal con STIR sagital, T2 sagital cervical-dorsal y axiales en niveles lesionales. Cobertura de cuerpos callosos en plano sagital."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Lesiones T2/FLAIR hiperintensas [n] supratentoriales periventriculares/yuxtacorticales y [n] infratentoriales; lesión de cuerpo calloso (dedos de Dawson) [sí/no]. Lesiones con captación nodular/abierta (Gad+) [n] en [localización]; T1 hipointenso (agujeros negros) [n]. Médula cervical/dorsal: lesiones cortas [mm], [n], en [dorsal/lateral], realce [sí/no]; sin mielopatía longitudinal extensa. Criterios McDonald 2017: diseminación en espacio [sí/no] y en tiempo [sí/no] con lesiones activas y antiguas sintomáticas [...]. Diagnóstico alternativo (NMOSD/MOGAD: área postrema, nervio óptico) [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Enfermedad desmielinizante tipo esclerosis múltiple con diseminación en espacio y tiempo [cumplidos/no]; [n] lesiones totales y [n] activas; [criterios McDonald 2017 para EMRR/EMSP]; sin datos de NMOSD [no valorable]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Comparar con estudios previos usando protocolo y técnica comparables; documentar actividad nueva o realce cuando se evalúe. El intervalo de RM de seguimiento y la decisión de tratamiento modificador corresponden al equipo de neurología según curso clínico, terapia y guías vigentes; no fijar 6–12 meses de forma automática."
-      }
-    },
+    "description": "RM de encéfalo y, cuando esté indicado, médula espinal para sospecha, diagnóstico o seguimiento de enfermedad desmielinizante. Debe describir distribución, morfología y actividad de lesiones; los criterios diagnósticos McDonald 2024 requieren integración clínica y biomarcadores, no se asignan por imagen aislada.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de esclerosis múltiple protocolo McDonald: T2/FLAIR sagital (3D) y axial de cráneo, T1 3D pre y post-gadolinio (0,1 mmol/kg), DWI; opcional T1 con realce en fosa posterior; médula espinal con STIR sagital, T2 sagital cervical-dorsal y axiales en niveles lesionales. Cobertura de cuerpos callosos en plano sagital.",
+        "placeholder": "RM cerebral con T2/FLAIR (preferiblemente 3D), T1, DWI/ADC y secuencias sensibles a susceptibilidad según protocolo; T1 post-gadolinio cuando se requiera evaluar actividad inflamatoria o diagnóstico diferencial. Añadir médula cervical/torácica según síntomas, sospecha o evaluación basal; secuencias sagitales T2/STIR y axiales dirigidas a lesiones. Considerar nervio óptico con protocolo dedicado si hay sospecha de neuritis óptica. Registrar contraste, dosis según política local, cobertura, equipo, secuencias y comparación. No imponer gadolinio a cada control.",
         "order": 0
       },
       {
@@ -473,7 +405,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesiones T2/FLAIR hiperintensas [n] supratentoriales periventriculares/yuxtacorticales y [n] infratentoriales; lesión de cuerpo calloso (dedos de Dawson) [sí/no]. Lesiones con captación nodular/abierta (Gad+) [n] en [localización]; T1 hipointenso (agujeros negros) [n]. Médula cervical/dorsal: lesiones cortas [mm], [n], en [dorsal/lateral], realce [sí/no]; sin mielopatía longitudinal extensa. Criterios McDonald 2017: diseminación en espacio [sí/no] y en tiempo [sí/no] con lesiones activas y antiguas sintomáticas [...]. Diagnóstico alternativo (NMOSD/MOGAD: área postrema, nervio óptico) [...].",
+        "placeholder": "Describir número y localización de lesiones T2/FLAIR (periventricular, cortical/yuxtacortical, infratentorial, médula y nervio óptico si estudiado), morfología, orientación, tamaño y cambios respecto a previos. Registrar lesiones nuevas/aumentadas y realce solo si contraste fue administrado. Evaluar lesiones medulares, longitud y nivel; diferenciales como NMOSD/MOGAD según patrón, sin concluir etiología. Si se adquirieron secuencias específicas, describir signo de vena central o lesiones con borde paramagnético; no afirmar que se evaluaron si no se obtuvieron.",
         "order": 1
       },
       {
@@ -481,7 +413,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enfermedad desmielinizante tipo esclerosis múltiple con diseminación en espacio y tiempo [cumplidos/no]; [n] lesiones totales y [n] activas; [criterios McDonald 2017 para EMRR/EMSP]; sin datos de NMOSD [no valorable].",
+        "placeholder": "Describir carga lesional y distribución compatible o no con enfermedad desmielinizante, actividad por lesiones nuevas o realzadas y afectación medular/óptica cuando evaluadas. No declarar cumplidos criterios McDonald ni subtipo clínico EMRR/EMSP desde el informe radiológico aislado. Citar limitaciones y diagnósticos alternativos pertinentes.",
         "order": 2
       },
       {
@@ -489,7 +421,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar con estudios previos usando protocolo y técnica comparables; documentar actividad nueva o realce cuando se evalúe. El intervalo de RM de seguimiento y la decisión de tratamiento modificador corresponden al equipo de neurología según curso clínico, terapia y guías vigentes; no fijar 6–12 meses de forma automática.",
+        "placeholder": "Comparar con estudios previos técnicamente comparables y comunicar lesiones nuevas relevantes. La aplicación de criterios McDonald 2024 y el diagnóstico diferencial requieren integración por neurología con historia clínica, examen, LCR y biomarcadores disponibles. La frecuencia de seguimiento y uso de contraste se individualizan; no fijar intervalos automáticos.",
         "order": 3
       }
     ],
@@ -505,32 +437,15 @@
     "id": "a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Protocolo Tumor (Perfusion, Espectroscopía, DWI, Post-contraste)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN oncológica cerebral: T1 pre/post gadolinio 3D isotrópico, T2/FLAIR, DWI/ADC, SWI, perfusión por RMN (DSC T2* o DCE T1) y 1H-MRS de voxel único/multivoxel en lesión y tejido normal contralateral; opcional T2 mapping y permeabilidad. Cortes axiales, coronales y sagitales."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Lesión [mm] en [lóbulo/región] con realce [homogéneo/anular/nodular/necrosis central] [sí/no], pared [mm], quiste/necrosis [%], edema perilesional [mm] y efecto de masa con herniación [subfalcina/uncal], desplazamiento de línea media [mm]. DWI: restricción en pared/nódulo [sí/no], ADC [valor]. Perfusión: rCBV normalizado [valor] en tejido tumoral vs [valor] en sustancia blanca; aumento de Ktrans [...]. MRS: Cho/NAA [valor], lactato/lípidos [presente], colina elevada [sí/no]. Hemicerebro contralateral [...]; fosa posterior y realce leptomeníngeo [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Neoplasia glial de [alto/bajo grado] [sugerente de glioblastoma IDH silvestre vs glioma IDH mutante] con rCBV [valor] y signos de [neovascularización/necrosis]; sin metástasis múltiples [sí/no]; efecto de masa con herniación [...]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con histología, tratamiento, estado molecular y estudios previos. La selección de sitio de biopsia, comité neurooncológico y momento de RM de seguimiento dependen del caso y del protocolo terapéutico; no inferir biopsia del mayor rCBV ni imponer un control universal a 6–8 semanas."
-      }
-    },
+    "description": "RM cerebral para caracterización inicial o seguimiento de tumor intracraneal, con protocolo anatómico pre y postcontraste. DWI/ADC, perfusión (DSC/DCE/ASL) y espectroscopia son complementos según pregunta clínica, tumor, tratamiento, disponibilidad y protocolo; no son obligatorios en todos los tumores.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN oncológica cerebral: T1 pre/post gadolinio 3D isotrópico, T2/FLAIR, DWI/ADC, SWI, perfusión por RMN (DSC T2* o DCE T1) y 1H-MRS de voxel único/multivoxel en lesión y tejido normal contralateral; opcional T2 mapping y permeabilidad. Cortes axiales, coronales y sagitales.",
+        "placeholder": "Protocolo anatómico: T1 precontraste, T2, FLAIR, DWI/ADC y T1 3D post-gadolinio con parámetros comparables a estudios previos. Registrar agente/dosis de contraste, equipo/campo, secuencias, cobertura y limitaciones. Añadir SWI/GRE para sangre/calcificación; perfusión (DSC/DCE/ASL) o espectroscopia 1H solo cuando estén indicadas y técnicamente disponibles; especificar técnica, parámetros y región de interés. En seguimiento, mantener el mismo equipo/protocolo cuando sea posible. No tratar DSC, DCE y ASL como intercambiables.",
         "order": 0
       },
       {
@@ -538,7 +453,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [mm] en [lóbulo/región] con realce [homogéneo/anular/nodular/necrosis central] [sí/no], pared [mm], quiste/necrosis [%], edema perilesional [mm] y efecto de masa con herniación [subfalcina/uncal], desplazamiento de línea media [mm]. DWI: restricción en pared/nódulo [sí/no], ADC [valor]. Perfusión: rCBV normalizado [valor] en tejido tumoral vs [valor] en sustancia blanca; aumento de Ktrans [...]. MRS: Cho/NAA [valor], lactato/lípidos [presente], colina elevada [sí/no]. Hemicerebro contralateral [...]; fosa posterior y realce leptomeníngeo [...].",
+        "placeholder": "Localizar y medir lesiones con método reproducible (diámetros, plano/serie y realce); describir componente sólido/quístico/necrótico, edema, efecto de masa, herniación y estructuras críticas. Diferenciar realce de alteración T2/FLAIR no realzante; describir restricción DWI/ADC, hemorragia y diseminación leptomeníngea si presente. Si perfusión se realizó, indicar método, rCBV/CBF u otros parámetros, referencia y limitaciones por fuga/artefacto; si espectroscopia, describir voxel, calidad, metabolitos y limitaciones. No asignar grado tumoral, IDH, 1p/19q ni histología por imagen.",
         "order": 1
       },
       {
@@ -546,7 +461,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Neoplasia glial de [alto/bajo grado] [sugerente de glioblastoma IDH silvestre vs glioma IDH mutante] con rCBV [valor] y signos de [neovascularización/necrosis]; sin metástasis múltiples [sí/no]; efecto de masa con herniación [...].",
+        "placeholder": "Caracterización y extensión de lesión [localización/tamaño], con cambios respecto a previos [estable/progresión/respuesta/indeterminado] según criterios apropiados al tumor y contexto terapéutico. Los hallazgos avanzados de perfusión/espectroscopia son complementarios y no sustituyen histología/molecular. No diagnosticar glioblastoma IDH-wildtype ni glioma IDH-mutante a partir de rCBV o Cho/NAA.",
         "order": 2
       },
       {
@@ -554,7 +469,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con histología, tratamiento, estado molecular y estudios previos. La selección de sitio de biopsia, comité neurooncológico y momento de RM de seguimiento dependen del caso y del protocolo terapéutico; no inferir biopsia del mayor rCBV ni imponer un control universal a 6–8 semanas.",
+        "placeholder": "Correlacionar con histopatología, perfil molecular, tratamiento y evolución. Para gliomas, utilizar protocolo y criterios de respuesta apropiados (p. ej., RANO 2.0 cuando corresponda) y comparación estandarizada; considerar perfusión/espectroscopia como complementos, no como criterios únicos. Recomendación de biopsia, sitio de muestreo y calendario de control corresponde a equipo multidisciplinario.",
         "order": 3
       }
     ],
