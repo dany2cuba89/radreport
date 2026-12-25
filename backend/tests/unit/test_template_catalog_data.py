@@ -496,6 +496,37 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
     assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
 
 
+def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    mpi_1d = by_id["6faa8471-71a6-4a78-912c-ca2cb23c1fdc"]
+    mpi_2d = by_id["5095d0fa-109b-4c5d-a8c9-0a20fc2fcf0f"]
+    muga_stress = by_id["b9d8ded0-c916-45ed-896c-7772a8bde803"]
+    muga_oncology = by_id["96105748-052c-4a31-96a0-04267577b17a"]
+    amyloid = by_id["f1a0c009-0001-4000-8000-000000000001"]
+    viability = by_id["f1a0c009-0001-4000-8000-000000000002"]
+
+    assert "1 día" in mpi_1d["name"].lower() and "2 días" in mpi_2d["name"].lower()
+    assert "no existe comparación de reposo" in mpi_1d["sections"][1]["placeholder"].lower()
+    assert "dos días" in mpi_2d["sections"][0]["placeholder"].lower()
+    assert "no describir defectos de perfusión" in muga_stress["sections"][0]["placeholder"].lower()
+    assert "cmr no está disponible" in muga_oncology["sections"][0]["placeholder"].lower()
+    assert "safety" not in amyloid["description"].lower()
+    assert "spectrum" not in amyloid["description"].lower()
+    assert "spectrum" not in amyloid["sections"][2]["placeholder"].lower()
+    assert "spectrum" not in amyloid["sections"][3]["placeholder"].lower()
+    assert "spectrum" not in viability["description"].lower()
+    assert "perfusión en reposo es necesaria" in viability["sections"][0]["placeholder"].lower()
+    assert "no equiparar viabilidad demostrada" in viability["sections"][2]["placeholder"].lower()
+
+    amyloid_text = " ".join(section["placeholder"] for section in amyloid["sections"]).lower()
+    assert "spectrum" not in amyloid_text
+    assert "sestamibi" not in amyloid_text
+    assert "suspend" not in amyloid_text
+    assert "systolic" not in amyloid_text
+    assert "sólo permite diagnóstico no invasivo" in amyloid["sections"][2]["placeholder"].lower()
+    assert "inmunofijación sérica y urinaria" in amyloid["sections"][3]["placeholder"].lower()
+
+
 def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     prrt = by_id["f1a0c007-0001-4000-8000-000000000006"]
