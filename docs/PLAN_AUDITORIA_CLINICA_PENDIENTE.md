@@ -31,13 +31,16 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 **Ninguno en el inventario individual actual.** Esto no impide que una auditoría posterior encuentre errores nuevos ni sustituye revisión por especialistas responsables.
 
-## Pendientes técnicos y de integración
+## Estado técnico y pendientes de integración
 
-- Ejecutar `pytest` del backend y pruebas de catálogo. Se añadió `backend/tests/unit/test_template_catalog_data.py` para verificar los ocho JSON, UUID únicos, secciones/orden/required/placeholders, conteos 380/148 y guardrails clínicos de Tanda 88; todavía no se ha ejecutado.
-- Ejecutar build del frontend/backend según el proyecto.
-- Ejecutar pruebas de integración del selector y resolución de UUID históricos.
-- Verificar migración Alembic en entorno de prueba.
-- Revisar CI y resultados de workflows de GitHub Actions.
+- **CI GitHub Actions #31: aprobado** en el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`.
+- Frontend TypeScript + Vite build: correcto.
+- Backend: 252 pruebas pasadas, 44 omitidas, 0 fallidas.
+- Catálogo: 528 definiciones (380 activas, 148 inactivas), ocho modalidades, UUID únicos y secciones válidas.
+- Python compileall: correcto; grafo Alembic (`heads`/`history`): correcto.
+- Pendiente: prueba real de upgrade/downgrade Alembic contra PostgreSQL temporal; CI solo inspecciona el grafo.
+- Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
+- Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha ejecutado merge ni despliegue.
 
 ## Reglas para mantener el inventario
