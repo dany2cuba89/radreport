@@ -240,6 +240,8 @@ def test_tanda_103_separates_pedal_and_intranodal_lymphangiography():
     assert "plantilla paraguas histórica retirada" in retired["description"].lower()
     assert pedal["name"] == "Linfangiografía Transpedal Convencional (Canulación de Linfáticos del Pie)"
     assert intranodal["name"] == "Linfangiografía Intranodal Ecoguiada (Punción Ganglionar)"
+    assert pedal["id"] != intranodal["id"]
+    assert pedal["body_part"] == intranodal["body_part"] == "LINFÁTICOS"
 
     pedal_text = " ".join(section["placeholder"] for section in pedal["sections"]).lower()
     nodal_text = " ".join(section["placeholder"] for section in intranodal["sections"]).lower()
