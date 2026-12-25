@@ -1530,14 +1530,14 @@
     "id": "d73d55b1-bad1-4723-8999-5876b372e71f",
     "body_part": "PARTES BLANDAS CUELLO",
     "version": "1.0",
-    "description": "Ecografía dirigida de masas superficiales cervicales y cadenas ganglionares. No sustituye TC/RM con contraste en masas adultas persistentes o de alto riesgo, ni Doppler carotídeo/yugular para preguntas vasculares.",
+    "description": "Ecografía focal de una masa/lesión palpable de partes blandas cervicales y de los ganglios regionales pertinentes. No equivale a un mapeo ganglionar oncológico bilateral sistemático por niveles II–VI (plantilla dedicada), ni sustituye TC/RM en masas adultas persistentes/de alto riesgo.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Región/lado y marcador palpable [ ]; duración/crecimiento/síntomas y antecedentes oncológicos/infecciosos [ ]. Sonda lineal alta frecuencia; barrido transversal/longitudinal y mapeo por nivel ganglionar I-VI (VII si accesible/indicado), triángulos y compartimento anatómico. Evaluar masa y estructuras de origen (ganglio, glándula, tejido subcutáneo, músculo); Doppler color/power según vascularidad. Documentar extensión y limitaciones, especialmente espacios profundos.",
+        "placeholder": "Región/lado y marcador palpable [ ]; duración/crecimiento/síntomas y antecedentes [ ]. Sonda lineal alta frecuencia; barrido focal de lesión y compartimento anatómico; documentar nivel cervical y cadenas ganglionares regionales relevantes a la lesión. Ampliar solo si la indicación lo requiere. Doppler color/power según vascularidad. No es un mapeo ganglionar oncológico completo; para survey bilateral por niveles II–VI utilizar plantilla dedicada. Registrar limitaciones/espacios profundos.",
         "order": 0
       },
       {
@@ -1545,7 +1545,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa [origen probable/compartimento], nivel/lado, dimensiones 3D, composición sólida/quística/mixta, márgenes, relación con glándulas/músculos/vasos [ ]. Ganglios por nivel [ ], eje corto y largo, forma, hilio, grosor/heterogeneidad cortical, necrosis/quistes, calcificaciones y patrón vascular [ ]. Interpretar morfología en conjunto; tamaño aislado no determina malignidad. Documentar extensión y limitaciones.",
+        "placeholder": "Masa [origen probable/compartimento], nivel/lado, dimensiones 3D, composición sólida/quística/mixta, márgenes, relación con glándulas/músculos/vasos [ ]. Ganglios regionales pertinentes [nivel/lado, eje corto/largo, forma, hilio, corteza, necrosis/quistes, calcificaciones y patrón vascular]. Morfología en conjunto; tamaño aislado no determina malignidad. Documentar estructuras/áreas no exploradas y limitaciones.",
         "order": 1
       },
       {
@@ -1553,7 +1553,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía cervical: [masa/quiste/adenopatía/colección/estudio sin lesión superficial identificada], localización por nivel y características [ ]; clasificación descriptiva [benigna/reactiva, indeterminada o sospechosa] con fundamento [ ]. Limitaciones [ ].",
+        "placeholder": "Ecografía focal cervical: [masa/quiste/colección/adenopatía regional/estudio sin lesión identificada], localización por nivel y características [ ]; clasificación descriptiva [benigna/reactiva, indeterminada o sospechosa] con fundamento [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
