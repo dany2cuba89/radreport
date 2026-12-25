@@ -197,3 +197,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **RM cadera nativa vs artro-RM:** no duplicadas; la primera no incluye inyección intraarticular. La elección depende de la sospecha y de la pregunta labral/cartilaginosa; no presentar como equivalentes universales.
 - **RM cerebral de ictus vs RM cerebral rutinaria:** no duplicadas; protocolo abreviado urgente prioriza DWI/ADC, FLAIR y SWI/GRE y no debe retrasar reperfusión. MRA/PWI se agregan solo si la decisión clínica lo requiere.
 - **Defaults retirados:** ATM, cadera e ictus tenían textos que presuponían normalidad o conducta. Se dejan campos vacíos y placeholders específicos; MRCP y mandíbula también quedan sin defaults.
+
+
+## Triage de duplicados — Tanda 205 (RM cerebral especializada)
+
+- **Cine de flujo LCR vs cisternografía:** procedimientos distintos. PC-MRI evalúa movimiento pulsátil en un plano/sitio; cisternografía localiza fuga y no se debe incluir como secuencia del cine LCR.
+- **Demencia vs RM cerebral rutinaria:** comparten núcleo estructural (T1/T2/FLAIR/DWI/SWI), pero la plantilla de demencia aporta escalas y patrón de atrofia. La volumetría automatizada es opcional y depende de herramientas/normas; no justifica protocolo anatómico completamente separado si el sistema permite variante de indicación.
+- **Epilepsia vs RM cerebral rutinaria:** protocolo HARNESS añade alta resolución y orientación T2 hipocampal; es una variante especializada legítima, no duplicado. El núcleo 3D permite reformateo multiplanar.
+- **Esclerosis múltiple vs RM cerebral rutinaria:** variante legítima por distribución lesional, médula y posible nervio óptico; criterios diagnósticos actualizados a McDonald 2024. No confundir con plantilla de seguimiento rutinario si ya existe una dedicada.
+- **Tumor vs RM cerebral con/sin contraste:** posible solapamiento de protocolo anatómico; la plantilla tumoral debe ser una variante para caracterización/seguimiento y avanzadas opcionales, no exigir perfusión y MRS en todos los casos. Revisar las otras plantillas de tumor y RM con contraste en tanda futura antes de decidir consolidación.
+- **Hallazgos no sustentados retirados:** flujos LCR cuantificados sin adquisición validada; pérdida de señal del claustro; escala esclerosis mesial I-IV; McDonald 2017; inferencia de subtipo molecular tumoral por perfusión/espectroscopia.
