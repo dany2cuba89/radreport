@@ -2885,32 +2885,15 @@
     "id": "f1a0c002-0001-4000-8000-000000000009",
     "body_part": "PELVIS GINECOLÓGICA",
     "version": "1.0",
-    "description": "Protocolo dedicado a detección, mapeo y extensión de endometriosis, incluida enfermedad profunda y planificación quirúrgica; no mezcla estadificación oncológica ni caracterización genérica de miomas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM pélvica dedicada con bobina multicanal. T2 de alta resolución multiplanar (sagital, axial y oblicuos según órganos), T1 y T1 con supresión grasa/Dixon, DWI/ADC cuando útil; contraste solo si existe indicación adicional o masa indeterminada. Preparación y antiperistáltico según protocolo local, vejiga moderadamente llena; gel vaginal/rectal solo si protocolo e indicación lo justifican. Registrar ciclo/terapia hormonal si relevante, cirugía previa y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir compartimentos anterior, medio y posterior; útero/adenomiosis, ovarios/endometriomas, ligamentos uterosacros, torus uterino, tabique rectovaginal, vagina, fondo de saco, rectosigmoides, ciego/íleon si incluidos, vejiga, uréteres y pared pélvica/nervios. Para lesiones intestinales: segmento, distancia al margen anal si pertinente, longitud, espesor, profundidad, circunferencia y estenosis. Adherencias, obliteración del fondo de saco, hidronefrosis y endometriosis extrapelviana solo si cubierta."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Mapa de endometriosis [ausente / superficial no valorable con certeza / profunda], con sitios y extensión por compartimento. Endometrioma [lado, tamaño]. Compromiso intestinal/urinario [sitio y grado]. Hallazgos y limitaciones explícitos; no excluir enfermedad superficial microscópica por RM negativa."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con síntomas y ecografía transvaginal experta. Si planificación quirúrgica, comunicar de forma estructurada los órganos/segmentos comprometidos y posible afectación ureteral/intestinal. No indicar cirugía ni tratamiento hormonal automáticamente."
-      }
-    },
+    "description": "RM pélvica dedicada para detección y cartografía preoperatoria de endometriosis, especialmente enfermedad profunda, endometriomas y afectación urinaria/intestinal. La RM no excluye enfermedad peritoneal superficial microscópica; no sustituye ecografía transvaginal experta como primera línea en todos los escenarios.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [dolor / infertilidad / sospecha de endometriosis profunda / planificación quirúrgica / seguimiento]. Cirugía y tratamientos hormonales previos [ ]. Preparación, antiperistáltico, llenado vesical, gel vaginal/rectal si usado, secuencias T2 multiplanares, T1/Dixon, DWI/ADC y contraste si administrado. Cobertura y calidad [ ].",
+        "placeholder": "Indicación (ecografía transvaginal inconclusa/negativa con síntomas, mapeo prequirúrgico o persistencia/recurrencia); cirugía y tratamiento hormonal previos. Preparación según protocolo (ayuno/preparación intestinal, antiperistáltico si no contraindicado, vejiga moderadamente llena); T2 multiplanar, T1 y T1 FS/Dixon, DWI según pregunta. Incluir riñones/uréteres en cobertura cuando sea posible por riesgo de enfermedad urinaria. Gel vaginal/rectal solo si protocolo local y pregunta lo justifican. Registrar calidad y limitaciones.",
         "order": 0
       },
       {
@@ -2918,7 +2901,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Compartimento anterior: vejiga, uréteres distales, ligamentos redondos [ ]. Compartimento medio: útero, zona de unión, ovarios/endometriomas [ ]. Compartimento posterior: torus, uterosacros, tabique rectovaginal, vagina, fondo de saco y rectosigmoides [ ]. Lesión intestinal: segmento, longitud, espesor, profundidad/circunferencia y distancia anal si medible. Adherencias/obliteración, hidronefrosis, nervios y extensión extrapelviana si incluidos [ ].",
+        "placeholder": "Mapa por compartimentos anterior, medio, posterior y lateral: vejiga (sitio/tamaño/distancia al meato ureteral), uréteres y dilatación pielocalicial; útero y adenomiosis asociada; ovarios/endometriomas (número, lado, señal y tamaño); ligamentos uterosacros/torus, vagina y fondo de saco; recto/rectosigmoides (número, longitud, espesor/profundidad/circunferencia y distancia al margen anal), ciego/íleon/apéndice si cubiertos; parametrios, ligamentos redondos, pared abdominal y nervios si incluidos. Describir fibrosis, nódulos, focos hemorrágicos, adherencias/obliteración y limitaciones. Un hallazgo en un solo plano puede ser indeterminado; no diagnosticar por grosor aislado.",
         "order": 1
       },
       {
@@ -2926,7 +2909,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Endometriosis [no identificada / superficial no excluible / profunda] en [sitios], extensión [ ]. Endometrioma [ ]. Afectación intestinal/urinaria [ ]. Limitaciones [ ].",
+        "placeholder": "Endometriosis [no identificada / superficial no excluible / profunda], sitios por compartimento y extensión [ ]. Endometriomas [lado/número/tamaño]. Afectación intestinal/urinaria y posible obstrucción [ ]. Adenomiosis asociada [ ]. Clasificación/índice (p. ej. dPEI) solo si aplicado de forma completa y validada. Precisar limitaciones; RM negativa no excluye enfermedad superficial.",
         "order": 2
       },
       {
@@ -2934,7 +2917,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y ecografía experta. Para cirugía, entregar mapa anatómico de enfermedad y compromiso ureteral/intestinal. Una RM negativa no excluye enfermedad superficial.",
+        "placeholder": "Correlacionar con síntomas y ecografía transvaginal experta. Para planificación quirúrgica, comunicar mapa por compartimentos, distancia de lesiones rectales al margen anal, afectación ureteral/hidronefrosis y extensión extrapelviana cubierta. No indicar cirugía ni tratamiento hormonal automáticamente.",
         "order": 3
       }
     ],
@@ -2950,32 +2933,15 @@
     "id": "f1a0c002-0001-4000-8000-000000000010",
     "body_part": "ÚTERO",
     "version": "1.0",
-    "description": "Caracterización y cartografía de leiomiomas/adenomiosis, especialmente para planificación terapéutica; separada de endometriosis y estadificación tumoral.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM uterina con T2 multiplanar de alta resolución (sagital, axial y oblicuos al eje uterino), T1, T1 con supresión grasa/Dixon y DWI/ADC; secuencias dinámicas posgadolinio cuando se requiera caracterización, perfusión o planificación de embolización y no exista contraindicación. Registrar tamaño uterino, preparación, ciclo/terapia hormonal si relevante, contraste y calidad."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Útero: dimensiones y orientación; zona de unión y criterios morfológicos de adenomiosis focal/difusa, quistes miometriales y focos hemorrágicos. Para cada leiomioma: número, tres diámetros, localización, relación con endometrio/serosa, clasificación FIGO cuando pueda asignarse, señal T1/T2, degeneración, difusión y patrón de realce. Evaluar cuello, endometrio, ovarios, pedículos/vasos y compresión de órganos. Identificar rasgos atípicos sin diagnosticar sarcoma por un signo aislado."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Leiomiomas [n] con cartografía y FIGO [tipos] y/o adenomiosis [ausente/focal/difusa], extensión [ ]. Degeneración [ ]. Rasgos atípicos [presentes/ausentes] que requieren correlación; la RM no garantiza benignidad histológica en todos los casos."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Para miomectomía, embolización u otra intervención, aportar mapa de localización, tamaño, vascularidad y relación con cavidad/serosa. Correlacionar con síntomas y evaluación ginecológica; no recomendar tratamiento específico automáticamente."
-      }
-    },
+    "description": "RM uterina para cartografía de leiomiomas y evaluación de adenomiosis, en especial cuando ecografía es inconclusa o para planificación terapéutica. Debe caracterizar lesiones por separado y no atribuir malignidad por un signo aislado; el contraste dinámico se reserva para indicaciones concretas.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [sangrado / dolor / infertilidad / cartografía preoperatoria / embolización]. Antecedentes de tratamiento/cirugía [ ]. T2 multiplanar y planos oblicuos, T1/Dixon, DWI/ADC, contraste dinámico si realizado. Calidad y limitaciones [ ].",
+        "placeholder": "Indicación (sangrado, dolor, infertilidad, cartografía preoperatoria/embolización o lesión atípica), tratamientos y procedimientos previos. T2 multiplanar con planos orientados al útero, T1 y T1 FS/Dixon; DWI/ADC y gadolinio dinámico solo si se requiere caracterizar lesión atípica, perfusión o planificación específica y no existe contraindicación. No es obligatorio sincronizar con ciclo menstrual. Registrar calidad, artefactos y limitaciones.",
         "order": 0
       },
       {
@@ -2983,7 +2949,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Útero [dimensiones, orientación]. Zona de unión [grosor/regularidad], focos quísticos/hemorrágicos [ ]. Adenomiosis [focal/difusa]. Leiomiomas: número [ ], por cada uno localización y tres dimensiones, relación con endometrio/serosa, FIGO [ ], señal T1/T2, degeneración, difusión y realce [ ]. Endometrio, cérvix, ovarios y compresión de órganos [ ]. Rasgos atípicos [ ].",
+        "placeholder": "Útero: dimensiones, orientación y contorno. Adenomiosis: zona de unión (mediciones y distribución), asimetría, engrosamiento miometrial, quistes miometriales/focos hemorrágicos y adenomioma; integrar signos directos e indirectos, sin diagnosticar por grosor de zona de unión aislado. Leiomiomas individualizados: número, tres diámetros, localización, relación endometrio/serosa, FIGO solo si asignable, señal T1/T2, degeneración, difusión y realce si adquirido. Describir cuello, endometrio, anexos y compresión de órganos; señalar rasgos atípicos sin concluir leiomiosarcoma.",
         "order": 1
       },
       {
@@ -2991,7 +2957,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Leiomiomas [n] [FIGO/localización/tamaño]; adenomiosis [ ]. Degeneración [ ]. Rasgos atípicos [ ].",
+        "placeholder": "Leiomiomas [n] con localización, tamaño y FIGO [si asignable]; adenomiosis [ausente/focal/difusa/indeterminada] y signos que la sustentan. Degeneración [ ]. Rasgos atípicos [ ], con diagnóstico diferencial y limitaciones; la RM no confirma benignidad histológica ni excluye sarcoma en todos los casos.",
         "order": 2
       },
       {
@@ -2999,7 +2965,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cartografía para tratamiento/intervención según solicitud. Correlación ginecológica; no inferir sarcoma ni indicar tratamiento por RM aislada.",
+        "placeholder": "Aportar mapa anatómico para la intervención solicitada (relación con cavidad/serosa, número, tamaño, localización y vascularidad si evaluada). Correlación ginecológica. No recomendar embolización, miomectomía ni histerectomía automáticamente.",
         "order": 3
       }
     ],
@@ -3015,32 +2981,15 @@
     "id": "f1a0c002-0001-4000-8000-000000000011",
     "body_part": "CÉRVIX",
     "version": "1.0",
-    "description": "Estadificación locorregional del carcinoma cervical y evaluación de respuesta cuando esté indicada; no intercambiar con protocolos endometriales o anexiales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM pélvica con T2 de alta resolución sagital y axial oblicua perpendicular al canal cervical, planos adicionales orientados al tumor, T1, DWI/ADC y T1 poscontraste si indicado. Cobertura de cérvix, vagina, parametrios, pared pélvica, vejiga, recto y cadenas ganglionares pélvicas. Registrar tratamiento previo, biopsia/conización, tamaño tumoral y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Tumor cervical: localización, tres dimensiones, extensión al estroma y proporción de estroma residual, fórnices/vagina (tercio), parametrios, cuerpo uterino, pared pélvica, vejiga/recto y órganos adyacentes. Describir ganglios por estación, tamaño eje corto, morfología, necrosis/restricción y distribución; hidronefrosis. Diferenciar cambios postbiopsia/postratamiento y artefactos."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Describir extensión anatómica y hallazgos que sustentan categoría FIGO/TNM cuando el estudio permita asignarla; consignar ganglios sospechosos y limitaciones. La RM no excluye micrometástasis ganglionares ni sustituye evaluación sistémica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con histología y examen clínico. La estadificación sistémica y la decisión terapéutica requieren integración multidisciplinaria; no proponer tratamiento automáticamente."
-      }
-    },
+    "description": "RM pélvica para evaluación locorregional inicial del carcinoma cervical y, en contexto separado, respuesta postratamiento cuando solicitada. Describe extensión tumoral y ganglios por imagen; la asignación FIGO/TNM final integra exploración, histología, imagen y evaluación sistémica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Histología y fecha [ ], biopsia/conización [ ], tratamiento previo [ ]. T2 de alta resolución perpendicular al cérvix, T1, DWI/ADC, contraste si adquirido. Cobertura y calidad [ ].",
+        "placeholder": "Histología/subtipo, fecha de biopsia/conización y tratamiento previo; indicación (estadificación inicial o respuesta, no mezclar ambas). T2 alta resolución sagital y axial oblicua perpendicular al canal/cérvix, planos orientados al tumor, T1 y DWI/ADC; contraste si aporta a la pregunta o protocolo. Cobertura de pelvis y cadenas ganglionares incluidas. Registrar artefactos, cambios postbiopsia y calidad.",
         "order": 0
       },
       {
@@ -3048,7 +2997,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor [sitio, tres dimensiones], estroma cervical [ ], vagina/fórnices [ ], parametrios [ ], cuerpo uterino [ ], pared pélvica [ ], vejiga/recto [ ]. Ganglios por estación [tamaño, morfología, señal/restricción]. Hidronefrosis [ ]. Cambios postbiopsia/tratamiento [ ].",
+        "placeholder": "Tumor: localización, tres dimensiones, extensión al estroma y espesor residual, fórnices/vagina (tercio), parametrios, cuerpo uterino, pared pélvica y relación con vejiga/recto. Describir ganglios por estación, eje corto, morfología, necrosis/restricción y distribución; distinguir hallazgos sospechosos de no concluyentes. Hidronefrosis y órganos adyacentes. En control postratamiento, describir tejido residual, fibrosis y comparación; no aplicar criterios de tumor virgen.",
         "order": 1
       },
       {
@@ -3056,7 +3005,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cáncer cervical con extensión local [ ], ganglios sospechosos [ ], categoría FIGO/TNM [si asignable y base]. Limitaciones [ ].",
+        "placeholder": "Extensión local por imagen [ ], tamaño máximo [ ], parametrio/vagina/órganos vecinos [ ]. Ganglios sospechosos por estación [ ]. Impresión de categoría radiológica cT/cN o FIGO por imagen solo si los datos son suficientes y se identifica explícitamente como estimación radiológica. La RM no excluye micrometástasis ni sustituye evaluación sistémica/histológica.",
         "order": 2
       },
       {
@@ -3064,7 +3013,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con histología, exploración y estadificación sistémica. Comité gineco-oncológico.",
+        "placeholder": "Correlacionar con histología y examen clínico; completar evaluación ganglionar/sistémica según estadio y guía vigente (p. ej. PET-TC o TC cuando indicada). Hallazgos sospechosos extrauterinos equívocos pueden requerir confirmación. Discusión multidisciplinaria; no proponer tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -3080,32 +3029,15 @@
     "id": "f1a0c002-0001-4000-8000-000000000012",
     "body_part": "ENDOMETRIO",
     "version": "1.0",
-    "description": "Evaluación de invasión miometrial, estromal cervical y extensión locorregional del carcinoma endometrial; separada del cáncer cervical y de masas anexiales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM pélvica con T2 de alta resolución sagital y axial oblicua perpendicular a la cavidad endometrial, T1, DWI/ADC y T1 dinámico posgadolinio con supresión grasa. Registrar histología/grado conocidos, biopsia reciente, tratamiento, preparación, calidad y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cavidad endometrial y tumor: localización, dimensiones, extensión al miometrio y profundidad/proporción de invasión, serosa, estroma cervical, anexos, parametrio, vagina, vejiga/recto y peritoneo. Describir ganglios pélvicos por estación y morfología, y hallazgos extrauterinos incluidos. Distinguir adenomiomatosis/miomas y artefactos de interfase."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos compatibles con invasión miometrial [ausente / menor del 50% / igual o mayor del 50%], estroma cervical [ ], serosa/anexos/órganos vecinos [ ], ganglios [ ]. Asignar categoría FIGO/TNM solo si se dispone de datos suficientes y señalar que la estadificación definitiva es clinicopatológica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con histología y factores de riesgo. Estadificación ganglionar/sistémica y conducta requieren integración multidisciplinaria; no recomendar cirugía o tratamiento automáticamente."
-      }
-    },
+    "description": "RM para evaluación preoperatoria de extensión locorregional del carcinoma endometrial (invasión miometrial, estroma cervical, serosa, anexos, vagina/parametrios y ganglios visibles). La RM no asigna por sí sola el estadio FIGO 2023 completo, que integra histología, grado, LVSI, hallazgos quirúrgico-patológicos y, cuando disponible, clasificación molecular.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia/histología, grado y subtipo si conocidos [ ]. Tratamiento previo [ ]. T2 sagital y axial oblicua a cavidad, T1, DWI/ADC, T1 dinámico posgadolinio. Calidad y limitaciones [ ].",
+        "placeholder": "Histología, subtipo/grado y biopsia (si disponibles), tratamiento previo y pregunta clínica. T2 multiplanar con planos orientados a cavidad uterina, T1, DWI/ADC y T1 dinámico posgadolinio si indicado/disponible para valorar invasión. Registrar calidad, artefactos, miomas/adenomiosis y limitaciones que dificulten interfaz endometrio-miometrio.",
         "order": 0
       },
       {
@@ -3113,7 +3045,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor endometrial [localización, dimensiones]. Invasión miometrial [mm y proporción], zona de unión, serosa [ ]. Estroma cervical [ ]. Anexos, parametrio, vagina, vejiga/recto y peritoneo [ ]. Ganglios pélvicos por estación [ ]. Miomas/adenomiosis que dificulten valoración [ ].",
+        "placeholder": "Tumor: localización y dimensiones; invasión miometrial (profundidad en mm y proporción estimada), zona de unión y serosa; estroma cervical (no confundir extensión glandular/endocervical con invasión estromal); anexos, parametrio, vagina, vejiga/recto y peritoneo. Ganglios pélvicos/paraórticos visibles por estación, tamaño y morfología. Describir LVSI solo si existe dato histopatológico; anotar subtipo/grado y estado molecular únicamente si aportados, no inferirlos por RM.",
         "order": 1
       },
       {
@@ -3121,7 +3053,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Extensión local [ ]; invasión miometrial [<50% / ≥50% / no valorable]; estroma cervical [ ]; ganglios [ ]. FIGO/TNM [si procede].",
+        "placeholder": "Extensión anatómica por imagen: invasión miometrial [ausente / <50% / ≥50% / indeterminada], estroma cervical [ ], serosa/anexos/órganos vecinos [ ], ganglios sospechosos [ ]. Estadio FIGO 2023 solo como correlación clinicopatológica cuando subtipo, grado, LVSI y datos moleculares/patológicos pertinentes estén disponibles; de lo contrario, consignar hallazgos de imagen sin forzar estadio.",
         "order": 2
       },
       {
@@ -3129,7 +3061,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación histopatológica y comité gineco-oncológico. La RM no sustituye estadificación quirúrgica/histológica cuando esté indicada.",
+        "placeholder": "Correlación histopatológica (subtipo/grado), LVSI y perfil molecular cuando disponible; integrar con comité gineco-oncológico. La estadificación definitiva puede requerir información quirúrgico-patológica; no recomendar cirugía ni tratamiento por RM aislada.",
         "order": 3
       }
     ],
@@ -3145,32 +3077,15 @@
     "id": "f1a0c002-0001-4000-8000-000000000013",
     "body_part": "ANEXOS",
     "version": "1.0",
-    "description": "Caracterización de masas ováricas/anexiales indeterminadas mediante RM multiparamétrica y categoría O-RADS MRI cuando se complete el protocolo requerido.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM pélvica con T2 multiplanar, T1 en fase/fuera de fase o Dixon, T1 con supresión grasa, DWI/ADC y T1 dinámico posgadolinio con evaluación de curva de realce cuando sea posible. Incluir útero, ambos anexos, peritoneo y pelvis. Registrar menopausia, antecedentes oncológicos, cirugía, marcadores disponibles, contraste y calidad. Si no se adquieren secuencias dinámicas requeridas, no asignar O-RADS MRI definitivo."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Por lesión: órgano de origen, lado, tamaño en tres ejes, uni/multilocularidad, pared/septos, contenido (sangre/grasa/proteico), componente sólido/papilas, señal T2 y DWI/ADC, realce del tejido sólido comparado con miometrio, ascitis, implantes y adenopatías. Describir hallazgos de torsión/rotura si presentes. Aplicar descriptores y puntuación O-RADS MRI solo si el protocolo y la lesión son evaluables."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Masa anexial [lado, tamaño, origen probable], características [ ], categoría O-RADS MRI [0-5 solo si asignable] y fundamento. Si el estudio es incompleto o no caracterizable, indicar categoría 0/no evaluable o descripción sin forzar puntuación."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con ecografía y contexto clínico. Derivación/seguimiento según categoría y guías locales; no equiparar categoría de imagen con histología definitiva."
-      }
-    },
+    "description": "RM como modalidad de segunda línea para caracterización de masa anexial indeterminada por ecografía, aplicando O-RADS MRI cuando se cumplen los requisitos técnicos y el lexicón. Documentar estado menopáusico y cada lesión por separado. No usar como score de cribado ni sustituir juicio clínico en síntomas agudos o riesgo clínico distinto del escenario previsto.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [masa indeterminada en US / dolor / seguimiento]. Estado menopáusico [ ], antecedentes oncológicos/cirugía [ ]. T2, T1/Dixon, T1 FS, DWI/ADC y dinámica posgadolinio [sí/no]. Curva de realce/tejido de referencia [ ]. Calidad y limitaciones [ ].",
+        "placeholder": "Indicación (masa anexial indeterminada en ecografía), estado pre/postmenopáusico, síntomas agudos, riesgo clínico y antecedentes oncológicos/cirugía. T2 multiplanar, T1 en/fuera de fase o Dixon, DWI/ADC y T1 FS. Para O-RADS MRI, obtener DCE con resolución temporal ≤15 s, serie continua pre/poscontraste y curva de realce; si no se realiza DCE, documentar adquisición poscontraste no dinámica en el tiempo requerido (aprox. 30–40 s tras inyección) y aplicar solo el algoritmo no-DCE correspondiente, reconociendo menor precisión. Registrar contraste, calidad y cobertura completa.",
         "order": 0
       },
       {
@@ -3178,7 +3093,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [lado/origen], tamaño [ ], uni/multilocular, pared/septos [ ], contenido T1/T2 [ ], grasa/sangre [ ], componente sólido/papilas [ ], DWI/ADC [ ], realce [ ], relación con ovario/útero [ ]. Ascitis, implantes, peritoneo y ganglios [ ].",
+        "placeholder": "Por cada lesión y lado: órgano de origen, tres dimensiones, uni/multilocularidad, pared/septos, contenido (simple/proteico/hemorrágico/grasa), tejido sólido realzante (papila/nódulo/septo irregular), señal T2 y DWI/ADC, realce y curva DCE comparada con miometrio o evaluación no-DCE, ascitis, implantes y ganglios. Diferenciar tejido sólido realzante de coágulo/detrito. Describir torsión/rotura si presentes. Si múltiples/bilaterales, caracterizar cada una y consignar la de mayor score.",
         "order": 1
       },
       {
@@ -3186,7 +3101,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Masa anexial [ ], O-RADS MRI [0-5 si protocolo completo], fundamento [ ]. Limitaciones [ ].",
+        "placeholder": "Lesión [lado/origen/tamaño], características y tejido sólido realzante [ ]. O-RADS MRI [0–5] solo si el protocolo/algoritmo correspondiente es completo y la lesión evaluable; score 0 si evaluación incompleta. Indicar si se utilizó algoritmo DCE o no-DCE y fundamento. Si no se cumplen requisitos, describir sin forzar score. La categoría expresa riesgo, no diagnóstico histológico.",
         "order": 2
       },
       {
@@ -3194,7 +3109,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con ecografía y contexto clínico. Manejo según riesgo y guías locales; la categoría no es diagnóstico histológico.",
+        "placeholder": "Correlacionar con ecografía y contexto clínico. Manejo según categoría O-RADS, estado menopáusico, síntomas y guías locales; el equipo tratante puede priorizar clínica/riesgo individual. No equiparar score con histología ni recomendar cirugía automáticamente.",
         "order": 3
       }
     ],
