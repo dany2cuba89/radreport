@@ -774,6 +774,8 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     arvc = by_id["f1a0c002-0004-4000-8000-000000000002"]
     fontan = by_id["f1a0c002-0004-4000-8000-000000000003"]
     tof = by_id["f1a0c002-0004-4000-8000-000000000004"]
+    iron = by_id["f1a0c002-0004-4000-8000-000000000005"]
+    amyloidosis = by_id["f1a0c002-0004-4000-8000-000000000006"]
 
     assert "viabilidad" in ischemic["name"].lower()
     assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
@@ -813,6 +815,19 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "fracción regurgitante" in tof_text
     assert "aneurisma/disquinesia del parche" in tof_text
     assert "reemplazo valvular" in tof["sections"][2]["placeholder"].lower()
+    assert "sobrecarga férrica" in iron["name"].lower()
+    iron_text = " ".join(s["placeholder"] for s in iron["sections"]).lower()
+    assert "multi-eco gre t2*" in iron_text
+    assert "septo interventricular" in iron_text and "1,5 t" in iron_text
+    assert "no aplicar umbrales de 1,5 t a 3 t" in iron["sections"][1]["placeholder"].lower()
+    assert "t2* cardíaca y hepática son mediciones independientes" in iron["sections"][3]["placeholder"].lower()
+    assert "amiloidosis" in amyloidosis["name"].lower()
+    amy_text = " ".join(s["placeholder"] for s in amyloidosis["sections"]).lower()
+    assert "lGE preferiblemente psir".lower() in amyloidosis["sections"][0]["placeholder"].lower()
+    assert "hematocrito" in amyloidosis["sections"][0]["placeholder"].lower()
+    assert "no cuantificar porcentaje de lge" in amyloidosis["sections"][1]["placeholder"].lower()
+    assert "no distingue de forma definitiva al de attr" in amyloidosis["sections"][2]["placeholder"].lower()
+    assert "cadenas ligeras libres" in amyloidosis["sections"][3]["placeholder"].lower()
     assert "miocardiopatía hipertrófica" in hcm["name"].lower()
     hcm_text = " ".join(s["placeholder"] for s in hcm["sections"]).lower()
     assert "espesor máximo telediastólico por segmento" in hcm_text
