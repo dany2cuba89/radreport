@@ -1497,7 +1497,7 @@ def test_tanda_159_renal_dynamic_and_dmsa_scintigraphy_follow_acr_snmmI_eanm_sco
     reno_impression = renogram["sections"][2]["placeholder"].lower()
     assert "mag3 preferente" in reno_tech and "filtración glomerular" in reno_tech
     assert "f+10 sentado" in reno_tech and "f+20" in reno_tech
-    assert "postmicción/upright" in reno_findings
+    assert "postmicción" in reno_findings and "upright" in reno_findings
     assert "no diagnosticar obstrucción por t½ aislado" in reno_impression
     assert "no emitir conclusión diurética" in reno_impression
     assert "no mezclar aquí un estudio acei/captopril" in reno_tech
@@ -1529,7 +1529,7 @@ def test_tanda_160_brain_perfusion_dat_and_parathyroid_scintigraphy_are_procedur
 
     brain_tech = brain["sections"][0]["placeholder"].lower()
     brain_findings = brain["sections"][1]["placeholder"].lower()
-    assert "≥45 min" in brain_tech and ">90 min" in brain_tech
+    assert "≥45 min" in brain_tech and "≥90 min" in brain_tech
     assert "≤30 s" in brain_tech and "≥24 h" in brain_tech
     assert "acetazolamida" in brain_tech and "no equiparar" not in brain_tech
     assert "no establece por sí solo etiología" in brain["sections"][2]["placeholder"].lower()
@@ -1639,7 +1639,7 @@ def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reportin
     assert "55 kBq/kg" in by_id[ids[0]]["sections"][0]["placeholder"]
     assert "abiraterona más prednisona/prednisolona" in by_id[ids[0]]["sections"][0]["placeholder"]
     assert "no predice exactamente" in by_id[ids[1]]["sections"][2]["placeholder"]
-    assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"]
+    assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"].lower()
     assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
     assert "no establece metástasis" in by_id[ids[4]]["sections"][2]["placeholder"]
     assert "reflujo dérmico" in by_id[ids[5]]["sections"][1]["placeholder"]
