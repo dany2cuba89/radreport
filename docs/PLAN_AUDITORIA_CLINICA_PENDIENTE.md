@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 132 (auditoría de nueve protocolos MRA/MRV por territorio).
+Última actualización: Tanda 133 (auditoría de nueve protocolos MRA/MRV por territorio).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **421**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 75; NM 40; PT 2; US 108.
+- Plantillas oficiales distribuidas: **420**, todas activas.
+- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 75; NM 40; PT 2; US 107.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **421**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **421**.
+- UUID únicos: **420**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **420**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 421 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 420 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 133: se elimina la plantilla genérica de ecografía escrotal/testicular porque agrupaba tumor, varicocele, hidrocele, epididimitis y torsión, ya cubiertos por dos protocolos dedicados: Doppler escrotal no urgente y Doppler urgente de escroto agudo. Se conserva la advertencia de no retrasar cirugía ante sospecha de torsión. Cotejo con ACR/AIUM 2025 y ACR Acute Scrotal Pain 2024. -1 plantilla US.
+
 
 - Tanda 132: revisión de nueve protocolos MRA/MRV (carótidas/vertebrales, intracraneal, senos venosos cerebrales, runoff, renal, mesentérico, venoso central/iliocavo, portal/hepático y aorta). Se confirma separación territorial; se corrigen defaults heredados de MRV cerebral que indicaban anticoagulación y control a 3–6 meses automáticamente, y se aclara el riesgo de falsos positivos TOF por flujo lento/hipoplasia. Fuentes ACR CVT 2024 y ACR renovascular 2026. Prueba de no regresión; sin cambio en conteo.
 
@@ -128,9 +131,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 421 definiciones, 421 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 420 definiciones, 420 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 421 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 420 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
