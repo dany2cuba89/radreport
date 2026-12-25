@@ -233,8 +233,8 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
 def test_tanda_102_separates_cavernosometry_from_cavernosography():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     combined = by_id["de928483-be4b-4be0-a667-39589f5b3306"]
-    cavernosometry = by_id["f1a0c005-0001-4000-8000-000000000001"]
-    cavernosography = by_id["f1a0c005-0001-4000-8000-000000000002"]
+    cavernosometry = by_id["f1a0c005-0002-4000-8000-000000000001"]
+    cavernosography = by_id["f1a0c005-0002-4000-8000-000000000002"]
 
     assert combined["name"] == "Estudio DICC Combinado (Cavernosometría + Cavernosografía Dinámica)"
     assert "combinado" in combined["description"].lower()
