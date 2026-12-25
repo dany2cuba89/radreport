@@ -4880,23 +4880,23 @@
     "id": "547ab5f3-0ed2-4ce9-9042-d946199d6c5b",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Arteriografía por catéter de los territorios carotídeos cervicales y/o intracraneales efectivamente estudiados. No equivale a una angiografía cerebral completa ni incluye automáticamente arterias vertebrales o arco aórtico.",
+    "description": "Angiografía selectiva por catéter de los territorios carotídeos cervicales y/o intracraneales efectivamente estudiados. Se reserva para preguntas seleccionadas cuando la imagen no invasiva es inconclusa o se requiere caracterización dinámica/anatómica; no equivale a angiografía cerebral completa.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angiografía por catéter con sustracción digital. Registrar lateralidad, acceso, vasos selectivamente cateterizados (carótida común, interna y/o externa), proyecciones y fases adquiridas. Indicar si se evaluaron segmentos cervicales, intracraneales o ambos; documentar angiografía rotacional/3D solo si se realizó."
+        "text": "Indicación y pregunta clínica [ ]; acceso arterial y lateralidad [ ]; arco aórtico [si realizado]; vasos selectivamente cateterizados (carótida común, interna y/o externa, derecha/izquierda) [ ]; segmentos cervicales/intracraneales [ ]; proyecciones y fases [ ]; angiografía rotacional/3D [solo si realizada]; contraste, fluoroscopia y dosis [ ]; complicaciones [ ]. Registrar explícitamente los vasos y segmentos no estudiados y el motivo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Carótida común derecha/izquierda: [permeable / lesión]. Bifurcación y carótida interna extracraneal: [placa, ulceración, estenosis, oclusión, disección, pseudoaneurisma]; si se cuantifica estenosis aterosclerótica, consignar método NASCET y segmento medido. Carótida externa y ramas: [ ]. Carótida interna intracraneal y circulación distal: [ ] solo si fueron estudiadas. Colaterales, circulación cruzada y fase venosa [ ]."
+        "text": "Por vaso y lado: origen, trayecto y calibre; bifurcación/carótida interna extracraneal [placa, ulceración, estenosis, near-occlusion, oclusión, disección, pseudoaneurisma]; carótida externa y ramas [ ]; carótida interna intracraneal/circulación distal [solo si estudiadas]; colaterales y circulación cruzada; fases arterial y venosa [ ]; artefactos/limitaciones [ ]. Si se cuantifica estenosis aterosclerótica de carótida interna, consignar método NASCET, diámetro luminal mínimo y referencia distal apropiada; distinguir near-occlusion, donde el cálculo porcentual convencional puede ser engañoso."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Arteriografía carotídea [derecha / izquierda / bilateral]: [sin lesión significativa / estenosis con porcentaje NASCET / oclusión / disección / pseudoaneurisma / lesión de carótida externa], especificando segmento y lateralidad. Delimitar los territorios no estudiados."
+        "text": "Angiografía carotídea [derecha/izquierda/bilateral] con [hallazgo], segmento y extensión definidos; estenosis cuantificada por NASCET [porcentaje] cuando sea aplicable / near-occlusion / oclusión / disección / pseudoaneurisma / sin lesión significativa en los vasos estudiados. Delimitar expresamente territorios no cateterizados o no evaluables; no denominar estudio completo si solo se examinó un territorio."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar oportunamente oclusión aguda, disección, lesión inestable u otro hallazgo urgente al equipo responsable. La indicación de revascularización, tratamiento endovascular o seguimiento requiere integración clínica y decisión especializada; no emitir tratamiento automático."
+        "text": "Comunicar de forma urgente oclusión aguda, disección, lesión inestable u otro hallazgo crítico. La angiografía por catéter no es prueba de cribado inicial habitual para estenosis carotídea; CTA/ MRA/ultrasonido suelen precederla. La decisión de revascularización requiere correlación clínica y multidisciplinaria; no recomendar tratamiento automáticamente."
       }
     },
     "sections": [
@@ -4905,7 +4905,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía por catéter con sustracción digital. Registrar lateralidad, acceso, vasos selectivamente cateterizados (carótida común, interna y/o externa), proyecciones y fases adquiridas. Indicar si se evaluaron segmentos cervicales, intracraneales o ambos; documentar angiografía rotacional/3D solo si se realizó.",
+        "placeholder": "Indicación y pregunta clínica [ ]; acceso arterial y lateralidad [ ]; arco aórtico [si realizado]; vasos selectivamente cateterizados (carótida común, interna y/o externa, derecha/izquierda) [ ]; segmentos cervicales/intracraneales [ ]; proyecciones y fases [ ]; angiografía rotacional/3D [solo si realizada]; contraste, fluoroscopia y dosis [ ]; complicaciones [ ]. Registrar explícitamente los vasos y segmentos no estudiados y el motivo.",
         "order": 0
       },
       {
@@ -4913,7 +4913,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Carótida común derecha/izquierda: [permeable / lesión]. Bifurcación y carótida interna extracraneal: [placa, ulceración, estenosis, oclusión, disección, pseudoaneurisma]; si se cuantifica estenosis aterosclerótica, consignar método NASCET y segmento medido. Carótida externa y ramas: [ ]. Carótida interna intracraneal y circulación distal: [ ] solo si fueron estudiadas. Colaterales, circulación cruzada y fase venosa [ ].",
+        "placeholder": "Por vaso y lado: origen, trayecto y calibre; bifurcación/carótida interna extracraneal [placa, ulceración, estenosis, near-occlusion, oclusión, disección, pseudoaneurisma]; carótida externa y ramas [ ]; carótida interna intracraneal/circulación distal [solo si estudiadas]; colaterales y circulación cruzada; fases arterial y venosa [ ]; artefactos/limitaciones [ ]. Si se cuantifica estenosis aterosclerótica de carótida interna, consignar método NASCET, diámetro luminal mínimo y referencia distal apropiada; distinguir near-occlusion, donde el cálculo porcentual convencional puede ser engañoso.",
         "order": 1
       },
       {
@@ -4921,7 +4921,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía carotídea [derecha / izquierda / bilateral]: [sin lesión significativa / estenosis con porcentaje NASCET / oclusión / disección / pseudoaneurisma / lesión de carótida externa], especificando segmento y lateralidad. Delimitar los territorios no estudiados.",
+        "placeholder": "Angiografía carotídea [derecha/izquierda/bilateral] con [hallazgo], segmento y extensión definidos; estenosis cuantificada por NASCET [porcentaje] cuando sea aplicable / near-occlusion / oclusión / disección / pseudoaneurisma / sin lesión significativa en los vasos estudiados. Delimitar expresamente territorios no cateterizados o no evaluables; no denominar estudio completo si solo se examinó un territorio.",
         "order": 2
       },
       {
@@ -4929,7 +4929,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar oportunamente oclusión aguda, disección, lesión inestable u otro hallazgo urgente al equipo responsable. La indicación de revascularización, tratamiento endovascular o seguimiento requiere integración clínica y decisión especializada; no emitir tratamiento automático.",
+        "placeholder": "Comunicar de forma urgente oclusión aguda, disección, lesión inestable u otro hallazgo crítico. La angiografía por catéter no es prueba de cribado inicial habitual para estenosis carotídea; CTA/ MRA/ultrasonido suelen precederla. La decisión de revascularización requiere correlación clínica y multidisciplinaria; no recomendar tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -4945,23 +4945,23 @@
     "id": "acf53a02-3acf-4186-a457-a3be38a69fdf",
     "body_part": "VASCULAR MEDULAR",
     "version": "1.0",
-    "description": "Angiografía por sustracción digital de arterias espinales y medulares con cateterización selectiva de los territorios indicados; una exploración negativa requiere documentar los pedículos realmente estudiados.",
+    "description": "Angiografía espinal selectiva por sustracción digital para caracterizar sospecha de malformación arteriovenosa o fístula espinal. Una exploración negativa solo es interpretable a la luz de la cobertura, selectividad, calidad de las inyecciones y territorios realmente estudiados.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación [ ]; acceso arterial [ ]; sedación/anestesia [ ]; catéter [ ]; niveles y arterias selectivamente cateterizadas [intercostales/lumbares/sacras/vertebrales/cervicales]; proyecciones AP/lateral/oblicuas [ ]; inyecciones y calidad [ ]; tiempo arterial/venoso [ ]; territorios no cateterizados y motivo [ ]; contraste/radiación [ ]; complicaciones [ ]."
+        "text": "Indicación y correlación con RM/angio-RM [ ]; acceso arterial [ ]; anestesia/sedación [ ]; niveles y ramas selectivamente cateterizados, lado por lado [intercostales, lumbares, sacras, vertebrales/cervicales, costocervicales, iliolumbares y ramas pélvicas según sospecha]; proyecciones [ ]; calidad de cada inyección [ ]; fases arterial, capilar y venosa [ ]; territorios omitidos y motivo [ ]; contraste, fluoroscopia/dosis y complicaciones [ ]. No asumir que un aortograma no selectivo sustituye las inyecciones selectivas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Por pedículo estudiado: origen y trayecto [ ]; arteria radiculomedular anterior/posterior identificada [nivel]; arteria espinal anterior/posterior [opacificación y continuidad]; drenaje venoso [ ]; nidus/MAV [ ]; fístula dural/perimedular [punto de shunt y vena de drenaje]; aneurisma/pseudoaneurisma [ ]; tumor blush [ ]; vasoespasmo/oclusión [ ]; variantes y limitaciones [ ]."
+        "text": "Documentar por pedículo y nivel: origen, trayecto y opacificación; arterias radiculomedulares anteriores/posteriores y arteria de Adamkiewicz cuando identificadas; arterias espinales anterior/posterior; punto de shunt/nidus; arterias aferentes; vena de drenaje y tiempo de tránsito; fístula dural/perimedular, MAV, aneurisma/pseudoaneurisma, tumor blush, vasoespasmo u oclusión; variantes y calidad técnica. Registrar la fase venosa y los niveles sin opacificación diagnóstica."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios selectivamente estudiados / estudio incompleto [ ]. No concluir normalidad de pedículos no cateterizados."
+        "text": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios efectivamente estudiados / estudio incompleto o técnicamente limitado [ ]. Una fase venosa aparentemente normal no excluye por sí sola una malformación ni justifica interrumpir una exploración indicada. No declarar estudio negativo completo si faltan pedículos relevantes o la calidad/selectividad es insuficiente."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si se identifica lesión, describir si se realizó embolización y su resultado en un informe separado o sección procedimental. Plan terapéutico multidisciplinario según anatomía; no recomendar embolización si no se demostró lesión tratable."
+        "text": "Si se identifica lesión tratable, describir embolización y resultado en informe procedimental diferenciado; plan multidisciplinario según anatomía y correlación clínico-radiológica. Si persiste alta sospecha con DSA negativa o incompleta, considerar revisión experta y completar/repetir territorios omitidos según el caso. Documentar y optimizar exposición a radiación y volumen de contraste; no embolizar sin lesión demostrada."
       }
     },
     "sections": [
@@ -4970,7 +4970,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]; acceso arterial [ ]; sedación/anestesia [ ]; catéter [ ]; niveles y arterias selectivamente cateterizadas [intercostales/lumbares/sacras/vertebrales/cervicales]; proyecciones AP/lateral/oblicuas [ ]; inyecciones y calidad [ ]; tiempo arterial/venoso [ ]; territorios no cateterizados y motivo [ ]; contraste/radiación [ ]; complicaciones [ ].",
+        "placeholder": "Indicación y correlación con RM/angio-RM [ ]; acceso arterial [ ]; anestesia/sedación [ ]; niveles y ramas selectivamente cateterizados, lado por lado [intercostales, lumbares, sacras, vertebrales/cervicales, costocervicales, iliolumbares y ramas pélvicas según sospecha]; proyecciones [ ]; calidad de cada inyección [ ]; fases arterial, capilar y venosa [ ]; territorios omitidos y motivo [ ]; contraste, fluoroscopia/dosis y complicaciones [ ]. No asumir que un aortograma no selectivo sustituye las inyecciones selectivas.",
         "order": 0
       },
       {
@@ -4978,7 +4978,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por pedículo estudiado: origen y trayecto [ ]; arteria radiculomedular anterior/posterior identificada [nivel]; arteria espinal anterior/posterior [opacificación y continuidad]; drenaje venoso [ ]; nidus/MAV [ ]; fístula dural/perimedular [punto de shunt y vena de drenaje]; aneurisma/pseudoaneurisma [ ]; tumor blush [ ]; vasoespasmo/oclusión [ ]; variantes y limitaciones [ ].",
+        "placeholder": "Documentar por pedículo y nivel: origen, trayecto y opacificación; arterias radiculomedulares anteriores/posteriores y arteria de Adamkiewicz cuando identificadas; arterias espinales anterior/posterior; punto de shunt/nidus; arterias aferentes; vena de drenaje y tiempo de tránsito; fístula dural/perimedular, MAV, aneurisma/pseudoaneurisma, tumor blush, vasoespasmo u oclusión; variantes y calidad técnica. Registrar la fase venosa y los niveles sin opacificación diagnóstica.",
         "order": 1
       },
       {
@@ -4986,7 +4986,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios selectivamente estudiados / estudio incompleto [ ]. No concluir normalidad de pedículos no cateterizados.",
+        "placeholder": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios efectivamente estudiados / estudio incompleto o técnicamente limitado [ ]. Una fase venosa aparentemente normal no excluye por sí sola una malformación ni justifica interrumpir una exploración indicada. No declarar estudio negativo completo si faltan pedículos relevantes o la calidad/selectividad es insuficiente.",
         "order": 2
       },
       {
@@ -4994,7 +4994,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se identifica lesión, describir si se realizó embolización y su resultado en un informe separado o sección procedimental. Plan terapéutico multidisciplinario según anatomía; no recomendar embolización si no se demostró lesión tratable.",
+        "placeholder": "Si se identifica lesión tratable, describir embolización y resultado en informe procedimental diferenciado; plan multidisciplinario según anatomía y correlación clínico-radiológica. Si persiste alta sospecha con DSA negativa o incompleta, considerar revisión experta y completar/repetir territorios omitidos según el caso. Documentar y optimizar exposición a radiación y volumen de contraste; no embolizar sin lesión demostrada.",
         "order": 3
       }
     ],
@@ -5010,23 +5010,23 @@
     "id": "028937ff-6ec8-464c-b18f-309450c1673b",
     "body_part": "VASCULAR PULMONAR",
     "version": "1.0",
-    "description": "Angiografía pulmonar invasiva por catéter, reservada para escenarios seleccionados diagnósticos hemodinámicos o intervencionistas; no es prueba inicial rutinaria para TEP.",
+    "description": "Angiografía pulmonar invasiva por catéter para caracterización anatómica seleccionada, especialmente enfermedad tromboembólica pulmonar crónica y planificación de intervención. No es la prueba inicial habitual para embolia pulmonar aguda.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [ ]; catéter en cavidades derechas [si realizado]; presión pulmonar [sistólica/diastólica/media, mmHg] y presión de enclavamiento [si medidas]; cateterización selectiva [arteria pulmonar derecha/izquierda/ramas]; contraste [ ]; proyecciones [ ]; procedimiento terapéutico concomitante [si realizado]."
+        "text": "Indicación y objetivo [diagnóstico de CTEPH / planificación de endarterectomía o angioplastia pulmonar con balón / otra]; acceso venoso [ ]; catéter y posición [ ]; cateterización selectiva [tronco, arterias pulmonares derecha/izquierda y ramas realmente estudiadas]; proyecciones [frontal, lateral/oblicuas]; inyecciones y fases [ ]; contraste [ ]; procedimiento concomitante [ ]. Registrar presiones de cavidades derechas, arteria pulmonar y enclavamiento, gasto cardiaco y resistencias únicamente si se midieron mediante cateterismo derecho, con unidades y condiciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tronco y ramas pulmonares opacificadas; defectos de repleción, estenosis, oclusión, bandas/webs, irregularidad, aneurisma, fístula o malformación; perfusión segmentaria; circulación colateral; fase y ramas no visualizadas. Presiones y gasto cardiaco solo si medidos."
+        "text": "Por territorio opacificado: defectos de repleción, bandas/webs, estenosis, oclusiones, irregularidad, pouch lesions, perfusión segmentaria, colaterales bronquiales, aneurisma o malformación; localización lobar/segmentaria y lateralidad; fase y ramas no visualizadas; calidad/limitaciones. Separar hallazgos angiográficos de datos hemodinámicos del cateterismo derecho."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Arteriografía pulmonar: [sin alteración angiográfica / tromboembolia residual / estenosis u oclusión / hipertensión pulmonar tromboembólica crónica / malformación / otro]. Hallazgos hemodinámicos [ ]."
+        "text": "Angiografía pulmonar [territorios evaluados] con [hallazgos y distribución]; hallazgos compatibles con enfermedad tromboembólica crónica [si procede] / otra lesión [ ]; territorios no evaluados [ ]. Hemodinámica [solo si medida y reportada por separado]. No inferir hipertensión pulmonar ni su gravedad exclusivamente por apariencia angiográfica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Para sospecha inicial de TEP, CTPA o V/Q son las pruebas habituales según contexto. La angiografía por catéter se reserva para evaluación/intervención seleccionada (p. ej. CTEPH o terapia dirigida); no recomendar trombólisis/embolectomía automáticamente."
+        "text": "Para sospecha inicial de embolia pulmonar aguda, CTPA o gammagrafía V/Q son las pruebas habituales según contexto. En sospecha de CTEPH, V/Q es prueba de cribado; la angiografía por catéter se reserva para caracterización anatómica y planificación terapéutica en centros expertos. Integrar con cateterismo derecho y equipo multidisciplinario; no recomendar trombólisis, embolectomía o BPA automáticamente."
       }
     },
     "sections": [
@@ -5035,7 +5035,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [ ]; catéter en cavidades derechas [si realizado]; presión pulmonar [sistólica/diastólica/media, mmHg] y presión de enclavamiento [si medidas]; cateterización selectiva [arteria pulmonar derecha/izquierda/ramas]; contraste [ ]; proyecciones [ ]; procedimiento terapéutico concomitante [si realizado].",
+        "placeholder": "Indicación y objetivo [diagnóstico de CTEPH / planificación de endarterectomía o angioplastia pulmonar con balón / otra]; acceso venoso [ ]; catéter y posición [ ]; cateterización selectiva [tronco, arterias pulmonares derecha/izquierda y ramas realmente estudiadas]; proyecciones [frontal, lateral/oblicuas]; inyecciones y fases [ ]; contraste [ ]; procedimiento concomitante [ ]. Registrar presiones de cavidades derechas, arteria pulmonar y enclavamiento, gasto cardiaco y resistencias únicamente si se midieron mediante cateterismo derecho, con unidades y condiciones.",
         "order": 0
       },
       {
@@ -5043,7 +5043,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tronco y ramas pulmonares opacificadas; defectos de repleción, estenosis, oclusión, bandas/webs, irregularidad, aneurisma, fístula o malformación; perfusión segmentaria; circulación colateral; fase y ramas no visualizadas. Presiones y gasto cardiaco solo si medidos.",
+        "placeholder": "Por territorio opacificado: defectos de repleción, bandas/webs, estenosis, oclusiones, irregularidad, pouch lesions, perfusión segmentaria, colaterales bronquiales, aneurisma o malformación; localización lobar/segmentaria y lateralidad; fase y ramas no visualizadas; calidad/limitaciones. Separar hallazgos angiográficos de datos hemodinámicos del cateterismo derecho.",
         "order": 1
       },
       {
@@ -5051,7 +5051,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía pulmonar: [sin alteración angiográfica / tromboembolia residual / estenosis u oclusión / hipertensión pulmonar tromboembólica crónica / malformación / otro]. Hallazgos hemodinámicos [ ].",
+        "placeholder": "Angiografía pulmonar [territorios evaluados] con [hallazgos y distribución]; hallazgos compatibles con enfermedad tromboembólica crónica [si procede] / otra lesión [ ]; territorios no evaluados [ ]. Hemodinámica [solo si medida y reportada por separado]. No inferir hipertensión pulmonar ni su gravedad exclusivamente por apariencia angiográfica.",
         "order": 2
       },
       {
@@ -5059,7 +5059,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Para sospecha inicial de TEP, CTPA o V/Q son las pruebas habituales según contexto. La angiografía por catéter se reserva para evaluación/intervención seleccionada (p. ej. CTEPH o terapia dirigida); no recomendar trombólisis/embolectomía automáticamente.",
+        "placeholder": "Para sospecha inicial de embolia pulmonar aguda, CTPA o gammagrafía V/Q son las pruebas habituales según contexto. En sospecha de CTEPH, V/Q es prueba de cribado; la angiografía por catéter se reserva para caracterización anatómica y planificación terapéutica en centros expertos. Integrar con cateterismo derecho y equipo multidisciplinario; no recomendar trombólisis, embolectomía o BPA automáticamente.",
         "order": 3
       }
     ],
@@ -5075,23 +5075,23 @@
     "id": "35c73634-6bdb-4203-b87f-a0635e08601b",
     "body_part": "VÍA LACRIMAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Dacriocistografía",
+    "description": "Dacriocistografía convencional o por sustracción digital para delinear la luz del sistema de drenaje lagrimal en epífora y obstrucción seleccionada. La inyección intraluminal muestra anatomía, pero no reproduce por sí sola el drenaje fisiológico de la lágrima.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Dacriocistografía [derecha/izquierda/bilateral]; dilatación/canulación del punto lagrimal [superior/inferior]; contraste yodado hidrosoluble de baja osmolaridad [ ]; volumen [ ]; proyecciones/substracción [ ]; imágenes tardías/posición erecta [si realizadas]."
+        "text": "Indicación [epífora, obstrucción sospechada, planificación/revisión quirúrgica]; lado [derecho/izquierdo]; técnica [convencional/DS-DCG/CT-DCG]; consentimiento y examen previo [ ]; punto/canalículo canulado [superior/inferior]; contraste yodado hidrosoluble de baja osmolaridad [ ], volumen administrado [ ], resistencia/dolor/reflujo [ ]; proyecciones, sustracción y/o adquisición CT [ ]; imágenes tardías/posición [si realizadas]. No forzar la inyección ante resistencia o dolor significativo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Puntos y canalículos; saco lagrimal [calibre, contorno, divertículo, defecto]; conducto nasolagrimal [trayecto, estenosis/obstrucción, fuga]; paso del contraste a cavidad nasal y tiempo de evacuación si registrado; reflujo por punto opuesto; lado y nivel de obstrucción."
+        "text": "Describir puntos y canalículos; saco lagrimal (calibre, contorno, divertículo, dacriolito/defecto de llenado); conducto nasolagrimal (trayecto, estenosis/obstrucción, fuga); paso a cavidad nasal y tiempo observado si se registró; reflujo por punto opuesto; nivel y lateralidad. Valorar estructuras óseas/tejidos vecinos solo si la técnica CT las incluye. Señalar artefactos y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Dacriocistografía: [permeabilidad demostrada / obstrucción en... / estenosis / divertículo / fuga / estudio limitado]."
+        "text": "Dacriocistografía [lado y técnica]: [permeabilidad anatómica demostrada / estenosis / obstrucción en nivel / divertículo / dacriolito / fuga / estudio limitado]. Describir el tránsito de contraste observado sin convertir un tiempo aislado en umbral universal de permeabilidad ni afirmar función fisiológica normal."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con examen oftalmológico y contexto quirúrgico. TC/RM-dacriocistografía si sospecha traumática, tumoral o anatómica compleja; no usar tiempo fijo universal para definir permeabilidad."
+        "text": "Correlacionar con examen oftalmológico y pruebas clínicas de drenaje. Considerar CT-dacriocistografía cuando se requiera localización anatómica y relación con estructuras vecinas, especialmente en anatomía compleja o planificación quirúrgica; RM/CT según sospecha de masa o extensión. Evitar instrumentación/inyección en dacriocistitis aguda activa salvo decisión especializada. Documentar reacciones o extravasación."
       }
     },
     "sections": [
@@ -5100,7 +5100,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Dacriocistografía [derecha/izquierda/bilateral]; dilatación/canulación del punto lagrimal [superior/inferior]; contraste yodado hidrosoluble de baja osmolaridad [ ]; volumen [ ]; proyecciones/substracción [ ]; imágenes tardías/posición erecta [si realizadas].",
+        "placeholder": "Indicación [epífora, obstrucción sospechada, planificación/revisión quirúrgica]; lado [derecho/izquierdo]; técnica [convencional/DS-DCG/CT-DCG]; consentimiento y examen previo [ ]; punto/canalículo canulado [superior/inferior]; contraste yodado hidrosoluble de baja osmolaridad [ ], volumen administrado [ ], resistencia/dolor/reflujo [ ]; proyecciones, sustracción y/o adquisición CT [ ]; imágenes tardías/posición [si realizadas]. No forzar la inyección ante resistencia o dolor significativo.",
         "order": 0
       },
       {
@@ -5108,7 +5108,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Puntos y canalículos; saco lagrimal [calibre, contorno, divertículo, defecto]; conducto nasolagrimal [trayecto, estenosis/obstrucción, fuga]; paso del contraste a cavidad nasal y tiempo de evacuación si registrado; reflujo por punto opuesto; lado y nivel de obstrucción.",
+        "placeholder": "Describir puntos y canalículos; saco lagrimal (calibre, contorno, divertículo, dacriolito/defecto de llenado); conducto nasolagrimal (trayecto, estenosis/obstrucción, fuga); paso a cavidad nasal y tiempo observado si se registró; reflujo por punto opuesto; nivel y lateralidad. Valorar estructuras óseas/tejidos vecinos solo si la técnica CT las incluye. Señalar artefactos y limitaciones.",
         "order": 1
       },
       {
@@ -5116,7 +5116,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Dacriocistografía: [permeabilidad demostrada / obstrucción en... / estenosis / divertículo / fuga / estudio limitado].",
+        "placeholder": "Dacriocistografía [lado y técnica]: [permeabilidad anatómica demostrada / estenosis / obstrucción en nivel / divertículo / dacriolito / fuga / estudio limitado]. Describir el tránsito de contraste observado sin convertir un tiempo aislado en umbral universal de permeabilidad ni afirmar función fisiológica normal.",
         "order": 2
       },
       {
@@ -5124,7 +5124,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen oftalmológico y contexto quirúrgico. TC/RM-dacriocistografía si sospecha traumática, tumoral o anatómica compleja; no usar tiempo fijo universal para definir permeabilidad.",
+        "placeholder": "Correlacionar con examen oftalmológico y pruebas clínicas de drenaje. Considerar CT-dacriocistografía cuando se requiera localización anatómica y relación con estructuras vecinas, especialmente en anatomía compleja o planificación quirúrgica; RM/CT según sospecha de masa o extensión. Evitar instrumentación/inyección en dacriocistitis aguda activa salvo decisión especializada. Documentar reacciones o extravasación.",
         "order": 3
       }
     ],
@@ -5140,23 +5140,23 @@
     "id": "3afb4410-b56b-46f2-be18-1ef847c58486",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "Radiografía simple de órbitas solo para indicaciones seleccionadas; no sustituye CT en trauma ni excluye cuerpos extraños no radiopacos.",
+    "description": "Radiografía simple de órbitas para indicaciones limitadas, principalmente cribado de material metálico radiopaco antes de RM cuando el protocolo de seguridad lo contempla. No sustituye TC en trauma orbitario ni excluye cuerpos extraños radiolúcidos.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de órbitas [proyecciones obtenidas]; indicación [cribado previo a RM por posible fragmento metálico/otra indicación seleccionada]; lateralidad; antecedentes de trauma/metal [ ]; limitaciones."
+        "text": "Indicación precisa [cribado de posible fragmento metálico antes de RM / otra indicación excepcional]; antecedente de lesión por metal y mecanismo [ ]; lado [ ]; proyecciones obtenidas [ ]; técnica/posicionamiento y calidad [ ]; estudios previos [ ]. Si la indicación es trauma agudo, documentar si se realizó la modalidad apropiada en lugar de radiografía simple."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Contornos óseos orbitarios visibles; cuerpo extraño radiopaco [localización y tamaño]; calcificación/lesión ósea si visible. La radiografía no evalúa adecuadamente tejidos blandos, nervio óptico, músculos ni excluye cuerpos extraños no radiopacos."
+        "text": "Contornos óseos orbitarios visibles [ ]; material radiopaco [presente/ausente], número, localización y relación aparente con globo orbitario [si determinable]; calcificaciones/hallazgos óseos visibles [ ]. La radiografía no caracteriza de forma fiable tejidos blandos, globo, nervio óptico ni músculos y puede omitir materiales no radiopacos; describir superposición y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Órbitas: [cuerpo extraño radiopaco identificado / no se identifica material radiopaco en las proyecciones obtenidas / hallazgo óseo / estudio limitado]."
+        "text": "Radiografía de órbitas [sin material radiopaco identificado en las proyecciones obtenidas / material radiopaco localizado / hallazgo óseo / estudio limitado]. Un resultado negativo no excluye cuerpo extraño de madera, plástico u otro material radiolúcido, ni descarta lesión orbitaria."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "En trauma orbitario, CT sin contraste es preferida; si se sospecha cuerpo extraño metálico, no realizar RM hasta aclararlo. Una radiografía negativa no excluye fragmentos no metálicos ni lesión orbitaria."
+        "text": "En trauma orbitario agudo, TC de órbitas sin contraste con cortes finos es la modalidad de elección. Si existe sospecha de cuerpo extraño ferromagnético, no realizar RM hasta aclararlo conforme al protocolo de seguridad; una radiografía negativa no siempre basta si persiste una historia de alto riesgo, por lo que se requiere evaluación radiológica/seguridad RM. No utilizar radiografía simple para descartar fractura o lesión de partes blandas."
       }
     },
     "sections": [
@@ -5165,7 +5165,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de órbitas [proyecciones obtenidas]; indicación [cribado previo a RM por posible fragmento metálico/otra indicación seleccionada]; lateralidad; antecedentes de trauma/metal [ ]; limitaciones.",
+        "placeholder": "Indicación precisa [cribado de posible fragmento metálico antes de RM / otra indicación excepcional]; antecedente de lesión por metal y mecanismo [ ]; lado [ ]; proyecciones obtenidas [ ]; técnica/posicionamiento y calidad [ ]; estudios previos [ ]. Si la indicación es trauma agudo, documentar si se realizó la modalidad apropiada en lugar de radiografía simple.",
         "order": 0
       },
       {
@@ -5173,7 +5173,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Contornos óseos orbitarios visibles; cuerpo extraño radiopaco [localización y tamaño]; calcificación/lesión ósea si visible. La radiografía no evalúa adecuadamente tejidos blandos, nervio óptico, músculos ni excluye cuerpos extraños no radiopacos.",
+        "placeholder": "Contornos óseos orbitarios visibles [ ]; material radiopaco [presente/ausente], número, localización y relación aparente con globo orbitario [si determinable]; calcificaciones/hallazgos óseos visibles [ ]. La radiografía no caracteriza de forma fiable tejidos blandos, globo, nervio óptico ni músculos y puede omitir materiales no radiopacos; describir superposición y limitaciones.",
         "order": 1
       },
       {
@@ -5181,7 +5181,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Órbitas: [cuerpo extraño radiopaco identificado / no se identifica material radiopaco en las proyecciones obtenidas / hallazgo óseo / estudio limitado].",
+        "placeholder": "Radiografía de órbitas [sin material radiopaco identificado en las proyecciones obtenidas / material radiopaco localizado / hallazgo óseo / estudio limitado]. Un resultado negativo no excluye cuerpo extraño de madera, plástico u otro material radiolúcido, ni descarta lesión orbitaria.",
         "order": 2
       },
       {
@@ -5189,7 +5189,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En trauma orbitario, CT sin contraste es preferida; si se sospecha cuerpo extraño metálico, no realizar RM hasta aclararlo. Una radiografía negativa no excluye fragmentos no metálicos ni lesión orbitaria.",
+        "placeholder": "En trauma orbitario agudo, TC de órbitas sin contraste con cortes finos es la modalidad de elección. Si existe sospecha de cuerpo extraño ferromagnético, no realizar RM hasta aclararlo conforme al protocolo de seguridad; una radiografía negativa no siempre basta si persiste una historia de alto riesgo, por lo que se requiere evaluación radiológica/seguridad RM. No utilizar radiografía simple para descartar fractura o lesión de partes blandas.",
         "order": 3
       }
     ],
