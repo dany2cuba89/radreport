@@ -5005,12 +5005,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Creación o revisión de TIPS (Derivación Portosistémica Intrahepática Transyugular)",
+    "name": "Creación de TIPS (Derivación Portosistémica Intrahepática Transyugular)",
     "modality": "CR",
     "id": "55956787-9dea-43f5-b29f-2cf33663a1af",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Procedimiento endovascular transyugular para creación o revisión de derivación portosistémica intrahepática.",
+    "description": "Creación inicial de una derivación portosistémica intrahepática transyugular mediante punción portal transhepática y colocación de endoprótesis.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5035,7 +5035,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica. Cateterización de vena hepática [ ]; venografía inicial y medición de presiones portales/sistémicas según protocolo. Punción portal transhepática; trayecto intrahepático; stent cubierto [tipo/diámetro/longitud]; angioplastia [si realizada]. Registrar radiación y contraste cuando disponibles.",
+        "placeholder": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica; cateterización de vena hepática [ ]; venografía; punción portal transhepática y rama objetivo [ ]; medición de presiones portal y sistémica antes del shunt; dilatación del trayecto; stent cubierto [tipo/diámetro/longitud]; angioplastia [ ]; embolización concomitante [si realizada]. Registrar contraste, radiación y sedación.",
         "order": 0
       },
       {
@@ -5043,7 +5043,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [hemorragia variceal/ascitis refractaria/otras]. Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto y posición del stent desde vena hepática hasta rama portal. Flujo y opacificación intrahepática. Presión portal y presión venosa sistémica antes/después; gradiente portosistémico calculado [mmHg]. Embolización concomitante [sí/no y territorio].",
+        "placeholder": "Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto de punción y posición de la endoprótesis desde vena hepática hasta rama portal; opacificación y flujo final; presiones pre y postprocedimiento y gradiente portosistémico calculado; embolización concomitante y territorio; extravasación u otras complicaciones.",
         "order": 1
       },
       {
@@ -5051,7 +5051,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TIPS [creado/revisado/no completado]. Gradiente portosistémico pre [ ] y post [ ] mmHg; cambio [ ]. Flujo y permeabilidad angiográfica final [ ]. Complicaciones [ninguna/hemorragia/lesión vascular/hemobilia u otra].",
+        "placeholder": "Creación de TIPS [exitosa/no completada]; endoprótesis [tipo/diámetro/longitud] y posición [ ]; gradiente portosistémico pre [ ] y post [ ] mmHg; flujo/permeabilidad angiográfica final [ ]; complicaciones [ ].",
         "order": 2
       },
       {
@@ -5059,7 +5059,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia Doppler según protocolo institucional y situación clínica; documentar fecha basal y comparar velocidades/flujo. Seguimiento por hepatología. No inferir gradiente ni función del shunt a partir de una sola velocidad Doppler ni indicar revisión por umbrales aislados.",
+        "placeholder": "Documentar el resultado hemodinámico y la fecha basal para la vigilancia según indicación clínica y protocolo institucional. No inferir función del shunt a partir de una velocidad Doppler aislada ni indicar revisión por umbral aislado.",
         "order": 3
       }
     ],
@@ -5850,12 +5850,12 @@
     "content_source": "template_data"
   },
   {
-    "name": "Mielografía (Cervical / Dorsal / Lumbar)",
+    "name": "Mielografía Cervical",
     "modality": "CR",
     "id": "ecc301a3-d6b9-451b-b0f0-46c83411ea1d",
-    "body_part": "MÉDULA ESPINAL",
+    "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Mielografía (Cervical / Dorsal / Lumbar)",
+    "description": "Mielografía dirigida al canal cervical; la vía de administración del contraste debe documentar si fue lumbar con ascenso del contraste o punción cervical directa.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5880,7 +5880,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Punción lumbar/suboccipital con instalación de contraste yodado intratecal y proyecciones dinámicas bajo fluoroscopia en [región].",
+        "placeholder": "Fluoroscopia tras administración intratecal de contraste yodado no iónico. Región objetivo cervical; registrar vía de acceso [punción lumbar con ascenso del contraste / punción cervical directa], nivel de punción, posición/maniobras de mesa, distribución del contraste y si se realizó TC-mielografía. Documentar tolerancia y limitaciones.",
         "order": 0
       },
       {
@@ -5888,7 +5888,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Columna de contraste intratecal sin bloqueos ni defectos de repleción. Raíces nerviosas y espacios subaracnoideos de calibre normal. Sin extravasación ni complicaciones. [Si hernia: defecto en nivel X].",
+        "placeholder": "Opacificación del espacio subaracnoideo cervical [ ]; contorno del saco tecal y médula [ ]; raíces y mangas radiculares [ ]; defectos de repleción, bloqueos, estenosis, compresión o extravasación [nivel y lateralidad]; relación con material quirúrgico [ ]; hallazgos no evaluables [ ].",
         "order": 1
       },
       {
@@ -5896,7 +5896,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mielografía [región]: [Normal / Estenosis de canal / Hernia discal / Compresión medular / Aracnoiditis / Fístula de LCR].",
+        "placeholder": "Mielografía cervical: [sin alteraciones demostrables / hallazgo descrito en nivel y lado]. Grado/localización de compromiso del canal o raíces [ ]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -5904,7 +5904,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN de columna como estudio de elección. Valoración neuroquirúrgica si compresión o estenosis significativa.",
+        "placeholder": "Correlacionar con RM/TC y pregunta clínica. Comunicar de forma oportuna compresión crítica o hallazgo urgente. No recomendar cirugía ni tratamiento desde la plantilla.",
         "order": 3
       }
     ],
@@ -11103,5 +11103,200 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Revisión de TIPS (Venografía y Manometría)",
+    "modality": "CR",
+    "id": "a7c9e1f3-5b6d-4f80-9a12-c3d5e7f90123",
+    "body_part": "INTERVENCIONISMO",
+    "version": "1.0",
+    "description": "Evaluación invasiva de un TIPS previamente implantado por sospecha clínica o Doppler de disfunción; puede incluir angioplastia, extensión/restenting o embolización cuando se realiza.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica. Cateterización de vena hepática [ ]; venografía inicial y medición de presiones portales/sistémicas según protocolo. Punción portal transhepática; trayecto intrahepático; stent cubierto [tipo/diámetro/longitud]; angioplastia [si realizada]. Registrar radiación y contraste cuando disponibles."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Indicación [hemorragia variceal/ascitis refractaria/otras]. Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto y posición del stent desde vena hepática hasta rama portal. Flujo y opacificación intrahepática. Presión portal y presión venosa sistémica antes/después; gradiente portosistémico calculado [mmHg]. Embolización concomitante [sí/no y territorio]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "TIPS [creado/revisado/no completado]. Gradiente portosistémico pre [ ] y post [ ] mmHg; cambio [ ]. Flujo y permeabilidad angiográfica final [ ]. Complicaciones [ninguna/hemorragia/lesión vascular/hemobilia u otra]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilancia Doppler según protocolo institucional y situación clínica; documentar fecha basal y comparar velocidades/flujo. Seguimiento por hepatología. No inferir gradiente ni función del shunt a partir de una sola velocidad Doppler ni indicar revisión por umbrales aislados."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso venoso [yugular derecha/izquierda]; cateterización selectiva del TIPS existente; venografía inicial; medición de presiones portal y sistémica y gradiente portosistémico; cruce de estenosis/oclusión [ ]; angioplastia con balón [diámetro/presión]; extensión o nuevo stent [si realizado]; trombectomía/embolización de colaterales [solo si realizada]. Registrar contraste, radiación y sedación.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Permeabilidad del TIPS [ ]; localización y longitud de estenosis/oclusión [ ]; angulación/kinking o mala alineación [ ]; trombo [ ]; colaterales y varices [ ]; presiones y gradiente antes/después; resultado angiográfico y hemodinámico tras maniobras; extravasación u otras complicaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Revisión de TIPS [diagnóstica/terapéutica], con disfunción [confirmada/no demostrada]; maniobras realizadas [ ]; gradiente pre [ ] y post [ ] mmHg; permeabilidad final [ ]; complicaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, Doppler y contexto portal. No aplicar un umbral único de velocidad o gradiente como indicación automática de nueva revisión; documentar si la intervención fue realizada y su resultado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "export_fallback"
+  },
+  {
+    "name": "Mielografía Torácica",
+    "modality": "CR",
+    "id": "b8d0f2a4-6c8e-4012-a345-d6e8f0a1b2c3",
+    "body_part": "COLUMNA TORÁCICA",
+    "version": "1.0",
+    "description": "Mielografía dirigida al canal torácico; documenta distribución intratecal del contraste y cobertura torácica efectiva.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Punción lumbar/suboccipital con instalación de contraste yodado intratecal y proyecciones dinámicas bajo fluoroscopia en [región]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Columna de contraste intratecal sin bloqueos ni defectos de repleción. Raíces nerviosas y espacios subaracnoideos de calibre normal. Sin extravasación ni complicaciones. [Si hernia: defecto en nivel X]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mielografía [región]: [Normal / Estenosis de canal / Hernia discal / Compresión medular / Aracnoiditis / Fístula de LCR]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "RMN de columna como estudio de elección. Valoración neuroquirúrgica si compresión o estenosis significativa."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fluoroscopia tras administración intratecal de contraste yodado no iónico. Región objetivo torácica; registrar vía de acceso [habitualmente lumbar / otra], nivel de punción, posición/maniobras de mesa para dirigir el contraste, distribución y cobertura del canal torácico, y si se realizó TC-mielografía. Documentar tolerancia y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Opacificación del espacio subaracnoideo torácico [ ]; contorno del saco tecal y médula [ ]; raíces [ ]; defectos de repleción, bloqueos, estenosis, compresión o extravasación [nivel]; relación con material quirúrgico [ ]; hallazgos no evaluables [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Mielografía torácica: [sin alteraciones demostrables / hallazgo descrito en nivel]. Grado/localización de compromiso del canal o médula [ ]; limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con RM/TC y pregunta clínica. Comunicar de forma oportuna compresión crítica o hallazgo urgente. No recomendar cirugía ni tratamiento desde la plantilla.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "template_data"
+  },
+  {
+    "name": "Mielografía Lumbar",
+    "modality": "CR",
+    "id": "c9e1f3a5-7d9f-4123-b456-e7f901a2b3c4",
+    "body_part": "COLUMNA LUMBAR",
+    "version": "1.0",
+    "description": "Mielografía dirigida al canal lumbar/lumbosacro; documenta nivel de punción, distribución intratecal y cobertura lumbar efectiva.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Punción lumbar/suboccipital con instalación de contraste yodado intratecal y proyecciones dinámicas bajo fluoroscopia en [región]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Columna de contraste intratecal sin bloqueos ni defectos de repleción. Raíces nerviosas y espacios subaracnoideos de calibre normal. Sin extravasación ni complicaciones. [Si hernia: defecto en nivel X]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Mielografía [región]: [Normal / Estenosis de canal / Hernia discal / Compresión medular / Aracnoiditis / Fístula de LCR]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "RMN de columna como estudio de elección. Valoración neuroquirúrgica si compresión o estenosis significativa."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fluoroscopia tras punción lumbar e inyección intratecal de contraste yodado no iónico; registrar nivel y abordaje de punción, posición/maniobras de mesa, distribución del contraste, cobertura lumbar/lumbosacra y si se realizó TC-mielografía. Documentar tolerancia y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Opacificación del espacio subaracnoideo lumbar [ ]; contorno del saco tecal [ ]; raíces de cauda equina [ ]; defectos de repleción, bloqueos, estenosis central/lateral, compresión radicular o extravasación [nivel y lado]; relación con material quirúrgico [ ]; hallazgos no evaluables [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Mielografía lumbar: [sin alteraciones demostrables / hallazgo descrito en nivel y lado]. Grado/localización de compromiso del canal o raíces [ ]; limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con RM/TC y pregunta clínica. Comunicar de forma oportuna compresión crítica o hallazgo urgente. No recomendar cirugía ni tratamiento desde la plantilla.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "template_data"
   }
 ]
