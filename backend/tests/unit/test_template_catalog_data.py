@@ -3575,3 +3575,34 @@ def test_tanda_229_cervical_mapping_ankle_prostate_and_thyroid_elastography_cons
     assert "ápex a base" in trus_text and "no asignar pi-rads" in trus_text
     assert "vía de aguja" in biopsy_text and "transperineal" in biopsy_text and "transrectal" in biopsy_text
     assert "elastografía" in thyroid_text and "no aplicar cortes universales" in thyroid_text
+
+
+
+def test_tanda_230_tcd_ivc_dvt_portal_and_aortic_doppler_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "ec84a895-f0d1-4ceb-bb37-3718b4faa763",
+        "46b4e3b1-18b4-47d9-b812-f9489d667b24",
+        "6e78f5f7-81b9-4db9-9ab4-2dfe5ccf7540",
+        "31c80c09-b910-4217-8cf0-022388912062",
+        "27197223-6aeb-49b9-8484-5723e14129a7",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    tcd, ivc, dvt, portal, aorta = [by_id[i] for i in ids]
+    tcd_text = " ".join(section["placeholder"] for section in tcd["sections"]).lower()
+    ivc_text = " ".join(section["placeholder"] for section in ivc["sections"]).lower()
+    dvt_text = " ".join(section["placeholder"] for section in dvt["sections"]).lower()
+    portal_text = " ".join(section["placeholder"] for section in portal["sections"]).lower()
+    aorta_text = " ".join(section["placeholder"] for section in aorta["sections"]).lower()
+    assert "estado de alerta/quietud" in tcd_text and "no etiquetar vasoespasmo" in tcd_text
+    assert "no inferir presión auricular derecha" in ivc_text
+    assert "compresión transversal seriada cada ≤2 cm" in dvt_text
+    assert "no estimar gradiente portosistémico invasivo" in portal_text
+    assert "externo-externo" in aorta_text and "≥3,0 cm" in aorta_text
