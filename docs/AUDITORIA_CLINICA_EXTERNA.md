@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 329 UUID únicos con revisión individual documentada, de un catálogo de 506 definiciones; quedan 177 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 335 UUID únicos con revisión individual documentada, de un catálogo de 506 definiciones; quedan 171 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -1928,3 +1928,22 @@ La revisión del catálogo US confirmó que ya existían protocolos separados pa
 9. **Sonographic Tracking of the Lower Limb Peripheral Nerves: A Pictorial Essay and Video Demonstration.** Am J Phys Med Rehabil. 2016. Incluye trazado de nervios femoral, obturador, pudendo, cutáneo femoral lateral, ciático, safeno y sural; señala las dificultades de visualización de nervios profundos. https://pubmed.ncbi.nlm.nih.gov/26945217/
 
 **Límites:** los nervios cutáneos pequeños y sus ramas pueden no visualizarse de forma fiable en todos los pacientes. No se establecen puntos de corte universales de área transversal ni se infiere severidad funcional por ecografía. Los hallazgos se describen por nivel anatómico, lado, método de medición y correlación clínica; electrodiagnóstico y RM/neurografía se reservan según la pregunta y la sospecha de lesión profunda, proximal o compleja.
+
+
+## Tanda 72 — Arteriografía cerebral, carotídea y mielografía: corrección de protocolos mezclados
+
+La auditoría de CR detectó contaminación clínica grave en dos plantillas activas de angiografía: ambas contenían hallazgos y conclusiones de flebografía orbitaria y mielografía (senos cavernosos, venas oftálmicas, compresión del saco dural y raíces), incompatibles con sus títulos. Se corrigieron conservando los UUID:
+
+1. **Angiografía Cerebral Diagnóstica por Sustracción Digital (Circulación Intracraneal)** — UUID `6855cd08-4a75-41f1-a7c8-ded0cf9c2164`: ahora recoge únicamente la circulación intracraneal efectivamente cateterizada, vasos, lados, proyecciones, fases arterial/capilar/venosa, aneurisma, MAV, fístula, vasoespasmo y limitaciones. Ya no presupone un estudio de arco aórtico o vasos cervicales.
+2. **Angiografía Selectiva de Carótidas (Unilateral o Bilateral)** — UUID `547ab5f3-0ed2-4ce9-9042-d946199d6c5b`: separa carótidas comunes, internas y externas, niveles cervical/intracraneal realmente adquiridos y cuantificación NASCET solo cuando corresponde a estenosis aterosclerótica extracraneal.
+3. Se retiró del selector **Arteriografía Carotídea (Bilateral/Unilateral) / Espinal / Medular / Vertebral / Panarteriografía Cerebral**, UUID histórico `69f99aa6-fb69-4e55-b8dd-06b77e6696de`. Agrupaba procedimientos de territorios y objetivos distintos; se conserva la plantilla dedicada de arteriografía espinal/medular (`acf53a02-3acf-4186-a457-a3be38a69fdf`) y las plantillas carotídea y cerebral específicas.
+4. Se retiró **Flebografía Orbitaria (Bilateral/Unilateral) / Mielografía (Cervical/Dorsal/Lumbar)**, UUID histórico `53600cbc-829a-41f9-a894-341646e7ddb5`. La mielografía tiene su protocolo dedicado (`ecc301a3-d6b9-451b-b0f0-46c83411ea1d`); la flebografía orbitaria no debe mezclarse con ella ni presentarse como parte de una angiografía cerebral rutinaria.
+
+### Fuentes externas contrastadas
+
+1. **ACR–ASNR–SPR.** *Practice Parameter for the Performance of Myelography and Cisternography*. Define la mielografía como punción del espacio subaracnoideo e instilación intratecal de contraste yodado no iónico bajo guía fluoroscópica, con posicionamiento del contraste para el territorio espinal o cisternal de interés; establece indicaciones y cuidados pre/postprocedimiento propios. Esto confirma que no es una fase o componente intercambiable de una angiografía cerebral/carotídea. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64
+2. **Society of NeuroInterventional Surgery (SNIS).** *Diagnostic cerebral angiography: A report of the SNIS Standards and Guidelines Committee*, 2026. Describe la angiografía cerebral diagnóstica como procedimiento neurointervencionista por catéter, con preparación, acceso, evaluación vascular, contraste y vigilancia específicos. https://jnis.bmj.com/content/early/2026/04/30/jnis-2026-024980
+3. **Society of Interventional Radiology.** *Quality Improvement Guidelines for Diagnostic Arteriography*. Define la arteriografía diagnóstica por catéter como procedimiento invasivo con indicaciones, selección de pacientes, adquisición completa del territorio vascular pertinente y control de complicaciones. https://www.scvir.org/misc/Qual_improv_guide_Diag_arteriography.pdf
+4. **ASNR.** *Myelography*. Explica la administración intratecal de contraste para evaluar canal espinal, médula y raíces; describe su relación con TC y RM y sus indicaciones específicas. https://www.asnr.org/patientinfo/procedures/myelography.shtml
+
+**Límites:** el informe debe describir solo vasos y territorios realmente cateterizados/opacificados. La clasificación NASCET se aplica a estenosis aterosclerótica de carótida interna extracraneal y no debe extrapolarse a otros segmentos o etiologías. Las recomendaciones de embolización, cirugía, anticoagulación o revascularización no se generan automáticamente; los hallazgos urgentes deben comunicarse al equipo responsable.
