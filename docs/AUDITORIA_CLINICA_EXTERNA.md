@@ -3311,6 +3311,18 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 149 — RM cardíaca congénita: Fontan y Tetralogía de Fallot reparada (MR)
+
+**Resultado:** se incorporan dos plantillas de indicación específica, manteniendo la plantilla general de cardiopatía congénita para otras lesiones. La guía SCMR de reporte de cardiopatía congénita y las plantillas de SCMR distinguen explícitamente lesiones como Fontan y Tetralogía de Fallot.
+
+**Fontan — nueva plantilla:** tipo/etapa de conexión cavopulmonar, fecha y reparaciones, fenestración, conducto/Glenn, ramas pulmonares, colaterales venovenosas y aortopulmonares, retorno venoso y función del ventrículo dominante. Se exige describir planos/VENC/FC/corrección de fondo y calidad de contraste de fase. Se evita calcular Qp/Qs cuando colaterales o anatomía compleja invalidan supuestos y se explicita que la RM no mide directamente presiones Fontan ni sustituye cateterismo.
+
+**Tetralogía de Fallot reparada — nueva plantilla:** volúmenes/FE/masa del VD, volumen y fracción regurgitante pulmonar, tracto de salida/parche, aneurisma/disquinesia, arterias pulmonares y flujo, función VI, lesiones residuales (VSD, válvulas, aorta) y comparación seriada. Se evita indicar reemplazo valvular por un parámetro aislado.
+
+**Fuente externa:** SCMR, *Guidelines for reporting cardiovascular magnetic resonance examinations in patients with congenital heart disease* (2024), que establece los elementos de reporte de lesiones congénitas y cuantificación hemodinámica; SCMR Reporting Templates (Fontan y Tetralogy of Fallot). https://www.journalofcmr.com/article/S1097-6647%2824%2901089-5/fulltext · https://scmr.org/scmr-reporting-templates/
+
+**Conteo:** dos nuevas plantillas activas y diferenciadas; MR 80, total 422. No se elimina ni se fusiona la plantilla congénita general.
+
 ## Tanda 148 — RM cardíaca: separación de MCH/miocardiopatía arritmogénica y flujos congénitos (MR)
 
 **Resultado:** la plantilla genérica de miocardiopatías no debe absorber fenotipos con elementos de reporte específicos. Se añadieron dos plantillas independientes y activas: RM para miocardiopatía hipertrófica (MCH) y RM para miocardiopatía arritmogénica (VD/VI). Se conserva la plantilla general para otros fenotipos y se refuerza la plantilla congénita existente.
