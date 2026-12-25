@@ -247,3 +247,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **RM mamaria bilateral diagnóstica vs cribado alto riesgo:** se mantienen separadas, porque una evalúa un hallazgo/pregunta clínica y la otra examina población asintomática de riesgo elevado.
 - **RM mamaria bilateral diagnóstica vs estadificación:** se mantienen separadas; cáncer conocido y extensión locorregional corresponden a categoría BI-RADS 6 y requieren informe de extensión, no un informe de problema diagnóstico.
 - **Defaults eliminados:** no se presupone respuesta completa, estabilidad, lesión benigna, cáncer confirmado, contraste administrado ni procedimiento de artrografía.
+
+
+## Triage de agrupaciones y duplicados — Tanda 210
+
+- **RM pancreática con MRCP vs MRCP biliar:** mantener separadas. En la RM pancreática la MRCP caracteriza comunicación de quistes/IPMN con el conducto pancreático y se integra con secuencias parenquimatosas/dinámicas según indicación. La MRCP biliar primaria responde a obstrucción, coledocolitiasis, estenosis o fuga. No convertir la visualización incidental del conducto pancreático en estudio pancreático dedicado.
+- **RM de partes blandas de pelvis vs protocolos pélvicos por órgano:** mantener como masa profunda musculoesquelética/compartimental. No sustituye protocolos de recto, próstata, ginecológicos, cadera ni articulaciones sacroilíacas. La localización y la profundidad determinan la cobertura.
+- **mpMRI diagnóstica de próstata vs mapeo prebiopsia:** comparten la misma base PI-RADS v2.1 y no representan necesariamente dos adquisiciones distintas. Se mantienen dos plantillas de informe por ahora porque la segunda requiere datos operativos de mapeo/registro de blancos para fusión; la auditoría de UX debe comprobar que la app no las presenta como dos estudios obligatorios o equivalentes a la biopsia. Reconsiderar consolidación si el selector puede ofrecer un modo opcional de mapeo en una sola plantilla sin perder trazabilidad.
+- **mpMRI diagnóstica vs vigilancia activa:** mantener separadas. PI-RADS caracteriza lesiones en sospecha diagnóstica de paciente sin tratamiento radical previo; PRECISE mide cambio radiológico longitudinal en cáncer confirmado bajo vigilancia activa. No asignar PRECISE al estudio inicial.
+- **PI-QUAL v2:** escala de 1–3; no existe umbral ≥4. En vigilancia activa, calidad no diagnóstica no debe forzarse a PRECISE 1–5: registrar PRECISE X/no puntuable según calidad.
+- **Defaults ocultos:** se eliminó el objeto `defaults` de la plantilla de masa profunda pélvica; se mantiene la regla global de no prellenar hallazgos normales ni procedimientos no realizados.
