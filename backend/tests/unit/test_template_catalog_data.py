@@ -3694,7 +3694,7 @@ def test_tanda_233_renal_mesenteric_neonatal_spine_appendix_and_intussusception_
     spine_text = " ".join(section["placeholder"] for section in spine["sections"]).lower()
     appendix_text = " ".join(section["placeholder"] for section in appendix["sections"]).lower()
     intussusception_text = " ".join(section["placeholder"] for section in intussusception["sections"]).lower()
-    assert "rar≥3,5" in renal_text and "tardus-parvus" in renal_text
+    assert "rar ≥3,5" in renal_text and "tardus-parvus" in renal_text
     assert "psv >200 cm/s" in mesenteric_text and "psv >275 cm/s" in mesenteric_text
     assert "filum terminale" in spine_text and ">2,5 cm del ano" in spine_text
     assert "diámetro >6 mm" in appendix_text and "pared >3 mm" in appendix_text
