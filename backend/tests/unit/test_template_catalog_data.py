@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 553
-    assert len(ids) == len(set(ids)) == 553
+    assert len(records) == 554
+    assert len(ids) == len(set(ids)) == 554
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,7 +53,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 402
+    assert len(active) == 403
     assert len(inactive) == 151
     assert len(active) + len(inactive) == len(records)
 
@@ -229,6 +229,26 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_100_separates_native_abdominal_aorta_ct_from_post_evar_surveillance():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    native = by_id["dd8a2d08-82af-41cc-9a20-1613700bea82"]
+    evar = by_id["f1a0c003-0001-4000-8000-000000000013"]
+
+    assert native["name"] == "Angio-TC de Aorta Abdominal Nativa (Aneurisma / Disección / Planificación)"
+    assert evar["name"] == "Angio-TC de Aorta Abdominal Post-EVAR (Seguimiento / Endofuga)"
+    assert "post-evar" not in native["description"].lower()
+    assert "post-evar" in evar["description"].lower()
+
+    native_text = " ".join(section["placeholder"] for section in native["sections"]).lower()
+    evar_text = " ".join(section["placeholder"] for section in evar["sections"]).lower()
+    assert "aorta abdominal nativa" in native["sections"][0]["placeholder"].lower()
+    assert "fases" in evar_text and "endofuga" in evar_text
+    assert "volumen" in evar_text and "dispositivo" in evar_text
+    assert "una sola fase arterial excluye endofuga" in evar_text
+    assert "no imponer intervalos de seguimiento automáticos" in evar["sections"][3]["placeholder"].lower()
+    assert all(not (section["default_text"] or "").strip() for section in evar["sections"])
+
 
 def test_tanda_99_replaces_generic_extremity_ct_with_anatomy_specific_templates():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
