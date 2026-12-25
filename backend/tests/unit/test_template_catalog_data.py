@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 410
-    assert len(ids) == len(set(ids)) == 410
+    assert len(records) == 411
+    assert len(ids) == len(set(ids)) == 411
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 410
+    assert len(records) == 411
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -498,7 +498,7 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
-        "cr": (109, 109),
+        "cr": (110, 110),
         "ct": (63, 63),
         "dx": (5, 5),
         "mg": (10, 10),
@@ -511,6 +511,27 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         items = [item for file_modality, item in records if file_modality == modality]
         assert len(items) == total, modality
         assert sum(bool(item.get("is_active", True)) for item in items) == active, modality
+
+
+
+def test_tanda_113_separates_single_and_double_contrast_enemas():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    single = by_id["e9a123ef-5120-406b-bb9b-d587d5fb6481"]
+    double = by_id["391952be-6cd5-41cf-ba9a-2328f75770ee"]
+
+    assert "contraste único" in single["name"].lower()
+    assert "doble contraste" in double["name"].lower()
+    assert "hidrosoluble" in single["description"].lower()
+    assert "alta densidad" in double["description"].lower()
+    single_technique = single["sections"][0]["placeholder"].lower()
+    double_technique = double["sections"][0]["placeholder"].lower()
+    assert "fuga/perforación" in single_technique
+    assert "obstrucción/volvulus" in single_technique
+    assert "insuflación de aire" in double_technique
+    assert "recubrimiento mucoso" in double_technique
+    double_findings = double["sections"][1]["placeholder"].lower()
+    assert "distintas posiciones" in double_findings
+    assert all(not (section["default_text"] or "").strip() for item in (single, double) for section in item["sections"])
 
 
 def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
