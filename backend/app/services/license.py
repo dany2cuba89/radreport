@@ -46,11 +46,14 @@ class LicensePayload:
         self.version = 1
 
     def to_dict(self) -> Dict[str, Any]:
+        def _serialize(value):
+            return value.isoformat() if isinstance(value, datetime) else value
+
         return {
             "hospital_name": self.hospital_name,
             "hospital_code": self.hospital_code,
-            "issued_at": self.issued_at,
-            "expires_at": self.expires_at,
+            "issued_at": _serialize(self.issued_at),
+            "expires_at": _serialize(self.expires_at),
             "max_users": self.max_users,
             "max_studies_per_month": self.max_studies_per_month,
             "modules_enabled": self.modules_enabled,
