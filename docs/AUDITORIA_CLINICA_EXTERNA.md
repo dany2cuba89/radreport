@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (25-12-2026, tras Tanda 105):** el inventario contiene 561 UUID; 561 UUID tienen revisión individual documentada, incluidas las plantillas específicas y la sustitución documentada de la plantilla histórica en Tanda 105. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (25-12-2026, tras Tanda 107):** el inventario contiene 561 UUID; 561 UUID tienen revisión individual documentada, incluidas las plantillas específicas y la sustitución documentada de la plantilla histórica en Tanda 105. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2881,3 +2881,25 @@ Se identificó una plantilla activa «TAC de Pelvis con Contraste (Oncológico /
 Se protege la inactivación de la plantilla paraguas, la coherencia entre nombre y fase postcontraste única, la ausencia de opciones de fase simple en esta plantilla y la prohibición de declarar normalidad abdominal fuera del campo.
 
 **Límites:** esta plantilla no es protocolo universal de estadificación oncológica, uro-TC ni caracterización de masa anexial. La cobertura y fase dependen de la pregunta clínica y de los protocolos dedicados disponibles.
+
+
+## Tanda 107 — Doppler transcraneal general y vigilancia de vasoespasmo en HSA aneurismática
+
+Se identificaron dos plantillas activas que se solapaban: una genérica de Doppler transcraneal y otra «espectral» cuyo contenido también era genérico, aunque mencionaba vasoespasmo. Se mantiene el UUID de ambas, pero se delimita su indicación para evitar que la plantilla general mezcle cribado de anemia falciforme/shunt/otras evaluaciones con la vigilancia seriada de vasoespasmo tras HSA aneurismática.
+
+### Plantillas resultantes
+
+- `ec84a895-f0d1-4ceb-bb37-3718b4faa763` — Doppler transcraneal general para protocolos específicos distintos de la vigilancia seriada de vasoespasmo por HSA aneurismática. Se exige identificar método y protocolo; en anemia falciforme no se intercambian umbrales de Doppler no imagen y dúplex con imagen.
+- `d890fa99-e3ab-431c-ae38-e4cd8566b349` — Doppler transcraneal dedicado a vigilancia de vasoespasmo en HSA aneurismática: día desde el sangrado, tendencias seriadas, velocidades por territorio, relación de Lindegaard, ventanas limitadas y correlación clínica. No se permite excluir isquemia cerebral tardía por un TCD normal.
+
+### Fuentes externas cotejadas
+
+1. **AHA/ASA 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage**, sección 8.2. Considera razonable el monitoreo con TCD para detectar vasoespasmo y predecir isquemia cerebral tardía (COR 2a, LOE B-NR); describe la dependencia del operador, ventanas acústicas y factores fisiológicos que afectan la medición. https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000436
+2. **ASH 2020 Guidelines for Sickle Cell Disease: Cerebrovascular Disease.** El cribado pediátrico requiere método y criterios específicos (TAMMV, técnica Doppler no imagen); no se deben transferir umbrales a TCD dúplex de imagen ni usar PSV como sustituto. https://pmc.ncbi.nlm.nih.gov/articles/PMC7189278/
+3. **AHA/ASA 2024 Guideline for the Primary Prevention of Stroke**, sección de enfermedad falciforme. Reitera que los umbrales difieren entre Doppler dedicado y TCD de imagen y que debe documentarse la técnica utilizada. https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000475
+
+### Pruebas añadidas
+
+Se verifica que la plantilla general no ofrezca vasoespasmo como indicación mezclada, que la específica nombre HSA aneurismática, exija tendencia y Lindegaard cuando se mida, documente ventanas y prohíba excluir isquemia tardía por un TCD normal.
+
+**Límites:** TCD es una prueba hemodinámica indirecta, dependiente de operador y ventanas. No sustituye el examen neurológico ni CTA/CTP/DSA cuando la sospecha clínica lo requiere. Los criterios y umbrales deben corresponder a la indicación, edad, equipo y método.
