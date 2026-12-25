@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global reconciliado tras Tanda 152:** el catálogo oficial distribuido contiene 425 UUID únicos y activos; los 425 tienen ahora una entrada de revisión individual documentada en esta auditoría. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. La reconciliación detectó que las siete plantillas MR añadidas en las Tandas 148–151 y una plantilla NM de leucocitos marcados no tenían UUID ni revisión individual en este documento; se incorporan y cotejan en Tanda 152. Las menciones de UUID retirados quedan como trazabilidad de decisiones, no como plantillas disponibles. La cobertura documental individual no equivale a certificación clínica, validación prospectiva ni aprobación institucional; la revisión de contenido continúa como proceso de control de calidad y puede detectar nuevos defectos. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global reconciliado tras Tanda 153:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 3/425 han completado segunda pasada semántica (PT), 422/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -3310,6 +3310,47 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
+
+## Tanda 153 — Segunda pasada semántica de PET/CT (PT, 3 plantillas)
+
+**Alcance real:** revisión de la definición completa y de sus cuatro secciones en las tres plantillas PT. Esta tanda no añade plantillas y no declara validación final ni aprobación clínica.
+
+### 1. PET/CT con 18F-FDG para Oncología
+UUID: `1550dbac-e2ce-4851-9f5b-56ad66e03c7f`
+
+**Cambios realizados:**
+- Se exige documentar actividad administrada y residual para calcular actividad neta, vía/sitio de inyección y posible extravasación.
+- Se explicita la normalización SUVbw/SUL, la reconstrucción cuantitativa armonizada y la comparabilidad técnica para estudios seriados.
+- Se limita Deauville-Lugano a linfoma y PERCIST 1.0 a tumores/escenarios en los que se cumplan sus requisitos. Se especifican SULpeak y referencias hepática/mediastínica cuando se aplica PERCIST.
+- Se prohíbe inferir respuesta cuantitativa comparando SUV/SUL cuando hayan cambiado de forma invalidante el trazador, intervalo de captación, preparación, calibración o reconstrucción.
+
+### 2. PET/CT con 18F-FDG para Infección e Inflamación
+UUID: `2993652e-77c9-46cf-8a94-76dc3ded711c`
+
+**Cambios realizados:**
+- Para sospecha de infección de injerto/endoprótesis vascular, se aclara que CTA es la evaluación anatómica inicial y que la imagen nuclear complementa CTA negativa/equívoca con sospecha persistente.
+- En los primeros cuatro meses tras cirugía vascular, se prioriza leucocitos autólogos marcados con SPECT/CT cuando estén disponibles; FDG-PET/CT no queda prohibida, pero una captación positiva exige cautela por inflamación estéril.
+- Después de cuatro meses FDG-PET/CT puede ser útil, sin tratar la captación periprotésica como sinónimo automático de infección.
+
+### 3. PET/TC de Receptores de Somatostatina (68Ga / 64Cu-DOTATATE)
+UUID: `f1a0c007-0001-4000-8000-000000000001`
+
+**Cambios realizados:**
+- Se incorporan ventanas de captación para objetivo de 60 min: 55–75 min para 68Ga-DOTATATE y 45–90 min para 64Cu-DOTATATE; se señala que 64Cu puede requerir más tiempo por posición y ajustes específicos de adquisición/reconstrucción.
+- Se añaden trampas de interpretación: captación fisiológica en proceso uncinado pancreático y falsos positivos en tejidos no tumorales SSTR-positivos (inflamación, fractura/cicatrización, meningioma, bazo accesorio, entre otros).
+- Se matiza Krenning: puede describirse un score adaptado a PET si se declara método y referencia; no debe equipararse sin explicación a la puntuación histórica de gammagrafía SPECT.
+- Se explicita que SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables y que la comparación seriada requiere mismo trazador, configuración, reconstrucción, intervalo y método de VOI cuando sea posible.
+
+**Pruebas:** se añade `test_tanda_153_pet_templates_enforce_quantitative_and_tracer_specific_limits` para proteger estos guardarraíles.
+
+**Fuentes externas contrastadas:**
+1. ACR–ACNM–SNMMI — *Practice Parameter for the Performance of Gallium-68 and Copper-64 Dotatate PET/CT Imaging for Neuroendocrine Tumors* (revisión vigente consultada): ventanas de captación específicas, limitaciones de SUV entre trazadores, proceso uncinado pancreático, falsos positivos y puntuación Krenning adaptada. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=18
+2. EANM/SNMMI — *FDG PET/CT: Guidelines for Tumour Imaging, version 2.0*: control de calidad, armonización SUV, SUL, revisión de PET corregido/no corregido y requisitos de comparabilidad. https://pmc.ncbi.nlm.nih.gov/articles/PMC4315529/
+3. Wahl et al. — *From RECIST to PERCIST: Evolving Considerations for PET Response Criteria in Solid Tumors*: SULpeak, referencias y requisitos de PERCIST 1.0. https://pmc.ncbi.nlm.nih.gov/articles/PMC4976461/
+4. EANM — *Evidence-based guideline on imaging infection in vascular grafts*: CTA como primera línea, cautela FDG en fase posquirúrgica temprana y utilidad de leucocitos marcados. https://pmc.ncbi.nlm.nih.gov/articles/PMC9308572/
+5. ESVS — *2026 Clinical Practice Guidelines on the Management of Vascular Graft and Endograft Infections*: WBC SPECT/CT puede preferirse durante los primeros cuatro meses tras cirugía. https://www.sciencedirect.com/science/article/pii/S1078588426005149
+
+**Estado del ledger:** las tres plantillas pasan a `REVISADA_Y_CORREGIDA_T153`; validación final independiente pendiente. Sin cambios de inventario (PT 3; total 425).
 
 ## Tanda 152 — Reconciliación y auditoría de ocho UUID sin cobertura documental (MR/NM)
 
