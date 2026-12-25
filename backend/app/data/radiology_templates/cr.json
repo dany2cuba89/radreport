@@ -715,37 +715,20 @@
     "content_source": "template_data"
   },
   {
-    "name": "Radiografía de Codo (AP, Lateral, Oblicuas)",
+    "name": "Radiografía de Codo (AP y Lateral ± Proyecciones Adicionales)",
     "modality": "CR",
     "id": "deee4639-7a1f-49cc-97fe-f8cf9e3ca139",
     "body_part": "CODO",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Codo (AP, Lateral, Oblicuas)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografías de codo [derecho/izquierdo] AP, lateral y oblicuas según tolerancia. Documentar inmovilización/limitación de movimiento y si la lateral es verdadera. En pediatría, considerar edad y centros de osificación."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Alineación humeroulnar y radiocapitelar [ ]; línea radiocapitelar y línea humeral anterior en lateral [ ]. Corticales de húmero distal, cabeza/cuello radial, coronoides y olécranon [ ]. Almohadilla grasa anterior [normal/elevada] y posterior [visible/no visible]; derrame [ ]. Partes blandas [ ]. Si hay derrame sin fractura visible, considerar lesión oculta."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Codo [derecho/izquierdo]: [sin fractura ni derrame / fractura: hueso y desplazamiento / derrame sin fractura visible, posible lesión oculta / luxación o malalineación]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si existe derrame traumático o sospecha persistente con radiografías negativas, considerar seguimiento radiográfico o TC según edad y pregunta clínica. Correlacionar con examen neurovascular."
-      }
-    },
+    "description": "Radiografía de codo con vistas AP y lateral; proyecciones adicionales según trauma, tolerancia y pregunta clínica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías de codo [derecho/izquierdo] AP, lateral y oblicuas según tolerancia. Documentar inmovilización/limitación de movimiento y si la lateral es verdadera. En pediatría, considerar edad y centros de osificación.",
+        "placeholder": "Radiografías de codo [derecho/izquierdo] AP y lateral; documentar inmovilización/limitación de movimiento y si la lateral es verdadera. Proyecciones oblicuas o vista dirigida de cabeza radial [solo si indicadas y realizadas]. En pediatría, considerar edad y centros de osificación.",
         "order": 0
       },
       {
@@ -1639,37 +1622,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Dedo(s) (AP, Lateral, Oblicua)",
+    "name": "Radiografía de Dedo(s) (PA, Oblicua y Lateral)",
     "modality": "CR",
     "id": "a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be",
     "body_part": "DEDO",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Dedo(s) (AP, Lateral, Oblicua)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografías del dedo [pulgar/índice/medio/anular/meñique], mano [derecha/izquierda], proyecciones AP, lateral y oblicua centradas en el dedo. Si se estudian varios dedos, identificarlos individualmente; incluir articulación metacarpofalángica e interfalángicas pertinentes."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Dedo [ ] de mano [derecha/izquierda]: falange distal, media y proximal según anatomía [cortical/alineación]. Articulaciones interfalángicas y metacarpofalángica incluida [congruencia/espacio]. Fractura [localización, desplazamiento, angulación, extensión articular]; luxación/subluxación [ ]; partes blandas/cuerpo extraño [ ]. No extrapolar a dedos no incluidos."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Dedo [ ] [derecho/izquierdo]: [sin lesión ósea aguda / fractura / luxación / artrosis / lesión focal]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con sitio exacto de dolor y examen. Si persiste sospecha de fractura oculta o lesión tendinosa/placa volar, considerar control o imagen avanzada según hallazgo clínico."
-      }
-    },
+    "description": "Radiografía dirigida de uno o varios dedos con proyecciones PA, oblicua y lateral; identificar cada dedo y no extrapolar a los no incluidos.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías del dedo [pulgar/índice/medio/anular/meñique], mano [derecha/izquierda], proyecciones AP, lateral y oblicua centradas en el dedo. Si se estudian varios dedos, identificarlos individualmente; incluir articulación metacarpofalángica e interfalángicas pertinentes.",
+        "placeholder": "Radiografías del dedo [pulgar/índice/medio/anular/meñique], mano [derecha/izquierda], proyecciones PA, oblicua y lateral centradas en el dedo. Si se estudian varios dedos, identificarlos individualmente; incluir articulación metacarpofalángica e interfalángicas pertinentes.",
         "order": 0
       },
       {
@@ -2034,32 +2000,15 @@
     "id": "fffd6534-e808-4224-97a6-2cbfa3e0bfc5",
     "body_part": "ESTERNÓN",
     "version": "1.0",
-    "description": "Radiografía dirigida de articulaciones esternoclaviculares, con proyecciones PA y oblicuas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de articulaciones esternoclaviculares en PA y oblicuas anteriores bilaterales [RAO/LAO]; posición [erecta/prona]; lado sintomático [ ]; vistas realmente obtenidas [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Articulaciones esternoclaviculares derecha e izquierda: congruencia y simetría; anchura del espacio articular; desplazamiento anterior/posterior; ensanchamiento, estrechamiento, erosiones, esclerosis, osteofitos o fractura; extremos mediales claviculares y manubrio. Limitaciones por superposición."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Articulaciones esternoclaviculares: [alineación conservada / artrosis / subluxación-luxación sospechada / fractura / lesión ósea / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TC si trauma, sospecha de desplazamiento posterior o anatomía ósea no concluyente; correlación clínica. No inferir estabilidad posterior si la proyección no la demuestra."
-      }
-    },
+    "description": "Radiografía dirigida de articulaciones esternoclaviculares, con PA y oblicuas anteriores; vista Serendipity solo en escenarios seleccionados. La TC es preferible para caracterizar una luxación traumática sospechada.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de articulaciones esternoclaviculares en PA y oblicuas anteriores bilaterales [RAO/LAO]; posición [erecta/prona]; lado sintomático [ ]; vistas realmente obtenidas [ ].",
+        "placeholder": "Radiografía de articulaciones esternoclaviculares en PA y oblicuas anteriores bilaterales [RAO/LAO]; vista Serendipity [solo si solicitada y realizada para sospecha de desplazamiento anterior/posterior]. Posición [erecta/prona/supina]; lado sintomático [ ]; vistas realmente obtenidas [ ].",
         "order": 0
       },
       {
@@ -2083,7 +2032,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC si trauma, sospecha de desplazamiento posterior o anatomía ósea no concluyente; correlación clínica. No inferir estabilidad posterior si la proyección no la demuestra.",
+        "placeholder": "Ante sospecha de luxación esternoclavicular, especialmente posterior, recomendar TC para definir desplazamiento y relación con estructuras mediastínicas; la proyección Serendipity no excluye lesión vascular/mediastínica. Correlación clínica.",
         "order": 3
       }
     ],
@@ -2710,37 +2659,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Articulación Acromioclavicular (Zanca / Serendipidad)",
+    "name": "Radiografía de Articulaciones Acromioclaviculares (AP y Outlet ± Zanca)",
     "modality": "CR",
     "id": "b02eeb2d-7d3f-4b7c-ad83-6aaf43389064",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Radiografía dirigida de articulaciones acromioclaviculares con proyección Zanca y vistas complementarias según indicación.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de articulaciones acromioclaviculares con proyección AP y Zanca [10–15° cefálica]; comparación bilateral [sí/no]; axilar/Alexander/estrés con carga [si realizado]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Articulación acromioclavicular: alineación, anchura, desplazamiento superior/posterior, distancia coracoclavicular, edema de partes blandas, fractura distal de clavícula/acromion; comparación contralateral. Registrar si se realizó vista con carga y limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Articulación acromioclavicular: [alineación conservada / ensanchamiento / desplazamiento / lesión compatible con separación AC / artrosis / fractura]. Clasificación Rockwood solo si el protocolo y las vistas permiten evaluarla."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TC si trauma complejo o sospecha de fractura; RM/US si pregunta sobre ligamentos o tejidos blandos. No inferir estabilidad horizontal sin vista apropiada."
-      }
-    },
+    "description": "Radiografía dirigida de articulaciones acromioclaviculares; AP erecta y vista outlet/lateral colimada a la articulación, con Zanca u otras proyecciones complementarias cuando estén indicadas.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de articulaciones acromioclaviculares con proyección AP y Zanca [10–15° cefálica]; comparación bilateral [sí/no]; axilar/Alexander/estrés con carga [si realizado].",
+        "placeholder": "Radiografía de articulaciones acromioclaviculares [unilateral/bilateral], AP erecta y vista outlet/lateral colimada a la articulación. Proyección Zanca [si realizada]; comparación bilateral y vistas de estrés/carga o Alexander [solo si solicitadas e indicadas]. No incluir proyección Serendipity en este estudio: corresponde a la articulación esternoclavicular.",
         "order": 0
       },
       {
@@ -2748,7 +2680,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación acromioclavicular: alineación, anchura, desplazamiento superior/posterior, distancia coracoclavicular, edema de partes blandas, fractura distal de clavícula/acromion; comparación contralateral. Registrar si se realizó vista con carga y limitaciones.",
+        "placeholder": "Articulación acromioclavicular: alineación, anchura, desplazamiento superior/posterior, distancia coracoclavicular, edema de partes blandas, fractura distal de clavícula/acromion; comparación contralateral si adquirida. Registrar si se realizó vista con carga/outlet y limitaciones.",
         "order": 1
       },
       {
@@ -2780,32 +2712,15 @@
     "id": "fba69f10-3f15-4a06-820d-fe12433d3819",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Radiografía de hombro con proyecciones seleccionadas; Y escapular, axilar, Grashey u otras solo si efectivamente adquiridas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Lado [derecho/izquierdo]; proyecciones realizadas [AP neutra/rotación interna/externa, Grashey, Y escapular, axilar, Velpeau]; posición [ ]; motivo de vistas adicionales [ ]; limitaciones por dolor/inmovilización [ ]. No afirmar serie completa si faltan vistas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Alineación glenohumeral en las proyecciones disponibles [ ]; articulación acromioclavicular [ ]; corticales de clavícula distal, acromion, escápula y húmero proximal [ ]; fractura/luxación [ ]; espacio acromiohumeral [solo si medible]; cambios degenerativos/calcificaciones [ ]; tejidos blandos [solo hallazgos visibles]. No clasificar tipo de acromion ni excluir lesión del manguito por radiografía simple."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos óseos y articulares del hombro [lado] [ ]. Aclarar si la alineación no puede valorarse por ausencia de proyección adecuada."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si persiste sospecha de lesión del manguito, labrum o fractura oculta, considerar ecografía, RM o TC según la pregunta clínica; no recomendar RM automáticamente."
-      }
-    },
+    "description": "Radiografía de hombro con al menos dos proyecciones, una de ellas AP o Grashey; Y escapular, axilar, Velpeau u otras según la pregunta clínica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado [derecho/izquierdo]; proyecciones realizadas [AP neutra/rotación interna/externa, Grashey, Y escapular, axilar, Velpeau]; posición [ ]; motivo de vistas adicionales [ ]; limitaciones por dolor/inmovilización [ ]. No afirmar serie completa si faltan vistas.",
+        "placeholder": "Lado [derecho/izquierdo]; obtener al menos dos proyecciones, una AP o Grashey; segunda vista y adicionales [Y escapular, axilar, Velpeau u otra] según indicación, movilidad y tolerancia. Registrar vistas realmente adquiridas y limitaciones por dolor/inmovilización. No afirmar serie completa si faltan proyecciones.",
         "order": 0
       },
       {
@@ -3295,37 +3210,20 @@
     "content_source": "template_data"
   },
   {
-    "name": "Radiografía de Mano (AP, Oblicua)",
+    "name": "Radiografía de Mano (PA, Oblicua y Lateral)",
     "modality": "CR",
     "id": "42744721-14fd-4c0b-bb54-d1f8246eaa91",
     "body_part": "MANO",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Mano (AP, Oblicua)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de mano [derecha/izquierda] en proyecciones PA, oblicua y lateral [si obtenida]; incluir dedos y metacarpianos; marcador del sitio de dolor [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Falanges, metacarpianos y articulaciones interfalángicas/metacarpofalángicas/carpometacarpianas: alineación, corticales, espacios articulares, erosiones, lesiones focales, cuerpos extraños y partes blandas. No asumir evaluación diagnóstica completa del carpo o radio distal."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Mano: [sin lesión ósea aguda / fractura en... / luxación / artropatía / lesión focal / cuerpo extraño]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si se sospecha lesión de muñeca o carpo, solicitar serie de muñeca específica; TC/RM según hallazgo y pregunta clínica."
-      }
-    },
+    "description": "Serie radiográfica de mano con proyecciones PA, oblicua y lateral; no sustituye estudio dirigido de muñeca.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de mano [derecha/izquierda] en proyecciones PA, oblicua y lateral [si obtenida]; incluir dedos y metacarpianos; marcador del sitio de dolor [ ].",
+        "placeholder": "Radiografía de mano [derecha/izquierda] en proyecciones PA, oblicua y lateral; incluir dedos y metacarpianos; marcador del sitio de dolor [ ]. Si se omite una vista por limitación, documentarlo.",
         "order": 0
       },
       {
@@ -3360,30 +3258,13 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Muñeca (AP, Lateral, Oblicua)",
+    "name": "Radiografía de Muñeca (PA, Oblicua y Lateral)",
     "modality": "CR",
     "id": "3f3c1ff2-3ae4-4825-99ff-831c71d2ea94",
     "body_part": "MUÑECA",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Muñeca (AP, Lateral, Oblicua)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de muñeca [derecha/izquierda] PA, oblicua y lateral; vistas adicionales de escafoides/puño cerrado/estrés [si indicadas y realizadas]; lateralidad y marcador."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Radio y ulna distales, filas carpianas y bases metacarpianas; alineación radiocarpiana/mediocarpiana, arcos de Gilula, intervalo escafolunar y articulación radiocubital distal si medibles; corticales, fracturas, lesión focal y partes blandas. Señalar proyecciones ausentes o limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Muñeca: [sin lesión ósea aguda visible / fractura en... / alteración de alineación / lesión focal / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si persiste sospecha de fractura oculta (p. ej. escafoides) con radiografía inicial negativa, inmovilización y control/TC/RM según escenario. Una serie normal no excluye lesión ligamentaria."
-      }
-    },
+    "description": "Serie radiográfica estándar de muñeca con proyecciones PA, oblicua y lateral; vistas adicionales de escafoides/estrés solo si indicadas.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
