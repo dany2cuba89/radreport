@@ -435,3 +435,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TRUS diagnóstica vs biopsia prostática:** mantener separadas por anatomía/volumen y evaluación diagnóstica frente a procedimiento invasivo, guía de aguja, muestreo, frascos y complicaciones.
 - **Biopsia transrectal vs transperineal guiada por TRUS:** se mantiene una plantilla de procedimiento con campo obligatorio de vía y protocolo de preparación diferenciado; no se duplican registros porque la guía ecográfica, trazabilidad de objetivos/muestras y documentación del procedimiento son comunes. La vía no se oculta ni se asume.
 - **Tobillo MSK vs pie/plantar:** mantener separadas por anatomía, FOV y estructuras objetivo.
+
+
+## Triage de agrupaciones y duplicados — Tanda 230
+
+- **TCD hemodinámico general vs TCD vasoespasmo HSA vs drepanocitosis vs microémbolos vs shunt con microburbujas:** mantener protocolos separados. Los objetivos, métricas, criterios, ventanas y provocaciones son distintos; el TCD general no debe absorber criterios de indicaciones específicas.
+- **VCI focal vs Doppler portal/hepático:** mantener separados. El primero busca permeabilidad/obstrucción iliocava; el segundo caracteriza hemodinámica hepatoportal y colaterales. La VCI puede aparecer en ambos, pero la pregunta y los datos requeridos difieren.
+- **TVP vs reflujo venoso crónico vs mapeo preoperatorio:** mantener separados por compresión/diagnóstico de trombo frente a maniobras de reflujo y cartografía venosa.
+- **AAA vs Doppler aórtico vascular completo vs vigilancia post-EVAR:** mantener separados. El AAA se centra en diámetros/crecimiento; el Doppler aórtico completo evalúa estenosis/flujo; post-EVAR busca saco/endofuga y requiere protocolo dedicado.
+- No se justifica split ni fusión adicional.
