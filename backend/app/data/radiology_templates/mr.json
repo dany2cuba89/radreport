@@ -4937,5 +4937,53 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000007",
+    "name": "RM Cardíaca para Sospecha de Sarcoidosis Cardíaca",
+    "modality": "MR",
+    "body_part": "CARDIO-SARCOIDOSIS CARDÍACA",
+    "version": "1.0",
+    "description": "Evaluación de afectación miocárdica por sarcoidosis conocida o sospechada, con caracterización de fibrosis/inflamación y función biventricular. CMR y FDG-PET son complementarias; LGE aislado no confirma etiología y una CMR normal no excluye enfermedad con probabilidad clínica moderada/alta.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y probabilidad clínica [ ]; sarcoidosis extracardíaca confirmada/biopsia [ ]; síntomas, bloqueo AV, arritmias/TV, síncope, insuficiencia cardíaca [ ]; ECG/Holter/eco y biomarcadores [ ]. Dispositivo implantable [ ]. Cine bSSFP 2/3/4 cámaras y stack eje corto; LGE PSIR; T2/STIR y T1/T2 mapping si disponibles. Registrar campo, secuencias, calidad y referencias locales. Indicar si existe FDG-PET previo/concomitante y su preparación/resultado solo como dato externo.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "VI/VD: volúmenes indexados, FE, masa, gasto/índice si medidos [ ]. Motilidad regional por 17 segmentos [ ]. Adelgazamiento parietal, especialmente septo basal, aneurismas y dilatación [ ]. LGE: presencia, patrón no isquémico (midwall/subepicárdico), segmentos/localización (septo basal/RV insertion, pared libre VD, multifocal), extensión descriptiva; no imponer umbral cuantitativo universal. T2/STIR o T2 mapping para edema/inflamación [ ]; T1/ECV si adquiridos con referencias locales. Aurículas/pericardio [ ]. Calidad y artefactos por dispositivo [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos [no sugestivos/equívocos/sugestivos] de afectación cardíaca por sarcoidosis en contexto clínico [ ]. Describir patrón LGE y función; reconocer que LGE es inespecífico y puede solaparse con miocarditis/otras miocardiopatías. Ausencia de LGE no excluye afectación temprana ni enfermedad cuando la probabilidad clínica es moderada/alta. CMR caracteriza fibrosis/estructura; no confirma por sí sola actividad inflamatoria ni histología.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con ECG/Holter, clínica, biopsia extracardíaca si disponible y FDG-PET cardíaco para actividad inflamatoria/seguimiento cuando indicado. Si probabilidad clínica moderada/alta persiste pese a CMR normal o equívoca, considerar FDG-PET según equipo multidisciplinario. No asignar diagnóstico definitivo ni riesgo arrítmico solo por LGE; integrar función, arritmias y contexto clínico.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
   }
 ]
