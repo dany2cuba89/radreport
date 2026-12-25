@@ -705,7 +705,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía craneal con transductor sectorial/microconvexo de frecuencia apropiada y lineal de alta frecuencia para estructuras superficiales. Ventana anterior: barridos coronales completos anterior-posterior y sagitales medios/parasagitales bilaterales; añadir ventanas mastoideas para fosa posterior/cerebelo y posterior para astas occipitales cuando estén disponibles e indicadas. Documentar edad gestacional al nacer, edad posmenstrual/cronológica, peso, indicación, estudios previos y ventanas obtenidas. Evaluar matriz germinal, surcos caudotalámicos, ventrículos, plexos coroideos, línea media, parénquima, sustancia blanca periventricular, ganglios basales, tálamos, cuerpo calloso visible y fosa posterior. Doppler color/espectral solo con pregunta clínica concreta; registrar vaso, sitio y parámetros.",
+        "placeholder": "Neurosonografía por fontanela anterior con transductor microconvexo/sectorial y lineal de alta frecuencia; ALARA y potencia mínima adecuada. Barridos coronales completos anterior-posterior y sagitales medios/parasagitales bilaterales. Añadir ventana mastoidea para cerebelo/fosa posterior y posterior para astas occipitales/sustancia blanca según protocolo; documentar ventanas realizadas. Edad gestacional al nacer, edad posmenstrual/cronológica, peso, indicación y comparación [ ]. Evaluar matriz germinal, surcos caudotalámicos, ventrículos, plexos, línea media, parénquima, sustancia blanca, ganglios basales/tálamos, cuerpo calloso, tercer/cuarto ventrículo, acueducto y fosa posterior. Doppler solo con indicación vascular/hemodinámica; documentar vaso y técnica.",
         "order": 0
       },
       {
@@ -713,7 +713,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad/ventanas [ ]. Línea media y anatomía [ ]. Matriz germinal y hemorragia: localización [ ], lado [ ], extensión intraventricular [ ], dilatación ventricular [ ]; clasificar con sistema acordado y distinguir hemorragia intraventricular de infarto hemorrágico periventricular (PVHI), sin denominar este último simplemente grado IV. Ventrículos: índice de Levene [ ] mm por lado, ancho del asta anterior [ ] mm, distancia tálamo-occipital [ ] mm y percentiles/umbrales según edad gestacional y protocolo [ ]. Sustancia blanca: ecogenicidad focal/difusa, simetría, persistencia y evolución; quistes periventriculares [ ]. Fosa posterior/cerebelo [ ]. Doppler [no realizado/vaso, PSV, EDV, IR y contexto]. Comparación con fecha/estudio previo [ ]. Limitaciones [ ].",
+        "placeholder": "Calidad/ventanas [ ]. Línea media/anatomía [ ]. GMH-IVH: matriz germinal [ ], extensión intraventricular [ ], porcentaje/área por sistema de clasificación [Papile modificado/Volpe], dilatación [ ]; PVHI describir por separado como lesión venosa parenquimatosa, no denominarla simplemente grado IV. Ventrículos: índice ventricular/Levene [mm], ancho del asta anterior (AHW) [mm], distancia tálamo-occipital (TOD) [mm] bilateral, edad posmenstrual y percentil/curva validada [ ]; tendencia frente a previos [ ]. Sustancia blanca: ecogenicidad focal/difusa, localización, simetría y persistencia; quistes/lesión quística [ ]. Ganglios basales/tálamos [ ]; cuerpo calloso/estructuras de línea media [ ]; fosa posterior/cerebelo [ ]. Doppler [no realizado/vaso, sitio y parámetros] solo si pertinente. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -721,7 +721,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Neurosonografía [sin anomalías detectables en ventanas evaluadas / hallazgos descritos]. Hemorragia [localización y extensión], con/sin dilatación ventricular. Tamaño ventricular [mediciones y tendencia]. Alteración de sustancia blanca [descripción]; no diagnosticar leucomalacia periventricular únicamente por hiperecogenicidad aislada en un examen temprano. Fosa posterior [ ]. Limitaciones [ ].",
+        "placeholder": "Neurosonografía [sin anomalías detectables en ventanas evaluadas / hallazgos descritos]. GMH-IVH [sistema de clasificación, localización/extensión], con/sin dilatación ventricular [ ]. Ventriculomegalia [medidas, percentiles y tendencia]. Lesión parenquimatosa/PVHI [ ]. Sustancia blanca [hallazgo y evolución]; no diagnosticar PVL por hiperecogenicidad aislada en un examen temprano. Fosa posterior [ ]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -729,14 +729,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "El seguimiento de prematuros debe ajustarse a edad gestacional, factores de riesgo, cronología y protocolo neonatal; no generar calendario automático para todos. Si hay ventriculomegalia progresiva, hemorragia significativa o lesión parenquimatosa, comunicar oportunamente al equipo neonatal y considerar evaluación seriada/neuroespecializada. La ecografía no excluye lesiones corticales o de sustancia blanca sutiles; RM se considera según indicación clínica. Minimizar exposición acústica y usar Doppler solo si aporta información clínica.",
+        "placeholder": "Seguimiento según edad gestacional, cronológica, riesgo y protocolo neonatal; no calendario automático. Si dilatación ventricular progresiva, hemorragia significativa o lesión parenquimatosa, comunicar al equipo neonatal y considerar seguimiento seriado/neuroespecializado. RM si se requiere caracterización de lesión cortical o sustancia blanca sutil no resuelta por US. Doppler solo si aporta información clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Glándulas Salivales (Parótidas, Submandibulares y Sublinguales)",
@@ -751,7 +751,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de glándulas salivales con sonda lineal de alta frecuencia; evaluación bilateral de parótidas y submandibulares y de las sublinguales cuando sean accesibles, en planos longitudinal y transversal. Documentar tamaño, ecotextura, vascularidad y conductos visibles; Doppler según indicación. Si se realiza estímulo secretor, describir el método y los cambios observados, sin denominarlo sialografía convencional.",
+        "placeholder": "Ecografía de glándulas salivales con sonda lineal de alta frecuencia; evaluar bilateralmente parótidas y submandibulares en dos planos y sublinguales cuando accesibles/indicadas. Usar planos oblicuos por limitación mandibular/auricular y transductor de menor frecuencia para lóbulo profundo parotídeo si necesario. Documentar tamaño, ecotextura, simetría, vascularidad y conductos; Doppler en alteración difusa/focal. Estímulo secretor solo si realizado, con método descrito; no llamarlo sialografía convencional.",
         "order": 0
       },
       {
@@ -759,7 +759,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parótidas [derecha/izquierda] y submandibulares [derecha/izquierda]: tamaño, simetría, ecogenicidad y vascularidad [ ]. Conductos de Stenon/Wharton visibles [ ], calibre [ ], ectasia [ ], litiasis [con/sin sombra] y localización [ ]. Glándulas sublinguales [valorables/no valorables], hallazgos [ ]. Lesión focal [localización, dimensiones, composición, márgenes, vascularidad]. Ganglios regionales [morfología y localización]. Si hubo estímulo secretor: método [ ], cambios glandulares/ductales [ ].",
+        "placeholder": "Parótidas y submandibulares derecha/izquierda: tamaño/medidas si indicadas, simetría, ecotextura, heterogeneidad, vascularidad [ ]. Sublinguales [valorables/no valorables], hallazgos [ ]. Conductos de Stenon/Wharton: calibre, ectasia, litiasis con/sin sombra y localización; seguir conducto dilatado hasta nivel de obstrucción si posible [ ]. Lesión focal [glándula/lado, 3 dimensiones, márgenes, ecogenicidad, composición, vascularidad]; colección/absceso [ ]. Ganglios intraparotídeos/regionales [morfología]. Estímulo secretor [método y cambios] solo si realizado.",
         "order": 1
       },
       {
@@ -767,7 +767,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos en glándulas salivales [sin alteraciones focales / sialadenitis / sialolitiasis con o sin ectasia / lesión focal], especificando glándula y lado. Limitaciones [ ].",
+        "placeholder": "Hallazgos [sin alteraciones / sialadenitis / sialolitiasis ± ectasia / colección / lesión focal], especificando glándula, lado, tamaño y relación con conducto [ ]. Limitaciones [ ]. No inferir etiología autoinmune/neoplásica solo por ecotextura.",
         "order": 2
       },
       {
@@ -782,7 +782,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía MSK Hombro (Manguito Rotador, Bíceps, Articulación Acromioclavicular, Bursa, Dinámica)",
@@ -790,14 +790,14 @@
     "id": "4f65a005-efd0-4006-bdd2-7600ce6f91cd",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía MSK Hombro (Manguito Rotador, Bíceps, Articulación Acromioclavicular, Bursa, Dinámica)",
+    "description": "Ecografía musculoesquelética del hombro adulto para evaluación del manguito rotador, tendón largo del bíceps, bursa subacromial-subdeltoidea, articulación acromioclavicular y recesos accesibles, con maniobras dinámicas cuando indicadas. No caracteriza de forma completa labrum ni sustituye RM para patología intraarticular.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía musculoesquelética del hombro con sonda lineal de alta frecuencia; exploración sistemática de tendones supraespinoso, infraespinoso, subescapular y porción larga del bíceps en planos longitudinal y transversal; evaluar bursa subacromial-subdeltoidea y articulación acromioclavicular. Realizar maniobras dinámicas estandarizadas para pinzamiento o inestabilidad cuando estén indicadas. La evaluación ecográfica no caracteriza de forma completa el labrum ni sustituye RM cuando se sospecha lesión intraarticular.",
+        "placeholder": "Sonda lineal alta frecuencia. Evaluar tendón largo del bíceps en eje corto/largo desde corredera a unión miotendinosa y posición dinámica con rotación; intervalo rotador. Subescapular desde unión miotendinosa a inserción en tuberosidad menor, supraespinoso e infraespinoso en dos planos oblicuos; teres minor/posterior si indicado. Evaluar bursa subacromial-subdeltoidea, articulación AC y receso glenohumeral posterior. Maniobras dinámicas para subluxación del bíceps, pinzamiento subcoracoideo/subacromial o derrame posterior si indicadas. Registrar lado, posición, maniobras, calidad y limitaciones.",
         "order": 0
       },
       {
@@ -805,7 +805,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Supraespinoso [ ], infraespinoso [ ], subescapular [ ] y tendón largo del bíceps [continuidad, ecotextura, grosor, rotura y retracción si presentes]. Para cada rotura: superficie [articular/bursal/transfixiante], dimensiones y extensión. Bursa subacromial-subdeltoidea [ ], articulación acromioclavicular [ ], derrame en recesos accesibles [ ]. Maniobras dinámicas [realizadas/no realizadas] y resultado [ ]. Documentar limitaciones y estructuras no valorables.",
+        "placeholder": "Bíceps largo: calibre/ecotextura/tenosinovitis/rotura/posición y subluxación dinámica [ ]. Subescapular, supraespinoso, infraespinoso y teres minor: continuidad, ecotextura, grosor, calcificación, rotura [superficie articular/bursal/transfixiante], dimensiones en dos planos, retracción y atrofia si valorable [ ]. Bursa subacromial-subdeltoidea [espesor/líquido/hiperemia]; articulación AC [osteofitos/derrame/irregularidad]; receso posterior [derrame]; maniobras [pinzamiento/resalte/subcoracoideo] y correlación dinámica [ ]. Compresión del tendón con transductor si útil para rotura no retraída. No afirmar normalidad del labrum.",
         "order": 1
       },
       {
@@ -813,7 +813,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía del hombro [derecho/izquierdo]: [tendinopatía/rotura parcial o completa con tendón y dimensiones / tenosinovitis o inestabilidad del bíceps / bursitis / artropatía acromioclavicular / sin alteraciones en estructuras evaluables].",
+        "placeholder": "Ecografía de hombro [derecho/izquierdo]: [tendinopatía/rotura parcial o completa con tendón, superficie y dimensiones / calcificación / tenosinovitis o inestabilidad del bíceps / bursitis / artropatía AC / derrame / alteración dinámica]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -828,7 +828,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Hepática (Parénquima, VB, Vías Biliares, Vascular Hepática ± Elastografía)",
@@ -843,7 +843,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía hepática y Doppler [arteria hepática/porta/venas hepáticas]; elastografía [VCTE/pSWE/2D-SWE] solo si realizada. Equipo/fabricante/modelo/software [ ]; transductor/probeta [ ]; ayuno [ ]; posición y ventana [ ]; número de adquisiciones [ ]; sitio/ROI [ ].",
+        "placeholder": "Ecografía hepática con B-mode y Doppler [porta/arteria hepática/venas hepáticas]; elastografía [VCTE/pSWE/2D-SWE] solo si solicitada y realizada. Equipo/fabricante/modelo/software y sonda [ ]; ayuno (ideal ≥3 h para elastografía) [ ]; posición/ventana [ ]; sitio/ROI y profundidad [ ]; número de adquisiciones [ ]; calidad y limitaciones [ ]. Documentar si estudio morfológico, Doppler dedicado o elastografía, sin asumir todos los componentes.",
         "order": 0
       },
       {
@@ -851,7 +851,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado: tamaño, contorno, ecogenicidad, atenuación, lesiones focales y vía biliar. Doppler: porta [dirección/velocidad], venas hepáticas [onda], arteria hepática [velocidades/RI] solo si medidas. Elastografía: valores individuales y mediana [kPa o m/s], IQR/mediana o métrica de calidad, número de mediciones, calidad/limitaciones; indicar técnica y dispositivo. Documentar confusores: comida reciente, inflamación aguda, colestasis, congestión, obesidad o respiración.",
+        "placeholder": "Hígado: tamaño, contorno, ecogenicidad/atenuación, textura, lesiones focales, vasos y vía biliar [ ]. Porta: calibre, permeabilidad, dirección y velocidad con ángulo/sitio [si Doppler]. Venas hepáticas: permeabilidad y patrón espectral [ ]. Arteria hepática: PSV/EDV/RI y sitio [si medidos]. Elastografía: técnica, dispositivo, valores individuales/mediana [kPa o m/s], IQR/mediana u otra métrica de dispersión/calidad, número válido de mediciones, ROI y profundidad [ ]. Confusores: ingesta reciente, hepatitis/inflamación, colestasis, congestión, ejercicio, obesidad y respiración [ ].",
         "order": 1
       },
       {
@@ -859,7 +859,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía hepática: [hallazgo morfológico/vascular]. Elastografía [mediana y dispersión], interpretada con técnica, dispositivo, etiología y datos clínico-laboratoriales; no traducir automáticamente un valor aislado a un estadio histológico F0-F4.",
+        "placeholder": "Ecografía hepática [hallazgo morfológico/vascular]. Elastografía [mediana, dispersión y calidad], interpretada según técnica, equipo, etiología y contexto clínico-laboratorial. No traducir automáticamente un valor a estadio histológico F0-F4 ni aplicar umbrales entre técnicas/equipos no equivalentes.",
         "order": 2
       },
       {
@@ -867,32 +867,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Aplicar criterios de interpretación validados para la técnica, equipo y etiología; comparar con mediciones previas solo si son técnicamente comparables. No usar una única cifra como diagnóstico definitivo ni como indicación automática de biopsia/tratamiento.",
+        "placeholder": "Aplicar criterios validados para técnica, dispositivo y etiología; comparar solo mediciones técnicamente comparables. Si confusores presentes, señalar que pueden elevar rigidez sin fibrosis adicional y considerar repetición tras resolverlos cuando clínicamente proceda. No usar una cifra aislada como diagnóstico definitivo ni como indicación automática de biopsia/tratamiento.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía hepática y Doppler [arteria hepática/porta/venas hepáticas]; elastografía [VCTE/pSWE/2D-SWE] solo si realizada. Equipo/fabricante/modelo/software [ ]; transductor/probeta [ ]; ayuno [ ]; posición y ventana [ ]; número de adquisiciones [ ]; sitio/ROI [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: tamaño, contorno, ecogenicidad, atenuación, lesiones focales y vía biliar. Doppler: porta [dirección/velocidad], venas hepáticas [onda], arteria hepática [velocidades/RI] solo si medidas. Elastografía: valores individuales y mediana [kPa o m/s], IQR/mediana o métrica de calidad, número de mediciones, calidad/limitaciones; indicar técnica y dispositivo. Documentar confusores: comida reciente, inflamación aguda, colestasis, congestión, obesidad o respiración."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía hepática: [hallazgo morfológico/vascular]. Elastografía [mediana y dispersión], interpretada con técnica, dispositivo, etiología y datos clínico-laboratoriales; no traducir automáticamente un valor aislado a un estadio histológico F0-F4."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Aplicar criterios de interpretación validados para la técnica, equipo y etiología; comparar con mediciones previas solo si son técnicamente comparables. No usar una única cifra como diagnóstico definitivo ni como indicación automática de biopsia/tratamiento."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Mamaria Bilateral Diagnóstica (± Elastografía)",
@@ -907,7 +890,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía mamaria bilateral con transductor lineal de alta frecuencia. Indicar si es exploración completa o dirigida, motivo, correlación con mamografía/RM y regiones evaluadas. Elastografía solo si realizada, especificando técnica y equipo.",
+        "placeholder": "Ecografía mamaria [bilateral completa / dirigida], motivo y hallazgo clínico [ ]; correlación con mamografía/RM previas [fecha]; transductor lineal alta frecuencia; regiones evaluadas [ ]; axilas [si indicadas]. Registrar si estudio diagnóstico focal o survey completo. Elastografía [strain/SWE/ARFI] solo si realizada, técnica/equipo y calidad [ ].",
         "order": 0
       },
       {
@@ -915,7 +898,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir composición del tejido sin asignar categorías de densidad mamográfica; cada hallazgo con lado, localización horaria/cuadrante, distancia al pezón, tamaño en tres dimensiones cuando sea posible, forma, orientación, márgenes, ecogenicidad, características posteriores, vascularidad, cambios ductales/cutáneos y axila si evaluada. Elastografía opcional: método y resultado complementario, sin reemplazar descriptores morfológicos.",
+        "placeholder": "Tejido mamario [composición ecográfica]. Cada hallazgo: lado, localización horaria/cuadrante, distancia al pezón, profundidad, tamaño 3D, forma, orientación, márgenes, patrón ecogénico, características posteriores, calcificaciones, vascularidad y cambios asociados (distorsión, ductos, piel/pezón) [ ]. Axila [morfología ganglionar] si evaluada. Correlación con hallazgo mamográfico/palpable [ ]. Elastografía [método y resultado] como dato complementario; no reemplaza ni anula morfología BI-RADS.",
         "order": 1
       },
       {
@@ -923,7 +906,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos mamarios [ ]; BI-RADS US [0-6] según evaluación completa. Si elastografía disponible, consignarla como dato complementario y no como criterio para anular la morfología.",
+        "placeholder": "Hallazgos [ ]; BI-RADS US [0-6] según evaluación completa y lexicón vigente. Si categoría 0, especificar estudio adicional/comparación requerida; si 4/5, lesión y recomendación de biopsia; categoría 6 solo para malignidad ya confirmada histológicamente. Elastografía consignada como complemento, no como criterio único.",
         "order": 2
       },
       {
@@ -931,14 +914,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Incluir recomendación de manejo coherente con BI-RADS y contexto: evaluación adicional si 0, seguimiento apropiado si 3, considerar biopsia si 4/5, conducta oncológica si 6. Correlacionar con clínica y mamografía/RM; no automatizar intervalo sin sustento ni usar elastografía para modificar por sí sola categoría morfológica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Mamaria - BAAF / BAGB Guiada (Biopsia / Marcaje)",
