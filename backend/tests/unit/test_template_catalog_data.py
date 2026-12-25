@@ -3049,3 +3049,34 @@ def test_tanda_212_ankle_bladder_mra_and_mrv_templates_are_safe_and_distinct():
     assert "intracraneales" in intracranial["description"].lower()
     assert "ce-mrv" in mrv["sections"][0]["placeholder"].lower()
     assert "no diagnosticar trombosis por asimetría aislada" in mrv["sections"][2]["placeholder"].lower()
+
+
+
+def test_tanda_213_runoff_orbits_adrenal_cisternography_and_breast_localization_are_distinct():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "eab5c02a-fe2a-4762-854e-48c97791cd8b",
+        "df349bd7-629d-492a-b625-094ed43e031e",
+        "f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819",
+        "f5b6c7d8-e9f0-4a12-b3c4-d5e6f708192a",
+        "f6c7d8e9-f012-4a3b-8c5d-6e7f8091a2b3",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    runoff = by_id[ids[0]]
+    orbits = by_id[ids[1]]
+    adrenal = by_id[ids[2]]
+    cisternography = by_id[ids[3]]
+    localization = by_id[ids[4]]
+    assert "revascularización" in runoff["description"].lower()
+    assert "t1 fs postgadolinio" in orbits["sections"][0]["placeholder"].lower()
+    assert "caída heterogénea no es diagnóstica" in adrenal["sections"][1]["placeholder"].lower()
+    assert "no confundir con dsm/ctm para fugas espinales" in cisternography["sections"][3]["placeholder"].lower()
+    assert "no es factible" in localization["description"].lower()
+    assert "no realizar biopsia" in localization["sections"][0]["placeholder"].lower()
