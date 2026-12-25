@@ -6180,19 +6180,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso arterial [ ]; aortografía [si realizada]; cateterización selectiva de arteria renal derecha/izquierda y ramas [ ]; proyecciones [ ]; contraste [ ]; medición de gradiente translesional [sitio, reposo/estimulación, método] si realizada; IVUS/OCT [si realizado]."
+        "text": "Indicación clínica [hipertensión resistente/edema pulmonar recurrente/deterioro renal inexplicado/planificación de intervención/otra]; lateralidad y función renal [ ]. Estudios previos (dúplex, CTA, MRA) y motivo para angiografía invasiva [ ]. Acceso arterial [ ], aortografía [si realizada], cateterización selectiva de arterias renales principales y accesorias [derecha/izquierda], ramas, proyecciones y fases [ ]; contraste [tipo/volumen]. Gradiente translesional [valor, sitio, reposo/estimulación, método] solo si medido; IVUS/OCT solo si realizado. Registrar función renal, riesgos y complicaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Orígenes, arterias principales y accesorias, ramas segmentarias opacificadas; estenosis [sitio, longitud, diámetro]; displasia fibromuscular [patrón]; aneurisma, disección, trombo, fístula o malformación; perfusión parenquimatosa y nefrograma; asimetría renal si evaluable. Registrar vasos no cateterizados."
+        "text": "Describir ostia, arterias renales principales/accesorias y ramas segmentarias realmente opacificadas. Estenosis [sitio, longitud, diámetro estimado], placa ostial/aterosclerosis, displasia fibromuscular (patrón multifocal/alternancia estenosis-dilatación), aneurisma, disección, trombo, fístula o malformación. Documentar perfusión parenquimatosa, nefrograma, retraso de flujo, colaterales, asimetría renal si evaluable y vasos no cateterizados. No extrapolar lesión a ramas no visualizadas ni atribuir significación hemodinámica solo por porcentaje anatómico."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Arteriografía renal: [sin lesión significativa / estenosis aterosclerótica / displasia fibromuscular / aneurisma / disección / otra]. Gradiente hemodinámico [valor y método/no medido]."
+        "text": "Arteriografía renal: [sin lesión significativa / estenosis aterosclerótica / displasia fibromuscular / aneurisma / disección / trombosis / otra], con lado y nivel. Gradiente [valor/método/no medido] si se adquirió. Precisar si la lesión fue anatómica y si existe medición fisiológica; no declarar repercusión funcional solo por imagen."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "La angiografía invasiva se reserva para escenarios seleccionados tras imagen no invasiva equívoca o planificación/intervención; no es prueba inicial rutinaria. La revascularización requiere correlación clínica y hemodinámica; no indicar stent automáticamente."
+        "text": "La evaluación inicial suele ser no invasiva (dúplex, CTA o MRA según función renal y contexto). Reservar arteriografía para casos seleccionados con estudios equívocos o cuando se contempla intervención. La revascularización debe individualizarse por etiología, síndrome clínico, función renal y datos hemodinámicos; no recomendar stent automáticamente por estenosis visible."
       }
     },
     "sections": [
@@ -6201,7 +6201,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso arterial [ ]; aortografía [si realizada]; cateterización selectiva de arteria renal derecha/izquierda y ramas [ ]; proyecciones [ ]; contraste [ ]; medición de gradiente translesional [sitio, reposo/estimulación, método] si realizada; IVUS/OCT [si realizado].",
+        "placeholder": "Indicación clínica [hipertensión resistente/edema pulmonar recurrente/deterioro renal inexplicado/planificación de intervención/otra]; lateralidad y función renal [ ]. Estudios previos (dúplex, CTA, MRA) y motivo para angiografía invasiva [ ]. Acceso arterial [ ], aortografía [si realizada], cateterización selectiva de arterias renales principales y accesorias [derecha/izquierda], ramas, proyecciones y fases [ ]; contraste [tipo/volumen]. Gradiente translesional [valor, sitio, reposo/estimulación, método] solo si medido; IVUS/OCT solo si realizado. Registrar función renal, riesgos y complicaciones.",
         "order": 0
       },
       {
@@ -6209,7 +6209,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Orígenes, arterias principales y accesorias, ramas segmentarias opacificadas; estenosis [sitio, longitud, diámetro]; displasia fibromuscular [patrón]; aneurisma, disección, trombo, fístula o malformación; perfusión parenquimatosa y nefrograma; asimetría renal si evaluable. Registrar vasos no cateterizados.",
+        "placeholder": "Describir ostia, arterias renales principales/accesorias y ramas segmentarias realmente opacificadas. Estenosis [sitio, longitud, diámetro estimado], placa ostial/aterosclerosis, displasia fibromuscular (patrón multifocal/alternancia estenosis-dilatación), aneurisma, disección, trombo, fístula o malformación. Documentar perfusión parenquimatosa, nefrograma, retraso de flujo, colaterales, asimetría renal si evaluable y vasos no cateterizados. No extrapolar lesión a ramas no visualizadas ni atribuir significación hemodinámica solo por porcentaje anatómico.",
         "order": 1
       },
       {
@@ -6217,7 +6217,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía renal: [sin lesión significativa / estenosis aterosclerótica / displasia fibromuscular / aneurisma / disección / otra]. Gradiente hemodinámico [valor y método/no medido].",
+        "placeholder": "Arteriografía renal: [sin lesión significativa / estenosis aterosclerótica / displasia fibromuscular / aneurisma / disección / trombosis / otra], con lado y nivel. Gradiente [valor/método/no medido] si se adquirió. Precisar si la lesión fue anatómica y si existe medición fisiológica; no declarar repercusión funcional solo por imagen.",
         "order": 2
       },
       {
@@ -6225,7 +6225,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La angiografía invasiva se reserva para escenarios seleccionados tras imagen no invasiva equívoca o planificación/intervención; no es prueba inicial rutinaria. La revascularización requiere correlación clínica y hemodinámica; no indicar stent automáticamente.",
+        "placeholder": "La evaluación inicial suele ser no invasiva (dúplex, CTA o MRA según función renal y contexto). Reservar arteriografía para casos seleccionados con estudios equívocos o cuando se contempla intervención. La revascularización debe individualizarse por etiología, síndrome clínico, función renal y datos hemodinámicos; no recomendar stent automáticamente por estenosis visible.",
         "order": 3
       }
     ],
@@ -6233,7 +6233,8 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "curated_clinical_audit"
+    "content_source": "curated_clinical_audit",
+    "description": "Arteriografía renal selectiva para caracterizar enfermedad arterial renal cuando la imagen no invasiva es equívoca o se planifica una intervención en un contexto clínico seleccionado. No es prueba inicial rutinaria de hipertensión renovascular ni la estenosis anatómica aislada determina beneficio de revascularización."
   },
   {
     "name": "Arteriografía Mesentérica Selectiva",
@@ -6243,19 +6244,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso arterial [ ]; aortografía lateral [si realizada]; vasos selectivamente cateterizados [celíaco/AMS/AMI/ramas]; proyecciones y fases [arterial/capilar/venosa]; contraste [ ]; indicación [hemorragia digestiva/isquemia/otra]."
+        "text": "Indicación [hemorragia digestiva activa/intermitente/isquemia mesentérica/aneurisma-malformación/otra], estado hemodinámico y estudios previos (endoscopia/CTA) [ ]. Acceso arterial [ ], aortografía lateral [si realizada], vasos selectivamente cateterizados [celíaco/AMS/AMI/ramas], selectividad, proyecciones y fases [arterial/capilar/venosa], contraste [tipo/volumen], dosis/radiación y complicaciones. En sangrado, registrar estabilidad y si el estudio coincide con episodio activo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Orígenes y trayecto de vasos opacificados; estenosis/oclusión/trombo/embolia; extravasación activa, pseudoaneurisma, fístula o malformación; arcadas y colaterales; perfusión intestinal indirecta y retorno venoso si adquirido. Registrar ausencia de extravasación solo en fase y territorio examinados."
+        "text": "Describir origen y trayecto de tronco celíaco, AMS, AMI y ramas realmente opacificadas; estenosis, oclusión, trombo/émbolo, disección, aneurisma/pseudoaneurisma, fístula, malformación y extravasación activa (sitio, fase, intensidad y territorio). Arcadas, colaterales, reconstitución, perfusión intestinal indirecta y retorno venoso solo si adquiridos. Registrar vasoespasmo, bajo flujo, movimiento, fases incompletas y territorios no evaluados. Una angiografía negativa no excluye sangrado intermitente ni isquemia fuera del territorio/fase estudiados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Arteriografía mesentérica: [sin lesión demostrada / sangrado activo / estenosis / oclusión / embolia / pseudoaneurisma / otra]. Territorio y fase positivos [ ]."
+        "text": "Arteriografía mesentérica: [extravasación activa / estenosis / oclusión / embolia / aneurisma / malformación / sin lesión demostrada / estudio limitado], con vaso, territorio y fase. Si no hay extravasación, especificar que no se demostró durante esta adquisición; no concluir ausencia definitiva de sangrado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "En sospecha de isquemia mesentérica aguda, CTA multifásica es la prueba inicial habitual; DSA se reserva para escenarios seleccionados o terapéuticos. No inferir ausencia de sangrado intermitente por angiografía negativa."
+        "text": "En sospecha de isquemia mesentérica aguda, realizar CTA sin demora; DSA no debe retrasar diagnóstico, cirugía o reperfusión cuando la CTA y el estado clínico ya orientan conducta. Reservar cateterismo para tratamiento endovascular o preguntas seleccionadas. En hemorragia, embolización solo si se demuestra objetivo y el equipo decide tratamiento; una adquisición negativa no descarta sangrado intermitente."
       }
     },
     "sections": [
@@ -6264,7 +6265,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso arterial [ ]; aortografía lateral [si realizada]; vasos selectivamente cateterizados [celíaco/AMS/AMI/ramas]; proyecciones y fases [arterial/capilar/venosa]; contraste [ ]; indicación [hemorragia digestiva/isquemia/otra].",
+        "placeholder": "Indicación [hemorragia digestiva activa/intermitente/isquemia mesentérica/aneurisma-malformación/otra], estado hemodinámico y estudios previos (endoscopia/CTA) [ ]. Acceso arterial [ ], aortografía lateral [si realizada], vasos selectivamente cateterizados [celíaco/AMS/AMI/ramas], selectividad, proyecciones y fases [arterial/capilar/venosa], contraste [tipo/volumen], dosis/radiación y complicaciones. En sangrado, registrar estabilidad y si el estudio coincide con episodio activo.",
         "order": 0
       },
       {
@@ -6272,7 +6273,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Orígenes y trayecto de vasos opacificados; estenosis/oclusión/trombo/embolia; extravasación activa, pseudoaneurisma, fístula o malformación; arcadas y colaterales; perfusión intestinal indirecta y retorno venoso si adquirido. Registrar ausencia de extravasación solo en fase y territorio examinados.",
+        "placeholder": "Describir origen y trayecto de tronco celíaco, AMS, AMI y ramas realmente opacificadas; estenosis, oclusión, trombo/émbolo, disección, aneurisma/pseudoaneurisma, fístula, malformación y extravasación activa (sitio, fase, intensidad y territorio). Arcadas, colaterales, reconstitución, perfusión intestinal indirecta y retorno venoso solo si adquiridos. Registrar vasoespasmo, bajo flujo, movimiento, fases incompletas y territorios no evaluados. Una angiografía negativa no excluye sangrado intermitente ni isquemia fuera del territorio/fase estudiados.",
         "order": 1
       },
       {
@@ -6280,7 +6281,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía mesentérica: [sin lesión demostrada / sangrado activo / estenosis / oclusión / embolia / pseudoaneurisma / otra]. Territorio y fase positivos [ ].",
+        "placeholder": "Arteriografía mesentérica: [extravasación activa / estenosis / oclusión / embolia / aneurisma / malformación / sin lesión demostrada / estudio limitado], con vaso, territorio y fase. Si no hay extravasación, especificar que no se demostró durante esta adquisición; no concluir ausencia definitiva de sangrado.",
         "order": 2
       },
       {
@@ -6288,7 +6289,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En sospecha de isquemia mesentérica aguda, CTA multifásica es la prueba inicial habitual; DSA se reserva para escenarios seleccionados o terapéuticos. No inferir ausencia de sangrado intermitente por angiografía negativa.",
+        "placeholder": "En sospecha de isquemia mesentérica aguda, realizar CTA sin demora; DSA no debe retrasar diagnóstico, cirugía o reperfusión cuando la CTA y el estado clínico ya orientan conducta. Reservar cateterismo para tratamiento endovascular o preguntas seleccionadas. En hemorragia, embolización solo si se demuestra objetivo y el equipo decide tratamiento; una adquisición negativa no descarta sangrado intermitente.",
         "order": 3
       }
     ],
@@ -6296,7 +6297,8 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "curated_clinical_audit"
+    "content_source": "curated_clinical_audit",
+    "description": "Angiografía selectiva de arterias mesentéricas para localización de sangrado activo, caracterización vascular o intervención endovascular. En sospecha de isquemia mesentérica aguda, CTA multifásica es la prueba diagnóstica inicial urgente; DSA se reserva para intervención o escenarios seleccionados."
   },
   {
     "name": "Arteriografía Selectiva del Tronco Celíaco y Ramas Hepatoesplénicas",
@@ -6306,19 +6308,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso arterial [ ]; cateterización de tronco celíaco y ramas [hepática común/propia/derecha/izquierda/esplénica/gástrica izquierda]; proyecciones [ ]; contraste [ ]; fases [ ]; indicación [sangrado/trauma/tumor/planificación vascular/otra]."
+        "text": "Indicación [hemorragia/trauma/tumor/aneurisma/planificación/otra], antecedentes de cirugía hepatobiliar o trasplante [ ], CTA/TC previa [ ]. Acceso arterial [ ]; aortografía [si realizada]; cateterización de tronco celíaco y ramas [hepática común/propia/derecha/izquierda/esplénica/gástrica izquierda/gastroduodenal]; proyecciones, fases, contraste, dosis y complicaciones. Documentar posición de catéter, selectividad y vasos no cateterizados."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Anatomía y variantes del tronco celíaco; origen y trayecto de ramas; arterias hepáticas y esplénica opacificadas; extravasación, pseudoaneurisma, lesión, estenosis, trombosis, fístula o tumor hipervascular; colaterales y perfusión parenquimatosa según fase. Registrar territorios no opacificados."
+        "text": "Describir origen, trayecto y variantes del tronco celíaco; arterias hepáticas (reemplazadas/accesorias), esplénica, gástrica izquierda y ramas visibles. Estenosis, oclusión, trombo, disección, pseudoaneurisma, extravasación, fístula, tumor hipervascular, colaterales y perfusión parenquimatosa según fase. Señalar flujo portal/venoso solo si adquirido y territorios no opacificados; no inferir anatomía completa de ramas no selectivizadas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Arteriografía celíaca/hepatoesplénica: [sin lesión demostrada / sangrado activo / pseudoaneurisma / lesión traumática / variante anatómica / tumor hipervascular / otra]."
+        "text": "Arteriografía celíaca/hepatoesplénica: [variante anatómica / sangrado activo / pseudoaneurisma / lesión traumática / tumor hipervascular / estenosis / sin lesión demostrada / estudio limitado], indicando vaso, lateralidad y territorio. Precisar fases y ramas efectivamente estudiadas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar sangrado activo o lesión vascular urgente al equipo responsable. Embolización o cirugía solo si se realizó o se decidió por el equipo tratante; no sugerir intervención automáticamente."
+        "text": "Comunicar sangrado activo, lesión traumática o pseudoaneurisma urgente al equipo responsable. La embolización, stent o cirugía solo se documentan si se realizaron o fueron decididos por el equipo tratante; no sugerir intervención automáticamente. Correlacionar con CTA y contexto quirúrgico/trasplante."
       }
     },
     "sections": [
@@ -6327,7 +6329,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso arterial [ ]; cateterización de tronco celíaco y ramas [hepática común/propia/derecha/izquierda/esplénica/gástrica izquierda]; proyecciones [ ]; contraste [ ]; fases [ ]; indicación [sangrado/trauma/tumor/planificación vascular/otra].",
+        "placeholder": "Indicación [hemorragia/trauma/tumor/aneurisma/planificación/otra], antecedentes de cirugía hepatobiliar o trasplante [ ], CTA/TC previa [ ]. Acceso arterial [ ]; aortografía [si realizada]; cateterización de tronco celíaco y ramas [hepática común/propia/derecha/izquierda/esplénica/gástrica izquierda/gastroduodenal]; proyecciones, fases, contraste, dosis y complicaciones. Documentar posición de catéter, selectividad y vasos no cateterizados.",
         "order": 0
       },
       {
@@ -6335,7 +6337,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Anatomía y variantes del tronco celíaco; origen y trayecto de ramas; arterias hepáticas y esplénica opacificadas; extravasación, pseudoaneurisma, lesión, estenosis, trombosis, fístula o tumor hipervascular; colaterales y perfusión parenquimatosa según fase. Registrar territorios no opacificados.",
+        "placeholder": "Describir origen, trayecto y variantes del tronco celíaco; arterias hepáticas (reemplazadas/accesorias), esplénica, gástrica izquierda y ramas visibles. Estenosis, oclusión, trombo, disección, pseudoaneurisma, extravasación, fístula, tumor hipervascular, colaterales y perfusión parenquimatosa según fase. Señalar flujo portal/venoso solo si adquirido y territorios no opacificados; no inferir anatomía completa de ramas no selectivizadas.",
         "order": 1
       },
       {
@@ -6343,7 +6345,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía celíaca/hepatoesplénica: [sin lesión demostrada / sangrado activo / pseudoaneurisma / lesión traumática / variante anatómica / tumor hipervascular / otra].",
+        "placeholder": "Arteriografía celíaca/hepatoesplénica: [variante anatómica / sangrado activo / pseudoaneurisma / lesión traumática / tumor hipervascular / estenosis / sin lesión demostrada / estudio limitado], indicando vaso, lateralidad y territorio. Precisar fases y ramas efectivamente estudiadas.",
         "order": 2
       },
       {
@@ -6351,7 +6353,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar sangrado activo o lesión vascular urgente al equipo responsable. Embolización o cirugía solo si se realizó o se decidió por el equipo tratante; no sugerir intervención automáticamente.",
+        "placeholder": "Comunicar sangrado activo, lesión traumática o pseudoaneurisma urgente al equipo responsable. La embolización, stent o cirugía solo se documentan si se realizaron o fueron decididos por el equipo tratante; no sugerir intervención automáticamente. Correlacionar con CTA y contexto quirúrgico/trasplante.",
         "order": 3
       }
     ],
@@ -6359,7 +6361,8 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "curated_clinical_audit"
+    "content_source": "curated_clinical_audit",
+    "description": "Angiografía selectiva del tronco celíaco y ramas hepáticas/esplénicas para evaluación de sangrado, lesión traumática, aneurisma/pseudoaneurisma, tumor hipervascular o planificación vascular. La anatomía variante debe documentarse antes de inferir territorios de irrigación."
   },
   {
     "name": "Cistografía Retrógrada (Llenado Vesical)",
@@ -6367,23 +6370,23 @@
     "id": "d9e8f7a6-b5c4-4321-9876-5a4b3c2d1e0f",
     "body_part": "VEJIGA",
     "version": "1.0",
-    "description": "Opacificación retrógrada activa de la vejiga para valorar integridad vesical, fuga urinaria, fístula o alteraciones de pared. Diferente de la cistouretrografía miccional (VCUG), que evalúa reflujo y uretra durante la micción.",
+    "description": "Cistografía retrógrada con llenado vesical activo mediante contraste hidrosoluble para valorar integridad de vejiga, extravasación, fístula o fuga posoperatoria. Diferente de VCUG, que añade fase miccional para uretra/reflujo. CT-cistografía suele integrarse en el estudio de politrauma.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Cistografía fluoroscópica con sondaje vesical y llenado retrógrado activo con contraste hidrosoluble diluido por gravedad hasta volumen adecuado/tolerancia; registrar volumen, proyecciones y fase postdrenaje si realizada."
+        "text": "Indicación [trauma pélvico/hematuria macroscópica/sospecha de ruptura/fuga posoperatoria/fístula/otra], estabilidad y contexto [ ]. Sondaje vesical y drenaje de orina residual; instilación retrógrada por gravedad de contraste hidrosoluble diluido, registrando volumen total [ ] mL (habitualmente ≥300 mL o hasta tolerancia/contracción vesical, según protocolo), vía, altura de bolsa y cualquier interrupción. Obtener proyección AP/oblicuas si indicadas en máxima distensión y fase postdrenaje. No usar llenado pasivo con contraste excretado IV como sustituto."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vejiga: distensión [adecuada/limitada], contorno [ ], pared [ ], defectos de repleción [ ]. Extravasación [ausente/presente: sitio, patrón intraperitoneal/extraperitoneal y extensión]. Fístula [ ]. Documentar volumen instilado y si se obtuvieron imágenes postdrenaje."
+        "text": "Describir distensión vesical [adecuada/limitada], contorno, pared, defectos de repleción, coágulos y trayecto fistuloso. Extravasación [ausente/presente], sitio y patrón intraperitoneal (contraste rodea asas/viscera) o extraperitoneal (perivesical), extensión y relación con fracturas. Documentar volumen instilado, imágenes de máxima distensión y postdrenaje, segmentos no evaluables y limitaciones. No declarar ausencia de lesión si el llenado fue insuficiente."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cistografía retrógrada: [sin fuga demostrable / extravasación intraperitoneal / extraperitoneal / lesión combinada / fístula / estudio limitado]."
+        "text": "Cistografía retrógrada: [sin fuga demostrable / extravasación intraperitoneal / extraperitoneal / lesión combinada / fístula / estudio limitado], con localización y extensión. Precisar si hubo distensión adecuada y fase postdrenaje."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ante sospecha de lesión vesical, asegurar distensión retrógrada adecuada y correlacionar con trauma/cirugía. No considerar un llenado pasivo con contraste excretado como sustituto de la cistografía retrógrada."
+        "text": "En trauma estable con sospecha de lesión vesical, la cistografía retrógrada (convencional o CT) es el estudio dirigido; CT-cistografía suele ser útil cuando se evalúan lesiones abdominopélvicas concomitantes. Mantener llenado activo suficiente; el contraste IV excretado con pinzamiento de sonda no excluye ruptura. VCUG es un estudio distinto si se requiere fase miccional/uretra/reflujo. Comunicar extravasación relevante al equipo tratante."
       }
     },
     "sections": [
@@ -6392,7 +6395,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cistografía fluoroscópica con sondaje vesical y llenado retrógrado activo con contraste hidrosoluble diluido por gravedad hasta volumen adecuado/tolerancia; registrar volumen, proyecciones y fase postdrenaje si realizada.",
+        "placeholder": "Indicación [trauma pélvico/hematuria macroscópica/sospecha de ruptura/fuga posoperatoria/fístula/otra], estabilidad y contexto [ ]. Sondaje vesical y drenaje de orina residual; instilación retrógrada por gravedad de contraste hidrosoluble diluido, registrando volumen total [ ] mL (habitualmente ≥300 mL o hasta tolerancia/contracción vesical, según protocolo), vía, altura de bolsa y cualquier interrupción. Obtener proyección AP/oblicuas si indicadas en máxima distensión y fase postdrenaje. No usar llenado pasivo con contraste excretado IV como sustituto.",
         "order": 0
       },
       {
@@ -6400,7 +6403,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga: distensión [adecuada/limitada], contorno [ ], pared [ ], defectos de repleción [ ]. Extravasación [ausente/presente: sitio, patrón intraperitoneal/extraperitoneal y extensión]. Fístula [ ]. Documentar volumen instilado y si se obtuvieron imágenes postdrenaje.",
+        "placeholder": "Describir distensión vesical [adecuada/limitada], contorno, pared, defectos de repleción, coágulos y trayecto fistuloso. Extravasación [ausente/presente], sitio y patrón intraperitoneal (contraste rodea asas/viscera) o extraperitoneal (perivesical), extensión y relación con fracturas. Documentar volumen instilado, imágenes de máxima distensión y postdrenaje, segmentos no evaluables y limitaciones. No declarar ausencia de lesión si el llenado fue insuficiente.",
         "order": 1
       },
       {
@@ -6408,7 +6411,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cistografía retrógrada: [sin fuga demostrable / extravasación intraperitoneal / extraperitoneal / lesión combinada / fístula / estudio limitado].",
+        "placeholder": "Cistografía retrógrada: [sin fuga demostrable / extravasación intraperitoneal / extraperitoneal / lesión combinada / fístula / estudio limitado], con localización y extensión. Precisar si hubo distensión adecuada y fase postdrenaje.",
         "order": 2
       },
       {
@@ -6416,7 +6419,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante sospecha de lesión vesical, asegurar distensión retrógrada adecuada y correlacionar con trauma/cirugía. No considerar un llenado pasivo con contraste excretado como sustituto de la cistografía retrógrada.",
+        "placeholder": "En trauma estable con sospecha de lesión vesical, la cistografía retrógrada (convencional o CT) es el estudio dirigido; CT-cistografía suele ser útil cuando se evalúan lesiones abdominopélvicas concomitantes. Mantener llenado activo suficiente; el contraste IV excretado con pinzamiento de sonda no excluye ruptura. VCUG es un estudio distinto si se requiere fase miccional/uretra/reflujo. Comunicar extravasación relevante al equipo tratante.",
         "order": 3
       }
     ],
@@ -6432,23 +6435,23 @@
     "id": "e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f",
     "body_part": "RIÑÓN Y SISTEMA COLECTOR",
     "version": "1.0",
-    "description": "Acceso percutáneo inicial al sistema colector renal y colocación de catéter de nefrostomía para drenaje; distinto del recambio de un catéter ya establecido.",
+    "description": "Acceso percutáneo inicial al sistema colector renal y colocación de catéter de nefrostomía para descompresión/drenaje. Distinto del recambio de nefrostomía ya establecida. La obstrucción infectada requiere descompresión urgente y coordinación clínica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], lado [derecho/izquierdo], cáliz objetivo [ ], punción y aspiración de orina [ ], muestra para cultivo si indicada; opacificación si realizada; guía, dilatación y colocación de catéter [tipo/calibre] con asa en pelvis/cáliz. Registrar contraste, radiación y complicaciones."
+        "text": "Indicación [obstrucción infectada/pyonephrosis/obstrucción tumoral o litiásica/fuga urinaria/acceso para intervención/otra], lateralidad y urgencia. Revisar imágenes, anatomía, función renal, hemograma, coagulación/plaquetas, anticoagulantes, ascitis y riesgo hemorrágico; antibióticos/profilaxis según infección y protocolo. Consentimiento, posición [prono/oblicua/supina], guía ecográfica y fluoroscópica, cáliz objetivo y trayecto evitando pleura, colon y vasos. Registrar punción, aspiración de orina y cultivo si indicado, contraste, guía, dilatación, catéter [tipo/calibre], radiación y eventos adversos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel/causa de obstrucción solo si demostrados [ ]; cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; paso distal de contraste solo si estudiado; volumen/aspecto de orina aspirada [ ]; extravasación, sangrado o lesión de estructuras vecinas [ ]."
+        "text": "Describir dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], cáliz de acceso y trayecto. Documentar posición final del extremo/asa en pelvis o cáliz, opacificación y paso distal solo si estudiados, volumen/aspecto de orina aspirada, muestra enviada, fuga, hemorragia, lesión pleural/colónica u otra complicación. No inferir causa de obstrucción ni permeabilidad ureteral si no se demostró."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Colocación de nefrostomía percutánea [derecha/izquierda]: [exitosa/no completada], catéter [calibre] con extremo en [ ]. Drenaje inicial [ ]. Complicaciones inmediatas [ ]."
+        "text": "Colocación inicial de nefrostomía [derecha/izquierda]: [exitosa/no completada], catéter [tipo/calibre] con extremo en [ ], drenaje inicial [ ], muestra [si obtenida], complicaciones inmediatas [ ]. Precisar si el objetivo de descompresión se alcanzó técnicamente; no equiparar éxito técnico con resolución clínica de la infección/obstrucción."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados y lavados según protocolo institucional. No fijar fecha universal de retirada ni inferir resolución de la causa obstructiva."
+        "text": "En obstrucción infectada, asegurar descompresión urgente y coordinación con antibióticos/tratamiento clínico; comunicar imposibilidad de acceso o complicaciones. Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados/lavados y seguimiento según protocolo institucional. No fijar fecha universal de retirada ni inferir resolución de la causa obstructiva."
       }
     },
     "sections": [
@@ -6457,7 +6460,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], lado [derecho/izquierdo], cáliz objetivo [ ], punción y aspiración de orina [ ], muestra para cultivo si indicada; opacificación si realizada; guía, dilatación y colocación de catéter [tipo/calibre] con asa en pelvis/cáliz. Registrar contraste, radiación y complicaciones.",
+        "placeholder": "Indicación [obstrucción infectada/pyonephrosis/obstrucción tumoral o litiásica/fuga urinaria/acceso para intervención/otra], lateralidad y urgencia. Revisar imágenes, anatomía, función renal, hemograma, coagulación/plaquetas, anticoagulantes, ascitis y riesgo hemorrágico; antibióticos/profilaxis según infección y protocolo. Consentimiento, posición [prono/oblicua/supina], guía ecográfica y fluoroscópica, cáliz objetivo y trayecto evitando pleura, colon y vasos. Registrar punción, aspiración de orina y cultivo si indicado, contraste, guía, dilatación, catéter [tipo/calibre], radiación y eventos adversos.",
         "order": 0
       },
       {
@@ -6465,7 +6468,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel/causa de obstrucción solo si demostrados [ ]; cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; paso distal de contraste solo si estudiado; volumen/aspecto de orina aspirada [ ]; extravasación, sangrado o lesión de estructuras vecinas [ ].",
+        "placeholder": "Describir dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], cáliz de acceso y trayecto. Documentar posición final del extremo/asa en pelvis o cáliz, opacificación y paso distal solo si estudiados, volumen/aspecto de orina aspirada, muestra enviada, fuga, hemorragia, lesión pleural/colónica u otra complicación. No inferir causa de obstrucción ni permeabilidad ureteral si no se demostró.",
         "order": 1
       },
       {
@@ -6473,7 +6476,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colocación de nefrostomía percutánea [derecha/izquierda]: [exitosa/no completada], catéter [calibre] con extremo en [ ]. Drenaje inicial [ ]. Complicaciones inmediatas [ ].",
+        "placeholder": "Colocación inicial de nefrostomía [derecha/izquierda]: [exitosa/no completada], catéter [tipo/calibre] con extremo en [ ], drenaje inicial [ ], muestra [si obtenida], complicaciones inmediatas [ ]. Precisar si el objetivo de descompresión se alcanzó técnicamente; no equiparar éxito técnico con resolución clínica de la infección/obstrucción.",
         "order": 2
       },
       {
@@ -6481,7 +6484,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados y lavados según protocolo institucional. No fijar fecha universal de retirada ni inferir resolución de la causa obstructiva.",
+        "placeholder": "En obstrucción infectada, asegurar descompresión urgente y coordinación con antibióticos/tratamiento clínico; comunicar imposibilidad de acceso o complicaciones. Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados/lavados y seguimiento según protocolo institucional. No fijar fecha universal de retirada ni inferir resolución de la causa obstructiva.",
         "order": 3
       }
     ],
