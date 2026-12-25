@@ -568,3 +568,18 @@ def test_tanda_109_gastric_emptying_solid_liquid_and_dual_phase_are_separate():
     assert "no aplicar umbrales de comida sólida" in liquid["sections"][1]["placeholder"].lower()
     assert "no intercambiar umbrales" in dual["sections"][1]["placeholder"].lower()
     assert all(not (section["default_text"] or "").strip() for item in (solid, liquid, dual) for section in item["sections"])
+
+
+def test_tanda_110_brain_mri_general_and_cranial_nerve_protocols_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    general = by_id["8fa79cf2-1624-4aba-84e2-4bf3b6c28d95"]
+    cranial = by_id["44c0ec85-c107-45bd-b0b4-030b11fee599"]
+
+    assert general["is_active"] and cranial["is_active"]
+    assert "parénquima" in general["name"].lower()
+    assert "pares craneales" in cranial["name"].lower()
+    assert "requieren indicación/protocolo específico" in general["sections"][0]["placeholder"].lower()
+    assert "pequeño campo de visión" in cranial["sections"][0]["placeholder"].lower()
+    assert "no inferir permeabilidad" in cranial["sections"][1]["placeholder"].lower()
+    assert general["defaults"] == {} and cranial["defaults"] == {}
+    assert all(not (section["default_text"] or "").strip() for item in (general, cranial) for section in item["sections"])
