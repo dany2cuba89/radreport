@@ -565,3 +565,10 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **SIS vs HyCoSy:** mantener separadas. SIS distiende la cavidad endometrial para pólipos/miomas/sinequias/nicho; HyCoSy utiliza contraste y observa tránsito tubárico/derrame peritoneal. SIS no informa permeabilidad.
 - **MES espontáneas vs prueba de shunt derecha-izquierda con microburbujas:** mantener separadas. MES monitoriza eventos espontáneos en vaso/tiempo definidos; shunt requiere contraste agitado y maniobra provocadora, y cuantifica paso de microburbujas.
 - No se justifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 239
+
+- **Shunt derecha-izquierda TCD vs monitorización MES:** mantener separados. El shunt utiliza contraste agitado y Valsalva para detectar paso derecha-izquierda; MES espontáneas se monitorizan sin contraste durante un periodo prolongado. Ninguno sustituye al TCD de vasoespasmo.
+- **Ecografía de implantes vs cribado mamario:** mantener objetivos separados. La integridad del implante evalúa cápsula/shell/seroma/silicona y no sustituye mamografía/DBT según edad/riesgo. Vigilancia de silicona asintomática tiene su propio calendario ACR/FDA; salinos asintomáticos no requieren imagen rutinaria.
+- **Absceso, hematoma y cuerpo extraño:** mantener tres protocolos. Absceso/flegmón busca infección y colección; hematoma exige temporalidad y descartar flujo vascular; cuerpo extraño requiere localizar material, artefactos y relaciones para extracción. No fusionar por compartir región de partes blandas.
