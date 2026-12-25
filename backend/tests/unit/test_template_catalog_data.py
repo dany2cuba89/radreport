@@ -2666,3 +2666,32 @@ def test_tanda_199_prosthesis_orbits_shoulder_and_elbow_ct_are_distinct():
     assert "con contraste yodado iv" in orbit_infection and "celulitis postseptal" in orbit_infection
     assert "no usar como estudio inicial rutinario" in shoulder and "manguito" in shoulder
     assert "radiografías constituyen la evaluación inicial" in elbow and "ligamentaria" in elbow
+
+def test_tanda_200_wrist_hand_hip_knee_and_ankle_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "f1a0c003-0001-4000-8000-000000000007",
+        "f1a0c003-0001-4000-8000-000000000008",
+        "f1a0c003-0001-4000-8000-000000000009",
+        "f1a0c003-0001-4000-8000-000000000010",
+        "f1a0c003-0001-4000-8000-000000000011",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    wrist = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    hand = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    hip = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    knee = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    ankle = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "tfcc" in wrist and "mri sin contraste" in wrist
+    assert "luxofractura cmc" in hand and "fracturas agudas simples" in hand
+    assert "mri sin contraste es apropiada" in hip and "pelvis completa" in hip
+    assert "meseta tibial" in knee and "meniscal" not in knee
+    assert "ottawa ankle rules" in ankle and "estabilidad ligamentaria" in ankle
