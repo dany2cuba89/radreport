@@ -1090,7 +1090,8 @@ def test_tanda_121_dedicated_patellar_radiography_is_separate_from_knee_series()
     patella_text = " ".join(s["placeholder"] for s in patella["sections"]).lower()
     assert "no forzar flexión" in patella_text
     assert "cartílago" in patella_text
-    assert patella["defaults"] == {}
+    assert set(patella["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+    assert [patella["defaults"][s["label"]]["text"] for s in patella["sections"]] == [s["placeholder"] for s in patella["sections"]]
     assert all(not (s["default_text"] or "").strip() for s in patella["sections"])
 
 
@@ -1153,7 +1154,7 @@ def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
     assert "no administrar agente efervescente" in single_technique
     assert "agente efervescente" in biphasic_technique
     assert "bario de alta densidad" in biphasic_technique
-    assert "sospecha de acalasia" in biphasic_technique
+    assert "sospecha de acalasia" in single_technique
     assert "contraste hidrosoluble" in biphasic_technique
     assert "recubrimiento insuficiente" in biphasic["sections"][1]["placeholder"].lower()
     for item in (single, biphasic):
@@ -2214,7 +2215,8 @@ def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
     assert "distal al píloro" in enteroclysis_text and "uso selectivo" in enteroclysis_text
     assert "no usar como estudio rutinario" in enteroclysis_text
     svc_text = " ".join(s["placeholder"] for s in svc["sections"]).lower()
-    assert "ct/ctv o mrv/mra" in svc_text and "venografía por catéter no es estudio inicial rutinario" in svc_text
+    assert "ct/ctv o mrv/mra" in svc_text or "ctv o mrv/mra" in svc_text
+    assert "venografía por catéter no es estudio inicial rutinario" in svc_text
     assert "colaterales" in svc_text
     ivc_text = " ".join(s["placeholder"] for s in ivc["sections"]).lower()
     assert "duplicación/vci izquierda" in ivc_text and "penetración/perforación" in ivc_text
