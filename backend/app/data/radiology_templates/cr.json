@@ -1504,7 +1504,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Telerradiografía lateral en cefalostato; posición natural de cabeza y plano de referencia [ ]; oclusión [ ]; labios [reposo/posición solicitada]; escala/calibración y magnificación [ ]; distancia foco-receptor/protocolo del equipo si relevante [ ]; motivo clínico [ ]. Registrar rotación, inclinación, movimiento y limitaciones. No asumir trazado si no se realizó."
+        "text": "Telerradiografía lateral en cefalostato; posición natural de cabeza y plano de referencia [ ]; oclusión [ ]; labios [reposo/posición solicitada]; escala/calibración y magnificación [ ]; distancia foco-receptor/protocolo del equipo si relevante [ ]; motivo clínico [ ]. Registrar rotación, inclinación, movimiento y limitaciones. No asumir trazado si no se realizó. No incluir proyección PA ni inferir análisis transversal."
       },
       "Hallazgos": {
         "required": true,
@@ -1525,7 +1525,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telerradiografía lateral en cefalostato; posición natural de cabeza y plano de referencia [ ]; oclusión [ ]; labios [reposo/posición solicitada]; escala/calibración y magnificación [ ]; distancia foco-receptor/protocolo del equipo si relevante [ ]; motivo clínico [ ]. Registrar rotación, inclinación, movimiento y limitaciones. No asumir trazado si no se realizó.",
+        "placeholder": "Telerradiografía lateral en cefalostato; posición natural de cabeza y plano de referencia [ ]; oclusión [ ]; labios [reposo/posición solicitada]; escala/calibración y magnificación [ ]; distancia foco-receptor/protocolo del equipo si relevante [ ]; motivo clínico [ ]. Registrar rotación, inclinación, movimiento y limitaciones. No asumir trazado si no se realizó. No incluir proyección PA ni inferir análisis transversal.",
         "order": 0
       },
       {
@@ -1776,7 +1776,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comparar cambios solo entre equipos cross-calibrados y frente a LSC del centro; informar cambio en g/cm² y no declarar cambio significativo si no supera LSC. Repetición individualizada según riesgo, tratamiento y probabilidad de modificar conducta. No recomendar fármacos automáticamente ni interpretar sitios técnicamente inválidos."
+        "text": "Comparar cambios solo entre equipos cross-calibrados y frente a LSC del centro; informar cambio en g/cm² y no declarar cambio significativo si no supera LSC. Repetición individualizada según riesgo, tratamiento y probabilidad de modificar conducta. No recomendar fármacos automáticamente ni interpretar sitios técnicamente inválidos. No incorporar ni informar VFA, TBS o cuerpo total si esas adquisiciones no se realizaron."
       }
     },
     "sections": [
@@ -1809,7 +1809,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar cambios solo entre equipos cross-calibrados y frente a LSC del centro; informar cambio en g/cm² y no declarar cambio significativo si no supera LSC. Repetición individualizada según riesgo, tratamiento y probabilidad de modificar conducta. No recomendar fármacos automáticamente ni interpretar sitios técnicamente inválidos.",
+        "placeholder": "Comparar cambios solo entre equipos cross-calibrados y frente a LSC del centro; informar cambio en g/cm² y no declarar cambio significativo si no supera LSC. Repetición individualizada según riesgo, tratamiento y probabilidad de modificar conducta. No recomendar fármacos automáticamente ni interpretar sitios técnicamente inválidos. No incorporar ni informar VFA, TBS o cuerpo total si esas adquisiciones no se realizaron.",
         "order": 3
       }
     ],
@@ -2284,7 +2284,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico."
+        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico."
       },
       "Hallazgos": {
         "required": true,
@@ -2305,7 +2305,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico.",
+        "placeholder": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico.",
         "order": 0
       },
       {
@@ -2747,7 +2747,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cavidad uterina [ ]; permeabilidad derecha [demostrada/no demostrada/no concluyente] e izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no define por sí sola el contorno uterino externo ni clasifica todas las anomalías müllerianas."
+        "text": "Cavidad uterina [ ]; permeabilidad derecha [demostrada/no demostrada/no concluyente] e izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no define por sí sola el contorno uterino externo ni clasifica todas las anomalías müllerianas. Una obstrucción proximal puede ser transitoria por espasmo tubárico; no concluir obstrucción fija sin correlación con el resto del estudio y el contexto."
       },
       "Recomendaciones": {
         "required": false,
@@ -2776,7 +2776,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cavidad uterina [ ]; permeabilidad derecha [demostrada/no demostrada/no concluyente] e izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no define por sí sola el contorno uterino externo ni clasifica todas las anomalías müllerianas.",
+        "placeholder": "Cavidad uterina [ ]; permeabilidad derecha [demostrada/no demostrada/no concluyente] e izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no define por sí sola el contorno uterino externo ni clasifica todas las anomalías müllerianas. Una obstrucción proximal puede ser transitoria por espasmo tubárico; no concluir obstrucción fija sin correlación con el resto del estudio y el contexto.",
         "order": 2
       },
       {
@@ -3714,7 +3714,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de rodilla [derecha/izquierda] en AP y lateral [realmente obtenidas]; carga [sí/no] según indicación y tolerancia. Proyección AP en carga/Rosenberg y túnel intercondíleo [solo si solicitadas y realizadas]; registrar flexión, centrado, marcador, limitaciones y si la articulación patelofemoral se muestra adecuadamente. No asumir proyección axial patelofemoral."
+        "text": "Radiografía de rodilla [derecha/izquierda] en AP y lateral [realmente obtenidas]; carga [sí/no] según indicación y tolerancia. Proyección AP en carga/Rosenberg y túnel intercondíleo [solo si solicitadas y realizadas]; registrar flexión, centrado, marcador, limitaciones y si la articulación patelofemoral se muestra adecuadamente. No asumir proyección axial patelofemoral. La proyección axial patelofemoral no forma parte de esta serie estándar; usar la plantilla específica de rótula si se adquirió."
       },
       "Hallazgos": {
         "required": true,
@@ -3735,7 +3735,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP y lateral [realmente obtenidas]; carga [sí/no] según indicación y tolerancia. Proyección AP en carga/Rosenberg y túnel intercondíleo [solo si solicitadas y realizadas]; registrar flexión, centrado, marcador, limitaciones y si la articulación patelofemoral se muestra adecuadamente. No asumir proyección axial patelofemoral.",
+        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP y lateral [realmente obtenidas]; carga [sí/no] según indicación y tolerancia. Proyección AP en carga/Rosenberg y túnel intercondíleo [solo si solicitadas y realizadas]; registrar flexión, centrado, marcador, limitaciones y si la articulación patelofemoral se muestra adecuadamente. No asumir proyección axial patelofemoral. La proyección axial patelofemoral no forma parte de esta serie estándar; usar la plantilla específica de rótula si se adquirió.",
         "order": 0
       },
       {
