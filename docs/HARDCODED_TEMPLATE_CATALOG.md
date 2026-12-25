@@ -126,3 +126,10 @@ UUID históricos de otras plantillas.
 - Total: **522** definiciones; **378** activas; **144** inactivas.
 - Auditoría individual: **440 UUID del catálogo** documentados; **82 pendientes**.
 - Tanda 82: 16 UUID históricos de paraguas CT/MR/NM/PET revisados como inactivos sustituidos.
+
+
+## Estado tras Tanda 83
+
+- Total: **522** definiciones; **378** activas; **144** inactivas.
+- Auditoría individual: **442 UUID del catálogo** documentados; **80 pendientes**.
+- Tanda 83: revisados PET SSTR (68Ga/64Cu-DOTATATE) y 123I-MIBG; sin cambios porque ya cumplen separación y documentación técnica.
