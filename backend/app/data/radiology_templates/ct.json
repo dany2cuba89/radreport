@@ -1205,7 +1205,7 @@
     "id": "404ba098-fbe4-4168-9ff7-f87e746b17d1",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "TC pélvica sin contraste IV para indicaciones seleccionadas; la valoración de órganos pélvicos y vasos es limitada sin contraste.",
+    "description": "TC pélvica sin contraste IV para indicaciones seleccionadas (p. ej., evaluación ósea, litiasis distal o escenarios específicos); no sustituye protocolos contrastados para infección, masa, hemorragia o evaluación vascular.",
     "defaults": {},
     "sections": [
       {
@@ -1213,7 +1213,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cobertura [crestas ilíacas a periné/otra]; contraste oral/IV [ ]; motivo [litiasis/trauma/hueso/otro]; cortes y reconstrucciones [ ]; calidad y limitaciones [ ].",
+        "placeholder": "TC de pelvis sin contraste IV. Indicación clínica [ ]; cobertura anatómica real [ ]; contraste oral [sí/no]; parámetros de adquisición, reconstrucciones y dosis [ ]; calidad/artefactos [ ]. Precisar si el objetivo es óseo, urinario, control de dispositivo u otra pregunta seleccionada. No extender conclusiones fuera del campo adquirido.",
         "order": 0
       },
       {
@@ -1221,7 +1221,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga [distensión, pared, contenido, cálculo]; órganos reproductivos [solo si valorables sin contraste]; recto/colon distal [ ]; ganglios [ ]; líquido/colecciones [ ]; pelvis ósea [cortical, fractura, lesión focal]; articulaciones [ ]; vasos/calcificaciones [ ]; tejidos blandos [ ]; dispositivos [ ]. No declarar órganos pélvicos normales si no son caracterizables en estudio simple.",
+        "placeholder": "Vejiga [distensión, pared, contenido/cálculo]; órganos pélvicos [describir solo lo caracterizable sin contraste]; recto/colon distal [ ]; ganglios [ ]; líquido/colecciones [ ]; huesos y articulaciones [fractura, cortical, lesión focal]; tejidos blandos/dispositivos [ ]; vasos/calcificaciones [hallazgos visibles, sin evaluar lumen]. Para cada estructura, indicar limitación por ausencia de contraste o cobertura.",
         "order": 1
       },
       {
@@ -1229,7 +1229,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos pélvicos [ ]; litiasis/fractura/masa/colección [ ]; limitaciones por ausencia de contraste [ ].",
+        "placeholder": "Responder a la indicación con hallazgos demostrables: [litiasis/fractura/colección/dispositivo/otro]. Si una masa, inflamación, perfusión o lesión vascular no puede caracterizarse, declararlo indeterminado/limitado; no concluir normalidad de estructuras no evaluables.",
         "order": 2
       },
       {
@@ -1237,7 +1237,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la pregunta requiere caracterización de masa, infección, vasos o vísceras, considerar ecografía o TC/RM con protocolo apropiado; no atribuir normalidad a órganos no caracterizables.",
+        "placeholder": "Seleccionar ecografía, TC con contraste IV, RM o protocolo angiográfico según la pregunta no resuelta y el contexto clínico. En dolor pélvico ginecológico, la ecografía suele ser inicial según escenario; no recomendar automáticamente una TC pélvica contrastada ni fases adicionales.",
         "order": 3
       }
     ],
@@ -1253,7 +1253,7 @@
     "id": "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
     "body_part": "SELLA TÚRCICA",
     "version": "1.0",
-    "description": "TC de alta resolución para anatomía ósea de base de cráneo, silla turca y canales óseos; no sustituye RM dedicada para caracterización de hipófisis o microadenoma.",
+    "description": "TC de alta resolución orientada a la anatomía ósea de base de cráneo y silla turca; útil para erosión, remodelación, fractura y planificación ósea. No sustituye RM dedicada para caracterización hipofisaria o de partes blandas.",
     "defaults": {},
     "sections": [
       {
@@ -1261,7 +1261,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cobertura [ ]; contraste IV [sí/no, fase]; cortes finos y reconstrucciones [ ]; ventana ósea/partes blandas [ ]; motivo [fractura/erosión/anatomía preoperatoria/otra]; artefactos [ ].",
+        "placeholder": "TC dirigida a base de cráneo/silla turca con adquisición y reconstrucciones finas de alta resolución ósea; documentar cobertura, grosor/reconstrucción, planos, algoritmo óseo y de partes blandas y dosis. Contraste IV [no/sí y motivo]; reservarlo para pregunta de partes blandas, infección, tumor o extensión vascular, no como doble fase rutinaria.",
         "order": 0
       },
       {
@@ -1269,7 +1269,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silla turca [dimensiones, remodelación, erosión, calcificación]; clivus/esfenoides/peñascos [cortical, lesión lítica/esclerótica, fractura]; canales carotídeos y forámenes [solo si evaluables]; senos esfenoidales [ ]; conductos auditivos internos/ápex petroso [si incluidos]; componente de partes blandas [ ]; extensión a seno cavernoso/quiasma solo si caracterizable; limitaciones [ ].",
+        "placeholder": "Silla turca [morfología, dimensiones si medibles, remodelación/erosión]; clivus y esfenoides [lesión lítica/esclerótica, fractura, cortical]; canales carotídeos, forámenes y conductos [solo si incluidos y evaluables]; senos esfenoidales [ ]; partes blandas/lesión [si caracterizables]; extensión a estructuras adyacentes [solo si cobertura y contraste adecuados]. Distinguir erosión ósea de invasión de partes blandas.",
         "order": 1
       },
       {
@@ -1277,7 +1277,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos óseos de base de cráneo/silla turca [ ]; lesión [sitio y extensión]; limitaciones para contenido selar/hipofisario [ ].",
+        "placeholder": "Describir alteración ósea de base de cráneo/silla turca [sitio, patrón, extensión y estabilidad cortical]. Señalar expresamente si el contenido selar/hipofisario no puede caracterizarse con fiabilidad por TC ósea; no diagnosticar ni excluir microadenoma por este examen.",
         "order": 2
       },
       {
@@ -1285,7 +1285,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la pregunta clínica es adenoma hipofisario, compresión quiasmática o lesión de partes blandas selares, recomendar RM dedicada según contexto; no diagnosticar microadenoma ni aplicar Knosp desde TC ósea.",
+        "placeholder": "Si la pregunta es adenoma, lesión hipofisaria, quiasma o seno cavernoso, recomendar RM selar dedicada cuando sea factible. CT puede complementar la evaluación de destrucción/remodelación ósea o cuando RM está contraindicada; no asignar clasificación de invasión cavernosa desde una TC ósea no optimizada.",
         "order": 3
       }
     ],
@@ -1301,7 +1301,7 @@
     "id": "137ea584-7ecd-43e8-90b0-93cd2ffcc539",
     "body_part": "SENOS PARANASALES",
     "version": "1.0",
-    "description": "Estudio anatómico de senos paranasales para enfermedad crónica o planificación quirúrgica; no se indica en rinosinusitis aguda no complicada.",
+    "description": "TC sin contraste de senos paranasales para enfermedad crónica/recurrente y planificación quirúrgica. No está indicada de rutina en rinosinusitis aguda no complicada; las complicaciones orbitarias/intracraneales o una masa requieren protocolo específico.",
     "defaults": {},
     "sections": [
       {
@@ -1309,7 +1309,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de senos paranasales con cortes finos de 0,6 mm axiales, coronales y sagitales en ventana ósea y de partes blandas, sin contraste; si se sospecha complicación orbitaria o intracraneana o masa, se añade fase con contraste yodado. Se cubre frontal, etmoides, maxilar, esfenoides y complejo osteomeatal.",
+        "placeholder": "TC de senos paranasales sin contraste IV, con cortes finos y reconstrucciones multiplanares en planos adecuados a la anatomía y planificación. Registrar cobertura, grosor, dosis, artefactos y variantes relevantes. Contraste IV no rutinario; considerarlo en sospecha de complicación infecciosa, masa o extensión a partes blandas, con protocolo apropiado.",
         "order": 0
       },
       {
@@ -1317,7 +1317,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos maxilares, etmoidales, frontales y esfenoidales [aireados sin engrosamiento mucoso / velamiento de seno maxilar derecho con nivel hidroaéreo / opacificación total de etmoides y frontal / engrosamiento mucoso ... mm]. Complejo osteomeatal [permeable / obstruido por tejido de partes blandas / cornetes hipertróficos / desviación septal]. Tabiques óseos [íntegros / erosión o dehiscencia de lámina papirácea / esclerosis]. No extensión orbitaria ni intracraneana. [Pólipos nasales / lesión con realce]. No fractura reciente.",
+        "placeholder": "Describir por separado senos maxilares, etmoidales, frontales y esfenoidales: aireación, engrosamiento mucoso, nivel/ocupación, secreciones y remodelación ósea. Complejos de drenaje/osteomeatales [ ]; tabique y cornetes [ ]; variantes anatómicas pertinentes [ ]; lámina papirácea, techo etmoidal y base de cráneo [integridad/dehiscencia solo si evaluable]; órbitas y tejidos blandos [solo dentro de cobertura y capacidad del estudio]. No usar frases de ausencia de extensión orbitaria/intracraneal si no se evaluó.",
         "order": 1
       },
       {
@@ -1325,7 +1325,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sinusitis maxilar, etmoidal, frontal o esfenoidal aguda o crónica de predominio ...; índice de Lund-Mackay ... / pólipos nasales / obstrucción osteomeatal]. Sin complicaciones orbitarias ni intracraneanas.",
+        "placeholder": "Resumir distribución y grado de enfermedad sinonasal, obstrucción de vías de drenaje y variantes relevantes para cirugía. Si se utiliza Lund–Mackay, consignar puntuación por seno/unidad y método; no asignarla sin evaluación sistemática. No afirmar ausencia de complicaciones orbitarias o intracraneales a partir de una TC simple limitada.",
         "order": 2
       },
       {
@@ -1333,7 +1333,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "No indicar imagen para rinosinusitis aguda no complicada. Para enfermedad crónica/recurrente en posible candidato quirúrgico, TC sin contraste suele ser apropiada. Ante sospecha de complicación orbitaria/intracraneal o masa, seleccionar TC con contraste y/o RM según escenario; no convertir este protocolo simple en estudio de complicaciones.",
         "order": 3
       }
     ],
@@ -1349,7 +1349,7 @@
     "id": "658b78f9-395a-4595-a163-0a7a557fa2bd",
     "body_part": "TRACTO URINARIO",
     "version": "1.0",
-    "description": "Urografía por CT para evaluación de riñones, uréteres y vejiga, especialmente hematuria y sospecha urotelial; no es el protocolo simple de litiasis.",
+    "description": "Urografía por TC para evaluación del tracto urinario superior y urotelio, especialmente en pacientes seleccionados con hematuria de riesgo elevado; requiere fases adaptadas y evaluación explícita de segmentos no opacificados. No equivale a TC simple para litiasis.",
     "defaults": {},
     "sections": [
       {
@@ -1357,7 +1357,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Uro-TAC para hematuria o evaluación urotelial. Registrar las fases realmente adquiridas (sin contraste, nefrográfica, excretora u otras), cobertura, calidad de opacificación del sistema colector/uréteres, reconstrucciones y limitaciones. La selección de fases, el retardo excretor, hidratación y uso de diurético dependen de la indicación, función renal, anatomía y protocolo institucional; no son parámetros universales. Diferenciar este protocolo de CT para litiasis sin contraste.",
+        "placeholder": "Uro-TC: registrar indicación y estrato de riesgo cuando corresponda, función renal/contraindicaciones relevantes, contraste yodado, cobertura y fases realmente adquiridas (sin contraste, nefrográfica, excretora u otras), tiempos/retardos, hidratación/diurético si usados, reconstrucciones y dosis. La fase excretora debe permitir evaluar el urotelio; adaptar el protocolo al paciente y a la pregunta, sin imponer fases o maniobras universales.",
         "order": 0
       },
       {
@@ -1365,7 +1365,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones: tamaño, parénquima, lesiones, litiasis y realce según fases disponibles. Sistema colector y uréteres: grado de opacificación, defectos de repleción, engrosamiento, estenosis, dilatación o lesión focal; indicar segmentos no opacificados/no evaluables. Vejiga: distensión, pared y lesiones endoluminales. Describir ganglios y hallazgos extraurológicos pertinentes. No afirmar permeabilidad de todo el trayecto ureteral si existen segmentos no opacificados.",
+        "placeholder": "Riñones: tamaño, parénquima, lesiones, litiasis y realce por fase. Sistema colector/uréteres: opacificación por segmento, defecto de repleción, engrosamiento, estenosis, dilatación o lesión; identificar segmentos no opacificados/no evaluables. Vejiga: distensión, pared y lesión endoluminal; ganglios y hallazgos extraurológicos pertinentes. No declarar todo el urotelio normal si hay segmentos no opacificados.",
         "order": 1
       },
       {
@@ -1373,7 +1373,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Responder a la indicación (hematuria/lesión urotelial, litiasis u obstrucción) con localización y extensión. Diferenciar hallazgos demostrados de segmentos no evaluables por falta de opacificación. Clasificar lesiones quísticas con Bosniak solo si el protocolo y las imágenes cumplen los requisitos de la versión aplicable.",
+        "placeholder": "Responder a la indicación y localizar cualquier hallazgo renal/urotelial, obstrucción o litiasis. Distinguir lesión demostrada de segmento no evaluable. La TCU no excluye por sí sola lesión vesical: consignar limitaciones y no sustituir cistoscopia cuando esté indicada. Aplicar Bosniak solo si se cumplen los requisitos técnicos y la versión pertinente.",
         "order": 2
       },
       {
@@ -1381,7 +1381,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "En microhematuria, la elección de imagen es estratificada por riesgo: AUA/SUFU 2025 recomienda cistoscopia e imagen axial del tracto superior en alto riesgo; CTU multifásica si no hay contraindicación, MRU si la hay. En riesgo intermedio, ecografía renal/vesical es la opción habitual. Individualizar en hematuria macroscópica y otras indicaciones; no indicar CTU universalmente.",
         "order": 3
       }
     ],
@@ -1397,7 +1397,7 @@
     "id": "cae16721-e990-4cd9-9c44-996634bbf8aa",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Pared Torácica / Malla / Quirúrgico",
+    "description": "TC dirigida a pared torácica para anomalía, lesión, traumatismo o complicación de reconstrucción/material. Contraste, cobertura y reconstrucciones dependen de la pregunta; no es un protocolo único para toda patología de pared.",
     "defaults": {},
     "sections": [
       {
@@ -1405,7 +1405,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de pared torácica con cortes finos de 0,6-1 mm, reconstrucciones axiales, sagitales, coronales y 3D VR en ventana ósea y de partes blandas, sin contraste o con contraste según sospecha de colección; se evalúan arcos costales, esternón, clavículas, columna torácica, malla quirúrgica, material de osteosíntesis y partes blandas.",
+        "placeholder": "TC de pared torácica con cobertura centrada en la región de interés. Contraste IV [sin/con, fase y justificación]; registrar grosor/reconstrucciones, ventanas, dosis, artefactos metálicos y comparación. Para masa/infección puede requerirse contraste; para detalle cortical, fractura o material, adquisición sin contraste puede ser suficiente. Reconstrucción 3D solo si aporta a planificación o comunicación, no de rutina.",
         "order": 0
       },
       {
@@ -1413,7 +1413,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Pared torácica: [fracturas costales desplazadas de arcos ... sin volet / fractura de esternón / dehiscencia de osteosíntesis / fragmentos costales]. [Malla quirúrgica o material de reconstrucción bien posicionados sin rotura ni migración / colección líquida periprotésica con realce periférico / seroma / hematoma]. Espacio pleural [sin derrame / derrame ... / neumotórax]. Parénquima pulmonar subyacente [sin contusión / contusión y atelectasias]. Tejido celular subcutáneo sin enfisema [o enfisema subcutáneo ...]. No lesión lítica costal. 3D muestra la configuración de la caja torácica.",
+        "placeholder": "Pared torácica por planos: piel/subcutáneo, músculos, costillas, esternón, articulaciones y estructuras óseas incluidas. Lesión/masa [localización, dimensiones, composición, realce si evaluable, relación con planos y estructuras vecinas]; malla/prótesis/osteosíntesis [posición, continuidad, desplazamiento, aflojamiento, fractura, colección]; pleura y pulmón adyacente [solo dentro de cobertura]. Diferenciar seroma, hematoma y colección organizada según características; no asumir infección solo por líquido.",
         "order": 1
       },
       {
@@ -1421,7 +1421,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de pared torácica sin lesión aguda / fracturas costales ... estables / dehiscencia de malla con colección / osteosíntesis satisfactoria]. [Sin volet costal ni neumotórax]",
+        "placeholder": "Conclusión centrada en la pregunta: lesión de pared [sitio/tamaño/extensión], complicación del material [tipo], lesión ósea/traumática [ ], o hallazgo indeterminado. Precisar si existe invasión, dehiscencia, desplazamiento o colección solo cuando los signos estén demostrados. No concluir ausencia de lesión fuera de cobertura.",
         "order": 2
       },
       {
@@ -1429,7 +1429,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Para sospecha de lesión vascular, hemorragia activa o trauma torácico mayor, seleccionar protocolo de trauma/CTA según estabilidad y pregunta; esta plantilla de pared no los sustituye. Considerar RM/ecografía/biopsia u otra modalidad si la caracterización tisular lo requiere. No recomendar controles ni intervenciones automáticamente.",
         "order": 3
       }
     ],
