@@ -146,3 +146,10 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **CBCT ATM vs MRI ATM:** no duplicadas. CBCT caracteriza hueso; MRI evalúa disco, derrame, sinovitis y tejidos blandos.
 - **CTA renal vs CTA mesentérica:** no duplicadas. La renal se temporiza para arterias renales y pregunta renovascular; la mesentérica combina fase arterial/portal para vasos y realce intestinal.
 - **CTV intracraneal vs CTA cerebral:** no duplicadas. CTV se temporiza para senos/venas; CTA para arterias. Una fase arterial no sustituye venografía y viceversa.
+
+## Triage de duplicados — Tanda 199
+
+- **TC de prótesis articular vs TC de articulación nativa:** no duplicadas. La prótesis requiere análisis de interfaz, componentes, desgaste, osteólisis, migración y artefacto metálico; la articulación nativa requiere caracterización de hueso/articulación sin componentes implantados.
+- **TC de órbitas sin contraste vs con contraste:** no duplicadas. Trauma/cuerpo extraño/fractura se optimiza sin contraste; infección/absceso/masa requiere realce postcontraste o MRI según escenario.
+- **TC de hombro vs TC de codo:** no duplicadas por anatomía, referencias óseas, patrones de fractura y cobertura diferentes. No convertirlas en una plantilla genérica de extremidad.
+- **TC de hombro/codo vs MRI/US:** no duplicadas; modalidades complementarias con diferente rendimiento para hueso frente a tendones/ligamentos.
