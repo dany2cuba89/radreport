@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 554 UUID; 554 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–100. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 555 UUID; 555 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–101. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2745,3 +2745,24 @@ La plantilla de aorta abdominal agrupaba enfermedad nativa (aneurisma/síndrome 
 Se verifica la separación de los UUID, la ausencia de lenguaje post-EVAR en la plantilla nativa, los campos de dispositivo/saco/endofuga en la plantilla nueva y la ausencia de intervalos de seguimiento automáticos.
 
 **Límites:** las fases y la periodicidad se adaptan al protocolo vascular, hallazgos previos, función renal y contexto clínico. La plantilla no sustituye la decisión del equipo vascular ni establece por sí sola el calendario de seguimiento.
+
+
+## Tanda 101 — separación de angio-TC aórtica nativa y lesión traumática
+
+La plantilla torácica agrupaba aneurisma/síndrome aórtico espontáneo con lesión aórtica traumática. Se separa la sospecha de lesión aórtica cerrada por trauma de alta energía, cuyo objetivo es detectar lesión de pared, hematoma mediastínico, pseudoaneurisma o extravasación en fase arterial y documentar lesiones torácicas asociadas.
+
+### Plantillas resultantes
+
+- `98e0af4b-721c-4a43-8275-c1b054547599` — Angio-TC de aorta torácica nativa: aneurisma y síndrome aórtico agudo.
+- `f1a0c003-0001-4000-8000-000000000014` — Angio-TC de aorta torácica en trauma: lesión aórtica cerrada y lesiones vasculares/torácicas asociadas según cobertura.
+
+### Fuentes externas cotejadas
+
+1. **ACR Appropriateness Criteria — Major Blunt Trauma: Update 2025.** En trauma torácico mayor estable con sospecha vascular, la CTA torácica en fase arterial es apropiada para evaluar lesión aórtica u otros grandes vasos; CT sin contraste tiene menor sensibilidad vascular. https://www.jacr.org/article/S1546-1440%2826%2900057-8/pdf
+2. **ACR Appropriateness Criteria — Suspected Acute Aortic Syndrome.** La evaluación de síndrome aórtico agudo espontáneo usa CTA torácica y puede requerir extensión a abdomen/pelvis según sospecha; justifica mantener una plantilla nativa separada de trauma. https://acsearch.acr.org/docs/69402/narrative/
+
+### Pruebas añadidas
+
+Se protege la separación entre la plantilla de aorta nativa y la de trauma, y se verifican los descriptores de lesión intimal, istmo, pseudoaneurisma, extravasación y hematoma mediastínico.
+
+**Límites:** la cobertura y la decisión entre CTA selectiva y CT de trauma corporal dependen de mecanismo, estabilidad y evaluación clínica. La plantilla no sustituye el protocolo de trauma ni clasifica lesiones si los hallazgos no permiten hacerlo.
