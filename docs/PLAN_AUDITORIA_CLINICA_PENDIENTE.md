@@ -800,3 +800,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - No se crearon plantillas nuevas: las variantes de contraste de rodilla no justifican por sí solas una plantilla independiente; RM renal sólida/quística permanece como estudio de caracterización renal con clasificación Bosniak solo en la rama quística.
 - Fuentes: ESGAR 2025/2026 rectal MRI consensus (https://link.springer.com/article/10.1007/s00330-025-12274-w); ACR Sinonasal Disease (https://acsearch.acr.org/docs/69502/Narrative/); ACR Chronic Knee Pain (https://acsearch.acr.org/docs/69432/Narrative/); ACR Neuroendocrine Imaging (https://acsearch.acr.org/docs/69485/Narrative/).
 - Validación independiente final y aprobación institucional permanecen **0/428**.
+
+
+### Tanda 212 — tobillo, vejiga, angio-RM y venografía cerebral (2026-12-25)
+- Corrección de control de calidad del registro: antes de esta tanda el CSV contiene 39/86 RM revisadas (47 pendientes), no 43/86 como decía el cierre T211. Se adopta el registro fila por fila como fuente de verdad; no se cuentan pruebas o notas como revisiones si no hay estado en la fila correspondiente.
+- Segunda pasada acumulada tras T212: **284/428**; pendientes **144/428**. MR: **44/86** revisadas; 42 pendientes.
+- Tobillo: se elimina el objeto `defaults` duplicado y se renombra a RM sin contraste IV. El ACR Chronic Ankle Pain 2026 considera la RM sin contraste apropiada en varias preguntas específicas (lesión osteocondral, inestabilidad, tendones); RM con y sin contraste no es la opción habitual para esos escenarios. No se crea plantilla gemela solo por contraste; gadolinio queda reservado a preguntas específicas.
+- Vejiga: se elimina `defaults` duplicado y se corrige un punto crítico: VI-RADS requiere protocolo multiparamétrico con DCE; si no se adquiere DCE o la calidad no permite puntuar, se informa descriptivamente sin asignar VI-RADS. Se conserva la indicación de estadificación local y la correlación endoscópica/histológica.
+- Angio-RM cervical extracraneal e intracraneal se mantienen como estudios separados por territorio vascular y cobertura; se eliminan defaults duplicados en ambas.
+- Venografía-RM cerebral se mantiene independiente de angio-RM arterial. Se refuerza la distinción entre hipoplasia/flujo lento y trombosis, y la posibilidad de CE-MRV y secuencias SWI/T2* según indicación; no diagnosticar trombosis por asimetría TOF aislada.
+- No se crean plantillas nuevas: las variantes de contraste de tobillo no justifican una plantilla gemela general; los protocolos arteriales cervical e intracraneal ya están separados.
+- Fuentes: ACR Chronic Ankle Pain 2026 (https://acsearch.acr.org/docs/69422/Narrative/); RSNA/Radiology, VI-RADS multiparametric MRI (2025; https://pubs.rsna.org/doi/pdf/10.1148/radiol.233459); ACR Cerebrovascular Diseases-Stroke and Stroke-Related Conditions (https://acsearch.acr.org/docs/3149012/Narrative/); AHA Scientific Statement: Diagnosis and Management of Cerebral Venous Thrombosis (2024; https://www.ahajournals.org/doi/10.1161/STR.0000000000000456).
+- Validación final independiente y aprobación clínica siguen pendientes; **0/428 aprobadas**.
