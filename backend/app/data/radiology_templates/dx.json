@@ -9,19 +9,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía panorámica dental (ortopantomografía) con equipo rotacional de ranura estrecha; paciente de pie con plano de Frankfurt paralelo al suelo y mordida en bloque posicionador; exposición 70-85 kVp, 8-12 mA, colimación vertical de 0.5 mm y tiempo de barrido 12-16 s, cubriendo maxilar, mandíbula, ATM y tercios medios faciales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+        "text": "Dentición [presente/parcial/ausente] con [n] piezas; terceros molares [incluidos/erupcionados/ausentes] y su relación con seno maxilar y conducto mandibular. Hueso alveolar con altura y densidad [conservada/disminuida] en [ubicación]. Senos maxilares [neumatizados/opacificados]; piso nasal y tabique [sin alteraciones/desviados]. Cóndilos y ATM simétricos con [normalidad/aplanamiento]. No se identifican [lesiones osteolíticas/radiopacidades] en [zona]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+        "text": "Hallazgos dentarios y maxilofaciales compatibles con [dentición sana / caries y enfermedad periodontal / terceros molares retenidos / quiste o lesión ósea], sin evidencia de [fractura/lesión agresiva]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+        "text": "Correlacionar con exploración clínica odontológica; derivar a [odontología/endodoncia/cirugía maxilofacial] para [manejo de caries/extracción de terceros molares]; considerar [TC de haz cónico o periapical] si el hallazgo no es concluyente."
       }
     },
     "sections": [
@@ -74,19 +74,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía intraoral con sensor digital de 16-18 mm; según región: periapical con técnica del paralelismo o bisectriz y cono de 40 cm (70 kVp, 7-10 mA), interproximal con aleta o posicionador y angulación horizontal de 10-15° para coronas de premolares y molares, u oclusal de maxilar o mandíbula con película de 57x76 mm y haz perpendicular al plano oclusal (65-70 kVp)."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Diente(s) evaluado(s): [número(s) FDI]. Corona: [restauración / caries / fractura / prótesis]. Raíz(es): [longitud, curvatura, reabsorción]. Periapical: [espacio ligamentario normal / ensanchado / imagen radiolúcida (granuloma/quiste/absceso)]. hueso alveolar: [cresta ósea normal / pérdida horizontal/vertical]. Tratamiento endodóntico previo: [material, longitud, calidad obturación]."
+        "text": "Coronas y restauraciones [en buen estado/defectuosas]; caries [interproximales/oclusales] en [diente]. Cámaras pulpares y conductos [normales/obturados con material radiopaco] hasta [ápice]. Espacio del ligamento periodontal [uniforme/ensanchado] en [pieza]; lámina dura [íntegra/interrumpida]. Hueso alveolar con pérdida de altura [leve/moderada] en [sector]. Ápices sin [rarefacción periapical/granuloma]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía dental: [Caries / Patología periapical / Periodontal / Normal]"
+        "text": "Diagnóstico dental compatible con [caries proximal / periodontitis apical crónica / periodontitis leve-moderada / pieza con tratamiento endodóntico correcto]; [sin signos de infección activa / absceso apical crónico]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Tratamiento: obturación / endodoncia / cirugía apical / exodoncia / periodontología."
+        "text": "Iniciar tratamiento [restaurador/endodóntico] en [diente]; control radiográfico [a los 6-12 meses] del tratamiento endodóntico; valorar [exodoncia/ferulización] según clínica periodontal."
       }
     },
     "sections": [
@@ -139,19 +139,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Toma intraoral calibrada por pieza: periapical con receptor digital tamaño 2 y guía de angulación individualizada para evitar elongación; interproximal de aleta horizontal para espacio interproximal de premolares y molares; oclusal con proyección axial o de 65° para descartar litiasis salival, fístula o lesión palatina. Mínima distancia y dosis (60-70 kVp, 0.1-0.2 s)."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+        "text": "Se evalúa pieza [número]: obturación [radiopaca/adaptada] sin caries recurrente. Conducto [único/múltiple] con relleno [homogéneo/heterogéneo] y [extensión/defecto] a [mm] del ápice. Ligamento periodontal y lámina dura [conservados/engrosados]; [sin/con] radiolucidez periapical de [mm]. Nivel óseo interproximal [conservado] con crestas [agudas/redondeadas]. No hay [restos radiculares/estallido cortical]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+        "text": "Pieza [número] con [tratamiento endodóntico satisfactorio / periodontitis apical / caries proximal]; [se descarta] [fractura radicular/lesión periapical activa]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+        "text": "Mantener [control clínico] y radiografía periapical comparativa [en 6-12 meses]; si persiste dolor o radiolucidez, reevaluar con [CBCT de alta resolución]; profilaxis antibiótica según indicación antes de procedimientos."
       }
     },
     "sections": [
@@ -204,19 +204,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Ortopantomografía con paciente en bipedestación, posición de Crickitt o Clark corregida, centrado por plano intercomisural y línea media con láser; foco 0.5 mm, 70-85 kVp, 10-14 mA, tiempo 14-18 s; se solicitan además proyecciones periapical/oclusal si se requiere evaluación de piezas concretas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+        "text": "Patrón eruptivo [mixto/adulto] con [n] gérmenes dentarios y terceros molares [en desarrollo/impactados]. Relación sagital y transversal [clase I/II/III] y línea media [coincidente/desviada] en [mm]. Ramas y cuerpo mandibular [simétricos/asimétricos]; cóndilos [íntegros]. Senos maxilares [libres] y senos [patológicos] no. No se observan [imágenes quísticas/radiopacidades] en [maxilar/mandíbula]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+        "text": "Radiografía panorámica compatible con [estadío de dentición mixta/terceros molares impactados/maloclusión]; sin [lesión ósea relevante/fractura]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+        "text": "Planificar [ortodoncia/exodoncia de terceros molares/cirugía ortognática] con estudio [cefalométrico y modelos digitales]; repetir panorámica [a los 12-18 meses] si se vigila erupción de terceros molares."
       }
     },
     "sections": [
@@ -269,19 +269,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Estudio de piezas dentarias con interproximales bilateral de aleta para premolares y molares y periapicales de piezas sintomáticas; receptor digital con posicionador Rinn, haz perpendicular al receptor, tiempo de exposición [0.08-0.25 s], 60-70 kVp; revisión sistemática de todas las piezas de la boca."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arcadas dentarias: [dientes presentes / ausentes / retenidos / supernumerarios]. Terceros molares: [posición, erupción, relación nervio dentario]. Senos maxilares: [aerados / patología]. Articulaciones temporomandibulares: [cóndilos, espacio articular]. Cuerpo mandibular: [continuidad cortical]. Procesos alveolares: [pérdida ósea generalizada / localizada]."
+        "text": "Dentición con [número] piezas y [restauraciones]. Se identifican radiolucideces interproximales compatibles con caries en [pieza/cara] [sin/superando] la unión amelodentinaria; [no] hay compromiso pulpar. Restauraciones [adaptadas/sobreextendidas] en [pieza]. Espacio periodontal [normal] y hueso crestal [sin pérdida significativa/ con pérdida horizontal leve]. No [lesiones periapicales/ radiopacidades sospechosas]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Ortopantomografía: [Normal / Terceros molares retenidos / Patología periapical / Periodontitis / Quistes / ATM]"
+        "text": "Enfermedad odontológica con [caries proximales múltiples / lesión no cavitada] en [piezas]; [sin/sí] signos de pulpitis o compromiso periapical."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC cone-beam si planificación implantes / cirugía ortognática / patología compleja."
+        "text": "Plan de [restauraciones conservadoras / sellantes / fluoroterapia]; higiene y cepillado; control interproximal [a los 6-12 meses] y verificación clínica de lesiones equívocas antes de restaurar."
       }
     },
     "sections": [
