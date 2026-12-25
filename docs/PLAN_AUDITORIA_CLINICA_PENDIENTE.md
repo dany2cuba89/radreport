@@ -196,3 +196,11 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 3. La revisión se registra por UUID y con fuentes externas pertinentes; no se cuentan menciones genéricas como revisión individual.
 4. Recalcular totales y UUID revisados desde los archivos, no a partir de cifras copiadas de una tanda anterior.
 5. No declarar tests, build, migración o deploy como ejecutados si no se han corrido y verificado.
+
+
+### Actualización tras Tanda 158 (2026-12-25)
+- Segunda pasada semántica completa: **23/425**; pendientes: **402/425**.
+- NM: **15/37** completadas y **22/37** pendientes.
+- T158: hemangioma hepático con eritrocitos marcados; gammagrafía ósea de cuerpo entero; gammagrafía ósea regional.
+- Se mantienen **0/425** validaciones finales independientes y **0/425** aprobaciones clínicas de liberación.
+- Próxima tanda: continuar con las plantillas NM pendientes según orden del catálogo; no marcar una plantilla como revisada sin cotejar sus cuatro secciones con fuentes clínicas identificables.
