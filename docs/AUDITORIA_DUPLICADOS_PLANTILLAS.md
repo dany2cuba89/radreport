@@ -342,3 +342,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **MCH vs miocardiopatía arritmogénica:** mantener separadas por fenotipo, mediciones/criterios, secuencias y pregunta clínica diferentes. No usar una plantilla genérica de miocardiopatía para ambos.
 - **Defaults ocultos:** retirados de las dos plantillas cardíacas T219; contenido útil se transfirió a placeholders. Las tres plantillas restantes ya tenían defaults vacíos.
 - No se identifica un split adicional justificado ni duplicados clínicos entre las cinco entradas.
+
+
+## Triage de agrupaciones y duplicados — Tanda 220
+
+- **Fontan vs otras cardiopatías congénitas:** mantener plantilla dedicada por fisiología univentricular, conexiones cavopulmonares, fenestración, colaterales y balance de flujos. No fusionar con Fallot ni con cardiopatía congénita genérica.
+- **Fallot reparada vs Fontan:** mantener separadas. Fallot requiere cuantificación de insuficiencia pulmonar, volúmenes VD, RVOT, ramas pulmonares y lesiones residuales; la plantilla Fontan tiene otra anatomía y hemodinámica.
+- **T2* hierro vs amiloidosis vs sarcoidosis:** mantener tres plantillas. T2* cuantifica susceptibilidad/depósito de hierro con calibración específica; amiloidosis requiere caracterización de infiltración difusa y algoritmo de tipificación extracardíaco; sarcoidosis requiere patrón de lesión/fibrosis y correlación con actividad por FDG-PET. No agruparlas bajo una única plantilla de miocardiopatía infiltrativa.
+- **Defaults ocultos:** retirados de Fontan y Fallot, trasladando los elementos de protocolo/medición a campos editables. No se crean registros adicionales: las cinco entradas son exámenes clínicamente distintos ya existentes.
