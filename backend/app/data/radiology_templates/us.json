@@ -3495,14 +3495,14 @@
     "id": "ec84a895-f0d1-4ceb-bb37-3718b4faa763",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Evaluación hemodinámica transcraneal mediante Doppler espectral; protocolo y criterios dependen de la indicación (p. ej., vasoespasmo, estenosis, shunt derecha-izquierda o cribado de anemia falciforme). No sustituye angio-RM/angio-TC anatómica.",
+    "description": "Doppler transcraneal espectral para evaluación hemodinámica intracraneal en indicaciones distintas de la vigilancia seriada de vasoespasmo por hemorragia subaracnoidea aneurismática. Puede adaptarse a cribado pediátrico de anemia falciforme, evaluación de estenosis/flujo o detección de shunt con protocolo específico; no sustituye imagen anatómica.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y protocolo [vasoespasmo / estenosis / embolias / shunt / anemia falciforme / otro]. Sonda de baja frecuencia; documentar ventanas acústicas utilizadas (transtemporal, transorbitaria solo si protocolo y seguridad lo permiten, suboccipital), vasos, profundidad, dirección, método y limitaciones. Registrar si se usó contraste/microburbujas y maniobras provocadoras.",
+        "placeholder": "Indicación y protocolo específico [cribado de anemia falciforme / evaluación hemodinámica de estenosis / detección de shunt derecha-izquierda / otro]. Sonda de baja frecuencia; ventanas acústicas utilizadas (transtemporal, suboccipital; transorbitaria solo si protocolo y seguridad lo permiten), vasos, profundidad, dirección, método y limitaciones. Registrar contraste/microburbujas y maniobras provocadoras si se usaron. La vigilancia seriada de vasoespasmo tras HSA aneurismática debe utilizar la plantilla dedicada.",
         "order": 0
       },
       {
@@ -3510,7 +3510,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por arteria y lado: profundidad, dirección, velocidad media y parámetros espectrales medidos, índice de pulsatilidad si procede, asimetría, patrón y respuesta a maniobras. Documentar ventanas no utilizables y ausencia de señal sin equipararla automáticamente a oclusión. En vasoespasmo, consignar relación de Lindegaard y contexto; en anemia falciforme, aplicar exclusivamente protocolo pediátrico validado (velocidad media temporal y método específico).",
+        "placeholder": "Por arteria y lado: profundidad, dirección, velocidad media y parámetros espectrales medidos, índice de pulsatilidad si procede, asimetría, patrón y respuesta a maniobras. Documentar ventanas no utilizables y ausencia de señal sin equipararla automáticamente a oclusión. En anemia falciforme pediátrica, aplicar exclusivamente el protocolo validado para edad, equipo (Doppler no imagen vs dúplex imagen), segmento y método; no intercambiar umbrales entre técnicas. Para shunt, registrar protocolo de microburbujas y maniobra.",
         "order": 1
       },
       {
@@ -3518,7 +3518,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Interpretación limitada a la indicación y al protocolo aplicado. No diagnosticar estenosis anatómica u oclusión solo por una velocidad aislada; considerar edad, hematocrito, presión, gasto cardíaco, fiebre, ventanas y método. Describir tendencias si hay estudios seriados comparables.",
+        "placeholder": "Interpretación limitada a la indicación y al protocolo aplicado. No diagnosticar estenosis anatómica u oclusión solo por una velocidad aislada; considerar edad, hematocrito, presión, gasto cardíaco, fiebre, ventanas y método. En cribado de anemia falciforme, informar método y categoría conforme al protocolo pediátrico validado, sin extrapolar criterios de adultos.",
         "order": 2
       },
       {
@@ -3526,7 +3526,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, hematología y/o imagen anatómica cuando corresponda. Hallazgos compatibles con vasoespasmo u otra alteración relevante deben comunicarse según protocolo urgente institucional.",
+        "placeholder": "Correlacionar con clínica, hematología y/o imagen anatómica cuando corresponda. Hallazgos relevantes se comunican según protocolo institucional. No utilizar esta plantilla para seguimiento seriado de vasoespasmo por HSA aneurismática; seleccionar el protocolo específico.",
         "order": 3
       }
     ],
@@ -3766,19 +3766,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Doppler Transcraneal Espectral (Circulación Intracraneal / Vasoespasmo)",
+    "name": "Doppler Transcraneal para Vigilancia de Vasoespasmo (HSA Aneurismática)",
     "modality": "US",
     "id": "d890fa99-e3ab-431c-ae38-e4cd8566b349",
-    "body_part": "VASCULAR CEREBRAL",
+    "body_part": "VASCULAR CEREBRAL / HSA",
     "version": "1.0",
-    "description": "Doppler transcraneal con análisis espectral",
+    "description": "Monitorización hemodinámica seriada del vasoespasmo y riesgo de isquemia cerebral tardía tras hemorragia subaracnoidea aneurismática. No es una plantilla genérica de cribado de anemia falciforme, shunt ni evaluación de estenosis crónica.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventanas acústicas [transtemporal/suboccipital/transorbitaria]; arterias insonadas [ACM/ACA/ACP/basilar/vertebrales/otras]; profundidad y lado; velocidades PSV/EDV/VM e índice de pulsatilidad; ángulo/dirección; contexto [edad, Hto, fiebre, anemia, CO2, sedación] cuando relevante.",
+        "placeholder": "HSA aneurismática: día desde el sangrado y estado clínico; examen neurológico y limitaciones; ventanas acústicas (transtemporal/suboccipital), arterias insonadas, lado, profundidad, dirección, PSV/EDV/velocidad media, índice de pulsatilidad y condiciones hemodinámicas relevantes (PA, FC, temperatura, Hto, CO2/sedación si disponibles). Registrar técnica y equipo, estudios previos comparables y limitaciones por ventana. Documentar Doppler dúplex o no imagen; no mezclar criterios.",
         "order": 0
       },
       {
@@ -3786,7 +3786,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar valores medidos por vaso, lado y profundidad; relación de Lindegaard si se calcula (VM ACM/VM carótida extracraneal ipsilateral); simetría, dirección, turbulencia, ventana ausente y limitaciones. No insertar rangos normales universales ni diagnosticar vasoespasmo por velocidad aislada; interpretar según edad y contexto hemodinámico.",
+        "placeholder": "Registrar velocidades por arteria, lado y profundidad, con énfasis en ACM y relación de Lindegaard (velocidad media ACM/ACI extracraneal ipsilateral) cuando se mida. Comparar tendencia diaria con estudios previos técnicamente comparables; describir aumento progresivo, asimetría, turbulencia, resistencia y ventanas no diagnósticas. Diferenciar hiperemia de patrón compatible con vasoespasmo mediante contexto y criterios validados por el laboratorio; no usar una velocidad aislada como diagnóstico ni excluir isquemia cerebral tardía por TCD normal.",
         "order": 1
       },
       {
@@ -3794,7 +3794,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Doppler transcraneal: [flujo y velocidades dentro de referencia del laboratorio / patrón compatible con vasoespasmo / hiperemia / aumento de resistencia / ventana inadecuada]. Incluir valores y criterios empleados.",
+        "placeholder": "En contexto de HSA aneurismática: [sin evidencia Doppler de vasoespasmo en territorios evaluables / patrón hemodinámico compatible con vasoespasmo leve-moderado-severo según criterios del laboratorio / estudio limitado]. Indicar arteria/territorio, valores, relación de Lindegaard si disponible y tendencia respecto a previos. TCD evalúa indirectamente hemodinámica y no confirma por sí solo isquemia cerebral tardía ni anatomía vascular.",
         "order": 2
       },
       {
@@ -3802,7 +3802,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar con estudios seriados bajo técnica y condiciones comparables. En HSA, correlacionar con clínica y otros estudios; CTA/DSA si sospecha de vasoespasmo clínicamente significativo o discordancia.",
+        "placeholder": "Comunicar de forma oportuna cambios significativos o progresión según circuito de neurocríticos. Correlacionar con examen neurológico; CTA/CTP o angiografía según sospecha, discordancia o deterioro clínico. La vigilancia TCD es complementaria y dependiente de operador/ventanas; no sustituye valoración clínica ni debe retrasar evaluación ante deterioro.",
         "order": 3
       }
     ],
