@@ -5330,12 +5330,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Linfangiografía",
+    "name": "Linfangiografía (Convencional / Intranodal según técnica)",
     "modality": "CR",
     "id": "02b045b8-e65e-4b27-911d-e9a3d72727df",
     "body_part": "LINFÁTICOS",
     "version": "1.0",
-    "description": "Plantilla estándar para Linfangiografía",
+    "description": "Estudio fluoroscópico de vasos y ganglios linfáticos con contraste, según vía de acceso realmente utilizada. La técnica y el territorio opacificado condicionan la interpretación.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5360,7 +5360,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Inyección de contraste yodado en linfáticos de [miembro] con adquisiciones seriadas bajo fluoroscopia.",
+        "placeholder": "Indicación y territorio [ ]; acceso [canulación de vaso linfático/linfonodo inguinal/intranodal/otro]; lado y sitio [ ]; contraste [tipo/volumen]; guía ecográfica/fluoroscópica [ ]; adquisiciones seriadas y proyecciones [ ]; tiempo de tránsito [ ]; extravasación o dificultad de acceso [ ]; territorio no opacificado [ ].",
         "order": 0
       },
       {
@@ -5368,7 +5368,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Canales linfáticos de calibre y trayecto normales. Sin extravasación, fístula linfática ni linfoceles. Ganglios regionales opacificados de morfología conservada. Sin obstrucción linfática.",
+        "placeholder": "Vasos linfáticos opacificados [trayecto, calibre, número, tortuosidad]; progresión del contraste [ ]; ganglios opacificados [estaciones, número, morfología solo si evaluable]; obstrucción/estenosis [nivel]; reflujo dérmico [ ]; extravasación/fuga [sitio]; comunicación fistulosa [ ]; colecciones/linfoceles [ ]; drenaje central [ ]; limitaciones por falta de opacificación [ ].",
         "order": 1
       },
       {
@@ -5376,7 +5376,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Linfangiografía: [Normal / Linfedema u obstrucción linfática / Fístula linfática / Adenopatía patológica].",
+        "placeholder": "Hallazgos linfangiográficos en el territorio efectivamente opacificado [ ]; obstrucción/fuga/fístula [localización] si demostrada. No declarar normalidad de territorios no visualizados.",
         "order": 2
       },
       {
@@ -5384,14 +5384,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Linfogammagrafía/SPECT si sospecha de obstrucción. Manejo con fisioterapia/complejo decongestivo; cirugía si fístula.",
+        "placeholder": "Correlacionar con indicación y contexto. La elección de linfogammagrafía, linfografía por RM/TC o intervención depende del problema clínico y de los hallazgos; no prescribir fisioterapia ni cirugía automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "template_data"
   },
   {
@@ -7865,12 +7865,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Angiografía Aorta-Ilio-Femoro-Poplítea",
+    "name": "Angiografía Aorto-Ilio-Femoro-Poplítea (± Runoff Distal)",
     "modality": "CR",
     "id": "61e51638-b257-455e-8424-a521504e0296",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angiografía de tronco aortoilíaco y miembros inferiores",
+    "description": "DSA diagnóstica del eje arterial aortoilíaco y de miembros inferiores; describir por separado los segmentos efectivamente cateterizados y opacificados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -7895,7 +7895,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Punción arterial [femoral/radial] y cateterismo con DSA de aorta abdominal, ilíacas, femorales y poplíteas; contraste yodado no iónico.",
+        "placeholder": "Indicación [ ]; acceso arterial [sitio/lado]; catéter y posición [ ]; proyecciones/DSA [ ]; contraste y volumen [ ]; aorta abdominal [ ]; ilíacas [ ]; femorales [ ]; poplíteas [ ]; runoff infrapoplíteo [solo si realizado]; presiones/gradientes [si medidos]; hemostasia y complicaciones [ ].",
         "order": 0
       },
       {
@@ -7903,7 +7903,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta infrarrenal, ilíacas comunes/externas/internas y femorales con calibre y flujo normales. Sin estenosis significativas, aneurisma, disección ni fístula. Poplíteas y tibiales proximales permeables.",
+        "placeholder": "Aorta [calibre, aneurisma, disección, placa]; ilíacas comunes/externas/internas [estenosis, oclusión, aneurisma, colaterales]; femorales común/superficial/profunda [ ]; poplítea [ ]; tibiales anterior/posterior y peronea [solo si opacificadas]; arco plantar/pie [si incluido]; nivel, longitud y severidad estimada de estenosis [ ]; flujo distal y colaterales [ ]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -7911,7 +7911,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía aortoilíaca y femoropoplítea: [Normal / Enfermedad arterial periférica / Estenosis X / Aneurisma / Disección / Oclusión].",
+        "placeholder": "Enfermedad arterial [lado y niveles], con lesiones responsables y runoff demostrado [ ]. No afirmar permeabilidad de segmentos no opacificados.",
         "order": 2
       },
       {
@@ -7919,14 +7919,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control de factores de riesgo y antiagregación. Angioplastia/stent o cirugía si estenosis significativa o síntomas. Seguimiento vascular.",
+        "placeholder": "Describir únicamente intervenciones realizadas durante el procedimiento. La estrategia de revascularización, antiagregación y seguimiento corresponde al equipo vascular según anatomía, síntomas y contexto; no indicar tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "template_data"
   },
   {
@@ -8060,12 +8060,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Cavernosografía / Cavernosometría",
+    "name": "Cavernosografía y/o Cavernosometría Dinámica",
     "modality": "CR",
     "id": "de928483-be4b-4be0-a667-39589f5b3306",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Estudio vascular de cuerpos cavernosos",
+    "description": "Estudio invasivo de cuerpos cavernosos para evaluación hemodinámica venosa, cavernosográfica o ambas; no es equivalente a ecografía Doppler peneana y los parámetros dependen del protocolo.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8090,7 +8090,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Inyección intracavernosa de prostaglandina E1/papaverina y evaluación ecográfica/radiográfica con medición de presión intracavernosa y flujo venoso.",
+        "placeholder": "Procedimiento realizado [cavernosometría dinámica/cavernosografía/ambos]; indicación [ ]; agente vasoactivo y dosis [ ]; sitio/calibre de punción intracavernosa [ ]; solución/contraste y velocidad de infusión [ ]; presión intracavernosa basal y durante infusión [ ]; flujo requerido para mantener presión [ ]; tiempo de respuesta [ ]; DSA/proyecciones si cavernosografía [ ]; complicaciones [ ].",
         "order": 0
       },
       {
@@ -8098,7 +8098,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Erección [adecuada / parcial]. Velocidad sistólica pico de arterias cavernosas [X] cm/s (>30 normal). Índice de resistencia >0.8. Competencia venosa conservada; sin fuga venosa. Presión de cavernosometría [X] mmHg.",
+        "placeholder": "Respuesta eréctil [ ]; presión intracavernosa y curva temporal [ ]; flujo de infusión requerido [ ]; respuesta tras suspensión [ ]; en cavernosografía: opacificación y drenaje venoso [sitio/tiempo]; fuga venosa demostrada [territorio]; extravasación o limitaciones [ ]. PSV/EDV/RI solo si se realizó Doppler separado, con sus mediciones y tiempos; no importar umbrales de Doppler a cavernosometría.",
         "order": 1
       },
       {
@@ -8106,7 +8106,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Disfunción eréctil: [Normal / Arteriogénica / Venogénica / Neurogénica / Mixta] / Enfermedad de Peyronie [si aplica].",
+        "placeholder": "Resultado hemodinámico [ ]; fuga venosa [demostrada/no demostrada/no concluyente] en el territorio estudiado; limitaciones [ ]. No asignar etiología neurogénica o mixta desde este procedimiento aislado.",
         "order": 2
       },
       {
@@ -8114,14 +8114,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Urología/andrología. Tratamiento según etiología; considerar prótesis peneana en disfunción refractaria.",
+        "placeholder": "Correlacionar con historia, exploración y evaluación urológica. No recomendar prótesis, cirugía ni tratamiento farmacológico automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "template_data"
   },
   {
@@ -8190,12 +8190,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Faloarteriografía",
+    "name": "Faloarteriografía Selectiva",
     "modality": "CR",
     "id": "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Arteriografía de pene para disfunción eréctil",
+    "description": "Arteriografía selectiva de la circulación arterial peneana en escenarios seleccionados; no evalúa por sí sola la competencia venosa ni sustituye el Doppler farmacológico.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8220,7 +8220,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cateterismo arterial femoral selectivo con arteriografía pélvica y de arterias pudendas internas con inyección intracavernosa de vasodilatador.",
+        "placeholder": "Indicación y evaluación previa [ ]; acceso arterial [ ]; catéter y selectividad [ ]; arterias ilíacas internas/pudendas/cavernosas cateterizadas [ ]; vasodilatador intracavernoso [agente/dosis/tiempo] si administrado; contraste [ ]; DSA y proyecciones [ ]; complicaciones [ ].",
         "order": 0
       },
       {
@@ -8228,7 +8228,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arterias pudendas internas y cavernosas de calibre y flujo preservados. Sin estenosis hemodinámicamente significativa ni fuga venosa precoz. Opacificación simétrica de cuerpos cavernosos.",
+        "placeholder": "Arterias ilíacas internas y ramas pudendas [lado, origen, variantes]; arterias peneanas/cavernosas [trayecto, calibre, estenosis, oclusión, lesión, colaterales]; sitio y grado de lesión [ ]; opacificación distal [ ]; asimetría [ ]; extravasación [ ]; limitaciones [ ]. No inferir fuga venosa a partir de una arteriografía.",
         "order": 1
       },
       {
@@ -8236,7 +8236,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Faloarteriografía: [Normal / Estenosis arterial pudenda/cavernosa / Fuga venosa / Insuficiencia arterial].",
+        "placeholder": "Hallazgos de la circulación arterial peneana [ ]; lesión focal [sitio/lado] si demostrada; variantes anatómicas [ ].",
         "order": 2
       },
       {
@@ -8244,14 +8244,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cirugía vascular/urología si estenosis focal; considerar revascularización o implante.",
+        "placeholder": "Correlacionar con indicación y evaluación urológica. La decisión de revascularización u otro tratamiento requiere valoración especializada; no sugerir implante ni cirugía automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "template_data"
   },
   {
@@ -8580,12 +8580,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Arteriografía Espinal / Medular",
+    "name": "Arteriografía Espinal / Medular Selectiva",
     "modality": "CR",
     "id": "acf53a02-3acf-4186-a457-a3be38a69fdf",
     "body_part": "VASCULAR MEDULAR",
     "version": "1.0",
-    "description": "Plantilla estándar para Arteriografía Espinal / Medular",
+    "description": "Angiografía por sustracción digital de arterias espinales y medulares con cateterización selectiva de los territorios indicados; una exploración negativa requiere documentar los pedículos realmente estudiados.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8610,7 +8610,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cateterismo selectivo de arterias intercostales/lumbares/vertebrales con angiografía por sustracción digital (DSA) en proyecciones AP y lateral.",
+        "placeholder": "Indicación [ ]; acceso arterial [ ]; sedación/anestesia [ ]; catéter [ ]; niveles y arterias selectivamente cateterizadas [intercostales/lumbares/sacras/vertebrales/cervicales]; proyecciones AP/lateral/oblicuas [ ]; inyecciones y calidad [ ]; tiempo arterial/venoso [ ]; territorios no cateterizados y motivo [ ]; contraste/radiación [ ]; complicaciones [ ].",
         "order": 0
       },
       {
@@ -8618,7 +8618,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Flujo arterial medular normal. Sin malformación arteriovenosa, aneurisma, fístula dural ni oclusión de la arteria espinal anterior. Sin tinción tumoral.",
+        "placeholder": "Por pedículo estudiado: origen y trayecto [ ]; arteria radiculomedular anterior/posterior identificada [nivel]; arteria espinal anterior/posterior [opacificación y continuidad]; drenaje venoso [ ]; nidus/MAV [ ]; fístula dural/perimedular [punto de shunt y vena de drenaje]; aneurisma/pseudoaneurisma [ ]; tumor blush [ ]; vasoespasmo/oclusión [ ]; variantes y limitaciones [ ].",
         "order": 1
       },
       {
@@ -8626,7 +8626,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía espinal/medular: [Normal / MAV medular / Fístula arteriovenosa dural / Aneurisma / Tumor hipervascular / Isquemia medular].",
+        "placeholder": "Lesión vascular espinal [tipo, nivel y angioarquitectura] / sin shunt demostrado en los territorios selectivamente estudiados / estudio incompleto [ ]. No concluir normalidad de pedículos no cateterizados.",
         "order": 2
       },
       {
@@ -8634,14 +8634,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN medular con contraste y angio-RM. Neurorradiología intervencionista si malformación/fístula para embolización.",
+        "placeholder": "Si se identifica lesión, describir si se realizó embolización y su resultado en un informe separado o sección procedimental. Plan terapéutico multidisciplinario según anatomía; no recomendar embolización si no se demostró lesión tratable.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "template_data"
   },
   {
