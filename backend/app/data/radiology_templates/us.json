@@ -189,14 +189,14 @@
     "id": "11406064-1241-44c1-b396-03e9f7b0f82e",
     "body_part": "BÁZICO",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía de Bazo (Tamaño, Parénquima, Lesiones)",
+    "description": "Ecografía dirigida del bazo, tamaño, parénquima, lesiones focales y vasos hiliares según indicación.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía del bazo con sonda convexa 3-5 MHz en decúbito lateral derecho y supino, en inspiración profunda, con abordaje intercostal para evitar el gas del ángulo esplénico; se mide el eje máximo del bazo y su índice (longitud × transversal), se estudia el parénquima, el hilio y la vena esplénica; Doppler color y pulsado para valorar trombosis o hiperaflujo portal.",
+        "placeholder": "Ecografía de bazo en planos longitudinal y transversal; posición [supino/decúbito lateral]; mediciones [longitud, ancho, espesor/volumen si calculado]; Doppler del hilio/vena esplénica [si indicado]; comparación previa [ ].",
         "order": 0
       },
       {
@@ -204,7 +204,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Bazo de [ ] x [ ] mm, índice de [ ] mm2 (normal <480), contornos [ ], cápsula [ ]. Parénquima [homogéneo/heterogéneo], con lesión de [ ] mm [hipoecoica/hiperecoica/anecoica], [vascularidad ]. Hilio [ ]. Vena esplénica de [ ] mm, [permeable/trombo], flujo [ ]. No se visualiza/sí líquido periesplénico de [ ] mm. Lesiones focales múltiples [ ].",
+        "placeholder": "Bazo: dimensiones por planos y método; contorno/cápsula; ecotextura; lesiones focales [localización/tamaño/ecogenicidad/vascularidad]; bazo accesorio [ ]; hilio y vena esplénica [calibre/permeabilidad/flujo]; líquido periesplénico [ ]. Interpretar tamaño según edad, talla, sexo, embarazo y contexto clínico; no aplicar índice de área fijo universal.",
         "order": 1
       },
       {
@@ -212,7 +212,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Bazo de tamaño [normal / esplenomegalia de ] mm], parénquima [homogéneo] con [lesión focal / sin lesiones]. Congestión portal [ ]. [ ].",
+        "placeholder": "Ecografía esplénica: [tamaño dentro de contexto esperado / esplenomegalia / lesión focal / alteración vascular / líquido periesplénico / estudio limitado].",
         "order": 2
       },
       {
@@ -220,14 +220,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si esplenomegalia, correlacionar con datos clínicos, hematológicos y hepáticos. Caracterización de lesión focal con TC/RM/CEUS según contexto; no recomendar seguimiento por tamaño aislado sin estratificación clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía de bazo en planos longitudinal y transversal; posición [supino/decúbito lateral]; mediciones [longitud, ancho, espesor/volumen si calculado]; Doppler del hilio/vena esplénica [si indicado]; comparación previa [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Bazo: dimensiones por planos y método; contorno/cápsula; ecotextura; lesiones focales [localización/tamaño/ecogenicidad/vascularidad]; bazo accesorio [ ]; hilio y vena esplénica [calibre/permeabilidad/flujo]; líquido periesplénico [ ]. Interpretar tamaño según edad, talla, sexo, embarazo y contexto clínico; no aplicar índice de área fijo universal."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía esplénica: [tamaño dentro de contexto esperado / esplenomegalia / lesión focal / alteración vascular / líquido periesplénico / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si esplenomegalia, correlacionar con datos clínicos, hematológicos y hepáticos. Caracterización de lesión focal con TC/RM/CEUS según contexto; no recomendar seguimiento por tamaño aislado sin estratificación clínica."
+      }
+    }
   },
   {
     "name": "Ecografía Musculoesquelética de Cadera (Adulto)",
@@ -1109,14 +1127,14 @@
     "id": "fa739df3-0f4d-438f-b209-38f1fb0288d3",
     "body_part": "HÉPATICA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Hepática (Parénquima, VB, Vías Biliares, Vascular Hepática ± Elastografía)",
+    "description": "Ecografía hepática, Doppler vascular y elastografía cuando se haya realizado; mediciones dependientes del equipo y etiología.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda convexa 2-5 MHz en ayuno; estudio hepático en planos subcostal e intercostal con mediciones de hígado (lóbulo derecho, izquierdo y caudado), superficie, parénquima y vía biliar; Doppler color de porta, venas hepáticas y arteria hepática; elastografía transitoria o por ultrasonido (ARFI/shear wave) en lóbulo derecho con 10 mediciones válidas.",
+        "placeholder": "Ecografía hepática y Doppler [arteria hepática/porta/venas hepáticas]; elastografía [VCTE/pSWE/2D-SWE] solo si realizada. Equipo/fabricante/modelo/software [ ]; transductor/probeta [ ]; ayuno [ ]; posición y ventana [ ]; número de adquisiciones [ ]; sitio/ROI [ ].",
         "order": 0
       },
       {
@@ -1124,7 +1142,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado [14,5 cm], contorno [liso / nodular], ecogenicidad [aumentada con atenuación y borramiento de vasos, esteatosis leve-moderada / normal], sin lesiones focales. VB [alitiásica], pared [2 mm], colédoco [4 mm]. Porta [11 mm], hepatópeto [16 cm/s]; venas hepáticas [trifásicas]; arteria hepática [VS 60 cm/s]. Elastografía [5,2 kPa / 1,3 m/s, F2: fibrosis moderada] con IQR/mediana [12%]. Sin ascitis ni circulación colateral.",
+        "placeholder": "Hígado: tamaño, contorno, ecogenicidad, atenuación, lesiones focales y vía biliar. Doppler: porta [dirección/velocidad], venas hepáticas [onda], arteria hepática [velocidades/RI] solo si medidas. Elastografía: valores individuales y mediana [kPa o m/s], IQR/mediana o métrica de calidad, número de mediciones, calidad/limitaciones; indicar técnica y dispositivo. Documentar confusores: comida reciente, inflamación aguda, colestasis, congestión, obesidad o respiración.",
         "order": 1
       },
       {
@@ -1132,7 +1150,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado con [esteatosis leve-moderada y fibrosis F0-F1 por elastografía (4,2 kPa); sin lesiones focales]. [Hígado cirrótico con fibrosis F4 (14 kPa) y signos de hipertensión portal incipiente].",
+        "placeholder": "Ecografía hepática: [hallazgo morfológico/vascular]. Elastografía [mediana y dispersión], interpretada con técnica, dispositivo, etiología y datos clínico-laboratoriales; no traducir automáticamente un valor aislado a un estadio histológico F0-F4.",
         "order": 2
       },
       {
@@ -1140,14 +1158,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Aplicar criterios de interpretación validados para la técnica, equipo y etiología; comparar con mediciones previas solo si son técnicamente comparables. No usar una única cifra como diagnóstico definitivo ni como indicación automática de biopsia/tratamiento.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía hepática y Doppler [arteria hepática/porta/venas hepáticas]; elastografía [VCTE/pSWE/2D-SWE] solo si realizada. Equipo/fabricante/modelo/software [ ]; transductor/probeta [ ]; ayuno [ ]; posición y ventana [ ]; número de adquisiciones [ ]; sitio/ROI [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Hígado: tamaño, contorno, ecogenicidad, atenuación, lesiones focales y vía biliar. Doppler: porta [dirección/velocidad], venas hepáticas [onda], arteria hepática [velocidades/RI] solo si medidas. Elastografía: valores individuales y mediana [kPa o m/s], IQR/mediana o métrica de calidad, número de mediciones, calidad/limitaciones; indicar técnica y dispositivo. Documentar confusores: comida reciente, inflamación aguda, colestasis, congestión, obesidad o respiración."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía hepática: [hallazgo morfológico/vascular]. Elastografía [mediana y dispersión], interpretada con técnica, dispositivo, etiología y datos clínico-laboratoriales; no traducir automáticamente un valor aislado a un estadio histológico F0-F4."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Aplicar criterios de interpretación validados para la técnica, equipo y etiología; comparar con mediciones previas solo si son técnicamente comparables. No usar una única cifra como diagnóstico definitivo ni como indicación automática de biopsia/tratamiento."
+      }
+    }
   },
   {
     "name": "Ecografía Mamaria (Bilateral/Unilateral)",
