@@ -230,6 +230,19 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** Fleischner no se aplica a cáncer conocido, inmunosupresión, menores de 35 años ni cribado; en estos escenarios la conducta requiere guía específica y contexto clínico.
 
+## Tanda 127 — Mamografía e intervenciones mamarias (MG)
+
+**Alcance:** las diez plantillas MG activas: galactografía, tomosíntesis, tamizaje bilateral, biopsia con aguja de corte, biopsia asistida por vacío, control postquirúrgico/postradioterapia, mamografía diagnóstica, CEM, proyecciones adicionales y mamografía con prótesis.
+
+**Resultado:** se confirmó que las diez plantillas representan estudios/intervenciones diferenciados y no deben agruparse: tamizaje se reserva a pacientes asintomáticas; diagnóstico responde a síntomas/hallazgos; DBT y CEM son técnicas diferentes; core y BAV son métodos de muestreo distintos; galactografía requiere secreción patológica activa; las vistas adicionales completan una evaluación diagnóstica; postratamiento y prótesis tienen consideraciones propias. No se modificó el JSON en esta tanda. Se añade una prueba de regresión que protege los alcances y evita confundir mamografía con evaluación de integridad de implantes.
+
+**Fuentes externas contrastadas:**
+1. ACR — *BI-RADS v2025 Manual*: léxico y categorías actuales para mamografía, ecografía, RM y CEM; estructura de informe y conducta final. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS
+2. ACR — *Practice Parameter for the Performance of Contrast-Enhanced Mammography*: contraste yodado de baja osmolaridad, dosis orientativa 1–1,5 mL/kg (máximo 150 mL), inicio de adquisición no más tarde de 2–2,5 min y finalización dentro de 10 min; el protocolo local debe estar validado. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=114&ReleaseId=2
+3. ACR — *Breast Imaging and Intervention Resources*: estándares de evaluación y correlación radiológico-patológica para procedimientos mamarios. https://www.acr.org/Clinical-Resources/Breast-Imaging-Resources
+
+**Límite:** esta revisión confirma separación y coherencia de las diez plantillas; no sustituye la concordancia radiológico-patológica ni la selección clínica individual.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
