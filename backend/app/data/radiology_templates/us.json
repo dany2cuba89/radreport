@@ -1580,19 +1580,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía MSK de Muñeca y Mano (Tendones, Articulaciones y Partes Blandas)",
+    "name": "Ecografía MSK de Muñeca",
     "modality": "US",
     "id": "a8ecebd3-e1d0-41c1-b4d9-d6fb16dd96a9",
     "body_part": "MUÑECA/MANO",
     "version": "1.0",
-    "description": "Evaluación musculoesquelética de muñeca y mano. La valoración de nervios mediano y cubital puede ser complementaria; ante sospecha de túnel carpiano, neuropatía cubital en canal de Guyon u otra mononeuropatía, utilizar un protocolo neuromuscular dedicado.",
+    "description": "Evaluación musculoesquelética dirigida de muñeca y carpo; la mano se estudia con plantilla independiente y las neuropatías focales con protocolos neuromusculares.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia en superficies palmar y dorsal, con pronosupinación según compartimento; explorar tendones extensores (compartimentos I-VI), flexores, articulaciones radiocarpiana/intercarpianas/metacarpofalángicas, ligamentos accesibles y masas/gangliones. Maniobras dinámicas de flexoextensión según indicación. Puede identificarse incidentalmente el nervio mediano y cubital, pero no sustituye estudio dedicado de neuropatía.",
+        "placeholder": "Sonda lineal de alta frecuencia en superficies palmar y dorsal de muñeca; explorar compartimentos extensores I-VI, tendones flexores, articulaciones radiocarpiana/mediocarpianas, ligamentos accesibles y canal carpiano/Guyon según indicación. Maniobras dinámicas y Doppler según pregunta clínica. No incluir MCP/IP ni tendones digitales salvo extensión solicitada.",
         "order": 0
       },
       {
@@ -1600,7 +1600,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendones extensores [fibrilares / tendinosis / tenosinovitis / rotura]; flexores [ ]. Articulaciones [derrame/sinovitis/erosión]. Ganglión o masa [localización, dimensiones, contenido, vascularidad y relación]. Ligamentos accesibles [ ]. Si se visualiza nervio mediano/cubital, describir hallazgo incidental sin emitir clasificación de atrapamiento sin mediciones y protocolo dirigido.",
+        "placeholder": "Tendones extensores por compartimento [ ]; flexores [ ]; articulación radiocarpiana/mediocarpiana [derrame/sinovitis/erosión]; ligamentos accesibles [ ]; ganglión/masa [localización, tamaño, contenido, vascularidad y relación]; nervio mediano/cubital [solo si se realizó evaluación dirigida y mediciones apropiadas].",
         "order": 1
       },
       {
@@ -1608,7 +1608,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos musculotendinosos, articulares y de partes blandas [ ]. Hallazgo neural incidental, si existe [ ]; para sospecha de neuropatía focal, correlacionar con estudio neuromuscular específico.",
+        "placeholder": "Hallazgos musculotendinosos, articulares y de partes blandas de muñeca [ ]. Hallazgo neural [ ] solo si se realizó protocolo específico.",
         "order": 2
       },
       {
@@ -1616,7 +1616,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos.",
         "order": 3
       }
     ],
@@ -3086,19 +3086,19 @@
     }
   },
   {
-    "name": "Ecografía MSK de Tobillo y Pie (Aquiles, Peroneos, Tendón Tibial Posterior, Fascia Plantar y Articulaciones)",
+    "name": "Ecografía MSK de Tobillo",
     "modality": "US",
     "id": "6f47d85b-f825-4fe5-b6be-f4a497e4c19a",
     "body_part": "TOBILLO/PIE",
     "version": "1.0",
-    "description": "Estudio musculoesquelético de tendones, fascia, ligamentos y articulaciones del tobillo/pie. No incluye protocolos diagnósticos de nervios periféricos: la neuropatía tibial/túnel tarsiano y la neuropatía interdigital (neuroma de Morton) requieren sus estudios neuromusculares dedicados.",
+    "description": "Estudio musculoesquelético del tobillo: tendones, ligamentos, recesos y articulaciones; la fascia plantar y antepié se estudian por separado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en decúbito supino y prono; tendón de Aquiles (longitudinal y axial), peroneos, tibial posterior y flexores como tendones; fascia plantar; articulaciones tibiotalar, subtalar y metatarsofalángicas con ligamentos laterales; maniobras dinámicas de dorsiflexión y eversión. No incluye evaluación diagnóstica del nervio tibial/túnel tarsiano ni de nervios interdigitales.",
+        "placeholder": "Sonda lineal de alta frecuencia; evaluar tobillo [derecho/izquierdo] en planos longitudinal/transversal: tendones anteriores, tibial posterior y flexores, peroneos, Aquiles, ligamentos laterales y deltoideo, recesos tibiotalar/subtalar. Maniobras dinámicas de dorsiflexión/eversión según indicación. No incluir fascia plantar ni articulaciones metatarsofalángicas.",
         "order": 0
       },
       {
@@ -3106,7 +3106,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aquiles [fibrilar, espesor 5 mm, sin bursitis retrocalcánea / engrosamiento de 8 mm con tendinosis y neovascularización, desgarro parcial]. Peroneos y tendones flexores/tibial posterior [normales / tendinopatía o rotura]. Fascia plantar [3 mm, normal / engrosada 6 mm con hipoecogenicidad y espolón calcáneo de 4 mm]. Ligamentos laterales [íntegros / engrosados, compatible con esguince]. Articulaciones [ ]. Sin derrame articular significativo. Si la indicación es neuropatía tibial o dolor interdigital, realizar protocolo neuromuscular específico.",
+        "placeholder": "Tendones [calibre, patrón fibrilar, tendinosis, tenosinovitis, rotura]; Aquiles [ ]; peroneos [ ]; tibial posterior/flexores [ ]; ligamentos [ ]; recesos articulares [derrame/sinovitis]; bursas [ ]; estructuras neurovasculares y limitaciones [ ].",
         "order": 1
       },
       {
@@ -3114,7 +3114,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos musculotendinosos, fasciales, ligamentarios y articulares de tobillo/pie [tendinosis aquílea; fascitis plantar; tendinopatía tibial posterior; esguince ligamentario lateral; sin hallazgos]. La evaluación de túnel tarsiano y neuroma interdigital no forma parte de este protocolo.",
+        "placeholder": "Hallazgos ecográficos del tobillo [ ], con lado, tendón/ligamento/articulación y extensión.",
         "order": 2
       },
       {
@@ -3122,14 +3122,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-24T00:00:00"
   },
   {
     "name": "Ecografía Transrectal Diagnóstica de Próstata",
@@ -6497,6 +6497,98 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con síntomas y exploración. Si la lesión es atípica, sólida, vascular o no concluyente, considerar RM u otra caracterización según la pregunta clínica. No recomendar aspiración o cirugía automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía MSK de Mano",
+    "modality": "US",
+    "id": "d8f0a2b4-5678-4e90-b123-a4b5c6d7e8f9",
+    "body_part": "MUÑECA/MANO",
+    "version": "1.0",
+    "description": "Evaluación musculoesquelética dirigida de dedos, metacarpianos, tendones, poleas, articulaciones y partes blandas de la mano; diferenciada de ecografía de muñeca.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda lineal de alta frecuencia; explorar mano [derecha/izquierda], dedo(s) [ ], superficies palmar y dorsal, tendones flexores/extensores, poleas, placas volares, articulaciones MCP/IP y tejidos blandos. Maniobras dinámicas de flexoextensión y evaluación de deslizamiento tendinoso según indicación. Doppler si sospecha inflamatoria o lesión vascular.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Tendones flexores/extensores [continuidad, tenosinovitis, rotura]; poleas A1-A5 [engrosamiento/rotura/atrapamiento dinámico]; placas volares y ligamentos colaterales [ ]; articulaciones MCP/IP [derrame/sinovitis/erosión]; masas, quistes o cuerpos extraños [localización, dimensiones y relación]; nervios digitales solo si evaluados [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos de mano [ ], especificando dedo, nivel y estructura. Alteración dinámica [ ] solo si demostrada durante la maniobra.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía MSK de Pie",
+    "modality": "US",
+    "id": "e9f1a3c5-6789-4f01-c234-b5c6d7e8f901",
+    "body_part": "TOBILLO/PIE",
+    "version": "1.0",
+    "description": "Evaluación musculoesquelética del pie, fascia plantar, antepié, articulaciones y tendones distales; diferenciada de ecografía del tobillo.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sonda lineal de alta frecuencia; evaluar pie [derecho/izquierdo] en planos longitudinal/transversal: fascia plantar, tendones distales, articulaciones tarsometatarsianas y metatarsofalángicas, placas plantares, espacios intermetatarsianos y tejidos blandos según indicación. Maniobras dinámicas de carga/compresión cuando proceda. No incluir evaluación completa del tobillo ni protocolos neuromusculares de nervios interdigitales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fascia plantar [espesor en origen, ecogenicidad, desgarro, entesofito]; tendones distales [ ]; articulaciones y placas plantares [ ]; espacios intermetatarsianos [ ]; masas/quistes/cuerpo extraño [ ]; corticales accesibles [ ]; tejidos blandos [ ]. Neuroma interdigital solo si se realiza protocolo dedicado y se documenta correlación clínica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos ecográficos del pie [ ], especificando región anatómica, lado y estructura. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos.",
         "order": 3
       }
     ],
