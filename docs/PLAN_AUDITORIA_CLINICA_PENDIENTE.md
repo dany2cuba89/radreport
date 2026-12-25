@@ -3,7 +3,7 @@
 Rama de continuación: `feat/hardcoded-radiology-catalog`  
 PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98`).  
 PR de seguimiento #3: https://github.com/dany2cuba89/radreport/pull/3 (abierto como borrador; no fusionar hasta resolver CI).
-Última actualización: Tanda 182 (2026-12-25). Segunda pasada semántica: **135/425**; pendientes: **290/425**. CR: **90/117** completadas; **27/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
+Última actualización: Tanda 184 (2026-12-25). Segunda pasada semántica: **145/425**; pendientes: **280/425**. CR: **100/117** completadas; **17/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -12,8 +12,8 @@ PR de seguimiento #3: https://github.com/dany2cuba89/radreport/pull/3 (abierto c
 - Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **135/425** (PT: 3; DX: 5; NM: 37; CR: 90).
-- Pendientes de segunda pasada semántica: **290/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **145/425** (PT: 3; DX: 5; NM: 37; CR: 100).
+- Pendientes de segunda pasada semántica: **280/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
