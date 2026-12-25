@@ -2280,15 +2280,32 @@
     "id": "3948e695-fc22-4144-966f-b59887220691",
     "body_part": "ESÓFAGO",
     "version": "1.0",
-    "description": "Estudio fluoroscópico del esófago con contraste único para evaluar anatomía, tránsito y motilidad; puede utilizar contraste hidrosoluble cuando se sospecha fuga/perforación o el contexto posoperatorio lo requiere.",
-    "defaults": {},
+    "description": "Esofagograma fluoroscópico de contraste único para evaluación estructural y funcional del esófago; permite valorar motilidad y se adapta a pacientes que no toleran el protocolo bifásico. La selección del contraste depende de sospecha de fuga y riesgo de aspiración.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir distensión de columna y vistas de relieve mucoso; calibre, distensibilidad y contorno; peristalsis, aclaramiento y vaciamiento; unión gastroesofágica/hiato; estenosis, anillos, membranas, divertículos, hernia, defectos de repleción, úlcera o fuga. Reflujo solo si observado durante el examen. Registrar visualización de todo el esófago y unión GE, segmentos no evaluados, calidad técnica, aspiración y limitaciones. Si existe aspiración de volumen importante, considerar terminar el examen y recomendar estudio funcional de deglución."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Esofagograma de contraste único: [sin alteración estructural/motora significativa / estenosis / anillo / divertículo / hernia / trastorno motor / fuga / estudio limitado]. Especificar si el estudio de motilidad y la unión GE fueron evaluables; describir hallazgos por segmento."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con endoscopia o manometría según pregunta clínica. Ante disfagia orofaríngea con sospecha funcional, considerar videofluoroscopia de deglución modificada; el esofagograma no la sustituye. Ante sospecha persistente de fuga con estudio hidrosoluble negativo/inconcluso, valorar bario fino adicional según protocolo y riesgo. No inferir normalidad de segmentos no evaluados ni indicar tratamiento automáticamente."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfagia sólida/líquida, odinofagia, sospecha de trastorno motor, fuga posquirúrgica u otra]. Contraste [bario de baja densidad / hidrosoluble si sospecha de fuga o indicación específica]; registrar posiciones, degluciones, observación fluoroscópica/vídeo y evaluación de motilidad. Para motilidad, realizar degluciones individuales en posición prona/RAO según tolerancia y riesgo de aspiración; valorar vaciamiento en posición erecta. Tableta/bolo sólido solo si está indicado y es seguro. No administrar agente efervescente ni describir técnica de doble contraste si no se realizó.",
+        "placeholder": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico.",
         "order": 0
       },
       {
@@ -2296,7 +2313,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Evaluar trayecto, calibre, distensibilidad y mucosa del esófago durante distensión y, cuando proceda, relieve mucoso; motilidad, peristalsis, aclaramiento y vaciamiento; unión gastroesofágica/hiato; estenosis, anillos, divertículos, membranas, defectos de repleción, hernia, fuga o aspiración [ ]. Reflujo solo si observado durante el protocolo. Documentar segmentos no evaluados y limitaciones. Si se observa aspiración significativa, considerar finalizar y recomendar estudio específico de deglución según contexto.",
+        "placeholder": "Describir distensión de columna y vistas de relieve mucoso; calibre, distensibilidad y contorno; peristalsis, aclaramiento y vaciamiento; unión gastroesofágica/hiato; estenosis, anillos, membranas, divertículos, hernia, defectos de repleción, úlcera o fuga. Reflujo solo si observado durante el examen. Registrar visualización de todo el esófago y unión GE, segmentos no evaluados, calidad técnica, aspiración y limitaciones. Si existe aspiración de volumen importante, considerar terminar el examen y recomendar estudio funcional de deglución.",
         "order": 1
       },
       {
@@ -2304,7 +2321,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esofagograma de contraste único: [hallazgos estructurales / alteración de motilidad / estenosis o anillo / divertículo / hernia / fuga demostrada / estudio limitado]. Precisar si la evaluación de motilidad fue diagnóstica.",
+        "placeholder": "Esofagograma de contraste único: [sin alteración estructural/motora significativa / estenosis / anillo / divertículo / hernia / trastorno motor / fuga / estudio limitado]. Especificar si el estudio de motilidad y la unión GE fueron evaluables; describir hallazgos por segmento.",
         "order": 2
       },
       {
@@ -2312,7 +2329,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y endoscopia/manometría según pregunta. Si la pregunta es disfagia orofaríngea, el estudio de elección puede ser videofluoroscopia de deglución modificada, no sustituida por el esofagograma. No recomendar pH-impedanciometría, endoscopia o tratamiento de forma automática.",
+        "placeholder": "Correlacionar con endoscopia o manometría según pregunta clínica. Ante disfagia orofaríngea con sospecha funcional, considerar videofluoroscopia de deglución modificada; el esofagograma no la sustituye. Ante sospecha persistente de fuga con estudio hidrosoluble negativo/inconcluso, valorar bario fino adicional según protocolo y riesgo. No inferir normalidad de segmentos no evaluados ni indicar tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -2328,15 +2345,32 @@
     "id": "eeed4092-ac2f-4927-b951-33daf66dbb1b",
     "body_part": "ESÓFAGO",
     "version": "1.0",
-    "description": "Estudio fluoroscópico bifásico con fase de contraste único y doble contraste (bario de alta densidad más agente efervescente) para evaluación de mucosa esofágica; requiere cooperación y tolerancia del paciente.",
-    "defaults": {},
+    "description": "Esofagograma bifásico con fases de contraste único y doble contraste; aporta mayor detalle mucoso y requiere cooperación. No es intercambiable con el protocolo de contraste único ni apropiado ante sospecha de fuga sin protocolo específico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [disfagia retroesternal, sospecha de lesión mucosa, anillo, estenosis u otra]. Confirmar cooperación, movilidad y capacidad para seguir instrucciones; evaluar riesgo de aspiración. Registrar fases realizadas: contraste único y doble contraste; bario de alta densidad y agente efervescente solo si indicado y seguro; posiciones/proyecciones, observación fluoroscópica y calidad de distensión. La fase única evalúa columna completa y motilidad; la fase doble optimiza recubrimiento mucoso. No administrar efervescente ante sospecha de fuga/perforación ni en contexto posoperatorio/traumático reciente sin decisión específica del radiólogo."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir por separado columna completa y fase de motilidad, distensión y recubrimiento mucoso de cada segmento; irregularidad, erosiones/úlceras, placas, anillos, membranas, estenosis, divertículos, hernia, defectos de repleción y unión GE. Documentar segmentos no recubiertos, espasmo, superposición, aspiración, tolerancia y limitaciones. No declarar mucosa normal donde el recubrimiento o la distensión sean insuficientes."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Esofagograma bifásico: [sin alteración estructural/mucosa significativa / irregularidad o lesión mucosa / anillo / estenosis / divertículo / hernia / trastorno motor observado / estudio limitado]. Indicar calidad de recubrimiento y distensión, y si ambas fases se completaron."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con endoscopia/manometría según hallazgos y pregunta. Si no tolera el doble contraste, documentar fase efectivamente realizada y considerar protocolo de contraste único. Si la pregunta es disfagia orofaríngea funcional, solicitar videofluoroscopia de deglución modificada. No concluir normalidad de mucosa insuficientemente recubierta ni recomendar pruebas/tratamiento automáticamente."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfagia retroesternal, sospecha de esofagitis/lesión mucosa, anillo/estenosis u otra]. Confirmar capacidad de cooperación y riesgo de aspiración. Registrar fase de contraste único y fase de doble contraste; agente efervescente y bario de alta densidad según protocolo, posiciones y proyecciones. Observar motilidad en fase de contraste único y recubrimiento mucoso/distensión en fase de doble contraste. En disfagia líquida o sospecha de acalasia, valorar comenzar con deglución de bario de baja densidad antes del agente efervescente/alta densidad. No utilizar doble contraste si no es tolerado o está contraindicado; en sospecha de fuga utilizar inicialmente contraste hidrosoluble y protocolo de contraste único.",
+        "placeholder": "Indicación [disfagia retroesternal, sospecha de lesión mucosa, anillo, estenosis u otra]. Confirmar cooperación, movilidad y capacidad para seguir instrucciones; evaluar riesgo de aspiración. Registrar fases realizadas: contraste único y doble contraste; bario de alta densidad y agente efervescente solo si indicado y seguro; posiciones/proyecciones, observación fluoroscópica y calidad de distensión. La fase única evalúa columna completa y motilidad; la fase doble optimiza recubrimiento mucoso. No administrar efervescente ante sospecha de fuga/perforación ni en contexto posoperatorio/traumático reciente sin decisión específica del radiólogo.",
         "order": 0
       },
       {
@@ -2344,7 +2378,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir recubrimiento mucoso y distensión esofágica, irregularidad, erosiones/úlceras, defectos de repleción, estenosis, anillos, divertículos, hernia y unión gastroesofágica. Integrar motilidad y vaciamiento observados en la fase de contraste único. Registrar segmentos no recubiertos, espasmo, superposición, aspiración, limitaciones y tolerancia. No afirmar mucosa normal en segmentos con recubrimiento insuficiente.",
+        "placeholder": "Describir por separado columna completa y fase de motilidad, distensión y recubrimiento mucoso de cada segmento; irregularidad, erosiones/úlceras, placas, anillos, membranas, estenosis, divertículos, hernia, defectos de repleción y unión GE. Documentar segmentos no recubiertos, espasmo, superposición, aspiración, tolerancia y limitaciones. No declarar mucosa normal donde el recubrimiento o la distensión sean insuficientes.",
         "order": 1
       },
       {
@@ -2352,7 +2386,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esofagograma bifásico: [sin alteración mucosa/estructural significativa / irregularidad mucosa / úlcera o placa / anillo o estenosis / hernia / trastorno motor observado / estudio limitado]. Precisar calidad de recubrimiento y distensión.",
+        "placeholder": "Esofagograma bifásico: [sin alteración estructural/mucosa significativa / irregularidad o lesión mucosa / anillo / estenosis / divertículo / hernia / trastorno motor observado / estudio limitado]. Indicar calidad de recubrimiento y distensión, y si ambas fases se completaron.",
         "order": 2
       },
       {
@@ -2360,7 +2394,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con endoscopia u otras pruebas según hallazgos. Si el paciente no tolera el doble contraste, utilizar/considerar esofagograma de contraste único. Para disfagia orofaríngea, solicitar evaluación de deglución modificada cuando esté indicada. No indicar endoscopia, manometría ni tratamiento automáticamente.",
+        "placeholder": "Correlacionar con endoscopia/manometría según hallazgos y pregunta. Si no tolera el doble contraste, documentar fase efectivamente realizada y considerar protocolo de contraste único. Si la pregunta es disfagia orofaríngea funcional, solicitar videofluoroscopia de deglución modificada. No concluir normalidad de mucosa insuficientemente recubierta ni recomendar pruebas/tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -2376,23 +2410,23 @@
     "id": "a201d5f4-bf87-4ab1-ad4e-a75e99519675",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "Radiografía de miembros inferiores en carga o scanogram segmentario para cuantificar discrepancia de longitud y, cuando el protocolo lo permita, alineación mecánica. No es un survey óseo ni una radiografía de extremidad para trauma.",
+    "description": "Estudio radiográfico para medir discrepancia de longitud de miembros inferiores y, con teleorradiografía AP en carga, evaluar alineación mecánica. El scanogram segmentario mide longitud, pero no caracteriza de forma completa la deformidad angular.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Adquisición de miembros inferiores según protocolo local: teleorradiografía AP en bipedestación con carga simétrica y rótulas al frente para eje mecánico, o scanogram con exposiciones calibradas de caderas, rodillas y tobillos. Registrar posición, carga, calibración/magnificación, lado sintomático y si se adquirió imagen completa o segmentaria."
+        "text": "Indicación [discrepancia de longitud / deformidad angular / seguimiento de crecimiento / planificación]. Registrar edad/madurez esquelética si disponible, lado corto conocido, contracturas de cadera/rodilla, deformidad rotacional y capacidad de bipedestación. Técnica: teleorradiografía AP de pelvis a tobillos en carga, rótulas hacia delante y bloque bajo miembro corto si indicado para nivelar pelvis; o scanogram/ortorradiografía segmentaria calibrada en decúbito cuando la carga no sea posible o se requiera medición segmentaria. Especificar método, posición, calibración y cobertura. No combinar mediciones de métodos/posiciones diferentes sin indicarlo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Longitud anatómica derecha [ ] mm e izquierda [ ] mm, método y puntos de referencia [ ]; discrepancia total [ ] mm y segmento responsable [fémur/tibia/mixto]. Alineación mecánica: eje cadera-rodilla-tobillo [ ], desviación en valgo/varo [ ]°, si el protocolo incluye carga y permite medirla. Contractura, rotación, oblicuidad pélvica, prótesis o limitación de posicionamiento [ ]. No incluir survey de lesiones óseas ni describir articulaciones no adquiridas."
+        "text": "Medir longitud total y, cuando el método lo permita, longitudes femoral y tibial por separado; identificar puntos anatómicos y unidades. Calcular discrepancia total y segmento responsable. En teleorradiografía en carga: eje mecánico cadera-rodilla-tobillo, desviación del eje mecánico y ángulos articulares solo si cobertura y calidad lo permiten. Registrar oblicuidad pélvica, contractura, rotación, flexión, deformidad angular, magnificación, movimiento y cualquier factor que limite exactitud. Scanogram no permite valorar de forma completa eje mecánico ni altura del pie."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Discrepancia de longitud de miembros inferiores [ausente/presente: lado y magnitud], predominio [femoral/tibial/mixto]. Eje mecánico [neutro/varo/valgo] si evaluable."
+        "text": "Discrepancia de longitud [ausente/presente: lado y magnitud] con predominio [femoral/tibial/mixto], medida mediante [teleorradiografía/scanogram/ortorradiografía]. Alineación mecánica [neutra/varo/valgo] y magnitud solo si evaluable. Señalar limitaciones técnicas o discrepancia funcional/postural potencial."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con examen clínico y método de medición. La planificación ortopédica debe considerar madurez esquelética, postura y protocolo de adquisición; no inferir indicación quirúrgica a partir de la medición aislada."
+        "text": "Correlacionar con examen clínico (bloques, contracturas y postura) y madurez esquelética. Si contractura de flexión impide medición fiable en bipedestación, considerar CT scanogram/lateral scout según contexto. No inferir pronóstico de crecimiento ni indicación quirúrgica desde una medición aislada; comparar estudios con método y posicionamiento equivalentes."
       }
     },
     "sections": [
@@ -2401,7 +2435,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Adquisición de miembros inferiores según protocolo local: teleorradiografía AP en bipedestación con carga simétrica y rótulas al frente para eje mecánico, o scanogram con exposiciones calibradas de caderas, rodillas y tobillos. Registrar posición, carga, calibración/magnificación, lado sintomático y si se adquirió imagen completa o segmentaria.",
+        "placeholder": "Indicación [discrepancia de longitud / deformidad angular / seguimiento de crecimiento / planificación]. Registrar edad/madurez esquelética si disponible, lado corto conocido, contracturas de cadera/rodilla, deformidad rotacional y capacidad de bipedestación. Técnica: teleorradiografía AP de pelvis a tobillos en carga, rótulas hacia delante y bloque bajo miembro corto si indicado para nivelar pelvis; o scanogram/ortorradiografía segmentaria calibrada en decúbito cuando la carga no sea posible o se requiera medición segmentaria. Especificar método, posición, calibración y cobertura. No combinar mediciones de métodos/posiciones diferentes sin indicarlo.",
         "order": 0
       },
       {
@@ -2409,7 +2443,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Longitud anatómica derecha [ ] mm e izquierda [ ] mm, método y puntos de referencia [ ]; discrepancia total [ ] mm y segmento responsable [fémur/tibia/mixto]. Alineación mecánica: eje cadera-rodilla-tobillo [ ], desviación en valgo/varo [ ]°, si el protocolo incluye carga y permite medirla. Contractura, rotación, oblicuidad pélvica, prótesis o limitación de posicionamiento [ ]. No incluir survey de lesiones óseas ni describir articulaciones no adquiridas.",
+        "placeholder": "Medir longitud total y, cuando el método lo permita, longitudes femoral y tibial por separado; identificar puntos anatómicos y unidades. Calcular discrepancia total y segmento responsable. En teleorradiografía en carga: eje mecánico cadera-rodilla-tobillo, desviación del eje mecánico y ángulos articulares solo si cobertura y calidad lo permiten. Registrar oblicuidad pélvica, contractura, rotación, flexión, deformidad angular, magnificación, movimiento y cualquier factor que limite exactitud. Scanogram no permite valorar de forma completa eje mecánico ni altura del pie.",
         "order": 1
       },
       {
@@ -2417,7 +2451,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Discrepancia de longitud de miembros inferiores [ausente/presente: lado y magnitud], predominio [femoral/tibial/mixto]. Eje mecánico [neutro/varo/valgo] si evaluable.",
+        "placeholder": "Discrepancia de longitud [ausente/presente: lado y magnitud] con predominio [femoral/tibial/mixto], medida mediante [teleorradiografía/scanogram/ortorradiografía]. Alineación mecánica [neutra/varo/valgo] y magnitud solo si evaluable. Señalar limitaciones técnicas o discrepancia funcional/postural potencial.",
         "order": 2
       },
       {
@@ -2425,7 +2459,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen clínico y método de medición. La planificación ortopédica debe considerar madurez esquelética, postura y protocolo de adquisición; no inferir indicación quirúrgica a partir de la medición aislada.",
+        "placeholder": "Correlacionar con examen clínico (bloques, contracturas y postura) y madurez esquelética. Si contractura de flexión impide medición fiable en bipedestación, considerar CT scanogram/lateral scout según contexto. No inferir pronóstico de crecimiento ni indicación quirúrgica desde una medición aislada; comparar estudios con método y posicionamiento equivalentes.",
         "order": 3
       }
     ],
@@ -2441,23 +2475,23 @@
     "id": "2c6e5d2c-a0ed-45fe-99b7-fe5ae6a61ca9",
     "body_part": "FACIAL",
     "version": "1.0",
-    "description": "Estudio radiográfico limitado de región mastoidea; la valoración de oído medio, celdillas, erosión ósea y colesteatoma es limitada frente a TC de huesos temporales de alta resolución.",
+    "description": "Radiografía simple dirigida de mastoides, de utilidad limitada y no apropiada para excluir mastoiditis complicada, colesteatoma o erosión ósea; TC/RM responden mejor a esas preguntas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Proyecciones obtenidas [Schüller/oblicua/transorbitaria/otras], lado [derecho/izquierdo/bilateral], indicación [ ]; posición y calidad [ ]; estructuras superpuestas y limitaciones [ ]. Registrar si las proyecciones son comparables y si se incluyó ambos lados."
+        "text": "Indicación [sospecha ósea focal/trauma histórico/otra]. Proyecciones mastoideas obtenidas [Schüller/oblicua/transorbitaria/otras], lado y calidad; documentar indicación concreta y limitaciones por superposición. La radiografía simple de mastoides/cráneo no es estudio apropiado para excluir mastoiditis complicada, colesteatoma, erosión ósea o complicación intracraneal; si se solicita por disponibilidad, dejar claro su carácter limitado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Por lado: celdillas mastoideas visibles [neumatización/opacificación/esclerosis]; oído medio [solo si valorable]; conducto auditivo externo [ ]; tegmen y corticales [solo si se distinguen]; porción petrosa [solo si incluida]; fractura o erosión [ ]; limitaciones por superposición [ ]. No afirmar integridad del tegmen, seno sigmoideo ni cadena osicular si no son evaluables."
+        "text": "Describir únicamente estructuras óseas realmente visibles: neumatización y opacificación de celdillas mastoideas, corticales, trabeculación y lesión/fractura evidente. No inferir integridad de tegmen, cadena osicular, pared del seno sigmoideo, oído medio ni ausencia de erosión fina si no son evaluables. Documentar superposición y limitación inherente de la técnica."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos radiográficos mastoideos [lado y extensión]. Estudio limitado para valorar erosión ósea fina, colesteatoma y complicaciones intracraneales."
+        "text": "Radiografía de mastoides [hallazgo óseo visible / opacificación inespecífica / sin alteración evidente en las estructuras evaluables / estudio limitado]. La radiografía simple no permite excluir mastoiditis complicada, colesteatoma ni erosión ósea."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si la pregunta clínica es colesteatoma, erosión ósea, complicación de otitis o fractura temporal, considerar TC de huesos temporales de alta resolución según contexto. No excluir estas entidades por radiografía simple."
+        "text": "Si la pregunta clínica persiste, seleccionar TC de huesos temporales sin contraste para detalle óseo/erosión (incluido colesteatoma) o RM con difusión y, cuando proceda, contraste para extensión de partes blandas/intracraneal y diferenciación de colesteatoma. En otitis complicada, seguir protocolo de imagen transversal urgente; no usar una radiografía negativa para descartar complicaciones."
       }
     },
     "sections": [
@@ -2466,7 +2500,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Proyecciones obtenidas [Schüller/oblicua/transorbitaria/otras], lado [derecho/izquierdo/bilateral], indicación [ ]; posición y calidad [ ]; estructuras superpuestas y limitaciones [ ]. Registrar si las proyecciones son comparables y si se incluyó ambos lados.",
+        "placeholder": "Indicación [sospecha ósea focal/trauma histórico/otra]. Proyecciones mastoideas obtenidas [Schüller/oblicua/transorbitaria/otras], lado y calidad; documentar indicación concreta y limitaciones por superposición. La radiografía simple de mastoides/cráneo no es estudio apropiado para excluir mastoiditis complicada, colesteatoma, erosión ósea o complicación intracraneal; si se solicita por disponibilidad, dejar claro su carácter limitado.",
         "order": 0
       },
       {
@@ -2474,7 +2508,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado: celdillas mastoideas visibles [neumatización/opacificación/esclerosis]; oído medio [solo si valorable]; conducto auditivo externo [ ]; tegmen y corticales [solo si se distinguen]; porción petrosa [solo si incluida]; fractura o erosión [ ]; limitaciones por superposición [ ]. No afirmar integridad del tegmen, seno sigmoideo ni cadena osicular si no son evaluables.",
+        "placeholder": "Describir únicamente estructuras óseas realmente visibles: neumatización y opacificación de celdillas mastoideas, corticales, trabeculación y lesión/fractura evidente. No inferir integridad de tegmen, cadena osicular, pared del seno sigmoideo, oído medio ni ausencia de erosión fina si no son evaluables. Documentar superposición y limitación inherente de la técnica.",
         "order": 1
       },
       {
@@ -2482,7 +2516,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos radiográficos mastoideos [lado y extensión]. Estudio limitado para valorar erosión ósea fina, colesteatoma y complicaciones intracraneales.",
+        "placeholder": "Radiografía de mastoides [hallazgo óseo visible / opacificación inespecífica / sin alteración evidente en las estructuras evaluables / estudio limitado]. La radiografía simple no permite excluir mastoiditis complicada, colesteatoma ni erosión ósea.",
         "order": 2
       },
       {
@@ -2490,7 +2524,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la pregunta clínica es colesteatoma, erosión ósea, complicación de otitis o fractura temporal, considerar TC de huesos temporales de alta resolución según contexto. No excluir estas entidades por radiografía simple.",
+        "placeholder": "Si la pregunta clínica persiste, seleccionar TC de huesos temporales sin contraste para detalle óseo/erosión (incluido colesteatoma) o RM con difusión y, cuando proceda, contraste para extensión de partes blandas/intracraneal y diferenciación de colesteatoma. En otitis complicada, seguir protocolo de imagen transversal urgente; no usar una radiografía negativa para descartar complicaciones.",
         "order": 3
       }
     ],
@@ -2506,23 +2540,23 @@
     "id": "bfc2a448-d60b-466f-b526-6bc94946f525",
     "body_part": "FÉMUR",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Fémur (AP y Lateral)",
+    "description": "Radiografía de fémur AP y lateral; debe incluir cadera y rodilla o documentar las articulaciones no cubiertas. La modalidad adicional depende de sospecha de fractura oculta o extensión compleja.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de fémur [derecho/izquierdo] AP y lateral; incluir articulación proximal y distal en las imágenes o documentar si se obtuvieron proyecciones adicionales; marcador y lateralidad."
+        "text": "Radiografía de fémur [derecho/izquierdo] AP y lateral, con marcador y lateralidad; documentar mecanismo/indicación. Incluir articulación de cadera y rodilla en las imágenes o adquirir proyecciones específicas adicionales; si el campo no permite ambas, declarar exactamente qué articulación quedó fuera. Obtener vistas ortogonales y evitar rotación no intencional cuando sea posible."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Diáfisis y metáfisis femoral: cortical, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Cabeza/cuello femoral y cóndilos solo si se incluyen en el campo y son evaluables; describir prótesis/material si presente."
+        "text": "Evaluar cortical y trabeculación de todo el fémur, alineación, fractura y desplazamiento, lesión focal, reacción perióstica y partes blandas. Describir extensión proximal/distal y relación con articulaciones solo si están incluidas y evaluables; buscar prótesis, material, lesión asociada y signos de fractura patológica. Indicar si existe superposición, campo incompleto o limitación por dolor/posicionamiento."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Fémur: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
+        "text": "Fémur [sin lesión ósea aguda visible / fractura en... con patrón y desplazamiento... / lesión focal... / estudio limitado]. Precisar si las articulaciones proximal y distal fueron incluidas y si la extensión de la lesión está completamente caracterizada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si dolor de cadera o rodilla no queda cubierto por el estudio femoral, solicitar proyecciones específicas de la articulación. TC/RM según sospecha de fractura oculta o extensión."
+        "text": "Si radiografías son negativas/equívocas y persiste sospecha de fractura oculta, elegir TC o RM según localización y pregunta clínica; para sospecha de fractura oculta de cadera, RM o TC sin contraste según disponibilidad/escenario. TC puede caracterizar extensión articular o planificar fractura compleja. Solicitar vistas específicas de cadera/rodilla si no quedaron incluidas; no asumir que la radiografía de fémur evalúa adecuadamente ambas articulaciones."
       }
     },
     "sections": [
@@ -2531,7 +2565,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de fémur [derecho/izquierdo] AP y lateral; incluir articulación proximal y distal en las imágenes o documentar si se obtuvieron proyecciones adicionales; marcador y lateralidad.",
+        "placeholder": "Radiografía de fémur [derecho/izquierdo] AP y lateral, con marcador y lateralidad; documentar mecanismo/indicación. Incluir articulación de cadera y rodilla en las imágenes o adquirir proyecciones específicas adicionales; si el campo no permite ambas, declarar exactamente qué articulación quedó fuera. Obtener vistas ortogonales y evitar rotación no intencional cuando sea posible.",
         "order": 0
       },
       {
@@ -2539,7 +2573,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Diáfisis y metáfisis femoral: cortical, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Cabeza/cuello femoral y cóndilos solo si se incluyen en el campo y son evaluables; describir prótesis/material si presente.",
+        "placeholder": "Evaluar cortical y trabeculación de todo el fémur, alineación, fractura y desplazamiento, lesión focal, reacción perióstica y partes blandas. Describir extensión proximal/distal y relación con articulaciones solo si están incluidas y evaluables; buscar prótesis, material, lesión asociada y signos de fractura patológica. Indicar si existe superposición, campo incompleto o limitación por dolor/posicionamiento.",
         "order": 1
       },
       {
@@ -2547,7 +2581,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fémur: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
+        "placeholder": "Fémur [sin lesión ósea aguda visible / fractura en... con patrón y desplazamiento... / lesión focal... / estudio limitado]. Precisar si las articulaciones proximal y distal fueron incluidas y si la extensión de la lesión está completamente caracterizada.",
         "order": 2
       },
       {
@@ -2555,7 +2589,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si dolor de cadera o rodilla no queda cubierto por el estudio femoral, solicitar proyecciones específicas de la articulación. TC/RM según sospecha de fractura oculta o extensión.",
+        "placeholder": "Si radiografías son negativas/equívocas y persiste sospecha de fractura oculta, elegir TC o RM según localización y pregunta clínica; para sospecha de fractura oculta de cadera, RM o TC sin contraste según disponibilidad/escenario. TC puede caracterizar extensión articular o planificar fractura compleja. Solicitar vistas específicas de cadera/rodilla si no quedaron incluidas; no asumir que la radiografía de fémur evalúa adecuadamente ambas articulaciones.",
         "order": 3
       }
     ],
