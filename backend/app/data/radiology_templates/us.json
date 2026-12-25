@@ -1066,19 +1066,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Glándulas Salivales (Parótida, Submandibular, Sublingual ± Sialografía US)",
+    "name": "Ecografía de Glándulas Salivales (Parótidas, Submandibulares y Sublinguales)",
     "modality": "US",
     "id": "84095270-71de-4483-82dc-c165e1c63f9c",
     "body_part": "GLÁNDULAS SALIVALES",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Glándulas Salivales (Parótida, Submandibular, Sublingual ± Sialografía US)",
+    "description": "Ecografía de glándulas salivales mayores; la valoración dinámica tras estímulo se documenta solo cuando se realiza y no equivale a sialografía convencional.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia 7-15 MHz y convexa intraoral si se requiere; exploración bilateral de parótidas (porciones superficial y profunda), submandibulares y sublinguales en planos longitudinal y transversal; Doppler color/pulsado de vasos y conductos; maniobra de compresión y estímulo con ácido cítrico para sialografía ecográfica, valorando realce de conductos.",
+        "placeholder": "Ecografía de glándulas salivales con sonda lineal de alta frecuencia; evaluación bilateral de parótidas y submandibulares y de las sublinguales cuando sean accesibles, en planos longitudinal y transversal. Documentar tamaño, ecotextura, vascularidad y conductos visibles; Doppler según indicación. Si se realiza estímulo secretor, describir el método y los cambios observados, sin denominarlo sialografía convencional.",
         "order": 0
       },
       {
@@ -1086,7 +1086,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parótidas [simétricas, homogéneas, 4,5 cm, sin lesiones], [parénquima normal / atrófico heterogéneo]. Conductos de Stenon [no dilatados, sin cálculos]. Submandibulares [longitud 3,2 cm, homogéneas], conductos de Wharton [1 mm], sin litiasis [o cálculo de 4 mm en hilio submandibular con ectasia ductal]. Sublinguales [normales]. Ganglios intraglandulares [≤5 mm de aspecto reactivo]. [Dilatación ductal postestímulo con hiposialia en enfermedad de Sjögren]. Sin masas quísticas ni sólidas.",
+        "placeholder": "Parótidas [derecha/izquierda] y submandibulares [derecha/izquierda]: tamaño, simetría, ecogenicidad y vascularidad [ ]. Conductos de Stenon/Wharton visibles [ ], calibre [ ], ectasia [ ], litiasis [con/sin sombra] y localización [ ]. Glándulas sublinguales [valorables/no valorables], hallazgos [ ]. Lesión focal [localización, dimensiones, composición, márgenes, vascularidad]. Ganglios regionales [morfología y localización]. Si hubo estímulo secretor: método [ ], cambios glandulares/ductales [ ].",
         "order": 1
       },
       {
@@ -1094,7 +1094,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándulas salivales [de morfología y ecogenicidad normales, sin sialolitiasis ni obstrucción ductal]. [Sialadenitis u obstrucción del conducto de Wharton por cálculo de 4 mm; cambios sugestivos de sialoadenitis crónica/Sjögren].",
+        "placeholder": "Hallazgos en glándulas salivales [sin alteraciones focales / sialadenitis / sialolitiasis con o sin ectasia / lesión focal], especificando glándula y lado. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -1124,7 +1124,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal 7-15 MHz en sedestación con brazo en rotación neutra y en abducción y rotación externa (posición de Crass) para manguito rotador; planos longitudinal y transversal de supraespinoso, infraespinoso, subescapular, bíceps largo, acromioclavicular, bursa subacromial-subdeltoidea y labrum; maniobras dinámicas de abducción y rotación interna comparando el contralateral.",
+        "placeholder": "Ecografía musculoesquelética del hombro con sonda lineal de alta frecuencia; exploración sistemática de tendones supraespinoso, infraespinoso, subescapular y porción larga del bíceps en planos longitudinal y transversal; evaluar bursa subacromial-subdeltoidea y articulación acromioclavicular. Realizar maniobras dinámicas estandarizadas para pinzamiento o inestabilidad cuando estén indicadas. La evaluación ecográfica no caracteriza de forma completa el labrum ni sustituye RM cuando se sospecha lesión intraarticular.",
         "order": 0
       },
       {
@@ -1132,7 +1132,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Supraespinoso [fibrilar normal, espesor 5 mm, sin rotura]; infraespinoso y subescapular [íntegros]; [tendinosis del supraespinoso con engrosamiento de 7 mm y desgarro parcial articular de 5 mm / desgarro transfixiante de 12 mm con retracción de 8 mm]. Bíceps largo [normal, sin tenosinovitis / inestable en corredera con discreto derrame]. Bursa subacromial [no distendida / engrosada 2 mm con líquido]. Acromioclavicular [normal / hipertrofia de 3 mm y osteofitos]. Ligamento coracoacromial [normal]. No se observa derrame glenohumeral [masivo].",
+        "placeholder": "Supraespinoso [ ], infraespinoso [ ], subescapular [ ] y tendón largo del bíceps [continuidad, ecotextura, grosor, rotura y retracción si presentes]. Para cada rotura: superficie [articular/bursal/transfixiante], dimensiones y extensión. Bursa subacromial-subdeltoidea [ ], articulación acromioclavicular [ ], derrame en recesos accesibles [ ]. Maniobras dinámicas [realizadas/no realizadas] y resultado [ ]. Documentar limitaciones y estructuras no valorables.",
         "order": 1
       },
       {
@@ -1140,7 +1140,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hombro con [tendinopatía o rotura parcial del supraespinoso; rotura transfixiante con afectación de bursa; capsulitis adhesiva sin engrosamiento; artrosis acromioclavicular]. [Tendón del bíceps íntegro con inestabilidad].",
+        "placeholder": "Ecografía del hombro [derecho/izquierdo]: [tendinopatía/rotura parcial o completa con tendón y dimensiones / tenosinovitis o inestabilidad del bíceps / bursitis / artropatía acromioclavicular / sin alteraciones en estructuras evaluables].",
         "order": 2
       },
       {
@@ -1562,7 +1562,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulo mamario unilateral en seguimiento: [estable/aumento de ] mm respecto al control de [fecha]. BI-RADS [2/3/4A].",
+        "placeholder": "Ecografía mamaria unilateral [derecha/izquierda]: hallazgo [descripción, localización y dimensiones], comparación [ ], categoría BI-RADS [0/1/2/3/4A/4B/4C/5/6] según evaluación completa y correlación multimodal cuando corresponda.",
         "order": 2
       },
       {
@@ -1570,7 +1570,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Conducta según categoría BI-RADS, contexto clínico y protocolo local. BI-RADS 0: completar evaluación; BI-RADS 1-2: manejo habitual según riesgo; BI-RADS 3: seguimiento protocolizado; BI-RADS 4-5: diagnóstico tisular recomendado; BI-RADS 6: correlacionar con malignidad ya conocida. No convertir estas categorías en intervalos automáticos ni sustituir la correlación con mamografía y examen clínico.",
         "order": 3
       }
     ],
@@ -2106,7 +2106,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "En región [ ] se identifica lesión de [ ] x [ ] x [ ] mm, situada a [ ] mm de la superficie, [avascular/hipovascular/hipervascular], [hipoecoica/hiperecoica/anecoica], [bien/mal definida], con contenido [ ], [ ] calcificaciones y relación con [músculo/fascia/paquete neurovascular]. Sin/con signos de inflamación perilesional. [Hernia con cuello de ] mm reducible. [Cuerpo extraño lineal de ] mm con sombra o artefacto].",
+        "placeholder": "En región [ ] se identifica [masa/colección/hematoma/quiste/cuerpo extraño/hernia u otro] de [ ] x [ ] x [ ] mm, profundidad [ ], plano anatómico [piel/subcutáneo/fascia/músculo], composición y márgenes [ ], vascularidad Doppler [ ], relación con estructuras vecinas [ ]. Si se sospecha hernia, documentar defecto/cuello, contenido y reducibilidad durante Valsalva o maniobra dinámica; no informar hernia sin demostración. Cuerpo extraño: dimensiones, orientación, artefacto y reacción circundante. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -2144,7 +2144,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía focal de partes blandas de [región], con transductor lineal 12-18 MHz y convexa para extensión profunda; comparación contralateral y escaneo en dos planos, con estudio de piel, subcutáneo, fascia, músculos y paquete neurovascular; palpación ecoguiada, maniobra dinámica [contracción/estiramiento] y Doppler color para clasificar el flujo; y marcaje cutáneo del área.",
+        "placeholder": "Ecografía focal de partes blandas de [región] con transductor lineal de alta frecuencia y transductor de menor frecuencia si la lesión es profunda; barrido en dos planos de piel, tejido subcutáneo, fascia, músculos y estructuras neurovasculares relevantes. Correlacionar con el punto palpable o sintomático; Doppler y maniobras dinámicas (compresión, contracción o Valsalva) según sospecha clínica.",
         "order": 0
       },
       {
@@ -2152,7 +2152,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Región [ ]: nódulo/ganglión/colección de [ ] x [ ] mm, a [ ] mm de profundidad, [ ] respecto a la fascia, [avascular/hipovascular], eco [ ], bordes [ ], contenido [ ]. Relación con tendón [ ], músculo [ ] y paquete neurovascular [ ]. Tejido celular subcutáneo perilesional [ ].",
+        "placeholder": "Región [ ]: lesión/alteración [tipo] de [ ] x [ ] x [ ] mm, plano de origen [ ], profundidad [ ], composición/ecogenicidad [ ], márgenes [ ], vascularidad [ ], relación con fascia, tendones, músculo y paquete neurovascular [ ]. Si hernia, documentar defecto, contenido y cambios con maniobra dinámica. Si colección, describir contenido, tabiques y extensión. Si cuerpo extraño, localización, orientación y reacción periférica. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -2160,7 +2160,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo ecográfico focal en [región], compatible con [lipoma/ganglión/quiste/absceso/hematoma/hernia/neurinoma/lesión indeterminada], de [ ] mm; se recomienda [ ].",
+        "placeholder": "Hallazgo ecográfico focal en [región]: [descripción morfológica y diagnóstico diferencial razonable], con dimensiones y plano anatómico. Evitar atribuir etiología específica cuando la apariencia no sea diagnóstica.",
         "order": 2
       },
       {
@@ -2556,7 +2556,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñón derecho de [ ] x [ ] mm, grosor parenquimatoso de [ ] mm, seno [ ]; riñón izquierdo de [ ] x [ ] mm, parénquima de [ ] mm, [ ]. Diferenciación corticomedular [ ]. Sin/sí dilatación pieloureteral: pelvis de [ ] mm, cálices [ ]. Litiasis con/sin sombra en [ ] de [ ] mm. Vejiga con pared de [ ] mm, [ ] mL de residuo; [trabeculación/divertículo].",
+        "placeholder": "Riñón derecho [longitud, grosor parenquimatoso, diferenciación corticomedular] y riñón izquierdo [ ]. Contornos y ecogenicidad [ ]. Sistema pielocalicial [sin/con dilatación, grado y medida]; cálculos [localización, tamaño, sombra]; lesiones quísticas o sólidas [localización, dimensiones y características ecográficas]. Para quiste simple: anecoico, pared fina, refuerzo posterior y ausencia de componente sólido/septos; no asignar categoría Bosniak por ecografía. Vejiga [grado de distensión, pared, contenido, residuo postmiccional si medido]; jets ureterales solo si evaluados. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -2564,7 +2564,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones con [ ] sin/con hidronefrosis [leve/moderada/severa], nefrolitiasis de [ ] mm y [ ] quiste(s) [Bosniak I]. Vejiga [normal/trabeculada/ ].",
+        "placeholder": "Ecografía renal y vesical: [sin alteraciones significativas / hidronefrosis y grado / litiasis / lesión focal descrita / quiste simple con criterios ecográficos], indicando lado y medidas. No asignar categoría Bosniak mediante ecografía convencional.",
         "order": 2
       },
       {
@@ -2988,7 +2988,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía tiroidea y ganglionar cervical con sonda lineal 12-18 MHz, recorrido sistemático de niveles I a VI en planos transversal y longitudinal, con Doppler color de vascularidad hiliar o central; se miden eje corto y largo de cada ganglio, se evalúan grasa hiliar, ecogenicidad y microcalcificaciones, con comparación contralateral y del lecho si hubo tiroidectomía.",
+        "placeholder": "Ecografía cervical dirigida a ganglios de niveles II-VI con sonda lineal de alta frecuencia; barrido sistemático bilateral en planos transversal y longitudinal, con identificación anatómica de cada nivel y Doppler color/espectral cuando aporte información. Evaluar lecho tiroideo y tiroides residual si la indicación lo requiere; no asumir que el estudio ganglionar equivale a una ecografía tiroidea completa.",
         "order": 0
       },
       {
@@ -2996,7 +2996,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tiroides [ ] con nódulos [ ]. Ganglios múltiples en niveles [II-III-IV-VI] de [ ] mm, con eje corto máximo de [ ] mm, [mayor/menor] de [ ] mm; hilio graso [conservado/borrado], vascularidad [hiliar/periférica], [microcalcificaciones]. Relación l/s [ ]. No/sí adenopatía patológica en [ ].",
+        "placeholder": "Ganglios por nivel cervical II-VI y lado: número, localización, eje largo y corto, forma, hilio graso, ecogenicidad, necrosis/quistificación, calcificaciones y patrón vascular [ ]. Describir relación con vasos y estructuras vecinas. Tiroides/lecho tiroideo [solo si evaluado; nódulos con características y categoría ACR TI-RADS independiente]. Documentar áreas no exploradas y limitaciones.",
         "order": 1
       },
       {
@@ -3004,7 +3004,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Linfadenopatía cervical [reactiva/sospechosa] en niveles [ ] con [ ] ganglios de [ ] mm. [ ] ACR TI-RADS en tiroides. No hay/sí ganglios con criterios sospechosos de metástasis [ ].",
+        "placeholder": "Ganglios cervicales en niveles II-VI [sin características sospechosas / con hallazgos sospechosos descritos por nivel y lado]. Hallazgos tiroideos [solo si evaluados; categoría ACR TI-RADS correspondiente a nódulos tiroideos, nunca a ganglios].",
         "order": 2
       },
       {
