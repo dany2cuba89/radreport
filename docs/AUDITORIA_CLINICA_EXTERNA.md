@@ -3311,6 +3311,22 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 150 — RM cardíaca: sobrecarga férrica y amiloidosis (MR)
+
+**Resultado:** se separan dos indicaciones de caracterización tisular que no deben quedar absorbidas por la plantilla genérica de miocardiopatías: cuantificación de hierro miocárdico mediante T2* y sospecha de amiloidosis cardíaca.
+
+**Sobrecarga férrica — nueva plantilla:** requiere secuencia multi-eco GRE T2*, preferentemente a 1,5 T cuando sea posible, ROI septal medio y documentación de campo, ecos/TE, método de ajuste y calidad. Se informa T2* en ms y R2* si calculado, además de volúmenes/FE VI y VD. Se prohíbe extrapolar umbrales de 1,5 T a 3 T o derivar concentración tisular/riesgo con ecuaciones no validadas para campo/secuencia. T2* hepática se informa solo si se adquiere y valida como medición independiente.
+
+**Amiloidosis — nueva plantilla:** integra cine biventricular, espesores, aurículas, válvulas, trombos y derrames; LGE difuso con técnica PSIR y dificultad de nulling; T1 nativo, ECV y T2 cuando estén adquiridos, con hematocrito y datos técnicos para ECV. Se informa probabilidad por imagen y se explicita que CMR no diferencia de forma definitiva AL frente a ATTR ni excluye AL por sí sola.
+
+**Fuentes externas contrastadas:**
+1. SCMR, *Guidelines for Reporting Cardiovascular Magnetic Resonance Examinations* (2022): elementos recomendados para cardiomiopatía por sobrecarga férrica (T2* septal, T1 opcional, volúmenes/FE) y amiloidosis/restrictiva (morfología, LGE, T1 y ECV). https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+2. SCMR, *Reference values in cardiovascular magnetic resonance: 2025 update*: técnica T2* multi-eco GRE, preferencia de ROI septal medio, dependencia de campo y valores de referencia separados para 1,5 T y 3 T. https://www.journalofcmr.com/article/S1097-6647%2825%2900015-8/fulltext
+3. SCMR/EACVI, consenso de mapping T1/T2/T2*/ECV: T2* para hierro preferiblemente a 1,5 T, secuencia multi-eco GRE, ROI septal y control de rangos locales. https://pmc.ncbi.nlm.nih.gov/articles/PMC5633041/
+4. ASNC/AHA/ASE/EANM/HFSA/ISA/SCMR/SNMMI, consenso multimodal de amiloidosis cardíaca, Parte 1: PSIR/LGE, dificultad de nulling, T1 nativo, ECV, límites de CMR para tipificar AL frente a ATTR e integración con cadenas ligeras e imagen nuclear. https://www.journalofnuclearcardiology.org/article/S1071-3581%2823%2906390-0/fulltext
+
+**Conteo:** dos plantillas nuevas y específicas; MR 82, total de catálogo 424, pendiente de validación automatizada del inventario completo.
+
 ## Tanda 149 — RM cardíaca congénita: Fontan y Tetralogía de Fallot reparada (MR)
 
 **Resultado:** se incorporan dos plantillas de indicación específica, manteniendo la plantilla general de cardiopatía congénita para otras lesiones. La guía SCMR de reporte de cardiopatía congénita y las plantillas de SCMR distinguen explícitamente lesiones como Fontan y Tetralogía de Fallot.
