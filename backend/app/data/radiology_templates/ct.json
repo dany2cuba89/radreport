@@ -925,7 +925,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de cuello con contraste yodado IV; fase postcontraste venosa/tejidos blandos y cobertura base de cráneo a entrada torácica, ampliada según sospecha. Registrar indicación, contraste/volumen/flujo/retardo, reconstrucciones axial/coronal/sagital, artefactos dentales y limitaciones. Evitar protocolo sin y con contraste de rutina. Si masa pulsátil o sospecha vascular, considerar CTA dedicada según pregunta clínica.",
+        "placeholder": "TC de cuello con contraste yodado IV para valorar masa, necrosis ganglionar y abscesos profundos; fase postcontraste venosa/tejidos blandos y cobertura base de cráneo a entrada torácica, ampliada según sospecha. Registrar indicación, contraste/volumen/flujo/retardo, reconstrucciones axial/coronal/sagital, artefactos dentales y limitaciones. Evitar protocolo sin y con contraste de rutina. Si masa pulsátil o sospecha vascular, considerar CTA dedicada según pregunta clínica.",
         "order": 0
       },
       {
