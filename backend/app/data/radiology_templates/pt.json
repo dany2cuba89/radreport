@@ -119,7 +119,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con cultivos/microbiología, CRP/VSG, exploración y evolución. Considerar muestreo dirigido o modalidad específica si el hallazgo es accesible y cambiaría manejo. En prótesis/injerto vascular, integrar criterios y pruebas específicas. Explicitar impacto potencial de glucocorticoides, antibióticos, cirugía reciente o supresión miocárdica inadecuada. No indicar tratamiento ni control con intervalo fijo. En sospecha de infección de injerto vascular, interpretar con cautela en el periodo posoperatorio temprano; integrar el intervalo desde cirugía y los criterios específicos, y considerar leucocitos marcados cuando corresponda según guía.",
+        "placeholder": "Correlacionar con cultivos/microbiología, CRP/VSG, exploración y evolución. Considerar muestreo dirigido o modalidad específica si el hallazgo es accesible y cambiaría manejo. En prótesis/injerto vascular, integrar criterios y pruebas específicas. Explicitar impacto potencial de glucocorticoides, antibióticos, cirugía reciente o supresión miocárdica inadecuada. No indicar tratamiento ni control con intervalo fijo. En sospecha de infección de injerto vascular, la FDG-PET/CT puede ser falsamente positiva por inflamación estéril durante los primeros 4 meses; preferir gammagrafía de leucocitos marcados en esa ventana cuando esté disponible (puede realizarse en cualquier momento) y considerar FDG-PET/CT preferentemente desde los 4 meses, según contexto y guía.",
         "order": 3
       }
     ],
