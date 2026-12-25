@@ -876,37 +876,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Columna - Post-Quirúrgica (Hernia Recidiva / Cicatriz / Infección)",
+    "name": "RM de Columna Postquirúrgica (Fibrosis Epidural vs Hernia Recidivante)",
     "modality": "MR",
     "id": "a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Columna - Post-Quirúrgica (Hernia Recidiva / Cicatriz / Infección)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cuerpos vertebrales: altura conservada, señal normal T1/T2 / [fractura / edema medular (Modic I/II/III) / lesión focal]. Discos: hidratación normal T2 / [deshidratación / protusión / hernia: central/paramediana/foraminal/extraforaminal / migrada / sequestrada] compresión [raíz / bolsa dural / médula]. Ligamento amarillo: [normal / hipertrofiado]. Canal raquídeo: calibre [normal / estenosis central grado]. Forámenes: [permeables / estenosis foraminal]. Médula espinal/conus: [normal / edema / siringomielia / tumor / atrofia]. Post-contraste: [sin realce / realce disco/raíz/meníngeo/medular]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN columna: [Normal / Hernia discal X / Estenosis / Mielopatía / Neoplasia / Espondilodiscitis]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Neurocirugía si compresión medular/raíz severa con déficit. Infiltración/ bloqueo si radiculopatía. Antibioterapia/ cirugía si espondilodiscitis."
-      }
-    },
+    "description": "RM de columna tras cirugía/discectomía/artrodesis para evaluar cambios posoperatorios, fibrosis epidural, hernia discal recurrente y compresión residual; infección y fuga de LCR tienen protocolos dedicados.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de columna post-quirúrgica con hardware: sagital T1/T2, STIR y secuencias de reducción de artefacto metálico (MARS, MAVRIC/SEMAC, VAT), axiales T2/T1 a nivel quirúrgico y T1 con gadolinio y supresión grasa; comparación con estudios previos y evitación de T2* adyacente a tornillos. Opcional mielografía RMN si sospecha fístula de LCR.",
+        "placeholder": "RM del segmento operado [cervical/torácico/lumbar], con hardware [sí/no]: T1/T2 sagital, STIR, axiales T2/T1 en nivel quirúrgico, T1 pre y posgadolinio con supresión grasa cuando esté indicado; secuencias de reducción de artefacto metálico (MARS/SEMAC/MAVRIC/VAT) según equipo. Comparar con RM basal y estudios previos; registrar procedimiento, fecha, niveles y limitaciones. No incluir protocolo de infección ni mielografía RM para fuga de LCR.",
         "order": 0
       },
       {
@@ -914,7 +897,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "En [nivel quirúrgico] cambios post-laminectomía/discectomía/artrodesis con material [tornillos/cajas] en posición [...]; recidiva de hernia [mm] vs tejido cicatricial: realce homogéneo difuso del tejido epidural [fibrosis] vs realce periférico con centro no realzante [recidiva] [...]. Estenosis residual [grado] y compresión de [raíz/saco]; seudomeningocele o colección [mm] con restricción en difusión [absceso/seroma]. Discitis-osteomielitis adyacente con edema T2/STIR y realce [...]; material suelto/infección periprotésica [...]. Cola de caballo y cono [...].",
+        "placeholder": "En [nivel] cambios post-laminectomía/discectomía/artrodesis; material [tornillos/cajas] y artefacto [ ]. Disco: recidiva herniaria [localización/tamaño/migración] versus tejido cicatricial epidural [patrón de realce], estenosis residual [ ], compresión de raíz/saco [ ]. Alineación, canal, forámenes, cono/cauda según segmento. Colección/seudomeningocele si visible [ ], sin atribuir infección ni fuga de LCR solo por presencia de líquido. Documentar limitaciones.",
         "order": 1
       },
       {
@@ -922,7 +905,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Postoperatorio de [procedimiento] en [nivel]: fibrosis epidural [sí/no], recidiva herniaria [sí/no] con [compromiso radicular]; absceso/colección [no/sí]; sin signos de infección [confirmado/no valorable].",
+        "placeholder": "Postoperatorio de [procedimiento] en [nivel]: fibrosis epidural [ ], hernia discal recurrente [ ], estenosis/compresión residual [ ], posición del material [ ], limitaciones por artefacto [ ].",
         "order": 2
       },
       {
@@ -930,7 +913,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con síntomas y EMG; RMN poscontraste a las 6-8 semanas de cirugía como referente para no confundir granulación; punción/drenaje percutáneo si colección infectada.",
+        "placeholder": "Correlacionar con síntomas, examen y estudios previos. No imponer RM a las 6–8 semanas como intervalo universal; el momento depende de evolución y pregunta clínica. Si se sospecha infección posoperatoria, usar protocolo dedicado de infección espinal; si se sospecha fuga de LCR, usar protocolo de mielografía RM espinal/estudio dinámico según indicación. No recomendar cirugía o infiltración automáticamente.",
         "order": 3
       }
     ],
@@ -4555,6 +4538,102 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM de Columna para Sospecha de Infección (Espondilodiscitis / Absceso Epidural)",
+    "modality": "MR",
+    "id": "3dfa4f0a-883f-4c49-9b3a-0b2aec7da327",
+    "body_part": "COLUMNA",
+    "version": "1.0",
+    "description": "RM del segmento espinal de interés para sospecha de discitis-osteomielitis, absceso epidural o infección paravertebral, incluida infección posprocedimiento; no es el protocolo de recurrencia discal/fibrosis posquirúrgica.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM del segmento [cervical/torácico/lumbar/sacro] ante sospecha de infección [fiebre, dolor, bacteriemia, inmunosupresión, cirugía/inyección reciente, déficit neurológico]. T1/T2 sagital, STIR o T2 FS, T1 pre y posgadolinio con supresión grasa y axiales dirigidas; DWI si útil. Si contraste contraindicado, documentar protocolo sin contraste. En presencia de hardware, añadir reducción de artefacto metálico. Registrar niveles, cobertura, cirugía/implantes, antibióticos, calidad y limitaciones. No realizar solo fase poscontraste aislada.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Disco y platillos vertebrales: señal T1/T2/STIR, edema, erosión y realce; espacio discal y extensión a cuerpos vertebrales; colección epidural [nivel, tamaño, realce periférico, difusión], flemón y compromiso del canal/cordón/raíces; absceso paravertebral/psoas y extensión por planos; tejidos blandos, articulaciones facetarias y hardware. Diferenciar cambios posoperatorios recientes/seroma de infección cuando sea posible; describir incertidumbre y niveles no cubiertos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos compatibles con [discitis-osteomielitis / absceso epidural / flemón paravertebral / infección asociada a material / sin signos convincentes / indeterminado], con extensión [ ] y efecto sobre canal/estructuras neurales [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicación urgente si absceso epidural, compresión neural o extensión significativa. Correlacionar con PCR/VSG, hemocultivos y clínica; biopsia/aspiración guiada si se requiere confirmación microbiológica y no hay diagnóstico etiológico. La RM sin contraste también puede ser apropiada según ACR; no recomendar antibióticos o cirugía automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM de Columna para Sospecha de Fuga de LCR (Mielografía RM sin Contraste)",
+    "modality": "MR",
+    "id": "17e64cc2-38d7-4c3b-8dce-107f5454f8d4",
+    "body_part": "COLUMNA / ESPACIO SUBARACNOIDEO",
+    "version": "1.0",
+    "description": "RM espinal con secuencias 3D fuertemente T2 para detectar colecciones extradurales de LCR, divertículos meníngeos y signos indirectos de fuga; no localiza siempre el punto de fuga ni sustituye CTM/DSM dinámicas.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM de columna para sospecha de hipotensión intracraneal espontánea/fuga espinal de LCR. Adquirir secuencias 3D fuertemente T2 de alta resolución (SPACE/CUBE/FIESTA/CISS u homóloga) con reconstrucciones multiplanares, T2 axial con supresión grasa y T1/T2 convencionales; cobertura y planos según sospecha. Registrar RM cerebral previa, cirugía/punción, ortostatismo, calidad y limitaciones. No administrar gadolinio intratecal de rutina; es off-label y no es técnica de primera/segunda línea.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Buscar colección epidural longitudinal espinal (SLEC): presencia/ausencia, extensión cráneo-caudal y compartimento ventral/lateral/dorsal; divertículos meníngeos/raíces, ectasia dural, osteofitos o microespolones discogénicos ventrales, líquido extradural, congestión venosa epidural y cambios posquirúrgicos. Describir nivel sospechoso, pero no afirmar localización exacta de fuga si solo hay signos indirectos. Señalar si no se identifica SLEC y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM espinal: [SLEC presente / ausente / indeterminado], distribución [ ], divertículos/alteraciones predisponentes [ ], posible mecanismo [desgarro dural ventral / divertículo / fístula venosa de LCR sospechada / no localizado]. La RM puede sugerir fuga, pero no siempre localiza el sitio.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Derivar a equipo experto en hipotensión intracraneal espontánea/neurointervencionismo. Selección de mielografía dinámica según patrón: SLEC presente suele orientar a CTM/DSM dinámica en decúbito prono; SLEC ausente con sospecha de fístula LCR-venosa orienta a CTM/DSM en decúbito lateral. La mielografía RM con gadolinio intratecal se reserva a situaciones excepcionales tras CTM/DSM negativas y consentimiento informado; no recomendarla de rutina.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   }
 ]
