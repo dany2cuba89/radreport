@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción y Tanda 140:** el catálogo oficial distribuido contiene 418 UUID únicos y activos; los 418 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 140 se retiraron dos duplicados FDG-PET/CT que estaban clasificados en NM y ya tenían definición canónica en PT; la plantilla SSTR-DOTATATE PET se reclasificó de NM a PT. Las menciones de los UUID retirados quedan como trazabilidad de decisiones, no como plantillas disponibles. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 418 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global reconciliado tras Tanda 152:** el catálogo oficial distribuido contiene 425 UUID únicos y activos; los 425 tienen ahora una entrada de revisión individual documentada en esta auditoría. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. La reconciliación detectó que las siete plantillas MR añadidas en las Tandas 148–151 y una plantilla NM de leucocitos marcados no tenían UUID ni revisión individual en este documento; se incorporan y cotejan en Tanda 152. Las menciones de UUID retirados quedan como trazabilidad de decisiones, no como plantillas disponibles. La cobertura documental individual no equivale a certificación clínica, validación prospectiva ni aprobación institucional; la revisión de contenido continúa como proceso de control de calidad y puede detectar nuevos defectos. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -3310,6 +3310,42 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
+
+## Tanda 152 — Reconciliación y auditoría de ocho UUID sin cobertura documental (MR/NM)
+
+**Motivo de la tanda:** la reconciliación automática entre los ocho JSON activos y los UUID citados en esta auditoría encontró ocho plantillas sin entrada individual: siete plantillas de RM cardíaca añadidas en las Tandas 148–151 y una gammagrafía NM de leucocitos autólogos marcados. No se asumió que la inclusión en el inventario equivaliera a revisión clínica. Se revisaron los cuatro apartados de cada una y se aplicaron correcciones donde las fuentes mostraron matices que faltaban.
+
+### RM cardíaca
+
+1. **MCH** (`f1a0c002-0004-4000-8000-000000000001`). Se cotejó con ESC 2023 y SCMR 2022: espesor telediastólico en todos los segmentos y niveles, incluyendo región apical/anterolateral; aparato mitral/papilares, SAM/LVOT, aneurisma apical y trombo; LGE y función. Se conserva que la ausencia de LGE no excluye MCH y que gradiente/obstrucción deben correlacionarse con Doppler y provocación cuando corresponda. No inferir etiología genética ni riesgo arrítmico por RM aislada.
+
+2. **Miocardiopatía arritmogénica** (`f1a0c002-0004-4000-8000-000000000002`). Se reforzó la aplicación multiparamétrica de criterios Padua: volúmenes/FE con nomogramas por edad, sexo y superficie corporal; para criterio morfofuncional mayor del VD, alteración regional acompañada de dilatación o disfunción global; LGE del VI con patrón en estría y exclusión del realce de unión septal aislado. La grasa no es criterio aislado. No emitir diagnóstico ni estratificación arrítmica solo por CMR.
+
+3. **Circulación Fontan** (`f1a0c002-0004-4000-8000-000000000003`). Se cotejó con SCMR 2024 de cardiopatía congénita: etapa/tipo de conexión, fenestración, conducto/Glenn, ramas pulmonares, colaterales y retorno venoso; función/volúmenes del ventrículo dominante y flujos de contraste de fase con VENC y correcciones documentadas. Qp/Qs solo si el balance de flujo es técnicamente interpretable; fenestración y colaterales pueden invalidar una lectura simple. CMR no mide directamente presión Fontan ni sustituye cateterismo.
+
+4. **Tetralogía de Fallot reparada** (`f1a0c002-0004-4000-8000-000000000004`). Se cotejó con SCMR 2024: volúmenes indexados y FE de ambos ventrículos, masa, volumen/fracción regurgitante pulmonar, tracto de salida/parche, ramas pulmonares y distribución de flujo, VSD residual, aorta y lesiones asociadas. La decisión de intervención valvular no debe basarse en un parámetro aislado, sino en tendencias, función, síntomas y evaluación congénita.
+
+5. **Sobrecarga férrica T2*** (`f1a0c002-0004-4000-8000-000000000005`). Se cotejó con SCMR 2022, consenso SCMR/EACVI y actualización de valores SCMR 2025. Se reforzó ROI septal en eje corto medio, multi-eco GRE, documentación de campo/secuencia/TE/ajuste, T2* y R2* si calculado, volúmenes/FE y calidad. La actualización 2025 presenta valores y umbrales diferenciados para 1,5 T y 3 T; no se deben transferir directamente entre campos ni aplicar conversiones sin validar método y secuencia. Se corrigió la redacción para permitir 3 T con protocolo validado, sin imponer 1,5 T como única opción.
+
+6. **Amiloidosis cardíaca** (`f1a0c002-0004-4000-8000-000000000006`). Se cotejó con SCMR 2022 y consenso ACC 2023: morfología biventricular/auricular, LGE difuso y dificultad de nulling, T1 nativo/ECV si adquiridos con hematocrito y datos técnicos. CMR puede apoyar infiltración, pero no es suficiente por sí sola para diagnosticar ni distinguir AL de ATTR. Se mantiene correlación con cadenas ligeras libres e inmunofijación sérica/urinaria y algoritmo de gammagrafía ósea; la presencia de proteína monoclonal impide concluir ATTR solo por captación.
+
+7. **Sarcoidosis cardíaca** (`f1a0c002-0004-4000-8000-000000000007`). Se cotejó con AHA 2024, SCMR 2022 y ACC 2024: LGE no isquémico con distribución típica posible, pero inespecífica; CMR y FDG-PET son complementarias. Si la probabilidad pretest es alta, FDG-PET se considera aunque CMR sea normal, negativa o equívoca. LGE no establece por sí solo actividad inflamatoria, histología ni riesgo arrítmico.
+
+### Medicina nuclear
+
+8. **Gammagrafía con leucocitos autólogos marcados** (`f1a0c005-0001-4000-8000-000000000001`). Se cotejó con la guía procedimental EANM. Se corrigieron ventanas de adquisición de 99mTc-HMPAO para evitar adquisición abdominal tardía rutinaria por elución y excreción intestinal del trazador: para infección abdominal/IBD, habitualmente 30 min y 2–3 h; 4–6 h se reserva a sospecha de fístula/absceso según protocolo. Se mantiene 111In como alternativa útil en infección abdominal/low-grade, con imágenes tardías; se documentan trazador, tiempos, corrección por decaimiento, control de calidad, identidad autóloga y limitaciones por leucopenia/marcaje deficiente.
+
+**Fuentes externas contrastadas:**
+1. ESC — *2023 Guidelines for the management of cardiomyopathies*: evaluación segmentaria de espesor, hipertrofia apical/anterolateral, aneurismas, trombos y marcadores sutiles de MCH. https://academic.oup.com/eurheartj/article/44/37/3503/7246608
+2. Corrado et al. — *The 2020 Padua Criteria for Diagnosis and Phenotype Characterization of Arrhythmogenic Cardiomyopathy*: criterios morfofuncionales y estructurales VD/VI, nomogramas y exclusión de LGE de unión septal. https://pmc.ncbi.nlm.nih.gov/articles/PMC8746198/
+3. SCMR — *Guidelines for reporting CMR examinations in patients with congenital heart disease* (2024): evaluación de Fontan, tracto de salida VD, ramas pulmonares y tetralogía de Fallot reparada. https://www.journalofcmr.com/article/S1097-6647%2824%2901089-5/fulltext
+4. SCMR — *Reference values in cardiovascular magnetic resonance: 2025 update*: ROI septal, R2*=1000/T2* y valores/umbrales de T2* diferenciados por campo 1,5 T y 3 T. https://www.journalofcmr.com/article/S1097-6647%2825%2900015-8/fulltext
+5. ACC — *2023 Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis*: CMR no tipifica AL/ATTR; cribado monoclonal como primer paso y limitaciones de gammagrafía en presencia de proteína monoclonal. https://www.jacc.org/doi/10.1016/j.jacc.2022.11.022
+6. AHA — *Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement* (2024): CMR y FDG-PET como modalidades fundamentales/complementarias; FDG-PET si persiste alta probabilidad con CMR negativa/equívoca. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001240
+7. EANM — *Clinical indications, image acquisition and data interpretation for white blood cells and anti-granulocyte monoclonal antibody scintigraphy* (2018): ventanas de 99mTc-HMPAO, elución/excreción intestinal y preferencia de 111In en infección abdominal. https://pmc.ncbi.nlm.nih.gov/articles/PMC6097781/
+8. SCMR — *Guidelines for Reporting Cardiovascular Magnetic Resonance Examinations* (2022): elementos estructurales, funcionales y tisulares para hierro y amiloidosis. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+
+**Resultado:** ocho de ocho UUID antes sin cobertura quedan ahora auditados individualmente y vinculados a fuentes. Se actualizaron las plantillas de miocardiopatía arritmogénica y T2* cardíaco y se corrigió la adquisición de leucocitos HMPAO. No se añadieron ni retiraron plantillas en esta tanda.
 
 ## Tanda 151 — RM cardíaca para sospecha de sarcoidosis cardíaca (MR)
 
