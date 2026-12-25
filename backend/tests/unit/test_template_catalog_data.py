@@ -2872,3 +2872,33 @@ def test_tanda_206_routine_contrast_cranial_nerve_elbow_and_postoperative_spine_
     assert "alta resolución" in nerves and "contraste iv" in nerves
     assert "sin contraste iv de rutina" in elbow and "no indicar reinserción" in elbow
     assert "fibrosis epidural" in postop and "síntomas nuevos/progresivos" in postop
+
+
+def test_tanda_207_myelopathy_whole_neuraxis_and_segmental_spine_templates():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "cf0ff502-8a6a-4421-ab12-ba65e32dd63d",
+        "3500d979-8299-4d00-bbd4-cddf25566354",
+        "52e0d7da-27c5-43b8-9ed9-395056a332ef",
+        "64df8672-1a2c-4441-a342-42b5a4f08da2",
+        "c7c9ef86-891f-43f3-8bc7-16cf83ceb66a",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    myelopathy = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    whole = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    cervical = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    thoracic = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    lumbar = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no implica rm de columna completa de rutina" in myelopathy
+    assert "siempre dentro de 24 horas" in whole
+    assert "angio-rm" in cervical and "no rutinario" in cervical
+    assert "control de fractura en 6–12 semanas" not in thoracic
+    assert "sin signos de alarma" in lumbar and "no recomendar fisioterapia" in lumbar
