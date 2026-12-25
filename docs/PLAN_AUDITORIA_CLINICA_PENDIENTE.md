@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 107 (separación de Doppler transcraneal general y vigilancia de vasoespasmo en HSA aneurismática).
+Última actualización: Tanda 108 (delimitación de Angio-TC de pelvis e ilíacas frente a CTA con runoff).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
 
 ## Corregido / revisado
+
+- Tanda 108: se corrige el alcance de la Angio-TC pélvica/ilíaca; deja de sugerir runoff completo cuando la cobertura solo llega a muslos proximales, elimina normalidades no verificadas y evita asignar Rutherford por imagen. Se mantiene separada del protocolo femoropoplíteo y del CTA abdomen/pelvis con runoff. Fuentes ACR 2022 y ACC/AHA 2024; prueba de no regresión.
 
 - Tanda 107: se separa el Doppler transcraneal hemodinámico general de vasoespasmo post-HSA, prueba de shunt derecha-izquierda con microburbujas y cribado de drepanocitosis pediátrica; fuentes AHA/ASA, ASH y sociedad de neurosonología. Se reutiliza la plantilla de shunt ya existente, sin duplicar UUID.
 
