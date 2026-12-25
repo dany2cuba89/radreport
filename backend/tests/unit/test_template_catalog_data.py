@@ -2358,3 +2358,19 @@ def test_tanda_187_aortoiliac_portal_and_biliary_interventions_remain_distinct()
     assert "catéter de drenaje" in stent and "infección biliar activa" in stent
     assert "no declarar limpieza completa" in stones and "alternativa seleccionada" in stones
     assert "catéter preexistente" in exchange and "nueva punción" in exchange
+
+
+def test_tanda_188_removes_shared_legacy_defaults_from_distinct_mr_protocols():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = ["bb399104-2010-442b-9989-c0a3625a9996","c1554187-3913-4a39-8cd6-8e7b2e15c213","51c52205-3e95-4d0d-a329-d997d128b8b5","b04a19ef-8738-423f-a416-57b2ff9d0938","a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1","036d461f-e063-4b59-9619-caf09aacc9a3","cf0ff502-8a6a-4421-ab12-ba65e32dd63d","3500d979-8299-4d00-bbd4-cddf25566354","ce49695b-391b-4e0d-89d6-5700d0d99170","3dcf55f7-c6ca-4920-9ecc-964cfeb2436b","6f73529b-35c7-452c-b396-f690653e64ac","9e3b1235-d09d-46e4-9794-30543d9a45e7","e08dc2c9-200d-4794-b859-f09685cc8548","b6d8f0a2-3456-4c78-9d01-e2f3a4b5c6d7","c7e9f1a3-4567-4d89-a012-f3a4b5c6d7e8","f8b0d2e4-6a8c-4e10-9f32-b4c6d8e0f123"]
+    signatures = set()
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        signature = tuple(item["defaults"][label]["text"] for label in ("Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"))
+        assert signature not in signatures, item["name"]
+        signatures.add(signature)
+        assert [item["defaults"][section["label"]]["text"] for section in item["sections"]] == [section["placeholder"] for section in item["sections"]]
+    assert len(signatures) == len(ids)
