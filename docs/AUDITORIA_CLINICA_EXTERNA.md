@@ -4076,3 +4076,17 @@ Se añadieron pruebas T183 para los cuatro bloques de informe, defaults sincroni
 Fuentes: ACR/SIR renal artery angiography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=184&ReleaseId=2); ACR renovascular hypertension (https://acsearch.acr.org/docs/69374/Narrative/); WSES acute mesenteric ischemia 2022 (https://link.springer.com/article/10.1186/s13017-022-00443-x); CIRSE mesenteric ischemia 2025 (https://link.springer.com/article/10.1007/s00270-025-04080-0); AUA Urotrauma (https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Urotrauma.PDF); EAU Urological Trauma (https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines); ACR Adult Cystography/Urethrography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=78&ReleaseId=2); CIRSE Nephrostomy/Ureteric Stent 2025 (https://link.springer.com/article/10.1007/s00270-025-04328-9).
 
 Se incorporó regresión T184 para separación de protocolos, volumen/llenado activo, indicación selectiva y defaults sincronizados. Estado tras T184: **145/425** segunda pasada semántica; **280/425** pendientes. Validación independiente/aprobación institucional: **0/425**.
+
+\n\n## Tanda 185 — procedimientos intervencionistas y de soporte (2026-12-25)
+
+Se revisaron las cinco plantillas de drenaje pleural, colecistostomía, cifoplastia con balón, recambio de nefrostomía y revisión de TIPS. Se completaron las cuatro secciones de cada una, sin texto por defecto en las secciones y con `defaults` sincronizados con `placeholder`.
+
+- Drenaje pleural: BTS 2023; ecografía en derrame, calibre individualizado, fijación, control radiográfico y prevención de edema de reexpansión. El tope de 1,5 L para aspiración no se traslada al drenaje continuo.
+- Colecistostomía: consenso de 2026 para ruta, seguimiento, colangiografía y madurez del trayecto; se explicita la incertidumbre y no se impone plazo universal.
+- Cifoplastia: parámetro conjunto ACR/ASNR/ASSR/SIR/SNIS para indicaciones, contraindicaciones y vigilancia de fuga de cemento.
+- Recambio de nefrostomía: CIRSE 2025 para intercambio sobre guía, infección, signos de urgencia e intervalos orientativos.
+- TIPS: EASL 2025 y consenso norteamericano para selección de revisión, venografía/manometría y gradientes específicos por indicación.
+
+Fuentes: BTS 2023 (https://thorax.bmj.com/content/78/Suppl_3/s43); JAMA Netw Open 2026 (https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2849946); ACR–ASNR–ASSR–SIR–SNIS Vertebral Augmentation (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=161); CIRSE 2025 (https://link.springer.com/article/10.1007/s00270-025-04328-9); EASL 2025 (https://easlcampus.eu/sites/default/files/2025-04/EASL_CPG_on_TIPS.pdf); North American TIPS Recommendations (https://www.cghjournal.org/article/S1542-3565%2821%2900749-7/fulltext).
+
+Estado: **150/425** segunda pasada semántica; **275/425** pendientes; validación independiente/aprobación institucional **0/425**.
