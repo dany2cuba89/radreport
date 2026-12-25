@@ -593,3 +593,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Pelvis: fase única seleccionada; se explicita cobertura real y no extrapolar al abdomen; CTA/CTV y protocolos multifásicos son distintos.
 - Fuentes: ACR CTE (https://acsearch.acr.org/docs/69470/Narrative/); ACR CT Extracranial Head and Neck Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169&ReleaseId=2); ACR Imaging of Mediastinal Masses (https://acsearch.acr.org/docs/3157912/Narrative/); ACR Practice Parameter CT (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=168); ACR Acute/Chronic Pelvic Pain (https://acsearch.acr.org/docs/3102398/Narrative/).
 - Pruebas T193 añadidas. Validación independiente final y aprobación institucional permanecen en **0/425**; CI no ejecutado.
+
+### Actualización tras Tanda 194 (2026-12-25)
+- Segunda pasada semántica: **192/425**; pendientes: **233/425**.
+- CT **30/64** completadas; CR 117/117, DX 5/5, NM 37/37 y PT 3/3 completas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- TC pelvis sin contraste: se explicitan cobertura e indicación; no caracterizar masas, perfusión, infección o vasos con un protocolo simple ni declarar normalidad de órganos no evaluables.
+- TC ósea de base de cráneo/silla: se limita a detalle/remodelación ósea; no diagnosticar ni excluir microadenoma por CT ósea. RM selar dedicada para la pregunta hipofisaria cuando factible.
+- TC senos paranasales: ACR Sinonasal Disease; sin imagen rutinaria en rinosinusitis aguda no complicada; TC sin contraste para enfermedad crónica/recurrente y planificación; contraste/RM si complicaciones o masa. Se retiraron afirmaciones de normalidad orbitaria/intracraneal no demostrables.
+- Uro-TC: AUA/SUFU Microhematuria amended 2025 y ACR Hematuria; indicación estratificada por riesgo, fases excretoras según protocolo y documentación de segmentos no opacificados; CTU no universal y cistoscopia no sustituible por CT.
+- Pared torácica/malla: ACR CT Practice Parameter; masa/infección, trauma óseo y complicaciones de material requieren objetivos distintos; contraste, cobertura y 3D se seleccionan según pregunta.
+- Fuentes: ACR Acute Pelvic Pain (https://acsearch.acr.org/docs/69503/Narrative/); ACR Neuroendocrine Imaging (https://acsearch.acr.org/docs/69485/Narrative/); Pituitary Society incidentaloma consensus 2025 (https://www.nature.com/articles/s41574-025-01134-8); ACR Sinonasal Disease (https://acsearch.acr.org/docs/69502/Narrative/); AUA/SUFU Microhematuria Guideline amended 2025 (https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%2002.2025FINAL3-1.pdf); ACR Hematuria (https://acsearch.acr.org/docs/69490/Narrative/); ACR CT Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=168).
+- Prueba de regresión T194 añadida. No se afirma ejecución local/CI: pendiente de ejecutar. Validación independiente final y aprobación institucional permanecen en **0/425**.
