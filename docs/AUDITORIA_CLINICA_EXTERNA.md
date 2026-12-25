@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 417 UUID únicos y activos; los 417 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 417 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 418 UUID únicos y activos; los 418 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 418 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -151,6 +151,16 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 4. *Sternoclavicular joint dislocation and its management: A review of the literature* (2016): destaca la dificultad de la radiografía simple y la TC como estudio de elección para definir la luxación y estructuras vecinas. https://pmc.ncbi.nlm.nih.gov/articles/PMC4832225/
 
 **Límite:** se corrigieron proyecciones y alcance anatómico; no se infieren lesiones de partes blandas ni estabilidad ligamentaria a partir de radiografías simples.
+
+## Tanda 121 — Radiografía de rótula/patelofemoral (CR)
+
+**Resultado:** la plantilla de rodilla incluía la proyección axial patelofemoral junto con AP/lateral y túnel intercondíleo. Se separó la evaluación dedicada de rótula en una nueva plantilla (`49b9074c-ab38-4b96-ae88-4c2a2e711aaa`) con proyección lateral y axial (Merchant/Skyline/Sunrise), descripción de alineación/congruencia patelofemoral y límites para cartílago/retináculos. La plantilla de rodilla conserva AP/lateral y túnel intercondíleo solo si indicado; ya no presenta la axial patelofemoral como parte del protocolo estándar. Se añadió prueba de regresión.
+
+**Fuentes externas contrastadas:**
+1. ACR–SPR–SSR — *Practice Parameter for the Performance of Radiography of the Extremities*: distingue las vistas mínimas de rodilla (AP/lateral) y de rótula (lateral y axial/patelofemoral). https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Acute Knee Trauma*: selección de radiografía inicial y estudios adicionales según mecanismo, examen y hallazgos. https://acsearch.acr.org/docs/69419/Narrative/
+
+**Límite:** la plantilla de rótula describe hallazgos óseos y alineación visibles; no sustituye RM para cartílago/retináculos ni establece por sí sola indicación quirúrgica.
 
 ## Próximas tandas
 
