@@ -30,7 +30,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 2 días con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar día y secuencia [estrés primero / reposo primero], actividad de cada administración, tipo de estrés y agente, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Documentar equipo, adquisición ECG-gateada, corrección de atenuación/posicionamiento, reconstrucción y calidad. Ajustar actividad y protocolo a cámara, paciente y protocolo validado local; no usar dosis fijas universales.",
+        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 2 días con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar día y secuencia [estrés primero / reposo primero], actividad de cada administración, tipo de estrés y agente, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Registrar preparación preprueba según el agente y protocolo vigente: consumo de cafeína/estimulantes y última ingesta, medicación cardiovascular/antianginosa y ajustes prescritos, diabetes/glucemia cuando aplique, embarazo/lactancia cuando pertinente y antecedentes de convulsiones o condiciones de cautela/contraindicación. Documentar selección individual del método de estrés, cambios de agente/modalidad, motivo de terminación precoz y eventos adversos; no indicar suspensiones de fármacos ni restricciones universales desde la plantilla. Documentar equipo, adquisición ECG-gateada, corrección de atenuación/posicionamiento, reconstrucción y calidad. Ajustar actividad y protocolo a cámara, paciente y protocolo validado local; no usar dosis fijas universales.",
         "order": 0
       },
       {
@@ -61,7 +61,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:21:00",
     "content_source": "content_v2"
   },
   {
@@ -95,7 +95,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 1 día con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar estrategia [estrés primero con reposo opcional / reposo-estrés], tipo de estrés [ejercicio / farmacológico], agente, actividad y hora de cada administración, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Documentar equipo, ECG-gating, corrección de atenuación/posicionamiento, reconstrucción y calidad. La actividad y secuencia dependen de cámara, paciente, conteo y protocolo validado; no fijar dosis universales.",
+        "placeholder": "Perfusión miocárdica SPECT/TC en protocolo de 1 día con [99mTc-sestamibi / 99mTc-tetrofosmina]. Registrar estrategia [estrés primero con reposo opcional / reposo-estrés], tipo de estrés [ejercicio / farmacológico], agente, actividad y hora de cada administración, dosis/vía/tiempo, respuesta clínica, ECG y hemodinámica. Registrar preparación preprueba según el agente y protocolo vigente: consumo de cafeína/estimulantes y última ingesta, medicación cardiovascular/antianginosa y ajustes prescritos, diabetes/glucemia cuando aplique, embarazo/lactancia cuando pertinente y antecedentes de convulsiones o condiciones de cautela/contraindicación. Documentar selección individual del método de estrés, cambios de agente/modalidad, motivo de terminación precoz y eventos adversos; no indicar suspensiones de fármacos ni restricciones universales desde la plantilla. Documentar equipo, ECG-gating, corrección de atenuación/posicionamiento, reconstrucción y calidad. La actividad y secuencia dependen de cámara, paciente, conteo y protocolo validado; no fijar dosis universales.",
         "order": 0
       },
       {
@@ -103,7 +103,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad y artefactos [ ]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad estrés/reposo si se adquirieron ambas fases. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional si gating técnicamente adecuado. Datos de estrés: síntomas, capacidad funcional, FC, TA, arritmias y cambios ECG [ ]. Si solo se adquirió estrés, declarar explícitamente que no existe comparación de reposo.",
+        "placeholder": "Calidad y artefactos [ ]. Describir tamaño de VI/VD, distribución y defectos por segmento (modelo de 17 segmentos), extensión y severidad; reversibilidad estrés/reposo si se adquirieron ambas fases. Informar SSS [ ], SRS [ ], SDS [ ] y porcentaje de miocardio afectado si calculado. TID [ ], captación pulmonar/RV [ ]. FEVI, volúmenes y motilidad/engrosamiento regional si gating técnicamente adecuado. Registrar también método de estrés finalmente utilizado, motivo de cambio o terminación precoz y eventos adversos. Datos de estrés: síntomas, capacidad funcional, FC, TA, arritmias y cambios ECG [ ]. Si solo se adquirió estrés, declarar explícitamente que no existe comparación de reposo.",
         "order": 1
       },
       {
@@ -126,7 +126,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:21:00",
     "content_source": "content_v2"
   },
   {
@@ -1725,7 +1725,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Documentar si se dispone de cadenas ligeras libres séricas e inmunofijación sérica y urinaria (no basta electroforesis simple). Si cualquier componente monoclonal es positivo o el resultado es discordante/equívoco, no establecer ATTR no invasivamente solo por gammagrafía: recomendar evaluación hematológica/cardiológica y confirmación tisular u otras pruebas según contexto. Si el cribado es negativo y la imagen cumple criterios, integrar con evaluación clínica y considerar tipificación genética de TTR por el equipo tratante."
+        "text": "Documentar si se dispone de cadenas ligeras libres séricas e inmunofijación sérica y urinaria (no basta electroforesis simple). Ante evidencia de trastorno de células plasmáticas o sospecha de AL, no utilizar esta gammagrafía para diagnosticar AL ni retrasar la biopsia tisular con tipificación; recomendar evaluación hematológica especializada. Si cualquier prueba monoclonal es positiva, o existe discordancia/equivocidad, no establecer ATTR no invasivamente solo por gammagrafía: recomendar evaluación hematológica/cardiológica y confirmación tisular según contexto. Si el cribado monoclonal es negativo y la imagen cumple criterios, integrar con contexto clínico, documentar historia familiar y ofrecer asesoramiento genético/prueba de TTR tras confirmar ATTR, independientemente de que exista historia familiar conocida."
       }
     },
     "sections": [
@@ -1758,14 +1758,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Verificar cadenas ligeras libres séricas e inmunofijación sérica y urinaria; la electroforesis simple no sustituye la inmunofijación. Si cualquier prueba monoclonal es positiva, o existe discordancia/equivocidad, recomendar evaluación hematológica/cardiológica y confirmación adicional (incluida biopsia con tipificación cuando proceda). Si cribado monoclonal negativo y criterios de imagen cumplidos, integrar con contexto clínico y considerar estudio genético de TTR por el equipo tratante.",
+        "placeholder": "Documentar si se dispone de cadenas ligeras libres séricas e inmunofijación sérica y urinaria (no basta electroforesis simple). Ante evidencia de trastorno de células plasmáticas o sospecha de AL, no utilizar esta gammagrafía para diagnosticar AL ni retrasar la biopsia tisular con tipificación; recomendar evaluación hematológica especializada. Si cualquier prueba monoclonal es positiva, o existe discordancia/equivocidad, no establecer ATTR no invasivamente solo por gammagrafía: recomendar evaluación hematológica/cardiológica y confirmación tisular según contexto. Si el cribado monoclonal es negativo y la imagen cumple criterios, integrar con contexto clínico, documentar historia familiar y ofrecer asesoramiento genético/prueba de TTR tras confirmar ATTR, independientemente de que exista historia familiar conocida.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:21:00",
     "content_source": "content_v2"
   },
   {
