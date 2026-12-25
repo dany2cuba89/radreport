@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 78):** auditoría en curso. Hay 408 UUID únicos con revisión individual documentada, de un catálogo de 521 definiciones; quedan 113 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 79):** auditoría en curso. Hay 411 UUID únicos con revisión individual documentada, de un catálogo de 521 definiciones; quedan 111 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2102,3 +2102,19 @@ El análisis de grupos con placeholders idénticos encontró contaminación entr
 6. **Hand Tips & Tricks: Wrist and Hand Radiography.** Explica que la mano y la muñeca requieren series específicas y que la muñeca no queda posicionada correctamente en una serie de mano. https://www.upoj.org/wp-content/uploads/v27/035_Buterbaugh.pdf
 
 **Límites:** las vistas dinámicas cervicales se reservan para indicaciones seleccionadas y no deben forzarse. No se infiere lesión ligamentaria, estabilidad horizontal AC o diagnóstico de osteoporosis por técnicas/sitios no validados. La recomendación de tratamiento se mantiene fuera de la plantilla.
+
+
+## Tanda 79 — Parámetros de ecografía esplénica y elastografía hepática
+
+Se revisaron dos plantillas US con umbrales fijos que podían convertir mediciones dependientes del paciente/equipo en diagnósticos automáticos.
+
+- **Ecografía de bazo** `11406064-1241-44c1-b396-03e9f7b0f82e`: se eliminó el índice esplénico con supuesto límite universal «normal <480». Ahora exige dimensiones y método, lesiones focales, hilio/vena esplénica y contexto demográfico; el tamaño debe interpretarse considerando edad, talla, sexo y embarazo.
+- **Ecografía hepática/Doppler/elastografía** `fa739df3-0f4d-438f-b209-38f1fb0288d3`: se eliminó la asignación automática de 5,2 kPa a F2. Ahora se registran técnica (VCTE/pSWE/2D-SWE), equipo, transductor, número de adquisiciones, mediana, IQR/mediana y factores de confusión. No se infiere estadio histológico de una sola cifra sin técnica, etiología y contexto.
+
+### Fuentes externas contrastadas
+
+1. **WFUMB Guideline/Guidance on Liver Multiparametric Ultrasound (2024).** Los valores de rigidez varían entre VCTE y ARFI-SWE y entre fabricantes; inflamación, congestión, colestasis, ingesta y obesidad pueden elevar falsamente la rigidez. Los cortes dependen de técnica y etiología, y los valores no se traducen directamente a estadio histológico. https://www.umbjournal.org/article/S030156292400142X/fulltext
+2. **WFUMB Position Paper — Incidental Findings: Spleen.** El tamaño esplénico varía con edad, talla, superficie corporal, peso y sexo; la longitud puede ser una medida útil, pero no existe un único umbral que deba aplicarse a todos los pacientes. https://www.umbjournal.org/article/S0301562921001538/fulltext
+3. **SoR/BMUS Guidelines for Professional Ultrasound Practice.** Describe técnica ecográfica del bazo y señala la variabilidad demográfica de las dimensiones. https://www.sor.org/getmedia/d4920fb9-043c-47a0-b425-d3545aea73b0/SoR-and-BMUS-guidelines-2022-7th-Ed-docx
+
+**Límites:** la elastografía no equivale a histología; los umbrales se aplican solo a la técnica, dispositivo y etiología para los que fueron validados. El tamaño del bazo no debe clasificarse con un índice fijo aislado.
