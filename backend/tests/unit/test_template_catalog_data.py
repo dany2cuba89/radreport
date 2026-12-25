@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 565
-    assert len(ids) == len(set(ids)) == 565
+    assert len(records) == 567
+    assert len(ids) == len(set(ids)) == 567
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,8 +53,8 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 409
-    assert len(inactive) == 156
+    assert len(active) == 410
+    assert len(inactive) == 157
     assert len(active) + len(inactive) == len(records)
 
 
@@ -610,7 +610,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "dx": (5, 5),
         "mg": (10, 10),
         "mr": (96, 73),
-        "nm": (60, 39),
+        "nm": (62, 40),
         "pt": (4, 2),
         "us": (135, 108),
     }
@@ -618,3 +618,20 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         items = [item for file_modality, item in records if file_modality == modality]
         assert len(items) == total, modality
         assert sum(bool(item.get("is_active", True)) for item in items) == active, modality
+
+
+def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    umbrella = by_id["dade0760-afc5-47c8-a024-6c5c6f807e04"]
+    iodine = by_id["f1a0c00a-0001-4000-8000-000000000004"]
+    pertechnetate = by_id["f1a0c00a-0001-4000-8000-000000000005"]
+
+    assert umbrella["is_active"] is False
+    assert "paraguas retirada" in umbrella["description"].lower()
+    assert iodine["is_active"] and "123i" in iodine["name"].lower()
+    assert pertechnetate["is_active"] and "pertecnetato" in pertechnetate["name"].lower()
+    assert "organificación" in iodine["description"].lower()
+    assert "no se organifica" in pertechnetate["description"].lower()
+    assert "no informar organificación" in pertechnetate["sections"][1]["placeholder"].lower()
+    assert all(item["defaults"] == {} for item in (iodine, pertechnetate))
+    assert all(not (section["default_text"] or "").strip() for item in (iodine, pertechnetate) for section in item["sections"])
