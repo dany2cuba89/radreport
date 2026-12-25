@@ -152,7 +152,7 @@ def test_tanda_94_removes_unverified_normal_claims_from_vascular_and_ct_reports(
     aorto = " ".join(s["placeholder"] for s in by_id[expected[1]]["sections"]).lower()
     assert "no afirmar permeabilidad" in aorto
     caverno = " ".join(s["placeholder"] for s in by_id[expected[2]]["sections"]).lower()
-    assert "no importar umbrales de doppler" in caverno
+    assert "no fijar dosis, presiones o flujos universales" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id[expected[3]]["sections"]).lower()
     assert "no inferir fuga venosa" in phallo
     spinal = " ".join(s["placeholder"] for s in by_id[expected[4]]["sections"]).lower()
