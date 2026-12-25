@@ -3764,3 +3764,23 @@ Se revisaron individualmente las cuatro secciones de ambas plantillas y se compl
 3. EANM Technologist's Guide, capítulo 10: adquisición tiroidea con pertecnetato y radioyodo, ventanas y consideraciones técnicas. https://eanm.org/wp-content/uploads/2024/06/EANM20_TechGuide_digital.pdf
 
 Se añade regresión T164 para separación de trazadores, tiempos, RAIU/TcTU, organificación y defaults. Ledger actualizado para ambos UUID. Estado global: **45/425** con segunda pasada semántica completa; **380/425** pendientes. NM **37/37** completadas. Validación final independiente y aprobación clínica para liberación: **0/425**. La revisión documental no sustituye validación institucional.
+
+
+## Tanda 165 — radiografía abdominal supina, erecta, serie, pediátrica y KUB (2026-12-25)
+
+Se revisaron las cuatro secciones de cinco plantillas CR, conservando la diferencia entre proyección única supina, proyección con haz horizontal, serie seleccionada, protocolo pediátrico y KUB de seguimiento.
+
+- **Abdomen supino** (f8887bce-2bc5-4740-8de2-f27a5fe3f3c1): cobertura anatómica, calidad, distribución del gas y límite para excluir neumoperitoneo/niveles en proyección única.
+- **Abdomen erecto** (c53f9af5-ed3c-4626-905c-3b9ac578335a): posición real, hemidiafragmas, alternativa de decúbito lateral izquierdo con haz horizontal y limitación de una imagen negativa.
+- **Serie abdominal** (c6c08c83-2228-43af-b54c-0cad7e610c35): registro exclusivo de las vistas realmente adquiridas; integración supino/haz horizontal y advertencia contra excluir obstrucción temprana, asa cerrada o perforación pequeña.
+- **Abdomen pediátrico obstructivo** (c2d30e06-9b96-4c7c-acd8-a713a63277b1): edad gestacional/posnatal, técnica pediátrica optimizada, neumatosis/gas portal/aire libre y comunicación urgente de complicaciones; ecografía complementaria según sospecha.
+- **KUB** (390db0cd-8f88-47ee-964b-d3bc664e7da0): enfoque de seguimiento de cálculos previamente demostrados como radiopacos, comparación basal y límites por composición, tamaño, localización, flebolitos y superposición. No se presenta como prueba que excluya litiasis ni como sustituto de la modalidad inicial apropiada.
+
+**Fuentes externas contrastadas:**
+1. ACR–SAR–SPR, Practice Parameter for the Performance of Abdominal Radiography: indicaciones, vistas, dosis mínima y evaluación de obstrucción, neumatosis y neumoperitoneo. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=163&ReleaseId=2
+2. ACR Appropriateness Criteria, Suspected Small-Bowel Obstruction: valor y limitaciones de la radiografía frente a TC. https://acsearch.acr.org/docs/69476/Narrative/
+3. ACR Appropriateness Criteria, Abdominal Pain–Child (2026): radiografía en obstrucción pediátrica, NEC y rol complementario de ecografía. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=351
+4. ACR Appropriateness Criteria, Acute Onset Flank Pain—Suspicion of Stone Disease: KUB en seguimiento de cálculo conocido y limitaciones para detección inicial. https://acsearch.acr.org/docs/69362/Narrative/
+5. EAU, Guidelines on Urolithiasis: composición/radiopacidad de cálculos y papel de KUB/US en seguimiento. https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
+
+Se añade regresión T165 para proteger las vistas y límites propios de cada plantilla. Ledger: cinco UUID marcados REVISADA_Y_CORREGIDA_T165. Estado global: **50/425** con segunda pasada semántica completa; **375/425** pendientes. CR **5/117**; NM **37/37**. Validación final independiente y aprobación clínica: **0/425**. La revisión documental no sustituye validación institucional.
