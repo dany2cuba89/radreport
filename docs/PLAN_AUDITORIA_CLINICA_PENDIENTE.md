@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 146 (RM cardíaca de miocarditis: Lake Louise y mapping T1/T2/ECV).
+Última actualización: Tanda 147 (RM cardíaca isquémica: viabilidad y perfusión de estrés).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -17,6 +17,7 @@ El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 15
 
 ## Corregido / revisado
 
+- Tanda 147: revisión externa de RM cardíaca de cardiopatía isquémica/viabilidad y perfusión de estrés frente a SCMR 2022, protocolos SCMR 2020, parámetro ACR y plantilla SCMR Stress Perfusion 2025. Se refuerza LGE por segmentos AHA y transmuralidad, cronología del evento/revascularización y reserva contráctil solo si adquirida; para estrés se documentan hemodinámica/ECG durante todas las fases, fármaco/respuesta/reversión, persistencia y extensión del defecto por 17 segmentos, comparación con reposo/LGE solo si adquiridos y diferenciación de artefactos. Prueba de regresión ampliada. Sin cambio de conteo.
 - Tanda 146: revisión externa de RM cardíaca de miocarditis frente a ACC 2024, SCMR y criterios Lake Louise revisados. Se exige documentar hematocrito/tiempo/método si se calcula ECV; referencias locales validadas por campo/equipo/secuencia y control de calidad de mapas; se explicitan pericarditis/derrame y disfunción ventricular como criterios de apoyo; un solo dominio T1 o T2 se describe con menor especificidad, sin afirmar que cumple el criterio combinado. Prueba de regresión añadida. Sin cambio de conteo.
 - Tanda 145: auditoría semántica externa de las tres plantillas de RM prostática. Se confirma separación de mpMRI diagnóstica PI-RADS v2.1, mapeo prebiopsia y vigilancia activa PRECISE v2. Se refuerza el informe diagnóstico con sector, serie/imagen, tamaño y extensión extracapsular; la vigilancia activa ahora exige PI-QUAL ≥4 para PRECISE 1–5 (si insuficiente, X), comparación basal + RM inmediatamente previa, medición en T2, mapa visual si disponible y puntuación global máxima por lesión. Pruebas de regresión ampliadas. Sin cambio de conteo.
 - Tanda 144: revisión semántica de las tres plantillas PET/PT contra EANM/SNMMI v3.0 para FDG tumoral, EANM/SNMMI v2.0 para infección/inflamación y ACR–ACNM–SNMMI para DOTATATE. Se confirman separadas las indicaciones oncológica e infeccioso-inflamatoria y SSTR como PET, no NM/SPECT. Se añade cautela explícita: SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables; la comparación seriada exige documentar trazador, intervalo, equipo/reconstrucción y método. Prueba de regresión añadida; sin cambio de conteo.
