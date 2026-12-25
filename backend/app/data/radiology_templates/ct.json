@@ -2405,7 +2405,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000002",
     "body_part": "ARTICULACIÓN / PRÓTESIS",
     "version": "1.0",
-    "description": "Evaluación de complicaciones óseas y mecánicas de una prótesis articular ya implantada; separada de la planificación preoperatoria de una articulación nativa.",
+    "description": "TC sin contraste de una articulación protésica para caracterizar complicación ósea/mecánica (osteólisis, aflojamiento, desgaste, fractura periprotésica) cuando radiografías son insuficientes. No es cribado ni excluye infección periprotésica.",
     "defaults": {},
     "sections": [
       {
@@ -2413,7 +2413,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de la articulación protésica [especificar articulación y lateralidad], habitualmente sin contraste IV. Registrar cobertura, posición, parámetros de adquisición, reconstrucciones multiplanares y algoritmo de reducción de artefacto metálico utilizado (si disponible). Comparar con estudios previos cuando existan. El contraste IV no es rutinario para valorar aflojamiento/osteólisis; si se investiga infección o complicación de partes blandas, justificar y describir protocolo específico.",
+        "placeholder": "TC de [articulación y lado] sin contraste IV, con cortes finos y reconstrucciones multiplanares alineadas al componente. Registrar tipo de prótesis si conocido, fecha de cirugía, indicación, cobertura, parámetros, artefacto metálico y técnica de reducción (si disponible). Radiografías suelen ser la imagen inicial; indicar si TC se realiza por hallazgo radiográfico, trauma, planificación o duda de complicación. Contraste no rutinario para aflojamiento/osteólisis.",
         "order": 0
       },
       {
@@ -2421,7 +2421,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir tipo y componentes protésicos identificables, orientación/alineación, posición y relación con referencias óseas. Evaluar líneas radiolúcidas, osteólisis, migración, hundimiento, fractura periprotésica, luxación/subluxación, heterotopia ósea y signos de desgaste o complicación mecánica que sean realmente evaluables. Describir stock óseo y tejidos blandos solo dentro de las limitaciones por artefacto. No afirmar ausencia de infección ni integridad de tejidos blandos si el protocolo no permite evaluarlos.",
+        "placeholder": "Describir componentes y orientación/alineación, interfaz hueso-prótesis/cemento, líneas radiolúcidas (localización y extensión), osteólisis, desgaste, migración/hundimiento, fractura periprotésica (clasificación solo si articulación y sistema aplicable), luxación/subluxación, osificación heterotópica y stock óseo. Comparar con estudios previos para progresión. Evaluar tejidos blandos solo en la medida permitida por artefacto. No excluir infección por TC simple ni afirmar estabilidad por ausencia de un signo aislado.",
         "order": 1
       },
       {
@@ -2429,7 +2429,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Concluir si existen signos de complicación mecánica u ósea, especificando componente y localización (aflojamiento, osteólisis, migración, fractura periprotésica, luxación u osificación heterotópica). Señalar limitaciones por artefacto y cualquier comparación temporal disponible. No declarar estabilidad definitiva basándose solo en ausencia de un signo aislado.",
+        "placeholder": "Concluir complicación ósea/mecánica demostrada, componente y localización; describir cambio respecto a previos. Si no hay hallazgo, limitar conclusión a ausencia de complicación visible en TC, no estabilidad funcional ni ausencia de infección.",
         "order": 2
       },
       {
@@ -2437,7 +2437,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Para sospecha de infección periprotésica, recomendar evaluación clínica/laboratorio y aspiración guiada según contexto; MRI/medicina nuclear pueden ser apropiadas según articulación y protocolo. No indicar cirugía ni seguimiento automático. Hallazgo de fractura/luxación aguda relevante requiere comunicación.",
         "order": 3
       }
     ],
@@ -2453,7 +2453,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000003",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "TC dedicada de órbitas sin contraste para trauma orbitario, fractura, cuerpo extraño radiopaco o lesión ósea; el campo limitado no sustituye TC maxilofacial si se sospechan lesiones faciales adicionales.",
+    "description": "TC de órbitas sin contraste para trauma orbitario directo, fractura, cuerpo extraño radiopaco o lesión ósea. TC maxilofacial se prefiere cuando se sospechan lesiones faciales adicionales; no excluye lesión del globo ocular.",
     "defaults": {},
     "sections": [
       {
@@ -2461,7 +2461,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de órbitas sin contraste IV, cortes finos con reconstrucciones axiales, coronales y sagitales en ventanas ósea y de partes blandas. Registrar lateralidad/síntoma, cobertura, artefactos y limitaciones. En trauma directo orbitario puede ser suficiente el campo orbitario; ampliar a TC maxilofacial si el mecanismo o la exploración sugieren lesiones faciales adicionales.",
+        "placeholder": "TC de órbitas sin contraste IV, cortes finos y reconstrucciones axial/coronal/sagital en ventanas ósea y de partes blandas. Registrar mecanismo, lado/síntomas, cobertura, artefactos y limitaciones. Campo orbitario para trauma directo localizado; ampliar a TC maxilofacial si mecanismo/examen sugiere lesiones faciales múltiples. No solicitar fases pre y postcontraste rutinarias.",
         "order": 0
       },
       {
@@ -2469,7 +2469,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Globos oculares: contorno, posición, cristalino y contenido visible [ ]; paredes orbitarias y canal óptico [fractura, desplazamiento, fragmentos]; músculos extraoculares [integridad, atrapamiento]; nervios ópticos [solo si evaluables]; grasa intra/extraconal [ ]; hematoma retrobulbar/subperióstico [ ]; cuerpo extraño radiopaco [localización]; enfisema orbitario [ ]. Describir lado, dimensiones y efecto de masa. No excluir lesión de tejidos blandos no evaluables ni extensión facial fuera del campo.",
+        "placeholder": "Describir globos (contorno, posición, deformidad evidente), cristalinos, paredes orbitarias, ápice/canal óptico, músculos extraoculares y posible atrapamiento, grasa intra/extraconal, hematoma retrobulbar/subperióstico, enfisema y cuerpo extraño radiopaco con localización. Describir fractura, desplazamiento y herniación. TC no excluye lesión del globo, cuerpo extraño no radiopaco ni lesión del nervio óptico; correlación oftalmológica si sospecha clínica.",
         "order": 1
       },
       {
@@ -2477,7 +2477,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de órbitas: [sin lesión ósea aguda ni complicación orbitaria identificable / fractura de ... / cuerpo extraño ... / hematoma ... / atrapamiento ... / estudio limitado]. Indicar lado, extensión y compromiso del contenido orbitario.",
+        "placeholder": "Concluir por lado: fractura y extensión/desplazamiento, atrapamiento, cuerpo extraño, hematoma/enfisema u otra complicación visible. Diferenciar ausencia de fractura de ausencia de lesión ocular. Señalar cobertura limitada.",
         "order": 2
       },
       {
@@ -2485,7 +2485,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante atrapamiento muscular, lesión del globo, hematoma retrobulbar con compromiso o lesión del canal óptico, comunicar según circuito urgente. Si se sospechan lesiones maxilares/mandibulares/nasales adicionales, completar con TC maxilofacial; no inferir lesiones intracraneales.",
+        "placeholder": "Lesión del globo sospechada, atrapamiento, hematoma con efecto de masa o compromiso del canal óptico requieren comunicación urgente y evaluación oftalmológica. Si sospecha de cuerpo extraño metálico intraocular, no recomendar MRI hasta excluirlo. Completar TC maxilofacial si trauma facial asociado.",
         "order": 3
       }
     ],
@@ -2501,7 +2501,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000004",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "TC contrastada dedicada a infección/inflamación orbitaria o masa; elige TC maxilofacial si el foco o extensión probable rebasa el campo orbitario.",
+    "description": "TC de órbitas con contraste IV para sospecha de celulitis orbitaria, absceso o masa. MRI puede complementar para tejidos blandos, ápice, nervio óptico o extensión intracraneal.",
     "defaults": {},
     "sections": [
       {
@@ -2509,7 +2509,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de órbitas con contraste yodado IV, adquisición postcontraste en fase adecuada a la sospecha de infección/inflamación o masa; cortes finos y reconstrucciones multiplanares. Registrar cobertura, calidad de realce, artefactos y limitaciones. No realizar fases pre y postcontraste de rutina si no existe indicación específica.",
+        "placeholder": "TC de órbitas con contraste yodado IV, cortes finos y reconstrucciones multiplanares en fase postcontraste adecuada. Registrar indicación, cobertura de órbitas y senos incluidos, calidad de realce, función renal/contraindicaciones según protocolo, artefactos y limitaciones. No realizar fases pre y postcontraste de rutina. Considerar MRI sin y con contraste cuando sea factible y la pregunta requiera tejidos blandos/complicación intracraneal.",
         "order": 0
       },
       {
@@ -2517,7 +2517,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Compartimentos preseptal, postseptal, intraconal y extraconal; grasa orbitaria, músculos extraoculares, glándula lagrimal, nervios ópticos y ápice orbitario [según evaluabilidad]. Describir celulitis/flemón, colección/absceso con dimensiones y realce periférico, masa y patrón de realce, proptosis, erosión ósea y extensión a senos adyacentes. Valorar vena oftálmica superior y seno cavernoso solo si la cobertura y opacificación permiten hacerlo. No declarar ausencia de extensión fuera del campo.",
+        "placeholder": "Describir compartimentos preseptal, postseptal, intraconal/extraconal, grasa, músculos, glándula lagrimal, nervio óptico/ápice si evaluables; celulitis/flemón, colección con dimensiones y realce periférico, proptosis, erosión ósea y senos paranasales incluidos. Valorar vena oftálmica superior/seno cavernoso solo si opacificación y cobertura son adecuadas; CTV/MRV si sospecha trombosis venosa. No declarar libre extensión intracraneal si no fue evaluada.",
         "order": 1
       },
       {
@@ -2525,7 +2525,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de órbitas contrastada: [sin signos de infección orbitaria / celulitis preseptal / celulitis postseptal / absceso ... / masa ... / estudio limitado]. Precisar lado, compartimento, extensión y complicaciones demostradas.",
+        "placeholder": "Concluir lado, compartimento y extensión de infección, presencia/tamaño de absceso, masa y complicaciones demostradas. Distinguir preseptal de postseptal; indicar segmentos/territorios no evaluables.",
         "order": 2
       },
       {
@@ -2533,7 +2533,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si el origen o extensión incluye maxilar, dentición o espacios faciales fuera del campo orbitario, completar con TC maxilofacial contrastada. Considerar RM para mejor caracterización de tejidos blandos o extensión intracraneal según contexto. Comunicar de inmediato absceso, compromiso del ápice o trombosis venosa sospechada.",
+        "placeholder": "Comunicar urgentemente absceso, compromiso del ápice/nervio óptico, trombosis venosa sospechada o extensión intracraneal. MRI puede ser necesaria para extensión intracraneal, nervio óptico o tejidos blandos. Ampliar a TC maxilofacial contrastada si foco/alcance facial rebasa cobertura.",
         "order": 3
       }
     ],
@@ -2549,7 +2549,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000005",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "TC dedicada de hombro sin contraste para caracterización de fractura proximal humeral, glenoidea o escapular y planificación ósea seleccionada. No es estudio inicial rutinario del dolor agudo ni sustituye RM/US para manguito rotador.",
+    "description": "TC de hombro sin contraste para caracterización de fractura proximal humeral, glenoidea o escapular, fractura oculta seleccionada y planificación ósea. Radiografía es la imagen inicial habitual; TC no evalúa adecuadamente manguito rotador/labrum.",
     "defaults": {},
     "sections": [
       {
@@ -2557,7 +2557,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de hombro [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones axial, coronal y sagital alineadas con escápula/húmero; 3D opcional para fractura compleja. Registrar cobertura real de clavícula, escápula y húmero proximal, inmovilización, artefactos y comparación.",
+        "placeholder": "TC de hombro [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones multiplanares alineadas con escápula/húmero; 3D solo si ayuda a planificar fractura compleja. Registrar indicación y radiografías previas, cobertura real (clavícula, escápula, húmero proximal), posición, inmovilización y artefactos. No usar como estudio inicial rutinario del dolor agudo.",
         "order": 0
       },
       {
@@ -2565,7 +2565,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cabeza y cuello humeral, tuberosidades, metáfisis, diáfisis proximal, glenoides, cuello/cuerpo escapular y acromion según cobertura. Describir trazos, fragmentos, desplazamiento, angulación, impactación, extensión articular y superficie glenoidea; congruencia glenohumeral, luxación/subluxación y cuerpos libres. No inferir lesión de manguito o labrum por CT ni informar estructuras fuera del campo.",
+        "placeholder": "Describir cabeza/cuello y tuberosidades humerales, glenoides, cuello/cuerpo escapular y acromion según cobertura; trazos, fragmentos, desplazamiento, angulación, impactación, extensión articular y escalón. Evaluar congruencia glenohumeral, luxación/subluxación y cuerpos libres. Clasificar solo cuando la anatomía y proyecciones permiten. No inferir integridad de manguito, labrum ni ligamentos.",
         "order": 1
       },
       {
@@ -2573,7 +2573,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de hombro: [sin fractura ósea aguda / fractura proximal humeral ... / fractura glenoidea o escapular ... / luxación ... / estudio limitado], con desplazamiento y compromiso articular descritos.",
+        "placeholder": "Concluir presencia, localización y patrón de fractura, desplazamiento/compromiso articular y luxación asociada. Si no hay fractura, limitarse a estructuras incluidas y calidad diagnóstica.",
         "order": 2
       },
       {
@@ -2581,7 +2581,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son la evaluación inicial habitual; TC se reserva para fractura compleja, hallazgo radiográfico positivo/indeterminado o planificación ósea. RM/US para lesión tendinosa/ligamentaria según sospecha. No emitir conducta terapéutica automática.",
+        "placeholder": "Radiografías son la evaluación inicial. TC sin contraste si fractura radiográfica necesita caracterización, planificación ósea o sospecha persistente de fractura oculta; MRI puede ser alternativa para fractura oculta y es preferible para lesión tendinosa/labral; US/MRI según pregunta del manguito. No emitir conducta terapéutica automática.",
         "order": 3
       }
     ],
@@ -2597,7 +2597,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000006",
     "body_part": "CODO",
     "version": "1.0",
-    "description": "TC dedicada de codo sin contraste para caracterización de fractura compleja u oculta tras radiografías normales/indeterminadas; no es estudio inicial de rutina para todo dolor de codo.",
+    "description": "TC de codo sin contraste para caracterizar fractura compleja u oculta tras radiografías normales/indeterminadas. Radiografías son iniciales; MRI/US para lesiones tendinosas o ligamentosas.",
     "defaults": {},
     "sections": [
       {
@@ -2605,7 +2605,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de codo [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones multiplanares orientadas a articulación; 3D opcional en fractura compleja. Registrar cobertura de húmero distal, radio/cúbito proximal, posición, férula y artefactos.",
+        "placeholder": "TC de codo [derecho/izquierdo] sin contraste IV, cortes finos y reconstrucciones multiplanares orientadas a la articulación; 3D opcional en fractura compleja. Registrar indicación, radiografías previas, cobertura de húmero distal y radio/cúbito proximal, posición/férula y artefactos. No es estudio inicial de rutina.",
         "order": 0
       },
       {
@@ -2613,7 +2613,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Húmero distal (capitellum, tróclea, epicóndilos), cabeza/cuello radial, coronoides, olécranon y escotadura troclear. Describir fracturas, fragmentación, desplazamiento, extensión intraarticular, escalón, congruencia ulnohumeral/radiocapitelar, luxación, cuerpos libres y derrame/lipohemartrosis si visible. No inferir integridad ligamentaria o tendinosa.",
+        "placeholder": "Describir húmero distal (capitellum, tróclea, epicóndilos), cabeza/cuello radial, coronoides, olécranon y escotadura troclear. Detallar fracturas, fragmentación, desplazamiento, extensión intraarticular, escalón, congruencia ulnohumeral/radiocapitelar, luxación, cuerpos libres y derrame/lipohemartrosis si visible. No inferir integridad ligamentaria/tendinosa ni descartar lesión osteocondral si artefactos limitan.",
         "order": 1
       },
       {
@@ -2621,7 +2621,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de codo: [sin fractura identificable / fractura de ... con ... / fragmento osteocondral ... / incongruencia o luxación ... / estudio limitado].",
+        "placeholder": "Concluir localización y patrón de fractura, desplazamiento, compromiso articular, fragmento osteocondral, incongruencia/luxación o limitaciones. No declarar normalidad de tejidos blandos por TC.",
         "order": 2
       },
       {
@@ -2629,7 +2629,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías constituyen la evaluación inicial. Considerar TC sin contraste si sospecha de fractura persiste con radiografías normales/indeterminadas o se requiere caracterización ósea; RM/US si la pregunta principal es tendón o ligamento. No recomendar cirugía automáticamente.",
+        "placeholder": "Radiografías constituyen la evaluación inicial. TC sin contraste si radiografías positivas requieren caracterización o sospecha de fractura persiste con radiografías normales/indeterminadas; repetición radiográfica o MRI pueden ser apropiadas según escenario. MRI/US para tendón/ligamento. No recomendar cirugía automáticamente.",
         "order": 3
       }
     ],
