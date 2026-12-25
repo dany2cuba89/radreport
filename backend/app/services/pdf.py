@@ -7,6 +7,7 @@ from weasyprint import HTML, CSS
 from jinja2 import Environment, BaseLoader
 
 from app.models import Study, StudyStatus, Modality, User, Patient, Template
+from app.services.template_catalog import get_builtin_template
 
 
 PDF_TEMPLATE = """
