@@ -5,14 +5,14 @@
     "id": "79fe2c44-0d74-4436-ada6-882a2c77bd3a",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Ecografía de abdomen completo (hígado, vesícula, vías biliares, páncreas, bazo, riñones, aorta, vejiga)",
+    "description": "Ecografía abdominal completa con evaluación de hígado, vesícula/vías biliares, páncreas, bazo, ambos riñones y aorta abdominal/VCI en la medida técnicamente posible. La vejiga y pelvis no forman parte obligatoria de todos los protocolos abdominales; incluirlas cuando estén solicitadas o el protocolo local lo contemple. No sustituye Doppler vascular dedicado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía abdominal completa en planos longitudinal/transversal; ayuno [ ]; transductor [ ]; limitaciones por gas/habitus [ ]; órganos realmente evaluados [hígado, vesícula/vías biliares, páncreas, bazo, riñones, aorta/VCI, vejiga si solicitada].",
+        "placeholder": "Ecografía abdominal completa; preparación/ayuno [ ]; transductor [ ]; posición y maniobras [ ]; limitaciones por gas/habitus [ ]. Documentar evaluación de hígado, vesícula/vía biliar, páncreas, bazo, ambos riñones y aorta abdominal/VCI; vejiga/pelvis solo si solicitadas o incluidas en protocolo. Registrar qué órganos/segmentos se visualizaron adecuadamente y cuáles no.",
         "order": 0
       },
       {
@@ -20,7 +20,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado: tamaño, contorno, ecogenicidad y lesiones; vesícula/vía biliar: pared, litiasis, colédoco; páncreas: segmentos visualizados y conducto; bazo: dimensiones y parénquima; riñones: tamaño, parénquima y sistema colector; aorta/VCI solo si visualizadas. Vejiga solo si incluida. Útero/ovarios o próstata no se consideran parte del protocolo abdominal completo estándar; documentar por separado si se amplía la exploración.",
+        "placeholder": "Hígado: tamaño, contorno, ecogenicidad, lesiones y vasos visibles [ ]. Vesícula/vía biliar: pared, contenido, litiasis, colédoco [ ]. Páncreas: cabeza, cuerpo, cola, conducto y segmentos no visualizados [ ]. Bazo: dimensiones y parénquima [ ]. Riñones derecho/izquierdo: longitud máxima, cortical, ecogenicidad, seno, sistema colector, lesiones [ ]. Aorta: segmentos proximal/medio/distal y diámetro si evaluado; VCI [ ]. Vejiga solo si incluida [ ]. Documentar líquido libre/pleural si evaluado. No declarar normalidad de órganos o segmentos no visualizados; pelvis ginecológica/prostática requiere estudio específico.",
         "order": 1
       },
       {
@@ -28,7 +28,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía abdominal completa: [hallazgos por órgano / sin alteración significativa en órganos adecuadamente visualizados / estudio limitado].",
+        "placeholder": "Ecografía abdominal completa: hallazgos por órgano [ ]; órganos no visualizados/estudio limitado [ ]. Evitar conclusión global de normalidad si no se completaron los componentes del examen.",
         "order": 2
       },
       {
@@ -43,25 +43,8 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía abdominal completa en planos longitudinal/transversal; ayuno [ ]; transductor [ ]; limitaciones por gas/habitus [ ]; órganos realmente evaluados [hígado, vesícula/vías biliares, páncreas, bazo, riñones, aorta/VCI, vejiga si solicitada]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: tamaño, contorno, ecogenicidad y lesiones; vesícula/vía biliar: pared, litiasis, colédoco; páncreas: segmentos visualizados y conducto; bazo: dimensiones y parénquima; riñones: tamaño, parénquima y sistema colector; aorta/VCI solo si visualizadas. Vejiga solo si incluida. Útero/ovarios o próstata no se consideran parte del protocolo abdominal completo estándar; documentar por separado si se amplía la exploración."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía abdominal completa: [hallazgos por órgano / sin alteración significativa en órganos adecuadamente visualizados / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con síntomas y pruebas de laboratorio. Ecografía pélvica o prostática debe solicitarse/documentarse como evaluación adicional cuando corresponda; no inferir normalidad de órganos no visualizados."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Abdominal Superior (Hígado, VB, Páncreas, Bazo)",
@@ -69,14 +52,14 @@
     "id": "b4707649-dbb5-4bfe-867c-23ec649e0f6b",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Ecografía de abdomen superior",
+    "description": "Ecografía dirigida del abdomen superior (hígado, vesícula y vía biliar, páncreas y bazo). No equivale a ecografía abdominal completa: no incluye evaluación renal bilateral, aorta/VCI ni vejiga como componentes sistemáticos.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de abdomen superior en ayuno [ ]; transductor convexo; posición [ ]; limitaciones por gas/habitus [ ]; órganos y segmentos visualizados [hígado, vesícula, vía biliar, páncreas, bazo]. Doppler portal solo si solicitado y adquirido.",
+        "placeholder": "Ecografía de abdomen superior; ayuno [ ]; transductor [ ]; posición/maniobras [ ]; limitaciones por gas/habitus [ ]. Cobertura: hígado, vesícula/vía biliar, páncreas y bazo. Doppler portal solo si solicitado/adquirido. Documentar segmentos no visualizados. Riñones, aorta/VCI y vejiga no forman parte de este protocolo dirigido.",
         "order": 0
       },
       {
@@ -84,7 +67,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado: tamaño/contorno/ecogenicidad/lesiones. Vesícula: pared/contenido/litiasis; colédoco [medición y nivel]. Páncreas: segmentos visualizados, conducto y lesiones. Bazo: dimensiones y parénquima. Vena porta: permeabilidad/dirección/velocidad únicamente si se realizó Doppler; no inferir flujo hepatópeto por ecografía B-mode. Documentar estructuras no visualizadas.",
+        "placeholder": "Hígado: tamaño/contorno/ecogenicidad/lesiones y vasos [ ]. Vesícula: pared/contenido/litiasis; colédoco [diámetro, nivel y segmento visible]. Páncreas: cabeza/cuerpo/cola, conducto y lesiones [ ]. Bazo: dimensiones/parénquima/lesiones [ ]. Vena porta: permeabilidad/dirección/velocidad solo si Doppler realizado; no inferir flujo hepatópeto por B-mode. Documentar estructuras no visualizadas.",
         "order": 1
       },
       {
@@ -92,7 +75,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía abdominal superior: [hallazgos por órgano / sin alteración significativa en órganos visualizados / estudio limitado].",
+        "placeholder": "Ecografía de abdomen superior: [hallazgos por órgano / sin alteración significativa en órganos visualizados / estudio limitado]. Aclarar que no se realizó evaluación abdominal completa si no se incluyeron riñones y aorta/VCI.",
         "order": 2
       },
       {
@@ -107,25 +90,8 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía de abdomen superior en ayuno [ ]; transductor convexo; posición [ ]; limitaciones por gas/habitus [ ]; órganos y segmentos visualizados [hígado, vesícula, vía biliar, páncreas, bazo]. Doppler portal solo si solicitado y adquirido."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: tamaño/contorno/ecogenicidad/lesiones. Vesícula: pared/contenido/litiasis; colédoco [medición y nivel]. Páncreas: segmentos visualizados, conducto y lesiones. Bazo: dimensiones y parénquima. Vena porta: permeabilidad/dirección/velocidad únicamente si se realizó Doppler; no inferir flujo hepatópeto por ecografía B-mode. Documentar estructuras no visualizadas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía abdominal superior: [hallazgos por órgano / sin alteración significativa en órganos visualizados / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si se requiere evaluación vascular portal, realizar Doppler hepático dedicado. Correlacionar dilatación biliar o lesión focal con pruebas de laboratorio e imagen adicional según indicación."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía de Bazo (Tamaño, Parénquima, Lesiones)",
@@ -140,7 +106,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de bazo en planos longitudinal y transversal; posición [supino/decúbito lateral]; mediciones [longitud, ancho, espesor/volumen si calculado]; Doppler del hilio/vena esplénica [si indicado]; comparación previa [ ].",
+        "placeholder": "Ecografía dirigida del bazo en planos longitudinal y transversal; posición [supino/decúbito lateral]; transductor [ ]; medir longitud máxima y dimensiones adicionales si indicadas, documentando plano y método; Doppler del hilio/vena esplénica solo si indicado; comparación previa [ ].",
         "order": 0
       },
       {
@@ -148,7 +114,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Bazo: dimensiones por planos y método; contorno/cápsula; ecotextura; lesiones focales [localización/tamaño/ecogenicidad/vascularidad]; bazo accesorio [ ]; hilio y vena esplénica [calibre/permeabilidad/flujo]; líquido periesplénico [ ]. Interpretar tamaño según edad, talla, sexo, embarazo y contexto clínico; no aplicar índice de área fijo universal.",
+        "placeholder": "Bazo: longitud máxima y dimensiones adicionales [ ], plano/método [ ]; contorno/cápsula/ecotextura [ ]; lesiones focales [localización, tamaño, ecogenicidad, márgenes, vascularidad Doppler si adquirida]; bazo accesorio [ ]; hilio/vena esplénica [calibre, permeabilidad, flujo solo si Doppler]; líquido periesplénico [ ]. Interpretar tamaño con edad, talla, sexo, embarazo y contexto; no usar índice de área fijo universal ni umbral aislado.",
         "order": 1
       },
       {
@@ -164,32 +130,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si esplenomegalia, correlacionar con datos clínicos, hematológicos y hepáticos. Caracterización de lesión focal con TC/RM/CEUS según contexto; no recomendar seguimiento por tamaño aislado sin estratificación clínica.",
+        "placeholder": "Esplenomegalia: correlacionar con contexto clínico, hematológico y hepático. Lesión focal indeterminada: caracterización con CEUS, TC o RM según contexto clínico y disponibilidad; no fijar seguimiento ni biopsia por tamaño aislado. Alteración vascular relevante: evaluación dirigida según clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía de bazo en planos longitudinal y transversal; posición [supino/decúbito lateral]; mediciones [longitud, ancho, espesor/volumen si calculado]; Doppler del hilio/vena esplénica [si indicado]; comparación previa [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Bazo: dimensiones por planos y método; contorno/cápsula; ecotextura; lesiones focales [localización/tamaño/ecogenicidad/vascularidad]; bazo accesorio [ ]; hilio y vena esplénica [calibre/permeabilidad/flujo]; líquido periesplénico [ ]. Interpretar tamaño según edad, talla, sexo, embarazo y contexto clínico; no aplicar índice de área fijo universal."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía esplénica: [tamaño dentro de contexto esperado / esplenomegalia / lesión focal / alteración vascular / líquido periesplénico / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Si esplenomegalia, correlacionar con datos clínicos, hematológicos y hepáticos. Caracterización de lesión focal con TC/RM/CEUS según contexto; no recomendar seguimiento por tamaño aislado sin estratificación clínica."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Musculoesquelética de Cadera (Adulto)",
@@ -197,14 +146,14 @@
     "id": "3ba683fb-3c1d-4f14-b453-2d8e95d2fb03",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Estudio musculoesquelético de cadera adulta: receso anterior, iliopsoas, recto femoral, glúteos, bursa trocantérica e inserciones isquiotibiales. No es un protocolo de nervio ciático; ante sospecha de neuropatía ciática se utiliza el estudio neuromuscular dedicado, con las limitaciones de visualización del segmento intrapélvico.",
+    "description": "Ecografía musculoesquelética de cadera adulta por regiones anterior, medial, lateral y posterior, con exploración dinámica según síntomas. Incluye evaluación selectiva del nervio ciático en su trayecto glúteo/proximal posterior si se solicita o está indicado; no permite excluir patología del segmento intrapélvico.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia y convexa según profundidad. Evaluación anterior (receso, iliopsoas, recto femoral), lateral (glúteos y bursa trocantérica), posterior (isquiotibiales y región glútea) y dinámica según síntomas. Registrar limitaciones y comparación contralateral cuando sea útil. La evaluación del nervio ciático no forma parte del protocolo MSK y requiere estudio neuromuscular dirigido.",
+        "placeholder": "Transductor lineal de mayor frecuencia que permita penetración adecuada; convexo si profundidad lo exige. Evaluación anterior (receso articular, iliopsoas, recto femoral), medial (aductores, pubis/sínfisis y recto abdominal distal), lateral (glúteos, bursa trocantérica, banda iliotibial/TFL) y posterior (isquiotibiales, región glútea y nervio ciático si indicado). Estudio dinámico con maniobra sintomática para resalte. Registrar lado, región clínica, comparación y limitaciones.",
         "order": 0
       },
       {
@@ -212,7 +161,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Receso anterior: derrame/sinovitis y medición si se realiza. Iliopsoas y recto femoral: tendones, bursas y signos de rotura/tendinopatía. Región lateral: glúteo medio/menor, bursa trocantérica y snapping dinámico si explorado. Región posterior: tendones isquiotibiales y bursas. Describir localización, tamaño, vascularidad y limitaciones. Nervio ciático no evaluado sistemáticamente en este protocolo.",
+        "placeholder": "Anterior: derrame/sinovitis en receso, labrum anterior si visible, iliopsoas/tendón/bursa, recto femoral [ ]. Medial: aductores y entesis, pubis/sínfisis, aponeurosis y recto abdominal distal [ ]. Lateral: glúteo medio/menor/mayor, bursa trocantérica, banda iliotibial/TFL y resalte dinámico [ ]. Posterior: tendones isquiotibiales/bursa isquiática, glúteos y nervio ciático en segmento evaluado [calibre, ecotextura, fascículos, movilidad/dolor]; especificar límites de seguimiento. Describir roturas, tendinosis, colecciones, masas, vascularidad y limitaciones. No excluir lesión proximal/intrapélvica del ciático por evaluación periférica normal.",
         "order": 1
       },
       {
@@ -220,7 +169,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos musculoesqueléticos de cadera [normal / tendinopatía / rotura / bursitis / derrame / sinovitis / resalte dinámico], especificando lado y estructura.",
+        "placeholder": "Hallazgos por región y estructura [ ]; lado [ ]; lesión tendinosa/bursal/articular/neuromuscular [ ]; resalte dinámico [ ]; limitaciones [ ]. Precisar si el nervio ciático fue evaluado y qué segmento.",
         "order": 2
       },
       {
@@ -235,7 +184,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Cadera Infantil (Displasia del Desarrollo — Graf y Estabilidad Dinámica)",
@@ -250,7 +199,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar edad cronológica y corregida, sexo, presentación podálica, antecedentes familiares, examen físico e indicación; consignar tratamiento ortopédico si existe. Para Graf, paciente en decúbito lateral, cadera en posición neutra y plano coronal estándar reproducible con ilion recto, techo acetabular, labrum y punto de transición cartilaginoso identificables. Obtener imágenes independientes de ambas caderas, medir ángulo alfa y beta sobre plano técnicamente válido y clasificar según edad y criterios Graf. Añadir evaluación dinámica en plano apropiado con maniobra de estrés suave y documentada si está indicada; no confundir maniobras clínicas de Barlow/Ortolani con medición estática Graf. En lactantes mayores con osificación avanzada, valorar si la ecografía sigue siendo adecuada o si corresponde radiografía.",
+        "placeholder": "Registrar edad cronológica y corregida, sexo, presentación podálica, antecedentes familiares, examen físico, indicación y tratamiento ortopédico. Examinar ambas caderas. Graf: decúbito lateral o supino, plano coronal estándar reproducible con línea ilíaca recta, labrum y transición ilion-cartílago trirradiado; cadera en neutro fisiológico. Medir ángulo alfa y clasificar según edad y criterios Graf; beta si se utiliza. Añadir plano transversal con cadera flexionada ~90° y evaluación en reposo y estrés suave (Barlow); reducibilidad con abducción/rotación externa (Ortolani) si indicada. Omitir estrés en arnés/férula salvo solicitud. Si osificación avanzada, valorar radiografía.",
         "order": 0
       },
       {
@@ -258,7 +207,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cadera derecha: calidad/plano [ ], alfa [ ]°, beta [ ]° si medible, tipo Graf [ ], subgrupo IIa+/IIa− según edad [ ], centrado de cabeza [ ], labrum [ ], techo óseo/cartilaginoso [ ]. Cadera izquierda: mismos parámetros [ ]. Evaluación dinámica [no realizada/estable/inestabilidad con estrés suave], dirección del desplazamiento [ ], reproducibilidad [ ]. Cobertura femoral [ ] solo si se midió mediante método definido, sin mezclarla con los ángulos Graf. Edad al examen [ ], edad corregida [ ], factores de riesgo [ ], limitaciones [ ].",
+        "placeholder": "Derecha: plano/calidad [ ], alfa [ ]°, beta [ ]° si medido, tipo Graf/subtipo [ ], centrado/posición de cabeza [ ], labrum/techo óseo-cartilaginoso [ ], estabilidad dinámica [ ]. Izquierda: mismos parámetros [ ]. Documentar desplazamiento con estrés, dirección y reducibilidad [ ]; maniobras realizadas/omitidas y motivo [ ]. Edad al examen [ ], edad corregida [ ], factores de riesgo [ ], tratamiento/arnés [ ], limitaciones [ ]. Ángulo alfa normalmente ≥60° en cadera madura; tipo IIa y subgrupos dependen de edad, no clasificar sin plano estándar válido.",
         "order": 1
       },
       {
@@ -266,7 +215,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Clasificación morfológica Graf por lado [ ]. Estabilidad dinámica [ ]. Diferenciar inmadurez fisiológica dependiente de edad de displasia persistente; no asignar tipo Graf si el plano no cumple criterios técnicos o la edad/ossificación limita la clasificación. No concluir estabilidad solo por una medición estática ni displasia solo por maniobra clínica.",
+        "placeholder": "Clasificación Graf por lado [ ], morfología y centrado [ ], estabilidad dinámica [ ], reducibilidad [ ], limitaciones [ ]. Diferenciar inmadurez fisiológica dependiente de edad de displasia; no asignar tipo Graf si plano inválido. No concluir estabilidad solo por medición estática ni displasia por maniobra clínica aislada.",
         "order": 2
       },
       {
@@ -274,14 +223,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "El cribado ecográfico suele diferirse hasta alrededor de las 6 semanas para reducir falsos positivos por inmadurez fisiológica, salvo examen físico anormal u otra indicación clínica. La elección entre control ecográfico, radiografía y valoración ortopédica depende de edad, clasificación completa, estabilidad y protocolo local. No indicar arnés, tratamiento ni intervalos automáticos desde el informe; derivar con prontitud si hay luxación o inestabilidad significativa.",
+        "placeholder": "En lactantes sin hallazgo clínico anormal, la ecografía suele diferirse hasta alrededor de las 6 semanas por laxitud/inmadurez fisiológica; si exploración física anormal, no retrasar la evaluación indicada. Ecografía es apropiada en lactantes pequeños; con osificación avanzada y especialmente ≥6 meses, radiografía suele ser preferible. Control/derivación depende de clasificación completa, estabilidad, edad y protocolo ortopédico. No indicar arnés ni intervalos automáticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma Fetal para Evaluación Anatómica de Cardiopatía Congénita",
