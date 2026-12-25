@@ -6,14 +6,14 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **418**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 76; NM 37; PT 3; US 106.
+- Plantillas oficiales distribuidas: **420**, todas activas.
+- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 78; NM 37; PT 3; US 106.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **418**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **418**.
+- UUID únicos: **420**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **420**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 418 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 420 plantillas sigue en curso.
 
 ## Corregido / revisado
 
@@ -22,7 +22,7 @@ El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 15
 - Tanda 145: auditoría semántica externa de las tres plantillas de RM prostática. Se confirma separación de mpMRI diagnóstica PI-RADS v2.1, mapeo prebiopsia y vigilancia activa PRECISE v2. Se refuerza el informe diagnóstico con sector, serie/imagen, tamaño y extensión extracapsular; la vigilancia activa ahora exige PI-QUAL ≥4 para PRECISE 1–5 (si insuficiente, X), comparación basal + RM inmediatamente previa, medición en T2, mapa visual si disponible y puntuación global máxima por lesión. Pruebas de regresión ampliadas. Sin cambio de conteo.
 - Tanda 144: revisión semántica de las tres plantillas PET/PT contra EANM/SNMMI v3.0 para FDG tumoral, EANM/SNMMI v2.0 para infección/inflamación y ACR–ACNM–SNMMI para DOTATATE. Se confirman separadas las indicaciones oncológica e infeccioso-inflamatoria y SSTR como PET, no NM/SPECT. Se añade cautela explícita: SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables; la comparación seriada exige documentar trazador, intervalo, equipo/reconstrucción y método. Prueba de regresión añadida; sin cambio de conteo.
 - Tanda 143: revisión de cinco usos de Doppler transcraneal que no deben compartir una plantilla indiferenciada: estudio hemodinámico general, vigilancia de vasoespasmo post-HSA, monitorización de señales microembólicas, prueba de shunt derecha-izquierda con microburbujas y cribado pediátrico de ictus en drepanocitosis. Se comprueba que el TCD de shunt no diagnostica/localiza por sí solo PFO, que la ausencia de MES solo se limita al vaso/ventana/tiempo monitorizados, que el vasoespasmo no equivale a DCI y que TAMMV no se intercambia con TAMX ni con PSV entre técnicas de cribado falciforme. Cotejo AHA/ASA 2023, ASH 2020, ACR Practice Parameter TCD y estándares de neurosonología. Prueba de regresión ampliada; sin cambio de conteo.
-- Tanda 140 (comprobación histórica completada): se recuperaron las tres definiciones NM inmediatamente anteriores a la reclasificación. Las dos entradas FDG (oncológica e infección/inflamación) eran duplicaciones de modalidad, no dos indicaciones que debieran fusionarse: ambas siguen como plantillas PT distintas, con cuatro secciones propias y contenido clínico específico. La entrada SSTR-DOTATATE se conserva en PT; su definición anterior coincide en contenido con la canónica al excluir los metadatos de modalidad/territorio. La viabilidad miocárdica perfusión/18F-FDG permanece en NM y separada de ambos PET FDG. Se añadió regresión para proteger estas tres fronteras clínicas y las cuatro secciones. Totales verificados desde los ocho JSON: NM 37, PT 3, 418 activas.
+- Tanda 140 (comprobación histórica completada): se recuperaron las tres definiciones NM inmediatamente anteriores a la reclasificación. Las dos entradas FDG (oncológica e infección/inflamación) eran duplicaciones de modalidad, no dos indicaciones que debieran fusionarse: ambas siguen como plantillas PT distintas, con cuatro secciones propias y contenido clínico específico. La entrada SSTR-DOTATATE se conserva en PT; su definición anterior coincide en contenido con la canónica al excluir los metadatos de modalidad/territorio. La viabilidad miocárdica perfusión/18F-FDG permanece en NM y separada de ambos PET FDG. Se añadió regresión para proteger estas tres fronteras clínicas y las cuatro secciones. Totales verificados desde los ocho JSON: NM 37, PT 3, 420 activas.
 - Tanda 139: se diferencian explícitamente TC craneal sin contraste, postcontraste IV de fase única y adquisición simple+postcontraste. Se renombra la plantilla postcontraste para evitar que se interprete como doble fase. Las dos variantes contrastadas quedan limitadas a indicaciones seleccionadas; no se presentan como estudio rutinario inicial de trauma/ictus. Cotejo con ACR–ASNR–SPR CT Head Practice Parameter y ACR Appropriateness Criteria. Sin cambio de conteo.
 
 
@@ -158,9 +158,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 418 definiciones, 418 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 420 definiciones, 420 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 418 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 420 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
