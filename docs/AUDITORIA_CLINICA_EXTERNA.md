@@ -2118,3 +2118,27 @@ Se revisaron dos plantillas US con umbrales fijos que podían convertir medicion
 3. **SoR/BMUS Guidelines for Professional Ultrasound Practice.** Describe técnica ecográfica del bazo y señala la variabilidad demográfica de las dimensiones. https://www.sor.org/getmedia/d4920fb9-043c-47a0-b425-d3545aea73b0/SoR-and-BMUS-guidelines-2022-7th-Ed-docx
 
 **Límites:** la elastografía no equivale a histología; los umbrales se aplican solo a la técnica, dispositivo y etiología para los que fueron validados. El tamaño del bazo no debe clasificarse con un índice fijo aislado.
+
+## Tanda 80 — separación urológica y corrección de escaneogramas
+
+Se revisaron siete UUID CR pendientes y se corrigieron protocolos que mezclaban objetivos de adquisición o presentaban hallazgos de un estudio diferente:
+
+- **Cistouretrografía miccional (VCUG)** `ca505a56-2d59-4ce7-94b2-029638d9df97`: se delimitó a llenado vesical, fase miccional, reflujo vesicoureteral y uretra visible durante la micción. Se retiró la equivalencia implícita con la cistografía retrógrada de llenado.
+- **Cistografía retrógrada (llenado vesical)** `d9e8f7a6-b5c4-4321-9876-5a4b3c2d1e0f`: nueva plantilla independiente para distensión retrógrada activa y evaluación de fuga vesical, extravasación intraperitoneal/extraperitoneal y fístula. UUID comprobado contra las ocho modalidades antes de incorporarlo.
+- **Uretrografía retrógrada (RUG)** `0bb8b701-3cc2-430c-adc8-7a610597c40c`: se eliminó el término anterógrada del título y se separó la evaluación retrógrada de uretra de la fase miccional/VCUG. Se añadieron límites sobre segmentos no opacificados y la precaución de evitar instrumentación uretral ciega si se sospecha trauma.
+- **Fistulografía/sinografía** `06c3d27d-87a5-45ad-a4e9-ac47e37c0f70`: se conservó como una familia técnica común porque ambas usan canulación del orificio cutáneo e instilación fluoroscópica; el texto ahora exige distinguir el trayecto fistuloso con comunicación del seno ciego, y documentar estudios no concluyentes. No se fuerza una separación artificial de técnicas equivalentes.
+- **Scanogram de miembros inferiores** `a201d5f4-bf87-4ab1-ad4e-a75e99519675`: se reemplazó el placeholder genérico de radiografía de extremidad por medición de longitud, método, puntos de referencia y alineación mecánica cuando la adquisición en carga lo permite.
+- **Radiografía de columna completa** `50db81bc-5a0b-4bc2-ad0d-0d93ad4cd9f1`: se eliminó la mezcla con discrepancia de longitud de miembros y survey óseo. Ahora se limita a escoliosis/deformidad, Cobb y balance coronal/sagital según las imágenes adquiridas.
+- **DXA multisitio histórica** `be9bf3cb-d580-48d4-9ccf-c95410149bae`: retirada del selector por mezclar DXA con ultrasonido cuantitativo y sitios/ROIs no intercambiables. Se conservan las plantillas específicas de DXA central, DXA con VFA/TBS y QUS de calcáneo.
+
+### Fuentes externas contrastadas
+
+1. **ACR–SAR Practice Parameter for the Performance of Adult Cystography and Urethrography.** Distingue las indicaciones y técnicas de cistografía y uretrografía; describe evaluación uretral por micción tras llenado vesical o por inyección retrógrada y la necesidad de distensión retrógrada activa para valorar fuga vesical. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=78
+2. **AUA Urotrauma Guideline.** Recomienda cistografía retrógrada en escenarios seleccionados de sospecha de lesión vesical y uretrografía retrógrada ante sangre en meato tras trauma pélvico; advierte contra cateterización diagnóstica previa en sospecha de lesión uretral. https://www.auanet.org/documents/education/clinical-guidance/Urotrauma.pdf
+3. **ISCD Official Adult Positions 2023.** QUS clínicamente validado para manejo de osteoporosis se limita al calcáneo; no debe usarse para monitorizar respuesta al tratamiento ni equipararse a DXA central. La clasificación OMS por T-score solo aplica a sitios y modalidades DXA validados. https://iscd.org/official-positions-2023/
+4. **ACR–ASSR–SPR–SSR Practice Parameter for Spine Radiography.** Describe la adquisición de columna completa en bipedestación para deformidad espinal y mediciones de alineación; el scanogram de longitud de miembros es un objetivo radiográfico distinto. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=152
+5. **RadiologyInfo — Fistulogram/Sinogram.** Diferencia fístula (comunicación entre estructuras) de seno (trayecto que termina en un orificio), aunque ambos se evalúan mediante instilación de contraste y fluoroscopia. https://www.radiologyinfo.org/en/info/fistulogram-sinogram
+6. **Guide to lower extremity radiologic measurements.** Describe la radiografía de miembro completo en carga y el scanogram segmentario como métodos para medir longitud y alineación de miembros inferiores. https://pmc.ncbi.nlm.nih.gov/articles/PMC13369436/
+
+**Límites:** la VCUG solo permite informar los segmentos uretrales realmente opacificados durante la micción; la RUG no demuestra por sí sola reflujo ni evalúa adecuadamente la uretra posterior si no se opacifica. La cistografía negativa no excluye fuga si la distensión fue insuficiente. QUS no se convierte en DXA por reportar T-scores. Las mediciones de scanogram dependen de técnica, carga, rotación y calibración; no se emiten recomendaciones quirúrgicas automáticas.
+
