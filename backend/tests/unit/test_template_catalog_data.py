@@ -1379,3 +1379,30 @@ def test_tanda_155_nuclear_cardiology_uses_2026_stress_and_amyloidosis_safeguard
     assert "no retrasar la biopsia tisular" in recommendations
     assert "historia familiar" in recommendations
     assert "asesoramiento genético" in recommendations
+
+
+def test_tanda_156_pulmonary_scintigraphy_respects_2026_vq_standards():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    planar = by_id["e5a34f2d-ff6b-441f-a165-5b4c4fef095c"]
+    spect_ct = by_id["a5fe6c5c-422e-4c69-a00d-bd5f7042fb3d"]
+    perfusion_only = by_id["276a9c64-f2cc-4843-b186-462a3dd806d4"]
+
+    planar_technique = planar["sections"][0]["placeholder"].lower()
+    planar_impression = planar["sections"][2]["placeholder"].lower()
+    assert "technegas suele preferirse" in planar_technique
+    assert "interrupción de lactancia" in planar_technique
+    assert "pioPED ii/pisa-ped" in planar_impression
+    assert "único defecto subsegmentario" in planar_impression
+    assert "no considerarlo suficiente" in planar_impression
+
+    spect_impression = spect_ct["sections"][2]["placeholder"].lower()
+    assert "criterios eanm" in spect_impression
+    assert "único mismatch subsegmentario" in spect_impression
+    assert "no alcanza el umbral diagnóstico" in spect_impression
+
+    q_technique = perfusion_only["sections"][0]["placeholder"].lower()
+    q_impression = perfusion_only["sections"][2]["placeholder"].lower()
+    assert "embarazo/pediatría" in q_technique
+    assert "riesgo de transmisión aérea" in q_technique
+    assert "pisaped o pioped ii modificado" in q_impression
+    assert "no clasificar como mismatch" in q_impression
