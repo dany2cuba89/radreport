@@ -200,6 +200,21 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** la fase y cobertura dependen de estabilidad, mecanismo y lesión sospechada; no se fuerza un protocolo multifásico universal ni se asigna grado de lesión sin criterios suficientes.
 
+## Tanda 125 — Protocolos de TC craneal y vascular cerebral (CT)
+
+**Alcance:** siete plantillas revisadas: TC sin contraste, TC postcontraste, TC simple + postcontraste, TC de perfusión (CTP), TC espectral, angio-TC arterial del círculo de Willis y venografía-TC (CTV).
+
+**Resultado:** se corrigió la descripción de `b74a6a9a-115d-4f28-9f39-d799e1580c8b`: representa adquisición postcontraste IV y no debe sugerir que una fase simple fue realizada si no se adquirió. La plantilla `a80b9f54-8323-4010-a535-6babea61cd23` sigue siendo explícitamente pre y postcontraste. La CTA cerebral deja de fijar un espesor de 0,6 mm y pasa a exigir espesor fino/reconstrucciones solapadas ajustadas al territorio y equipo, documentando bolus tracking/test bolus y opacificación. CTP, CTA y CTV se mantienen separadas: perfusión tisular dinámica, circulación arterial y circulación venosa, respectivamente. La TC espectral no se confunde con perfusión ni sustituye angiografía.
+
+**Fuentes externas contrastadas:**
+1. ACR–ASNR–SPR — *Practice Parameter for the Performance of Computed Tomography Angiography (CTA) of the Head and Neck*: adquisición arterial con temporización individualizada (bolus tracking/test bolus), espesor de sección de 1,5 mm o menos según territorio, reconstrucciones solapadas y cobertura dirigida; describe retardo venoso específico para CTV. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=72&ReleaseId=2
+2. ACR–ASNR–SPR — *Practice Parameter for the Performance of CT Perfusion in Neuroradiologic Imaging*: CTP es una adquisición dinámica para perfusión tisular; parámetros de dosis y cobertura dependen del escáner y del protocolo validado. https://www.asnr.org/wp-content/uploads/2019/06/CT-Perfusion-1.pdf
+3. AHA/ASA — *2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke*: NCCT para excluir hemorragia; CTA vascular para identificar oclusión de gran vaso; CTP o RM de perfusión en escenarios seleccionados para selección de reperfusión, sin retrasar tratamiento cuando no es necesaria. https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000513
+
+**Prueba de no regresión:** confirma separación NCCT/postcontraste/pre-post/CTP/DECT/CTA/CTV, evita inferir fase simple no adquirida y bloquea parámetros CTA fijos no respaldados por protocolo local.
+
+**Límite:** CTP no determina por sí sola elegibilidad terapéutica; CTA arterial no sustituye CTV; la TC contrastada convencional no excluye trombosis venosa. Los parámetros técnicos se validan por equipo/protocolo.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
