@@ -1883,3 +1883,35 @@ def test_tanda_173_fistula_sialography_hsg_and_shoulder_protocol_guardrails():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+def test_tanda_174_humerus_biopsy_drainage_tips_and_vertebroplasty():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    humerus = by_id["cce02fb9-1044-40f5-97e3-52ecfeb0aa98"]
+    biopsy = by_id["3df016d0-2f95-467b-96e7-73f30cf54f79"]
+    drainage = by_id["a8c9523a-1dc2-46f5-8786-a520052a4c25"]
+    tips = by_id["55956787-9dea-43f5-b29f-2cf33663a1af"]
+    vertebro = by_id["14bfec3a-c0c6-4265-b878-571b09ca8784"]
+    humerus_text = " ".join(s["placeholder"] for s in humerus["sections"]).lower()
+    assert "proyecciones ortogonales" in humerus_text and "articulación glenohumeral y el codo" in humerus_text
+    biopsy_text = " ".join(s["placeholder"] for s in biopsy["sections"]).lower()
+    assert "riesgo hemorrágico" in biopsy_text and "medio de transporte" in biopsy_text
+    assert "no un valor universal" in biopsy["sections"][3]["placeholder"].lower()
+    drainage_text = " ".join(s["placeholder"] for s in drainage["sections"]).lower()
+    assert "posición" in drainage_text and "abscesograma" in drainage_text
+    assert "no aplicar umbral ni plazo fijo universal" in drainage["sections"][3]["placeholder"].lower()
+    tips_text = " ".join(s["placeholder"] for s in tips["sections"]).lower()
+    assert "vena porta principal y vci" in tips_text and "gradiente" in tips_text
+    assert "4–6 semanas" in tips["sections"][3]["placeholder"]
+    assert "doppler anormal aislado no indica revisión" in tips["sections"][3]["placeholder"].lower()
+    vertebro_text = " ".join(s["placeholder"] for s in vertebro["sections"]).lower()
+    assert "fuga extraósea" in vertebro_text and "detener inyección" in vertebro_text
+    assert "dolor, función y calidad de vida" in vertebro["sections"][3]["placeholder"].lower()
+    for item in (humerus, biopsy, drainage, tips, vertebro):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
