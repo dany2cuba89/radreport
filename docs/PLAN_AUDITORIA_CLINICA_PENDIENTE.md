@@ -2,13 +2,13 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 105 (retiro de esplenoportografía histórica y separación de portografía transesplénica moderna).
+Última actualización: Tanda 106 (retiro de CT pélvica genérica para estadificación y delimitación de fase única).
 
 ## Estado global verificado desde los ocho JSON
 
 - Definiciones hardcoded: **561**.
-- Activas: **407**.
-- Inactivas/históricas: **154**.
+- Activas: **406**.
+- Inactivas/históricas: **155**.
 - UUID únicos: **561**; duplicados: **0**.
 - UUID del catálogo con revisión individual documentada: **561**.
 - Pendientes de revisión individual por UUID: **0**.
@@ -19,7 +19,8 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–105 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–106 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 106: se inactiva la plantilla genérica CT pelvis para estadificación oncológica/ginecológica/urológica y se limita la plantilla restante a fase postcontraste única y cobertura declarada, con cotejo ACR.
 - Tanda 105: se inactiva la esplenoportografía diagnóstica histórica por punción esplénica y se crea una plantilla de portografía transesplénica contemporánea para acceso/intervención portal, con guía externa y campos de hemostasia/cierre.
 - Tanda 104: se retira el paraguas de angiografía aorto-ilio-femoro-poplítea y se separa el estudio aortoilíaco del runoff de miembro inferior, con referencias ACC/AHA 2024 y ACR y prueba específica.
 - Tanda 103: se retira la plantilla combinada de linfangiografía y se crean protocolos transpedal e intranodal ecoguiado, con accesos, campos y objetivos separados.
@@ -57,8 +58,8 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 - **CI #31 aprobado** únicamente para el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`; no valida los cambios posteriores.
 - Las ejecuciones #32 y #33 fueron canceladas en el job backend; no se consideran validación completa.
-- Los cambios de las Tandas 97–105 están pendientes de una ejecución completa de CI sobre el HEAD actual.
-- Catálogo en la rama actual: 561 definiciones (407 activas, 154 inactivas), ocho modalidades, UUID únicos y secciones válidas.
+- Los cambios de las Tandas 97–106 están pendientes de una ejecución completa de CI sobre el HEAD actual.
+- Catálogo en la rama actual: 561 definiciones (406 activas, 155 inactivas), ocho modalidades, UUID únicos y secciones válidas.
 - Python compileall: correcto; los controles adicionales del workflow no forman parte del alcance de la auditoría de plantillas.
 - Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
