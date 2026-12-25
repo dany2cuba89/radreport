@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 82.
+Última actualización: Tanda 83.
 
 ## Estado global
 
@@ -10,8 +10,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Activas: **378**.
 - Inactivas/históricas: **144**.
 - UUID únicos: **522**.
-- UUID del catálogo con revisión individual documentada: **440**.
-- Pendientes de revisión individual: **82**.
+- UUID del catálogo con revisión individual documentada: **442**.
+- Pendientes de revisión individual: **80**.
 
 «Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
@@ -19,7 +19,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–82 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–83 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
 - Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
 - Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
@@ -29,6 +29,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Tanda 80: VCUG, cistografía retrógrada y RUG separadas; fistulografía/sinografía delimitadas; escaneogramas corregidos.
 - Tanda 81: retiradas plantillas genéricas/obsoletas; corregidas arteriografía pulmonar, discografía, cráneo y tórax.
 - Tanda 82: 16 paraguas históricos CT/MR/NM/PET revisados como inactivos sustituidos.
+- Tanda 83: PET SSTR y 123I-MIBG revisados; protocolos ya correctos.
 
 ## Pendientes por UUID
 
@@ -82,9 +83,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 ### MR — 0 pendientes
 - Ninguna
 
-### NM — 2 pendientes
-- `f1a0c007-0001-4000-8000-000000000001` — PET/TC de Receptores de Somatostatina (68Ga / 64Cu-DOTATATE)
-- `f1a0c007-0001-4000-8000-000000000002` — Gammagrafía con 123I-MIBG (Feocromocitoma / Paraganglioma / Neuroblastoma)
+### NM — 0 pendientes
+- Ninguna
 
 ### PT — 0 pendientes
 - Ninguna
