@@ -9,10 +9,10 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Plantillas oficiales distribuidas: **411**, todas activas.\n- Distribución actualizada: CR 110; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
 - UUID únicos: **411**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **410**.
+- UUID del catálogo actual con revisión individual documentada: **411**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 410 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 410 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 411 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 411 plantillas sigue en curso.
 
 ## Corregido / revisado\n\n- Tanda 113: se desagrupa el enema opaco que combinaba contraste único y doble contraste. Se crean protocolos separados: el primero contempla opacificación luminal y selección de contraste hidrosoluble ante fuga/perforación, obstrucción/volvulus o contexto posquirúrgico; el segundo exige recubrimiento mucoso con bario de alta densidad, distensión con aire y control de cobertura/calidad por segmentos. Cotejo con ACR Practice Parameter for the Performance of Contrast Enema in Adults y RadiologyInfo/ACR-RSNA. Prueba de no regresión; +1 plantilla CR.
 
@@ -70,7 +70,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
 - Catálogo actual: 411 definiciones, 411 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 410 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 411 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
