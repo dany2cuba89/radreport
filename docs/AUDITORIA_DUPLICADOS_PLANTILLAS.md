@@ -398,3 +398,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Muñeca MSK vs mano MSK:** mantener separadas por anatomía y FOV. La muñeca incluye carpo, compartimentos extensores, flexores/canal carpiano y Guyon; mano incluye metacarpianos/falanges, MCP/IP, poleas y placas volares.
 - **Cervicometría vs ecografía obstétrica de datación/estructural:** mantener separada por pregunta clínica y técnica transvaginal estandarizada; no incorporar la medición de longitud cervical como hallazgo automático en toda ecografía obstétrica.
 - No se justifican splits adicionales ni fusiones.
+
+
+## Triage de agrupaciones y duplicados — Tanda 226
+
+- **Datación CRL 1T vs cribado 11–14 semanas (TN/anatomía):** mantener separadas. La primera establece localización/viabilidad y EDD; la segunda añade evaluación anatómica y cribado específico, que no debe quedar implícito en la plantilla de datación.
+- **Anatomía 2T vs ecografía 3T de crecimiento/bienestar:** mantener separadas por objetivo y criterios. La primera es survey anatómico; la segunda evalúa crecimiento, líquido, placenta y Doppler por indicación.
+- **Gestación múltiple vs singleton:** mantener protocolo dedicado por corionicidad/amnionicidad, identificación estable, discordancia y complicaciones específicas TTTS/TAPS/sFGR.
+- **3D/4D vs ecografía anatómica 2D:** 3D/4D se mantiene como adquisición complementaria, no se fusiona con el protocolo diagnóstico 2D ni se presenta como sustituto.
+- No se justifican splits adicionales ni fusiones.
