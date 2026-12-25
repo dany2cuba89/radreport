@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 418 UUID únicos y activos; los 418 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 418 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 419 UUID únicos y activos; los 419 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 419 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -187,6 +187,18 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 4. British Orthodontic Society — *Orthodontic Radiographs*: lateral cephalometry should be clinically justified and not used to predict facial growth; PA views are selected for facial asymmetry. https://www.bos.org.uk/wp-content/uploads/2022/03/Orthodontic-Radiographs-2016-2.pdf
 
 **Límite:** las proyecciones cefalométricas son bidimensionales y dependientes de trazado/posicionamiento; no predicen crecimiento ni reemplazan evaluación clínica. La radiografía simple de senos no diagnostica etiología bacteriana.
+
+## Tanda 124 — TC abdominopélvica sin contraste y trauma (CT)
+
+**Resultado:** la plantilla `2b33af14-a9ad-49d5-84a3-b1126b2cfa38` se renombró y delimitó a TC de abdomen/pelvis sin contraste para urolitiasis y otras indicaciones seleccionadas; se eliminaron trauma y hemorragia como usos intercambiables. Se creó `5ec0c70c-f899-495e-a4b5-298cad22f917` para TC de abdomen/pelvis en trauma con contraste IV, incluyendo fase portovenosa como base en trauma contuso estable, CTA arterial si se sospecha sangrado/lesión vascular y fase excretora tardía si se sospecha lesión pieloureteral. Se evita contraste oral rutinario y se limita la graduación AAST a casos donde las fases y criterios permiten asignarla. La TC abdominal contrastada de fase única queda explícitamente no traumática.
+
+**Fuentes externas contrastadas:**
+1. ACR — *Appropriateness Criteria: Major Blunt Trauma, Update 2025* (publicación 2026): TC de abdomen/pelvis con contraste IV suele realizarse en fase portovenosa en trauma contuso estable; TC sin contraste tiene sensibilidad inferior para lesiones viscerales/vasculares; CTA arterial se utiliza ante sospecha de sangrado activo y fase tardía ante posible lesión del sistema urinario. https://acsearch.acr.org/docs/3102405/Narrative/
+2. ACR/JACR — *Major Blunt Trauma: Update 2025*: explica que contraste oral no mejora sensibilidad/especificidad en trauma abdominal y puede retrasar diagnóstico. https://www.jacr.org/article/S1546-1440%2826%2900057-8/pdf
+
+**Prueba de no regresión:** verifica que la plantilla sin contraste no se use como protocolo de trauma, que el protocolo de trauma exija contraste IV y documente fase/CTA/delayed según indicación, y que los conteos de CT estén actualizados.
+
+**Límite:** la fase y cobertura dependen de estabilidad, mecanismo y lesión sospechada; no se fuerza un protocolo multifásico universal ni se asigna grado de lesión sin criterios suficientes.
 
 ## Próximas tandas
 
