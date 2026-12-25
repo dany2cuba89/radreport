@@ -257,3 +257,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **mpMRI diagnóstica vs vigilancia activa:** mantener separadas. PI-RADS caracteriza lesiones en sospecha diagnóstica de paciente sin tratamiento radical previo; PRECISE mide cambio radiológico longitudinal en cáncer confirmado bajo vigilancia activa. No asignar PRECISE al estudio inicial.
 - **PI-QUAL v2:** escala de 1–3; no existe umbral ≥4. En vigilancia activa, calidad no diagnóstica no debe forzarse a PRECISE 1–5: registrar PRECISE X/no puntuable según calidad.
 - **Defaults ocultos:** se eliminó el objeto `defaults` de la plantilla de masa profunda pélvica; se mantiene la regla global de no prellenar hallazgos normales ni procedimientos no realizados.
+
+
+## Triage de agrupaciones y duplicados — Tanda 211
+
+- **Estadificación rectal basal vs restadificación post-neoadyuvante:** se mantienen separadas; la segunda requiere evaluación de respuesta y comparación temporal, no se resuelve con cT basal.
+- **RM renal sólida vs quística:** se mantiene una plantilla renal común porque comparten la adquisición anatómica renal y pueden coexistir en un mismo estudio; Bosniak v2019 es un subapartado exclusivo de lesión quística caracterizada y no una categoría aplicable a masa sólida.
+- **RM rodilla sin contraste vs con contraste IV:** no se crea plantilla gemela por el contraste aislado. La RM convencional de rodilla suele realizarse sin contraste; el gadolinio se reserva para preguntas específicas. Artro-RM directa sí es un procedimiento diferente, pero no se crea entrada nueva en esta tanda sin comprobar que el catálogo carece de plantilla dedicada.
+- **RM hipófisis con dinámica vs sin dinámica:** una plantilla dedicada puede cubrir ambas variantes de adquisición según la indicación. Dinámica no es obligatoria para toda patología selar; no se duplica el catálogo por una secuencia opcional.
+- **Masa nasosinusal vs rinosinusitis no complicada:** no fusionar. La RM se reserva aquí para masa, extensión de tejidos blandos/perineural/orbitaria/intracraneal y complicaciones; TC es complementaria para hueso.
+- **Defaults eliminados:** rodilla (normalidad meniscal/ligamentaria/cartilaginosa y manejo automático), hipófisis y cavidad nasosinusal (técnica/hallazgos/conclusiones/recomendaciones prellenados).
