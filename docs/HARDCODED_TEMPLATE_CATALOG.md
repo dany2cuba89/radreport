@@ -54,8 +54,8 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 ## Estado de auditoría clínica
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-En la última actualización de la PR, 325 UUID únicos aparecen en la documentación de
-revisión individual y quedan 177 de 506 por cotejar. El contador representa UUID con
+En la última actualización de la PR, 335 UUID únicos aparecen en la documentación de
+revisión individual y quedan 171 de 506 por cotejar. El contador representa UUID con
 mención individual en la auditoría, no número de ediciones ni una certificación global.
 La integración en código no equivale a validación clínica.
 
