@@ -6,14 +6,14 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 ## Estado global verificado desde los ocho JSON
 
-- Definiciones hardcoded: **562**.
-- Activas: **407**.
-- Inactivas/históricas: **155**.
-- UUID únicos: **562**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **562**.
+- Definiciones hardcoded: **565**.
+- Activas: **409**.
+- Inactivas/históricas: **156**.
+- UUID únicos: **565**; duplicados: **0**.
+- UUID del catálogo con revisión individual documentada: **565**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
+El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 409 plantillas activas sigue en curso y no se considera completada por el mero hecho de que cada UUID tenga una entrada documental.
 
 ## Corregido / revisado
 
