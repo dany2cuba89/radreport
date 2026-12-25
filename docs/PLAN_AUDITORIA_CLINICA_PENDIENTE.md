@@ -292,3 +292,15 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Cefalometría lateral y PA: se mantienen como plantillas distintas; la lateral se reserva para discrepancias sagitales seleccionadas, sin predicción de crecimiento. La PA se reserva para asimetría/transversal; CBCT de baja dosis es preferida cuando la pregunta tridimensional lo justifica y la PA es alternativa cuando CBCT no está disponible.
 - Fuentes: ACR Low Back Pain (https://acsearch.acr.org/docs/69483/narrative/); ACR Rib Fractures (https://acsearch.acr.org/docs/69450/Narrative/); ACR Head Trauma (https://acsearch.acr.org/docs/69481/Narrative); ADA/AAOMR, *Patient selection for dental radiography and cone-beam computed tomography: Clinical recommendations* (https://pmc.ncbi.nlm.nih.gov/articles/PMC13580382/); revisión sobre numeración de vértebras transicionales lumbosacras (https://pmc.ncbi.nlm.nih.gov/articles/PMC7964015/).
 - Los cinco UUID se marcan REVISADA_Y_CORREGIDA_T169. Validación final independiente y aprobación clínica permanecen en **0/425**. Se añade prueba de regresión T169, aún no declarada ejecutada.
+
+
+### Actualización tras Tanda 170 (2026-12-25)
+- Segunda pasada semántica completa: **75/425**; pendientes: **350/425**.
+- CR: **30/117** completadas; **87/117** pendientes.
+- Unión craneocervical: se limita a preguntas óseas/alineación seleccionadas; no se utiliza como cribado de trauma cervical ni para descartar lesión ligamentaria/neural. En trauma con criterios clínicos positivos, TC sin contraste es la modalidad inicial preferida; RM para lesión medular/ligamentaria.
+- Dedo(s): se exige identificar cada dedo y articulaciones incluidas; radiografía es inicial en trauma, y si es negativa/equívoca con sospecha persistente se contempla repetición a 10–14 días o TC/RM según lesión.
+- DXA central: se corrigen reglas de T-score/Z-score, sitios diagnósticos, exclusión vertebral y comparación por LSC; se impide usar ROI no válida o recomendar tratamiento automáticamente.
+- DXA+VFA/TBS: se documentan indicaciones y evaluación visual de VFA, edad/rango válido de TBS, artefactos y prohibición de usar TBS aisladamente o monitorizar su cambio rutinariamente.
+- QUS calcáneo: se aclara que el calcáneo es el sitio QUS clínicamente validado; QUS no equivale a DXA central ni la sustituye para decisiones terapéuticas.
+- Fuentes: ACR Acute Spinal Trauma 2024 (https://acsearch.acr.org/docs/69359/Narrative/); ACR Acute Hand and Wrist Trauma (https://acsearch.acr.org/docs/69418/Narrative); ISCD Official Adult Positions 2023 (https://iscd.org/official-positions-2023/); ISCD Adult DXA Sample Report 2025 (https://iscd.org/wp-content/uploads/2025/03/US-ADULT-DXA-SAMPLE-REPORT-2025.pdf).
+- Los cinco UUID se marcan REVISADA_Y_CORREGIDA_T170. Validación final independiente y aprobación clínica permanecen en **0/425**. Se añade prueba de regresión T170, aún no declarada ejecutada.
