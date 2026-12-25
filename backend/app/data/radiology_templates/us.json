@@ -2126,25 +2126,25 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-24T00:00:00"
   },
   {
-    "name": "Ecografía de Partes Blandas (Región [Especificar])",
+    "name": "Ecografía de Masa Superficial de Partes Blandas",
     "modality": "US",
     "id": "27450fa5-f446-486f-bda2-d98c8141d96b",
     "body_part": "PARTES BLANDAS",
     "version": "1.0",
-    "description": "Ecografía de partes blandas/musculoesquelética",
+    "description": "Caracterización ecográfica inicial de una masa palpable superficial; no sustituye protocolos dedicados de hernia, colección/absceso, hematoma, cuerpo extraño o ganglión.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía focal de partes blandas de [región] con transductor lineal de alta frecuencia y transductor de menor frecuencia si la lesión es profunda; barrido en dos planos de piel, tejido subcutáneo, fascia, músculos y estructuras neurovasculares relevantes. Correlacionar con el punto palpable o sintomático; Doppler y maniobras dinámicas (compresión, contracción o Valsalva) según sospecha clínica.",
+        "placeholder": "Ecografía dirigida al punto palpable/sintomático [región y lado], con transductor lineal de alta frecuencia y menor frecuencia si la lesión es profunda. Barrido en planos ortogonales; documentar relación con fascia profunda, músculo, tendones, articulaciones y paquete neurovascular. Evaluar compresibilidad, movilidad y vascularidad Doppler cuando proceda. Registrar limitaciones y estructuras no evaluadas.",
         "order": 0
       },
       {
@@ -2152,7 +2152,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Región [ ]: lesión/alteración [tipo] de [ ] x [ ] x [ ] mm, plano de origen [ ], profundidad [ ], composición/ecogenicidad [ ], márgenes [ ], vascularidad [ ], relación con fascia, tendones, músculo y paquete neurovascular [ ]. Si hernia, documentar defecto, contenido y cambios con maniobra dinámica. Si colección, describir contenido, tabiques y extensión. Si cuerpo extraño, localización, orientación y reacción periférica. Limitaciones [ ].",
+        "placeholder": "Masa en [región/lado], plano [dermis/subcutáneo/superficial a fascia/profundo a fascia/intramuscular], dimensiones en tres ejes [ ] mm, forma y márgenes [ ], composición [sólida/quística/mixta], ecogenicidad y arquitectura [ ], compresibilidad/movilidad [ ], vascularidad interna y periférica [ ], relación con estructuras vecinas [ ]. Comparación y limitaciones [ ]. No asumir lipoma ni benignidad por localización o ecogenicidad aislada.",
         "order": 1
       },
       {
@@ -2160,7 +2160,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo ecográfico focal en [región]: [descripción morfológica y diagnóstico diferencial razonable], con dimensiones y plano anatómico. Evitar atribuir etiología específica cuando la apariencia no sea diagnóstica.",
+        "placeholder": "Masa superficial de partes blandas en [región/lado], de [ ] mm, con características [describir]. Diagnóstico más probable [ ] / indeterminado; indicar si hay rasgos que requieren caracterización adicional.",
         "order": 2
       },
       {
@@ -2168,14 +2168,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si la lesión es profunda, grande, creciente o indeterminada, integrar con radiografía/RM y valoración especializada según escenario; no establecer benignidad ni seguimiento automático solo por ecografía.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-24T00:00:00"
   },
   {
     "name": "Ecografía de Partes Blandas del Cuello (Masas, Quistes y Ganglios)",
@@ -6274,5 +6274,235 @@
       }
     },
     "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Ecografía de Colección / Absceso de Partes Blandas",
+    "modality": "US",
+    "id": "a1d4f6c8-2b30-4e91-8a72-5c6d7e8f9012",
+    "body_part": "PARTES BLANDAS",
+    "version": "1.0",
+    "description": "Evaluación dirigida de colección superficial o profunda y su extensión; no equivale a una ecografía genérica de masa.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía focal de [región/lado] con transductor lineal de alta frecuencia; usar transductor de menor frecuencia si la colección es profunda. Explorar el área sintomática y tejidos vecinos en dos planos, con compresión suave y Doppler color/power. Registrar trayectos, profundidad y relación con fascia, músculo, articulaciones y estructuras neurovasculares. No realizar compresión dolorosa ni maniobras que comprometan la seguridad.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colección en [sitio/plano], dimensiones [ ] x [ ] x [ ] mm, forma y límites [ ], contenido [anecoico/ecos internos/detritos], tabiques [ ], pared [ ], compresibilidad [ ], extensión/tractos [ ], hiperemia periférica [ ] y vascularidad interna [ ]. Tejido celular subcutáneo/músculo adyacente [ ]. Relación con vasos, nervios, articulación o prótesis [ ]. Limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colección en [región/lado] con características ecográficas [ ], compatible con [colección/absceso en contexto clínico] / indeterminada. Extensión y estructuras vecinas [ ]. La ecografía no determina por sí sola el agente ni confirma etiología infecciosa.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración, datos clínicos y laboratorio. Si se plantea drenaje, la selección de acceso y la seguridad deben valorarse por el equipo tratante; no emitir indicación terapéutica automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía de Hematoma de Partes Blandas",
+    "modality": "US",
+    "id": "b2e5a7d9-3c41-4f02-9b83-6d7e8f901234",
+    "body_part": "PARTES BLANDAS",
+    "version": "1.0",
+    "description": "Evaluación focal de hematoma postraumático o posprocedimiento y sus cambios; requiere correlación temporal y clínica.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía dirigida a [región/lado], registrando trauma/procedimiento y fecha de inicio cuando estén disponibles, anticoagulación u otros factores clínicos pertinentes. Transductor lineal de alta frecuencia; explorar en dos planos y Doppler color/power con ajustes para flujo lento. Documentar plano anatómico, extensión y estructuras vecinas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Alteración/colección en [plano], dimensiones [ ] x [ ] x [ ] mm, ecogenicidad y arquitectura interna [ ], niveles líquido-líquido [ ], márgenes [ ], compresibilidad [ ], relación con fascia/músculo/tendón y estructuras neurovasculares [ ]. Señal Doppler interna/periférica [ ]. Comparación con estudio previo [ ] y limitaciones [ ]. Si hay componente sólido o vascularidad interna, describirlo sin asumir que corresponde a hematoma organizado.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos compatibles con [hematoma en evolución / colección hemática probable / lesión indeterminada] en [región/lado], con extensión [ ]. Señalar rasgos atípicos o limitaciones que impiden caracterización concluyente.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con mecanismo y evolución temporal. Si la lesión aumenta, persiste o presenta componente sólido/vascular o discordancia clínica, considerar caracterización adicional y valoración especializada; no asignar intervalo universal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía para Detección y Localización de Cuerpo Extraño",
+    "modality": "US",
+    "id": "c3f6b8e0-4d52-4013-ac94-7e8f90123456",
+    "body_part": "PARTES BLANDAS",
+    "version": "1.0",
+    "description": "Protocolo focal para localizar cuerpo extraño en tejidos blandos y documentar su relación anatómica.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía del punto de entrada/dolor en [región/lado] con transductor lineal de alta frecuencia, abundante gel y mínima presión; usar menor frecuencia si el objeto es profundo. Barrido en planos longitudinal y transversal, Doppler para estructuras vasculares y evaluación de tejidos circundantes. Registrar orientación del objeto y referencias cutáneas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cuerpo extraño [identificado/no identificado] en [plano], a [ ] mm de la superficie cutánea, dimensiones [ ] mm, orientación [ ], ecogenicidad [ ], sombra acústica posterior/artefacto en cola de cometa [ ], reacción inflamatoria/tejido de granulación/colección adyacente [ ], relación con tendones, nervios, vasos, articulación y hueso [ ]. Número de fragmentos [ ] y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgo [compatible con cuerpo extraño / no se identifica cuerpo extraño ecográficamente] en [región/lado], con localización y relación anatómica descritas. La ausencia de visualización no excluye materiales pequeños, profundos o no detectables por ecografía.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si se requiere extracción, integrar localización y proximidad a estructuras nobles con evaluación clínica y planificación del procedimiento. No recomendar extracción automática ni asumir que todos los materiales son ecográficamente visibles.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Dinámica de Hernia de Pared Abdominal o Región Inguinal",
+    "modality": "US",
+    "id": "d4a7c9f1-5e63-4124-bda5-8f9012345678",
+    "body_part": "PARTES BLANDAS",
+    "version": "1.0",
+    "description": "Evaluación dinámica de defecto herniario, contenido y reducibilidad; diferenciada de la caracterización de masas superficiales.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía dirigida a [pared abdominal/región inguinal/región femoral/otra], lado [ ], en reposo y durante Valsalva/tos; explorar en decúbito y posición erecta si es necesario y tolerado. Transductor lineal de alta resolución; documentar referencias anatómicas, vasos epigástricos inferiores cuando corresponda y limitaciones técnicas.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Defecto de pared en [sitio], dimensiones del cuello en reposo [ ] mm y con maniobra [ ] mm; contenido [grasa/omento/asa/otro], saco [ ], movimiento con Valsalva [ ], reducibilidad [espontánea/manual/no reducible/no evaluable], cambios con posición [ ], relación con vasos epigástricos inferiores y estructuras vecinas [ ]. Dolor provocado [ ]. Si no se demuestra defecto, describir hallazgos alternativos sin diagnosticar hernia.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hernia [tipo y lado, solo si la anatomía permite clasificarla], con defecto [ ] mm, contenido [ ] y reducibilidad [ ]. / No se demuestra hernia en las condiciones del examen. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración física y síntomas. La ausencia de hernia durante un examen técnicamente limitado no la excluye; no establecer urgencia ni conducta quirúrgica automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía de Quiste Ganglionar / Ganglión",
+    "modality": "US",
+    "id": "e5b8d0a2-6f74-4235-ceb6-90123456789a",
+    "body_part": "PARTES BLANDAS",
+    "version": "1.0",
+    "description": "Evaluación dirigida de lesión quística periarticular o relacionada con vaina tendinosa, diferenciada de masa sólida inespecífica.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía focal de [región/articulación/tendón] y lado [ ], con transductor lineal de alta frecuencia. Explorar en planos ortogonales y documentar relación con cápsula articular, ligamento y vaina tendinosa; usar Doppler y compresión suave. Maniobras dinámicas según localización y tolerancia.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lesión [quística/complexa] en [localización], dimensiones [ ] x [ ] x [ ] mm, forma [ ], pared [ ], contenido [anecoico/ecos internos/septos], refuerzo posterior [ ], compresibilidad [ ], vascularidad interna [ ] y periférica [ ]. Cuello o comunicación con articulación/vaina [demostrado/no demostrado/no valorable]. Relación con nervios, vasos y tendones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lesión quística periarticular o de vaina tendinosa [compatible con ganglión / indeterminada], en [sitio/lado], de [ ] mm. Comunicación [ ] si se visualiza. No inferir comunicación no demostrada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas y exploración. Si la lesión es atípica, sólida, vascular o no concluyente, considerar RM u otra caracterización según la pregunta clínica. No recomendar aspiración o cirugía automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
