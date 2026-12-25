@@ -2202,6 +2202,8 @@ def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+    assert ptc["defaults"] == {}
+    for item in (ioc, enteroclysis, svc, ivc):
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
     ptc_text = " ".join(s["placeholder"] for s in ptc["sections"]).lower()
