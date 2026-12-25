@@ -2899,7 +2899,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Apéndice [visualizado completo/parcial/no visualizado]; origen/base y punta [ ]; diámetro externo-externo máximo [mm], pared [mm], compresibilidad [ ], peristalsis [ ], contenido/apendicolito [ ], hiperemia Doppler [ ]. Hallazgos secundarios: grasa periappendicular hiperecogénica, líquido/colección, flemón/absceso, engrosamiento cecal, ganglios, íleo [ ]. Si no visualizado, documentar hallazgos secundarios y región explorada. Diámetro >6 mm aislado no basta sin otros signos; no visualización sin secundarios reduce probabilidad, pero no equivale siempre a exclusión.",
+        "placeholder": "Apéndice [visualizado completo/parcial/no visualizado]; origen/base y punta [ ]; diámetro externo-externo máximo [mm], grosor de pared [mm], compresibilidad [no compresible en apendicitis], peristalsis [ ], contenido/apendicolito [ ], hiperemia Doppler [ ]. Hallazgos secundarios: grasa periappendicular hiperecogénica, líquido/colección, flemón/absceso, engrosamiento cecal, ganglios, íleo [ ]. Si no visualizado, documentar hallazgos secundarios y región explorada. Diámetro >6 mm aislado no basta sin otros signos; no visualización sin secundarios reduce probabilidad, pero no equivale siempre a exclusión.",
         "order": 1
       },
       {
@@ -2907,7 +2907,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía RLQ [positiva para apendicitis / sin signos secundarios con apéndice no visualizado / no concluyente / negativa con apéndice normal completamente visualizado], con diámetro, compresibilidad y signos secundarios [ ]. Complicación [ ]. No declarar apendicitis ni descartarla por un diámetro aislado o por no visualizar el apéndice.",
+        "placeholder": "Ecografía RLQ [positiva para apendicitis / apéndice no visualizado sin signos secundarios (baja probabilidad, no siempre exclusión) / no concluyente / negativa con apéndice normal completamente visualizado], con diámetro, compresibilidad y signos secundarios [ ]. Complicación [ ]. No declarar apendicitis ni descartarla por un diámetro aislado o por no visualizar el apéndice.",
         "order": 2
       },
       {
@@ -2946,7 +2946,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Invaginación [ileocólica/ileorrectal/enteroentérica/ile ileal/otra], localización y extensión; signo en diana/transversal y pseudorriñón/sándwich longitudinal; diámetro externo y longitud [ ]; capas/edema de pared, grasa y vasos mesentéricos incluidos [ ]; ganglios/punto guía (Meckel, duplicación, pólipo/masa) [ ]; peristalsis [ ]; Doppler: flujo mural/mesentérico [ ]; líquido atrapado/peritoneal, engrosamiento, obstrucción proximal, perforación [ ]. Si sospecha de invaginación transitoria de intestino delgado, repetir barrido durante observación para documentar resolución o persistencia; no clasificar solo por tamaño.",
+        "placeholder": "Invaginación [ileocólica/ileorrectal/enteroentérica/ileoileal/otra], localización y extensión; signo en diana/transversal y pseudorriñón/sándwich longitudinal; diámetro externo y longitud [ ]; capas/edema de pared, grasa y vasos mesentéricos incluidos [ ]; ganglios/punto guía (Meckel, duplicación, pólipo/masa) [ ]; peristalsis [ ]; Doppler: flujo mural/mesentérico [ ]; líquido atrapado/peritoneal, engrosamiento, obstrucción proximal, perforación [ ]. Si sospecha de invaginación transitoria de intestino delgado, repetir barrido durante observación para documentar resolución o persistencia; no clasificar solo por tamaño.",
         "order": 1
       },
       {
