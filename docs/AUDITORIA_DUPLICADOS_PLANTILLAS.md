@@ -547,3 +547,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Nervio radial y ramas vs ecografía MSK de codo/muñeca:** mantener separado por rastreo neural del surco espiral, bifurcación y ramas profundas/superficiales; no duplicar el examen articular/tendinoso.
 - **Nervio cutáneo femoral lateral vs ecografía de cadera/plexo lumbar:** mantener separado por trayecto sensitivo focal alrededor de EIAS/ligamento inguinal y variantes; no evalúa raíces ni plexo intrapélvico.
 - No crear plantillas separadas por CSA, nivel de medición o rama si se trata del mismo nervio/procedimiento; se documentan como campos del protocolo anatómico correspondiente.
+
+
+## Triage de agrupaciones y duplicados — Tanda 239
+
+- **Nervio sural vs nervio fibular común/superficial:** mantener separados por trayecto sensitivo posterolateral, relación retromaleolar con safena menor/Aquiles y tamaño/ramificación; no son intercambiables.
+- **Nervio safeno/rama infrapatelar vs nervio femoral o nervio para vasto medial:** mantener focalizado en canal aductor y rama infrapatelar, sin confundir estructuras motoras adyacentes ni duplicar una ecografía general de rodilla.
+- **SIS vs HyCoSy:** mantener separadas. SIS distiende y caracteriza cavidad endometrial con salina; HyCoSy utiliza contraste para documentar paso tubárico y permeabilidad. La SIS no demuestra permeabilidad y HyCoSy puede incluir una fase SIS adicional sin convertir ambos procedimientos en una única plantilla.
+- **MES TCD vs TCD de shunt derecha-izquierda vs vasoespasmo:** mantener separados. MES espontáneas se cuentan durante monitorización prolongada de un vaso; shunt requiere contraste agitado y maniobra de Valsalva; vasoespasmo requiere velocidades/índices seriados y contexto de HSA.
+- No crear variantes por duración, contraste o número de espacios examinados; son parámetros del mismo procedimiento y se documentan en técnica/hallazgos.
