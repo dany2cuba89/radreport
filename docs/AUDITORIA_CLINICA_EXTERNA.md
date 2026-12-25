@@ -1967,3 +1967,39 @@ Los UUID históricos retirados del selector son `22914209-9683-46f6-91a6-19223c9
 3. **ACR Appropriateness Criteria — Suspected Upper Extremity Deep Vein Thrombosis.** La ecografía dúplex es primera línea para venas periféricas; CTV/MRV ayudan a evaluar estructuras centrales o el trayecto completo cuando se requiere; la venografía por catéter se reserva, en general, para situaciones en que se contempla tratamiento. https://pubmed.ncbi.nlm.nih.gov/32370975/
 
 **Límites:** estas plantillas no deben sugerir angiografía/flebografía invasiva como estudio inicial rutinario. Los hallazgos deben restringirse a los vasos realmente cateterizados y opacificados. La recomendación de anticoagulación, trombectomía, angioplastia, ablación o cirugía requiere indicación clínica y decisión del equipo tratante; no se automatiza en la plantilla.
+
+
+## Tanda 74 — Separación de procedimientos contrastados e intervencionismo
+
+La revisión de CR encontró contaminación de placeholders en plantillas que se ofrecían como estudios/procedimientos distintos. La plantilla de procedimientos intervencionistas mezclaba biopsia, drenaje, angiografía, embolización, TACE/TARE, ablación, vertebro/cifoplastia, stents y TIPS; además, las plantillas de biopsia y drenaje duplicadas contenían placeholders copiados de ese paraguas. También se identificaron rutas de colangiografía mezcladas y una plantilla que confundía HSG fluoroscópica con histerosonografía ecográfica.
+
+### Cambios aplicados
+
+- Se retiraron del selector, conservando UUID históricos, tres paraguas intervencionistas: `61824315-e8ff-4483-ae3f-f75b7cc4784d`, `26064e18-c633-4ff7-948b-80a52a31df08` y `0585599f-085f-4256-9035-8842e2db93b1`. Ya existen protocolos dedicados para TIPS, vertebroplastia/cifoplastia, biopsia y drenaje; los tratamientos con Y-90 cuentan con planificación, administración y dosimetría separados en NM.
+- Se retiraron dos duplicados con contaminación de contenido: biopsia `71ac5cd2-5930-44ea-9950-e36e7fab0131` y drenaje `62b42387-6188-4bff-8ad9-91963ff73743`. Se conservan como históricos.
+- Se corrigió la plantilla de TIPS `55956787-9dea-43f5-b29f-2cf33663a1af`: ahora documenta acceso transyugular, trayecto del shunt, presiones y gradiente portosistémico antes/después, resultado y vigilancia; ya no contiene opciones de TACE, TARE o vertebroplastia.
+- Se corrigió la plantilla de vertebroplastia/cifoplastia `14bfec3a-c0c6-4265-b878-571b09ca8784`: niveles, abordaje, guía, balón, cemento, distribución y fuga extraósea; eliminada la lista de procedimientos ajenos.
+- Se retiró del selector la plantilla combinada HSG/histerosonografía `aa516e4e-a312-41d7-af1c-cfab75d0c57d`. Se conserva HSG fluoroscópica `2bd7920e-6fa6-41a0-875e-12eeae8a3793` y se añadieron protocolos ecográficos distintos de SIS y HyCoSy.
+- Se retiraron tres plantillas de colangiografía que mezclaban CPRE, acceso percutáneo y colangiografía intraoperatoria; se añadieron tres protocolos específicos con sus rutas, adquisiciones y objetivos propios.
+
+### Nuevas definiciones
+
+1. **CPRE** — `7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45`: canulación endoscópica, árbol biliar/pancreático realmente opacificado, intervenciones terapéuticas y vigilancia de complicaciones.
+2. **Colangiografía transhepática percutánea (PTC)** — `8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56`: acceso segmentario, obstrucción, fuga, drenaje externo/interno-externo y catéter.
+3. **Colangiografía intraoperatoria** — `9c6a3eb4-7f85-4192-bc43-5e8a0b1c4d67`: anatomía biliar opacificada, variantes relevantes, defectos de repleción, paso duodenal y comunicación inmediata al equipo quirúrgico.
+4. **Histerosonografía con infusión salina (SIS)** — `ad7b4fc5-8e96-42a3-bd54-6f0a1c2e3b45`: cavidad endometrial, pólipos, miomas submucosos y sinequias; no presume permeabilidad tubárica.
+5. **HyCoSy** — `be8c5d06-9fa7-43b4-ce65-7a1b2d3e4f56`: evaluación dinámica ecográfica de permeabilidad tubárica; se diferencia de SIS y de HSG fluoroscópica.
+
+### Fuentes externas contrastadas
+
+1. **ACR–SAR Practice Parameter for Adult Cystography and Urethrography.** Confirma que cistografía y uretrografía tienen objetivos anatómicos/funcionales propios; la uretra puede evaluarse durante micción o mediante inyección retrógrada, y los estudios combinados se seleccionan según indicación. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=78
+2. **EAU Guidelines on Urethral Strictures — Diagnostic Evaluation.** Recomienda uretrografía retrógrada para localizar y medir estenosis; combinarla con VCUG en estenosis casi obliterativas y lesiones uretrales asociadas a fractura pélvica. https://uroweb.org/guidelines/urethral-strictures/chapter/diagnostic-evaluation
+3. **ACR Appropriateness Criteria — Female Infertility.** Considera HSG fluoroscópica y sonohisterografía con contraste tubárico como opciones apropiadas para evaluación de permeabilidad, según escenario clínico. https://acsearch.acr.org/docs/3093336/Narrative
+4. **AIUM/ACR/ACOG/SRU Practice Parameter for Sonohysterography and HyCoSy, 2025 revision (publicado 2026).** SIS evalúa la cavidad endometrial mediante infusión transcervical de solución estéril; HyCoSy evalúa permeabilidad tubárica con medio ecográfico. El documento aborda cada procedimiento por separado. https://pmc.ncbi.nlm.nih.gov/articles/PMC13356369/
+5. **ACR–SIR Practice Parameter for Hysterosalpingography.** HSG evalúa cavidad uterina y trompas mediante contraste yodado bajo fluoroscopia; no es una sonohisterografía. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=139
+6. **SIR Quality Improvement Standards for Percutaneous Cholecystostomy and Percutaneous Transhepatic Biliary Interventions.** Describe PTC como acceso y opacificación percutánea transhepática; PTBD añade manipulación con guía/catéter y drenaje terapéutico. https://www.jvir.org/article/S1051044320305923/pdf
+7. **CIRSE Standards of Practice on Percutaneous Transhepatic Cholangiography, Biliary Drainage and Stenting.** Establece un flujo de trabajo intervencionista específico para PTC, drenaje y stent percutáneo. https://pubmed.ncbi.nlm.nih.gov/34327586/
+8. **ASGE Guideline on Management of Cholangitis.** Distingue la vía endoscópica ERCP de la vía percutánea de drenaje biliar y establece indicaciones clínicas diferentes. https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis
+9. **CIRSE Interventional Radiology Curriculum.** Clasifica biopsia/drenaje, intervenciones hepatopancreatobiliares, vertebroplastia y oncología intervencionista en dominios de procedimiento separados. https://www.cirse.org/wp-content/uploads/2024/09/cirse_IRcurriculum_medical_students_2024_web.pdf
+
+**Límites:** una plantilla de informe no debe prescribir de forma automática tratamiento, embolización, stent, cirugía, antibióticos ni intervalos universales de seguimiento. El contenido debe limitarse a la técnica efectivamente realizada, anatomía opacificada, resultado, complicaciones y plan documentado por el equipo responsable.
