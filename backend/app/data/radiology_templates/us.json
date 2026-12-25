@@ -3907,7 +3907,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lateralidad, motivo clínico, distribución de síntomas, antecedentes de trauma/cirugía y resultados electrodiagnósticos disponibles. Utilizar transductor lineal de alta frecuencia, gel abundante y presión mínima; explorar en eje corto siguiendo el nervio proximal y distalmente (técnica de rastreo), con imágenes longitudinales de los segmentos anormales. Documentar niveles anatómicos exactos, medidas con método reproducible y comparación contralateral cuando aporte valor. Posición lateral o supina con rodilla ligeramente flexionada. Identificar el nervio en la fosa poplítea, seguirlo alrededor de la cabeza y cuello del peroné y hasta su división en ramas fibular superficial y profunda, en la medida técnicamente posible. Explorar el cuello fibular en eje corto y largo, el punto de compresión/trauma y la articulación tibiofibular proximal; valorar estructuras vecinas y comparación contralateral.",
+        "placeholder": "Lateralidad, motivo, distribución de síntomas, trauma/cirugía y electrodiagnóstico [ ]. Transductor lineal alta frecuencia, gel abundante y presión mínima; posición lateral o supina con rodilla levemente flexionada. Identificar nervio fibular común en fosa poplítea y seguir en eje corto alrededor de cabeza/cuello del peroné hasta bifurcación superficial/profunda, con longitudinal en anomalías. Medir CSA en corte transversal verdadero, perpendicular al eje del nervio (evitar sección oblicua por su curvatura alrededor del peroné); registrar nivel exacto y referencias proximal/distal. Explorar articulación tibiofibular proximal y posible comunicación con ganglión; comparar contralateral si útil. Registrar ramas/segmentos no visualizados.",
         "order": 0
       },
       {
@@ -3915,7 +3915,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio fibular común: calibre/área transversal en cuello fibular y niveles de referencia proximal/distal [ ] mm², método y nivel exactos [ ]; ecogenicidad, fascículos, continuidad, aplanamiento/engrosamiento focal, hiperemia [ ]. Sitio y longitud de alteración [ ]. Relación con cabeza/cuello fibular, articulación tibiofibular proximal, quiste/ganglión (incluida posible continuidad articular), cicatriz, fractura, masa o compresión externa [ ]. Ramas superficial y profunda [ ] si evaluables. Músculos del compartimento anterior/lateral: cambios de denervación/atrofia visibles [ ]. Comparación contralateral [ ].",
+        "placeholder": "Nervio fibular común: CSA en cabeza/cuello fibular y referencias proximal/distal [ ] mm², nivel y técnica de corte transversal [ ]; ecogenicidad/fascículos, continuidad, aplanamiento/engrosamiento, hiperemia [ ]. Sitio/longitud de alteración [ ]. Relación con cabeza/cuello, articulación tibiofibular proximal, ganglión (continuidad articular si visible), cicatriz, fractura, masa o compresión [ ]. Ramas superficial/profunda [ ] si evaluables. Músculos de compartimentos anterior/lateral [denervación/atrofia si visible]. Comparación contralateral [ ].",
         "order": 1
       },
       {
@@ -3923,7 +3923,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [sin alteración / compatibles con neuropatía estructural focal] del nervio fibular común en [lado y nivel], con [medidas y características]. Causa compresiva/lesión asociada [ ]. Ramas [ ].",
+        "placeholder": "Hallazgos [sin alteración / compatibles con neuropatía estructural focal] del nervio fibular común en [lado/nivel], con medidas y morfología [ ]. Causa compresiva/lesión asociada [ ]. Ramas [ ]. No asignar severidad funcional ni diagnosticar por CSA aislada; integrar electrodiagnóstico.",
         "order": 2
       },
       {
@@ -3931,14 +3931,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración motora/sensitiva y electrodiagnóstico para localizar y graduar la lesión funcional. Si se identifica masa sólida, extensión profunda o lesión no caracterizada, considerar RM. No diagnosticar neuropatía ni graduar severidad únicamente por una medida aislada; emplear referencias validadas localmente.",
+        "placeholder": "Correlacionar con exploración motora/sensitiva y electrodiagnóstico para localización/grado funcional. Si ganglión con posible origen articular, masa sólida, extensión profunda o lesión no caracterizada, considerar RM. No usar punto de corte de CSA como criterio universal; un corte oblicuo puede sobreestimar el área.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Tibial y Túnel Tarsiano",
@@ -3953,7 +3953,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lateralidad, motivo clínico, distribución de síntomas, antecedentes de trauma/cirugía y resultados electrodiagnósticos disponibles. Utilizar transductor lineal de alta frecuencia, gel abundante y presión mínima; explorar en eje corto siguiendo el nervio proximal y distalmente (técnica de rastreo), con imágenes longitudinales de los segmentos anormales. Documentar niveles anatómicos exactos, medidas con método reproducible y comparación contralateral cuando aporte valor. Paciente en decúbito supino con rotación externa de cadera o prono, según acceso. Identificar el nervio tibial proximal al retináculo flexor, seguirlo en eje corto a través del túnel tarsiano posterior al maléolo medial y distalmente hasta la bifurcación en nervios plantares medial y lateral cuando sea visible. Documentar nivel de medición reproducible, túnel, retináculo y estructuras acompañantes; explorar con Doppler vasos y variantes, evitando compresión excesiva. Maniobras dinámicas solo si la sospecha clínica lo justifica y se documentan.",
+        "placeholder": "Lateralidad, motivo, distribución de síntomas, trauma/cirugía y electrodiagnóstico [ ]. Transductor lineal alta frecuencia, gel abundante y presión mínima. Supino con rotación externa o prono según acceso. Identificar nervio tibial proximal al retináculo flexor, seguir en eje corto por detrás del maléolo medial y distalmente hasta bifurcación plantar si visible; longitudinal en anomalías. Medir CSA en niveles reproducibles proximal, dentro y distal al túnel, trazando dentro del epineuro; documentar método. Evaluar retináculo, vasos y variantes, tendones flexores y masas; Doppler para estructuras vasculares. Maniobras dinámicas solo con indicación clínica, registrando posición.",
         "order": 0
       },
       {
@@ -3961,7 +3961,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio tibial: calibre/área transversal en niveles proximal, dentro y distal al túnel [ ] mm², método y sitio [ ]; patrón fascicular, ecogenicidad, aplanamiento/engrosamiento focal, hiperemia [ ]. Retináculo flexor y espacio del túnel [ ]. Arteria/venas tibiales posteriores y variantes [ ]; tendones flexores, músculo accesorio, varices, ganglión, masa, osteofito o fibrosis [ ]. Nervios plantares medial/lateral y ramas visibles [ ]. Comparación contralateral [ ]. Segmentos no visualizados [ ].",
+        "placeholder": "Nervio tibial: CSA proximal, dentro y distal del túnel [ ] mm², sitio/método [ ]; patrón fascicular, ecogenicidad, aplanamiento/engrosamiento e hiperemia [ ]. Retináculo/espacio del túnel [ ]. Arteria/venas tibiales posteriores y variantes [ ]; tendones flexores, músculo accesorio, varices, ganglión, masa, osteofito/fibrosis [ ]. Nervios plantares medial/lateral [ ]. Comparación contralateral [ ]. Segmentos no visualizados [ ].",
         "order": 1
       },
       {
@@ -3969,7 +3969,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [sin alteración / engrosamiento o cambio focal del nervio tibial] en [lado y nivel], con [medidas]. Causa potencial de compresión [ ]. Ramas plantares [ ]. No inferir síndrome de túnel tarsiano exclusivamente por morfología o medida aislada.",
+        "placeholder": "Hallazgos [sin alteración / engrosamiento o cambio focal del nervio tibial] en [lado/nivel], medidas [ ]. Causa potencial de compresión [ ]. Ramas plantares [ ]. No inferir síndrome de túnel tarsiano por morfología/CSA aislada; correlación clínica y electrodiagnóstica.",
         "order": 2
       },
       {
@@ -3977,14 +3977,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La evidencia disponible no respalda usar ecografía como prueba rutinaria inicial o aislada para diagnosticar síndrome del túnel tarsiano. Considerar el estudio de forma selectiva para valorar anatomía, masas/variantes, localización estructural o como complemento de clínica y electrodiagnóstico. Si hay discordancia, lesión profunda o masa no caracterizada, considerar RM/neurografía por RM. No aplicar umbrales universales de área transversal ni atribuir síntomas a una medida aislada.",
+        "placeholder": "La ecografía no está respaldada como prueba rutinaria inicial o aislada para diagnosticar túnel tarsiano; usar selectivamente para anatomía, masa/variante, localización estructural o guía de intervención, en complemento de clínica y electrodiagnóstico. Si discordancia, lesión profunda o masa no caracterizada, considerar RM/neurografía por RM. No aplicar umbral universal de CSA.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular de Nervios Interdigitales Plantares (Neuroma de Morton)",
@@ -3999,7 +3999,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar espacio(s) sintomático(s), lateralidad, irradiación a dedos, calzado/desencadenantes, cirugía/infiltración previa y punto de máximo dolor. Sonda lineal de alta frecuencia; explorar espacios intermetatarsianos plantares y dorsales en planos longitudinal y transversal, con presión graduada. Realizar compresión mediolateral del antepié (maniobra de Mulder) si es tolerada, correlacionando el hallazgo con síntomas y clic palpable. Comparar espacios adyacentes/contralaterales cuando sea útil.",
+        "placeholder": "Registrar espacio(s) sintomático(s), lateralidad, irradiación a dedos, calzado/desencadenantes, cirugía/infiltración y punto de máximo dolor [ ]. Sonda lineal alta frecuencia; explorar espacios intermetatarsianos dorsales y plantares en planos longitudinal/transversal a nivel de cabezas metatarsianas, presión graduada. Identificar continuidad con nervio digital plantar común y diferenciar lesión plantar de bursa dorsal. Compresión del antepié/Mulder si tolerada, correlacionando desplazamiento plantar de lesión, clic y reproducción de dolor. Comparar espacios adyacentes/contralaterales si útil.",
         "order": 0
       },
       {
@@ -4007,7 +4007,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Espacio intermetatarsiano [1.º/2.º/3.º/4.º], lado [ ]; lesión fusiforme/hipoecoica en continuidad con nervio interdigital [ ], dimensiones en tres ejes [ ] mm, localización respecto a cabezas metatarsianas y ligamento transverso [ ]. Movilidad/desplazamiento plantar con compresión y reproducción de síntomas/clic [ ]. Bursa intermetatarsiana dorsal: [normal/distendida], compresibilidad [ ]. Doppler y otras masas [ ].",
+        "placeholder": "Espacio intermetatarsiano [1.º/2.º/3.º/4.º], lado [ ]; lesión fusiforme/hipoecoica en continuidad con nervio interdigital [ ], tres dimensiones [ ] mm, localización respecto a cabezas metatarsianas/ligamento transverso [ ]. Desplazamiento plantar con compresión/Mulder [ ] y reproducción de síntomas/clic [ ]. Bursa dorsal [normal/distendida], compresibilidad y relación con nervio [ ]. Doppler/otras masas [ ].",
         "order": 1
       },
       {
@@ -4015,7 +4015,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [sin lesión / compatibles con neuroma interdigital] en espacio [ ] del pie [ ], de [ ] mm. Bursa intermetatarsiana [ ]. Correlación con síntomas provocados [ ].",
+        "placeholder": "Hallazgos [sin lesión / compatibles con neuroma interdigital] en espacio [ ] del pie [ ], dimensiones [ ]. Bursa intermetatarsiana [ ]. Signo dinámico/síntomas [ ]. Un neuroma morfológico puede ser incidental; correlacionar con el espacio doloroso y no atribuir síntomas por tamaño aislado.",
         "order": 2
       },
       {
@@ -4023,14 +4023,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Diferenciar neuroma de Morton de bursitis intermetatarsiana y correlacionar con clínica; un hallazgo estructural aislado puede ser incidental. Considerar RM si ecografía no concluyente, lesión atípica o discordancia clínico-radiológica. No recomendar tratamiento automáticamente.",
+        "placeholder": "Diferenciar neuroma de Morton de bursitis intermetatarsiana (dorsal al nervio y típicamente compresible) y correlacionar con clínica; un hallazgo estructural aislado puede ser incidental. Considerar RM si ecografía no concluyente, lesión atípica o discordancia. No recomendar infiltración/cirugía automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Radial y sus Ramas (Interóseo Posterior y Rama Superficial)",
@@ -4045,7 +4045,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lado, síntomas motores/sensitivos, nivel clínico sospechado, traumatismo, fractura humeral, cirugía, compresión prolongada, procedimientos y electrodiagnóstico. Transductor lineal de alta frecuencia; paciente con brazo accesible y codo flexionado según segmento. Identificar el nervio radial en brazo proximal/medio y seguirlo en eje corto alrededor del húmero y surco espiral, hacia el tabique intermuscular lateral y región anterior del codo. Documentar bifurcación en rama superficial sensitiva y rama profunda motora; seguir la rama profunda hacia el supinador y arcada de Frohse, y la superficial bajo braquiorradial junto a arteria radial hasta antebrazo distal/tabaquera anatómica cuando sea visible. Rastreo en eje corto, confirmación longitudinal de anomalías, maniobras dinámicas si indicadas; registrar segmentos no visualizados y comparar lado contralateral cuando aporte valor.",
+        "placeholder": "Lado, síntomas motores/sensitivos, nivel sospechado, trauma/fractura humeral, cirugía/compresión prolongada y electrodiagnóstico [ ]. Transductor lineal alta frecuencia; brazo/codo en posición que permita seguir trayecto. Identificar radial en brazo y seguir en eje corto alrededor del húmero/surco espiral hasta tabique lateral y codo; confirmar bifurcación en rama superficial sensitiva y profunda motora. Seguir rama profunda al supinador/arcada de Frohse y rama superficial bajo braquiorradial junto a arteria radial hasta antebrazo distal/tabaquera si visible. CSA en corte corto verdadero, dentro del epineuro, en niveles reproducibles; longitudinal para lesión. Registrar ramas/segmentos no visualizados y comparación contralateral.",
         "order": 0
       },
       {
@@ -4053,7 +4053,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio radial por niveles (axila/brazo, surco espiral, tabique lateral, codo y bifurcación): calibre/área transversal con sitio y método [ ], fascículos, ecogenicidad, continuidad, aplanamiento/engrosamiento, hiperemia y desplazamiento [ ]. Rama profunda/interósea posterior: trayecto en supinador, arcada de Frohse, compresión, edema, masa o lesión [ ]. Rama superficial: relación con braquiorradial y arteria radial, salida fascial distal y ramas cutáneas visibles [ ]. Describir neuroma, discontinuidad, cicatriz, callo óseo, material quirúrgico, ganglión o masa; músculos dependientes con cambios de denervación si visibles. Comparación contralateral y limitaciones [ ].",
+        "placeholder": "Nervio radial por niveles (brazo/surco espiral/tabique/codo/bifurcación): calibre/CSA, sitio/método [ ], fascículos, ecogenicidad, continuidad, aplanamiento/engrosamiento, hiperemia/desplazamiento [ ]. Rama profunda/interósea posterior: trayecto en supinador/arcada de Frohse, compresión, edema, masa o lesión [ ]. Rama superficial: relación con braquiorradial/arteria radial, perforación fascial distal y ramas cutáneas [ ]. Neuroma/discontinuidad/cicatriz/callo óseo/material/ganglión/masa [ ]; músculos dependientes [denervación si visible]. Comparación y limitaciones [ ].",
         "order": 1
       },
       {
@@ -4061,7 +4061,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio radial [sin alteración estructural visible / con alteración focal] en [lado, segmento], [continuidad, calibre y patrón fascicular]. Rama afectada [tronco / profunda-interósea posterior / superficial] cuando pueda localizarse. Causa estructural asociada [ ]. Limitaciones [ ].",
+        "placeholder": "Nervio radial [sin alteración visible / alteración focal] en [lado/segmento], [continuidad/calibre/patrón fascicular]. Rama [tronco/profunda-interósea posterior/superficial] si localizable. Causa estructural [ ]. Limitaciones [ ]. La ecografía no gradúa por sí sola pérdida funcional ni reemplaza electrodiagnóstico.",
         "order": 2
       },
       {
@@ -4069,14 +4069,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con distribución clínica y electrodiagnóstico para localizar y caracterizar déficit funcional. Considerar RM si lesión profunda, masa, fractura/callo complejo o segmento no accesible. La ecografía estructural no sustituye electrodiagnóstico ni permite graduar por sí sola la pérdida funcional; no usar área transversal aislada como umbral universal.",
+        "placeholder": "Correlacionar con distribución clínica y electrodiagnóstico para localizar déficit. Considerar RM si lesión profunda, masa, fractura/callo complejo o segmento no accesible. No usar CSA aislada como umbral universal; la visualización de ramas pequeñas depende de resolución y experiencia.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Cutáneo Femoral Lateral (Meralgia Parestésica)",
@@ -4091,7 +4091,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lateralidad, territorio sensitivo, síntomas desencadenados por bipedestación/ropa/compresión, cirugía de cadera o columna, trauma, embarazo/obesidad si clínicamente pertinente y electrodiagnóstico disponible. Con transductor lineal de alta frecuencia, paciente supino y mínima presión, identificar EIAS, ligamento inguinal, sartorio y vasos circunflejos ilíacos. Localizar el nervio cerca de la EIAS y seguirlo desde su paso bajo o a través del ligamento inguinal hacia el tejido subcutáneo sobre el sartorio, hasta sus divisiones anterior y posterior si son visibles. Considerar variantes de trayecto y división; evaluar en eje corto y confirmar longitudinalmente. Comparar lado contralateral si es útil; registrar si no se identifica por variante anatómica, profundidad o resolución.",
+        "placeholder": "Lateralidad, territorio sensitivo, desencadenantes (bipedestación/ropa/compresión), cirugía cadera/columna, trauma y electrodiagnóstico [ ]. Supino, sonda lineal alta frecuencia y presión mínima. Identificar EIAS, ligamento inguinal, sartorio y vasos circunflejos. Localizar nervio junto a EIAS y seguir desde proximal al ligamento, bajo/a través/sobre el ligamento hacia tejido subcutáneo sobre sartorio, hasta divisiones anterior/posterior si visibles. Documentar variantes del trayecto (paso medial/lateral, superficial/profundo, bifurcación) y nivel/método de medida; comparar lado contralateral si útil. Registrar si no se identifica por variante, profundidad o resolución.",
         "order": 0
       },
       {
@@ -4099,7 +4099,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio cutáneo femoral lateral derecho/izquierdo: ubicación respecto a EIAS y ligamento inguinal [ ], patrón de paso [profundo / a través / superficial / variante], calibre/área transversal con nivel y método [ ], fascículos y ecogenicidad [ ]. Engrosamiento focal, pérdida de patrón fascicular, edema, hiperemia, atrapamiento, neuroma, discontinuidad o relación con cicatriz/masa [ ]. Divisiones anterior y posterior [visibles/no visibles]. Reproducibilidad de dolor/parestesias con presión suave sobre el punto [ ]. Comparación contralateral y limitaciones [ ].",
+        "placeholder": "Nervio cutáneo femoral lateral por lado: ubicación respecto a EIAS/ligamento [ ], trayecto [profundo/a través/superficial/variante], CSA/calibre con nivel y método [ ], fascículos/ecogenicidad [ ]. Engrosamiento, pérdida fascicular, edema, hiperemia, atrapamiento, neuroma, discontinuidad o relación con cicatriz/masa [ ]. Divisiones anterior/posterior [visibles/no]. Reproducción de parestesias/dolor con presión suave [ ]. Comparación contralateral y limitaciones [ ].",
         "order": 1
       },
       {
@@ -4107,7 +4107,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio cutáneo femoral lateral [sin alteración estructural identificable / con hallazgos focales] en [lado y nivel], con [relación anatómica, engrosamiento/alteración fascicular/causa extrínseca]. Variación anatómica [ ]. La no visualización o ecografía normal no excluye meralgia parestésica.",
+        "placeholder": "Nervio cutáneo femoral lateral [sin alteración estructural identificable / hallazgos focales] en [lado/nivel], con [relación anatómica, engrosamiento/alteración fascicular/causa extrínseca]. Variante [ ]. La ecografía normal o no visualización no excluye meralgia parestésica; interpretar con territorio sensitivo y clínica.",
         "order": 2
       },
       {
@@ -4115,14 +4115,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con territorio sensitivo y evaluación clínica; el nervio es puramente sensitivo y la ecografía no valora por sí sola la función. Si persiste discordancia, sospecha de lesión proximal/plexopatía, masa profunda o trayecto intrapélvico, considerar electrodiagnóstico y/o RM según la pregunta clínica. No atribuir síntomas a hallazgo morfológico incidental sin correlación.",
+        "placeholder": "Correlacionar con territorio sensitivo anterolateral y evaluación clínica; es nervio puramente sensitivo y la ecografía no mide función. Variantes anatómicas son frecuentes; si discordancia, sospecha proximal/plexopatía, masa profunda o trayecto intrapélvico, considerar electrodiagnóstico y/o RM según pregunta. No atribuir síntomas a morfología incidental.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Sural (Pantorrilla Posterolateral y Tobillo)",
