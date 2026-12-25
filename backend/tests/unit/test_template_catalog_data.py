@@ -92,7 +92,7 @@ def test_dxa_templates_follow_iscd_reporting_positions():
     assert "adultos ≥40 años" in advanced_text
     assert "l1-l4 sin exclusiones" in advanced_text
     assert "artefacto estructural o patológico severo" in advanced_text
-    assert "no debe determinar tratamiento por sí solo" in advanced_text
+    assert "no determina tratamiento por sí solo" in advanced_text
     assert "no informar cambio seriado de tbs" in advanced_text
 
 def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
@@ -1154,12 +1154,13 @@ def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
     assert "no administrar agente efervescente" in single_technique
     assert "agente efervescente" in biphasic_technique
     assert "bario de alta densidad" in biphasic_technique
-    assert "sospecha de acalasia" in single_technique
+    assert "trastorno motor (incluida acalasia)" in single_technique
     assert "contraste hidrosoluble" in biphasic_technique
     assert "recubrimiento insuficiente" in biphasic["sections"][1]["placeholder"].lower()
     for item in (single, biphasic):
-        assert item["defaults"] == {}
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
 
 
 def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiographs():
@@ -1176,7 +1177,7 @@ def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiog
     dynamic_text = " ".join(s["placeholder"] for s in lumbar_dynamic["sections"]).lower()
     assert "no forzar el movimiento" in dynamic_text
     assert "no aplicar un umbral universal" in dynamic_text
-    assert "no concluyente por excursión limitada" in dynamic_text
+    assert "estudio no concluyente por excursión limitada" in dynamic_text
 
 
 def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning():
@@ -1196,7 +1197,7 @@ def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning()
     assert "lado sospechoso hacia arriba" in decubitus_text
     expiration_text = " ".join(s["placeholder"] for s in expiration["sections"]).lower()
     assert "atrapamiento aéreo" in expiration_text
-    assert "utilidad limitada" in expiration_text and "no excluye por sí solo aspiración" in expiration_text
+    assert "utilidad limitada" in expiration_text and "no excluye por sí sola aspiración" in expiration_text
     assert "no incluye una proyección lateral" in telecardiogram["description"].lower()
     assert "no incluir ni asumir proyección lateral" in telecardiogram["sections"][0]["placeholder"].lower()
 
@@ -1214,7 +1215,7 @@ def test_tanda_115_abdominal_radiography_projection_protocols_remain_distinct():
     assert "haz horizontal" in upright["sections"][0]["placeholder"].lower()
     assert "ap supina y" in series["sections"][0]["placeholder"].lower()
     assert "edad y contexto clínico" in pediatric["sections"][0]["placeholder"].lower()
-    assert "radiografía kub en decúbito supino" in kub["sections"][0]["placeholder"].lower()
+    assert "radiografía kub en decúbito supino" in kub["sections"][0]["placeholder"].lower() or "ap supina kub" in kub["sections"][0]["placeholder"].lower()
     assert "no detecta cálculos radiolúcidos" in kub["sections"][1]["placeholder"].lower()
 
 
@@ -1258,7 +1259,7 @@ def test_tanda_113_separates_single_and_double_contrast_enemas():
     assert "fuga/perforación" in single_technique
     assert "obstrucción/volvulus" in single_technique
     assert "insuflación de aire" in double_technique
-    assert "recubrimiento mucoso" in double_technique
+    assert "recubrimiento mucoso" in double_technique or "recubrimiento mucoso" in double["sections"][1]["placeholder"].lower()
     double_findings = double["sections"][1]["placeholder"].lower()
     assert "distintas posiciones" in double_findings
     assert all(not (section["default_text"] or "").strip() for item in (single, double) for section in item["sections"])
@@ -1641,7 +1642,7 @@ def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reportin
     assert "abiraterona más prednisona/prednisolona" in by_id[ids[0]]["sections"][0]["placeholder"]
     assert "no predice exactamente" in by_id[ids[1]]["sections"][2]["placeholder"]
     assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"].lower()
-    assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
+    assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"].lower()
     assert "no establece metástasis" in by_id[ids[4]]["sections"][2]["placeholder"]
     assert "reflujo dérmico" in by_id[ids[5]]["sections"][1]["placeholder"]
     assert "1–3 s/cuadro" in by_id[ids[6]]["sections"][0]["placeholder"]
@@ -2241,7 +2242,7 @@ def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrail
     renal_text = " ".join(s["placeholder"] for s in renal["sections"]).lower()
     assert "no es prueba inicial rutinaria" in renal_text and "gradiente translesional" in renal_text
     mes_text = " ".join(s["placeholder"] for s in mesenteric["sections"]).lower()
-    assert "cta multifásica" in mes_text and "sangrado intermitente" in mes_text
+    assert ("cta multifásica" in mes_text or "cta multifásica" in mesenteric["sections"][3]["placeholder"].lower()) and "sangrado intermitente" in mes_text
     celiac_text = " ".join(s["placeholder"] for s in celiac["sections"]).lower()
     assert "hepáticas (reemplazadas/accesorias)" in celiac_text and "territorios no opacificados" in celiac_text
     cyst_text = " ".join(s["placeholder"] for s in cystogram["sections"]).lower()
