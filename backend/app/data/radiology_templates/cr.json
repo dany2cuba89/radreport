@@ -980,23 +980,23 @@
     "id": "a33d93bb-071f-4b6d-8eff-664c4a616cee",
     "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Radiografía cervical AP y lateral, con odontoides/oblicuas/nadador solo cuando estén indicadas y adquiridas. Las proyecciones dinámicas de flexión-extensión tienen plantilla propia.",
+    "description": "Radiografía cervical estática para indicaciones seleccionadas de dolor cervical no traumático o seguimiento específico. No sustituye TC en trauma cervical de alto riesgo ni incluye flexión-extensión.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías cervicales [AP/PA] y lateral; incluir unión craneocervical y transición C7-T1 si evaluables. Odontoides boca abierta, oblicuas, nadador o flexión-extensión [solo si realizadas, con motivo]. Registrar lateralidad/marcadores, posicionamiento, limitación de movilidad, inmovilización y segmentos no visualizados. En trauma de alto riesgo, no usar una serie incompleta para excluir lesión."
+        "text": "Radiografías cervicales AP y lateral; odontoides boca abierta u otras proyecciones dirigidas solo si indicadas y adquiridas. Documentar lateralidad, posición, inmovilización, calidad, rotación y cobertura desde unión craneocervical hasta C7-T1. Si la unión cervicotorácica no se visualiza, consignarlo y no asumirla normal. Flexión-extensión pertenece a protocolo separado. En trauma agudo, documentar mecanismo/criterios clínicos y no utilizar una serie incompleta como exclusión de lesión."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación y curvaturas [ ]; cuerpos vertebrales y corticales C1-T1 [ ]; odontoides y masas laterales C1 [solo si evaluables]; espacios discales [ ]; articulaciones uncovertebrales/facetarias [ ]; partes blandas prevertebrales [si valorables]; fractura, listesis o lesión focal [ ]; limitaciones por superposición/segmentos no incluidos [ ]."
+        "text": "Alineación y curvaturas; alturas y corticales de C1–C7; odontoides, masas laterales y articulación atlantoaxial solo si evaluables; transición C7-T1; espacios discales, osteofitos, uncovertebrales y facetas; tejidos prevertebrales si se valoran adecuadamente; fractura, listesis, lesión focal o material quirúrgico. Indicar niveles no visualizados por hombros/rotación. No inferir integridad ligamentaria ni ausencia de lesión medular en radiografía."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos cervicales [ ]. Nivel(es) afectado(s) [ ]. Si la unión cervicotorácica o C1-C2 no se visualiza adecuadamente, consignar estudio limitado y no afirmar ausencia de lesión en esos segmentos."
+        "text": "Columna cervical: [sin alteración ósea significativa visible / cambios degenerativos por niveles / fractura o listesis en... / malalineación / estudio limitado]. Señalar explícitamente si C1-C2 o C7-T1 no se evaluaron de forma adecuada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si persiste sospecha de lesión traumática o neurológica con radiografías negativas/limitadas, sugerir modalidad adicional según escenario clínico y criterios vigentes; no excluir lesión significativa por una serie incompleta."
+        "text": "En trauma cervical agudo de adultos cuando NEXUS/CCR indica imagen, TC sin contraste es generalmente la modalidad inicial preferida; la radiografía simple no debe retrasar TC. Si hay déficit neurológico o sospecha ligamentaria/medular, RM según escenario. Para dolor cervical no traumático persistente, seleccionar imagen conforme a criterios ACR; no solicitar flexión-extensión de rutina en dolor agudo sin banderas rojas."
       }
     },
     "sections": [
@@ -1005,7 +1005,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías cervicales [AP/PA] y lateral; incluir unión craneocervical y transición C7-T1 si evaluables. Odontoides boca abierta, oblicuas o nadador [solo si realizadas, con motivo]. Flexión-extensión no incluida en este protocolo; documentar posicionamiento, inmovilización, segmentos no visualizados y limitaciones. En trauma de alto riesgo, no usar una serie incompleta para excluir lesión.",
+        "placeholder": "Radiografías cervicales AP y lateral; odontoides boca abierta u otras proyecciones dirigidas solo si indicadas y adquiridas. Documentar lateralidad, posición, inmovilización, calidad, rotación y cobertura desde unión craneocervical hasta C7-T1. Si la unión cervicotorácica no se visualiza, consignarlo y no asumirla normal. Flexión-extensión pertenece a protocolo separado. En trauma agudo, documentar mecanismo/criterios clínicos y no utilizar una serie incompleta como exclusión de lesión.",
         "order": 0
       },
       {
@@ -1013,7 +1013,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación y curvaturas [ ]; cuerpos vertebrales y corticales C1-T1 [ ]; odontoides y masas laterales C1 [solo si evaluables]; espacios discales [ ]; articulaciones uncovertebrales/facetarias [ ]; partes blandas prevertebrales [si valorables]; fractura, listesis o lesión focal [ ]; limitaciones por superposición/segmentos no incluidos [ ].",
+        "placeholder": "Alineación y curvaturas; alturas y corticales de C1–C7; odontoides, masas laterales y articulación atlantoaxial solo si evaluables; transición C7-T1; espacios discales, osteofitos, uncovertebrales y facetas; tejidos prevertebrales si se valoran adecuadamente; fractura, listesis, lesión focal o material quirúrgico. Indicar niveles no visualizados por hombros/rotación. No inferir integridad ligamentaria ni ausencia de lesión medular en radiografía.",
         "order": 1
       },
       {
@@ -1021,7 +1021,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos cervicales [ ]. Nivel(es) afectado(s) [ ]. Si la unión cervicotorácica o C1-C2 no se visualiza adecuadamente, consignar estudio limitado y no afirmar ausencia de lesión en esos segmentos.",
+        "placeholder": "Columna cervical: [sin alteración ósea significativa visible / cambios degenerativos por niveles / fractura o listesis en... / malalineación / estudio limitado]. Señalar explícitamente si C1-C2 o C7-T1 no se evaluaron de forma adecuada.",
         "order": 2
       },
       {
@@ -1029,7 +1029,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si persiste sospecha de lesión traumática o neurológica con radiografías negativas/limitadas, sugerir modalidad adicional según escenario clínico y criterios vigentes; no excluir lesión significativa por una serie incompleta.",
+        "placeholder": "En trauma cervical agudo de adultos cuando NEXUS/CCR indica imagen, TC sin contraste es generalmente la modalidad inicial preferida; la radiografía simple no debe retrasar TC. Si hay déficit neurológico o sospecha ligamentaria/medular, RM según escenario. Para dolor cervical no traumático persistente, seleccionar imagen conforme a criterios ACR; no solicitar flexión-extensión de rutina en dolor agudo sin banderas rojas.",
         "order": 3
       }
     ],
@@ -1045,23 +1045,23 @@
     "id": "de7e5593-4f8a-44be-bea3-e7235f9ff63d",
     "body_part": "COLUMNA CERVICAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Columna Cervical Flexión-Extensión",
+    "description": "Radiografías laterales cervicales dinámicas en flexión y extensión para una sospecha seleccionada de movilidad anómala en pacientes clínicamente estables. No son una serie rutinaria ni un método para descartar lesión ligamentaria aguda.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías cervicales laterales en flexión y extensión activa [bajo indicación clínica]; grado de excursión y cooperación [ ]; proyecciones neutrales comparativas [si realizadas]. No forzar movimiento ante contraindicación clínica."
+        "text": "Radiografías laterales cervicales en posición neutra [si adquirida], flexión activa y extensión activa, preferiblemente en bipedestación si es seguro. Indicación clínica específica [ ]; registrar cooperación, dolor, excursión lograda, visualización de C7-T1, inmovilización y limitaciones. No forzar movimiento. No realizar ante sospecha de lesión aguda inestable, dolor intenso no evaluado, déficit neurológico progresivo o contraindicación clínica; aclarar si la evaluación fue incompleta."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Comparar alineación vertebral y traslación/angulación segmentaria entre flexión y extensión; listesis dinámica, apertura facetaria, cambios de espacios, osteofitos y limitaciones por movilidad insuficiente. Indicar niveles y mediciones solo si son reproducibles."
+        "text": "Comparar alineación y traslación/angulación intersegmentaria en posiciones adquiridas; niveles exactos, listesis dinámica, cambios facetarios y movilidad global. Medir solo cuando los puntos anatómicos sean visibles y la excursión sea suficiente; documentar superposición, rotación y segmentos no evaluables. Una excursión limitada puede ocultar movilidad anómala y no excluye lesión ligamentaria."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Flexión-extensión cervical: [sin movilidad anómala demostrada / traslación o angulación dinámica en nivel... / estudio no diagnóstico por excursión limitada]."
+        "text": "Estudio dinámico cervical: [sin movilidad anómala demostrada en el rango obtenido / traslación o angulación en nivel... / no diagnóstico por excursión limitada o cobertura insuficiente]. No convertir mediciones aisladas en diagnóstico clínico definitivo de inestabilidad."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Estas vistas se reservan para sospecha seleccionada de inestabilidad; una exploración limitada no la excluye. TC/RM según trauma, déficit neurológico o sospecha ligamentaria."
+        "text": "Reservar para evaluación seleccionada, generalmente no aguda, cuando el resultado pueda modificar conducta. ACR no recomienda estas vistas como estudio inicial rutinario en dolor cervical agudo sin banderas rojas; tampoco sustituyen TC/RM en trauma. Si persiste sospecha de lesión ligamentaria, déficit neurológico o dolor focal tras evaluación inicial, considerar RM/TC según escenario."
       }
     },
     "sections": [
@@ -1070,7 +1070,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías cervicales laterales en flexión y extensión activa [bajo indicación clínica]; grado de excursión y cooperación [ ]; proyecciones neutrales comparativas [si realizadas]. No forzar movimiento ante contraindicación clínica.",
+        "placeholder": "Radiografías laterales cervicales en posición neutra [si adquirida], flexión activa y extensión activa, preferiblemente en bipedestación si es seguro. Indicación clínica específica [ ]; registrar cooperación, dolor, excursión lograda, visualización de C7-T1, inmovilización y limitaciones. No forzar movimiento. No realizar ante sospecha de lesión aguda inestable, dolor intenso no evaluado, déficit neurológico progresivo o contraindicación clínica; aclarar si la evaluación fue incompleta.",
         "order": 0
       },
       {
@@ -1078,7 +1078,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparar alineación vertebral y traslación/angulación segmentaria entre flexión y extensión; listesis dinámica, apertura facetaria, cambios de espacios, osteofitos y limitaciones por movilidad insuficiente. Indicar niveles y mediciones solo si son reproducibles.",
+        "placeholder": "Comparar alineación y traslación/angulación intersegmentaria en posiciones adquiridas; niveles exactos, listesis dinámica, cambios facetarios y movilidad global. Medir solo cuando los puntos anatómicos sean visibles y la excursión sea suficiente; documentar superposición, rotación y segmentos no evaluables. Una excursión limitada puede ocultar movilidad anómala y no excluye lesión ligamentaria.",
         "order": 1
       },
       {
@@ -1086,7 +1086,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Flexión-extensión cervical: [sin movilidad anómala demostrada / traslación o angulación dinámica en nivel... / estudio no diagnóstico por excursión limitada].",
+        "placeholder": "Estudio dinámico cervical: [sin movilidad anómala demostrada en el rango obtenido / traslación o angulación en nivel... / no diagnóstico por excursión limitada o cobertura insuficiente]. No convertir mediciones aisladas en diagnóstico clínico definitivo de inestabilidad.",
         "order": 2
       },
       {
@@ -1094,7 +1094,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Estas vistas se reservan para sospecha seleccionada de inestabilidad; una exploración limitada no la excluye. TC/RM según trauma, déficit neurológico o sospecha ligamentaria.",
+        "placeholder": "Reservar para evaluación seleccionada, generalmente no aguda, cuando el resultado pueda modificar conducta. ACR no recomienda estas vistas como estudio inicial rutinario en dolor cervical agudo sin banderas rojas; tampoco sustituyen TC/RM en trauma. Si persiste sospecha de lesión ligamentaria, déficit neurológico o dolor focal tras evaluación inicial, considerar RM/TC según escenario.",
         "order": 3
       }
     ],
@@ -1110,23 +1110,23 @@
     "id": "a181ce5d-6d27-41c5-8ed7-b95aba359fbf",
     "body_part": "COLUMNA DORSAL",
     "version": "1.0",
-    "description": "Radiografía de columna torácica en proyecciones AP y lateral; numeración y cobertura de uniones según visualización real.",
+    "description": "Radiografía torácica AP y lateral para indicaciones seleccionadas, como sospecha de fractura por fragilidad, deformidad o evaluación dirigida. No es estudio inicial rutinario del dolor torácico agudo no complicado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías AP y lateral de columna torácica; incluir transición cervicotorácica y toracolumbar cuando sea posible para numeración. Proyección nadador, oblicuas o adicionales [solo si realizadas]. Registrar calidad, rotación, limitaciones por hombros/abdomen y niveles no incluidos."
+        "text": "Radiografías de columna torácica AP y lateral; documentar motivo (trauma, osteoporosis/fragilidad, deformidad, lesión focal u otro), posición (de pie/supino), cobertura y limitaciones. Incluir unión cervicotorácica y toracolumbar cuando sea posible para numeración; proyección nadador u otras solo si indicadas y realizadas. Registrar rotación, calidad, superposición de hombros/abdomen y niveles no visualizados."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Numeración y alineación vertebral [ ]; cifosis [ ]; alturas y corticales de cuerpos vertebrales [ ]; fractura/acuñamiento y porcentaje de pérdida de altura [ ]; espacios discales [ ]; osteofitos/cambios degenerativos [ ]; pedículos y elementos posteriores [si evaluables]; lesiones focales [ ]; tejidos paravertebrales [si visibles]. No declarar normales niveles no incluidos."
+        "text": "Numeración vertebral y variantes transicionales; alineación y cifosis; altura, contorno y corticales de cuerpos vertebrales; acuñamiento/colapso con porcentaje aproximado de pérdida de altura y nivel; espacios discales, osteofitos, esclerosis, pedículos y elementos posteriores si evaluables; lesiones líticas/escleróticas focales y partes blandas paravertebrales si visibles. Comparar con previos para valorar cronicidad; la radiografía aislada puede no distinguir fractura aguda de crónica."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos torácicos [ ], con nivel y grado de deformidad/fractura si existe. Limitaciones de cobertura/numeración [ ]."
+        "text": "Columna torácica: [sin alteración ósea aguda visible / deformidad o fractura por compresión en... con pérdida de altura... / cambios degenerativos / lesión focal / estudio limitado]. Indicar limitación para determinar antigüedad si no hay comparación."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con mecanismo y clínica. Si sospecha de fractura aguda, lesión neoplásica o compromiso neurológico no queda resuelta, considerar TC/RM según contexto; no indicar estudios de rutina."
+        "text": "El dolor torácico agudo no complicado sin banderas rojas no requiere radiografía de rutina. Ante osteoporosis, edad avanzada o trauma de baja energía, radiografía puede ser inicial; si fractura no queda caracterizada, hay déficit neurológico, mielopatía o sospecha de tumor/infección, seleccionar TC o RM según pregunta. RM ayuda a determinar edema/antigüedad y compromiso neural; no indicar estudios adicionales de forma automática."
       }
     },
     "sections": [
@@ -1135,7 +1135,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías AP y lateral de columna torácica; incluir transición cervicotorácica y toracolumbar cuando sea posible para numeración. Proyección nadador, oblicuas o adicionales [solo si realizadas]. Registrar calidad, rotación, limitaciones por hombros/abdomen y niveles no incluidos.",
+        "placeholder": "Radiografías de columna torácica AP y lateral; documentar motivo (trauma, osteoporosis/fragilidad, deformidad, lesión focal u otro), posición (de pie/supino), cobertura y limitaciones. Incluir unión cervicotorácica y toracolumbar cuando sea posible para numeración; proyección nadador u otras solo si indicadas y realizadas. Registrar rotación, calidad, superposición de hombros/abdomen y niveles no visualizados.",
         "order": 0
       },
       {
@@ -1143,7 +1143,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Numeración y alineación vertebral [ ]; cifosis [ ]; alturas y corticales de cuerpos vertebrales [ ]; fractura/acuñamiento y porcentaje de pérdida de altura [ ]; espacios discales [ ]; osteofitos/cambios degenerativos [ ]; pedículos y elementos posteriores [si evaluables]; lesiones focales [ ]; tejidos paravertebrales [si visibles]. No declarar normales niveles no incluidos.",
+        "placeholder": "Numeración vertebral y variantes transicionales; alineación y cifosis; altura, contorno y corticales de cuerpos vertebrales; acuñamiento/colapso con porcentaje aproximado de pérdida de altura y nivel; espacios discales, osteofitos, esclerosis, pedículos y elementos posteriores si evaluables; lesiones líticas/escleróticas focales y partes blandas paravertebrales si visibles. Comparar con previos para valorar cronicidad; la radiografía aislada puede no distinguir fractura aguda de crónica.",
         "order": 1
       },
       {
@@ -1151,7 +1151,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos torácicos [ ], con nivel y grado de deformidad/fractura si existe. Limitaciones de cobertura/numeración [ ].",
+        "placeholder": "Columna torácica: [sin alteración ósea aguda visible / deformidad o fractura por compresión en... con pérdida de altura... / cambios degenerativos / lesión focal / estudio limitado]. Indicar limitación para determinar antigüedad si no hay comparación.",
         "order": 2
       },
       {
@@ -1159,7 +1159,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con mecanismo y clínica. Si sospecha de fractura aguda, lesión neoplásica o compromiso neurológico no queda resuelta, considerar TC/RM según contexto; no indicar estudios de rutina.",
+        "placeholder": "El dolor torácico agudo no complicado sin banderas rojas no requiere radiografía de rutina. Ante osteoporosis, edad avanzada o trauma de baja energía, radiografía puede ser inicial; si fractura no queda caracterizada, hay déficit neurológico, mielopatía o sospecha de tumor/infección, seleccionar TC o RM según pregunta. RM ayuda a determinar edema/antigüedad y compromiso neural; no indicar estudios adicionales de forma automática.",
         "order": 3
       }
     ],
@@ -1175,23 +1175,23 @@
     "id": "8abc3ff0-6958-4866-bcde-fccdd2f7c825",
     "body_part": "COLUMNA LUMBAR",
     "version": "1.0",
-    "description": "Radiografía lumbar estática AP y lateral; oblicuas o cono L5-S1 solo si se solicitan y realizan. Las proyecciones dinámicas de flexión-extensión se informan en una plantilla separada.",
+    "description": "Radiografía lumbar AP y lateral para indicaciones seleccionadas de dolor persistente, trauma de baja energía o sospecha de deformidad/espondilolistesis. No se recomienda como imagen inicial rutinaria del dolor lumbar agudo no complicado.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías AP y lateral de columna lumbar; documentar cobertura desde unión toracolumbar hasta sacro, numeración de niveles y variantes transicionales. Oblicuas, cono L5-S1 o flexión-extensión [solo si realizadas e indicadas]. Registrar rotación, calidad y limitaciones."
+        "text": "Radiografías lumbares AP y lateral; documentar indicación, duración, trauma/riesgo de fragilidad, antecedentes quirúrgicos y signos de alarma. Incluir unión toracolumbar y sacro según protocolo, identificar niveles y vértebra transicional. Oblicuas o cono L5-S1 solo si solicitados y adquiridos; flexión-extensión no pertenece a este protocolo. Registrar posición (de pie/supino), calidad, rotación y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación y lordosis [ ]; cuerpos vertebrales, altura y corticales [ ]; fractura/acuñamiento [ ]; espacios discales por nivel [ ]; osteofitos, esclerosis y cambios Modic visibles [ ]; articulaciones facetarias [ ]; pars interarticularis [solo si evaluable]; listesis y grado [ ]; articulaciones sacroilíacas [solo si incluidas]; tejidos blandos/viscerales [solo si valorables]."
+        "text": "Alineación y lordosis; numeración vertebral y anatomía transicional; altura/corticales, fractura o acuñamiento; espacios discales por nivel, osteofitos, esclerosis y cambios degenerativos; facetas; pars interarticularis solo si visible; listesis y grado; articulaciones sacroilíacas solo si incluidas y evaluables; material quirúrgico. No inferir estenosis de canal, compresión radicular ni actividad de cambios Modic en radiografía simple."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos lumbares por nivel [ ]. Espondilolistesis/deformidad/fractura [ ] si demostradas. Numeración y limitaciones [ ]."
+        "text": "Columna lumbar: [sin alteración ósea aguda visible / cambios degenerativos en... / espondilolistesis en... / fractura o deformidad / estudio limitado]. Precisar niveles y limitaciones de numeración/cobertura."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si hay déficit neurológico, sospecha de cauda equina, infección, tumor o fractura oculta, la radiografía no es suficiente; sugerir TC/RM según urgencia y contexto clínico."
+        "text": "En dolor lumbar agudo/subagudo sin banderas rojas, no recomendar imagen rutinaria. Considerar radiografía cuando exista trauma/riesgo de fractura, o síntomas persistentes tras manejo conservador si el resultado puede cambiar conducta. Sospecha de cauda equina, déficit progresivo, infección o neoplasia requiere evaluación urgente y generalmente RM; TC según trauma/fractura o cuando RM no sea posible. No usar radiografía para excluir causas neurales o infecciosas."
       }
     },
     "sections": [
@@ -1200,7 +1200,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías AP y lateral de columna lumbar; documentar cobertura desde unión toracolumbar hasta sacro, numeración de niveles y variantes transicionales. Oblicuas o cono L5-S1 [solo si realizadas e indicadas]. Las proyecciones dinámicas de flexión-extensión no forman parte de este protocolo. Registrar rotación, calidad y limitaciones.",
+        "placeholder": "Radiografías lumbares AP y lateral; documentar indicación, duración, trauma/riesgo de fragilidad, antecedentes quirúrgicos y signos de alarma. Incluir unión toracolumbar y sacro según protocolo, identificar niveles y vértebra transicional. Oblicuas o cono L5-S1 solo si solicitados y adquiridos; flexión-extensión no pertenece a este protocolo. Registrar posición (de pie/supino), calidad, rotación y limitaciones.",
         "order": 0
       },
       {
@@ -1208,7 +1208,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación y lordosis [ ]; cuerpos vertebrales, altura y corticales [ ]; fractura/acuñamiento [ ]; espacios discales por nivel [ ]; osteofitos, esclerosis y cambios Modic visibles [ ]; articulaciones facetarias [ ]; pars interarticularis [solo si evaluable]; listesis y grado [ ]; articulaciones sacroilíacas [solo si incluidas]; tejidos blandos/viscerales [solo si valorables].",
+        "placeholder": "Alineación y lordosis; numeración vertebral y anatomía transicional; altura/corticales, fractura o acuñamiento; espacios discales por nivel, osteofitos, esclerosis y cambios degenerativos; facetas; pars interarticularis solo si visible; listesis y grado; articulaciones sacroilíacas solo si incluidas y evaluables; material quirúrgico. No inferir estenosis de canal, compresión radicular ni actividad de cambios Modic en radiografía simple.",
         "order": 1
       },
       {
@@ -1216,7 +1216,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos lumbares por nivel [ ]. Espondilolistesis/deformidad/fractura [ ] si demostradas. Numeración y limitaciones [ ].",
+        "placeholder": "Columna lumbar: [sin alteración ósea aguda visible / cambios degenerativos en... / espondilolistesis en... / fractura o deformidad / estudio limitado]. Precisar niveles y limitaciones de numeración/cobertura.",
         "order": 2
       },
       {
@@ -1224,7 +1224,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si hay déficit neurológico, sospecha de cauda equina, infección, tumor o fractura oculta, la radiografía no es suficiente; sugerir TC/RM según urgencia y contexto clínico.",
+        "placeholder": "En dolor lumbar agudo/subagudo sin banderas rojas, no recomendar imagen rutinaria. Considerar radiografía cuando exista trauma/riesgo de fractura, o síntomas persistentes tras manejo conservador si el resultado puede cambiar conducta. Sospecha de cauda equina, déficit progresivo, infección o neoplasia requiere evaluación urgente y generalmente RM; TC según trauma/fractura o cuando RM no sea posible. No usar radiografía para excluir causas neurales o infecciosas.",
         "order": 3
       }
     ],
@@ -1240,15 +1240,32 @@
     "id": "d97107fd-91f2-4e13-9d90-ba9108ae9570",
     "body_part": "COLUMNA LUMBAR",
     "version": "1.0",
-    "description": "Proyecciones laterales lumbares dinámicas para evaluar movilidad segmentaria cuando existe sospecha clínica seleccionada de inestabilidad; no forman parte de la serie lumbar estática rutinaria.",
-    "defaults": {},
+    "description": "Radiografías lumbares laterales en flexión y extensión para valorar movilidad segmentaria en sospecha seleccionada de espondilolistesis dinámica. La utilidad es dependiente de la posición y esfuerzo; no existe un umbral universal que por sí solo defina inestabilidad clínica.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Comparar traslación y angulación intersegmentaria entre posiciones y con imagen neutra; nivel exacto, listesis/retrolistesis, altura discal, movilidad y alineación. Describir técnica, esfuerzo y limitaciones por dolor, rotación o excursión insuficiente. Mediciones solo si reproducibles; no aplicar automáticamente umbrales fijos de milímetros/grados como criterio único de inestabilidad, pues no hay consenso universal y la movilidad puede subestimarse."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Estudio dinámico lumbar: [sin cambio significativo demostrado en el rango obtenido / variación de traslación-angulación en nivel... / no concluyente por movilidad limitada]. Distinguir observación radiográfica de diagnóstico clínico de inestabilidad; especificar método de medición y comparador."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Reservar para sospecha seleccionada de movilidad dinámica, por ejemplo espondilolistesis sintomática cuando la información pueda modificar evaluación o planificación. No realizar de rutina en dolor lumbar inespecífico. Considerar que las vistas dinámicas pueden ser limitadas y no siempre añaden información a la comparación entre radiografía de pie y RM supina; integrar síntomas, examen y estudios previos. No recomendar cirugía automáticamente por un valor aislado."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías laterales de columna lumbar en posición [de pie / otra según protocolo], neutra [si adquirida], flexión activa y extensión activa. Registrar niveles incluidos, cooperación, excursión lograda, dolor/limitación, postura y calidad. No forzar el movimiento ni realizar ante contraindicación clínica o sospecha de lesión aguda no aclarada.",
+        "placeholder": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible].",
         "order": 0
       },
       {
@@ -1256,7 +1273,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparar alineación, traslación y angulación intersegmentaria entre posiciones, con nivel exacto [ ]. Describir espondilolistesis/retrolistesis, cambios dinámicos y limitaciones por excursión insuficiente, dolor, rotación o técnica. Registrar mediciones reproducibles y método utilizado; no aplicar un umbral universal aislado para definir inestabilidad.",
+        "placeholder": "Comparar traslación y angulación intersegmentaria entre posiciones y con imagen neutra; nivel exacto, listesis/retrolistesis, altura discal, movilidad y alineación. Describir técnica, esfuerzo y limitaciones por dolor, rotación o excursión insuficiente. Mediciones solo si reproducibles; no aplicar automáticamente umbrales fijos de milímetros/grados como criterio único de inestabilidad, pues no hay consenso universal y la movilidad puede subestimarse.",
         "order": 1
       },
       {
@@ -1264,7 +1281,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio dinámico lumbar: [sin movilidad anómala demostrable / cambio de traslación o angulación en nivel ... / no concluyente por excursión limitada]. Distinguir hallazgo radiográfico de diagnóstico clínico de inestabilidad.",
+        "placeholder": "Estudio dinámico lumbar: [sin cambio significativo demostrado en el rango obtenido / variación de traslación-angulación en nivel... / no concluyente por movilidad limitada]. Distinguir observación radiográfica de diagnóstico clínico de inestabilidad; especificar método de medición y comparador.",
         "order": 2
       },
       {
@@ -1272,7 +1289,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Reservar para sospecha seleccionada cuando el resultado pueda modificar la evaluación o manejo. Correlacionar con síntomas y examen. La movilidad no demostrada en un estudio limitado no excluye inestabilidad; TC/RM u otras comparaciones posicionales según pregunta clínica, sin recomendar cirugía automáticamente.",
+        "placeholder": "Reservar para sospecha seleccionada de movilidad dinámica, por ejemplo espondilolistesis sintomática cuando la información pueda modificar evaluación o planificación. No realizar de rutina en dolor lumbar inespecífico. Considerar que las vistas dinámicas pueden ser limitadas y no siempre añaden información a la comparación entre radiografía de pie y RM supina; integrar síntomas, examen y estudios previos. No recomendar cirugía automáticamente por un valor aislado.",
         "order": 3
       }
     ],
