@@ -287,3 +287,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Cisternografía-RM vs cine de flujo de LCR:** mantener separadas. Cisternografía 3D T2 busca comunicación/fístula craneal; cine de contraste de fase evalúa flujo pulsátil en un plano y no localiza fuga. No trasladar DSM/CTM espinal a recomendaciones para fuga de base de cráneo.
 - **Localización mamaria guiada por RM vs biopsia mamaria guiada por RM:** procedimientos distintos. Biopsia obtiene tejido; localización coloca dispositivo para guiar excisión quirúrgica. La localización no sustituye biopsia cuando esta es factible/indicada y debe coordinarse con cirugía.
 - **Defaults retirados:** runoff y órbitas; las otras tres plantillas no tenían defaults precargados, pero se revisaron placeholders y límites del flujo.
+
+
+## Triage de agrupaciones y duplicados — Tanda 214
+
+- **Infarto agudo vs cardiopatía isquémica crónica/viabilidad:** desagregación efectiva. La fase aguda requiere caracterización de edema y complicaciones (MVO/hemorragia/trombo) en el contexto temporal; la evaluación crónica se centra en cicatriz, transmuralidad y posible reserva contráctil. Se crea el registro f1a0c002-0001-4000-8000-000000000006; el original queda limitado a cardiopatía isquémica crónica/viabilidad. La transmuralidad de LGE no debe expresarse como viabilidad binaria ni como predicción individual absoluta.
+- **Perfusión miocárdica de estrés:** se mantiene como plantilla propia; no es intercambiable con LGE de cicatriz ni con protocolo de infarto agudo. La respuesta fisiológica, preparación y adecuación del estrés deben documentarse; cuantificación solo si se adquirió y procesó con método validado.
+- **Miocarditis:** se mantiene separada de miocardiopatía genérica. Los criterios Lake Louise revisados combinan al menos un marcador T1-based y uno T2-based; un solo dominio no satisface el criterio combinado.
+- **Miocardiopatía genérica vs fenotipos dedicados:** se conserva como plantilla residual para fenotipos no cubiertos. MCH, arritmogénica, amiloidosis, sarcoidosis y sobrecarga férrica ya tienen flujos dedicados; no deben seleccionarse como genérica si existe una plantilla específica.
+- **Cardiopatía congénita genérica vs Fontan/Fallot:** se conserva la plantilla genérica para otras lesiones/shunts complejos; las plantillas específicas Fontan y Fallot permanecen independientes. Qp/Qs solo se calcula con flujos técnicamente válidos, sitios apropiados y sin discordancias no resueltas.
+- **Defaults retirados:** las cinco plantillas cardíacas de esta tanda tenían objetos `defaults` que duplicaban placeholders; se vaciaron y se revisaron las cuatro secciones.
