@@ -1630,23 +1630,23 @@
     "id": "c7bd9950-bda5-427f-ad91-cef39ef77c74",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Radiografías dirigidas de la unión craneocervical; evaluación ósea/alineación, sin sustituir TC o RM.",
+    "description": "Radiografía dirigida de la unión craneocervical para preguntas óseas/alineación seleccionadas. No es prueba de cribado suficiente para trauma cervical de riesgo ni permite diagnosticar malformación de Chiari, compresión neural o lesión ligamentaria profunda.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías dirigidas de unión craneocervical [AP/lateral/transoral u oblicuas según indicación]; posición y cooperación [ ]; vistas obtenidas [ ]."
+        "text": "Proyecciones AP/lateral/transoral u oblicuas según pregunta clínica y protocolo; registrar posición, cooperación, cobertura desde occipital hasta C2 y limitaciones por superposición. No realizar flexión-extensión en trauma agudo ni forzar movimiento."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Occipital y foramen magno visibles; cóndilos occipitales; masas laterales de C1; odontoides y cuerpo de C2; alineación atlanto-occipital y atlantoaxial; intervalo atlantodental y líneas de referencia solo si medibles en proyección adecuada; fractura, asimilación, os odontoideum o anomalía ósea [ ]. Señalar limitación por superposición/posicionamiento."
+        "text": "Occipital y foramen magno visibles; cóndilos occipitales; masas laterales de C1; odontoides y cuerpo de C2; alineación atlanto-occipital/atlantoaxial; intervalo atlantodental solo si medible en proyección adecuada; fractura, asimilación, os odontoideum o anomalía ósea [ ]. Describir calidad y limitaciones. No inferir integridad ligamentaria o neural."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Unión craneocervical: [alineación conservada / anomalía ósea / sospecha de inestabilidad / estudio limitado]. No diagnosticar malformación de Chiari ni compresión neural mediante radiografía simple."
+        "text": "Unión craneocervical: [alineación ósea conservada / anomalía ósea descrita / sospecha de alteración / estudio limitado]. La radiografía simple no excluye lesión ligamentaria, medular, de fosa posterior ni malformación de Chiari."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC para detalle óseo/trauma y RM para médula, fosa posterior, ligamentos y anomalías neurales según indicación."
+        "text": "En trauma cervical con criterios NEXUS/CCR positivos, TC cervical sin contraste es la imagen inicial preferida en adultos; RM si sospecha lesión medular, ligamentaria o de raíces. Reservar radiografía para preguntas óseas seleccionadas cuando sea apropiado; no usarla para descartar trauma de riesgo."
       }
     },
     "sections": [
@@ -1655,7 +1655,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías dirigidas de unión craneocervical [AP/lateral/transoral u oblicuas según indicación]; posición y cooperación [ ]; vistas obtenidas [ ].",
+        "placeholder": "Proyecciones AP/lateral/transoral u oblicuas según pregunta clínica y protocolo; registrar posición, cooperación, cobertura desde occipital hasta C2 y limitaciones por superposición. No realizar flexión-extensión en trauma agudo ni forzar movimiento.",
         "order": 0
       },
       {
@@ -1663,7 +1663,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Occipital y foramen magno visibles; cóndilos occipitales; masas laterales de C1; odontoides y cuerpo de C2; alineación atlanto-occipital y atlantoaxial; intervalo atlantodental y líneas de referencia solo si medibles en proyección adecuada; fractura, asimilación, os odontoideum o anomalía ósea [ ]. Señalar limitación por superposición/posicionamiento.",
+        "placeholder": "Occipital y foramen magno visibles; cóndilos occipitales; masas laterales de C1; odontoides y cuerpo de C2; alineación atlanto-occipital/atlantoaxial; intervalo atlantodental solo si medible en proyección adecuada; fractura, asimilación, os odontoideum o anomalía ósea [ ]. Describir calidad y limitaciones. No inferir integridad ligamentaria o neural.",
         "order": 1
       },
       {
@@ -1671,7 +1671,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Unión craneocervical: [alineación conservada / anomalía ósea / sospecha de inestabilidad / estudio limitado]. No diagnosticar malformación de Chiari ni compresión neural mediante radiografía simple.",
+        "placeholder": "Unión craneocervical: [alineación ósea conservada / anomalía ósea descrita / sospecha de alteración / estudio limitado]. La radiografía simple no excluye lesión ligamentaria, medular, de fosa posterior ni malformación de Chiari.",
         "order": 2
       },
       {
@@ -1679,7 +1679,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC para detalle óseo/trauma y RM para médula, fosa posterior, ligamentos y anomalías neurales según indicación.",
+        "placeholder": "En trauma cervical con criterios NEXUS/CCR positivos, TC cervical sin contraste es la imagen inicial preferida en adultos; RM si sospecha lesión medular, ligamentaria o de raíces. Reservar radiografía para preguntas óseas seleccionadas cuando sea apropiado; no usarla para descartar trauma de riesgo.",
         "order": 3
       }
     ],
@@ -1695,15 +1695,32 @@
     "id": "a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be",
     "body_part": "DEDO",
     "version": "1.0",
-    "description": "Radiografía dirigida de uno o varios dedos con proyecciones PA, oblicua y lateral; identificar cada dedo y no extrapolar a los no incluidos.",
-    "defaults": {},
+    "description": "Radiografía dirigida de uno o varios dedos de la mano. La lateralidad y cada dedo deben identificarse individualmente; la serie debe cubrir las falanges y las articulaciones relevantes sin extrapolar hallazgos a dedos no incluidos.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Dedo(s) [ ], mano [derecha/izquierda], proyecciones PA, oblicua y lateral centradas en cada dedo. Identificar por separado cada dedo estudiado; incluir articulaciones metacarpofalángica e interfalángicas pertinentes. Si la proyección estándar se modifica por dolor/deformidad, consignarlo."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Por cada dedo: falanges distal/media/proximal según anatomía, cortical y alineación; articulaciones interfalángicas y metacarpofalángica incluida; fractura [localización, desplazamiento, angulación, extensión articular]; luxación/subluxación; cuerpos extraños y tumefacción de partes blandas. No extrapolar a dedos o articulaciones no incluidos."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Dedo [ ] de mano [derecha/izquierda]: [sin lesión ósea aguda visible / fractura descrita / luxación / hallazgo crónico / estudio limitado]. Precisar si hay extensión articular o incongruencia."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "En trauma agudo, radiografía de la región de interés es el estudio inicial. Si las imágenes son negativas/equívocas y persiste sospecha clínica, considerar repetición en 10–14 días, TC o RM según la lesión sospechada. Ecografía/RM pueden ser útiles para lesión tendinosa; no afirmar que la radiografía excluye lesión de tejidos blandos."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías del dedo [pulgar/índice/medio/anular/meñique], mano [derecha/izquierda], proyecciones PA, oblicua y lateral centradas en el dedo. Si se estudian varios dedos, identificarlos individualmente; incluir articulación metacarpofalángica e interfalángicas pertinentes.",
+        "placeholder": "Dedo(s) [ ], mano [derecha/izquierda], proyecciones PA, oblicua y lateral centradas en cada dedo. Identificar por separado cada dedo estudiado; incluir articulaciones metacarpofalángica e interfalángicas pertinentes. Si la proyección estándar se modifica por dolor/deformidad, consignarlo.",
         "order": 0
       },
       {
@@ -1711,7 +1728,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Dedo [ ] de mano [derecha/izquierda]: falange distal, media y proximal según anatomía [cortical/alineación]. Articulaciones interfalángicas y metacarpofalángica incluida [congruencia/espacio]. Fractura [localización, desplazamiento, angulación, extensión articular]; luxación/subluxación [ ]; partes blandas/cuerpo extraño [ ]. No extrapolar a dedos no incluidos.",
+        "placeholder": "Por cada dedo: falanges distal/media/proximal según anatomía, cortical y alineación; articulaciones interfalángicas y metacarpofalángica incluida; fractura [localización, desplazamiento, angulación, extensión articular]; luxación/subluxación; cuerpos extraños y tumefacción de partes blandas. No extrapolar a dedos o articulaciones no incluidos.",
         "order": 1
       },
       {
@@ -1719,7 +1736,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Dedo [ ] [derecho/izquierdo]: [sin lesión ósea aguda / fractura / luxación / artrosis / lesión focal].",
+        "placeholder": "Dedo [ ] de mano [derecha/izquierda]: [sin lesión ósea aguda visible / fractura descrita / luxación / hallazgo crónico / estudio limitado]. Precisar si hay extensión articular o incongruencia.",
         "order": 2
       },
       {
@@ -1727,7 +1744,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con sitio exacto de dolor y examen. Si persiste sospecha de fractura oculta o lesión tendinosa/placa volar, considerar control o imagen avanzada según hallazgo clínico.",
+        "placeholder": "En trauma agudo, radiografía de la región de interés es el estudio inicial. Si las imágenes son negativas/equívocas y persiste sospecha clínica, considerar repetición en 10–14 días, TC o RM según la lesión sospechada. Ecografía/RM pueden ser útiles para lesión tendinosa; no afirmar que la radiografía excluye lesión de tejidos blandos.",
         "order": 3
       }
     ],
@@ -1743,23 +1760,23 @@
     "id": "7477c241-938f-4ccc-a60b-dfbd0161036f",
     "body_part": "DENSITOMETRÍA",
     "version": "1.0",
-    "description": "DXA central para diagnóstico densitométrico en columna lumbar y cadera. No incluye VFA, TBS, cuerpo total ni ultrasonido cuantitativo, salvo estudio adicional documentado.",
+    "description": "DXA central de columna lumbar y cadera para evaluación de densidad mineral ósea. La clasificación diagnóstica depende de edad, sexo, estado menopáusico, sitios anatómicos válidos y criterios ISCD; no debe extrapolarse a mediciones no válidas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "DXA central: columna PA L1-L4 y cadera total/cuello femoral [sitios efectivamente adquiridos]; equipo/fabricante/modelo/software [ ]; indicación y antecedentes de fractura/tratamiento [ ]; calidad técnica, posicionamiento, artefactos y ROI excluidas con motivo [ ]; comparabilidad con equipo/centro previo y LSC local [si disponible]."
+        "text": "DXA central: columna PA L1-L4 y cadera total/cuello femoral [sitios adquiridos]; equipo, fabricante, modelo y software [ ]; indicación y antecedentes de fractura/tratamiento [ ]; posicionamiento, calidad, artefactos y ROI excluidas con motivo [ ]; comparabilidad con equipo previo y LSC local [si disponible]. Registrar si se midieron una o ambas caderas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Por sitio/ROI válida: BMD (g/cm²), T-score o Z-score y base de referencia. Usar T-score en mujeres posmenopáusicas y hombres ≥50 años; Z-score en mujeres premenopáusicas y hombres <50 años (Z ≤−2,0: por debajo de lo esperado para la edad). En transición menopáusica puede aplicarse criterio OMS según contexto. Documentar vértebras excluidas y motivo; no clasificar con ROI no válida. FRAX solo si indicado, calculado y con entradas documentadas. No incorporar VFA, TBS ni cuerpo total si no se realizaron."
+        "text": "Por ROI válida: BMD (g/cm²), T-score o Z-score y base de referencia. T-score en mujeres posmenopáusicas y hombres ≥50 años; Z-score en mujeres premenopáusicas y hombres <50 años. Z ≤−2,0: por debajo de lo esperado para la edad. En transición menopáusica puede aplicarse criterio OMS según contexto. Usar PA L1-L4; excluir solo vértebras afectadas por artefacto/cambio estructural y documentar motivo. Para diagnóstico usar cuello femoral o cadera total, el valor válido más bajo. No usar área de Ward ni trocánter mayor."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "DXA central: clasificación aplicable según edad/sexo/estado menopáusico y sitio anatómico válido. En mujeres posmenopáusicas y hombres ≥50 años, aplicar criterios OMS en columna lumbar, cadera total o cuello femoral; informar el sitio válido más bajo. En población más joven, describir Z-score y rango esperado para la edad; no diagnosticar osteoporosis por BMD aislada en hombres <50 años."
+        "text": "DXA central: clasificación aplicable por grupo y sitio válido. En mujeres posmenopáusicas y hombres ≥50 años, osteoporosis densitométrica si T-score ≤−2,5 en columna lumbar, cuello femoral o cadera total. En población más joven, informar Z-score y rango esperado para edad; no diagnosticar osteoporosis por BMD aislada en hombres <50 años."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comparar estudios solo si técnicamente comparables y valorar cambio frente a LSC del centro/equipo. Intervalo de repetición individualizado según riesgo, tratamiento y posibilidad de modificar conducta; no recomendar fármacos automáticamente."
+        "text": "Comparar cambios solo entre equipos cross-calibrados y frente a LSC del centro; informar cambio en g/cm² y no declarar cambio significativo si no supera LSC. Repetición individualizada según riesgo, tratamiento y probabilidad de modificar conducta. No recomendar fármacos automáticamente ni interpretar sitios técnicamente inválidos."
       }
     },
     "sections": [
@@ -1768,7 +1785,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA central: columna PA L1-L4 y cadera total/cuello femoral [sitios efectivamente adquiridos]; equipo/fabricante/modelo/software [ ]; indicación y antecedentes de fractura/tratamiento [ ]; calidad técnica, posicionamiento, artefactos y ROI excluidas con motivo [ ]; comparabilidad con equipo/centro previo y LSC local [si disponible].",
+        "placeholder": "DXA central: columna PA L1-L4 y cadera total/cuello femoral [sitios adquiridos]; equipo, fabricante, modelo y software [ ]; indicación y antecedentes de fractura/tratamiento [ ]; posicionamiento, calidad, artefactos y ROI excluidas con motivo [ ]; comparabilidad con equipo previo y LSC local [si disponible]. Registrar si se midieron una o ambas caderas.",
         "order": 0
       },
       {
@@ -1776,7 +1793,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por sitio/ROI válida: BMD (g/cm²), T-score o Z-score y base de referencia. Usar T-score en mujeres posmenopáusicas y hombres ≥50 años; Z-score en mujeres premenopáusicas y hombres <50 años (Z ≤−2,0: por debajo de lo esperado para la edad). En transición menopáusica puede aplicarse criterio OMS según contexto. Documentar vértebras excluidas y motivo; no clasificar con ROI no válida. FRAX solo si indicado, calculado y con entradas documentadas. No incorporar VFA, TBS ni cuerpo total si no se realizaron.",
+        "placeholder": "Por ROI válida: BMD (g/cm²), T-score o Z-score y base de referencia. T-score en mujeres posmenopáusicas y hombres ≥50 años; Z-score en mujeres premenopáusicas y hombres <50 años. Z ≤−2,0: por debajo de lo esperado para la edad. En transición menopáusica puede aplicarse criterio OMS según contexto. Usar PA L1-L4; excluir solo vértebras afectadas por artefacto/cambio estructural y documentar motivo. Para diagnóstico usar cuello femoral o cadera total, el valor válido más bajo. No usar área de Ward ni trocánter mayor.",
         "order": 1
       },
       {
@@ -1784,7 +1801,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA central: clasificación aplicable según edad/sexo/estado menopáusico y sitio anatómico válido. En mujeres posmenopáusicas y hombres ≥50 años, aplicar criterios OMS en columna lumbar, cadera total o cuello femoral; informar el sitio válido más bajo. En población más joven, describir Z-score y rango esperado para la edad; no diagnosticar osteoporosis por BMD aislada en hombres <50 años.",
+        "placeholder": "DXA central: clasificación aplicable por grupo y sitio válido. En mujeres posmenopáusicas y hombres ≥50 años, osteoporosis densitométrica si T-score ≤−2,5 en columna lumbar, cuello femoral o cadera total. En población más joven, informar Z-score y rango esperado para edad; no diagnosticar osteoporosis por BMD aislada en hombres <50 años.",
         "order": 2
       },
       {
@@ -1792,7 +1809,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar estudios solo si técnicamente comparables y valorar cambio frente a LSC del centro/equipo. Intervalo de repetición individualizado según riesgo, tratamiento y posibilidad de modificar conducta; no recomendar fármacos automáticamente.",
+        "placeholder": "Comparar cambios solo entre equipos cross-calibrados y frente a LSC del centro; informar cambio en g/cm² y no declarar cambio significativo si no supera LSC. Repetición individualizada según riesgo, tratamiento y probabilidad de modificar conducta. No recomendar fármacos automáticamente ni interpretar sitios técnicamente inválidos.",
         "order": 3
       }
     ],
@@ -1808,23 +1825,23 @@
     "id": "52590944-9bc6-40a6-b499-b77085428f12",
     "body_part": "DENSITOMETRÍA",
     "version": "1.0",
-    "description": "DXA central con uno o ambos complementos VFA y TBS solo si fueron adquiridos/procesados. No es una plantilla de cuerpo total ni de ultrasonido cuantitativo; el antebrazo 33% se documenta solo si está indicado.",
+    "description": "Plantilla combinada para DXA central con VFA y/o TBS únicamente cuando esas adquisiciones y análisis se hayan realizado. VFA y TBS son complementarios, no sustituyen la interpretación de DXA ni deben presentarse como realizados por defecto.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% [solo si indicado/adquirido]. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión; solo adultos ≥40 años]. Equipo/fabricante/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [si disponible]. TBS solo en adultos ≥40 años y dentro del rango de IMC validado por fabricante."
+        "text": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% solo si indicado/adquirido. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión]. Equipo/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [ ]. TBS solo adultos ≥40 años y dentro del rango de IMC validado por fabricante."
       },
       "Hallazgos": {
         "required": true,
-        "text": "DXA por ROI válida: BMD g/cm², T-score/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA, si realizada: vértebras evaluables/no evaluables; deformidades y si son compatibles con fractura; grado semicuantitativo si valorable; hallazgos vertebrales o extra vertebrales no explicados. TBS, si procesado: analizar L1-L4 sin exclusiones; informar valor, población/uso aplicable y validez; no informar si existe artefacto estructural o patológico severo (p. ej., vertebra plana, laminectomía, material, metástasis)."
+        "text": "DXA por ROI válida: BMD, T/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA: vértebras evaluables/no evaluables; deformidades y compatibilidad con fractura; evaluación visual y grado/severidad si valorable; patología vertebral/extra-vertebral no explicada. No diagnosticar fractura por morfometría aislada. TBS: valor L1-L4 sin exclusiones; informar solo si calidad y rango válidos; no reportar ante artefacto estructural/patológico severo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "DXA: clasificación densitométrica basada solo en sitios válidos. VFA: [fractura vertebral compatible/no compatible/no concluyente], indicando niveles no evaluables. TBS: valor e interpretación complementaria conforme a software y rango validado; no usarlo aisladamente para indicar tratamiento."
+        "text": "DXA: clasificación densitométrica basada solo en sitios válidos. VFA: [fractura vertebral compatible / no compatible / no concluyente], niveles no evaluables y grado si valorable. TBS: valor e interpretación complementaria conforme a software/rango; no utilizarlo aisladamente para indicar tratamiento."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si VFA muestra hallazgo dudoso, atípico o vértebra no evaluable cuya caracterización cambie conducta, considerar radiografía/TC/RM según contexto. TBS puede complementar la estimación de riesgo (p. ej., FRAX ajustado cuando corresponda), pero no debe determinar tratamiento por sí solo ni utilizarse para monitorización rutinaria del cambio (no informar cambio seriado de TBS en práctica clínica habitual). Seguimiento DXA según riesgo y LSC local."
+        "text": "Realizar VFA según indicaciones ISCD (p. ej., T-score <−1 y factores clínicos de riesgo como edad, pérdida de talla, fractura previa o glucocorticoides). Si VFA es dudosa/atípica o no evaluable y cambia conducta, caracterizar con radiografía/TC/RM. TBS puede ajustar riesgo/FRAX cuando corresponda, pero no determina tratamiento por sí solo ni se recomienda monitorizar cambios seriados de TBS en práctica rutinaria."
       }
     },
     "sections": [
@@ -1833,7 +1850,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% [solo si indicado/adquirido]. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión; solo adultos ≥40 años]. Equipo/fabricante/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [si disponible]. TBS solo en adultos ≥40 años y dentro del rango de IMC validado por fabricante.",
+        "placeholder": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% solo si indicado/adquirido. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión]. Equipo/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [ ]. TBS solo adultos ≥40 años y dentro del rango de IMC validado por fabricante.",
         "order": 0
       },
       {
@@ -1841,7 +1858,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA por ROI válida: BMD g/cm², T-score/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA, si realizada: vértebras evaluables/no evaluables; deformidades y si son compatibles con fractura; grado semicuantitativo si valorable; hallazgos vertebrales o extra vertebrales no explicados. TBS, si procesado: analizar L1-L4 sin exclusiones; informar valor, población/uso aplicable y validez; no informar si existe artefacto estructural o patológico severo (p. ej., vertebra plana, laminectomía, material, metástasis).",
+        "placeholder": "DXA por ROI válida: BMD, T/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA: vértebras evaluables/no evaluables; deformidades y compatibilidad con fractura; evaluación visual y grado/severidad si valorable; patología vertebral/extra-vertebral no explicada. No diagnosticar fractura por morfometría aislada. TBS: valor L1-L4 sin exclusiones; informar solo si calidad y rango válidos; no reportar ante artefacto estructural/patológico severo.",
         "order": 1
       },
       {
@@ -1849,7 +1866,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA: clasificación densitométrica basada solo en sitios válidos. VFA: [fractura vertebral compatible/no compatible/no concluyente], indicando niveles no evaluables. TBS: valor e interpretación complementaria conforme a software y rango validado; no usarlo aisladamente para indicar tratamiento.",
+        "placeholder": "DXA: clasificación densitométrica basada solo en sitios válidos. VFA: [fractura vertebral compatible / no compatible / no concluyente], niveles no evaluables y grado si valorable. TBS: valor e interpretación complementaria conforme a software/rango; no utilizarlo aisladamente para indicar tratamiento.",
         "order": 2
       },
       {
@@ -1857,7 +1874,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si VFA muestra hallazgo dudoso, atípico o vértebra no evaluable cuya caracterización cambie conducta, considerar radiografía/TC/RM según contexto. TBS puede complementar la estimación de riesgo (p. ej., FRAX ajustado cuando corresponda), pero no debe determinar tratamiento por sí solo ni utilizarse para monitorización rutinaria del cambio (no informar cambio seriado de TBS en práctica clínica habitual). Seguimiento DXA según riesgo y LSC local.",
+        "placeholder": "Realizar VFA según indicaciones ISCD (p. ej., T-score <−1 y factores clínicos de riesgo como edad, pérdida de talla, fractura previa o glucocorticoides). Si VFA es dudosa/atípica o no evaluable y cambia conducta, caracterizar con radiografía/TC/RM. TBS puede ajustar riesgo/FRAX cuando corresponda, pero no determina tratamiento por sí solo ni se recomienda monitorizar cambios seriados de TBS en práctica rutinaria.",
         "order": 3
       }
     ],
@@ -1873,23 +1890,23 @@
     "id": "f5833a4e-0039-466f-b9e6-8ca63e95fd91",
     "body_part": "CALCÁNEO",
     "version": "1.0",
-    "description": "Evaluación cuantitativa por ultrasonido del calcáneo mediante parámetros propios del dispositivo; no es DXA.",
+    "description": "Ultrasonido cuantitativo de calcáneo (QUS) para estimación de riesgo de fractura mediante parámetros específicos del dispositivo. El calcáneo es el único sitio validado para uso clínico QUS en manejo de osteoporosis; QUS no equivale a DXA central.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Equipo/fabricante/modelo/software [ ]; sitio [calcáneo derecho/izquierdo]; técnica de acoplamiento/posicionamiento [ ]; control de calidad [ ]; parámetros informados por el dispositivo [ ]."
+        "text": "Equipo/fabricante/modelo/software [ ]; calcáneo [derecho/izquierdo]; técnica de acoplamiento/posicionamiento [ ]; control de calidad [ ]; parámetros y protocolo del fabricante [ ]; factores que afecten la medición [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Velocidad del sonido (SOS) [ ]; atenuación ultrasónica de banda ancha (BUA) [ ]; índice de rigidez/índice cuantitativo [ ]; valores absolutos y referencias específicas del equipo [ ]; calidad de medición y limitaciones [ ]. No introducir BMD DXA ni aplicar T-score/criterios OMS salvo equivalencia diagnóstica validada para el dispositivo y sitio."
+        "text": "Velocidad del sonido (SOS) [ ]; atenuación ultrasónica de banda ancha (BUA) [ ]; índice de rigidez u otro índice validado [ ]; valores absolutos y referencias específicas del equipo [ ]; calidad y limitaciones [ ]. No convertir a BMD DXA ni aplicar T-score OMS si el dispositivo no tiene validación diagnóstica específica."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Ultrasonido cuantitativo de calcáneo: [resultado según referencia específica del dispositivo / probabilidad de fractura estimada si el equipo la valida]. No etiquetar osteoporosis por T-score QUS ni equiparar resultado con DXA central."
+        "text": "QUS de calcáneo: [resultado según referencia específica del dispositivo / estimación de riesgo de fractura validada / medición no concluyente]. No etiquetar osteoporosis mediante equivalencia no validada con DXA central."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si se requiere diagnóstico densitométrico o decisión terapéutica, considerar DXA central de columna/cadera. QUS de calcáneo no sustituye DXA ni debe utilizarse para monitorizar respuesta al tratamiento."
+        "text": "Utilizar solo dispositivo y umbrales validados; integrar factores clínicos de riesgo. La DXA central de columna/cadera es preferida para decisiones terapéuticas y debe realizarse cuando sea posible. QUS no sustituye DXA para diagnóstico ni se recomienda para monitorizar respuesta al tratamiento."
       }
     },
     "sections": [
@@ -1898,7 +1915,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Equipo/fabricante/modelo/software [ ]; sitio [calcáneo derecho/izquierdo]; técnica de acoplamiento/posicionamiento [ ]; control de calidad [ ]; parámetros informados por el dispositivo [ ].",
+        "placeholder": "Equipo/fabricante/modelo/software [ ]; calcáneo [derecho/izquierdo]; técnica de acoplamiento/posicionamiento [ ]; control de calidad [ ]; parámetros y protocolo del fabricante [ ]; factores que afecten la medición [ ].",
         "order": 0
       },
       {
@@ -1906,7 +1923,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Velocidad del sonido (SOS) [ ]; atenuación ultrasónica de banda ancha (BUA) [ ]; índice de rigidez/índice cuantitativo [ ]; valores absolutos y referencias específicas del equipo [ ]; calidad de medición y limitaciones [ ]. No introducir BMD DXA ni aplicar T-score/criterios OMS salvo equivalencia diagnóstica validada para el dispositivo y sitio.",
+        "placeholder": "Velocidad del sonido (SOS) [ ]; atenuación ultrasónica de banda ancha (BUA) [ ]; índice de rigidez u otro índice validado [ ]; valores absolutos y referencias específicas del equipo [ ]; calidad y limitaciones [ ]. No convertir a BMD DXA ni aplicar T-score OMS si el dispositivo no tiene validación diagnóstica específica.",
         "order": 1
       },
       {
@@ -1914,7 +1931,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ultrasonido cuantitativo de calcáneo: [resultado según referencia específica del dispositivo / probabilidad de fractura estimada si el equipo la valida]. No etiquetar osteoporosis por T-score QUS ni equiparar resultado con DXA central.",
+        "placeholder": "QUS de calcáneo: [resultado según referencia específica del dispositivo / estimación de riesgo de fractura validada / medición no concluyente]. No etiquetar osteoporosis mediante equivalencia no validada con DXA central.",
         "order": 2
       },
       {
@@ -1922,7 +1939,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se requiere diagnóstico densitométrico o decisión terapéutica, considerar DXA central de columna/cadera. QUS de calcáneo no sustituye DXA ni debe utilizarse para monitorizar respuesta al tratamiento.",
+        "placeholder": "Utilizar solo dispositivo y umbrales validados; integrar factores clínicos de riesgo. La DXA central de columna/cadera es preferida para decisiones terapéuticas y debe realizarse cuando sea posible. QUS no sustituye DXA para diagnóstico ni se recomienda para monitorizar respuesta al tratamiento.",
         "order": 3
       }
     ],
