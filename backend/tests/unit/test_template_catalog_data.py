@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 557
-    assert len(ids) == len(set(ids)) == 557
+    assert len(records) == 559
+    assert len(ids) == len(set(ids)) == 559
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,8 +53,8 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 406
-    assert len(inactive) == 151
+    assert len(active) == 407
+    assert len(inactive) == 152
     assert len(active) + len(inactive) == len(records)
 
 
@@ -229,6 +229,26 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_103_separates_pedal_and_intranodal_lymphangiography():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    retired = by_id["02b045b8-e65e-4b27-911d-e9a3d72727df"]
+    pedal = by_id["f1a0c005-0003-4000-8000-000000000001"]
+    intranodal = by_id["f1a0c005-0003-4000-8000-000000000002"]
+
+    assert retired["is_active"] is False
+    assert "plantilla paraguas histórica retirada" in retired["description"].lower()
+    assert pedal["name"] == "Linfangiografía Transpedal Convencional (Canulación de Linfáticos del Pie)"
+    assert intranodal["name"] == "Linfangiografía Intranodal Ecoguiada (Punción Ganglionar)"
+
+    pedal_text = " ".join(section["placeholder"] for section in pedal["sections"]).lower()
+    nodal_text = " ".join(section["placeholder"] for section in intranodal["sections"]).lower()
+    assert "canulación" in pedal_text and "pie" in pedal_text
+    assert "punción" in nodal_text and "ecográfica" in nodal_text
+    assert "no es la vía intranodal" in pedal["description"].lower()
+    assert "no requiere disección/canulación" in intranodal["description"].lower()
+    assert all(not (section["default_text"] or "").strip() for item in (pedal, intranodal) for section in item["sections"])
+
 
 def test_tanda_102_separates_cavernosometry_from_cavernosography():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
