@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 545 UUID; 545 UUID tienen revisión individual documentada, incluidas las dos nuevas plantillas de órbitas de Tanda 98. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 553 UUID; 553 UUID tienen revisión individual documentada, incluidas las ocho nuevas plantillas de extremidades de Tanda 99. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2691,3 +2691,35 @@ La revisión de identidad del procedimiento detectó que dos plantillas CT mezcl
 Se protege la separación de los cuatro protocolos, el uso de contraste según indicación, la delimitación del campo y la ausencia de contenido precargado como hallazgo normal.
 
 **Límites:** las fuentes ACR orientan la selección del protocolo por escenario clínico; no constituyen una indicación automática para todos los pacientes. La plantilla debe describir solo lo adquirido y evaluable.
+
+
+## Tanda 99 — separación anatómica de TC de extremidades por trauma
+
+Se retira de uso activo la plantilla paraguas «TAC de Extremidad / Articulación por Trauma», porque una plantilla única para cualquier articulación mezclaba anatomías, patrones de fractura y descriptores de articulación distintos. Se conserva el UUID histórico inactivo y se crean ocho protocolos de TC sin contraste, cada uno limitado a una región anatómica.
+
+### Plantillas nuevas
+
+- `f1a0c003-0001-4000-8000-000000000005` — TC de hombro: húmero proximal, glenoides y escápula; no pretende caracterizar manguito o labrum.
+- `f1a0c003-0001-4000-8000-000000000006` — TC de codo: húmero distal, cabeza radial, coronoides y olécranon.
+- `f1a0c003-0001-4000-8000-000000000007` — TC de muñeca: radio/ulna distales, carpo, alineación y superficie articular.
+- `f1a0c003-0001-4000-8000-000000000008` — TC de mano: metacarpianos, falanges y articulaciones digitales.
+- `f1a0c003-0001-4000-8000-000000000009` — TC de cadera: fémur proximal y acetábulo; no equivale a TC de pelvis completa.
+- `f1a0c003-0001-4000-8000-000000000010` — TC de rodilla: meseta tibial, cóndilos, rótula y articulación.
+- `f1a0c003-0001-4000-8000-000000000011` — TC de tobillo: mortaja, maléolos, plafond y astrágalo.
+- `f1a0c003-0001-4000-8000-000000000012` — TC de pie: mediopié, articulación de Lisfranc, retropié y antepié.
+
+Las plantillas aclaran que la TC no es el estudio inicial universal del trauma: las radiografías y los criterios clínicos suelen ser el primer paso. Se limita la TC sin contraste a caracterización ósea/fracturas ocultas seleccionadas; RM/US conservan su papel cuando la pregunta es médula ósea, tendones, ligamentos o meniscos.
+
+### Fuentes externas cotejadas
+
+1. **ACR Appropriateness Criteria — Acute Shoulder Pain.** Radiografía inicial; CT sin contraste para caracterización de fractura proximal humeral/escapular o fractura oculta seleccionada. https://acsearch.acr.org/docs/69433/Narrative/
+2. **ACR Appropriateness Criteria — Acute Elbow and Forearm Pain (New 2024).** CT sin contraste puede ser apropiada tras radiografías normales o indeterminadas cuando persiste sospecha de fractura; RM/US se priorizan para tendones/ligamentos. https://acsearch.acr.org/docs/3195154/Narrative/
+3. **ACR Appropriateness Criteria — Acute Hand and Wrist Trauma.** Radiografías como imagen inicial; CT sin contraste para caracterización de fracturas carpianas/radio distal y extensión articular; no se recomienda contraste IV para trauma agudo. https://acsearch.acr.org/docs/69418/Narrative/
+4. **ACR Appropriateness Criteria — Acute Hip Pain.** Radiografía inicial; CT sin contraste o RM pueden ser apropiadas ante sospecha de fractura con radiografías negativas/indeterminadas. https://acsearch.acr.org/docs/3082587/Narrative/
+5. **ACR Appropriateness Criteria — Acute Trauma to the Knee.** Radiografía inicial según criterios; CT sin contraste puede caracterizar fractura de meseta tibial o fractura oculta seleccionada, mientras RM es superior para médula, meniscos y ligamentos. https://acsearch.acr.org/docs/69419/Narrative/
+6. **ACR Appropriateness Criteria — Acute Trauma to the Ankle.** Radiografías según reglas de Ottawa; CT sin contraste se utiliza para fracturas complejas, osteocondrales o sospecha persistente tras radiografías. https://acsearch.acr.org/docs/69436/Narrative/
+7. **ACR Appropriateness Criteria — Acute Trauma to the Foot.** CT sin contraste puede caracterizar fractura oculta, lesión ósea de Lisfranc o fracturas complejas; RM es preferible para lesión ligamentaria/médula en escenarios pertinentes. https://acsearch.acr.org/docs/70546/Narrative/
+
+### Pruebas añadidas
+
+Se protege el retiro del UUID paraguas, la presencia de los ocho protocolos anatómicos, el uso de contraste no rutinario y la separación de los contenidos por región. 
