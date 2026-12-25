@@ -200,7 +200,7 @@
     "id": "96105748-052c-4a31-96a0-04267577b17a",
     "body_part": "CARDÍACA / CARDIO-ONCOLOGÍA",
     "version": "1.0",
-    "description": "Evaluación seriada de FEVI mediante ERNA/MUGA cuando esté clínicamente indicada, habitualmente si ecocardiografía no es diagnóstica o no resulta factible; no constituye primera línea universal de vigilancia.",
+    "description": "Evaluación seriada de FEVI mediante ERNA/MUGA cuando esté clínicamente indicada, principalmente si TTE no es diagnóstica y CMR no está disponible o está contraindicada; no constituye primera línea universal de vigilancia.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "ERNA/MUGA en reposo para seguimiento de función ventricular durante o después de tratamiento potencialmente cardiotóxico. Registrar fármaco(s), dosis acumulada, fechas/ciclos, factores de riesgo, indicación y modalidad previa. Documentar eritrocitos marcados con 99mTc, método de marcaje, actividad, calidad, ECG-gating (16–32 frames), proyección LAO óptima, vistas, equipo, software y método de cálculo. Registrar si ecocardiografía fue no diagnóstica/no factible o motivo clínico para ERNA; considerar que ecocardiografía y CMR suelen preferirse para vigilancia cuando son adecuadas.",
+        "placeholder": "ERNA/MUGA en reposo para seguimiento de función ventricular durante o después de tratamiento potencialmente cardiotóxico. Registrar fármaco(s), dosis acumulada, fechas/ciclos, factores de riesgo, indicación y modalidad previa. Documentar eritrocitos marcados con 99mTc, método de marcaje, actividad, calidad, ECG-gating (16–32 frames), proyección LAO óptima, vistas, equipo, software y método de cálculo. Registrar si TTE fue no diagnóstica/no factible y CMR no está disponible/está contraindicada, o el motivo clínico documentado para ERNA; TTE y CMR se prefieren para vigilancia cuando son adecuadas.",
         "order": 0
       },
       {
