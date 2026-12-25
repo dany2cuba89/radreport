@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 425
-    assert len(ids) == len(set(ids)) == 425
+    assert len(records) == 428
+    assert len(ids) == len(set(ids)) == 428
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 425
+    assert len(records) == 428
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -2932,3 +2932,37 @@ def test_tanda_208_neck_salivary_shoulder_liver_and_mri_breast_biopsy_templates(
     assert "fase portal venosa" in liver and "no debe confundirse con lavado mayor" in liver
     assert "si persiste no visible, cancelar/no biopsiar" in breast
     assert "localización prequirúrgica posterior es un procedimiento separado" in breast
+
+
+def test_tanda_209_splits_mri_breast_and_wrist_compound_templates():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    staging = by_id["f55add54-2558-4bbb-9bb1-af9e01b66ef7"]
+    response = by_id["f1a0c00b-0001-4000-8000-000000000001"]
+    unilateral = by_id["6f73529b-35c7-452c-b396-f690653e64ac"]
+    followup = by_id["f1a0c00b-0001-4000-8000-000000000002"]
+    wrist_noncontrast = by_id["9e3b1235-d09d-46e4-9794-30543d9a45e7"]
+    wrist_contrast = by_id["f1a0c00b-0001-4000-8000-000000000003"]
+
+    assert "estadificación" in staging["name"].lower()
+    assert "respuesta" not in staging["name"].lower()
+    assert "respuesta" in response["name"].lower()
+    assert "neoadyuvante" in response["name"].lower()
+    assert "seguimiento" not in unilateral["name"].lower()
+    assert "seguimiento" in followup["name"].lower()
+    assert "visible solo por rm" in followup["name"].lower()
+    assert "sin contraste intravenoso" in wrist_noncontrast["name"].lower()
+    assert "sin y con contraste intravenoso" in wrist_contrast["name"].lower()
+
+    for item in [staging, response, unilateral, followup, wrist_noncontrast, wrist_contrast]:
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    response_text = " ".join(s["placeholder"] for s in response["sections"]).lower()
+    followup_text = " ".join(s["placeholder"] for s in followup["sections"]).lower()
+    assert "rm basal pretratamiento" in response_text
+    assert "no declarar respuesta patológica completa" in response_text
+    assert "no se utiliza para seguimiento de hallazgos birads 3 de mamografía/ecografía" in followup["description"].lower()
+    assert "no usar rm para diferir biopsia indicada" in followup_text
