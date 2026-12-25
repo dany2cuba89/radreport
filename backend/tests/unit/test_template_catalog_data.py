@@ -3512,3 +3512,34 @@ def test_tanda_227_pancreas_parathyroid_soft_tissue_neck_and_pelvis_templates_ar
     assert "no asumir lipoma ni benignidad" in superficial_text
     assert "niveles i-vi" in neck_text and "no debe retrasar el estudio seccional" in neck_text
     assert "no asumir vejiga anecoica normal ni ovarios normales" in pelvis_text
+
+
+
+def test_tanda_228_penile_renal_knee_adrenal_and_thyroid_ultrasound_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "e2d330c4-2919-43f0-a576-03de3da4e291",
+        "195d715b-1c96-4b6c-b00a-c877dd8ee2eb",
+        "00793d08-412b-4528-be20-1e672a85e2b8",
+        "353d9b48-7efc-4ec7-adcc-8b256e2e11c3",
+        "5f0ff94a-dd84-45f9-b714-7ddd6343d569",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    penile, renal, knee, adrenal, thyroid = [by_id[i] for i in ids]
+    penile_text = " ".join(section["placeholder"] for section in penile["sections"]).lower()
+    renal_text = " ".join(section["placeholder"] for section in renal["sections"]).lower()
+    knee_text = " ".join(section["placeholder"] for section in knee["sections"]).lower()
+    adrenal_text = " ".join(section["placeholder"] for section in adrenal["sections"]).lower()
+    thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
+    assert "ansiedad" in penile_text and "no inferir fuga venosa" in penile_text
+    assert "no asignar bosniak" in renal_text
+    assert "nervio fibular común" in knee_text and "semimembranoso y gastrocnemio medial" in knee_text
+    assert "no usar us negativa para excluir masa" in adrenal_text
+    assert "cinco dominios b-mode" in thyroid_text and "tr1–tr5" in thyroid_text
