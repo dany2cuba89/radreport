@@ -1,51 +1,5 @@
 [
   {
-    "name": "Ecografía Abdominal (Completa, Superior, Inferior, Próstata, VB, Hígado-Páncreas-Bazo, Renal, Vejiga, Aorta)",
-    "modality": "US",
-    "id": "ac761238-6a22-4943-9069-2ec61bcf9110",
-    "body_part": "ABDOMEN",
-    "version": "1.0",
-    "description": "Ecografía abdominal por regiones",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Sonda convexa 2-5 MHz (curva) y lineal 7-12 MHz para pared y vejiga; ayuno según región y vejiga llena para pelvis; barrido transabdominal hepático-biliar, pancreático-esplénico, renal, aórtico-cavo y vesicoprostático; Doppler color de vasos hepáticos y renales si se solicita; el examen se adapta a los órganos incluidos en la solicitud.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Hígado [13 cm], contorno liso, parénquima [homogéneo / esteatosis leve]; VB sin litiasis, pared [2 mm], colédoco [0,4 cm]. Páncreas [normal]; bazo [11 cm]. Riñones [10,5 y 10 cm], sin hidronefrosis ni litiasis [o quiste cortical Bosniak I de 1,5 cm]. Aorta [2,1 cm]; IVC [permeable]. Vejiga [distendida sin ectasia]; próstata [32 mL homogénea, sin nódulos]. Sin líquido libre.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio abdominal [sin hallazgos significativos en los órganos explorados / hígado con esteatosis leve / quiste renal simple Bosniak I / hiperplasia prostática benigna]; [estructuras no visualizadas por gases si aplica].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Correlacionar con síntomas y laboratorio (perfil hepático/renal, PSA si próstata). [Quiste simple: sin seguimiento; esteatosis: pérdida de peso y control metabólico; HBP: manejo urológico si síntomas; repetir según cambio clínico].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
     "name": "Ecografía Abdominal Completa",
     "modality": "US",
     "id": "79fe2c44-0d74-4436-ada6-882a2c77bd3a",
@@ -108,52 +62,6 @@
         "text": "Correlacionar con síntomas y pruebas de laboratorio. Ecografía pélvica o prostática debe solicitarse/documentarse como evaluación adicional cuando corresponda; no inferir normalidad de órganos no visualizados."
       }
     }
-  },
-  {
-    "name": "Ecografía abdominal completa (duplicado histórico retirado)",
-    "modality": "US",
-    "id": "a3d01d50-f825-40cd-bdca-d4237a4ff80d",
-    "body_part": "ABDOMEN",
-    "version": "1.0",
-    "description": "Duplicado de Ecografía Abdominal Completa; su lista de órganos y Doppler añadía estructuras no siempre exploradas, y valores normales prellenados. Se conserva para informes históricos; no aparece al crear estudios nuevos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Sonda convexa 2-6 MHz, ayuno ≥6 h, decúbito supino y lateral derecho para hígado, bazo y riñones; se documentan diámetros longitudinales y transversales de todos los órganos y se mide el colédoco en su porción proximal; Doppler color de tronco portal, venas hepáticas, aorta y renales; vejiga llena para pelvis.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Hígado: diámetro [14 cm], contorno regular, parénquima homogéneo, sin lesiones focales; vena porta [11 mm, hepatópeto 18 cm/s]. VB [alitiásica, pared 2 mm; Murphy ecográfico negativo], colédoco [4 mm, no dilatado]. Páncreas [homogéneo, sin Wirsung dilatado]. Bazo [11,8 cm]. Riñones [11 y 10,5 cm], sin hidronefrosis [ni quiste Bosniak II]. Aorta [2,0 cm, sin aneurisma], IVC [1,6 cm colapsable]. Vejiga [normal]; [próstata 28 mL / útero 7 cm].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Examen abdominal completo [normal]; [hallazgos: hígado con esteatosis grado I, quiste renal simple Bosniak I, barro biliar] sin complicaciones; aorta no aneurismática; vía urinaria no dilatada.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Seguimiento según hallazgos y síntomas; [esteatosis: control metabólico y ecografía anual; barro biliar: colecistectomía si cólico; aorta 2 cm: eco-Doppler cada 5 años en tamizaje; quiste Bosniak I: no requiere vigilancia].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Ecografía Abdominal Superior (Hígado, VB, Páncreas, Bazo)",
@@ -371,98 +279,6 @@
       }
     ],
     "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía de cadera infantil Graf (duplicado histórico retirado)",
-    "modality": "US",
-    "id": "7102925a-a94f-4b48-b084-fd8ea5261a76",
-    "body_part": "CADERA PEDIÁTRICA",
-    "version": "1.0",
-    "description": "Duplicado de Ecografía de Cadera Infantil (Graf); contenía valores y clasificación de ejemplo en el texto. Se conserva para informes históricos; no aparece al crear estudios nuevos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía de cadera infantil con sonda lineal 7-12 MHz en decúbito lateral, cadera en flexión leve y neutra, desde la ventana lateral; plano coronal estandarizado (línea iliaca horizontal) para medir ángulos alfa y beta de Graf y plano axial para cobertura anterior; comparación bilateral.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Cadera derecha: techo óseo glenoideo [correcto, ángulo alfa 62°], cartílago [beta 55°], cabeza femoral centrada, [hueso ilíaco recto], [labrum con cobertura adecuada]. Cadera izquierda: alfa [57°], beta [60°], morfología [Graf IIa/IIb], [cabeza centrada, sin desplazamiento]. Sin derrame articular [ni sinovitis]. [Cadera derecha Graf I; izquierda Graf IIa fisiológica para 6 semanas de edad].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Caderas [Graf I bilateral / Graf IIa derecha e izquierda, inmadurez fisiológica]; [displasia leve Graf IIb izquierda; Graf III-IV si luxación] sin inestabilidad en maniobras.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Graf I: sin seguimiento específico; [Graf IIa <6 semanas: control a las 6-12 semanas; Graf IIb o peor: arnés de Pavlik y control ecográfico seriado; displasia persistente: ortopedia pediátrica].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecocardiograma (Bidimensional, Doppler, Color) ± Impresión Color/CD",
-    "modality": "US",
-    "id": "8bca37ec-18d5-4d9c-bbb4-0a02240886d3",
-    "body_part": "CARDÍACA",
-    "version": "1.0",
-    "description": "Ecocardiograma transtorácico completo",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecocardiograma transtorácico con sonda sectorial phased-array de 1-5 MHz en decúbito lateral izquierdo; planos paraesternal eje largo/corto, apical cuatro/dos cámaras, subcostal y suprasternal; modo M, Doppler color y espectral (pulsado, continuo) de válvulas, gradientes y derivados; sincronización con ECG.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Cavidades de tamaño normal: VI [DTD 48 mm, DTS 30 mm], aurícula izquierda [35 mm], VD [24 mm]. Función sistólica biventricular conservada, FEVI [62%] por Simpson; sin alteraciones de contractilidad [o hipoquinesia inferolateral]. Válvulas [aórtica trivalva, mitral sin estenosis] con [insuficiencia mitral leve] y gradiente medio aórtico [3 mmHg]; PSAP estimada [24 mmHg]. Sin trombos, masas ni derrame pericárdico [o derrame mínimo]. VCI [colapsable, 1,7 cm].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecocardiograma transtorácico con [función sistólica preservada, FEVI 62%, sin valvulopatía significativa ni hipertensión pulmonar; insuficiencia mitral leve] / [disfunción sistólica ligera FEVI 45% con hipoquinesia segmentaria].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Repetir según evolución clínica; [valvulopatía: control anual; FEVI <50%: optimizar tratamiento neurohormonal y control en 3-6 meses; valorar RM cardíaca si miocardiopatía no aclarada].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -928,52 +744,6 @@
     "updated_at": "2026-12-24T00:00:00"
   },
   {
-    "name": "Ecografía Transfontanelar (Neonatal)",
-    "modality": "US",
-    "id": "06fcea36-5c5e-44f7-84b4-76bf63980d95",
-    "body_part": "FONTANELA",
-    "version": "1.0",
-    "description": "Plantilla histórica general de ecografía transfontanelar, retirada del selector por solapamiento con el protocolo completo de neurosonografía neonatal e infantil. Se conserva su UUID para informes previos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía transfontanelar neonatal con sonda sectorial 7-10 MHz en la fontanela anterior, paciente en decúbito supino con la cabeza en posición neutra; se realizan planos coronales y sagitales de hemisferios, ventrículos, tálamos, cisterna magna y fosa posterior, y evaluación de la sustancia blanca periventricular; se documentan imágenes representativas.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ventrículos laterales con astas frontales de [ ] mm, índice de Levene de [ ]; simetría [conservada/leve asimetría]. Ecogenicidad periventricular [normal/aumentada], núcleos basales [ ]. Fosa posterior [ ], cisterna magna de [ ] mm. Hemorragia [ ]; sustancia blanca [ ]; línea media [ ]. Se observa [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Plantilla histórica retirada del selector. Para nuevos estudios utilizar Neurosonografía neonatal e infantil (protocolo completo y seguimiento).",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
     "name": "Neurosonografía Neonatal e Infantil (Hemorragia, Ventriculomegalia, Sustancia Blanca y Fosa Posterior)",
     "modality": "US",
     "id": "ed0d12de-922e-410f-ac8f-3b741cea0bcd",
@@ -1015,52 +785,6 @@
       }
     ],
     "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía Pélvica / Transvaginal / Obstétrica Temprana (retirada del selector)",
-    "modality": "US",
-    "id": "418a381f-28b8-4f77-8089-faf1fc675be8",
-    "body_part": "GINECOLÓGICA",
-    "version": "1.0",
-    "description": "Plantilla histórica combinada retirada: ginecología pélvica, localización de embarazo temprano y cervicometría tienen objetivos y elementos de informe distintos. Sustituida por plantillas específicas.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía transvaginal con sonda endocavitaria 5-9 MHz, vejiga vacía, paciente en litotomía; se identifican útero, endometrio, ovarios y cul-de-sac. Ante embarazo se busca saco gestacional intrauterino, saco vitelino, embrión y latido. La cervicometría se mide en plano sagital, del orificio interno al externo, sin presionar el cuello.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero de [ ] mm con endometrio de [ ] mm; se describe [ ]. Ovarios [ ] con cuerpo lúteo de [ ] mm. Saco gestacional intrauterino de [ ] mm, saco vitelino [presente], embrión con LCC de [ ] mm y latido de [ ] lpm. Concluye [ ] semanas. Cervicometría de [ ] mm, con dilatación del orificio interno [embudización en U/V]. Douglas [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Embarazo intrauterino [único] de [ ] semanas, [vital/no vital]. Cervicometría de [ ] mm [acortada <25 mm]. Ovarios [ ]. [Amenaza de aborto/incompetencia cervical].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Si cervicometría <25 mm o embudización, derivar a obstetricia para cerclaje o progesterona y reposo relativo. Embarazo no viable: manejo médico o quirúrgico. Control seriado de βhCG y ecografía en [ ] días si el embarazo es de localización incierta.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -1222,52 +946,6 @@
     }
   },
   {
-    "name": "Ecografía Mamaria (Bilateral/Unilateral)",
-    "modality": "US",
-    "id": "5f8fd408-2cda-44d2-a4dd-80222dd39c5f",
-    "body_part": "MAMA",
-    "version": "1.0",
-    "description": "Ecografía de mamas complementaria a mamografía",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía mamaria con transductor lineal 10-14 MHz, paciente en decúbito supino con brazo ipsilateral elevado; barrido radial y antidireccional en los cuatro cuadrantes y región retroareolar, extensión a axila y fosa supraclavicular según indicación; se documentan cortes ortogonales de todo hallazgo y se compara con estudio previo.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Glándulas mamarias con componente fibroglandular [homogéneo/heterogéneo], sin distorsión arquitectural. En cuadrante [superior externo] se identifica nódulo sólido/quistoso de [ ] mm, eco [hipoecoico/hiperecoico], márgenes [circunscritos/espiculados], orientación [paralela/no paralela], sombra [presente/ausente]; vascularidad [grado]. Ganglios axilares [describir].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Hallazgo mamario en [cuadrante] de [ ] mm, categoría BI-RADS [2/3/4A/4B/4C/5]. Sin/Con linfadenopatía axilar ecográfica.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Si BI-RADS 3, seguimiento en [6 meses] por [2 años]; BI-RADS 4-5, biopsia con aguja gruesa y evaluación por mastología u oncología. Control anual bilateral según edad y riesgo.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
     "name": "Ecografía Mamaria Bilateral Diagnóstica (± Elastografía)",
     "modality": "US",
     "id": "2fe10fa7-13fe-4518-afbf-6d521b0b84e9",
@@ -1309,52 +987,6 @@
       }
     ],
     "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía mamaria con BAAF combinada (retirada del selector)",
-    "modality": "US",
-    "id": "1c621cb4-b070-469f-bc31-f24230bdd908",
-    "body_part": "MAMA",
-    "version": "1.0",
-    "description": "Plantilla histórica retirada: mezclaba ecografía diagnóstica con procedimiento de punción aspirativa. Usar ecografía mamaria diagnóstica y plantilla independiente de biopsia/punción guiada.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía mamaria bilateral 12 MHz con mapping dirigido al nódulo de [cuadrante] y elastografía strain; luego técnica estéril para punción aspirativa con aguja fina (BAAF) 21-23G guiada en tiempo real, entrada [paralela/perpendicular], jeringa de 10 mL con aspiración en [ ] pasadas y obtención de muestras para citología.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Nódulo diana de [ ] mm, [hipoecoico/hiperecoico], margen [ ], vascularidad [ ], elastografía [ ]; sin calcificaciones ecográficas. Aguja visualizada en el centro de la lesión durante [ ] pasadas; material obtenido [ ]; sin complicaciones inmediatas. Resto mamario [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Punción aspirativa de nódulo mamario de [ ] mm guiada por ecografía, técnicamente satisfactoria; citología en trámite. Lesión corresponde a BI-RADS [ ].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Vigilancia del sitio de punción y analgesia simple si dolor. Correlacionar resultado citológico con BI-RADS; si citología atípica o insuficiente, repetir BAAF o realizar biopsia con aguja gruesa.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -1486,52 +1118,6 @@
         "text": "Correlación con mamografía/RM según edad, indicación y tratamiento; biopsia si lesión sospechosa. No atribuir toda lesión a cicatriz ni sustituir vigilancia oncológica."
       }
     }
-  },
-  {
-    "name": "Ecografía mamaria bilateral (duplicado paraguas retirado)",
-    "modality": "US",
-    "id": "4f2dd023-4341-499f-bc2b-d7ffb17dc65c",
-    "body_part": "MAMA",
-    "version": "1.0",
-    "description": "Plantilla redundante: su evaluación diagnóstica está cubierta por la plantilla bilateral específica. No utilizar densidad ecográfica A-D, que corresponde a categorías de composición mamográfica.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía bilateral con sonda lineal de 14 MHz y barrido en abanico de cada mama, incluidas las colas axilares; se asigna patrón de densidad ecográfico [A/B/C/D], se caracterizan masas con cortes ortogonales, se buscan quistes simples o complicados y se estudian ambas axilas; elastografía shear-wave en lesiones sólidas de [ ] mm.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Densidad fibroglandular [homogénea/heterogénea/marcada], con [ ] quistes simples menores de [ ] mm. Masa dominante en mama [ ] cuadrante [ ] de [ ] mm, [hipoecoica/hiperecoica], márgenes [ ], reforzamiento [ ], elastografía de [ ] kPa. Quiste complicado de [ ] mm con [ ]. Ganglios axilares bilaterales de [ ] mm, hilio [conservado/borrado].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Mama con patrón de densidad [ ]; masa dominante BI-RADS [ ]; quistes simples BI-RADS 2; ganglios axilares [reactivos/categoría 4].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Biopsia con aguja gruesa para BI-RADS 4-5 y valoración multidisciplinaria. Quistes simples: seguimiento anual. Ganglios con pérdida de hilio: control en [ ] semanas o punción; evitar el rastreo axilar repetitivo sin indicación.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Ecografía Mamaria Unilateral (Problema Focal, Seguimiento)",
@@ -1667,98 +1253,6 @@
       }
     ],
     "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía Obstétrica (1er/2do/3er Trimestre)",
-    "modality": "US",
-    "id": "5a73e602-5130-496b-957f-ea1d3e7a1b90",
-    "body_part": "OBSTÉTRICA",
-    "version": "1.0",
-    "description": "Ecografía obstétrica según trimestre",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía obstétrica transabdominal con sonda convexa 2-5 MHz, en decúbito supino o semi-Fowler, con vejiga moderadamente llena en el primer trimestre; barrido sistemático de útero, saco gestacional o feto, placenta, líquido amniótico y anexos; en segundo y tercer trimestre se completan planos sagitales, transversales y coronales y Doppler según edad gestacional.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero gestante con [ ] feto(s) en [situación/presentación]; edad gestacional [ ] semanas. Biometría: DBP [ ] mm, CA [ ] mm, LF [ ] mm, cerebelo [ ] mm. Placenta de predominio [ ], inserción [ ], grado [ ]. LA: [ILA/pozo mayor] de [ ] mm. Doppler [ ] con IP [ ]. Cuello uterino de [ ] mm. Anexos [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Embarazo único de [ ] semanas, feto vital, con crecimiento [adecuado/restringido]. Placenta [ ] y líquido amniótico [ ]. Sin malformaciones evidentes en el estudio realizado.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Continuar control prenatal; repetir biometría en [4 semanas] si hay sospecha de alteración del crecimiento. Administrar [ ] según edad gestacional y derivar a medicina materno-fetal si se altera el Doppler o la placenta.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía Obstétrica (1er/2do/3er Trimestre) / Perfil Biofísico / 3D-4D / Marcadores Genéticos / Cervicometría / Piloteo",
-    "modality": "US",
-    "id": "32b6981f-0c3e-44e7-8c9a-968dee3e99cf",
-    "body_part": "OBSTÉTRICA",
-    "version": "1.0",
-    "description": "Ecografía obstétrica completa según indicación",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Protocolo combinado de ecografía obstétrica en una sesión con sonda convexa 2-5 MHz y transvaginal 5-9 MHz para cervicometría; según indicación se incluyen perfil biofísico de cuatro componentes, estudio de marcadores [TN/hueso nasal/ductus venoso], reconstrucción 3D-4D de superficie y prueba de piloteo de [ ] min en decúbito lateral para evaluación del bienestar fetal.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Gestación de [ ] semanas, feto único vital, presentación [ ]. Mediciones: DBP [ ] mm, LCC [ ] mm, LF [ ] mm, CA [ ] mm, peso estimado [ ] g (percentil [ ]). LA [ ] mm, ILA [ ] mm; placenta [ ]. Perfil biofísico: [ ]/8 puntos (movimientos, tono, respiración, líquido). Cervicometría [ ] mm. Doppler de arteria umbilical con IP [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Embarazo de [ ] semanas con perfil biofísico [normal/alterado] ( [ ]/8), cervicometría de [ ] mm [corta] y crecimiento fetal [ ]. Marcadores [ ] sin/con signos de [ ].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Derivación a medicina materno-fetal si perfil biofísico ≤4 puntos o cervicometría <25 mm; control seriado de crecimiento y Doppler en [ ] días. Programar seguimiento hospitalario si piloteo positivo o membranas expuestas.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -2086,52 +1580,6 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Partes Blandas Genérica (Masa, Absceso, Hematoma, Cuerpo Extraño, Lipoma, Hernia, Ganglión)",
-    "modality": "US",
-    "id": "1689107a-26fd-4b6d-abc1-a6831392527a",
-    "body_part": "PARTES BLANDAS",
-    "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Partes Blandas Genérica (Masa, Absceso, Hematoma, Cuerpo Extraño, Lipoma, Hernia, Ganglión)",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía de partes blandas en la región [especificar] con sonda lineal 10-18 MHz (convexa si la lesión es profunda o voluminosa), en condiciones asépticas para punción; se evalúan piel, tejido celular subcutáneo, fascia, músculo y estructuras vecinas; Doppler color para vascularidad y maniobras dinámicas si se sospecha hernia o cuerpo extraño.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "En región [ ] se identifica [masa/colección/hematoma/quiste/cuerpo extraño/hernia u otro] de [ ] x [ ] x [ ] mm, profundidad [ ], plano anatómico [piel/subcutáneo/fascia/músculo], composición y márgenes [ ], vascularidad Doppler [ ], relación con estructuras vecinas [ ]. Si se sospecha hernia, documentar defecto/cuello, contenido y reducibilidad durante Valsalva o maniobra dinámica; no informar hernia sin demostración. Cuerpo extraño: dimensiones, orientación, artefacto y reacción circundante. Limitaciones [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Lesión de partes blandas en [región] compatible con [lipoma/absceso/hematoma/ganglión/quiste epidérmico/hernia/cuerpo extraño]. [ ].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
-  },
-  {
     "name": "Ecografía de Masa Superficial de Partes Blandas",
     "modality": "US",
     "id": "27450fa5-f446-486f-bda2-d98c8141d96b",
@@ -2242,98 +1690,6 @@
     }
   },
   {
-    "name": "Ecografía MSK/Pediátrica (Hombro, Codo, Muñeca, Cadera, Rodilla, Tobillo, Pie, Cuello, Cadera Graf, Fontanela, Prenatal)",
-    "modality": "US",
-    "id": "00b5c1aa-480a-4c1e-96df-ea4e676014d8",
-    "body_part": "PARTES BLANDAS/MUSCULOESQUELÉTICA",
-    "version": "1.0",
-    "description": "Ecografía musculoesquelética y pediátrica",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Exploración ecográfica musculoesquelética y pediátrica por regiones según indicación: transductor lineal de alta frecuencia 12-18 MHz para hombro, codo, muñeca, rodilla, tobillo y cuello; convexo 5-2 MHz para cadera del lactante (Graf) y fontanela; se realizan cortes longitudinales y transversales comparativos y maniobras dinámicas.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "En hombro se visualiza supraespinoso, infraespinoso, subescapular y porción larga del bíceps; en codo y muñeca, tendones extensores/flexores y nervio mediano; rodilla con cuádriceps, tendón rotuliano y meniscos; tobillo con tendón de Aquiles y peroneos. Cadera Graf: [ángulo alfa]°, [ángulo beta]°, tipos [I/IIa/IIb]. Fontanela: ventrículos y ecogenicidad periventricular. Hallazgos focales: [describir].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Cambios ecográficos a nivel de [región]: [tendinopatía/derrame/lesión]. Cadera Graf tipo [I-II-III-IV]. Fontanela sin/sí alteraciones [hemorragia/leucomalacia]. Se sugiere correlación con exploración física.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Reposo relativo de la región afectada; fisioterapia dirigida y control ecográfico en [4-6 semanas] si persiste sintomatología. En lactante, reclasificación Graf y evaluación ortopédica pediátrica según tipo.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía Pélvica (Vía Abdominal y/o Transvaginal)",
-    "modality": "US",
-    "id": "4dca4de3-5dad-43d6-b06a-2a6358ee117c",
-    "body_part": "PELVIS",
-    "version": "1.0",
-    "description": "Ecografía pélvica ginecológica",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía pélvica combinada: vía abdominal con sonda convexa 3.5-5 MHz y vejiga llena; transvaginal con sonda endocavitaria 5-9 MHz y pelvis vacía; se evalúan útero en dos planos, endometrio, miometrio, cérvix, ovarios, fondos de saco y vejiga. Se miden útero longitudinal y anteroposterior, endometrio y volumen ovárico, con Doppler de arterias uterinas y ováricas si procede.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero [anteversoflexo/retroverso] de [ ] x [ ] x [ ] mm, miometrio [homogéneo/heterogéneo], endometrio de [ ] mm [trilaminar/ecogénico], cérvix [ ] mm. Ovario derecho de [ ] x [ ] mm con [ ] folículos; ovario izquierdo de [ ] x [ ] mm con [ ]. Se observa [mioma de ] mm [FIGO ] / quiste de [ ] mm [ ]. Douglas [libre/líquido ] mm. Vejiga [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero [ ] con endometrio [ ] y ovarios [ ]. Hallazgo [mioma/quiste/ovario poliquístico] [ ]. Sin/con líquido libre en Douglas.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Seguimiento ecográfico de quistes [simples: control en 3 meses / 6-12 meses]; mioma sintomático: valorar manejo médico o quirúrgico. Si endometrio engrosado o sangrado posmenopáusico, biopsia endometrial.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
     "name": "Ecografía Pélvica Vía Abdominal (Útero, Ovario, Vejiga, Douglas)",
     "modality": "US",
     "id": "e723ff39-e244-4b19-923b-99636dc22ed3",
@@ -2375,52 +1731,6 @@
       }
     ],
     "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía Pélvica/Obstétrica (Abdominal, Transvaginal, Transrectal, Cervicometría, 3D-4D, Perfil Biofísico, Marcadores, Piloteo)",
-    "modality": "US",
-    "id": "be92e619-ea8d-4157-bcc0-b6b4afa6f1a0",
-    "body_part": "PELVIS/GINECOLÓGICA",
-    "version": "1.0",
-    "description": "Ecografía pélvica/ginecológica/obstétrica",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio multimodal pélvico-obstétrico según indicación: ecografía abdominal (convexa 3-5 MHz, vejiga llena), transvaginal (5-9 MHz, vejiga vacía) y, si aplica, transrectal; se añade cervicometría transvaginal, reconstrucción 3D-4D del cuello o anatomía fetal, perfil biofísico, marcadores del primer trimestre y piloteo según el caso; Doppler de uterinas, ováricas y umbilicales.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Según vía y edad gestacional: útero de [ ] mm con endometrio de [ ] mm; ovarios [ ] con folículos [ ]; cérvix [ ] mm. Embarazo de [ ] semanas, feto único vital, DBP [ ] mm, LF [ ] mm, PFE [ ] g, LA [ ] mm, placenta [ ]. Doppler umbilical IP [ ], uterina [ ]; perfil biofísico [ ]/8. [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio pélvico-obstétrico integral que muestra [ ]. Cervicometría de [ ] mm. [Perfil biofísico normal/alterado]. Marcadores [ ].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Individualizar seguimiento según hallazgo predominante: control obstétrico en [ ] semanas, derivación a medicina materno-fetal si alteración del perfil biofísico, Doppler o cuello corto. Completar con RM si masa pélvica compleja.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -2488,52 +1798,6 @@
         "text": "Interpretar velocidades según protocolo validado local y respuesta farmacológica; valores aislados no determinan etiología ni tratamiento. Correlacionar con evaluación urológica."
       }
     }
-  },
-  {
-    "name": "Ecografía prenatal/fetal genérica (retirada del selector)",
-    "modality": "US",
-    "id": "670cea33-e120-4d84-8c3b-80076a0a96dd",
-    "body_part": "PRENATAL",
-    "version": "1.0",
-    "description": "Plantilla paraguas que mezclaba anatomía fetal, biometría, Doppler y malformaciones sin distinguir trimestre ni pregunta clínica; existen protocolos por trimestre y estudios específicos. Se conserva para informes históricos; no aparece al crear estudios nuevos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía prenatal-fetal con sonda convexa 2-5 MHz y transvaginal si la presentación lo permite, en decúbito supino; evaluación sistemática de sistemas: sistema nervioso central, cara y cuello, tórax, corazón, abdomen, esqueleto y extremidades, placenta y cordón; biometría completa y Doppler arterial [umbilical/uterino/cerebral medio] y venoso según edad gestacional o riesgo.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Feto [único/múltiple] de [ ] semanas, vital, en [presentación]. Biometría: DBP [ ] mm, PC [ ] mm, CA [ ] mm, LF [ ] mm, peso de [ ] g. SNC: ventrículos [ ] mm, cisterna magna [ ] mm, fosa posterior [ ]. Cara [ ]. Corazón: eje [ ], cuatro cámaras [ ], tractos [ ]. Estómago [ ], intestino [ ], riñones [ ] mm. Placenta [ ] y LA [ ] mm. Doppler [ ] con IP [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Gestación de [ ] semanas con anatomía fetal [normal/alteración: describir]. Crecimiento [ ]. Doppler [ ]. Riesgo [ ].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Derivar a medicina materno-fetal o genética si hay malformación o marcador alterado; control ecográfico seriado según hallazgo. Considerar RM fetal en malformaciones del SNC y ecocardiografía fetal ante cardiopatía.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Ecografía Renal y Vejiga",
@@ -2644,52 +1908,6 @@
         "text": "Correlacionar con función renal y clínica urológica; ecografía no excluye litiasis ureteral ni obstrucción temprana. Si se requiere evaluación escrotal, realizar estudio independiente."
       }
     }
-  },
-  {
-    "name": "Ecografía Urológica/Vascular (Renal, Vejiga, Próstata, Transrectal, Testicular, Pene Doppler, Vascular Miembros/Abdominal)",
-    "modality": "US",
-    "id": "e65e1b44-24c0-45ef-934e-206277ccb083",
-    "body_part": "RENAL/UROLÓGICA",
-    "version": "1.0",
-    "description": "Ecografía urológica y vascular",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Protocolo urológico-vascular con sonda convexa 3-5 MHz y lineal 7-12 MHz: riñones, vejiga y próstata transabdominal; transrectal prostático si se solicita; testicular con lineal; pene con Doppler cavernoso basal y tras estímulo; aorta, cava, carótidas y flujo de miembros en puntos de reparo [femoral, poplíteo, tibial posterior, dorsal del pie], con Doppler color y pulsado.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Riñones de [ ] mm con [ ] dilatación; vejiga de [ ] mL con pared de [ ] mm; próstata de [ ] mL. Testículos de [ ] x [ ] mm, ecotextura [ ], sin/con hidrocele de [ ] mm, vascularidad [ ]; pene con PSV de [ ] cm/s, EDV de [ ] cm/s, IR [ ]. Aorta infrarrenal de [ ] mm [sin aneurisma / aneurisma de ] mm]; cava [ ] permeable. Arterias de miembros con flujo [trifásico/monofásico], [sin estenosis significativa / ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Evaluación urológica y vascular: [ ]. Riñón, vejiga y próstata [ ]. Testículos [ ]. Aorta [ ]. Flujo distal de miembros [conservado/alterado].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Según el hallazgo predominante: derivar a urología (próstata/hidronefrosis), angiología (aneurisma/isquemia) o andrología (testicular/pene). Aneurisma <3 cm: control anual; >5 cm: valoración quirúrgica. Control de factores de riesgo cardiovascular.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Ecografía MSK Rodilla (Cuádriceps, Rotuliano, Colaterales, Cruzados, Meniscos, Quiste Baker, Bursas)",
@@ -2882,52 +2100,6 @@
         "text": "Si sospecha clínica alta de torsión, comunicar de inmediato; no retrasar valoración urológica por estudio equívoco. Correlacionar masa intratesticular con urología; el Doppler no debe retrasar cirugía en cuadro clínico típico."
       }
     }
-  },
-  {
-    "name": "Ecografía Escrotal/Testicular",
-    "modality": "US",
-    "id": "df8d2b94-3b87-49b6-909a-f223b26e5ae8",
-    "body_part": "TESTÍCULO",
-    "version": "1.0",
-    "description": "Ecografía de testículos y escroto Retirada del selector en Tanda 84: duplicado de ecografía escrotal/testicular con Doppler; se conserva la plantilla más completa con torsión, epidídimo, hidrocele y varicocele. Se conserva el UUID para informes históricos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía escrotal con transductor lineal de 10 MHz, decúbito supino, rollo entre muslos; barrido bilateral de testículos y epidídimos en modo B y Doppler color de baja frecuencia; sin preparación previa; se completa con Doppler pulsado de ambos testículos y cordón espermático.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Testículos de [4,2 x 2,8 x 2,5 cm / 12,5 cm³] simétricos, contorno regular, parénquima de ecogenicidad media homogénea. Epidídimos de tamaño y ecoestructura normal; [sin quistes]. Túnica albugínea continua; no se observa líquido peritesticular [o lámina mínima fisiológica <1 mL]. Doppler color: flujo simétrico, sin aumento de vascularización [ni congestión]. Cordón espermático sin dilatación del plexo pampiniforme. Escroto sin engrosamiento.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio ecográfico escrotal dentro de límites normales; ambos testículos y epidídimos sin lesiones focales ni signos de inflamación o torsión.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Ecografía de Tiroides (Nódulos / Bocio / Tiroiditis)",
@@ -3245,190 +2417,6 @@
     }
   },
   {
-    "name": "Ecografía transvaginal ginecológica/obstétrica combinada (retirada)",
-    "modality": "US",
-    "id": "c47f3f08-2d6f-4756-88be-cc22d3c141aa",
-    "body_part": "TRANSVAGINAL",
-    "version": "1.0",
-    "description": "Agrupaba ginecología, seguimiento de embarazo temprano y otros escenarios; sustituidas por plantillas ginecológica y embarazo temprano separadas. Se conserva para informes históricos; no aparece al crear estudios nuevos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía transvaginal con sonda endocavitaria 5-9 MHz, vejiga vacía, paciente en litotomía; se evalúan útero en longitudinal y transversal, miometrio, endometrio (doble capa), cérvix, ovarios con folículos y embarazo temprano si procede; los miomas se clasifican según FIGO y se registran número, tamaño y localización; Doppler color de arterias uterinas cuando se solicita.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero de [ ] x [ ] x [ ] mm, miometrio con [ ] miomas intramurales/subserosos/submucosos de [ ] mm, FIGO [ ]; adenomiosis [ ]. Endometrio de [ ] mm [trilaminar], [ ]; cérvix de [ ] mm. Ovario derecho de [ ] con [ ] folículos de [ ] mm; izquierdo de [ ] con [ ] folículos; [ ]. Embarazo temprano: [saco gestacional / no]. Douglas [ ].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero con miomas FIGO [ ] de [ ] mm; endometrio de [ ] mm [según edad/menopausia]; ovarios [funcionales/ ] y [sin/sí] signos de embarazo intrauterino temprano de [ ] semanas.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Control ecográfico de miomas según síntomas cada [6-12 meses]; si hay sangrado uterino anormal, histeroscopía o biopsia endometrial. Seguimiento del embarazo temprano con ecografía en [2 semanas] para vitalidad; ovarios normales no requieren control.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Ecografía transvaginal ginecológica / obstétrica combinada (retirada del selector)",
-    "modality": "US",
-    "id": "6deb22a7-509f-4a20-bb68-496405fac28d",
-    "body_part": "TRANSVAGINAL",
-    "version": "1.0",
-    "description": "Plantilla histórica combinada retirada: el informe ginecológico y la evaluación de embarazo temprano tienen objetivos, mediciones y criterios distintos; sustituidas por protocolos separados.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ecografía transvaginal con sonda endocavitaria 5-9 MHz y técnica aséptica; vejiga vacía y litotomía, con la sonda en fondo de saco vaginal; se evalúan útero, endometrio, miometrio, cérvix, ovarios y espacios libres. Ante sospecha de embarazo se documentan saco gestacional, saco vitelino, embrión, latido y localización, y se busca ectópico y cuerpo lúteo.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Útero de [ ] x [ ] x [ ] mm, endometrio de [ ] mm [aspecto ], miometrio [ ]. Ovario derecho de [ ] x [ ] mm, ovario izquierdo de [ ] x [ ] mm con cuerpo lúteo de [ ] mm. Saco gestacional [intrauterino/fondo uterino] de [ ] mm, con [saco vitelino/embrión de ] mm y latido de [ ] lpm; embarazo [evolutivo/no evolutivo]. Sin/sí líquido libre en Douglas de [ ] mm.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio transvaginal: [embarazo intrauterino de ] semanas [vital/no vital]; [no se visualiza embarazo ectópico / sospecha de ectópico por ]]. Útero y ovarios [ ].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Repetir βhCG sérico y ecografía en [48 h/1 semana] si el embarazo es de localización incierta; derivar a ginecología urgente ante dolor, sangrado o sospecha de ectópico. En embarazo viable, iniciar control prenatal.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Eco-Doppler Urológico (Pene: Prostaglandina/Cavernosos/Índice, Fotopletismografía, Testicular Espermático)",
-    "modality": "US",
-    "id": "c3348bc9-73ad-4552-a65f-29f01da3e03d",
-    "body_part": "UROLÓGICA",
-    "version": "1.0",
-    "description": "Ecografía vascular pene y testicular Retirada del selector en Tanda 84: mezclaba Doppler testicular y Doppler peneano/fotopletismografía, que son exploraciones con objetivos y adquisiciones diferentes; existen plantillas específicas. Se conserva el UUID para informes históricos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Exploración urológica ambulatoria con sonda lineal 7-10 MHz: testículos, epidídimos y cordones con Valsalva; posteriormente estudio peneano en decúbito con estimulación intracavernosa de alprostadil y Doppler espectral de cavernosas (PSV/EDV/IR), fotopletismografía y valoración de deformidades; sin contraste ecográfico.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Testículos de [14/13 mL] con parénquima homogéneo y flujo intratesticular [normal]; epidídimo [cabeza 1,2 cm, sin signos de inflamación]; [quiste de 6 mm en cabeza del epidídimo]; plexo pampiniforme [sin dilatación ni reflujo, o varicocele izquierdo con vena de 3,5 mm]. Pene: cuerpos cavernosos simétricos, albugínea [continua / placa dorsal de 5 mm sin calcificar]; PSV postestímulo [32/35 cm/s], EDV [4/3 cm/s], IR [0,88/0,90]; fotopletismografía con respuesta [normal/amortiguada].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio urológico Doppler: [función eréctil conservada con parámetros arteriales normales y respuesta veno-oclusiva competente / disfunción eréctil arteriogénica leve / fuga venosa]; testículos y epidídimos sin patología [salvo hallazgo X].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Eco-Doppler Arterial Miembros (Inferiores/Superiores)",
-    "modality": "US",
-    "id": "c829b4d0-fc8f-4fbe-9760-0c1379baef6f",
-    "body_part": "VASCULAR",
-    "version": "1.0",
-    "description": "Eco-Doppler arterial bilateral de miembros",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Sonda lineal multifrecuencia 5-12 MHz para ejes femorales, poplíteos, tibiales, subclavios, axilares, braquiales, radial y cubital; Doppler color y pulsado con corrección de ángulo ≤60°, compresión y, en sospecha de isquemia, prueba de hiperemia reactiva; se explora por segmentos y en ambos lados para comparación.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Ejes arteriales de miembros superiores e inferiores con trayecto, calibre y pared [normales/engrosados]. Flujo trifásico en femorales, poplíteas y tibiales; bifásico/monofásico en radial, cubital y braquial. Velocidades pico sistólico [60-110 cm/s] sin gradientes. [Placa calcificada en X, estenosis hemodinámica con VS >180 cm/s y gradiente / oclusión con colaterales]. Sin aneurismas ni signos de embolia distal.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Enfermedad arterial periférica [leve/moderada/severa] según segmentos afectados; [estadío Fontaine I-IV / Rutherford 0-6]. Ejes sin estenosis limitantes en reposo [o con repercusión hemodinámica en territorio X].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Control de factores de riesgo (tabaquismo, dislipidemia, diabetes) y antiagregación según riesgo. [Si claudicación: programa de ejercicio supervisado y revascularización si limitación funcional; seguimiento con ITB y eco-Doppler anual en enfermedad estable].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
     "name": "Eco-Doppler de Troncos Supraaórticos (Carótidas y Vertebrales)",
     "modality": "US",
     "id": "616e8add-6a03-4aa1-a8fe-6f2dece5cbaa",
@@ -3519,52 +2507,6 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
-  },
-  {
-    "name": "Eco-Doppler Vascular (Carótidas / Miembros / Abdominal)",
-    "modality": "US",
-    "id": "1d2290a5-f179-4ecc-87fa-348de5e35497",
-    "body_part": "VASCULAR",
-    "version": "1.0",
-    "description": "Estudio Doppler vascular",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Exploración vascular global con sonda lineal 5-12 MHz para carótidas y miembros y convexa 2-5 MHz para aorta-renales; Doppler color y pulsado en cada territorio, con ITB y curvas de flujo; paciente en ayuno para territorio abdominal, decúbito supino, con maniobras de compresión y Valsalva según región.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Carótidas con IMT [0,7 mm] sin placas significativas [o estenosis <50%]; vertebrales permeables. Miembros superiores e inferiores con flujo trifásico en ejes femoropoplíteos y tibiales, ITB [1,0/0,98]. Aorta abdominal [2,2 cm sin aneurisma], arterias renales [sin estenosis, IR 0,65], tronco celíaco y mesentérica superior permeables. [Placa carotídea derecha sin estenosis / aneurisma aórtico de 3,4 cm / estenosis femoral superficial moderada]. Sin trombos ni disecciones.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio vascular multiterritorio: [aterosclerosis leve carotídea y de miembros inferiores sin estenosis críticas; aorta y renales normales] / [hallazgo predominante en territorio X con repercusión hemodinámica].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Tratamiento médico del riesgo aterosclerótico y abandono del tabaco; seguimiento según territorio afectado. [Aneurisma aórtico 3-4 cm: eco-Doppler anual; estenosis carotídea moderada: control semestral; claudicación: ejercicio y valorar revascularización].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Eco-Doppler de Vena Cava Inferior (Permeabilidad y Obstrucción)",
@@ -3879,98 +2821,6 @@
     }
   },
   {
-    "name": "Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO)",
-    "modality": "US",
-    "id": "b7feaa49-9be1-4c14-b635-90ebec3f25bd",
-    "body_part": "VASCULAR CEREBRAL",
-    "version": "1.0",
-    "description": "Plantilla estándar para Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO) Retirada del selector en Tanda 86: mezclaba Doppler de vasoespasmo, monitorización de microémbolos y prueba de shunt derecha-izquierda con microburbujas; son adquisiciones e interpretaciones distintas. Se conserva el UUID para informes históricos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Doppler transcraneal con sonda sectorial 2 MHz y monitoreo espectral de ACM/ACA/ACP/basilar, con registro de velocidades medias y picos, índice de Lindegaard (ACM/ACI) y de pulsatilidad; para microémbolos se monitoriza 30-60 min con sonda fija; estudio de microburbujas con infusión de suero salino agitado en cefálica, basal y tras Valsalva, con conteo de señales Doppler.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "ACM derecha [VM 65]/izquierda [VM 68 cm/s], sin criterios de vasoespasmo [VM <120 y Lindegaard <3]; ACA/ACP y basilar [normales], [VM ACM 160 cm/s, Lindegaard 4,2 compatible con vasoespasmo moderado-severo]. Monitorización de microémbolos: [ausencia / HITS aislados en ACM derecha, 4 en 30 min]. Prueba de microburbujas: [0 señales en reposo y Valsalva / 12 señales (grado III) en Valsalva, patrón de cortocircuito derecha-izquierda]. [Grado IV: shunt masivo].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio transcraneal [sin vasoespasmo; microémbolos no detectados; prueba de burbujas negativa]. [Vasoespasmo moderado en ACM derecha; shunt derecha-izquierda moderado-grado III por PFO/defecto septal].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
-    "name": "Eco-Doppler Pene (Prostaglandina, Cavernoso, Índice Rigidez, Fotopletismografía, Enfermedad Peyronie)",
-    "modality": "US",
-    "id": "9da8c6d1-d64d-4b83-bd20-229d96b1ce4d",
-    "body_part": "VASCULAR PENEANA",
-    "version": "1.0",
-    "description": "Plantilla estándar para Eco-Doppler Pene (Prostaglandina, Cavernoso, Índice Rigidez, Fotopletismografía, Enfermedad Peyronie) Retirada del selector en Tanda 84: duplicado de Eco-Doppler dinámico de pene; se conserva el protocolo dedicado actualizado. Se conserva el UUID para informes históricos.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Sonda lineal 7-12 MHz en decúbito supino para modo B de cuerpos cavernosos, tabique, albugínea, glande, arterias cavernosas y dorsal; estudio basal, estimulación con alprostadil 10-20 µg intracavernoso y reevaluación a 5, 10, 15 y 20 min con Doppler color/pulsado (PSV, EDV, IR), fotopletismografía de pene para mantener erección y maniobras de palpación/deformidad (Peyronie).",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Cuerpos cavernosos simétricos, homogéneos, sin placas de Peyronie [o placa calcificada dorsal de X mm con deformidad/curvatura estimada]. Albugínea continua; cuerpos esponjosos y glande sin lesiones. Arterias cavernosas: PSV basal [10-15 cm/s]; post-alprostadil derecho [35 cm/s] e izquierdo [38 cm/s], EDV [<5 cm/s], índice de resistencia [>0,85]; diferencial entre cavernosas [<10 cm/s]. Fotopletismografía: [aumento de amplitud del 70% / curva amortiguada]. Sin trombosis ni fibrosis.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Disfunción eréctil de [origen arteriogénico/veno-oclusivo/mixta/psicógena] según parámetros hemodinámicos; [insuficiencia arterial con PSV <30 cm/s / fuga venosa con EDV >5 cm/s e IR <0,85]. Enfermedad de Peyronie [estable/activa, grado X].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
-  },
-  {
     "name": "Eco-Doppler Arterial de Miembros Inferiores (Enfermedad Arterial Periférica)",
     "modality": "US",
     "id": "f8bbe9ba-d552-450f-9a75-6af4fc2bdc99",
@@ -4199,52 +3049,6 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
-  },
-  {
-    "name": "Eco-Doppler Visceral Renal / Suprarrenal / Mesentérico (retirado del selector)",
-    "modality": "US",
-    "id": "7259b488-c31a-4de2-bb9c-6c377e3733a9",
-    "body_part": "VASCULAR VISCERAL",
-    "version": "1.0",
-    "description": "Plantilla histórica retirada: mezclaba Doppler de arterias renales con evaluación mesentérica y suprarrenal. La suprarrenal no se considera un territorio Doppler estándar de este protocolo; se separan los dos estudios vasculares sustentados.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Sonda convexa 2-5 MHz en ayuno ≥6 h y decúbito lateral para riñones; Doppler color y espectral de arterias renales (origen, tercio proximal/medio), aorta, suprarrenales y tronco celíaco/mesentérica superior con ángulo ≤60°; se valora captación renal, resistencia y aceleración sistólica.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Riñones de [10-12 cm], parénquima [conservado], sin estenosis de arteria renal [VS 80-120 cm/s, índice de resistencia 0,55-0,70, tiempo de aceleración <70 ms], [origen aberrante/estenosis ostial con VS >180 cm/s y gradiente]. Aorta abdominal [calibre]; suprarrenales [sin masas/nódulos]. Tronco celíaco [120-160 cm/s] y mesentérica superior [100-140 cm/s] permeables. Sin aneurismas ni signos de congestión [o rarefacción parenquimatosa y riñón pequeño].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Estudio renovascular sin estenosis hemodinámicamente significativa [o: estenosis de arteria renal derecha con repercusión; nefropatía hipertensiva bilateral / masa suprarrenal incidental].",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Si HTA resistente o empeoramiento de función renal, valorar angio-TC/RM y derivación a nefrología. [Adenoma suprarrenal: perfil hormonal; estenosis tratable: angioplastia con stent; control con eco-Doppler anual].",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
   },
   {
     "name": "Ecografía de Vías Biliares / Vesícula Biliar (Ayuno)",
@@ -4501,54 +3305,6 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
-  },
-  {
-    "id": "f1a0c001-0001-4000-0000-000000000004",
-    "name": "Eco-Doppler de Acceso de Hemodiálisis (plantilla histórica combinada retirada)",
-    "modality": "US",
-    "body_part": "VASCULAR ACCESO DE DIÁLISIS",
-    "version": "1.0",
-    "description": "Plantilla histórica que combinaba fístula nativa e injerto protésico de hemodiálisis. Se conserva para informes previos; sustituida en el catálogo activo por protocolos separados de AVF nativa y AVG protésico, dada su anatomía y distribución de estenosis diferentes.",
-    "defaults": {},
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Indicación [maduración / disfunción / bajo flujo / edema / vigilancia / postintervención]. Identificar tipo y localización del acceso. Modo B, color y Doppler espectral desde arteria de inflow, anastomosis, trayecto del acceso y vena de outflow; incluir venas centrales cuando indicado. Medir diámetro, profundidad, longitud utilizable, velocidades y flujo volumétrico con método documentado. Registrar limitaciones.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Arteria de inflow [ ], anastomosis [ ], acceso [FAV nativa/injerto], vena eferente [ ], flujo volumétrico [mL/min] y método/sitio de medición [ ], diámetro y profundidad por segmentos [ ], estenosis con localización, PSV/relación y repercusión [ ], trombosis [ ], aneurisma/pseudoaneurisma [ ], colecciones [ ], robo distal/flujo arterial distal [ ], venas centrales [si evaluadas].",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Acceso [permeable/disfuncional/no concluyente], tipo [ ], alteración hemodinámica [localización y parámetros], flujo volumétrico [ ], complicaciones [ ]. La maduración/aptitud para canulación se interpreta con criterios del centro y contexto clínico; no concluirla por un único parámetro.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Correlación con datos de diálisis, presiones, dificultad de canulación y evolución. Valoración por equipo de acceso vascular si existe disfunción significativa; no indicar intervención ni umbrales universales de flujo de forma automática.",
-        "order": 3
-      }
-    ],
-    "is_active": false,
-    "created_by": null,
-    "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
-    "content_source": "clinical_split_v2"
   },
   {
     "id": "f1a0c006-0001-4000-8000-000000000002",
