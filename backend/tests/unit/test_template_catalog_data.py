@@ -509,6 +509,16 @@ def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety()
     assert "prevención de contaminación" in technique
 
 
+def test_fdg_pet_vascular_graft_early_postoperative_caution_is_explicit():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    infection = by_id["2993652e-77c9-46cf-8a94-76dc3ded711c"]
+    recommendations = infection["sections"][3]["placeholder"].lower()
+
+    assert "primeros 4 meses" in recommendations
+    assert "leucocitos marcados" in recommendations
+    assert "preferentemente desde los 4 meses" in recommendations
+
+
 def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     nm_ids = {item["id"] for item in json.loads((CATALOG_DIR / "nm.json").read_text(encoding="utf-8"))}
