@@ -522,6 +522,32 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_122_lower_extremity_radiography_templates_remain_anatomically_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    hip = by_id["6d0e31f3-fb2c-4efe-ae68-12391af43b8b"]
+    calcaneus = by_id["4f2be252-9874-4db8-b383-bd3453e5ee6e"]
+    femur = by_id["bfc2a448-d60b-466f-b526-6bc94946f525"]
+    pelvis = by_id["26fda4b0-73b4-45be-a0f7-ab87847abe5c"]
+    foot = by_id["fe22a51e-7ad6-4e52-a79f-55f0b8df9410"]
+    knee = by_id["8f2c1810-1204-47c2-a6c6-44ee74b31515"]
+    patella = by_id["49b9074c-ab38-4b96-ae88-4c2a2e711aaa"]
+    sacrum = by_id["be64a7d7-ffb2-4f56-96e3-657be8d880e1"]
+    tibfib = by_id["4bfd7516-2234-44c0-b59b-5cf63b2eb780"]
+    ankle = by_id["5ca1e76b-86a2-40a0-b1b8-ab856a4dd474"]
+
+    assert "cadera" in hip["name"].lower() and "cross-table lateral" in hip["sections"][0]["placeholder"].lower()
+    assert "calcáneo" in calcaneus["name"].lower() and "axial" in calcaneus["name"].lower()
+    assert "fémur" in femur["name"].lower()
+    assert "pelvis" in pelvis["name"].lower()
+    assert "pie" in foot["name"].lower() and "oblicua" in foot["name"].lower()
+    assert "patelofemoral axial" not in knee["name"].lower()
+    assert "rótula/patela" in patella["name"].lower()
+    assert "sacro y cóccix" in sacrum["name"].lower()
+    assert "tibia-peroné" in tibfib["name"].lower()
+    assert "mortaja" in ankle["name"].lower()
+
+
 def test_tanda_121_dedicated_patellar_radiography_is_separate_from_knee_series():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     knee = by_id["8f2c1810-1204-47c2-a6c6-44ee74b31515"]
