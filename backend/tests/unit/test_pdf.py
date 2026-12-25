@@ -84,7 +84,7 @@ def test_pdf_contains_signature_blocks(mock_html, mock_study_with_relations):
 
 
 @patch("app.services.pdf.HTML")
-def test_generate_pdf_for_borrador_study(mock_html, sample_patient, especialista_user, sample_template):
+def test_generate_pdf_for_received_study(mock_html, sample_patient, especialista_user, sample_template):
     """Test PDF generation for recibido study (no signatures)."""
     mock_html_instance = MagicMock()
     mock_html_instance.write_pdf.return_value = b"%PDF-1.4 fake pdf content"
@@ -108,7 +108,7 @@ def test_generate_pdf_for_borrador_study(mock_html, sample_patient, especialista
         priority=0,
         template_id=sample_template.id,
         status=StudyStatus.RECIBIDO,
-        report_text="Reporte en borrador",
+        report_text="Informe recibido",
         structured_data={},
         created_at=datetime(2026, 1, 15, 13, 0),
     )
