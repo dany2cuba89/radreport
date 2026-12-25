@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 413
-    assert len(ids) == len(set(ids)) == 413
+    assert len(records) == 417
+    assert len(ids) == len(set(ids)) == 417
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 413
+    assert len(records) == 417
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -498,7 +498,7 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
-        "cr": (112, 112),
+        "cr": (116, 116),
         "ct": (63, 63),
         "dx": (5, 5),
         "mg": (10, 10),
@@ -517,6 +517,30 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_119_percutaneous_biliary_procedures_are_separated_by_procedure():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ptc = by_id["8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56"]
+    ptbd = by_id["76b199d3-c370-4b1c-882d-dde4ed8689f4"]
+    stent = by_id["e47bdc17-8d07-4f72-b9c6-589ece56341e"]
+    stones = by_id["4b6088fd-4efa-4a1a-abb6-5904c758f7f2"]
+    drain_check = by_id["524ef15e-5750-448e-87b7-f716a6bd8fa4"]
+
+    assert "diagnóstica" in ptc["name"].lower()
+    assert "no incluye colocación de drenaje" in ptc["description"].lower()
+    assert "drenaje biliar" in ptbd["name"].lower()
+    assert "stent" in stent["name"].lower()
+    assert "extracción" in stones["name"].lower()
+    assert "catéter biliar" in drain_check["name"].lower()
+    assert "no incluye nueva punción transhepática" in drain_check["description"].lower()
+    assert "no describir colocación de drenaje" in ptc["sections"][0]["placeholder"].lower()
+    assert "no confundir con la colocación de un catéter de drenaje aislado" in stent["sections"][0]["placeholder"].lower()
+    assert "catéter preexistente" in drain_check["sections"][0]["placeholder"].lower()
+    for item in (ptc, ptbd, stent, stones, drain_check):
+        assert item["defaults"] == {}
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
 
 
 def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
