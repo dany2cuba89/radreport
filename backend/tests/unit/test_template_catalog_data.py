@@ -591,6 +591,9 @@ def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
     assert "microbiología" in infection["sections"][0]["placeholder"].lower()
     assert "mismatch" in viability["sections"][1]["placeholder"].lower()
     assert "perfusión en reposo" in viability["sections"][0]["placeholder"].lower()
+    sstr_findings = sstr["sections"][1]["placeholder"].lower()
+    assert "no son directamente intercambiables" in sstr_findings
+    assert "condiciones técnicas comparables" in sstr_findings
     assert not any("viabilidad miocárdica" in item["name"].lower() for item in by_id.values() if item["modality"] == "PT")
 
 
