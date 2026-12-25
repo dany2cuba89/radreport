@@ -160,3 +160,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TC de cadera vs TC de pelvis:** no duplicadas. La primera es focal y lateralizada; la segunda debe cubrir anillo pélvico/sacro y ambas caderas según indicación.
 - **TC de rodilla vs TC de tobillo:** no duplicadas; anatomía, cobertura, patrones de fractura y referencias articulares diferentes.
 - **TC de extremidad vs MRI/US:** modalidades complementarias, no duplicadas; CT caracteriza cortical/hueso y geometría articular; MRI/US evalúan médula ósea y tejidos blandos según la estructura.
+
+
+## Triage de duplicados — Tanda 201
+
+- **TC de pie vs TC de tobillo:** no duplicadas. Pie incluye mediopié, articulaciones tarsometatarsianas, metatarsianos y falanges; tobillo se centra en mortaja, maléolos y articulación tibiotalar. El solapamiento del retropié no hace intercambiables las coberturas.
+- **CTA aorta abdominal nativa vs CTA post-EVAR:** no duplicadas. Post-EVAR requiere análisis de endoprótesis, zonas de sellado, endofugas, saco y ramas; el protocolo de aneurisma nativo no sustituye vigilancia del dispositivo.
+- **CTA aorta torácica traumática vs CTA de síndrome aórtico agudo/aneurisma nativo:** no duplicadas. El trauma busca lesión intimal, pseudoaneurisma/transección y hematoma periaórtico en contexto de mecanismo traumático; cobertura y clasificación específica.
+- **TC abdomen/pelvis trauma vs TC abdomen/pelvis rutinaria o litiasis:** no duplicadas. Trauma exige valoración de lesión visceral/vascular/mesentérica y fases dirigidas según sospecha; la fase simple de litiasis no excluye lesión traumática.
+- **CTA trauma aórtico torácico vs TC abdomen/pelvis trauma:** estudios complementarios si mecanismo/sospecha y cobertura lo requieren; ninguno permite inferir normalidad del territorio no adquirido.
