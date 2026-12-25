@@ -138,6 +138,20 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** los informes separados describen procedimientos realmente realizados; no implican que todos deban efectuarse en un mismo paciente ni que la indicación de stent/extracción sea automática.
 
+## Tanda 120 — Radiografía de miembro superior (CR)
+
+**Alcance:** diez plantillas revisadas: antebrazo, clavícula, codo, escápula, articulación acromioclavicular, hombro, húmero, mano, muñeca y dedos.
+
+**Resultado:** se corrigieron siete plantillas. La serie de mano ahora especifica PA, oblicua y lateral; muñeca y dedos también quedan nombrados con sus tres vistas recomendadas. El codo conserva AP/lateral como base y deja las vistas adicionales para indicación clínica. El hombro exige al menos dos proyecciones, una AP o Grashey. Se corrigió una confusión anatómica relevante: la proyección Serendipity corresponde a la articulación esternoclavicular (SC), no a la acromioclavicular (AC). La plantilla AC ahora incluye AP erecta y vista outlet/lateral, con Zanca/estrés solo si indicadas; Serendipity se trasladó a la plantilla SC como vista selectiva, con advertencia de que la TC define mejor una luxación sospechada y sus relaciones mediastínicas. Las otras tres plantillas se mantienen diferenciadas y sin cambios.
+
+**Fuentes externas contrastadas:**
+1. ACR–SPR–SSR — *Practice Parameter for the Performance of Radiography of the Extremities*: vistas mínimas recomendadas para escápula, clavícula, AC, hombro, húmero, codo, antebrazo, muñeca, mano y dedos. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Acute Hand and Wrist Trauma*: radiografía inicial y evaluación adicional cuando las vistas iniciales son negativas/equívocas; una serie de solo dos vistas puede ser insuficiente en mano/muñeca. https://acsearch.acr.org/docs/69418/Narrative
+3. *Sternoclavicular joint* (review, 2018): describe Serendipity como proyección de la articulación esternoclavicular y el papel de CT cuando hay sospecha significativa de malalineación. https://pmc.ncbi.nlm.nih.gov/articles/PMC6134528/
+4. *Sternoclavicular joint dislocation and its management: A review of the literature* (2016): destaca la dificultad de la radiografía simple y la TC como estudio de elección para definir la luxación y estructuras vecinas. https://pmc.ncbi.nlm.nih.gov/articles/PMC4832225/
+
+**Límite:** se corrigieron proyecciones y alcance anatómico; no se infieren lesiones de partes blandas ni estabilidad ligamentaria a partir de radiografías simples.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
