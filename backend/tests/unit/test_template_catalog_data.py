@@ -2780,5 +2780,5 @@ def test_tanda_203_cem_diagnostic_views_implants_and_vacuum_biopsy_are_distinct(
     assert "vab" in vab and "concordancia" in vab and "calcificaciones" in vab
     assert "bi-rads final" in diagnostic and "síntoma" in diagnostic
     assert "recombinadas" in cem and "contraste yodado" in cem and "baja energía" in cem
-    assert "adicionales" in views and "examen diagnóstico" in views
+    assert "adicionales" in views and "estudio diagnóstico de base" in views
     assert "eklund" in eklund and "no es protocolo específico de rotura" in eklund
