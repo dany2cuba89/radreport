@@ -2562,3 +2562,33 @@ Se añade una prueba que protege estos 11 UUID contra el retorno de técnica gen
 
 **Límites:** las recomendaciones de ACR son parámetros de práctica y criterios de adecuación, no reglas rígidas ni certificación del protocolo de cada centro. La plantilla no debe imponer proyecciones, intervenciones ni conclusiones que no se hayan realizado o demostrado.
 
+## Tanda 94 — plantillas vasculares invasivas y TC con hallazgos normales precargados
+
+La revisión semántica detectó plantillas activas que afirmaban permeabilidad, flujo normal, ausencia de lesión o anatomía normal sin campos que obligaran a documentar el territorio estudiado. También se detectaron recomendaciones terapéuticas automáticas y mezcla de procedimientos que no son equivalentes.
+
+### Cambios
+
+- `02b045b8-e65e-4b27-911d-e9a3d72727df` — **Linfangiografía**: distingue acceso intranodal de canulación linfática, registra territorio opacificado, progresión, extravasación y segmentos no visualizados; elimina «canales normales» y recomendaciones automáticas de fisioterapia/cirugía.
+- `61e51638-b257-455e-8424-a521504e0296` — **Angiografía Aorto-Ilio-Femoro-Poplítea (± Runoff Distal)**: describe por segmentos y limita el runoff a lo realmente opacificado; elimina afirmaciones globales de permeabilidad y recomendaciones automáticas de antiagregación/revascularización.
+- `de928483-be4b-4be0-a667-39589f5b3306` — **Cavernosografía y/o Cavernosometría Dinámica**: separa los parámetros de presión/flujo de cavernosometría de la visualización de fuga en cavernosografía; no mezcla los umbrales del Doppler peneano con estos procedimientos.
+- `2e8635f3-37d3-4166-ab8d-a64e3cf4e83e` — **Faloarteriografía Selectiva**: registra arterias selectivamente estudiadas y elimina el supuesto de fuga venosa, que no se puede inferir de una arteriografía.
+- `acf53a02-3acf-4186-a457-a3be38a69fdf` — **Arteriografía Espinal / Medular Selectiva**: exige enumerar pedículos cateterizados y territorios no estudiados; una exploración negativa solo se refiere a los territorios evaluados.
+- `6d2a5247-290e-4dfb-97d1-ce7d36050eb2` — **Colono-TC**: exige documentar preparación, distensión y segmentos evaluables; C-RADS se asigna según calidad y versión vigente. No se declaran normales apéndice, ciego ni segmentos no evaluables por defecto.
+- `cf8d1d77-42b2-4917-ac71-f12888030d39` — **TC de Cráneo sin Contraste**: se reemplaza el párrafo normal precargado por evaluación estructurada de parénquima, hemorragia, efecto de masa, sistema ventricular, fosa posterior, hueso y limitaciones.
+- `39006ba9-430a-4231-bf07-73255a8b3ab9` — **TC de Macizo Facial y/o Órbitas**: separa el territorio adquirido y registra contenido orbitario y fracturas por estructura, sin asumir órbitas/senos normales si no están cubiertos.
+
+### Fuentes externas cotejadas
+
+1. **ACR CT Colonography Reporting & Data System (C-RADS), versión 2023.** Define C0 para preparación/distensión inadecuadas, C1 para colon normal/lesiones benignas y categorías para pólipos y hallazgos extracolónicos; justifica documentar calidad por segmento antes de asignar categoría. https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/c-rads
+2. **Yee et al., CT Colonography Reporting and Data System (C-RADS): Version 2023 Update, Radiology.** Detalla las categorías C0–C4 y la repercusión de segmentos colapsados o preparación insuficiente. https://pubs.rsna.org/doi/10.1148/radiol.232007
+3. **Lymphatic Imaging: Current Noninvasive and Invasive Techniques.** Describe linfangiografía intranodal guiada por ecografía, acceso al ganglio inguinal, progresión del contraste y riesgo de extravasación por punción/inyección inadecuadas. https://pmc.ncbi.nlm.nih.gov/articles/PMC7394578/
+4. **Endovascular Treatment of Spinal Arteriovenous Lesions: Beyond the Dural Fistula.** Explica la angiografía espinal selectiva como prueba de referencia para lesiones arteriovenosas y la necesidad de cateterizar los pedículos segmentarios pertinentes; un estudio incompleto no permite excluir lesión fuera del territorio estudiado. https://pmc.ncbi.nlm.nih.gov/articles/PMC7965544/
+5. **Percutaneous Treatment of Venous Erectile Dysfunction.** Distingue Doppler dúplex peneano, cavernosometría dinámica (presión/flujo) y cavernosografía (visualización de fuga venosa); estos resultados no deben mezclarse ni interpretarse con umbrales intercambiables. https://pmc.ncbi.nlm.nih.gov/articles/PMC7884342/
+6. **BSSM Guidelines on Erectile Dysfunction (2018).** Reserva arteriografía peneana para escenarios seleccionados con evidencia de insuficiencia arterial y posible reconstrucción; cavernosometría/cavernosografía son pruebas especializadas, no exploraciones rutinarias. https://www.bssm.org.uk/wp-content/uploads/2023/02/BSSM-ED-guidelines-2018-1.pdf
+
+### Pruebas añadidas
+
+Se incorporan aserciones para los ocho UUID: campos específicos, ausencia de defaults y límites de interpretación para territorios no estudiados, pruebas vasculares diferenciadas y C-RADS condicionado a la calidad técnica.
+
+**Límites:** las fuentes de procedimientos vasculares especializados incluyen revisiones técnicas y guías de sociedades; no equivalen a una norma universal ni sustituyen protocolos locales. La plantilla no diagnostica por sí sola ni prescribe intervención.
+
