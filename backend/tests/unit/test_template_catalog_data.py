@@ -2722,3 +2722,33 @@ def test_tanda_201_foot_evar_aortic_trauma_and_abdominopelvic_trauma_ct_are_dist
     assert "endofuga" in evar and "volumen" in evar and "fases" in evar
     assert "grado svs" in aortic_trauma and "fase arterial" in aortic_trauma
     assert "fase portovenosa" in abdominopelvic and "contraste oral de rutina" in abdominopelvic
+
+
+def test_tanda_202_breast_mammography_ductography_and_biopsy_templates_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mg"}
+    ids = [
+        "09acd410-0fe5-430a-b53e-548a5e32e045",
+        "be1fb0a1-1d49-4700-b564-44318ba4a7bc",
+        "748df0e9-4e44-49f8-ad9d-1de1f8452923",
+        "10238549-36d6-470f-9185-ffaf011ce44d",
+        "0772e1c4-0d15-481b-b09f-c4409cdb7c27",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    duct = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    dbt = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    screening = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    cnb = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    post = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no es la prueba inicial" in duct and "secreción patológica" in duct
+    assert "2d sintetizadas" in dbt and "cems" not in dbt
+    assert "paciente asintomática" in screening and "bi-rads 0" in screening
+    assert "cnb" in cnb and "no vab" in cnb and "concordancia radiológico-patológica" in cnb
+    assert "mastectomía total" in post and "cirugía conservadora" in post
