@@ -2155,3 +2155,35 @@ def test_tanda_181_joint_arthrography_is_selective_and_modality_specific():
     assert "no es rutinaria" in ankle and "rm o tc sin contraste" in ankle
     wrist = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805"]["sections"]).lower()
     assert "radiocarpiano" in wrist and "mediocarpiano" in wrist and "1,5 t" in wrist
+
+
+
+def test_tanda_182_vascular_and_ercp_templates_preserve_scope_and_safety():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    expected = {
+        "d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23": "Angiografía Diagnóstica de Miembro Superior",
+        "d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34": "Angiografía Diagnóstica de Miembro Inferior (Runoff)",
+        "e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45": "Flebografía Diagnóstica de Miembro Superior",
+        "f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56": "Flebografía Diagnóstica de Miembro Inferior",
+        "7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45": "Colangiopancreatografía Retrógrada Endoscópica (CPRE)",
+    }
+    for template_id, expected_name in expected.items():
+        item = by_id[template_id]
+        assert item["name"] == expected_name
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][section["label"]]["text"] for section in item["sections"]] == [section["placeholder"] for section in item["sections"]]
+
+    upper_arterial = " ".join(s["placeholder"] for s in by_id["d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23"]["sections"]).lower()
+    assert "mano" in upper_arterial and "no retrasar reperfusión" in upper_arterial
+    lower_arterial = " ".join(s["placeholder"] for s in by_id["d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34"]["sections"]).lower()
+    assert "runoff" in lower_arterial and "no solicitarla solo para cartografiar" in lower_arterial
+    upper_venous = " ".join(s["placeholder"] for s in by_id["e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45"]["sections"]).lower()
+    assert "dúplex" in upper_venous and "abducción" in upper_venous and "sujetos asintomáticos" in upper_venous
+    lower_venous = " ".join(s["placeholder"] for s in by_id["f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56"]["sections"]).lower()
+    assert "no es apropiada como estudio inicial rutinario" in lower_venous and "reflujo" in lower_venous
+    ercp = " ".join(s["placeholder"] for s in by_id["7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45"]["sections"]).lower()
+    assert "guía" in ercp and "pancreatitis" in ercp and "drenaje final" in ercp
