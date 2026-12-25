@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 417
-    assert len(ids) == len(set(ids)) == 417
+    assert len(records) == 418
+    assert len(ids) == len(set(ids)) == 418
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 417
+    assert len(records) == 418
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -362,7 +362,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         "d4ee5551-c158-4958-8cc6-725ecf0200ce",
         "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
         "619a4de5-eac0-4674-8049-41e6819f102a",
-        "41744b66-d5f1-4152-a7b0-2b18bcdcf5a8",
+        "41844b66-d5f1-4152-a7b0-2b18bcdcf5a8",
         "404ba098-fbe4-4168-9ff7-f87e746b17d1",
         "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
         "67323a6b-6fc2-483b-8174-d6966cff554d",
@@ -498,7 +498,7 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
-        "cr": (116, 116),
+        "cr": (117, 117),
         "ct": (63, 63),
         "dx": (5, 5),
         "mg": (10, 10),
@@ -519,6 +519,24 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_121_dedicated_patellar_radiography_is_separate_from_knee_series():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    knee = by_id["8f2c1810-1204-47c2-a6c6-44ee74b31515"]
+    patella = by_id["49b9074c-ab38-4b96-ae88-4c2a2e711aaa"]
+
+    assert "túnel intercondíleo" in knee["name"].lower()
+    assert "patelofemoral axial" not in knee["name"].lower()
+    assert "axial patelofemoral no forma parte" in knee["sections"][0]["placeholder"].lower()
+    assert "rótula/patela" in patella["name"].lower()
+    assert "lateral y axial" in patella["name"].lower()
+    patella_text = " ".join(s["placeholder"] for s in patella["sections"]).lower()
+    assert "no forzar flexión" in patella_text
+    assert "cartílago" in patella_text
+    assert patella["defaults"] == {}
+    assert all(not (s["default_text"] or "").strip() for s in patella["sections"])
 
 
 def test_tanda_120_upper_extremity_radiography_views_and_joint_scope_are_correct():
