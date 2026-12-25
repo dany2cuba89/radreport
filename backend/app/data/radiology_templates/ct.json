@@ -725,7 +725,7 @@
     "id": "a80b9f54-8323-4010-a535-6babea61cd23",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Adquisición pre y postcontraste para caracterización de lesión o infección seleccionada; no equivale a angio-TC ni venografía-TC y no es protocolo rutinario de trauma/ictus.",
+    "description": "Adquisición precontraste y postcontraste IV para una pregunta clínica seleccionada cuando ambas fases aportan información; no equivale a postcontraste aislado ni es protocolo inicial rutinario de trauma/ictus. No sustituye angio-TC ni venografía-TC.",
     "defaults": {},
     "sections": [
       {
@@ -768,12 +768,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cráneo con Contraste",
+    "name": "TC de Cráneo Postcontraste IV (Fase Única; Indicación Seleccionada)",
     "modality": "CT",
     "id": "b74a6a9a-115d-4f28-9f39-d799e1580c8b",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "TC de cráneo con adquisición postcontraste IV para indicación seleccionada; una fase simple previa solo se considera parte del examen si fue realmente adquirida y documentada.",
+    "description": "Adquisición únicamente postcontraste IV para una pregunta clínica seleccionada; no presupone fase simple previa. La combinación simple+postcontraste es otro protocolo y ambos deben reservarse para escenarios justificados; no es estudio de primera línea rutinario de trauma/ictus.",
     "defaults": {},
     "sections": [
       {
