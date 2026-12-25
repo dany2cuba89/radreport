@@ -1,0 +1,40 @@
+# Auditoría de duplicados y solapamiento de plantillas
+
+Fecha: 2026-12-25  
+Rama: `feat/hardcoded-radiology-catalog`  
+PR de continuación: #3 (borrador; no fusionar todavía).
+
+## Alcance y método
+
+Se inspeccionaron los ocho JSON oficiales (CR, CT, DX, MG, MR, NM, PT y US), incluyendo todos los registros activos. Se compararon UUID, nombres normalizados, modalidad, región anatómica, títulos cercanos y huellas normalizadas de los cuatro textos heredados de `defaults`. Se contrastaron además las secciones de las parejas sospechosas para distinguir estudios realmente equivalentes de protocolos diferentes.
+
+## Resultado de identidad
+
+- Registros activos: **425**.
+- UUID únicos: **425/425**.
+- Nombres exactamente duplicados tras normalizar mayúsculas, tildes y puntuación: **0**.
+- Duplicados exactos de UUID: **0**.
+- Se añadió una prueba de regresión que impide introducir nombres activos exactamente duplicados tras normalización.
+
+Esto no demuestra que no existan duplicados semánticos: dos procedimientos pueden tener nombres distintos y representar el mismo estudio. La búsqueda por similitud es una lista de revisión, no una regla automática de eliminación.
+
+## Solapamientos que requieren decisión semántica
+
+1. **RM de muñeca** frente a **RM de mano**. Son estudios anatómicamente distintos y sus `sections[].placeholder` ya separan carpo/muñeca de metacarpianos/falanges. No son duplicados que deban fusionarse. Sin embargo, comparten textos heredados en `defaults` que describen muñeca/mano conjuntamente y mezclan estructuras de ambas regiones. Es una inconsistencia de contenido heredado que debe corregirse o retirarse si el runtime no consume ese campo.
+2. **RM de tobillo** frente a **RM de pie**. No son duplicados: tobillo/retropié y mediopié/antepié tienen coberturas distintas, explícitas en sus secciones. Sus `defaults` comparten texto genérico de tobillo/pie y hallazgos no específicos; requieren limpieza del contenido heredado.
+3. **RM convencional de hombro** frente a **artro-RM directa de hombro**. Mismo territorio, pero diferente procedimiento (contraste intraarticular y distensión articular frente a RM convencional). Deben permanecer separadas.
+4. **RM de mano/muñeca** y **RM de pie/tobillo** son los dos pares de mayor similitud nominal detectados por la comparación automática; la similitud se explica por títulos compartidos, no por identidad de estudio.
+5. Se encontraron seis plantillas MR con una huella idéntica de `defaults` genéricos de RM cerebral (flujo de LCR, demencia, epilepsia, esclerosis múltiple, tumor y rutina). Sus secciones específicas sí son diferentes. Esto es un defecto claro de defaults heredados, no seis estudios duplicados.
+6. También se encontró un par de protocolos medulares/neuroeje con defaults heredados coincidentes. Debe cotejarse y corregirse por separado, sin fusionar estudios que cubren preguntas o regiones distintas.
+7. Biopsia mamaria guiada por RM y RM mamaria unilateral comparten defaults genéricos de RM mamaria, pero sus procedimientos y secciones son distintos. No fusionar.
+
+## Regla de tratamiento
+
+- Eliminar una plantilla solo cuando se demuestre que es el mismo procedimiento, misma pregunta clínica, misma modalidad y misma cobertura, y que la otra definición no aporta una variante legítima.
+- Mantener separados procedimientos intervencionistas, estudios diagnósticos y protocolos por indicación cuando cambien la técnica, cobertura, pregunta clínica o criterios de interpretación.
+- Corregir los defaults heredados para que no contradigan ni amplíen indebidamente las secciones específicas. No considerar una huella de texto compartida como evidencia suficiente para borrar una plantilla.
+- Mantener los ocho JSON como fuente de las plantillas oficiales. No modificar SQL, base de datos ni migraciones.
+
+## Estado
+
+Esta primera pasada detecta **cero duplicados exactos por identidad** y varios grupos de contenido heredado compartido que necesitan limpieza. La auditoría semántica completa de los 425 títulos y sus secciones continúa; esta nota no certifica ausencia absoluta de duplicados clínicos ni aprobación clínica.
