@@ -368,3 +368,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TTE completo adulto vs eco estrés con ejercicio:** conservar separados por condiciones fisiológicas, adquisición seriada bajo carga, criterios de respuesta/isquemia y requisitos temporales de imagen.
 - **Eco estrés ejercicio vs farmacológico:** conservar separados; el agente/estímulo, protocolo, monitorización, etapas y criterios de interpretación difieren.
 - No se identifican divisiones adicionales justificadas ni duplicados entre estas cinco plantillas.
+
+
+## Triage de agrupaciones y duplicados — Tanda 223
+
+- **Dobutamina para isquemia vs viabilidad:** conservar una plantilla de estrés farmacológico con ramas explícitas por pregunta clínica, no dos registros redundantes. Las dosis bajas y la respuesta bifásica son propias de la pregunta de viabilidad; el escalamiento de dosis altas y objetivo de FC responden a isquemia.
+- **Eco fetal estructural vs fetal de arritmias/hemodinamia:** mantener separadas: anatomía segmentaria completa frente a mecanismo del ritmo, conducción mecánica y repercusión hemodinámica.
+- **TTE pediátrico completo vs fetal:** mantener separadas por paciente/etapa, anatomía posnatal y evaluación de shunts/ductus/vasculatura frente a circulación fetal.
+- **Ecografía de codo y protocolo dedicado de nervio cubital:** mantener el estudio MSK de codo como examen regional que incluye nervio cubital medial y dinámica básica; el protocolo neuromuscular dedicado sigue reservado a neuropatía focal compleja/cuantiﬁcación específica. No excluir el nervio de la evaluación anatómica habitual.
+- **Ecografía MSK cervical vs ecografía de partes blandas del cuello:** mantener separadas: músculos/arquitectura/maniobras musculoesqueléticas frente a masas, ganglios, tiroides y otras estructuras cervicales.
+- No se justifica crear nuevas plantillas ni fusionar estas entradas.
