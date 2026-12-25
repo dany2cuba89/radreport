@@ -2651,3 +2651,19 @@ Se protegen los diez UUID contra afirmaciones normales precargadas y se verifica
 
 **Límites:** Lung-RADS v2026 debe implementarse con la tabla oficial vigente, no con umbrales copiados de versiones anteriores. La plantilla solicita categoría y justificación; no sustituye el juicio clínico ni la elegibilidad del programa de cribado.
 
+## Tanda 97 — límites de fase en TC y conclusión ganglionar en RM prostática
+
+La pasada posterior a Tanda 96 identificó tres afirmaciones residuales que podían exceder la técnica adquirida:
+
+- `10e7264a-c7b5-4995-8e98-a5a655ad8dd5` — TC de columna degenerativa: se elimina la afirmación automática «partes blandas sin masas» y se limita su valoración a lo incluido en el campo.
+- `a80b9f54-8323-4010-a535-6babea61cd23` — TC de cráneo simple y con contraste: se aclara que una adquisición convencional pre/postcontraste no equivale a angio-TC ni venografía-TC. No se puede concluir permeabilidad arterial ni ausencia de trombosis de senos durales sin fase, cobertura y protocolo vascular/venográfico dedicados.
+- `c98e4348-63e0-4360-b932-505b838aa283` — RM multiparamétrica de próstata: la conclusión ganglionar pasa a ser condicional, por estación y eje corto, y permite «no evaluable» cuando la cobertura/calidad no lo permite; se elimina «sin adenopatías sospechosas» como frase automática.
+
+### Fuentes y fundamento
+
+1. **ACR–ASNR–SPR Practice Parameter for CT of the Extracranial Head and Neck (2026).** Define protocolos de adquisición y cobertura específicos; un estudio convencional de cráneo no debe rotularse como angiografía o venografía si no se adquirió el protocolo correspondiente. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169
+2. **EAU Guidelines on Prostate Cancer — Diagnostic Evaluation.** La RM prostática y PI-RADS requieren integración con PSA/densidad, tacto rectal y riesgo clínico; la biopsia/seguimiento no se determina por una frase aislada del informe. https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation
+3. **ACR Appropriateness Criteria — Low Back Pain.** El estudio de columna debe limitar sus conclusiones al campo y modalidad adquiridos; ante preguntas de tejidos blandos/neural, la elección de RM depende de indicación y signos de alarma. https://acsearch.acr.org/docs/69483/narrative/
+
+Se añade una prueba que protege los tres UUID contra estas extrapolaciones.
+
