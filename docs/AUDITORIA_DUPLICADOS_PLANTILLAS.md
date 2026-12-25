@@ -527,3 +527,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Plexo braquial vs ecografía cervical/MSK o TOS vascular:** mantener separado. El plexo requiere rastreo neural C5–T1 por niveles y tiene limitaciones propias; no se sustituye por Doppler de vasos ni por ecografía cervical genérica.
 - **Mediano, cubital y ciático:** mantener tres protocolos anatómicos diferenciados. El mediano se centra en entrada del túnel carpiano y causas ocupantes; el cubital requiere túnel cubital y dinámica de flexión; el ciático es profundo y limitado al trayecto extrapelviano accesible. No hay justificación para unificar por ser neurosonografía.
 - **No separar variantes por medición/umbral:** CSA, diámetro, relación con segmento de referencia y maniobras dinámicas son campos del mismo examen, no plantillas adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 236
+
+- **TOS venoso vs TVP EESS convencional:** mantener TOS venoso separado por evaluación dinámica posicional y compresión costoclavicular; TVP convencional prioriza compresión/segmentos en neutro. La evaluación dinámica no debe sustituir búsqueda de trombo.
+- **Plexo braquial vs ecografía focal de masa cervical/vascular:** mantener separado por trazado neural desde ramos/troncos hasta ramas y correlación electrodiagnóstica; una ecografía cervical genérica no evalúa plexo completo.
+- **Mediano/túnel carpiano vs muñeca MSK:** mantener separados. Muñeca MSK revisa tendones/articulaciones y nervio de forma incidental; el estudio neuromuscular mide CSA, referencias, ratio y causas secundarias.
+- **Cubital/codo vs codo MSK:** mantener separados. El protocolo regional incluye nervio cubital como estructura anatómica; el neuromuscular cuantifica CSA/diámetro, localiza compresión y evalúa movilidad en todo el trayecto pertinente.
+- **Ciático vs cadera MSK:** mantener separados. Cadera MSK examina tendones/articulaciones y puede ver segmento glúteo si indicado; protocolo ciático sigue el nervio extrapelviano y documenta neuropatía focal, con límites profundos explícitos.
+- No se justifican splits ni fusiones adicionales.
