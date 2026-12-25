@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026):** auditoría en curso. Hay 155 identificadores únicos con revisión individual documentada, de un catálogo de 439 definiciones; quedan 284 por cotejar individualmente. La cifra de revisados incluye los cinco protocolos articulares desglosados en la tanda 20. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026):** auditoría en curso. Hay 329 UUID únicos con revisión individual documentada, de un catálogo de 506 definiciones; quedan 177 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
