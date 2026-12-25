@@ -4077,7 +4077,9 @@ Fuentes: ACR/SIR renal artery angiography (https://gravitas.acr.org/PPTS/Downloa
 
 Se incorporó regresión T184 para separación de protocolos, volumen/llenado activo, indicación selectiva y defaults sincronizados. Estado tras T184: **145/425** segunda pasada semántica; **280/425** pendientes. Validación independiente/aprobación institucional: **0/425**.
 
-\n\n## Tanda 185 — procedimientos intervencionistas y de soporte (2026-12-25)
+
+
+## Tanda 185 — procedimientos intervencionistas y de soporte (2026-12-25)
 
 Se revisaron las cinco plantillas de drenaje pleural, colecistostomía, cifoplastia con balón, recambio de nefrostomía y revisión de TIPS. Se completaron las cuatro secciones de cada una, sin texto por defecto en las secciones y con `defaults` sincronizados con `placeholder`.
 
