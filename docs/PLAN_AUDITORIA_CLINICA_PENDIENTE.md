@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 159 (segunda pasada semántica de dos protocolos renales NM).
+Última actualización: Tanda 161 (segunda pasada semántica de tres protocolos NM).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,7 +11,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto solo demuestra trazabilidad de la revisión inicial por tandas.
-- Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **28/425** (PT: 3; DX: 5; NM: 17).
+- Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **31/425** (PT: 3; DX: 5; NM: 23).
 - Pendientes de segunda pasada semántica: **397/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
@@ -208,7 +208,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ### Actualización tras Tanda 159 (2026-12-25)
 - Segunda pasada semántica completa: **25/425**; pendientes: **400/425**.
-- NM: **17/37** completadas y **20/37** pendientes.
+- NM: **23/37** completadas y **14/37** pendientes.
 - T159: renograma dinámico renal y gammagrafía cortical 99mTc-DMSA. Se separan explícitamente los objetivos de perfusión/función/drenaje, se documentan MAG3 frente a DTPA, hidratación, protocolos diuréticos y adquisición postmicción, y se evita diagnosticar obstrucción con T½ aislado. Para DMSA se precisan imágenes a 2–4 h, SPECT selectivo, cálculo de función diferencial según anatomía y distinción de pielonefritis aguda frente a cicatriz (mínimo 6 meses para secuela).
 - Fuentes: SNMMI/EANM diuretic renal scintigraphy (2018), ACR–ACNM–SPR renal scintigraphy practice parameter (revisión publicada 2025) y SNMMI/EANM pediatric DMSA guideline update (2022).
 - Se corrigió la afirmación histórica «Pendientes clínicos por UUID: Ninguno»: el ledger mantiene 400 UUID pendientes de segunda pasada. No se confunden esos pendientes con validación final.
@@ -221,3 +221,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - T160: SPECT de perfusión cerebral HMPAO/ECD, DaT-SPECT con ¹²³I-ioflupano y gammagrafía paratiroidea con sestamibi. Se diferenciaron las ventanas temporales HMPAO/ECD, los contextos basal/ictal/interictal y reserva cerebrovascular; se precisaron fármacos interferentes, adquisición y límites de cuantificación DaT; se reforzó localización cervical/mediastínica, fases, doble trazador y límites de la gammagrafía paratiroidea.
 - Fuentes: ACR–ACNM–SNMMI–SPR brain perfusion SPECT practice parameter; EANM/SNMMI dopaminergic imaging guideline; EMA DaTSCAN product information; ACR–ACNM–SNMMI–SPR parathyroid scintigraphy practice parameter y EANM parathyroid imaging guideline.
 - Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. No se declara CI aprobado ni ejecución de tests.
+
+### Actualización tras Tanda 161 (2026-12-25)
+- Segunda pasada semántica completa: **31/425**; pendientes: **394/425**.
+- NM: **23/37** completadas y **14/37** pendientes.
+- T161: leucocitos autólogos marcados, gammagrafía hepatoesplénica con sulfuro coloidal y ¹²³I-MIBG. Se armonizan ventanas ¹¹¹In/HMPAO y umbrales de leucocitos, adquisición reticuloendotelial y límites de defectos focales, preparación/fármacos interferentes y adquisición MIBG.
+- Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. La prueba T161 se añadió, pero no se declara ejecutada.
