@@ -195,7 +195,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
     assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
-    assert "c0" in colon and "c1" in colon
+    assert "c-rads" in colon and "calidad técnica" in colon
     head = " ".join(s["placeholder"] for s in by_id[ids[6]]["sections"]).lower()
     assert "parénquima supratentorial" in head and "hemorragia" in head
     face = " ".join(s["placeholder"] for s in by_id[ids[7]]["sections"]).lower()
