@@ -3039,7 +3039,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]. Campo/secuencia [ ], estrés [agente, dosis, hora], gadolinio [tipo/dosis], cine [ ], perfusión de estrés [ ], reposo [sí/no], LGE/mapping [ ]. Preparación/cafeína [ ], respuesta hemodinámica [ ], síntomas/ECG [ ], reversión [ ], calidad [ ].",
+        "placeholder": "Indicación [ ]. Campo/secuencia [ ], estrés [agente, dosis, hora], gadolinio [tipo/dosis], cine [ ], perfusión de primer paso durante estrés [ ], reposo [sí/no], LGE/mapping [ ]. Preparación/cafeína [ ], respuesta hemodinámica [ ], síntomas/ECG [ ], reversión [ ], calidad [ ].",
         "order": 0
       },
       {
