@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-Estado de la rama `feat/hardcoded-radiology-catalog` tras la limpieza preproducción: **420 definiciones**, todas activas. Las 157 plantillas retiradas se eliminaron físicamente de los JSON; sus UUID y motivos de retirada permanecen solo en la auditoría documental. Esta decisión es válida porque la aplicación aún no está en producción y no hay informes reales que dependan de esos UUID. Las plantillas oficiales son contenido versionado en código, no filas SQL.
+Estado de la rama `feat/hardcoded-radiology-catalog` tras la limpieza preproducción y tandas de auditoría: **425 definiciones**, todas activas. Las 157 plantillas retiradas se eliminaron físicamente de los JSON; sus UUID y motivos de retirada permanecen solo en la auditoría documental. Esta decisión es válida porque la aplicación aún no está en producción y no hay informes reales que dependan de esos UUID. Las plantillas oficiales son contenido versionado en código, no filas SQL.
 
 La aplicación carga los JSON al iniciar. La validación no depende de un total fijo de plantillas: comprueba que el catálogo exista, que los UUID sean únicos y que cada registro mantenga cuatro secciones. Así, las tandas futuras pueden ampliar el catálogo sin dejar obsoleto el cargador.
 
@@ -53,7 +53,7 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 ## Estado de auditoría clínica
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-Tras eliminar los registros retirados, el catálogo distribuido contiene 420 UUID únicos; los 420 tienen una entrada de revisión individual documentada. Esto no significa que la auditoría semántica integral de las 420 plantillas activas esté concluida; esa revisión continúa. El registro de auditoría conserva referencias históricas únicamente como trazabilidad y no como datos cargados por la aplicación.
+Tras eliminar los registros retirados, el catálogo distribuido contiene 425 UUID únicos; los 425 tienen una entrada de revisión individual documentada. Esto no significa que la auditoría semántica integral de las 420 plantillas activas esté concluida; esa revisión continúa. El registro de auditoría conserva referencias históricas únicamente como trazabilidad y no como datos cargados por la aplicación.
 La integración en código no equivale a validación clínica.
 
 Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
@@ -186,3 +186,12 @@ UUID históricos de otras plantillas.
 - Tanda 88: revisión individual de los 24 UUID US pendientes; correcciones focales en glándulas salivales, hombro MSK, mama unilateral, riñón/vejiga, ganglios cervicales y ecografía de partes blandas. Los paraguas históricos revisados permanecen inactivos.
 - Se añadió `backend/tests/unit/test_template_catalog_data.py` como regresión estática del catálogo y guardrails de Tanda 88; no se ha ejecutado.
 - Pendientes técnicos: pytest, build, integración del selector, migración Alembic y revisión de CI. No se han ejecutado ni se declara merge/deploy.
+
+
+## Estado vigente — 2026-12-25 (Tanda 184)
+
+- Catálogo activo: **425** plantillas; 425 UUID únicos; 0 duplicados; 0 inactivas.
+- Segunda pasada semántica documentada: **145/425**; pendientes: **280/425**. CR 100/117; DX 5/5; NM 37/37; PT 3/3.
+- Validación independiente final: **0/425**; aprobación clínica/institucional: **0/425**.
+- Rama activa de continuación: `feat/hardcoded-radiology-catalog`; PR #3 abierto como borrador. No fusionar hasta CI verde y cierre de validaciones.
+- El contenido `sections[].default_text` sigue vacío en las plantillas oficiales. `sections[].placeholder` es guía y no se inserta en informes. El campo superior heredado `defaults` no sustituye la distinción anterior.
