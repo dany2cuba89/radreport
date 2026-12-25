@@ -143,7 +143,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Correlacionar con TC/RM y, si existe, FDG-PET. No asignar Krenning de SPECT a PET sin aclarar el método."
+        "text": "Distribución fisiológica y lesiones con captación SSTR en [localización], número, tamaño en TC y SUV cuando proceda. Comparar captación con órgano de referencia (p. ej. hígado/bazo) y describir heterogeneidad, lesiones sin expresión y enfermedad nueva. Correlacionar con TC/RM y, si existe, FDG-PET. No asignar Krenning de SPECT a PET sin aclarar el método. Si se cuantifica SUV, documentar trazador, intervalo inyección-adquisición, equipo/reconstrucción y método; los SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables. La comparación seriada requiere condiciones técnicas comparables."
       },
       "Impresión Diagnóstica": {
         "required": true,
