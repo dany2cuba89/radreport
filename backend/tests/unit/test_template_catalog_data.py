@@ -2579,3 +2579,32 @@ def test_tanda_196_contrast_oncology_peripheral_and_native_aortic_cta_are_distin
     assert "no declarar runoff distal" in peripheral and "revascularización" in peripheral
     assert "outer-to-outer" in abdominal and "post-evar" in abdominal
     assert "ecg-gating" in thoracic and "no incluye abdomen/pelvis" in thoracic
+
+def test_tanda_197_cervical_intracranial_pulmonary_pelvic_and_mesenteric_cta_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "e0414a93-5dfb-46ee-ab68-be7dff2f671e",
+        "212c4a66-08c3-4d3f-8e4a-e8cfc9aeb114",
+        "c3dd6123-8fe4-4c65-b5b0-de9bfd9e78a7",
+        "2c4c884b-8d07-4f34-9935-7fa7b198eb9a",
+        "9c0f877a-9b6c-440e-8889-319f6777ac59",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    carotid = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    cerebral = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    pe = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    mesenteric = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "nasct" in carotid or "naset" in carotid or "nasct" in carotid
+    assert "no calcularlos ni descartarlos en cta aislada" in cerebral
+    assert "no excluir tep" in pe and "dímero" in pe
+    assert "no declarar permeabilidad distal/runoff" in pelvis
+    assert "isquemia mesentérica aguda" in mesenteric and "fase venosa portal" in mesenteric
