@@ -186,4 +186,5 @@ UUID históricos de otras plantillas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 127 (101 activas).
 - UUID únicos: **528**; auditoría individual documentada: **528**; pendientes por UUID: **0**.
 - Tanda 88: revisión individual de los 24 UUID US pendientes; correcciones focales en glándulas salivales, hombro MSK, mama unilateral, riñón/vejiga, ganglios cervicales y ecografía de partes blandas. Los paraguas históricos revisados permanecen inactivos.
+- Se añadió `backend/tests/unit/test_template_catalog_data.py` como regresión estática del catálogo y guardrails de Tanda 88; no se ha ejecutado.
 - Pendientes técnicos: pytest, build, integración del selector, migración Alembic y revisión de CI. No se han ejecutado ni se declara merge/deploy.
