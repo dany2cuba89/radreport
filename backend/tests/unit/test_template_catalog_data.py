@@ -825,6 +825,12 @@ def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_se
     assert "precise v2" in surveillance_text
     assert "3-v estable visible" in surveillance_text and "3-nonv estable no visible" in surveillance_text
     assert "x no puntuable por calidad" in surveillance_text
+    assert "pi-qual ≥4" in surveillance["sections"][0]["placeholder"].lower()
+    assert "máxima de cualquier lesión" in surveillance["sections"][1]["placeholder"].lower()
+    assert "t2 (al menos dos diámetros" in surveillance["sections"][1]["placeholder"].lower()
+    assert "mapa/imagen/contorno" in surveillance["sections"][1]["placeholder"].lower()
+    assert "hasta cuatro lesiones pi-rads 3–5" in diagnostic["sections"][1]["placeholder"].lower()
+    assert "serie/imagen" in diagnostic["sections"][1]["placeholder"].lower()
     for item in (mapping, diagnostic, surveillance):
         assert item["defaults"] == {}
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
