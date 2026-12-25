@@ -1626,9 +1626,9 @@ def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reportin
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
     assert "55 kBq/kg" in by_id[ids[0]]["sections"][0]["placeholder"]
     assert "abiraterona más prednisona/prednisolona" in by_id[ids[0]]["sections"][0]["placeholder"]
-    assert "no predice exactamente" in by_id[ids[1]]["sections"][2]["placeholder"]
+    assert "no predice de forma exacta" in by_id[ids[1]]["sections"][2]["placeholder"]
     assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"]
-    assert "no permite dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
+    assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
     assert "no establece metástasis" in by_id[ids[4]]["sections"][2]["placeholder"]
     assert "reflujo dérmico" in by_id[ids[5]]["sections"][1]["placeholder"]
     assert "1–3 s/cuadro" in by_id[ids[6]]["sections"][0]["placeholder"]
