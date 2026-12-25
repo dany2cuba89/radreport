@@ -192,17 +192,27 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
     general = by_id["ec84a895-f0d1-4ceb-bb37-3718b4faa763"]
     vasospasm = by_id["d890fa99-e3ab-431c-ae38-e4cd8566b349"]
+    microemboli = by_id["c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4"]
     shunt = by_id["d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6"]
     sickle = by_id["f1a0c006-0001-4000-8000-000000000007"]
 
     assert general["name"] == "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)"
     assert "vasoespasmo" in vasospasm["name"].lower() and "hsa" in vasospasm["name"].lower()
     assert "microburbujas" in shunt["name"].lower()
+    assert "microembólicas" in microemboli["name"].lower()
     assert "drepanocitosis" in sickle["name"].lower()
-    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
+    assert "no incluir contraste con microburbujas" in general["sections"][0]["placeholder"].lower()
     assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
+    assert "no diagnosticar isquemia cerebral tardía solo por doppler" in vasospasm["sections"][2]["placeholder"].lower()
+    assert "no localizar" in microemboli["sections"][3]["placeholder"].lower()
     assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
-    assert all(not (section["default_text"] or "").strip() for item in (general, vasospasm, shunt, sickle) for section in item["sections"])
+    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
+    assert "no sustituir la velocidad media máxima por psv" in sickle["sections"][1]["placeholder"].lower()
+    assert all(
+        not (section["default_text"] or "").strip()
+        for item in (general, vasospasm, microemboli, shunt, sickle)
+        for section in item["sections"]
+    )
 
 
 def test_tanda_106_removes_generic_pelvic_oncology_ct_and_clarifies_single_phase_protocol():
