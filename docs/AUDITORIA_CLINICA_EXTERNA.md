@@ -2224,7 +2224,7 @@ Se revisaron los dos protocolos NM activos pendientes de auditoría individual:
 
 **Resultado:** ambos UUID quedan revisados y se mantienen activos sin cambios; sus protocolos ya separan radiotrazadores, indicaciones y criterios de interpretación.
 
-## Tanda 84 — separación de drenajes percutáneos por órgano y objetivo
+## Tanda 84A — separación de drenajes percutáneos por órgano y objetivo
 
 La plantilla genérica de drenaje mezclaba abscesos/colecciones, drenaje biliar, nefrostomía y toracostomía. Se mantuvieron los UUID históricos y se separaron los procedimientos con acceso, anatomía, dispositivos y cuidados distintos:
 
@@ -2247,7 +2247,7 @@ La plantilla genérica de drenaje mezclaba abscesos/colecciones, drenaje biliar,
 
 
 
-## Tanda 84 — Separación y corrección de ecografía urológica, cervical y musculoesquelética
+## Tanda 84B — Separación y corrección de ecografía urológica, cervical y musculoesquelética
 
 La revisión US encontró duplicados de ecografía escrotal y peneana, mezcla de Doppler testicular/peneano, mezcla de tejidos blandos cervicales con Doppler carotídeo/yugular, y una ecografía renal/prostática que incluía testículos. También se separó el estudio diagnóstico prostático de la biopsia y se corrigieron límites de ecografía de rodilla y suprarrenal.
 
