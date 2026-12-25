@@ -315,3 +315,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - Masa anexial O-RADS MRI: mantener independiente; algoritmo multiparamétrico de riesgo para lesión anexial indeterminada, con requisitos específicos de DCE/no-DCE. No fusionar con estadificación ginecológica.
 - No hubo desagrupación genuina adicional en esta tanda; no se infló el número de registros.
 - Se vaciaron los cinco objetos `defaults` ocultos y se preservaron cuatro secciones editables con placeholders, sin hallazgos precargados.
+
+
+## Triage de agrupaciones y duplicados — Tanda 217
+
+- **MRS tumoral vs epilepsia vs metabólica/leucodistrofia:** mantener tres plantillas. Aunque comparten la adquisición espectroscópica, cambian la colocación del voxel, pregunta clínica, metabolitos prioritarios e interpretación; fusionarlas obligaría a mezclar flujos incompatibles. No crear variantes adicionales por TE/campo magnético: son parámetros de adquisición, no plantillas independientes.
+- **Angio-RM de aorta torácica y/o abdominal:** mantener una sola plantilla parametrizada por cobertura. La aorta es un eje anatómico continuo y un examen puede cubrir territorio torácico, abdominal o toracoabdominal; la plantilla exige consignar segmentos realmente adquiridos y no afirma normalidad fuera de cobertura. No se justifica desagregar solo por territorio cuando la indicación y el protocolo permiten cobertura conjunta.
+- **RM uretrográfica:** mantener una sola plantilla para anatomía masculina y femenina con campos condicionales. RUG/VCUG tienen indicaciones y rendimiento diferentes según sexo/anatomía; MRI es complementaria en escenarios seleccionados, incluidos estenosis posterior compleja, lesión traumática, divertículo y fístula. Dividir por sexo duplicaría el mismo flujo de RM y no aporta dos exámenes independientes.
+- **Defaults ocultos:** se vacían los cuatro objetos de defaults de cada una de las cinco plantillas T217. Se revisan placeholders para que recojan datos, no precarguen hallazgos ni conviertan una medición/metabolito no adquirido en resultado.
