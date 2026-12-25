@@ -3386,3 +3386,34 @@ def test_tanda_223_dobutamine_fetal_rhythm_pediatric_echo_and_msk_templates_are_
     assert "no mezclar modelos" in pediatric_text
     assert "nervio cubital" in elbow_text and "flexoextensión" in elbow_text
     assert "no inferir denervación" in neck_text
+
+
+
+def test_tanda_224_neurosonography_salivary_shoulder_liver_and_breast_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "ed0d12de-922e-410f-ac8f-3b741cea0bcd",
+        "84095270-71de-4483-82dc-c165e1c63f9c",
+        "4f65a005-efd0-4006-bdd2-7600ce6f91cd",
+        "fa739df3-0f4d-438f-b209-38f1fb0288d3",
+        "2fe10fa7-13fe-4518-afbf-6d521b0b84e9",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    neuro, salivary, shoulder, liver, breast = [by_id[i] for i in ids]
+    neuro_text = " ".join(section["placeholder"] for section in neuro["sections"]).lower()
+    salivary_text = " ".join(section["placeholder"] for section in salivary["sections"]).lower()
+    shoulder_text = " ".join(section["placeholder"] for section in shoulder["sections"]).lower()
+    liver_text = " ".join(section["placeholder"] for section in liver["sections"]).lower()
+    breast_text = " ".join(section["placeholder"] for section in breast["sections"]).lower()
+    assert "pvhi" in neuro_text and "ahw" in neuro_text and "tod" in neuro_text
+    assert "nivel de obstrucción" in salivary_text
+    assert "labrum" in shoulder_text and "subcoracoideo" in shoulder_text
+    assert "no traducir automáticamente" in liver_text
+    assert "elastografía complementaria" in breast_text
