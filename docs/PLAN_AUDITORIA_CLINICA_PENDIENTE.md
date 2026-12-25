@@ -1099,19 +1099,7 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Fuentes: ACC/AHA PAD Guideline 2024; KDOQI Vascular Access Guideline 2019; AIUM Postoperative Hemodialysis Access Ultrasound; ASDIN white paper on HAIDI; SVS Reporting Standards for TOS; ACR Thoracic Outlet Syndrome; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); AANEM Ulnar Neuropathy US Guideline (2021).
 - Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
 
-### Tanda 238 — neurosonografía periférica de miembro inferior y ramas radiales (2026-12-25)
-- Segunda pasada acumulada: **414/430 filas de auditoría**; pendientes **16/430**. US: **90/106 filas revisadas**, **16 pendientes**. Catálogo activo: **429 plantillas**.
-- **Nervio fibular común:** rastreo continuo alrededor de cabeza/cuello fibular, medición en corte transversal verdadero para evitar sobreestimación oblicua y búsqueda de ganglión tibiofibular proximal. No usar CSA aislada como umbral universal.
-- **Nervio tibial/túnel tarsiano:** evaluación estructural selectiva, no prueba rutinaria inicial; CSA proximal/intra/distal sin umbral universal y búsqueda de masas/variantes. ACOEM 2026 y AIUM MSK.
-- **Neuroma de Morton:** continuidad neural, maniobra de Mulder con desplazamiento plantar y reproducción de síntomas; diferenciar de bursa intermetatarsiana dorsal, típicamente compresible. Un hallazgo puede ser incidental.
-- **Nervio radial/ramas:** rastreo del surco espiral, bifurcación, rama profunda/interósea posterior por supinador/arcada de Frohse y rama superficial radial; medidas en corte corto verdadero y límites de visualización de ramas pequeñas.
-- **Nervio cutáneo femoral lateral:** trayecto/variantes respecto a EIAS y ligamento inguinal, carácter puramente sensitivo y limitaciones de la ecografía; no visualización/CSA normal no excluye meralgia.
-- Se mantienen cinco protocolos anatómicos diferenciados; no se fusionan en una plantilla genérica de neurosonografía ni se crean variantes por umbral/medición.
-- Fuentes: AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; ACOEM Ankle and Foot Disorders (2026); Sonographic Anatomy of Morton Neuroma (2023); Ultrasound in Radial Neuropathies (2019); LFCN Ultrasound Review (2021).
-
-
-
-### Tanda 239 — nervios sural/safeno, SIS, HyCoSy y MES TCD (2026-12-25)
+### Tanda 237 — nervios sural/safeno, SIS, HyCoSy y MES TCD (2026-12-25)
 - Segunda pasada acumulada: **419/430 filas de auditoría**; pendientes **11/430**. US: **95/106 filas revisadas**, **11 pendientes**. Catálogo activo: **429 plantillas**.
 - **Nervio sural:** se precisa rastreo desde región retromaleolar lateral hacia pantorrilla, relación con safena menor/Aquiles y variantes; la no visualización por pequeño calibre no excluye lesión. No usar CSA aislada.
 - **Nervio safeno/rama infrapatelar:** se documentan canal aductor, rama infrapatelar y relaciones posquirúrgicas; se diferencia del nervio para vasto medial y se exige concordancia sensitiva.
@@ -1121,14 +1109,12 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se mantienen SIS y HyCoSy separadas por objetivo (cavidad vs permeabilidad tubárica); sural y safeno por territorio neural; MES por pregunta de embolización. No se crean nuevos registros.
 - Fuentes: AIUM Practice Parameter Sonohysterography/HyCoSy 2025; AIUM Practice Parameter TCD; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; reviews of sural/saphenous nerve sonography.
 
-
-### Tanda 237 — nervios sural/safeno, SIS, HyCoSy y MES (2026-12-25)
-- Segunda pasada acumulada: **419/430 entradas de auditoría**; pendientes **11/430**. US: **95/106 entradas revisadas**; **11 pendientes**. Catálogo activo: **429 plantillas**.
-- Nervio sural: se precisa curso desde pantorrilla posterolateral superficial al gastrocnemio, junto a vena safena menor/Aquiles, hasta maléolo lateral/pie; variantes de origen/ramas y límites por calibre pequeño.
-- Nervio safeno/infrapatelar: se detalla trayecto en canal aductor junto a arteria femoral, salida distal y rama infrapatelar de origen variable; diferenciar de nervio para vasto medial y vena safena magna.
-- SIS: actualización AIUM 2025; contraindicar si embarazo/posibilidad de embarazo, PID/infección activa o DIU; fase folicular temprana idealmente antes de día 10, prueba de embarazo si indicada, TVUS basal, asepsia/catéter purgado, solución salina estéril en tiempo real, endometrio por capas, pólipos/miomas 3D y FIGO, balón desinflado para cavidad inferior/nicho. SIS evalúa cavidad, no trompas.
-- HyCoSy: actualización AIUM 2025; contraste salina-aire/espuma/microburbujas, observar paso desde cornua/intersticio y derrame peritoneal; documentar técnica, reflujo, espasmo, dolor y limitaciones. Ausencia de spill aislada no confirma obstrucción; antibiótico profiláctico no rutinario salvo antecedente de PID/protocolo.
-- MES TCD: actualización AIUM 2023; monitorización al menos 30 min, HITS típicamente <300 ms, ≥3 dB sobre fondo, unidireccional y sonido «chirp/moan»; revisión manual visual/auditiva obligatoria, no solo software automático. Shunt con microburbujas es prueba separada.
-- No se crean registros adicionales; SIS/HyCoSy y MES/shunt se mantienen separados por pregunta clínica y técnica.
-- Fuentes: AIUM SIS/HyCoSy 2025 (https://onlinelibrary.wiley.com/doi/10.1002/jum.70227); AIUM TCD 2023 (https://onlinelibrary.wiley.com/doi/10.1002/jum.16234); Sural nerve sonography 2023 (https://onlinelibrary.wiley.com/doi/10.1002/sono.12372); Saphenous nerve ultrasound anatomy (https://pmc.ncbi.nlm.nih.gov/articles/PMC13463367/).
-- Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+### Tanda 238 — neurosonografía periférica de miembro inferior y ramas radiales (2026-12-25)
+- Segunda pasada acumulada: **414/430 filas de auditoría**; pendientes **16/430**. US: **90/106 filas revisadas**, **16 pendientes**. Catálogo activo: **429 plantillas**.
+- **Nervio fibular común:** rastreo continuo alrededor de cabeza/cuello fibular, medición en corte transversal verdadero para evitar sobreestimación oblicua y búsqueda de ganglión tibiofibular proximal. No usar CSA aislada como umbral universal.
+- **Nervio tibial/túnel tarsiano:** evaluación estructural selectiva, no prueba rutinaria inicial; CSA proximal/intra/distal sin umbral universal y búsqueda de masas/variantes. ACOEM 2026 y AIUM MSK.
+- **Neuroma de Morton:** continuidad neural, maniobra de Mulder con desplazamiento plantar y reproducción de síntomas; diferenciar de bursa intermetatarsiana dorsal, típicamente compresible. Un hallazgo puede ser incidental.
+- **Nervio radial/ramas:** rastreo del surco espiral, bifurcación, rama profunda/interósea posterior por supinador/arcada de Frohse y rama superficial radial; medidas en corte corto verdadero y límites de visualización de ramas pequeñas.
+- **Nervio cutáneo femoral lateral:** trayecto/variantes respecto a EIAS y ligamento inguinal, carácter puramente sensitivo y limitaciones de la ecografía; no visualización/CSA normal no excluye meralgia.
+- Se mantienen cinco protocolos anatómicos diferenciados; no se fusionan en una plantilla genérica de neurosonografía ni se crean variantes por umbral/medición.
+- Fuentes: AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; ACOEM Ankle and Foot Disorders (2026); Sonographic Anatomy of Morton Neuroma (2023); Ultrasound in Radial Neuropathies (2019); LFCN Ultrasound Review (2021).
