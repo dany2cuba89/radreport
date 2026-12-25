@@ -1095,3 +1095,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - **Bypass infrainguinal autógeno:** se mantiene calendario ACC/AHA 2024 (ABI y dúplex 1–3 meses, 6 y 12 meses, anual) como razonable; la evidencia para vigilancia rutinaria de bypass protésico es incierta y no se extrapola.
 - Se mantienen cinco protocolos separados: TIPS, EVAR, FAV, AVG y bypass venoso autógeno representan dispositivos, anatomía y criterios de vigilancia distintos. Validación final y liberación clínica siguen pendientes.
 - Fuentes: EASL Clinical Practice Guidelines on TIPS (2025); ESVS 2024 Abdominal Aorto-Iliac Aneurysm Guidelines; SVS AAA Guidelines; KDOQI Vascular Access Guideline (2019); 2024 ACC/AHA Peripheral Artery Disease Guideline.
+
+
+### Tanda 236 — bypass protésico, mapeo venoso, DASS y TOS arterial (2026-12-25)
+- Segunda pasada acumulada: **404/430 filas de auditoría**; pendientes **26/430**. US: **80/106 filas revisadas**, **26 pendientes**. Catálogo activo: **429 plantillas**; la fila histórica consolidada de elastografía tiroidea no cuenta como plantilla activa.
+- **Bypass infrainguinal protésico:** se refuerza evaluación por segmentos (inflow, anastomosis, conducto y outflow), ABI y comparación basal. ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria ABI+DUS en asintomáticos; no se hereda calendario del bypass autógeno.
+- **Mapeo venoso para bypass:** se documentan continuidad, diámetro, longitud, profundidad, ramas y trombosis; la safena mayor es el conducto preferido en muchos bypass infrainguinales y su mapeo está recomendado en candidatos con CLTI. No convertir 3 mm en umbral universal de aptitud; valorar alternativas si se solicita.
+- **Mapeo preoperatorio de acceso de hemodiálisis:** KDOQI 2019 sugiere ecografía selectiva, especialmente en alto riesgo, no mapeo universal. Se recogen arterias/venas, profundidad, longitud, distensibilidad y drenaje central; no existe diámetro mínimo universal y vasos <2 mm requieren evaluación cuidadosa.
+- **DASS/DHIS:** se refuerza perfusión digital basal y con compresión, presión/índice dedo-brazo y PVR si disponibles; registrar última diálisis/ultrafiltración y enfermedad arterial fija. Flujo retrógrado distal aislado no establece síndrome ni justifica intervención.
+- **TOS arterial:** se precisan maniobras protocolizadas, posición/ángulo, síntomas y recuperación; la compresión posicional aislada puede existir en asintomáticos y no confirma síndrome. CTA/MRA posicional puede definir anatomía cuando la sospecha es significativa.
+- Se mantienen separados bypass protésico/autógeno, mapeo de bypass/mapeo de acceso, DASS y TOS arterial: difieren en conducto, propósito, anatomía y criterios. No se crean registros adicionales.
+- Fuentes: ACC/AHA PAD Guideline 2024; KDOQI Vascular Access Guideline 2019; AIUM Postoperative Hemodialysis Access Ultrasound; ASDIN white paper on HAIDI; Society for Vascular Surgery Thoracic Outlet Syndrome.
