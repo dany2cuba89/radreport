@@ -98,3 +98,35 @@ def test_dxa_templates_follow_iscd_reporting_positions():
     assert "no debe determinar tratamiento por sí solo" in advanced_text
     assert "no informar cambio seriado de tbs" in advanced_text
 
+def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    reviewed_ids = [
+        "a33d93bb-071f-4b6d-8eff-664c4a616cee",
+        "a181ce5d-6d27-41c5-8ed7-b95aba359fbf",
+        "8abc3ff0-6958-4866-bcde-fccdd2f7c825",
+        "ee08946c-9d41-4c1e-a3ce-ffc64ddb46d8",
+        "b47e3489-0a69-4e42-8573-ea5677b91db5",
+        "2bd7920e-6fa6-41a0-875e-12eeae8a3793",
+        "fba69f10-3f15-4a06-820d-fe12433d3819",
+        "26fda4b0-73b4-45be-a0f7-ab87847abe5c",
+        "fe22a51e-7ad6-4e52-a79f-55f0b8df9410",
+        "5ca1e76b-86a2-40a0-b1b8-ab856a4dd474",
+        "ae073379-7025-4faa-8b12-c95ff93033bc",
+    ]
+    for template_id in reviewed_ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        text = " ".join(section["placeholder"] for section in item["sections"]).lower()
+        assert "estudio realizado según protocolo estándar" not in text
+        assert "sin fracturas vertebrales" not in text
+
+    hsg = by_id["2bd7920e-6fa6-41a0-875e-12eeae8a3793"]
+    hsg_text = " ".join(section["placeholder"] for section in hsg["sections"]).lower()
+    assert "trompa derecha" in hsg_text and "trompa izquierda" in hsg_text
+    assert "intravasación" in hsg_text
+    assert "exclusión de embarazo" in hsg_text
+
+    kub = by_id["ae073379-7025-4faa-8b12-c95ff93033bc"]
+    kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
+    assert "no excluye litiasis" in kub_text
+
