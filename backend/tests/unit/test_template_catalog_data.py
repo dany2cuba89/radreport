@@ -515,6 +515,24 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_115_abdominal_radiography_projection_protocols_remain_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    supine = by_id["f8887bce-2bc5-4740-8de2-f27a5fe3f3c1"]
+    upright = by_id["c53f9af5-ed3c-4626-905c-3b9ac578335a"]
+    series = by_id["c6c08c83-2228-43af-b54c-0cad7e610c35"]
+    pediatric = by_id["c2d30e06-9b96-4c7c-acd8-a713a63277b1"]
+    kub = by_id["390db0cd-8f88-47ee-964b-d3bc664e7da0"]
+
+    assert "decúbito supino" in supine["name"].lower()
+    assert "bipedestación" in upright["sections"][0]["placeholder"].lower()
+    assert "haz horizontal" in upright["sections"][0]["placeholder"].lower()
+    assert "supino +" in series["sections"][0]["placeholder"].lower()
+    assert "edad y contexto clínico" in pediatric["sections"][0]["placeholder"].lower()
+    assert "radiografía kub en decúbito supino" in kub["sections"][0]["placeholder"].lower()
+    assert "no detecta cálculos radiolúcidos" in kub["sections"][1]["placeholder"].lower()
+
+
 def test_tanda_114_dental_radiography_templates_are_modality_specific_and_patient_selected():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "dx"}
     panoramic = by_id["252520e0-810c-4b2e-913c-8b553252751b"]
