@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 80):** auditoría en curso. Hay 417 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 105 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 81):** auditoría en curso. Hay 424 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 98 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2142,3 +2142,29 @@ Se revisaron siete UUID CR pendientes y se corrigieron protocolos que mezclaban 
 
 **Límites:** la VCUG solo permite informar los segmentos uretrales realmente opacificados durante la micción; la RUG no demuestra por sí sola reflujo ni evalúa adecuadamente la uretra posterior si no se opacifica. La cistografía negativa no excluye fuga si la distensión fue insuficiente. QUS no se convierte en DXA por reportar T-scores. Las mediciones de scanogram dependen de técnica, carga, rotación y calibración; no se emiten recomendaciones quirúrgicas automáticas.
 
+
+
+## Tanda 81 — Retirada de plantillas genéricas/obsoletas y límites de estudios invasivos
+
+La revisión CR identificó una serie abdominal redundante, una plantilla genérica de extremidad que no delimitaba el hueso estudiado y una broncografía con contraste de uso histórico. También se detectaron afirmaciones no sustentadas por la proyección o procedimiento en tórax PA/lateral, cráneo, discografía y angiografía pulmonar.
+
+### Cambios aplicados
+
+- Se retiró del selector la serie abdominal duplicada `a4f2514d-2c9f-4b4c-acb7-c61dd72cb897`, conservando los protocolos separados supino/erecto/serie.
+- Se retiró la radiografía genérica de extremidad `c26861eb-d456-4af9-bef0-05107c8939cd`; se conservan las plantillas anatómicas dedicadas de antebrazo, húmero, fémur, pierna, mano, muñeca, dedos, etc.
+- Se retiró la broncografía `cbc20bbc-6ee3-4204-a339-b38f649a5e4b` del selector por ser una técnica histórica no apropiada como protocolo rutinario de imagen respiratoria; se conserva el UUID para informes antiguos.
+- Se corrigió tórax PA/lateral `2b560cb1-85b7-4580-b894-191384164a6b`: se eliminó la afirmación de movilidad diafragmática normal en radiografía estática y se restringió el índice cardiotorácico a PA técnicamente adecuada.
+- Se corrigió cráneo AP/lateral `9afcc4d7-bf5c-43de-8301-e0bf47b0444b`: se eliminó «impresión vascular normal» y se aclara que no es estudio de elección para trauma craneal ni excluye lesión intracraneal.
+- Se corrigió discografía `11296449-734d-4be5-b33a-fa5492fa8fba`: se limita a candidatos seleccionados; se registran presión/volumen si medidos, respuesta dolorosa concordante, discos control y complicaciones. No se prescribe cirugía automáticamente.
+- Se corrigió angiografía pulmonar `028937ff-6ec8-464c-b18f-309450c1673b` y se renombró como arteriografía pulmonar selectiva por catéter; se separa de CTPA/VQ para diagnóstico inicial de TEP y se limita a evaluación/intervención seleccionada, incluyendo enfermedad tromboembólica pulmonar crónica.
+
+### Fuentes externas contrastadas
+
+1. **ACR Appropriateness Criteria — Suspected Pulmonary Embolism.** CTPA o V/Q son apropiadas para evaluación inicial según probabilidad clínica; la arteriografía pulmonar por catéter no es estudio inicial rutinario. https://acsearch.acr.org/docs/69404/narrative/
+2. **2026 AHA/ACC Multisociety Guideline for Acute Pulmonary Embolism.** CTPA es preferida sobre V/Q en muchos escenarios de evaluación de TEP; terapias dirigidas por catéter se reservan para categorías clínicas seleccionadas. https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005
+3. **ACR Appropriateness Criteria — Head Trauma.** La radiografía simple de cráneo es usualmente no apropiada en trauma craneal agudo; CT es la modalidad de elección según criterios clínicos. https://acsearch.acr.org/docs/69481/Narrative
+4. **ACR Appropriateness Criteria — Tracheobronchial Disease.** La TC caracteriza enfermedad traqueobronquial y bronquiectasias; la radiografía simple tiene sensibilidad limitada, apoyando la retirada de broncografía histórica como protocolo rutinario. https://acsearch.acr.org/ACPortal/TopicNarrativePdf?topicId=342
+5. **NASS Clinical Guideline — Diagnosis and Treatment of Low Back Pain.** La evidencia sobre discografía provocativa debe interpretarse en contexto y no implica una indicación automática de fusión. https://www.spine.org/portals/0/assets/downloads/researchclinicalcare/guidelines/lowbackpain.pdf
+6. **Lumbar Provocative Discography — StatPearls (2025).** Reserva la discografía a pacientes seleccionados cuando el resultado vaya a cambiar decisiones; describe necesidad de concordancia con el dolor habitual y limitaciones/riesgos. https://www.ncbi.nlm.nih.gov/books/NBK572119/
+
+**Límites:** la retirada de broncografía no elimina registros históricos. La plantilla de arteriografía pulmonar no se ofrece como primera línea para TEP. La discografía no se convierte en recomendación automática de cirugía. La radiografía de cráneo no se usa para descartar hemorragia intracraneal.
