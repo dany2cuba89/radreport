@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 78.
+Última actualización: Tanda 79.
 
 ## Estado global
 
@@ -10,8 +10,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Activas: **381**.
 - Inactivas/históricas: **140**.
 - UUID únicos: **521**.
-- UUID con revisión individual documentada: **408**.
-- Pendientes de revisión individual: **113**.
+- UUID con revisión individual documentada: **411**.
+- Pendientes de revisión individual: **111**.
 
 «Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
 
@@ -19,12 +19,13 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–78 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–79 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
 - Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
 - Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
 - Tanda 77: cavografía superior/inferior y arteriografía renal/mesentérica/celíaca separadas; IVU separada de KUB.
-- Tanda 78: AC/hombro, mano/muñeca, flexión-extensión cervical y DXA/VFA/TBS diferenciadas; duplicados de rodilla y senos retirados.
+- Tanda 78: AC/hombro, mano/muñeca, flexión-extensión cervical y DXA/VFA/TBS diferenciadas; duplicados de rodilla/senos retirados.
+- Tanda 79: elastografía hepática sin conversión automática kPa→F-stage; tamaño esplénico sin índice universal.
 
 ## Pendientes por UUID
 
@@ -111,15 +112,13 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `90f4cf82-3752-46de-a836-f384efc72c4f` — PET/CT con múltiples radiofármacos (plantilla paraguas retirada) (inactiva/histórica)
 - `57fd8eb9-857d-4840-87c2-b411663dd6b9` — PET/CT con radiofármacos específicos múltiples (plantilla paraguas retirada) (inactiva/histórica)
 
-### US — 46 pendientes
+### US — 44 pendientes
 - `ac761238-6a22-4943-9069-2ec61bcf9110` — Ecografía Abdominal (Completa, Superior, Inferior, Próstata, VB, Hígado-Páncreas-Bazo, Renal, Vejiga, Aorta) (inactiva/histórica)
 - `79fe2c44-0d74-4436-ada6-882a2c77bd3a` — Ecografía Abdominal Completa
 - `b4707649-dbb5-4bfe-867c-23ec649e0f6b` — Ecografía Abdominal Superior (Hígado, VB, Páncreas, Bazo)
-- `11406064-1241-44c1-b396-03e9f7b0f82e` — Ecografía de Bazo (Tamaño, Parénquima, Lesiones)
 - `8bca37ec-18d5-4d9c-bbb4-0a02240886d3` — Ecocardiograma (Bidimensional, Doppler, Color) ± Impresión Color/CD (inactiva/histórica)
 - `84095270-71de-4483-82dc-c165e1c63f9c` — Ecografía Glándulas Salivales (Parótida, Submandibular, Sublingual ± Sialografía US)
 - `4f65a005-efd0-4006-bdd2-7600ce6f91cd` — Ecografía MSK Hombro (Manguito Rotador, Bíceps, Articulación Acromioclavicular, Bursa, Dinámica)
-- `fa739df3-0f4d-438f-b209-38f1fb0288d3` — Ecografía Hepática (Parénquima, VB, Vías Biliares, Vascular Hepática ± Elastografía)
 - `5f8fd408-2cda-44d2-a4dd-80222dd39c5f` — Ecografía Mamaria (Bilateral/Unilateral) (inactiva/histórica)
 - `01c43271-0f58-49cd-bf9e-c5cc17600e79` — Ecografía Mamaria - BAAF / BAGB Guiada (Biopsia / Marcaje)
 - `69cf8295-d09a-4cfd-9ddc-672197ab93c9` — Ecografía Mamaria - Post-Quirúrgica / Post-Radioterapia / Prótesis
