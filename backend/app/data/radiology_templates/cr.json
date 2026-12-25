@@ -2795,12 +2795,12 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Densitometría Ósea (DEXA - Columna / Cadera / Cuerpo Total)",
+    "name": "Densitometría Ósea Central (DXA - Columna Lumbar / Cadera)",
     "modality": "CR",
     "id": "7477c241-938f-4ccc-a60b-dfbd0161036f",
     "body_part": "DENSITOMETRÍA",
     "version": "1.0",
-    "description": "DXA central de columna lumbar y cadera, con clasificación densitométrica conforme a ISCD.",
+    "description": "DXA central para diagnóstico densitométrico en columna lumbar y cadera. No incluye VFA, TBS, cuerpo total ni ultrasonido cuantitativo, salvo estudio adicional documentado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2825,7 +2825,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA central [columna PA L1-L4 y cadera total/cuello femoral]; equipo/modelo/software [ ]; indicación [ ]; calidad y artefactos/exclusiones [ ]; comparación previa y LSC local [si disponible].",
+        "placeholder": "DXA central: columna PA L1-L4 y cadera total/cuello femoral [sitios efectivamente adquiridos]; equipo/fabricante/modelo/software [ ]; indicación y antecedentes de fractura/tratamiento [ ]; calidad técnica, posicionamiento, artefactos y ROI excluidas con motivo [ ]; comparabilidad con equipo/centro previo y LSC local [si disponible].",
         "order": 0
       },
       {
@@ -2833,7 +2833,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por sitio/ROI: BMD g/cm², T-score o Z-score según edad/estado menopáusico; base de referencia; vértebras excluidas y motivo; cadera [lado]; FRAX si indicado y calculado. No incluir VFA/TBS si no se realizaron.",
+        "placeholder": "Por sitio/ROI válida: BMD (g/cm²), T-score o Z-score y base de referencia. Usar T-score en mujeres posmenopáusicas y hombres ≥50 años; Z-score en mujeres premenopáusicas y hombres <50 años (Z ≤−2,0: por debajo de lo esperado para la edad). En transición menopáusica puede aplicarse criterio OMS según contexto. Documentar vértebras excluidas y motivo; no clasificar con ROI no válida. FRAX solo si indicado, calculado y con entradas documentadas. No incorporar VFA, TBS ni cuerpo total si no se realizaron.",
         "order": 1
       },
       {
@@ -2841,7 +2841,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA central: [clasificación densitométrica apropiada / baja masa ósea / osteoporosis según criterios aplicables]. Diagnóstico global basado en sitio válido más bajo, con contexto clínico.",
+        "placeholder": "DXA central: clasificación aplicable según edad/sexo/estado menopáusico y sitio anatómico válido. En mujeres posmenopáusicas y hombres ≥50 años, aplicar criterios OMS en columna lumbar, cadera total o cuello femoral; informar el sitio válido más bajo. En población más joven, describir Z-score y rango esperado para la edad; no diagnosticar osteoporosis por BMD aislada en hombres <50 años.",
         "order": 2
       },
       {
@@ -2849,14 +2849,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Repetición según riesgo y si puede cambiar manejo; documentar intervalo individualizado y LSC. No recomendar fármacos automáticamente.",
+        "placeholder": "Comparar estudios solo si técnicamente comparables y valorar cambio frente a LSC del centro/equipo. Intervalo de repetición individualizado según riesgo, tratamiento y posibilidad de modificar conducta; no recomendar fármacos automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -2925,12 +2925,12 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Densitometría Ósea DEXA (Columna Lumbar / Cadera / Cuello Femoral / Antebrazo / Cuerpo Total / VFA / TBS)",
+    "name": "DXA Central con Evaluación Vertebral (VFA) y TBS — cuando realizados",
     "modality": "CR",
     "id": "52590944-9bc6-40a6-b499-b77085428f12",
     "body_part": "DENSITOMETRÍA",
     "version": "1.0",
-    "description": "Plantilla estándar para Densitometría Ósea DEXA (Columna Lumbar / Cadera / Cuello Femoral / Antebrazo / Cuerpo Total / VFA / TBS)",
+    "description": "DXA central con uno o ambos complementos VFA y TBS solo si fueron adquiridos/procesados. No es una plantilla de cuerpo total ni de ultrasonido cuantitativo; el antebrazo 33% se documenta solo si está indicado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2955,7 +2955,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA [columna PA L1-L4/cadera/cuello femoral/33% radio] [ ]; VFA [sí/no]; TBS [sí/no, software]; equipo/modelo/software [ ]; calidad, artefactos y exclusiones [ ]; comparación previa/LSC [ ].",
+        "placeholder": "DXA central: columna PA L1-L4 y cadera [ ]; antebrazo 33% [solo si indicado/adquirido]. VFA [realizada/no realizada]; TBS [procesado/no procesado, software/versión]. Equipo/fabricante/modelo/software [ ]; calidad, posicionamiento, artefactos y ROI excluidas [ ]; comparación previa/LSC [si disponible]. TBS solo dentro del rango de IMC validado por fabricante.",
         "order": 0
       },
       {
@@ -2963,7 +2963,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por ROI: BMD g/cm², T-score/Z-score según edad y estado menopáusico, base de referencia y vértebras excluidas. VFA: niveles evaluables, deformidad vertebral y grado semicuantitativo si valorable. TBS: valor y validez técnica; no reportar ante artefacto estructural severo.",
+        "placeholder": "DXA por ROI válida: BMD g/cm², T-score/Z-score según grupo aplicable, base de referencia y vértebras excluidas con motivo. VFA, si realizada: vértebras evaluables/no evaluables; deformidades y si son compatibles con fractura; grado semicuantitativo si valorable; hallazgos vertebrales o extra vertebrales no explicados. TBS, si procesado: valor, población/uso aplicable y validez; no informar si existe artefacto estructural o patológico severo (p. ej., vertebra plana, laminectomía, material, metástasis).",
         "order": 1
       },
       {
@@ -2971,7 +2971,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DXA con VFA/TBS: [clasificación densitométrica basada en sitios válidos / fractura vertebral identificada o no identificada / TBS dentro o fuera de referencia del software].",
+        "placeholder": "DXA: clasificación densitométrica basada solo en sitios válidos. VFA: [fractura vertebral compatible/no compatible/no concluyente], indicando niveles no evaluables. TBS: valor e interpretación complementaria conforme a software y rango validado; no usarlo aisladamente para indicar tratamiento.",
         "order": 2
       },
       {
@@ -2979,14 +2979,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar VFA con radiografía/TC si hallazgo dudoso o atípico. TBS complementa riesgo y no debe determinar tratamiento de forma aislada; seguimiento según contexto.",
+        "placeholder": "Si VFA muestra hallazgo dudoso, atípico o vértebra no evaluable cuya caracterización cambie conducta, considerar radiografía/TC/RM según contexto. TBS puede complementar la estimación de riesgo (p. ej., FRAX ajustado cuando corresponda), pero no debe determinar tratamiento por sí solo ni utilizarse para monitorización rutinaria del cambio. Seguimiento DXA según riesgo y LSC local.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
