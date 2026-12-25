@@ -416,3 +416,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Masa superficial general vs masa/adenopatía cervical:** mantener separadas. La segunda requiere mapa por niveles cervicales y criterios ganglionares; la primera caracteriza planos superficiales y relación con fascia/músculo/paquete neurovascular.
 - **Pelvis transabdominal vs transvaginal:** mantener protocolos por vía/ventana y alcance complementario; no duplicar resultados ni afirmar estructuras no visualizadas.
 - No se justifica split adicional ni fusión.
+
+
+## Triage de agrupaciones y duplicados — Tanda 228
+
+- **Doppler peneano dinámico vs ecografía escrotal/pélvica:** mantener dedicado por prueba farmacológica intracavernosa y medición hemodinámica seriada; no fusionar con US anatómica de genitales externos.
+- **Renal/vesical vs renal Doppler/trasplante:** mantener el protocolo básico separado de estudios vasculares dedicados; evaluación prostática transabdominal opcional no equivale a TRUS ni biopsia.
+- **Rodilla MSK vs nervio fibular común dedicado:** el estudio regional puede localizar el nervio en fosa poplítea/cuello peroneal, pero neuropatía focal requiere protocolo neuromuscular específico. Mantener ambos flujos.
+- **Suprarrenal pediátrica vs masa suprarrenal adulta:** conservar una plantilla con ramas por edad/contexto, sin crear duplicados; la capacidad de US difiere sustancialmente.
+- **Tiroides vs mapeo ganglionar cervical:** mantener separadas; la revisión ganglionar breve del estudio tiroideo no equivale a un mapa cervical completo por niveles.
+- No se identifican splits adicionales ni duplicados.
