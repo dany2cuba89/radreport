@@ -4791,7 +4791,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "VD: VTD/VTS indexados, FE, masa y motilidad [ ]. Insuficiencia pulmonar: volumen y fracción regurgitante por contraste de fase [ ]. Tracto de salida VD: dimensiones, aneurisma/disquinesia del parche, estenosis [ ]. Arterias pulmonares principal/derecha/izquierda: calibre, estenosis y distribución de flujo [ ]. Válvula tricúspide [ ]. VI: volúmenes/FE [ ]. Aorta raíz/ascendente y regurgitación aórtica [ ]. VSD residual [ ]. Colaterales [ ]. LGE solo si adquirido y con patrón/localización."
+        "text": "VD: VTD/VTS indexados, FE, masa [ ]. Insuficiencia pulmonar: volumen/fracción regurgitante [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal y ramas: diámetros/estenosis/flujo [ ]. VI: VTD/VTS/FE [ ]. Válvulas tricúspide/aórtica [ ]. VSD residual/colaterales [ ]. LGE si adquirido [ ]. En tetralogía de Fallot reparada, describir aneurisma/disquinesia del parche del tracto de salida del ventrículo derecho y su relación con función y volúmenes."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -4816,7 +4816,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VD: VTD/VTS indexados, FE, masa [ ]. Insuficiencia pulmonar: volumen/fracción regurgitante [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal y ramas: diámetros/estenosis/flujo [ ]. VI: VTD/VTS/FE [ ]. Válvulas tricúspide/aórtica [ ]. VSD residual/colaterales [ ]. LGE si adquirido [ ].",
+        "placeholder": "VD: VTD/VTS indexados, FE, masa [ ]. Insuficiencia pulmonar: volumen/fracción regurgitante [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal y ramas: diámetros/estenosis/flujo [ ]. VI: VTD/VTS/FE [ ]. Válvulas tricúspide/aórtica [ ]. VSD residual/colaterales [ ]. LGE si adquirido [ ]. En tetralogía de Fallot reparada, describir aneurisma/disquinesia del parche del tracto de salida del ventrículo derecho y su relación con función y volúmenes.",
         "order": 1
       },
       {
