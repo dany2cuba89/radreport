@@ -2000,32 +2000,15 @@
     "id": "91b5fb30-208d-430c-88ca-8ba82807d71c",
     "body_part": "PROSTÁTICA",
     "version": "1.0",
-    "description": "mpMRI prebiopsia con localización sectorial y datos para fusión RM-ecografía; la biopsia es un procedimiento separado.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Volumen: [X] cc. PZ: [nódulo PI-RADS 1-5, sector, tamaño, T2 hipo, DWI/ADC restricción, DCE precoz]. CZ: [nódulo]. TZ: [HBP nodular / nódulo PI-RADS]. Cápsula: [íntrega / irregular / invasión capsular / vesículas seminales / esfínter / recto / pared pélvica]. Ganglios: [normales / PI-RADS]. PI-RADS global: [1-5]. [Fusión]: blancos [X] PZ + [Y] estándar + [Z] lesiones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "mpMRI: PI-RADS [1-5] - [Biopsia fusión indicada / Vigilancia activa / Re-biopsia / Estadificación]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Biopsia fusión RMN/US PI-RADS 3-5. Vigilancia activa PI-RADS 1-2 / GG1. Re-biopsia 12-24m vigilancia. RP/RT/BT significativo."
-      }
-    },
+    "description": "mpMRI prebiopsia con sectorización PI-RADS y exportación de blancos para fusión RM-ecografía; no es el procedimiento de biopsia ni el protocolo de vigilancia activa.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN multiparamétrica de próstata 3 T sin endorrectal (o endorrectal cuando esté disponible): T2 axial/coronal/sagital de alta resolución, DWI/ADC con b alta (≥1400 s/mm²) y mapa calculado, T1 pre y DCE dinámico con gadolinio; opcional imagen fusionada para biopsia por fusión e informe de vigilancia activa con medidas, volumen prostático y PSA densificado.",
+        "placeholder": "RM multiparamétrica prostática prebiopsia según PI-RADS v2.1, adaptada al equipo: T2 multiplanar, DWI/ADC con b alto y DCE cuando indicado. Registrar PSA/fecha, densidad de PSA si disponible, volumen prostático, biopsias previas y calidad (PI-QUAL si se utiliza). Mapear lesiones índice por sector PI-RADS, serie/imagen, tamaño y coordenadas; exportación/registro para fusión RM-ecografía [si realizada]. No incluir puntuación PRECISE ni campos de seguimiento de vigilancia activa.",
         "order": 0
       },
       {
@@ -2033,7 +2016,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata de [cc] con [hiperplasia] de zona transicional [mL] y adenomas [n]; zona periférica con lesión en [sector/base/medio/ápice], [mm], T2 [hipointensa/heterogénea], DWI/ADC [restricción y ADC ×10⁻⁶ mm²/s], realce precoz [sí/no]; PI-RADS v2.1 [1-5] con lesión índice [...]. Cápsula prostática [íntegra/abollada], extensión extraprostática [sí/no, localización], invasión de vesículas seminales [sí/no], cuello vesical [sí/no]. Ganglios [n], huesos [metástasis no/sí]. DFC [mm], vejiga prostática [...].",
+        "placeholder": "Próstata [volumen mL], PSAd [si calculada], calidad y artefactos. Hasta cuatro lesiones PI-RADS 3-5, en orden de sospecha: sector/zonas, nivel (base/medio/ápice), lado, tamaño máximo, T2, DWI/ADC, DCE, relación con cápsula/paquete neurovascular y EPE; identificar lesión índice. Vesículas seminales, ganglios y huesos pélvicos incluidos. Registrar blancos para fusión con coordenadas y secuencia/imagen; no inventar blancos ni afirmar que se realizó biopsia.",
         "order": 1
       },
       {
@@ -2041,7 +2024,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión índice [sector] PI-RADS 4/5 [por DWI/T2]; enfermedad extracapsular [sí/no], categoría de riesgo clínico [bajo/intermedio/alto]; en vigilancia activa: lesión [estable/progresión] y PSA densificado [valor].",
+        "placeholder": "mpMRI prebiopsia para mapeo: lesión(es) índice [sector y PI-RADS v2.1], coordenadas/series para fusión [si disponibles], EPE/vesículas seminales [ ]. Histología pendiente; el informe no equivale a resultado de biopsia.",
         "order": 2
       },
       {
@@ -2049,7 +2032,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Biopsia de la lesión índice por fusión RMN-ecografía; repetir biopsia en PI-RADS 3-5 con biopsia previa negativa; vigilancia activa con RMN y PSA/PSAd a 6-12 meses; no biopsiar PI-RADS 1-2; comité urológico.",
+        "placeholder": "Si está clínicamente indicada, biopsia dirigida de blancos PI-RADS más muestreo sistemático según protocolo urológico; la decisión depende de PSA/PSAd, tacto, antecedentes y preferencias. La biopsia es un procedimiento separado. No usar esta plantilla para vigilancia activa; utilizar la plantilla PRECISE específica.",
         "order": 3
       }
     ],
@@ -2065,32 +2048,15 @@
     "id": "c98e4348-63e0-4360-b932-505b838aa283",
     "body_part": "PROSTÁTICA",
     "version": "1.0",
-    "description": "mpMRI de próstata en paciente sin tratamiento radical previo para detección/localización de cáncer clínicamente significativo.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Próstata: volumen [X] cc. Zona periférica (PZ): [normal / nódulo PI-RADS 1-5, sector, tamaño, señal T2 hipo, restricción DWI/ADC, realce DCE]. Zona central (CZ): [normal / nódulo]. Zona transicional (TZ): [HBP nodular / nódulo PI-RADS]. Cápsula: [íntrega / irregular / invasión capsular / invasión vesículas seminales / esfínter / recto / pared pélvica]. Ganglios pélvicos: [normales / aumentados PI-RADS]. PI-RADS global: [1-5]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "mpMRI prostática: PI-RADS [1-5] - [Descripción]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Biopsia fusión RMN/US si PI-RADS 3-5. Vigilancia activa si PI-RADS 1-2 / Gleason 6. RMN seriada si vigilancia activa."
-      }
-    },
+    "description": "mpMRI de próstata para detección/localización de cáncer clínicamente significativo en paciente sin tratamiento radical previo; no es el informe de vigilancia activa ni el procedimiento de biopsia.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN multiparamétrica prostática: T2 2D en tres planos (sagital, coronal, axial), DWI monopolar/multib con b 50-1400 s/mm², mapa ADC, T1 axial de pelvis y DCE con gadolinio; evaluación de vesículas seminales y ganglios. Sin contraste endorrectal, con preparación para reducir motilidad. Protocolo PI-RADS v2.1.",
+        "placeholder": "RM multiparamétrica prostática según PI-RADS v2.1: T2 en tres planos, DWI/ADC con b alto y DCE cuando esté indicado, T1 axial de pelvis. Registrar PSA/fecha, biopsias previas, tratamiento hormonal/5-ARI, preparación, calidad y limitaciones. Ajustar protocolo a equipo y pregunta clínica; no añadir fusión/biopsia si no se realizó.",
         "order": 0
       },
       {
@@ -2114,7 +2080,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar PI-RADS, PSA/densidad de PSA, tacto rectal, antecedentes y biopsias previas. La biopsia dirigida/sistemática y el seguimiento por PSA o RM dependen de riesgo individual y protocolos de vigilancia; no indicar biopsia ni RM a 6 meses de forma automática.",
+        "placeholder": "Correlacionar PI-RADS con PSA/PSAd, tacto rectal, antecedentes y biopsias previas. Considerar biopsia dirigida y sistemática según riesgo individual y guía urológica. Si el paciente está en vigilancia activa establecida, utilizar plantilla específica PRECISE; no asignar PRECISE en el estudio diagnóstico inicial.",
         "order": 3
       }
     ],
@@ -2130,32 +2096,15 @@
     "id": "3f084798-38a3-44a8-8009-1abb77f4136b",
     "body_part": "PRÓSTATA",
     "version": "1.0",
-    "description": "Seguimiento por MRI de cáncer prostático localizado no tratado radicalmente; requiere comparación con MRI basal y correlación con PSA/biopsia.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN multiparamétrica de próstata: T2 alta resolución, difusión (DWI/ADC), mapa dinámico de contraste y espectroscopía opcional, planos axial/coronal/sagital."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Próstata de volumen [X] cc. Zona periférica de señal normal; zona de transición con [HBP / lesión]. [Si lesión: localización, tamaño, puntuación PI-RADS v2.1, cápsula, vesículas seminales, ganglios]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "mpMRI próstata: PI-RADS [1-5]: [Descripción]; [HBP / sospecha de cáncer]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Urología. Biopsia dirigida/fusión si PI-RADS 4-5; vigilancia activa si PI-RADS 1-3 según PSA y clínica."
-      }
-    },
+    "description": "RM de seguimiento de cáncer prostático localizado en vigilancia activa; requiere comparación con RM basal y previa, PI-RADS para lesiones visibles y PRECISE v2 para cambio longitudinal.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN prostática 3 T con protocolo PI-RADS v2.1: T2 3D/2D axial, coronal y sagital, DWI/ADC con múltiples valores b (0-1400 s/mm²), DCE dinámico en T1, T1 sin grasa y opcional T2 mapping; registro de volumen prostático, PSA y antecedente de biopsias; imágenes exportadas con software de fusión para biopsia dirigida (UroNav/bkFusion).",
+        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, MRI basal y MRI previa con fechas, calidad (PI-QUAL si se usa), protocolo T2/DWI/ADC ± DCE validado. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
         "order": 0
       },
       {
@@ -2163,7 +2112,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Volumen prostático [mL] y PSA densificado [ng/mL/cc]; zona transicional con hiperplasia y nódulos [mL]; zona periférica: lesión [sector] de [mm] hipointensa en T2, restricción en DWI/ADC [valor], realce precoz [sí/no]; PI-RADS v2.1 [3/4/5] con lesión índice. Cápsula [íntegra/abollada], EPE [sí/no], vesículas seminales [invadidas/sanas], cuello vesical [no/sí]. Biopsia previa [sí/no, resultado] y vigilancia activa [sí/no] con progresión [sí/no]. Ganglios iliacos/obturadores [mm]; huesos [normal/lesiones]. Artefactos de susceptibilidad por clips/endoprótesis [...].",
+        "placeholder": "Comparar con MRI basal y MRI inmediatamente previa (fechas explícitas): volumen prostático, calidad, lesión índice estable, sector PI-RADS, tamaño y conspicuidad, T2/DWI/ADC ± DCE, nuevas lesiones, EPE/vesículas seminales, ganglios y huesos incluidos. Describir cambio por lesión y si visible/no visible; PI-RADS para lesión actual y PRECISE v2 longitudinal. No inferir progresión histológica solo por MRI.",
         "order": 1
       },
       {
@@ -2171,7 +2120,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión índice en [sector] PI-RADS v2.1 [3/4/5] con [EPE no/sí]; candidato a biopsia por fusión [sí/no]; en vigilancia activa [sin cambios/progresión dimensional o de señal] con PSAd [valor].",
+        "placeholder": "Vigilancia activa: PI-RADS de lesión(es) actual(es) [ ]; PRECISE v2 [1 resolución / 2 reducción / 3-V estable visible / 3-NonV estable no visible / 4 progresión radiológica / 5 progresión de estadio ≥T3a / X no puntuable por calidad], comparado con MRI basal [fecha] y previa [fecha]. Indicar EPE, invasión de vesículas seminales, ganglios/metástasis si demostrados. No declarar progresión histológica ni respuesta patológica.",
         "order": 2
       },
       {
@@ -2179,7 +2128,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Biopsia por fusión RMN-ecografía transrectal/transperineal con muestreo sistemático adyacente; repetir RMN, PSA y PSAd a 6-12 meses en vigilancia activa (protocolos PRIAS/PRECICE); derivación oncológica si PI-RADS 5 o PSAd elevado.",
+        "placeholder": "Integrar PRECISE con PSA/PSAd, histología de biopsias previas, comorbilidad y preferencias. La biopsia de confirmación/seguimiento no se omite solo por MRI estable; decidir según protocolo de vigilancia y riesgo. No imponer RM o biopsia a intervalos fijos universales ni recomendar tratamiento radical automáticamente.",
         "order": 3
       }
     ],
