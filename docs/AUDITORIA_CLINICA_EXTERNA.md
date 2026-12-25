@@ -2509,3 +2509,23 @@ La revisión semántica encontró agrupaciones activas que no se justificaban po
 5. **ACR Appropriateness Criteria — Chronic Foot Pain (revisión 2025).** Trata pie como región diferenciada; contempla fascia, tendones/ligamentos, lesiones óseas, articulaciones y tejidos blandos del pie. https://acsearch.acr.org/docs/69424/Narrative/
 
 **Límites:** la separación de plantillas delimita qué región y qué procedimiento se documentan; no obliga a realizar intervenciones ni a ampliar cobertura anatómica no adquirida.
+
+## Tanda 92 — corrección de nomenclatura e interpretación de DXA según ISCD
+
+La revisión de las dos plantillas densitométricas activas detectó una discordancia de nomenclatura y alcance: la plantilla central se llamaba «DEXA ... Cuerpo Total» aunque su técnica y descripción eran DXA central de columna/cadera; la segunda mezclaba en el título múltiples sitios y complementos sin exigir claramente que VFA/TBS se hubieran realizado.
+
+### Cambios
+
+- `7477c241-938f-4ccc-a60b-dfbd0161036f`: pasa a **Densitometría Ósea Central (DXA - Columna Lumbar / Cadera)**. Se elimina «Cuerpo Total» del nombre y se delimita el estudio a los sitios centrales realmente adquiridos. Se precisan T-score frente a Z-score por grupo, sitios válidos para clasificación, exclusiones vertebrales, comparabilidad y LSC.
+- `52590944-9bc6-40a6-b499-b77085428f12`: pasa a **DXA Central con Evaluación Vertebral (VFA) y TBS — cuando realizados**. VFA y TBS se consignan solo si se adquirieron/procesaron; el antebrazo 33% solo si está indicado. Se incorporan vértebras no evaluables, deformidades, compatibilidad con fractura y límites técnicos de TBS.
+- Se mantiene inactivo el registro histórico que mezclaba DXA con ultrasonido cuantitativo; el QUS de calcáneo conserva su plantilla propia y no se equipara a DXA central.
+
+### Fuente externa cotejada
+
+1. **International Society for Clinical Densitometry (ISCD), 2023 Adult Official Positions.** Es la fuente primaria para nomenclatura DXA, selección de T-score/Z-score, sitios diagnósticos, contenido de informe VFA y uso de TBS. Especifica T-score para mujeres posmenopáusicas y hombres ≥50 años; Z-score para mujeres premenopáusicas y hombres <50 años; componentes obligatorios del informe VFA; TBS en adultos ≥40 años, dentro del rango de IMC del fabricante, sin reportarlo ante artefacto estructural/patológico severo y sin usarlo aisladamente para decidir tratamiento. https://iscd.org/official-positions-2023/ (texto oficial: https://iscd.org/text-based-official-adult-positions/)
+2. **ISCD 2023 Adult Positions — BMD reporting.** Define Z-score ≤−2,0 como «por debajo de lo esperado para la edad» en los grupos correspondientes y limita el diagnóstico densitométrico en hombres menores de 50 años. https://iscd.org/wp-content/uploads/2024/03/2023-ISCD-Adult-Positions.pdf
+
+### Guardarraíles
+
+Se añade una prueba de catálogo que protege la distinción DXA central frente a VFA/TBS, la nomenclatura DXA y los límites de uso de TBS. La revisión de esta tanda no convierte la plantilla en una herramienta de diagnóstico automático ni sustituye la interpretación clínica.
+
