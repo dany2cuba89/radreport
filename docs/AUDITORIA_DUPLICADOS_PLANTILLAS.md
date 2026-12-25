@@ -89,3 +89,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **CT columna traumática vs CT columna degenerativa:** no duplicadas. La primera busca lesión ósea aguda y estabilidad traumática; la segunda caracteriza cambios degenerativos óseos y estenosis. Mantener protocolos distintos y evitar inferir lesión ligamentosa/medular desde CT.
 - **TC cráneo espectral vs TC cráneo sin contraste:** no duplicadas. La espectral requiere adquisición multienergía y mapas específicos; la simple es adquisición anatómica basal sin contraste. VNC no debe tratarse como equivalente universal a una verdadera serie basal.
 - **CT perfusión vs TC cráneo simple:** no duplicadas. CTP es adquisición dinámica de perfusión con posprocesamiento y la simple evalúa parénquima/hemorragia; pueden formar parte de un protocolo multimodal, pero deben seleccionarse e informarse por separado.
+
+
+
+## Triage de duplicados — Tanda 192
+
+- **TC cráneo simple + postcontraste vs TC cráneo postcontraste aislada:** no son duplicados exactos: una contempla dos adquisiciones justificadas; la otra solo fase contrastada. Ambas son protocolos seleccionados y no de uso rutinario; evitar doble fase sin indicación.
+- **TC maxilofacial sin contraste vs con contraste:** no duplicadas. Trauma/fractura ósea requiere protocolo sin contraste; infección/masa necesita realce de partes blandas y extensión profunda.
+- **TC maxilofacial contrastada vs TC cuello contrastada:** pueden solaparse anatómicamente, pero la primera se centra en espacios faciales/dentales y la segunda en compartimentos cervicales, niveles ganglionares, vía aérea y espacios profundos del cuello. Ampliar cobertura según pregunta, sin fusionar plantillas.
