@@ -3668,3 +3668,34 @@ def test_tanda_232_venous_reflux_upper_limb_biliary_and_transvaginal_templates_a
     assert "ayuno ideal ≥4 h" in biliary_text and "no aplicar 6 mm" in biliary_text
     assert "o-rads us" in gyne_text and "figo" in gyne_text
     assert "crl ≥7 mm" in early_text and "≥11 días" in early_text and "β-hcg discriminatoria" in early_text
+
+
+
+def test_tanda_233_renal_mesenteric_neonatal_spine_appendix_and_intussusception_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c001-0001-4000-8000-000000000003",
+        "f1a0c001-0001-4000-8000-000000000004",
+        "f1a0c006-0001-4000-8000-000000000002",
+        "f1a0c006-0001-4000-8000-000000000003",
+        "f1a0c006-0001-4000-8000-000000000004",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    renal, mesenteric, spine, appendix, intussusception = [by_id[i] for i in ids]
+    renal_text = " ".join(section["placeholder"] for section in renal["sections"]).lower()
+    mesenteric_text = " ".join(section["placeholder"] for section in mesenteric["sections"]).lower()
+    spine_text = " ".join(section["placeholder"] for section in spine["sections"]).lower()
+    appendix_text = " ".join(section["placeholder"] for section in appendix["sections"]).lower()
+    intussusception_text = " ".join(section["placeholder"] for section in intussusception["sections"]).lower()
+    assert "rar≥3,5" in renal_text and "tardus-parvus" in renal_text
+    assert "psv >200 cm/s" in mesenteric_text and "psv >275 cm/s" in mesenteric_text
+    assert "filum terminale" in spine_text and ">2,5 cm del ano" in spine_text
+    assert "diámetro >6 mm" in appendix_text and "pared >3 mm" in appendix_text
+    assert "ileocólica" in intussusception_text and "ileoileal" in intussusception_text
