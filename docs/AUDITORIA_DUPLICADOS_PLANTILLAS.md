@@ -549,7 +549,7 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - No crear plantillas separadas por CSA, nivel de medición o rama si se trata del mismo nervio/procedimiento; se documentan como campos del protocolo anatómico correspondiente.
 
 
-## Triage de agrupaciones y duplicados — Tanda 239
+## Triage de agrupaciones y duplicados — Tanda 237
 
 - **Nervio sural vs nervio fibular común/superficial:** mantener separados por trayecto sensitivo posterolateral, relación retromaleolar con safena menor/Aquiles y tamaño/ramificación; no son intercambiables.
 - **Nervio safeno/rama infrapatelar vs nervio femoral o nervio para vasto medial:** mantener focalizado en canal aductor y rama infrapatelar, sin confundir estructuras motoras adyacentes ni duplicar una ecografía general de rodilla.
