@@ -3118,3 +3118,32 @@ def test_tanda_214_cardiac_mri_splits_acute_mi_and_cleans_hidden_defaults():
     assert "fontan" in congenital["description"].lower()
     assert "fallot" in congenital["description"].lower()
     assert "no calcularlo si hay shunts múltiples" in congenital["sections"][1]["placeholder"].lower()
+
+
+def test_tanda_215_renal_mesenteric_hip_and_venous_mrv_are_distinct_and_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0002-4000-8000-000000000001",
+        "f1a0c002-0002-4000-8000-000000000002",
+        "f1a0c002-0002-4000-8000-000000000003",
+        "f1a0c002-0001-4000-8000-000000000007",
+        "f1a0c002-0001-4000-8000-000000000008",
+        "f1a0c002-0002-4000-8000-000000000004",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    renal, mesenteric, hip, central, portal, iliocavo = [by_id[i] for i in ids]
+    assert "arterias renales" in renal["description"].lower()
+    assert "arterias mesentéricas" in mesenteric["description"].lower()
+    assert "no debe retrasar" in mesenteric["sections"][3]["placeholder"].lower()
+    assert "contraste intraarticular" in hip["sections"][0]["placeholder"].lower()
+    assert "no incluye protocolo iliocavo" in central["description"].lower()
+    assert "sistema venoso iliocavo" in iliocavo["name"].lower()
+    assert "no asignar relevancia clínica" in iliocavo["sections"][2]["placeholder"].lower()
+    assert "budd-chiari" in portal["description"].lower()
