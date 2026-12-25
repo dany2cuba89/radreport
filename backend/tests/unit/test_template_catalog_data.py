@@ -2603,7 +2603,7 @@ def test_tanda_197_cervical_intracranial_pulmonary_pelvic_and_mesenteric_cta_are
     pe = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
     pelvis = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
     mesenteric = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
-    assert "nasct" in carotid or "naset" in carotid or "nasct" in carotid
+    assert "nas cet" not in carotid and "nascet" in carotid
     assert "no calcularlos ni descartarlos en cta aislada" in cerebral
     assert "no excluir tep" in pe and "dímero" in pe
     assert "no declarar permeabilidad distal/runoff" in pelvis
