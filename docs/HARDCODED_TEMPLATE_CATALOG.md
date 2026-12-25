@@ -141,3 +141,10 @@ UUID históricos de otras plantillas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
 - Auditoría individual: **428 UUID del catálogo** documentados; **97 pendientes**. Inventario exacto: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 - Tanda 82: plantillas independientes para nefrostomía, drenaje pleural y colecistostomía; drenaje genérico limitado a abscesos/colecciones.
+
+
+## Estado tras Tanda 84
+
+- Total: **525** definiciones; **378** activas; **147** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
+- Auditoría individual: **459 UUID del catálogo** documentados; **66 pendientes**.
