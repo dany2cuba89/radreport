@@ -583,7 +583,7 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Ecografía 11–14 semanas vs datación temprana o morfológica 2.º trimestre:** mantener separada. TN requiere ventana CRL 45–84 mm y técnica validada; la anatomía temprana tiene alcance propio y no reemplaza morfológica del segundo trimestre.
 
 
-## Triage de agrupaciones y duplicados — Tanda 238
+## Triage de agrupaciones y duplicados — Tanda 241
 
 - **Hernia dinámica vs masa superficial:** mantener separadas. Hernia requiere Valsalva/bipedestación, defecto/cuello, contenido y reducibilidad; masa superficial es caracterización estática/dinámica sin defecto fascial.
 - **Ganglión vs quiste/masa superficial inespecífica:** mantener separado por relación periarticular/vaina, cuello de comunicación y maniobras dinámicas; si no se demuestra comunicación, no presumirla.
