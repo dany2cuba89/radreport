@@ -11457,7 +11457,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso intranodal [inguinal derecho/izquierdo/bilateral u otra estación justificada], bajo guía ecográfica. Registrar ganglio puncionado, trayecto de aguja, confirmación de posición, contraste oleoso [tipo/volumen según protocolo], velocidad/tiempo de inyección, fluoroscopia seriada, proyecciones, campo y tiempo de seguimiento. Documentar extravasación perinodal, dificultad de acceso y limitaciones. No describir canulación transpedal si no se realizó.",
+        "placeholder": "Punción intranodal [inguinal derecho/izquierdo/bilateral u otra estación justificada], bajo guía ecográfica. Registrar ganglio puncionado, trayecto de aguja, confirmación de posición, contraste oleoso [tipo/volumen según protocolo], velocidad/tiempo de inyección, fluoroscopia seriada, proyecciones, campo y tiempo de seguimiento. Documentar extravasación perinodal, dificultad de acceso y limitaciones. No describir canulación transpedal si no se realizó.",
         "order": 0
       },
       {
