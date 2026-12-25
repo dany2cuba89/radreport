@@ -17,7 +17,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 ## Corregido / revisado
 
-- Tanda 107: se delimita el Doppler transcraneal general frente a la vigilancia seriada de vasoespasmo por HSA aneurismática; fuentes AHA/ASA 2023 y ASH 2020, con prueba específica de no regresión.
+- Tanda 107: se separa el Doppler transcraneal hemodinámico general de vasoespasmo post-HSA, prueba de shunt derecha-izquierda con microburbujas y cribado de drepanocitosis pediátrica; fuentes AHA/ASA, ASH y sociedad de neurosonología. Se reutiliza la plantilla de shunt ya existente, sin duplicar UUID.
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
