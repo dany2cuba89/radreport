@@ -2333,3 +2333,28 @@ def test_tanda_186_myelography_cavernosometry_and_lymphangiography_are_procedure
     nodal = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
     assert "poco utilizada" in pedal and "fugas infrainguinales" in pedal
     assert "guía ecográfica" in nodal and "sistema linfático central" in nodal
+
+
+def test_tanda_187_aortoiliac_portal_and_biliary_interventions_remain_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ids = ["f1a0c005-0004-4000-8000-000000000001","f1a0c005-0005-4000-8000-000000000001","76b199d3-c370-4b1c-882d-dde4ed8689f4","e47bdc17-8d07-4f72-b9c6-589ece56341e","4b6088fd-4efa-4a1a-abb6-5904c758f7f2","524ef15e-5750-448e-87b7-f716a6bd8fa4"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+    aorto = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    assert "no usar como cribado" in aorto and "runoff" in aorto
+    splenic = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    assert "cierre/embolización del trayecto" in splenic and "no equipararla a hvpg" in splenic
+    ptbd = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    stent = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    stones = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    exchange = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
+    assert "alternativas consideradas" in ptbd and "no asumir stent" in ptbd
+    assert "catéter de drenaje" in stent and "infección biliar activa" in stent
+    assert "erсp" not in stones and "erCP" not in stones
+    assert "catéter preexistente" in exchange and "nueva punción" in exchange
