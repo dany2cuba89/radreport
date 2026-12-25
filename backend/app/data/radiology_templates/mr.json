@@ -3705,12 +3705,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Tobillo / Pie (Simple / Contraste)",
+    "name": "RM de Tobillo (Simple / Contraste IV según indicación)",
     "modality": "MR",
     "id": "e08dc2c9-200d-4794-b859-f09685cc8548",
-    "body_part": "TOBILLO/PIE",
+    "body_part": "TOBILLO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Tobillo / Pie (Simple / Contraste)",
+    "description": "RM dedicada de tobillo, sindesmosis, ligamentos, tendones y articulación tibiotalar/subtalar; excluye antepié y fascia plantar.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3735,7 +3735,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de tobillo/pie con bobina dedicada: axiales, coronales y sagitales en T1, T2/DP FS y STIR; planos para tendón de Aquiles (sagital), ligamentos peroneos/ATFL (axial oblicuo), fascia plantar (axial/coronal), metatarsalgia (coronal/sagital) y haces del tendón peroneo; contraste IV o artro-RMN si sospecha de sinovitis, lesión osteocondral o cuerpo libre.",
+        "placeholder": "RM de tobillo [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de mortaja, retropié y tendones/ligamentos del tobillo. Contraste IV solo ante pregunta específica (p. ej., infección, masa o sinovitis); no es artro-RM salvo procedimiento intraarticular documentado.",
         "order": 0
       },
       {
@@ -3743,7 +3743,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tobillo: ligamento peroneoastragalino anterior [íntegro/rotura, grado] y calcaneoperoneo [lesión], deltoideo [íntegro/lesión]; sindesmosis [normal/lesión]. Tendón de Aquiles [íntegro/tendinopatía/rotura, mm] con paratendinitis [sí/no]; tendones peroneos [tenosinovitis/rotura, subluxación]; tendón tibial posterior [tendinopatía/rotura]. Cartílago tibiotalar [grado], lesión osteocondral del astrágalo [mm, grado], derrame [mm], sinovitis [sí/no]; cuerpo libre [n]. Pie: fascia plantar [engrosada mm], neuroma de Morton [mm], síndrome del seno del tarso [edema/ganglión], fracturas por estrés [hueso, edema], juanete/bursitis [sí/no].",
+        "placeholder": "Mortaja y alineación tibiotalar/subtalar [ ]; sindesmosis [ ]; ligamentos laterales [ATFL/CFL/PTFL] y deltoideo [ ]; tendón de Aquiles [ ]; peroneos [ ]; tibial posterior, flexores y extensores [ ]; cartílago y lesión osteocondral del astrágalo [ ]; derrame/sinovitis [ ]; seno del tarso [ ]; hueso y médula [ ]. No incluir fascia plantar, metatarsianos ni neuroma interdigital.",
         "order": 1
       },
       {
@@ -3751,7 +3751,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión ligamentosa [ATFL/calcaneoperoneo] grado [I-III]; tendinopatía o rotura [Aquiles/peroneos/tibial posterior]; osteocondral del astrágalo [grado]; fascitis plantar [mm]; neuroma de Morton [sí/no]; sin fractura oculta [no valorable].",
+        "placeholder": "Hallazgos de tobillo [ ], especificando lado, ligamento/tendón/articulación, grado y extensión cuando sean evaluables. Lesión osteocondral [ ] y alteración ósea [ ].",
         "order": 2
       },
       {
@@ -3759,7 +3759,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización/ortesis según lesión ligamentosa; reparación quirúrgica de Aquiles si rotura completa; plantillas y fisioterapia en fascitis plantar; control con RMN a 6-12 semanas en lesión osteocondral.",
+        "placeholder": "Correlacionar con clínica y radiografías. Considerar estudio complementario solo si la pregunta clínica no queda resuelta; no recomendar inmovilización, cirugía ni control fijo desde la plantilla.",
         "order": 3
       }
     ],
@@ -6114,6 +6114,71 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con exploración y radiografías. No indicar reparación, inmovilización ni seguimiento fijo automáticamente; sugerir evaluación adicional solo si la pregunta clínica no queda resuelta.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM de Pie (Simple / Contraste IV según indicación)",
+    "modality": "MR",
+    "id": "f8b0d2e4-6a8c-4e10-9f32-b4c6d8e0f123",
+    "body_part": "PIE",
+    "version": "1.0",
+    "description": "RM dedicada de mediopié y antepié para evaluación de huesos, articulaciones, fascia plantar, placas plantares, tendones y tejidos blandos; diferenciada de RM de tobillo.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "RMN de tobillo/pie con secuencias T1/T2/PD/STIR en planos axial, sagital y coronal; contraste si indicado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Tendones de Aquiles, tibial posterior, peroneos y flexores/extensores íntegros. Ligamentos laterales/mediales sin rotura. Cartílago articular y médula ósea normales. Sin derrame ni lesión osteocondral. Fascia plantar normal."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "RMN tobillo/pie: [Normal / Rotura tendinosa / Lesión ligamentosa / Lesión osteocondral / Fascitis plantar / Artrosis / Sinovitis / Neuroma de Morton]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía si rotura tendinosa o inestabilidad."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM de pie [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR, con FOV centrado en la región clínica. Cobertura de tarso, metatarsianos y falanges según indicación. Contraste IV solo ante sospecha de infección, masa o sinovitis específica; artro-RM solo si se realiza procedimiento intraarticular.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Huesos del tarso/metatarsianos/falanges [fractura, edema, osteonecrosis, lesión focal]; articulaciones tarsometatarsianas/MTP/IP [ ]; placas plantares y ligamentos [ ]; fascia plantar [espesor/rotura]; tendones [ ]; espacios intermetatarsianos [ ]; masa/colección/cuerpo extraño [ ]; tejidos blandos [ ]. No incluir ligamentos de tobillo ni describir mortaja tibiotalar fuera del campo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos de pie [ ], con localización precisa por hueso, articulación, tendón o espacio interdigital. Lesión de placa plantar/fascia/masa [ ] si demostrada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con radiografías y pregunta clínica. Considerar modalidad complementaria solo si aporta información necesaria; no recomendar tratamiento ni seguimiento fijo desde la plantilla.",
         "order": 3
       }
     ],
