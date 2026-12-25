@@ -453,3 +453,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Arterial EEII vs ABI/TBI fisiológico:** mantener dúplex anatómico separado de prueba fisiológica; se registran juntos solo si ambos se realizaron, sin sustituir uno por otro.
 - **Escrotal no urgente vs escroto agudo/torsión:** mantener separados por urgencia, objetivo y tiempo crítico; no utilizar la plantilla no urgente para descartar torsión.
 - No se justifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 232
+
+- **Reflujo venoso EEII vs TVP EEII:** mantener separados. El primero requiere posición dependiente, maniobras de reflujo, mapeo axial y tributarias/perforantes; el segundo usa compresión seriada para trombosis y no clasifica insuficiencia crónica.
+- **Venoso EESS vs mapeo preoperatorio FAV/AVG o Doppler de acceso:** mantener separados por pregunta (trombosis/permeabilidad central vs calibre/continuidad de arterias/venas para creación o flujo/estenosis del acceso).
+- **Vías biliares/vesícula vs abdomen superior/completo:** mantener protocolo focal de vesícula y colédoco con ayuno y Murphy, aunque comparta órganos; los otros son surveys más amplios.
+- **TVUS ginecológica vs TVUS embarazo temprano:** mantener separadas por pregunta, criterios diagnósticos y léxico. O-RADS no se aplica a embarazo ectópico ni pérdida gestacional.
+- No se justifican splits ni fusiones adicionales.
