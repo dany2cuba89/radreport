@@ -1591,37 +1591,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN Mamaria Bilateral",
+    "name": "RM Mamaria Bilateral (Problema Diagnóstico / Hallazgo Bilateral)",
     "modality": "MR",
     "id": "0f7ff885-7506-4b77-a8ae-0671def71814",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RMN de mamas con contraste para screening alto riesgo / estadificación / problema diagnóstico",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Patrón de realce parenquimatoso: [mínimo / leve / moderado / marcado] (fase menstrual). Lesiones: [número], localización [reloj/cuadrante/profundidad], morfología [masa / no masa (realce lineal/segmentario/puntiforme/regional/difuso)], cinética [tipo I persistente / II meseta / III washout], márgenes [regulares / irregulares / espiculados]. BI-RADS MRI: [1-6]. Ganglios axilares: [normales / cortical engrosada / realce sospechoso]. Contralateral: [normal / hallazgo]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN mamaria: BI-RADS [1-6] - [Descripción]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Biopsia guiada por RMN si BI-RADS 4-5 solo visible en RMN. Correlación mamografía/ecografía obligatoria. Cirugía/neoadyuvancia si confirmado."
-      }
-    },
+    "description": "RM mamaria bilateral de resolución diagnóstica para hallazgos bilaterales o problema clínico no resuelto por mamografía/ecografía; no es cribado de alto riesgo ni estadificación/respuesta de cáncer conocido.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN mamaria bilateral en decúbito prono (bobina dedicada, 1,5/3 T): T2 STIR bilateral, T1 axial pre, T2 axial, DWI/ADC (b 0-800), T1 3D dinámico con gadolinio (0,1 mmol/kg) en 5-6 fases, sustracción y MIP; reconstrucciones sagitales y coronales; realce de lesión y cinética en software CAD. Ciclo menstrual: día 7-14 si premenopáusica.",
+        "placeholder": "RM mamaria bilateral con y sin gadolinio para problema diagnóstico bilateral seleccionado, tras correlación con mamografía/ecografía. Registrar indicación, lateralidad, estudios previos, secuencias T2, T1 precontraste, DWI/ADC y T1 3D dinámico postcontraste con sustracción/MIP según protocolo del equipo. Documentar BPE, artefactos, implantes y limitaciones. No usar esta plantilla para cribado de alto riesgo ni estadificación/respuesta neoadyuvante.",
         "order": 0
       },
       {
@@ -1629,7 +1612,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima fibroglandular [heterogéneo], realce de fondo [mínimo/leve/moderado/marcado]; lesión [cuadrante, mm] con realce [masa/no masa, patrón], márgenes [redondeados/irregulares/espiculados], cinética [persistente/plateau/lavado], restricción en DWI [sí/no] con ADC [×10⁻⁶ mm²/s] y BI-RADS [categoría]. Lesiones adicionales [n], captación no másica [grado]. Axilas con ganglios [sí/no, morfología], pezón/areola, piel y músculo pectoral [infiltración no/sí], implantes [intactos/rotura intracapsular] [...]. Mastopatía fibroquística y realce simétrico [sí/no].",
+        "placeholder": "Describir por separado ambas mamas: composición de tejido fibroglandular, BPE, masas/no masa/focos, distribución, morfología, márgenes, realce interno y cinética; DWI/ADC cuando evaluable; localización por reloj/cuadrante/profundidad y tamaño. Correlación con mamografía/ecografía, piel, pezón, pared torácica y ganglios incluidos. No incluir respuesta a neoadyuvancia ni asumir carcinoma multicéntrico sin lesiones demostrables.",
         "order": 1
       },
       {
@@ -1637,7 +1620,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión mamaria [derecha/izquierda] [localización] BI-RADS [4A/4B/4C/5] con cinética [lavado] y DWI [restricción]; carcinoma [multicéntrico/multifocal] [sí/no]; realce de fondo moderado/marcado [R1/R2]; otro: BI-RADS [2/3].",
+        "placeholder": "RM mamaria bilateral por problema diagnóstico: hallazgos por mama y localización, categoría BI-RADS MRI final [0-6 según evaluación completa], con limitaciones. No utilizar BI-RADS 6 salvo malignidad ya confirmada histológicamente.",
         "order": 2
       },
       {
@@ -1645,7 +1628,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "BI-RADS 4-5: biopsia core percutánea guiada por RMN/ecografía y marcaje; BI-RADS 3: control de RMN a 6 meses; correlación con mamografía/ecografía y comité; RMN de reevaluación tras neoadyuvancia.",
+        "placeholder": "Completar evaluación dirigida o biopsia según BI-RADS; si la lesión solo es visible en RM, considerar biopsia guiada por RM cuando esté disponible. Correlacionar con mamografía/ecografía y patología. No recomendar cirugía/neoadyuvancia sin diagnóstico histológico y comité.",
         "order": 3
       }
     ],
@@ -1662,31 +1645,14 @@
     "body_part": "MAMA",
     "version": "1.0",
     "description": "RM mamaria de cribado en mujeres con riesgo elevado definido por modelo validado o condición genética/radioterapia torácica; no mezcla estadificación ni respuesta a neoadyuvancia.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Patrón de realce parenquimatoso: [mínimo / leve / moderado / marcado] (fase menstrual). Lesiones: [número], localización [reloj/cuadrante/profundidad], morfología [masa / no masa (realce lineal/segmentario/puntiforme/regional/difuso)], cinética [tipo I persistente / II meseta / III washout], márgenes [regulares / irregulares / espiculados]. BI-RADS MRI: [1-6]. Ganglios axilares: [normales / cortical engrosada / realce sospechoso]. Contralateral: [normal / hallazgo]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN mamaria: BI-RADS [1-6] - [Descripción]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Biopsia guiada por RMN si BI-RADS 4-5 solo visible en RMN. Correlación mamografía/ecografía obligatoria. Cirugía/neoadyuvancia si confirmado."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN mamaria bilateral de alto riesgo/estadificación en decúbito prono: secuencia T1 3D dinámica con contraste en 3-4 fases, sustracción, MIP, DWI/ADC, T2 STIR y reconstrucciones sagitales; evaluación del realce de fondo (BPE) y mapa de lesiones con cinética; protocolo abreviado opcional en cribado (T2 y T1 dinámica de fase única).",
+        "placeholder": "RM mamaria bilateral de cribado en paciente asintomática con riesgo elevado documentado mediante modelo validado (riesgo vitalicio aproximado ≥20%), variante genética patogénica/síndrome de alto riesgo o radioterapia torácica a edad joven. Protocolo con y sin gadolinio: T2, T1 precontraste, DWI/ADC, T1 3D dinámico postcontraste, sustracción y MIP; protocolo abreviado solo si validado localmente. Registrar riesgo, antecedentes, estudios previos, BPE y limitaciones. No incluir estadificación ni respuesta a neoadyuvancia.",
         "order": 0
       },
       {
@@ -1694,7 +1660,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riesgo vitalicio [>20%], antecedente familiar/genético [BRCA1/2 u otro]. BPE [mínimo/leve] y captaciones focales [n] con cinética [lavado/plateau/persistente]; lesión [cuadrante/unión, mm] con realce [patrón] y BI-RADS [4/5/2/3]; mama contralateral sin lesión [no/sí] y ganglios axilares [n, mm]. DWI con restricción y ADC [valor]. En neoadyuvancia: lesión residual [mm], realce residual [patrón, %, grado], respuesta radiológica [completa/parcial], tamaño inicial [mm] vs actual [mm], adenopatías [resueltas/persistentes]. Reconstrucción preoperatoria [...], implantes [sin rotura].",
+        "placeholder": "BPE, tejido fibroglandular y hallazgos por mama: masas, focos, realce no masa, morfología, distribución, cinética, DWI/ADC, localización y tamaño. Ganglios axilares/intramamarios y hallazgos incidentales solo si evaluables. No incluir medidas de lesión conocida, respuesta residual, clips ni enfermedad de extensión como parte del cribado.",
         "order": 1
       },
       {
@@ -1702,7 +1668,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cribado en alto riesgo: sin hallazgos sospechosos [BI-RADS 1/2] o lesión [lado/localización] BI-RADS [4/5]; estadificación: extensión [unifocal/multicéntrica] y [n] adenopatías; neoadyuvancia: respuesta [completa/probable parcial] con residual [mm].",
+        "placeholder": "RM de cribado de alto riesgo: [BI-RADS 1/2 si negativa/benigna; BI-RADS 0 si incompleta; BI-RADS 3 solo tras evaluación diagnóstica completa y justificación; BI-RADS 4/5 si hallazgo sospechoso]. Precisar localización y hallazgo dominante. No asignar categoría de estadificación ni respuesta.",
         "order": 2
       },
       {
@@ -1710,7 +1676,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cribado anual en alto riesgo (ACS/NCCN) con RMN más mamografía/tomosíntesis; biopsia de lesión sospechosa y marcaje; correlación con PET/TAC y patología post-neoadyuvancia; control a 6 meses si BI-RADS 3.",
+        "placeholder": "Continuar cribado anual con RM más mamografía/DBT según riesgo y guía vigente; la RM no sustituye automáticamente la mamografía. En BI-RADS 0 completar estudio; en BI-RADS 4/5 recomendar biopsia según modalidad de mejor correlato. No recomendar PET/TC ni control de neoadyuvancia en esta plantilla.",
         "order": 3
       }
     ],
@@ -1727,31 +1693,14 @@
     "body_part": "MAMA",
     "version": "1.0",
     "description": "RM mamaria para extensión locorregional de cáncer conocido y evaluación de respuesta a terapia neoadyuvante; no se utiliza como cribado de alto riesgo.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Realce parenquimatoso: [mínimo/leve/moderado/marcado] (fase menstrual). Lesiones: [número, reloj/cuadrante/profundidad, morfología masa/no-masa, cinética tipo I/II/III, márgenes]. BI-RADS MRI: [1-6]. Ganglios axilares: [normales / cortical engrosada / realce sospechoso]. Contralateral: [normal / hallazgo]. [Respuesta]: [completa/parcial/enfermedad residual]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN mamaria: BI-RADS [1-6] - [Screening / Estadificación / Respuesta neoadyuvancia]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Biopsia guiada RMN si solo visible RMN (BI-RADS 4-5). Correlación mamografía/ecografía obligatoria. Cirugía/Neoadyuvancia BI-RADS."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN mamaria bilateral con contraste en decúbito prono: localizadores, T1 axial pre y T2 axial, DWI (b 0-800), fases dinámicas T1 3D con sustracción, curvas de realce y MIP, reconstrucción sagital; protocolo de problema diagnóstico con correlación a mamografía/ecografía; evaluación de respuesta a neoadyuvancia con mediciones en 3D y mapa de realce.",
+        "placeholder": "RM mamaria bilateral con y sin gadolinio en paciente con cáncer de mama histológicamente confirmado [lado, histología, fecha de diagnóstico], para estadificación locorregional basal o evaluación de respuesta a terapia neoadyuvante [fase de tratamiento/fecha]. Registrar estudios previos, secuencias T2, T1 precontraste, DWI/ADC, T1 3D dinámico postcontraste, sustracción/MIP y clips. No usar como cribado de alto riesgo ni como estudio genérico de problema diagnóstico.",
         "order": 0
       },
       {
@@ -1759,7 +1708,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo índice en [lado, cuadrante] de [mm], realce [masa/no masa], márgenes [espiculado/irregular], cinética [tipo II/III], ADC [valor], BI-RADS [categoría]. En problema diagnóstico: nódulo [mm] con cinética persistente [favor benigno] vs captación no másica segmentaria [sospechosa] [...]; realce de fondo [leve]. Contralateral [sin/sí lesión] [BI-RADS]. Neoadyuvancia: reducción del [porcentaje] del realce y [mm] del eje mayor, patrón [concéntrico/fragmentado], realce residual peritumoral [sí/no], fibrosis, adenopatías [n, mm], clips [sí/no]. Piel/pezón/músculo [infiltración].",
+        "placeholder": "Lesión índice [lado, cuadrante, tamaño, distancia al pezón], morfología y extensión; componente intraductal/no masa, multifocalidad/multicentricidad, piel/pezón/ pared torácica, mama contralateral y ganglios regionales. En neoadyuvancia, comparar con basal: tamaño del lecho tumoral, extensión residual de realce, patrón concéntrico/fragmentado, lesiones satélite y ganglios. Distinguir ausencia de realce residual de respuesta patológica completa, que requiere histología.",
         "order": 1
       },
       {
@@ -1767,7 +1716,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Categoría BI-RADS [3/4/5] de [descripción]; carcinoma multicéntrico/bilateral [sí/no]; respuesta a neoadyuvancia [completa/parcial/no respuesta] según tamaño y realce residual [mm]; enfermedad residual [no/sí].",
+        "placeholder": "Cáncer de mama conocido (BI-RADS 6): extensión locorregional y hallazgos contralaterales. En evaluación post-neoadyuvante: respuesta radiológica [completa aparente / parcial / estable / progresión] según tamaño y realce residual, con limitaciones. No declarar respuesta patológica completa por RM.",
         "order": 2
       },
       {
@@ -1775,7 +1724,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación multidisciplinaria mama; biopsia guiada por RMN si BI-RADS 3-4 sin correlato; planificación quirúrgica con clips; control post-tratamiento en 4-6 semanas y seguimiento anual con RMN si alto riesgo.",
+        "placeholder": "Correlación multidisciplinaria con mamografía, ecografía, patología y exploración. Utilizar hallazgos de RM para planificación locorregional; biopsiar lesiones adicionales si el resultado modifica cirugía/terapia. La respuesta patológica se determina en la pieza quirúrgica, no por RM. No recomendar cribado anual ni intervalos de seguimiento de BI-RADS 3 en esta plantilla.",
         "order": 3
       }
     ],
