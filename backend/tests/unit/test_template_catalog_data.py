@@ -496,6 +496,19 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
     assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
 
 
+def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    prrt = by_id["f1a0c007-0001-4000-8000-000000000006"]
+    technique = prrt["sections"][0]["placeholder"].lower()
+
+    assert "análogos de somatostatina" in technique
+    assert "última dosis y fecha" in technique
+    assert "aminoácidos nefroprotectores" in technique
+    assert "radioprotección" in technique
+    assert "manejo de fluidos/excretas" in technique
+    assert "prevención de contaminación" in technique
+
+
 def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     nm_ids = {item["id"] for item in json.loads((CATALOG_DIR / "nm.json").read_text(encoding="utf-8"))}
