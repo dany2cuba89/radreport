@@ -53,7 +53,7 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 ## Estado de auditoría clínica
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-Tras eliminar los registros retirados, el catálogo distribuido contiene 410 UUID únicos; los 410 tienen una entrada de revisión individual documentada. Esto no significa que la auditoría semántica integral de las 410 plantillas activas esté concluida; esa revisión continúa. El registro de auditoría conserva referencias históricas únicamente como trazabilidad y no como datos cargados por la aplicación.
+Tras eliminar los registros retirados, el catálogo distribuido contiene 410 UUID únicos; los 410 tienen una entrada de revisión individual documentada. Esto no significa que la auditoría semántica integral de las 411 plantillas activas esté concluida; esa revisión continúa. El registro de auditoría conserva referencias históricas únicamente como trazabilidad y no como datos cargados por la aplicación.
 La integración en código no equivale a validación clínica.
 
 Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
