@@ -679,7 +679,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos vertebrales con altura conservada y [osteofitos anteriores o laterales / cambios de Modic / hernias discales calcificadas]. Espacios discales con [pinzamiento L4-L5 y L5-S1 / vacío discal / escoliosis de ...°]. Forámenes de conjunción: [permeables / estenosis moderada-severa en ... por osteofito e hipertrofia facetaria]. Canal central de ... mm sin estenosis significativa [o estenosis ...]. Articulaciones facetarias con [artrosis / líquido intraarticular]. Partes blandas sin masas; no fracturas agudas ni lesiones líticas.",
+        "placeholder": "Cuerpos vertebrales [altura, cortical y alineación]; osteofitos [ ]; espacios discales [ ]; vacío discal [ ]; escoliosis/rotación [ ]; forámenes por nivel [permeabilidad/estenosis y causa]; canal central [diámetro/estenosis]; facetas [ ]; pars [ ]; partes blandas paravertebrales [solo si incluidas y valorables]; fractura o lesión destructiva [ ]. No afirmar ausencia de masas ni normalidad de partes blandas fuera del campo.",
         "order": 1
       },
       {
@@ -702,7 +702,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -850,12 +850,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cráneo sin y con Contraste (Indicación Seleccionada)",
+    "name": "TC de Cráneo Simple y con Contraste IV (Indicación Seleccionada)",
     "modality": "CT",
     "id": "a80b9f54-8323-4010-a535-6babea61cd23",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Adquisición pre y postcontraste reservada a preguntas clínicas específicas; no es protocolo rutinario de trauma ni ictus.",
+    "description": "Adquisición pre y postcontraste para caracterización de lesión o infección seleccionada; no equivale a angio-TC ni venografía-TC y no es protocolo rutinario de trauma/ictus.",
     "defaults": {},
     "sections": [
       {
@@ -863,7 +863,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de cráneo completo con fase simple sin contraste y fase con contraste yodado intravenoso (80-100 mL, adquisición a los 60-90 s), cortes axiales de 0,625-1 mm, MPR coronales y sagitales, ventana cerebral, ósea y angiográfica. Protocolo mixto para descartar urgencia y caracterizar lesión.",
+        "placeholder": "TC de cráneo en fase simple y postcontraste yodado IV [indicación]; volumen/flujo y tiempo de adquisición [ ]; cortes y reconstrucciones [ ]; cobertura [ ]; ventanas [ ]. No describir fase angiográfica/venográfica salvo que se haya realizado un protocolo específico con tiempos y cobertura adecuados.",
         "order": 0
       },
       {
@@ -871,7 +871,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase simple: [sin hemorragia ni masa / lesión hipodensa con efecto de masa / calcificaciones / hemorragia]. Fase con contraste: [realce homogéneo, heterogéneo o periférico en lesión ... mm en lóbulo ... / captación leptomeníngea / absceso con realce anular / múltiples lesiones captantes / colección subdural]. Desviación de línea media ... mm; [hidrocefalia / colapso ventricular]. Senos durales y vasos intracraneanos [sin trombosis / permeables]. No realce meníngeo anormal fuera de ... . Hueso y partes blandas sin fracturas agudas.",
+        "placeholder": "Fase simple: parénquima [ ]; hemorragia/calcificación/hiperdensidad [ ]; efecto de masa [ ]. Fase postcontraste: lesión [localización, dimensiones, patrón/intensidad de realce]; meninges [ ]; infección/colección [ ]; edema y desviación de línea media [ ]; sistema ventricular/cisternas [ ]; hueso [solo si evaluado]; senos durales/vasos [no evaluables para permeabilidad sin fase angiográfica/venográfica dedicada]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -879,7 +879,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de cráneo simple y con contraste sin lesión ocupante ni realce patológico / Lesión captante en ... compatible con ... / Absceso cerebral ... / Metástasis múltiples / Trombosis de seno ...]. [Efecto de masa y herniación].",
+        "placeholder": "Hallazgo principal [ ]; patrón de realce [ ]; extensión/efecto de masa [ ]; limitaciones [ ]. No concluir ausencia de trombosis venosa ni permeabilidad arterial si no se realizó angio-TC/venografía-TC.",
         "order": 2
       },
       {
@@ -894,7 +894,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
