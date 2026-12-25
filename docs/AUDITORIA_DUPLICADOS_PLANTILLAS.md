@@ -519,3 +519,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Mapeo preoperatorio FAV/AVG vs Doppler de acceso establecido:** mantener separados; el primero planifica vasos nativos, el segundo mide flujo, estenosis, trombosis y complicaciones de una fístula/injerto existente.
 - **DASS/DHIS vs TOS arterial:** mantener separados. DASS evalúa hipoperfusión distal relacionada con acceso AV y respuesta a compresión; TOS evalúa compresión posicional subclavio-axilar y lesión estructural.
 - No se identifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 237
+
+- **TOS venoso vs TVP de miembro superior:** mantener separados. TVP estándar busca trombosis/permeabilidad con compresión seriada donde posible; TOS venoso añade evaluación dinámica costoclavicular, síntomas posicionales, colaterales y límites centrales. El TOS puede ser trombótico o no trombótico.
+- **Plexo braquial vs ecografía cervical/MSK o TOS vascular:** mantener separado. El plexo requiere rastreo neural C5–T1 por niveles y tiene limitaciones propias; no se sustituye por Doppler de vasos ni por ecografía cervical genérica.
+- **Mediano, cubital y ciático:** mantener tres protocolos anatómicos diferenciados. El mediano se centra en entrada del túnel carpiano y causas ocupantes; el cubital requiere túnel cubital y dinámica de flexión; el ciático es profundo y limitado al trayecto extrapelviano accesible. No hay justificación para unificar por ser neurosonografía.
+- **No separar variantes por medición/umbral:** CSA, diámetro, relación con segmento de referencia y maniobras dinámicas son campos del mismo examen, no plantillas adicionales.
