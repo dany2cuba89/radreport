@@ -1063,19 +1063,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación y localización sospechada [ ]. Hemograma/recuento leucocitario [ ] (un recuento bajo puede impedir marcaje adecuado); antibióticos y tratamientos recientes [ ]. Obtener sangre del propio paciente, realizar separación y marcaje celular bajo procedimiento validado y control de calidad; documentar trazador [111In-oxina / 99mTc-HMPAO], actividad, viabilidad/eficiencia si se dispone, hora de marcaje y reinyección, incidencias y verificación inequívoca de identidad del producto autólogo. Reinfundir según límites temporales validados del método; para 99mTc-HMPAO, hacerlo lo antes posible (habitualmente dentro de 1 h tras marcaje). Adquisición según trazador: 111In, imágenes tardías habitualmente 18–30 h; imágenes tempranas 1–3 h si la indicación lo requiere (p. ej. enfermedad inflamatoria intestinal). 99mTc-HMPAO, imágenes tempranas alrededor de 30–60 min, tardías 2–4 h y, cuando la indicación lo requiera, tardías 20–24 h (no extrapolar más allá de la ventana útil del Tc-99m). Registrar tiempos exactos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT si se realizó. Comparación con gammagrafía medular con coloide solo si la pregunta clínica lo justifica, especialmente para diferenciar infección ósea de médula expandida."
+        "text": "Indicación, localización sospechada y objetivo [ ]. Hemograma/recuento leucocitario [ ] (para marcaje adecuado, habitualmente ≥3.000/µL y preferiblemente >5.000/µL; con recuentos inferiores puede resultar no diagnóstico). Registrar antibióticos y tratamientos recientes sin suspenderlos automáticamente. Obtener sangre del propio paciente; separación y marcaje celular bajo procedimiento validado, condiciones asépticas y control de calidad. Documentar trazador [¹¹¹In-oxina / ⁹⁹ᵐTc-HMPAO], actividad, eficiencia/viabilidad si disponible, horas de marcaje y reinyección, incidencias y doble verificación de identidad del producto autólogo. Reinyectar ⁹⁹ᵐTc-HMPAO lo antes posible, habitualmente dentro de 1 h del marcaje. Elegir trazador según indicación y protocolo: ⁹⁹ᵐTc-HMPAO ofrece mejor resolución y es útil en procesos agudos/pediatría; ¹¹¹In-oxina puede preferirse en infección indolente, abdominal o enfermedad inflamatoria intestinal por menor elución intestinal. Para ¹¹¹In, imágenes habitualmente a 18–30 h; tempranas 1–3 h si se requiere caracterizar actividad intestinal/mucosa. Para ⁹⁹ᵐTc-HMPAO, imágenes tempranas alrededor de 30 min, tardías 2–4 h y tardías 20–24 h solo cuando la indicación lo justifique y la ventana sea útil; en infección abdominal/IBD limitar el protocolo a imágenes tempranas y 2–3 h (4–6 h solo en preguntas seleccionadas como fístula/absceso según protocolo). Registrar tiempos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT. Realizar QC in vivo de distribución pulmonar, hepática y esplénica temprana. Estudio medular con coloide solo si aporta a la pregunta, especialmente para diferenciar infección ósea de médula expandida."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir biodistribución fisiológica esperada según trazador, actividad vascular y medular, y focos sospechosos con localización anatómica. Comparar adquisiciones seriadas usando escala/normalización apropiada y corrección por decaimiento; indicar si existe incremento real de captación en el foco respecto a fondo y médula. Para 99mTc-HMPAO, considerar elución del trazador y excreción hepatobiliar con actividad intestinal fisiológica, que puede dificultar la valoración abdominal en imágenes tardías; para procesos abdominales/intestinales, In-111 puede ser preferible según indicación. Documentar actividad pulmonar anómala por daño celular/alteración del marcaje, distribución hepatoesplénica y calidad. En estudio osteomuscular, describir discordancia con médula si se adquirió estudio medular comparativo. Precisar limitaciones por leucopenia, marcaje deficiente, antibióticos, artefactos, contaminación de heridas o cobertura incompleta."
+        "text": "Describir calidad, biodistribución fisiológica por trazador, actividad vascular y medular y focos sospechosos con localización anatómica. Comparar imágenes seriadas con escala/normalización apropiada y corrección por decaimiento; describir evolución de intensidad/tamaño del foco respecto al fondo y médula. Para ⁹⁹ᵐTc-HMPAO, documentar elución y excreción hepatobiliar con actividad intestinal fisiológica, que puede simular o enmascarar enfermedad abdominal en fases tardías; para abdomen/IBD, considerar la limitación temporal y preferencia de ¹¹¹In según indicación. Registrar actividad pulmonar persistente o distribución hepatoesplénica anómala que sugiera daño/activación celular o marcaje deficiente. En infección osteomuscular, comparar con estudio medular con ⁹⁹ᵐTc-coloide cuando se haya adquirido: discordancia focal leucocitaria sin captación medular apoya infección, pero no sustituye correlación anatómica. Señalar limitaciones por leucopenia, marcaje deficiente, tratamiento, artefactos, contaminación de heridas o cobertura incompleta."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos [positivos / negativos / indeterminados] para acumulación de leucocitos compatible con infección/inflamación activa en [localización], basados en distribución, evolución temporal, comparación con médula cuando proceda y correlación anatómica. Explicitar trazador y ventana de adquisición. Un resultado negativo o indeterminado debe interpretarse considerando recuento leucocitario, calidad de marcaje, tratamiento y sensibilidad para la localización concreta. La captación no identifica por sí sola microorganismo ni confirma infección protésica sin criterios específicos."
+        "text": "Estudio [positivo / negativo / indeterminado] para acumulación focal de leucocitos compatible con infección/inflamación activa en [localización], según distribución, evolución temporal y correlación anatómica; especificar trazador, tiempos y comparación medular cuando proceda. La captación persistente o creciente entre fases favorece infección, pero debe distinguirse de inflamación estéril y de biodistribución fisiológica. Un resultado negativo/indeterminado no excluye infección si el recuento, marcaje, sensibilidad por localización o adquisición son subóptimos. La gammagrafía no identifica el microorganismo ni confirma por sí sola infección protésica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular o prótesis, considerar estudio medular comparativo y SPECT/CT según pregunta. En infección vascular protésica temprana, los leucocitos marcados pueden ser preferibles a FDG-PET/CT según guía/localización; no extrapolar un intervalo posquirúrgico universal a todas las prótesis. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía."
+        "text": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular, considerar gammagrafía medular comparativa y SPECT/CT según la pregunta. En infección abdominal/IBD, ponderar las limitaciones intestinales de ⁹⁹ᵐTc-HMPAO y la posible preferencia por ¹¹¹In. En infección vascular protésica, seleccionar modalidad según localización, tiempo posquirúrgico y guía específica; no extrapolar un intervalo posquirúrgico universal. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía."
       }
     },
     "sections": [
@@ -1084,7 +1084,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y localización sospechada [ ]. Hemograma/recuento leucocitario [ ] (leucopenia puede limitar marcaje y sensibilidad); antibióticos y tratamientos recientes [ ]. Obtener sangre del propio paciente, realizar separación y marcaje celular bajo procedimiento validado y control de calidad; documentar trazador [111In-oxina / 99mTc-HMPAO], actividad, viabilidad/eficiencia si se dispone, hora de marcaje y reinyección, incidencias y verificación inequívoca de identidad del producto autólogo. Reinfundir según límites temporales validados del método; para 99mTc-HMPAO hacerlo lo antes posible (habitualmente dentro de 1 h tras marcaje). Adquisición según trazador e indicación: 111In, imágenes tardías habitualmente 18–24 h (y/o 24 h; tempranas 1–3 h si la pregunta clínica lo requiere); 99mTc-HMPAO, imágenes tempranas alrededor de 30 min y tardías 2–4 h; para infección abdominal/IBD limitar habitualmente a 30 min y 2–3 h por elución/excreción intestinal, reservando 4–6 h para sospecha de fístula/absceso según protocolo; evitar imágenes 20–24 h de rutina con HMPAO. Registrar tiempos exactos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT si se realizó. QC in vivo de distribución pulmonar/hepatoesplénica temprana. Comparación con gammagrafía medular con coloide solo si la pregunta clínica lo justifica, especialmente para diferenciar infección ósea de médula expandida.",
+        "placeholder": "Indicación, localización sospechada y objetivo [ ]. Hemograma/recuento leucocitario [ ] (para marcaje adecuado, habitualmente ≥3.000/µL y preferiblemente >5.000/µL; con recuentos inferiores puede resultar no diagnóstico). Registrar antibióticos y tratamientos recientes sin suspenderlos automáticamente. Obtener sangre del propio paciente; separación y marcaje celular bajo procedimiento validado, condiciones asépticas y control de calidad. Documentar trazador [¹¹¹In-oxina / ⁹⁹ᵐTc-HMPAO], actividad, eficiencia/viabilidad si disponible, horas de marcaje y reinyección, incidencias y doble verificación de identidad del producto autólogo. Reinyectar ⁹⁹ᵐTc-HMPAO lo antes posible, habitualmente dentro de 1 h del marcaje. Elegir trazador según indicación y protocolo: ⁹⁹ᵐTc-HMPAO ofrece mejor resolución y es útil en procesos agudos/pediatría; ¹¹¹In-oxina puede preferirse en infección indolente, abdominal o enfermedad inflamatoria intestinal por menor elución intestinal. Para ¹¹¹In, imágenes habitualmente a 18–30 h; tempranas 1–3 h si se requiere caracterizar actividad intestinal/mucosa. Para ⁹⁹ᵐTc-HMPAO, imágenes tempranas alrededor de 30 min, tardías 2–4 h y tardías 20–24 h solo cuando la indicación lo justifique y la ventana sea útil; en infección abdominal/IBD limitar el protocolo a imágenes tempranas y 2–3 h (4–6 h solo en preguntas seleccionadas como fístula/absceso según protocolo). Registrar tiempos, proyecciones, cobertura, colimador/ventanas, corrección por decaimiento y SPECT/CT. Realizar QC in vivo de distribución pulmonar, hepática y esplénica temprana. Estudio medular con coloide solo si aporta a la pregunta, especialmente para diferenciar infección ósea de médula expandida.",
         "order": 0
       },
       {
@@ -1092,7 +1092,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir biodistribución fisiológica esperada según trazador, actividad vascular y medular, y focos sospechosos con localización anatómica. Comparar adquisiciones seriadas con escala/normalización apropiada y corrección por decaimiento; indicar si existe incremento real de captación en el foco respecto a fondo y médula. Para 99mTc-HMPAO, considerar elución del trazador y excreción hepatobiliar con actividad intestinal fisiológica, que puede dificultar la valoración abdominal tardía; para procesos abdominales/intestinales, 111In puede ser preferible. Documentar actividad pulmonar anómala por daño celular/alteración del marcaje, distribución hepatoesplénica y calidad. En estudio osteomuscular, describir discordancia con médula si se adquirió estudio medular comparativo. Precisar limitaciones por leucopenia, marcaje deficiente, antibióticos, artefactos, contaminación de heridas o cobertura incompleta.",
+        "placeholder": "Describir calidad, biodistribución fisiológica por trazador, actividad vascular y medular y focos sospechosos con localización anatómica. Comparar imágenes seriadas con escala/normalización apropiada y corrección por decaimiento; describir evolución de intensidad/tamaño del foco respecto al fondo y médula. Para ⁹⁹ᵐTc-HMPAO, documentar elución y excreción hepatobiliar con actividad intestinal fisiológica, que puede simular o enmascarar enfermedad abdominal en fases tardías; para abdomen/IBD, considerar la limitación temporal y preferencia de ¹¹¹In según indicación. Registrar actividad pulmonar persistente o distribución hepatoesplénica anómala que sugiera daño/activación celular o marcaje deficiente. En infección osteomuscular, comparar con estudio medular con ⁹⁹ᵐTc-coloide cuando se haya adquirido: discordancia focal leucocitaria sin captación medular apoya infección, pero no sustituye correlación anatómica. Señalar limitaciones por leucopenia, marcaje deficiente, tratamiento, artefactos, contaminación de heridas o cobertura incompleta.",
         "order": 1
       },
       {
@@ -1100,7 +1100,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [positivos / negativos / indeterminados] para acumulación de leucocitos compatible con infección/inflamación activa en [localización], basados en distribución, evolución temporal, comparación con médula cuando proceda y correlación anatómica. Explicitar trazador y ventana de adquisición. Un resultado negativo o indeterminado debe interpretarse considerando recuento leucocitario, calidad de marcaje, tratamiento y sensibilidad para la localización concreta. La captación no identifica por sí sola microorganismo ni confirma infección protésica sin criterios específicos.",
+        "placeholder": "Estudio [positivo / negativo / indeterminado] para acumulación focal de leucocitos compatible con infección/inflamación activa en [localización], según distribución, evolución temporal y correlación anatómica; especificar trazador, tiempos y comparación medular cuando proceda. La captación persistente o creciente entre fases favorece infección, pero debe distinguirse de inflamación estéril y de biodistribución fisiológica. Un resultado negativo/indeterminado no excluye infección si el recuento, marcaje, sensibilidad por localización o adquisición son subóptimos. La gammagrafía no identifica el microorganismo ni confirma por sí sola infección protésica.",
         "order": 2
       },
       {
@@ -1108,14 +1108,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular o prótesis, considerar estudio medular comparativo y SPECT/CT según pregunta. En infección vascular protésica temprana, los leucocitos marcados pueden ser preferibles a FDG-PET/CT según guía/localización; no extrapolar un intervalo posquirúrgico universal a todas las prótesis. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía.",
+        "placeholder": "Correlacionar con clínica, microbiología, laboratorio y estudios anatómicos. En sospecha de osteomielitis con alteración medular, considerar gammagrafía medular comparativa y SPECT/CT según la pregunta. En infección abdominal/IBD, ponderar las limitaciones intestinales de ⁹⁹ᵐTc-HMPAO y la posible preferencia por ¹¹¹In. En infección vascular protésica, seleccionar modalidad según localización, tiempo posquirúrgico y guía específica; no extrapolar un intervalo posquirúrgico universal. Considerar aspiración/biopsia cuando esté indicada y sea factible; no modificar antibióticos ni indicar cirugía basándose solo en la gammagrafía.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1128,19 +1128,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Administración IV de Tc-99m sulfuro coloidal. Documentar actividad, preparación, proyecciones planares y tiempo postinyección (habitualmente alrededor de 10-20 min); indicar si se realizó SPECT/TC."
+        "text": "Administración IV de ⁹⁹ᵐTc-sulfuro coloidal para evaluar el sistema reticuloendotelial hepático, esplénico y medular. Registrar indicación (tamaño/posición, hepatopatía difusa/colloid shift, tejido esplénico funcional, asplenia funcional o lesión focal seleccionada), actividad, vía, calidad del radiofármaco, tiempo y proyecciones. Adquirir imágenes planares habitualmente a los 10–20 min, incluyendo vistas anterior, posterior, laterales y oblicuas según anatomía; documentar cobertura y colimador/ventana. SPECT o SPECT/CT puede añadirse para localizar defectos, tejido esplénico ectópico o hallazgos focales no resueltos en planar. No confundir este estudio reticuloendotelial con gammagrafía de pool sanguíneo con eritrocitos marcados para hemangioma."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Hígado: tamaño [ ], morfología [ ], distribución del coloide [homogénea / heterogénea], defectos fotopénicos [localización]. Bazo: tamaño [ ], captación [ ]. Médula ósea: [no visible / captación aumentada]. Distribución relativa y posible desplazamiento coloidal [describir]. SPECT/TC: [correlación anatómica]."
+        "text": "Describir tamaño, forma, posición y contornos hepáticos y esplénicos; distribución relativa e intensidad del coloide en hígado, bazo y médula ósea. Valorar homogeneidad hepática, defectos focales fotopénicos, captación esplénica y medular aumentada/desplazamiento coloidal, incluyendo patrón compatible con hepatopatía difusa/hipertensión portal cuando corresponda. Documentar captación pulmonar u otra distribución extrahepática si visible y relevante. En sospecha de tejido esplénico accesorio/ectópico, precisar localización y correlación SPECT/CT. Una lesión fotopénica es inespecífica y no puede caracterizarse como benigna o maligna por este estudio aislado."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Distribución reticuloendotelial [dentro de límites / alterada], con [hallazgo principal]. Hallazgos que pueden apoyar [enfermedad hepática difusa / hiperesplenismo / tejido esplénico funcional / lesión focal fotopénica], sin caracterizar por sí solos toda lesión focal."
+        "text": "Distribución reticuloendotelial hepatoesplénica [conservada / alterada], con [hallazgo y patrón]. Describir si existe desplazamiento coloidal hacia bazo/médula, defecto focal o tejido esplénico funcional identificado. La gammagrafía evalúa distribución/fagocitosis reticuloendotelial; no caracteriza de forma definitiva una lesión focal ni sustituye la evaluación anatómica o funcional hepática específica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con función hepática, antecedentes y estudios anatómicos. Si existe lesión focal indeterminada, considerar caracterización con modalidad apropiada (ecografía, TC o RM)."
+        "text": "Correlacionar con pruebas de función hepática, antecedentes, ecografía/TC/RM y contexto hematológico. Si existe defecto focal indeterminado, recomendar caracterización anatómica apropiada; si la pregunta es hemangioma, utilizar el protocolo de eritrocitos autólogos marcados, no inferirlo con coloide. Ante sospecha de tejido esplénico ectópico o asplenia funcional, integrar con antecedentes quirúrgicos y otras pruebas según disponibilidad. No inferir etiología histológica por distribución aislada."
       }
     },
     "sections": [
@@ -1149,7 +1149,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración IV de Tc-99m sulfuro coloidal. Documentar actividad, preparación, proyecciones planares y tiempo postinyección (habitualmente alrededor de 10-20 min); indicar si se realizó SPECT/TC.",
+        "placeholder": "Administración IV de ⁹⁹ᵐTc-sulfuro coloidal para evaluar el sistema reticuloendotelial hepático, esplénico y medular. Registrar indicación (tamaño/posición, hepatopatía difusa/colloid shift, tejido esplénico funcional, asplenia funcional o lesión focal seleccionada), actividad, vía, calidad del radiofármaco, tiempo y proyecciones. Adquirir imágenes planares habitualmente a los 10–20 min, incluyendo vistas anterior, posterior, laterales y oblicuas según anatomía; documentar cobertura y colimador/ventana. SPECT o SPECT/CT puede añadirse para localizar defectos, tejido esplénico ectópico o hallazgos focales no resueltos en planar. No confundir este estudio reticuloendotelial con gammagrafía de pool sanguíneo con eritrocitos marcados para hemangioma.",
         "order": 0
       },
       {
@@ -1157,7 +1157,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado: tamaño [ ], morfología [ ], distribución del coloide [homogénea / heterogénea], defectos fotopénicos [localización]. Bazo: tamaño [ ], captación [ ]. Médula ósea: [no visible / captación aumentada]. Distribución relativa y posible desplazamiento coloidal [describir]. SPECT/TC: [correlación anatómica].",
+        "placeholder": "Describir tamaño, forma, posición y contornos hepáticos y esplénicos; distribución relativa e intensidad del coloide en hígado, bazo y médula ósea. Valorar homogeneidad hepática, defectos focales fotopénicos, captación esplénica y medular aumentada/desplazamiento coloidal, incluyendo patrón compatible con hepatopatía difusa/hipertensión portal cuando corresponda. Documentar captación pulmonar u otra distribución extrahepática si visible y relevante. En sospecha de tejido esplénico accesorio/ectópico, precisar localización y correlación SPECT/CT. Una lesión fotopénica es inespecífica y no puede caracterizarse como benigna o maligna por este estudio aislado.",
         "order": 1
       },
       {
@@ -1165,7 +1165,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución reticuloendotelial [dentro de límites / alterada], con [hallazgo principal]. Hallazgos que pueden apoyar [enfermedad hepática difusa / hiperesplenismo / tejido esplénico funcional / lesión focal fotopénica], sin caracterizar por sí solos toda lesión focal.",
+        "placeholder": "Distribución reticuloendotelial hepatoesplénica [conservada / alterada], con [hallazgo y patrón]. Describir si existe desplazamiento coloidal hacia bazo/médula, defecto focal o tejido esplénico funcional identificado. La gammagrafía evalúa distribución/fagocitosis reticuloendotelial; no caracteriza de forma definitiva una lesión focal ni sustituye la evaluación anatómica o funcional hepática específica.",
         "order": 2
       },
       {
@@ -1173,14 +1173,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con función hepática, antecedentes y estudios anatómicos. Si existe lesión focal indeterminada, considerar caracterización con modalidad apropiada (ecografía, TC o RM).",
+        "placeholder": "Correlacionar con pruebas de función hepática, antecedentes, ecografía/TC/RM y contexto hematológico. Si existe defecto focal indeterminado, recomendar caracterización anatómica apropiada; si la pregunta es hemangioma, utilizar el protocolo de eritrocitos autólogos marcados, no inferirlo con coloide. Ante sospecha de tejido esplénico ectópico o asplenia funcional, integrar con antecedentes quirúrgicos y otras pruebas según disponibilidad. No inferir etiología histológica por distribución aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1193,19 +1193,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Administración de [123I-MIBG] según ficha técnica y protocolo. Registrar actividad, preparación y bloqueo tiroideo cuando corresponda, medicación interferente revisada, intervalo de adquisición (habitualmente alrededor de 24 h), imágenes planares de cuerpo entero y SPECT/TC de regiones de interés."
+        "text": "Gammagrafía con ¹²³I-MIBG para evaluación de tejido tumoral con transporte noradrenérgico (feocromocitoma/paraganglioma/neuroblastoma) cuando la pregunta clínica lo justifique. Registrar diagnóstico bioquímico, sospecha/localización, genética si disponible, enfermedad conocida, función renal, embarazo/lactancia y estudios anatómicos previos. Revisar fármacos que alteran captación/retención (p. ej., antidepresivos tricíclicos y otros, opioides, simpaticomiméticos/descongestionantes, antipsicóticos, reserpina, labetalol y otros antihipertensivos/calcioantagonistas); documentar exposición y decisión individual coordinada con el médico tratante, sin suspensiones automáticas. Documentar bloqueo tiroideo con yodo estable según ficha técnica/protocolo, actividad, vía y administración lenta conforme al producto. Adquirir habitualmente alrededor de 24 h (rango protocolizado 18–48 h), con imágenes planares anterior/posterior de cuerpo entero o vistas regionales de cabeza/cuello, tórax, abdomen y pelvis; registrar colimador apropiado para ¹²³I, ventana de 159 keV, matriz, duración y micción previa. Añadir SPECT/SPECT-CT de regiones de captación o interés clínico para localización anatómica. No intercambiar protocolo diagnóstico ¹²³I con dosimetría/terapia ¹³¹I-MIBG."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir distribución fisiológica, focos de captación anómala, localización anatómica, número, tamaño y correlación SPECT/TC. Documentar enfermedad primaria y metastásica, captación relativa y comparación con estudios previos. Señalar limitaciones por lesiones pequeñas o biología MIBG-no ávida."
+        "text": "Describir biodistribución fisiológica (incluyendo hígado, glándulas salivales, miocardio y excreción urinaria/intestinal según visualización), calidad y focos de captación anómala. Precisar localización anatómica, lateralidad, número, extensión y correlación SPECT/CT; incluir lesiones primarias, ganglionares y metastásicas. Tener en cuenta captación adrenal fisiológica variable y falsos positivos por procesos no tumorales; correlacionar focos con TC/RM. Documentar lesiones sospechosas sin captación y limitaciones por tamaño, necrosis, tratamiento, fármacos interferentes o biología tumoral no MIBG-ávida. Si se dispone de comparación, describir cambios con trazador, intervalo, técnica y equipo comparables."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-avid en [localización], con extensión [ ]. Un estudio negativo no excluye tumor neuroendocrino ni enfermedad no MIBG-avid."
+        "text": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-ávido, con focos en [localización] y extensión [ ]. La captación es compatible con tejido que concentra MIBG, pero no establece histología por sí sola. Un estudio negativo no excluye feocromocitoma/paraganglioma/neuroblastoma ni enfermedad metastásica, especialmente en tumores con baja expresión del transportador o ciertos subtipos genéticos; señalar limitaciones por fármacos y técnica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con bioquímica, genética, TC/RM y contexto clínico. Si se contempla terapia con 131I-MIBG, confirmar captación suficiente y elegibilidad en equipo especializado."
+        "text": "Correlacionar con metanefrinas/catecolaminas, genética, TC/RM y contexto clínico-oncológico. Si la sospecha persiste con MIBG negativo o discordante, considerar modalidad funcional alternativa (p. ej., PET de receptores de somatostatina o FDG) según subtipo, genética y pregunta clínica. Para valorar elegibilidad a ¹³¹I-MIBG terapéutico, confirmar avidez y criterios dosimétricos/terapéuticos en equipo especializado; no inferir respuesta terapéutica a partir del estudio diagnóstico aislado."
       }
     },
     "sections": [
@@ -1214,7 +1214,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración de [123I-MIBG] según ficha técnica y protocolo. Registrar actividad, preparación y bloqueo tiroideo cuando corresponda, medicación interferente revisada, intervalo de adquisición (habitualmente alrededor de 24 h), imágenes planares de cuerpo entero y SPECT/TC de regiones de interés.",
+        "placeholder": "Gammagrafía con ¹²³I-MIBG para evaluación de tejido tumoral con transporte noradrenérgico (feocromocitoma/paraganglioma/neuroblastoma) cuando la pregunta clínica lo justifique. Registrar diagnóstico bioquímico, sospecha/localización, genética si disponible, enfermedad conocida, función renal, embarazo/lactancia y estudios anatómicos previos. Revisar fármacos que alteran captación/retención (p. ej., antidepresivos tricíclicos y otros, opioides, simpaticomiméticos/descongestionantes, antipsicóticos, reserpina, labetalol y otros antihipertensivos/calcioantagonistas); documentar exposición y decisión individual coordinada con el médico tratante, sin suspensiones automáticas. Documentar bloqueo tiroideo con yodo estable según ficha técnica/protocolo, actividad, vía y administración lenta conforme al producto. Adquirir habitualmente alrededor de 24 h (rango protocolizado 18–48 h), con imágenes planares anterior/posterior de cuerpo entero o vistas regionales de cabeza/cuello, tórax, abdomen y pelvis; registrar colimador apropiado para ¹²³I, ventana de 159 keV, matriz, duración y micción previa. Añadir SPECT/SPECT-CT de regiones de captación o interés clínico para localización anatómica. No intercambiar protocolo diagnóstico ¹²³I con dosimetría/terapia ¹³¹I-MIBG.",
         "order": 0
       },
       {
@@ -1222,7 +1222,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución fisiológica, focos de captación anómala, localización anatómica, número, tamaño y correlación SPECT/TC. Documentar enfermedad primaria y metastásica, captación relativa y comparación con estudios previos. Señalar limitaciones por lesiones pequeñas o biología MIBG-no ávida.",
+        "placeholder": "Describir biodistribución fisiológica (incluyendo hígado, glándulas salivales, miocardio y excreción urinaria/intestinal según visualización), calidad y focos de captación anómala. Precisar localización anatómica, lateralidad, número, extensión y correlación SPECT/CT; incluir lesiones primarias, ganglionares y metastásicas. Tener en cuenta captación adrenal fisiológica variable y falsos positivos por procesos no tumorales; correlacionar focos con TC/RM. Documentar lesiones sospechosas sin captación y limitaciones por tamaño, necrosis, tratamiento, fármacos interferentes o biología tumoral no MIBG-ávida. Si se dispone de comparación, describir cambios con trazador, intervalo, técnica y equipo comparables.",
         "order": 1
       },
       {
@@ -1230,7 +1230,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-avid en [localización], con extensión [ ]. Un estudio negativo no excluye tumor neuroendocrino ni enfermedad no MIBG-avid.",
+        "placeholder": "Estudio [positivo / negativo / indeterminado] para tejido tumoral MIBG-ávido, con focos en [localización] y extensión [ ]. La captación es compatible con tejido que concentra MIBG, pero no establece histología por sí sola. Un estudio negativo no excluye feocromocitoma/paraganglioma/neuroblastoma ni enfermedad metastásica, especialmente en tumores con baja expresión del transportador o ciertos subtipos genéticos; señalar limitaciones por fármacos y técnica.",
         "order": 2
       },
       {
@@ -1238,14 +1238,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con bioquímica, genética, TC/RM y contexto clínico. Si se contempla terapia con 131I-MIBG, confirmar captación suficiente y elegibilidad en equipo especializado.",
+        "placeholder": "Correlacionar con metanefrinas/catecolaminas, genética, TC/RM y contexto clínico-oncológico. Si la sospecha persiste con MIBG negativo o discordante, considerar modalidad funcional alternativa (p. ej., PET de receptores de somatostatina o FDG) según subtipo, genética y pregunta clínica. Para valorar elegibilidad a ¹³¹I-MIBG terapéutico, confirmar avidez y criterios dosimétricos/terapéuticos en equipo especializado; no inferir respuesta terapéutica a partir del estudio diagnóstico aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
