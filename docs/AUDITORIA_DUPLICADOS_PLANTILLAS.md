@@ -350,3 +350,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Fallot reparada vs Fontan:** mantener separadas. Fallot requiere cuantificación de insuficiencia pulmonar, volúmenes VD, RVOT, ramas pulmonares y lesiones residuales; la plantilla Fontan tiene otra anatomía y hemodinámica.
 - **T2* hierro vs amiloidosis vs sarcoidosis:** mantener tres plantillas. T2* cuantifica susceptibilidad/depósito de hierro con calibración específica; amiloidosis requiere caracterización de infiltración difusa y algoritmo de tipificación extracardíaco; sarcoidosis requiere patrón de lesión/fibrosis y correlación con actividad por FDG-PET. No agruparlas bajo una única plantilla de miocardiopatía infiltrativa.
 - **Defaults ocultos:** retirados de Fontan y Fallot, trasladando los elementos de protocolo/medición a campos editables. No se crean registros adicionales: las cinco entradas son exámenes clínicamente distintos ya existentes.
+
+
+## Triage de agrupaciones y duplicados — Tanda 221
+
+- **Abdomen completo vs abdomen superior:** conservar ambas. La primera cubre de forma sistemática riñones bilaterales y aorta/VCI además de los órganos superiores; la segunda es un examen dirigido a hígado, vesícula/vía biliar, páncreas y bazo. No son duplicados aunque compartan cuatro órganos.
+- **Ecografía de bazo dirigida vs abdomen completo/superior:** conservar separada por pregunta focal, mediciones y caracterización de lesión/vasos hiliares.
+- **Cadera adulta vs DDH infantil:** conservar separadas por anatomía en desarrollo, morfología acetabular Graf y estabilidad dinámica neonatal frente a patología musculotendinosa/bursal/neuromuscular adulta.
+- **Nervio ciático en ecografía adulta de cadera:** se corrige la restricción previa. El parámetro AIUM MSK contempla su evaluación en región posterior; la plantilla la permite si indicada, sin atribuirle capacidad para excluir patología intrapélvica.
+- No se identifican divisiones adicionales ni duplicados que justifiquen incrementar el catálogo.
