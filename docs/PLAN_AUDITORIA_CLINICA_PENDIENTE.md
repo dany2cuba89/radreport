@@ -30,7 +30,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Tanda 81: retiradas plantillas genéricas/obsoletas; corregidas arteriografía pulmonar, discografía, cráneo y tórax.
 - Tanda 82: 16 paraguas históricos CT/MR/NM/PET revisados como inactivos sustituidos.
 - Tanda 83: PET SSTR y 123I-MIBG revisados.
-- Tanda 84: ecografía escrotal, peneana, prostática y de cuello separadas; correcciones de riñón/vejiga, abdomen, rodilla y suprarrenales.
+- Tanda 84: drenajes percutáneos separados por órgano; ecografía escrotal, peneana, prostática y de cuello delimitadas; correcciones de riñón/vejiga, abdomen, rodilla y suprarrenales.
 
 ## Pendientes por UUID
 
