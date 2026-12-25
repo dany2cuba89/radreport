@@ -1685,7 +1685,7 @@
     "id": "4bf1d297-3d74-4e36-aa08-f9c8b053c79f",
     "body_part": "RECTO",
     "version": "1.0",
-    "description": "RM pélvica de estadificación inicial de adenocarcinoma rectal antes de tratamiento neoadyuvante; restadificación/respuesta tiene plantilla dedicada.",
+    "description": "RM pélvica de estadificación primaria de adenocarcinoma rectal antes de tratamiento. No utilizar para restadificación post-neoadyuvante; esta requiere evaluación longitudinal dedicada.",
     "defaults": {},
     "sections": [
       {
@@ -1693,7 +1693,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de recto para estadificación basal: T2 alta resolución 2D en tres planos, con axial perpendicular al eje tumoral y coronal paralelo; resolución en plano <1×1 mm, grosor de corte aproximado 3 mm; T1 gran campo para ganglios pélvicos y DWI/ADC según protocolo. Cobertura desde promontorio hasta periné. Sin bobina endorrectal ni distensión rectal de rutina. Registrar calidad y limitaciones.",
+        "placeholder": "RM de recto para estadificación basal: T2 alta resolución 2D en tres planos, axial perpendicular al eje tumoral y coronal paralelo; resolución en plano <1×1 mm, grosor ≤3 mm; DWI en orientación axial oblicua como complemento a T2. DCE no se recomienda de rutina. Cobertura desde promontorio hasta periné. Sin bobina endorrectal ni distensión rectal de rutina. Registrar calidad y limitaciones.",
         "order": 0
       },
       {
@@ -1701,7 +1701,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor: altura distal (medida desde margen anal y unión anorrectal), longitud, localización circunferencial, morfología y extensión a través de muscular propia (cT); distancia mínima a fascia mesorrectal (MRF; ≤1 mm comprometida), relación con reflexión peritoneal, esfínter/elevador y pared pélvica; EMVI [sí/no]; tumor deposits; ganglios mesorrectales y laterales (tamaño, forma, borde/señal); órganos adyacentes y huesos. Estadio cT/cN solo según hallazgos basales. No incluir respuesta post-neoadyuvante.",
+        "placeholder": "Tumor: composición (sólido/mucinoso/mixto), altura desde unión anorrectal y margen anal, longitud, localización circunferencial, relación con reflexión peritoneal y sigmoid take-off; cT según extensión en pared rectal (T3 por profundidad de extensión extramural; T4a peritoneo; T4b órganos/músculos del suelo pélvico/pared lateral). Describir esfínter externo y elevador por separado; no usar esfínter interno/espacio interesfintérico para cT. Distancia mínima a MRF y localización horaria: MRF+ si ≤1 mm desde tumor, EMVI o nódulo irregular/depósito; ganglio liso cercano no convierte MRF en positiva. EMVI (grado; 3–4 positivo), depósitos tumorales, ganglios mesorrectales y laterales (compartimento, eje corto, morfología; obturadores/ilíacos internos ≥7 mm como criterio de sospecha, considerar morfología en 5–7 mm). Categoría cN a nivel paciente con confianza (cN0/posible cN+/cN+). No informar categoría intermedia MRF amenazada 1–2 mm. No incluir respuesta post-neoadyuvante.",
         "order": 1
       },
       {
@@ -1709,7 +1709,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Adenocarcinoma rectal de novo: [altura/localización], cT [ ], cN [ ], MRF [libre/comprometida ≤1 mm], EMVI [ ], tumor deposits [ ], relación con esfínter/elevador y reflexión peritoneal [ ]. No asignar ycT ni TRG en estudio basal.",
+        "placeholder": "Estadificación basal: localización/altura [ ], longitud [ ], cT [ ], cN [cN0/posible cN+/cN+; confianza], MRF [+/−; distancia y posición], EMVI [grado], depósitos [ ], ganglios laterales [ ], relación con esfínter externo/elevador/reflexión peritoneal [ ]. No asignar ycT ni TRG.",
         "order": 2
       },
       {
@@ -1717,7 +1717,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Discusión en comité colorrectal para estrategia de tratamiento. No prescribir TME/neoadyuvancia por plantilla; la decisión depende de estadio, localización, factores de riesgo y equipo multidisciplinario. Para evaluación post-neoadyuvante utilizar plantilla específica de restadificación.",
+        "placeholder": "Discusión en comité colorrectal para estrategia terapéutica. No prescribir TME/neoadyuvancia por plantilla. Para evaluación tras tratamiento neoadyuvante utilizar protocolo de restadificación y comparar con RM basal.",
         "order": 3
       }
     ],
@@ -1733,7 +1733,7 @@
     "id": "17d55fff-a8a9-451e-bfc4-781fe0308f97",
     "body_part": "RENAL/SUPRARRENAL",
     "version": "1.0",
-    "description": "RM renal dedicada para caracterización de masas sólidas y quísticas; la caracterización de nódulos suprarrenales tiene una plantilla específica separada.",
+    "description": "RM renal dedicada para caracterización de masas sólidas y quísticas. Bosniak v2019 se aplica exclusivamente a masas quísticas completamente caracterizadas con evaluación de realce adecuada; no utilizar para masas sólidas ni para nódulos suprarrenales.",
     "defaults": {},
     "sections": [
       {
@@ -1749,7 +1749,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por riñón: lesión exofítica/endofítica, polo/tercio, tamaño en tres ejes, señal T1/T2, grasa macroscópica/microscópica, realce y patrón, restricción, necrosis/hemorragia, relación con seno/vasos/sistema colector. Para masa quística, describir septos, pared, nódulos y realce; asignar Bosniak v2019 solo si el protocolo permite evaluar realce y la lesión está completamente caracterizada. Vena renal/cava y vía excretora según cobertura. Suprarrenales solo como hallazgo incidental, sin caracterización.",
+        "placeholder": "Por riñón: lesión exofítica/endofítica, polo/tercio, tamaño en tres ejes, señal T1/T2, grasa macroscópica/microscópica, realce y patrón, restricción, necrosis/hemorragia, relación con seno/vasos/sistema colector. Para masa quística, describir septos, pared, nódulos y realce; asignar Bosniak v2019 solo a lesión quística completamente caracterizada con protocolo adecuado y realce evaluable. No asignar Bosniak a masa sólida ni a quiste no caracterizado. Vena renal/cava y vía excretora según cobertura. Suprarrenales solo como hallazgo incidental.",
         "order": 1
       },
       {
@@ -1776,37 +1776,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Rodilla (Simple / Contraste)",
+    "name": "RM de Rodilla sin Contraste Intravenoso",
     "modality": "MR",
     "id": "7128d087-e578-4489-9503-2c182bfe2b6a",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Rodilla (Simple / Contraste)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de rodilla con secuencias T1/T2/PD/STIR en planos sagital, coronal y axial; contraste si indicado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Menisco medial y lateral íntegros, sin rotura. Ligamentos cruzado anterior, cruzado posterior y colaterales conservados. Cartílago articular de grosor normal; sin lesión osteocondral. Hueso subcondral sin edema. Sin derrame articular ni quiste de Baker."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN rodilla: [Normal / Rotura meniscal / Rotura de LCA / Lesión osteocondral / Condromalacia / Artrosis / Quiste de Baker / Derrame]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Traumatología/medicina deportiva. Fisioterapia; artroscopia si rotura meniscal o LCA sintomática."
-      }
-    },
+    "description": "RM convencional de rodilla, habitualmente sin contraste IV. No agrupa artro-RM directa ni estudios poscontraste indicados para preguntas específicas (sinovitis proliferativa, infección o masa), que deben documentarse según protocolo realizado.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de rodilla con bobina dedicada: sagital DP/T2 FS y T1, coronal DP FS/T2 y T1, axial T2/DP FS y T1 con y sin contraste si sospecha de sinovitis, tumor o artritis; secuencia sagital en extensión y axial para rótula, planos específicos para LCA/LCP (sagital/coronal oblicuo) y meniscos; opcional T1 FS posgadolinio.",
+        "placeholder": "RM de rodilla con bobina dedicada, habitualmente sin contraste IV: sagital DP/T2 FS y T1, coronal DP FS/T2 y T1, axial DP/T2 FS; secuencias/planos oblicuos dirigidos a LCA/LCP o estructuras específicas según pregunta. Contraste IV no es rutinario y solo se añade si la indicación lo justifica. Artro-RM directa es procedimiento distinto con contraste intraarticular; no describirla si no se realizó.",
         "order": 0
       },
       {
@@ -1814,7 +1797,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Menisco medial/lateral [íntegro/rotura en asa de cubo/compleja/degenerativa, grado], menisco discoideo [sí/no]; LCA [íntegro/rotura completa, continuidad] y LCP [íntegro/rotura]; ligamentos colaterales medial/lateral [grado]; cartílago femorotibial y patelar [grado Outerbridge] con edema subcondral [sí/no]; rótula [bipartita/condropatía/luxación] y cintilla iliotibial; edema óseo [localización] y contusión [sí/no]; fractura [sí/no]; derrame [leve/moderado], sinovitis proliferativa [realce], cuerpo libre [n], quiste de Baker [sí/no]; pata de ganso y Hoffa [sí/no].",
+        "placeholder": "Menisco medial/lateral [íntegro/rotura y tipo, localización]; LCA/LCP [continuidad/rotura]; colaterales [grado]; cartílago femorotibial/patelar [grado y localización]; hueso subcondral/edema/contusión/fractura [ ]; rótula [morfología, alineación, retináculos]; derrame/sinovitis/cuerpos libres/quiste poplíteo [ ]; tendones y partes blandas [ ]. Describir solo estructuras evaluables.",
         "order": 1
       },
       {
@@ -1822,7 +1805,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rotura [menisco/ligamento] de [estructura] [grado]; lesión osteocondral [grado]; sinovitis/derrame; quiste poplíteo [mm]; sin datos de inestabilidad combinada [no/sí]; artrosis [grado].",
+        "placeholder": "Lesiones meniscales/ligamentarias/condrales [ ], localización y grado [ ]; edema óseo/fractura [ ]; derrame/sinovitis [ ]; otros hallazgos [ ]. No declarar normalidad de estructuras no evaluadas.",
         "order": 2
       },
       {
@@ -1830,7 +1813,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar lesiones meniscales, ligamentarias y osteocondrales con síntomas, edad, mecanismo y estabilidad clínica. No prescribir fisioterapia, reconstrucción de LCA, reparación meniscal ni RM de control a 3–6 meses automáticamente; el manejo corresponde al equipo tratante.",
+        "placeholder": "Correlacionar lesiones con síntomas, edad, mecanismo y estabilidad clínica. No prescribir fisioterapia, reconstrucción de LCA, reparación meniscal ni RM de control automáticamente. Si se requiere artro-RM o contraste IV por pregunta específica, documentar el procedimiento/protocolo realmente realizado.",
         "order": 3
       }
     ],
@@ -1846,32 +1829,15 @@
     "id": "0782d1bd-cde7-412f-8db1-62e2b879c630",
     "body_part": "HIPÓFISIS / SILLA TURCA",
     "version": "1.0",
-    "description": "Evaluación de hipófisis, región selar y paraselar en sospecha de adenoma, lesión quística, hipofisitis, alteración del tallo o seguimiento. Protocolo dinámico según pregunta clínica; no impone fases ni dosis universales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM dedicada de silla turca con cortes finos T1 y T2 sagitales/coronales, antes y después de gadolinio. Añadir adquisición dinámica T1 coronal poscontraste cuando se sospeche microadenoma o la pregunta lo requiera; documentar resolución temporal y cobertura. DWI y secuencias 3D de alta resolución según lesión. Incluir cerebro si la indicación lo requiere. Registrar cirugía, radioterapia, tratamiento médico, laboratorio y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir dimensiones glandulares y altura, contorno, señal, realce homogéneo/heterogéneo y lesión focal con lado, dimensiones y patrón temporal de realce. Tallo: posición, grosor y realce. Neurohipófisis: foco T1 hiperintenso cuando evaluable, sin usar su ausencia aislada como diagnóstico. Evaluar suelo selar, seno cavernoso e invasión con relación a carótidas, extensión supraselar, quiasma, clivus y seno esfenoidal. Para macroadenoma, describir extensión y grado de contacto/encasamiento vascular; Knosp si aplicable y técnicamente evaluable. Diferenciar quiste de Rathke, silla vacía, hipofisitis y otras lesiones según patrón."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Lesión selar [tipo probable, lado, dimensiones], extensión [supraselar/paraselar/infraselar], relación con quiasma y senos cavernosos [ ]. Hallazgos [compatibles/sugestivos/indeterminados] para [ ]. No inferir secreción hormonal ni diagnóstico etiológico definitivo por RM aislada."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con perfil endocrino dirigido a la sospecha clínica y evaluación visual si contacto/compresión quiasmática. Frecuencia de seguimiento según tamaño, función, tratamiento y guías endocrinológicas; no aplicar intervalo único ni umbral automático por tamaño. Derivación multidisciplinaria si compromiso visual, apoplejía o lesión invasiva."
-      }
-    },
+    "description": "RM dedicada de hipófisis, silla turca y región paraselar. Protocolo de alta resolución; contraste y adquisición dinámica se seleccionan según sospecha clínica (p. ej., microadenoma) y no se imponen universalmente.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [hiperprolactinemia / alteración hormonal / defecto campimétrico / lesión selar / seguimiento]. Datos hormonales disponibles [ ]. Cirugía/radioterapia/tratamiento [ ]. T1/T2 finos, dinámica poscontraste [sí/no; resolución temporal], T1 poscontraste, 3D/DWI [ ]. Cobertura [ ]. Calidad [ ].",
+        "placeholder": "Indicación [hiperprolactinemia / alteración hormonal / defecto campimétrico / lesión selar / seguimiento]. Datos hormonales disponibles [ ]. Cirugía/radioterapia/tratamiento [ ]. T1/T2 finos de alta resolución en planos coronal y sagital; T1 poscontraste [sí/no]; dinámica poscontraste [sí/no, resolución temporal] según pregunta; DWI/3D [ ]. Cobertura [ ]. Calidad [ ].",
         "order": 0
       },
       {
@@ -1879,7 +1845,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándula [alto/ancho/AP], contorno/señal [ ], lesión [lado, dimensiones, T1/T2, realce dinámico y tardío]. Tallo [posición/grosor/realce]. Neurohipófisis [ ]. Seno cavernoso [ ], carótidas [ ], Knosp [si evaluable]. Extensión supraselar y quiasma [ ]. Suelo selar/clivus/seno esfenoidal [ ].",
+        "placeholder": "Glándula [alto/ancho/AP], contorno/señal [ ], lesión [lado, dimensiones, T1/T2, patrón de realce y temporalidad si dinámica realizada]. Tallo [posición/grosor/realce]. Neurohipófisis [ ]. Seno cavernoso [ ], carótidas [ ], extensión supraselar y quiasma [ ]. Knosp solo si hay lesión y es técnicamente evaluable. Suelo selar/clivus/seno esfenoidal [ ].",
         "order": 1
       },
       {
@@ -1911,32 +1877,15 @@
     "id": "5864373d-9b66-4fa4-8bf1-ac021cb7d168",
     "body_part": "CAVIDAD NASOSINUSAL",
     "version": "1.0",
-    "description": "RM dirigida a masa nasosinusal, sospecha de neoplasia, extensión perineural/orbitaria/intracraneal o complicación infecciosa. No es el estudio rutinario de primera línea para rinosinusitis no complicada ni sustituye TC para detalle óseo y planificación quirúrgica.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de órbitas/cara/cuello o encéfalo según extensión sospechada. T1, T2 con y sin supresión grasa, DWI/ADC y T1 posgadolinio con supresión grasa en planos finos; cobertura de cavidad nasal, senos afectados, órbitas, base de cráneo y trayectos perineurales pertinentes. Añadir encéfalo si sospecha de complicación intracraneal. Registrar endoscopia, biopsia, cirugía, inmunosupresión y antibióticos. TC complementaria para hueso, erosión y anatomía prequirúrgica cuando proceda."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Contenido sinusal: señal T1/T2, susceptibilidad, difusión y realce mucoso; distinguir secreciones retenidas de tejido sólido realzante. Masa: origen, dimensiones, extensión a cavidad nasal, órbita, base de cráneo, duramadre, espacios profundos y trayectos perineurales; describir remodelación/invasión ósea solo si valorable y recomendar correlación TC. Complicación infecciosa: celulitis/flemón, absceso orbitario/subperióstico, osteomielitis, trombosis venosa o extensión intracraneal según cobertura. No usar DWI aislada para clasificar toda secreción."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Lesión nasosinusal [sitio y dimensiones], componente sólido [ ], extensión [ ], compromiso orbitario/perineural/intracraneal [ ]; o complicación infecciosa [ ]. Diferenciar tumor de secreción retenida cuando el realce y la difusión lo permitan. Limitaciones [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Para enfermedad inflamatoria no complicada, correlación clínica/ORL; TC suele ser preferible para anatomía ósea y planificación endoscópica. Ante masa sospechosa, evaluación endoscópica y biopsia según equipo ORL. Si se sospecha extensión orbitaria/intracraneal o infección complicada, comunicar hallazgos urgentes y correlacionar con TC/estudio cerebral según el caso."
-      }
-    },
+    "description": "RM dirigida a masa nasosinusal, sospecha de neoplasia, extensión perineural/orbitaria/intracraneal o complicación infecciosa. No es estudio rutinario de rinosinusitis no complicada. TC complementaria caracteriza mejor hueso y anatomía prequirúrgica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [masa / sospecha tumoral / extensión perineural / complicación orbitaria-intracraneal / infección complicada]. Endoscopia/biopsia [ ]. Cirugía/tratamiento/inmunosupresión [ ]. T1/T2, T2 FS, DWI/ADC, T1 FS poscontraste [ ]. Cobertura [ ]. Calidad/limitaciones [ ].",
+        "placeholder": "Indicación [masa / sospecha tumoral / extensión perineural / complicación orbitaria-intracraneal / infección complicada]. Endoscopia/biopsia [ ]. Cirugía/tratamiento/inmunosupresión [ ]. T1/T2, T2 FS, DWI/ADC, T1 FS poscontraste según indicación [ ]. Cobertura [cavidad nasal/senos/orbitas/base de cráneo/encéfalo según extensión]. Calidad/limitaciones [ ].",
         "order": 0
       },
       {
@@ -1944,7 +1893,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos y cavidad nasal [ ]. Contenido [T1/T2, difusión, realce]. Masa [origen, dimensiones, componente sólido, realce, ADC]. Órbita [ ], base de cráneo/duramadre [ ], extensión perineural [ ], espacios profundos [ ]. Hueso [correlación TC]. Complicaciones infecciosas [flemón/absceso, localización, difusión, trombosis, extensión].",
+        "placeholder": "Senos y cavidad nasal [ ]. Contenido [T1/T2, difusión, realce]. Masa [origen, dimensiones, componente sólido, realce, ADC]. Órbita [ ], base de cráneo/duramadre [ ], extensión perineural [ ], espacios profundos [ ]. Hueso: describir solo lo valorable en RM y recomendar correlación TC para erosión/remodelación. Complicaciones infecciosas [flemón/absceso, localización, difusión, trombosis, extensión].",
         "order": 1
       },
       {
