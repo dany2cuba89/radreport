@@ -2990,3 +2990,29 @@ def test_tanda_210_pancreas_pelvis_and_prostate_workflows_are_distinct_and_safe(
     assert "pi-qual ≥4" not in active_text
     assert "pi-qual v2 1" in active_text and "precise x" in active_text
     assert all(item["defaults"] == {} for item in (pancreas, pelvic, mapping, diagnostic, surveillance))
+
+
+def test_tanda_211_removes_hidden_defaults_and_updates_rectal_staging():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    reviewed_ids = [
+        "4bf1d297-3d74-4e36-aa08-f9c8b053c79f",
+        "17d55fff-a8a9-451e-bfc4-781fe0308f97",
+        "7128d087-e578-4489-9503-2c182bfe2b6a",
+        "0782d1bd-cde7-412f-8db1-62e2b879c630",
+        "5864373d-9b66-4fa4-8bf1-ac021cb7d168",
+    ]
+    for template_id in reviewed_ids:
+        item = by_id[template_id]
+        assert item["defaults"] == {}
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    rectal = by_id[reviewed_ids[0]]
+    rectal_text = " ".join(section["placeholder"] for section in rectal["sections"]).lower()
+    assert "no se recomienda de rutina" in rectal_text
+    assert "no informar categoría intermedia mrf amenazada 1–2 mm" in rectal_text
+    assert "cN0/posible cN+/cN+" in rectal_text
+
+    knee = by_id[reviewed_ids[2]]
+    assert knee["name"] == "RM de Rodilla sin Contraste Intravenoso"
+    assert "artro-rm directa es procedimiento distinto" in knee["sections"][0]["placeholder"].lower()
+    assert "no prescribir fisioterapia" in knee["sections"][3]["placeholder"].lower()
