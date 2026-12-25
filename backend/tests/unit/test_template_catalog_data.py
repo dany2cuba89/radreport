@@ -2550,3 +2550,32 @@ def test_tanda_195_trauma_screening_incidental_nodule_hrct_and_routine_chest_ct_
     assert "fleischner 2017" in incidental and "no asignar lung-rads" in incidental
     assert "atrapamiento aéreo" in hrct and "series no adquiridas" in hrct
     assert "no es estudio de cribado de baja dosis" in routine and "hrct" in routine
+
+def test_tanda_196_contrast_oncology_peripheral_and_native_aortic_cta_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "af7826a3-bdcb-4386-8167-d1956bbcc918",
+        "9141f885-5762-4b37-84a4-e1e9aef25a50",
+        "5c095ef1-59a4-4d2b-8b91-38ef4571b114",
+        "dd8a2d08-82af-41cc-9a20-1613700bea82",
+        "98e0af4b-721c-4a43-8275-c1b054547599",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    contrast = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    oncology = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    peripheral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    abdominal = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    thoracic = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no excluir tep" in contrast and "fase venosa" in contrast
+    assert "recist 1.1" in oncology and "deauville" in oncology
+    assert "no declarar runoff distal" in peripheral and "revascularización" in peripheral
+    assert "outer-to-outer" in abdominal and "post-evar" in abdominal
+    assert "ecg-gating" in thoracic and "no incluye abdomen/pelvis" in thoracic
