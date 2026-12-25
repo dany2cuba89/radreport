@@ -1578,3 +1578,38 @@ def test_tanda_161_leukocyte_hepatosplenic_and_mibg_scans_follow_tracer_specific
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+
+def test_tanda_162_radioiodine_diagnostic_therapy_and_lutathera_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    diagnostic = by_id["f1a0c007-0001-4000-8000-000000000004"]
+    iodine_therapy = by_id["f1a0c007-0001-4000-8000-000000000005"]
+    prrt = by_id["f1a0c007-0001-4000-8000-000000000006"]
+
+    diagnostic_tech = diagnostic["sections"][0]["placeholder"].lower()
+    diagnostic_recommendations = diagnostic["sections"][3]["placeholder"].lower()
+    assert "riesgo y respuesta" in diagnostic_tech
+    assert "¹²³i / baja actividad de ¹³¹i" in diagnostic_tech
+    assert "no recomendar rastreos diagnósticos seriados de rutina" in diagnostic_recommendations
+    assert "rastreo posterapéutico es un estudio separado" in diagnostic_recommendations
+
+    iodine_tech = iodine_therapy["sections"][0]["placeholder"].lower()
+    iodine_findings = iodine_therapy["sections"][1]["placeholder"].lower()
+    assert "dieta baja en yodo (habitualmente 1–2 semanas)" in iodine_tech
+    assert "no administrar durante embarazo" in iodine_tech
+    assert "actividad realmente administrada" in iodine_findings
+    assert "2–10 días" in iodine_therapy["sections"][3]["placeholder"]
+
+    prrt_tech = prrt["sections"][0]["placeholder"].lower()
+    prrt_findings = prrt["sections"][1]["placeholder"].lower()
+    assert "7,4 gbq cada 8 ± 1 semanas por 4 ciclos" in prrt_tech
+    assert "expresión tumoral suficiente" in prrt_tech
+    assert "30 min antes" in prrt_findings
+    assert "al menos 3 h después" in prrt_findings
+    assert "no inferir respuesta" in prrt["sections"][2]["placeholder"].lower()
+
+    for item in (diagnostic, iodine_therapy, prrt):
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
