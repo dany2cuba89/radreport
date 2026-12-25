@@ -556,3 +556,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **SIS vs HyCoSy:** mantener separadas. SIS distiende y caracteriza cavidad endometrial con salina; HyCoSy utiliza contraste para documentar paso tubárico y permeabilidad. La SIS no demuestra permeabilidad y HyCoSy puede incluir una fase SIS adicional sin convertir ambos procedimientos en una única plantilla.
 - **MES TCD vs TCD de shunt derecha-izquierda vs vasoespasmo:** mantener separados. MES espontáneas se cuentan durante monitorización prolongada de un vaso; shunt requiere contraste agitado y maniobra de Valsalva; vasoespasmo requiere velocidades/índices seriados y contexto de HSA.
 - No crear variantes por duración, contraste o número de espacios examinados; son parámetros del mismo procedimiento y se documentan en técnica/hallazgos.
+
+
+## Triage de agrupaciones y duplicados — Tanda 237
+
+- **Nervio sural vs nervio fibular superficial:** mantener separados por territorio sensitivo y trayecto anatómico; ambos pueden comunicarse/variar, por lo que el informe documenta ramas y variantes sin fusionar.
+- **Nervio safeno/infrapatelar vs nervio femoral/para vasto medial:** mantener separado; la rama infrapatelar es variable y su lesión posquirúrgica tiene pregunta/territorio propio.
+- **SIS vs HyCoSy:** mantener separadas. SIS distiende la cavidad endometrial para pólipos/miomas/sinequias/nicho; HyCoSy utiliza contraste y observa tránsito tubárico/derrame peritoneal. SIS no informa permeabilidad.
+- **MES espontáneas vs prueba de shunt derecha-izquierda con microburbujas:** mantener separadas. MES monitoriza eventos espontáneos en vaso/tiempo definidos; shunt requiere contraste agitado y maniobra provocadora, y cuantifica paso de microburbujas.
+- No se justifican splits ni fusiones adicionales.
