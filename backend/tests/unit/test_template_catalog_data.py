@@ -2356,7 +2356,7 @@ def test_tanda_187_aortoiliac_portal_and_biliary_interventions_remain_distinct()
     exchange = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
     assert "alternativas consideradas" in ptbd and "no asumir stent" in ptbd
     assert "catéter de drenaje" in stent and "infección biliar activa" in stent
-    assert "no declarar limpieza completa" in stones and "alternativa seleccionada" in stones
+    assert "no declarar aclaramiento completo" in stones and "alternativa seleccionada" in stones
     assert "catéter preexistente" in exchange and "nueva punción" in exchange
 
 
@@ -2398,5 +2398,5 @@ def test_tanda_189_abdominal_ct_protocols_are_distinct_and_phase_limited():
     assert "sin contraste iv" in stone and "no concluir ausencia de lesión visceral" in stone
     assert "una fase seleccionada" in single and "no inferir lavado" in single
     assert "li-rads solo si" in liver and "fase portal y tardía" in liver
-    assert "fase pancreática" in pancreas and "relación vascular" in pancreas
+    assert "fase pancreática" in pancreas and "arteria mesentérica superior" in pancreas
     assert "bosniak solo" in renal and "fase corticomedular" in renal
