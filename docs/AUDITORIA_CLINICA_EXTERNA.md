@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 555 UUID; 555 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–101. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 557 UUID; 557 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–102. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2766,3 +2766,27 @@ La plantilla torácica agrupaba aneurisma/síndrome aórtico espontáneo con les
 Se protege la separación entre la plantilla de aorta nativa y la de trauma, y se verifican los descriptores de lesión intimal, istmo, pseudoaneurisma, extravasación y hematoma mediastínico.
 
 **Límites:** la cobertura y la decisión entre CTA selectiva y CT de trauma corporal dependen de mecanismo, estabilidad y evaluación clínica. La plantilla no sustituye el protocolo de trauma ni clasifica lesiones si los hallazgos no permiten hacerlo.
+
+
+## Tanda 102 — separación de cavernosometría y cavernosografía
+
+La plantilla «Cavernosografía y/o Cavernosometría» agrupaba dos componentes que responden preguntas diferentes: cavernosometría mide la respuesta funcional mediante presión intracavernosa y flujo; cavernosografía documenta anatómicamente el drenaje venoso y posibles sitios de fuga. Se conservan tres opciones diferenciadas: cada procedimiento por separado y el DICC combinado cuando ambos se realizan en la misma sesión.
+
+### Plantillas resultantes
+
+- `de928483-be4b-4be0-a667-39589f5b3306` — DICC combinado: registra por separado parámetros funcionales y hallazgos anatómicos.
+- `f1a0c005-0001-4000-8000-000000000001` — Cavernosometría dinámica: presión intracavernosa, flujo para inducir/mantener rigidez y decaimiento de presión; no presupone venografía.
+- `f1a0c005-0001-4000-8000-000000000002` — Cavernosografía dinámica: opacificación y localización de drenaje/fuga; no presupone medición manométrica.
+
+### Fuentes externas cotejadas
+
+1. **American Urological Association — Erectile Dysfunction Guideline.** Describe cavernosometría como medición de presión intracavernosa y cavernosografía como administración de contraste radiopaco para localizar áreas de fuga; habitualmente se combinan, pero son componentes diferenciables. https://www.auanet.org/guidelines-and-quality/guidelines/erectile-dysfunction-(ed)-guideline
+2. **European Association of Urology — Sexual and Reproductive Health, Management of Erectile Dysfunction.** Señala que la cavernosometría/cavernosografía dinámica son pruebas poco frecuentes y de uso selectivo; no deben proponerse como pruebas rutinarias ni convertir sus resultados en indicaciones terapéuticas automáticas. https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/management-of-erectile-dysfunction
+3. **International Continence Society — DICC terminology (2022).** Define DICC como evaluación combinada de presión intracavernosa y evaluación radiológica del flujo sanguíneo peneano, reservada a escenarios selectos. https://ics.org/glossary/investigation/dynamicinfusioncavernosometryandcavernosographydicc
+4. **Percutaneous Treatment of Venous Erectile Dysfunction (2021).** Describe el papel anatómico de la cavernosografía y el papel funcional de la cavernosometría, y la selección tras evaluación Doppler en casos considerados para tratamiento endovascular. https://pmc.ncbi.nlm.nih.gov/articles/PMC7884342/
+
+### Pruebas añadidas
+
+Se verifica que los dos procedimientos individuales no mezclen campos manométricos y venográficos, que exista una plantilla DICC combinada y que no se incluyan umbrales o tratamientos automáticos.
+
+**Límites:** las pruebas son invasivas y de uso especializado; los parámetros dependen del protocolo validado local. La revisión no recomienda su uso rutinario ni determina elegibilidad para intervención.
