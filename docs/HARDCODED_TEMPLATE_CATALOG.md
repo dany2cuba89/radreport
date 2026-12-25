@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-Estado de la rama `feat/hardcoded-radiology-catalog`: **525 definiciones**, de las cuales **378 están activas** y **147 inactivas**. El catálogo conserva UUID históricos; los registros inactivos no aparecen en el selector de nuevos estudios, pero siguen disponibles para resolver informes anteriores. Las plantillas oficiales son contenido versionado en código, no filas SQL.
+Estado de la rama `feat/hardcoded-radiology-catalog` tras la Tanda 112: **567 definiciones**, de las cuales **410 están activas** y **157 inactivas**. El catálogo conserva UUID históricos; los registros inactivos no aparecen en el selector de nuevos estudios, pero siguen disponibles para resolver informes anteriores. Las plantillas oficiales son contenido versionado en código, no filas SQL.
 
 La aplicación carga los JSON al iniciar. La validación no depende de un total fijo de plantillas: comprueba que el catálogo exista, que los UUID sean únicos y que cada registro mantenga cuatro secciones. Así, las tandas futuras pueden ampliar el catálogo sin dejar obsoleto el cargador.
 
@@ -54,8 +54,7 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 ## Estado de auditoría clínica
 
 La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-En la última actualización de la PR, 355 UUID únicos aparecen en la documentación de revisión individual y quedan 160 de 515 por cotejar. El contador representa UUID con
-mención individual en la auditoría, no número de ediciones ni una certificación global.
+En la última actualización de la PR (Tanda 112), 567 UUID únicos aparecen en la documentación de revisión individual y quedan 0 UUID pendientes de cotejo documental. Esto no significa que la auditoría semántica integral de las 410 plantillas activas esté concluida; esa revisión continúa. El contador representa UUID con mención individual en la auditoría, no número de ediciones ni una certificación global.
 La integración en código no equivale a validación clínica.
 
 Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
