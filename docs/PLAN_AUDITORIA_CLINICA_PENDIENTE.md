@@ -1154,3 +1154,11 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - No se crean registros adicionales. Validación final/liberación clínica siguen pendientes.
 - Fuentes: AIUM MSK 2023 (https://onlinelibrary.wiley.com/doi/10.1002/jum.16228); Washington Groin Hernia Protocol 2024 (https://depts.washington.edu/usrad/wordpress/wp-content/uploads/2024/04/Hernia-Protocol-3.2024-1.pdf); ASH SCD Cerebrovascular Guideline 2020 (https://ashpublications.org/bloodadvances/article/4/8/1554/454384/); AHA/ASA Primary Stroke Prevention 2024 (https://www.ahajournals.org/doi/10.1161/STR.0000000000000475).
 - No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+
+### Tanda 242 — limpieza global de defaults heredados (2026-12-25)
+- El barrido estático global encontró **152 objetos `defaults` no vacíos** que persistían fuera de US: **116 CR, 33 NM y 3 PT**. Los 152 se vaciaron (`defaults: {}`); las secciones ya tenían placeholders específicos, cuatro secciones requeridas, `default_text` vacío y no requerían copiar esos textos a nuevos hallazgos.
+- Verificación global posterior: **430 plantillas activas**, **430 UUID únicos**, cuatro secciones en cada plantilla, placeholders no vacíos, `defaults` vacíos y `default_text` vacío. La fila de auditoría consolidada T229 se conserva por trazabilidad; por eso hay **431 filas de auditoría** para 430 plantillas activas.
+- Segunda pasada: **431/431 filas revisadas**, **0 pendientes**. Validación final clínica: **0 aprobadas**; todas siguen pendientes de validación final independiente y no se liberan automáticamente.
+- Se añadió una aserción global al test de catálogo para impedir que vuelvan a introducirse `defaults` o `default_text` en cualquier modalidad.
+- Este cierre es limpieza de valores precargados, no aprobación clínica ni sustituto de revisión por especialistas. No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
