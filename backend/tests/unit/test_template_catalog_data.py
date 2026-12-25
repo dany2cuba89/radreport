@@ -45,6 +45,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
         assert [section.get("order") for section in sections] == [0, 1, 2, 3], context
         assert [section.get("required") for section in sections] == [True, True, True, False], context
         assert item.get("defaults", {}) == {}, context
+        assert all(not (section.get("default_text") or "").strip() for section in sections), context
         assert all((section.get("placeholder") or "").strip() for section in sections), context
         assert all(not (section.get("default_text") or "").strip() for section in sections), context
 
