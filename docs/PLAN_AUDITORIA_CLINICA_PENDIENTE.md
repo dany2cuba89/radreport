@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 117 (separación de enema de contraste único y doble contraste).
+Última actualización: Tanda 117 (separación de radiografía lumbar estática y dinámica de flexión-extensión).
 
 ## Estado global verificado desde los ocho JSON
 
