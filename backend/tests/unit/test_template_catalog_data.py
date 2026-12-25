@@ -230,3 +230,46 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
 
+def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "2c6e5d2c-a0ed-45fe-99b7-fe5ae6a61ca9",
+        "d4ee5551-c158-4958-8cc6-725ecf0200ce",
+        "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
+        "619a4de5-eac0-4674-8049-41e6819f102a",
+        "41744b66-d5f1-4152-a7b0-2b18bcdcf5a8",
+        "404ba098-fbe4-4168-9ff7-f87e746b17d1",
+        "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
+        "67323a6b-6fc2-483b-8174-d6966cff554d",
+        "09ec57ae-3d1c-4035-b992-0630996ca8f1",
+        "8427e723-1925-4a85-aad6-5ed42a56ad34",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    mastoid = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    assert "limitado" in by_id[ids[0]]["description"].lower()
+    assert "no afirmar integridad" in mastoid
+    myelo = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    assert "no describir mielografía si no se administró" in myelo
+    spectral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    assert "mapas de yodo" in spectral and "hemorragia" in spectral
+    neck = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    assert "no declarar permeabilidad vascular" in neck
+    mediastinum = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no asignar histología" in mediastinum
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
+    assert "no declarar órganos pélvicos normales" in pelvis
+    sella = " ".join(s["placeholder"] for s in by_id[ids[6]]["sections"]).lower()
+    assert "no diagnosticar microadenoma" in sella
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[7]]["sections"]).lower()
+    assert "no concluir ausencia de taponamiento" in trauma
+    lung = " ".join(s["placeholder"] for s in by_id[ids[8]]["sections"]).lower()
+    assert "lung-rads v2026" in by_id[ids[8]]["description"].lower()
+    assert "estudio es incompleto" in lung
+    chest = " ".join(s["placeholder"] for s in by_id[ids[9]]["sections"]).lower()
+    assert "no inferir permeabilidad vascular" in chest
+
