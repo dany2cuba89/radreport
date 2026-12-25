@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 81):** auditoría en curso. Hay 424 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 98 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes.
+**Estado global (24-12-2026, tras Tanda 82):** auditoría en curso. Hay 440 UUID del catálogo con revisión individual documentada, de 522 definiciones; quedan 82 por cotejar individualmente. Se excluyen referencias UUID presentes solo en URLs de fuentes.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2168,3 +2168,42 @@ La revisión CR identificó una serie abdominal redundante, una plantilla genér
 6. **Lumbar Provocative Discography — StatPearls (2025).** Reserva la discografía a pacientes seleccionados cuando el resultado vaya a cambiar decisiones; describe necesidad de concordancia con el dolor habitual y limitaciones/riesgos. https://www.ncbi.nlm.nih.gov/books/NBK572119/
 
 **Límites:** la retirada de broncografía no elimina registros históricos. La plantilla de arteriografía pulmonar no se ofrece como primera línea para TEP. La discografía no se convierte en recomendación automática de cirugía. La radiografía de cráneo no se usa para descartar hemorragia intracraneal.
+
+
+## Tanda 82 — Revisión de paraguas históricos inactivos CT/MR/NM/PET
+
+Se cotejaron UUID históricos que seguían pendientes en el inventario, pero ya estaban inactivos y habían sido sustituidos por protocolos dedicados. La revisión confirma que no deben reactivarse ni utilizarse como selector genérico: mezclaban adquisiciones, fases, secuencias o radiofármacos con objetivos incompatibles.
+
+### CT — 4 UUID históricos
+
+- `2e1bdbd9-3c54-4d71-8d29-cee00f61493d`: TAC abdomen que mezclaba simple, trifásico, enterografía, urografía, angiografía visceral/renal, suprarrenales y PET/CT. Se conserva inactivo; reemplazado por TC abdominal y protocolos de órgano/indicación.
+- `8e259d95-0f29-4d07-a41e-77f1af325006`: angio-TC que mezclaba coronarias, aorta, arterias pulmonares, score calcio y FEVI. Se conserva inactivo; reemplazado por protocolos coronarios, aórticos y pulmonares específicos.
+- `6c5dea9a-603c-4269-b3f0-18756a58724c`: TAC craneofacial que mezclaba cerebro, macizo facial, órbitas, silla turca, mastoides, senos y base de cráneo. Se conserva inactivo; reemplazado por protocolos anatómicos específicos.
+- `ac1b1dc1-e87e-4ee3-9285-3567ce85e355`: TAC tórax que mezclaba simple, alta resolución, contraste, angiografía, nódulo, pesquisa y enterografía. Se conserva inactivo; reemplazado por TC de tórax, HRCT, CTPA y protocolos de nódulo según indicación.
+
+### MR — 5 UUID históricos
+
+- `dd86589d-41c8-456d-a7e1-405b201c1d76`: RM abdominal que mezclaba LI-RADS, MRCP/IPMN, renal, suprarrenal y vascular.
+- `31416d8f-7426-414d-964d-21a809bdc650`: RM articular que mezclaba hombro, codo, muñeca, cadera, rodilla, tobillo, pie y ATM.
+- `2c061615-4618-49de-82c2-a0aed294b6cf`: RM cerebral que mezclaba difusión/perfusión, espectroscopia, angio-RM/venografía, flujo de LCR, neurografía, epilepsia y esclerosis múltiple.
+- `687d9aac-06be-4def-a60a-94651f3d45ba`: RM de columna que mezclaba segmentos cervical, dorsal, lumbar, total y craneocervical.
+- `383bc749-ab02-415c-b595-e480ba5a1da3`: RM pélvica que mezclaba protocolos ginecológico, rectal y urológico.
+  
+Todos se mantienen inactivos; se reemplazaron por protocolos de órgano, articulación, segmento y pregunta clínica, con secuencias y criterios de interpretación propios.
+
+### NM — 5 UUID históricos
+
+- `a12ffdc1-a2a5-465f-b488-49569ce0474a`: perfusión miocárdica SPECT combinada con ventriculografía nuclear; adquisiciones y cuantificación no intercambiables.
+- `b16f5268-a194-4e4f-a602-acb795c78bbd` y `b5de0579-d2f3-4194-a538-f8b6e6628a81`: paraguas gastrointestinal que mezclaban vaciamiento, tránsito, reflujo, Meckel y sangrado.
+- `3c600ce3-e157-43ed-889e-254aaebdeb51` y `f787d7b5-7b2d-4ed5-919f-bf1ae76b3193`: plantillas renales que mezclaban renograma diurético, captopril y DMSA cortical, con radiofármacos, tiempos y objetivos distintos.
+  
+Se conservan inactivas; las pruebas de perfusión, ventriculografía, vaciamiento gástrico, sangrado/Meckel, renograma diurético/captopril y DMSA se informan con protocolos separados.
+
+### PT — 2 UUID históricos
+
+- `90f4cf82-3752-46de-a836-f384efc72c4f`: PET/CT paraguas que mezclaba FDG con radiofármacos específicos.
+- `57fd8eb9-857d-4840-87c2-b411663dd6b9`: PET/CT que agrupaba PSMA, DOTATATE y FAPI con biodistribución y criterios de captación incompatibles.
+  
+Se conservan inactivos; se mantienen plantillas específicas por radiofármaco e indicación. No se intercambian biodistribución, escalas ni criterios de interpretación.
+
+**Resultado:** los 16 UUID históricos quedan revisados como registros inactivos sustituidos; no se reactivaron ni se alteraron los informes históricos. La revisión se apoya en los parámetros ACR por región/modalidad y en los protocolos SNMMI/EANM específicos de cada radiofármaco ya referenciados en las tandas correspondientes.
