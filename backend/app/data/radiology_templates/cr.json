@@ -2804,7 +2804,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía dirigida de ambas articulaciones AC o lado sintomático; AP erecta y Zanca (haz 10–15° cefálico) cuando se requiera valorar separación. Añadir axilar/axial o Alexander/cross-body si se sospecha desplazamiento posterior o inestabilidad horizontal. Comparación bilateral solo si aporta; vistas con carga/estrés no rutinarias y solo si solicitadas. Registrar proyecciones realmente adquiridas y limitaciones."
+        "text": "Radiografía dirigida de ambas articulaciones AC o lado sintomático; AP erecta y Zanca (haz 10–15° cefálico) cuando se requiera valorar separación. Añadir axilar/axial o Alexander/cross-body si se sospecha desplazamiento posterior o inestabilidad horizontal. Comparación bilateral solo si aporta; vistas con carga/estrés no rutinarias y solo si solicitadas. Registrar proyecciones realmente adquiridas y limitaciones. No incluir proyección Serendipity, reservada a la articulación esternoclavicular."
       },
       "Hallazgos": {
         "required": true,
@@ -2825,7 +2825,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía dirigida de ambas articulaciones AC o lado sintomático; AP erecta y Zanca (haz 10–15° cefálico) cuando se requiera valorar separación. Añadir axilar/axial o Alexander/cross-body si se sospecha desplazamiento posterior o inestabilidad horizontal. Comparación bilateral solo si aporta; vistas con carga/estrés no rutinarias y solo si solicitadas. Registrar proyecciones realmente adquiridas y limitaciones.",
+        "placeholder": "Radiografía dirigida de ambas articulaciones AC o lado sintomático; AP erecta y Zanca (haz 10–15° cefálico) cuando se requiera valorar separación. Añadir axilar/axial o Alexander/cross-body si se sospecha desplazamiento posterior o inestabilidad horizontal. Comparación bilateral solo si aporta; vistas con carga/estrés no rutinarias y solo si solicitadas. Registrar proyecciones realmente adquiridas y limitaciones. No incluir proyección Serendipity, reservada a la articulación esternoclavicular.",
         "order": 0
       },
       {
@@ -4303,7 +4303,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vértices pulmonares y regiones subclaviculares bilaterales: opacidad, nódulo, cavitación, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparar lados y estudios previos. Verificar desplazamiento de clavículas por encima de los ápices. No utilizar esta proyección aislada para valorar bases, silueta cardíaca o mediastino global."
+        "text": "Vértices pulmonares y regiones subclaviculares bilaterales: opacidad, nódulo, cavitación, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparar lados y estudios previos. Verificar desplazamiento de clavículas por encima de los ápices. No utilizar esta proyección aislada para valorar bases, silueta cardíaca o mediastino global. No valorar bases pulmonares con esta proyección apical."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -4328,7 +4328,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vértices pulmonares y regiones subclaviculares bilaterales: opacidad, nódulo, cavitación, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparar lados y estudios previos. Verificar desplazamiento de clavículas por encima de los ápices. No utilizar esta proyección aislada para valorar bases, silueta cardíaca o mediastino global.",
+        "placeholder": "Vértices pulmonares y regiones subclaviculares bilaterales: opacidad, nódulo, cavitación, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparar lados y estudios previos. Verificar desplazamiento de clavículas por encima de los ápices. No utilizar esta proyección aislada para valorar bases, silueta cardíaca o mediastino global. No valorar bases pulmonares con esta proyección apical.",
         "order": 1
       },
       {
