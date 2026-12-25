@@ -4686,7 +4686,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VD: VTD/VTS indexados, FE [ ]; anomalías regionales (acinesia/discinesia/abombamiento) y localización [ ]. VI: VTD/VTS indexados, FE, motilidad [ ]. LGE VI: patrón/segmentos/extensión [ ]; LGE VD solo si evaluable [ ]. Aneurismas/trombo [ ]. Grasa miocárdica solo si inequívoca y con cautela; no es criterio aislado.",
+        "placeholder": "VD: VTD/VTS indexados y FE usando nomogramas validados por edad, sexo y superficie corporal [ ]; anomalías regionales (acinesia/discinesia/abombamiento) con localización y planos ortogonales [ ]. Describir dilatación/disfunción global y si coexisten con anomalía regional; no inferir criterio mayor Padua por alteración regional aislada. VI: VTD/VTS indexados, FE y motilidad [ ]. LGE VI: patrón en estría subepicárdico/midwall, segmentos bull's-eye y extensión [ ]; excluir realce de unión septal aislado como criterio de miocardiopatía arritmogénica. LGE VD solo si técnicamente evaluable [ ]. Aneurismas/trombo [ ]. Grasa miocárdica solo si inequívoca y con cautela; no es criterio aislado.",
         "order": 1
       },
       {
@@ -4694,7 +4694,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos morfofuncionales del VD [ ]; función VI [ ]; afectación tisular/VI [ ]; limitaciones [ ]. Correlación necesaria con criterios diagnósticos, ECG, arritmias y antecedentes; no diagnosticar por grasa aislada.",
+        "placeholder": "Hallazgos morfofuncionales VD [ ]; criterios estructurales LGE VD/VI [ ]; función VI [ ]; afectación tisular [ ]; limitaciones [ ]. La clasificación diagnóstica requiere integración multiparamétrica de criterios Padua (imagen, ECG, arritmias, familia/genética); no diagnosticar por grasa aislada ni por volumen/FE fuera de nomogramas apropiados.",
         "order": 2
       },
       {
@@ -4856,7 +4856,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, etiología y carga transfusional/quelación [ ]. Campo magnético [preferir 1,5 T para T2*], fabricante/secuencia y calidad [ ]. Adquirir multi-eco GRE T2* (preferiblemente dark-blood si disponible), documentar número/espaciado de ecos y TE; ROI en septo interventricular de corte eje corto medio, evitando sangre, artefactos y bordes. Registrar método de ajuste/curva y si se realizó T2* hepático separado.",
+        "placeholder": "Indicación, etiología y carga transfusional/quelación [ ]. Campo magnético [1,5 T o 3 T con secuencia/protocolo validado para ese campo], fabricante/secuencia y calidad [ ]. Adquirir multi-eco GRE T2* (preferiblemente dark-blood si disponible), documentar número/espaciado de ecos y TE; ROI en septo interventricular de corte eje corto medio, evitando sangre, artefactos y bordes. Registrar método de ajuste/curva y si se realizó T2* hepático separado.",
         "order": 0
       },
       {
@@ -4864,7 +4864,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Miocardio septal: T2* [ms], R2* [s⁻¹] si calculado, localización/ROI y calidad de ajuste [ ]. Indicar si la medida es interpretable; describir artefacto, pérdida severa de señal o fitting no fiable. Interpretar respecto al campo magnético y rangos/umbrales validados para equipo, secuencia y método; no aplicar umbrales de 1,5 T a 3 T. VI: VTD/VTS indexados, FE y masa; VD: VTD/VTS indexados y FE; aurícula izquierda/áreas [ ]. T1 nativo solo si adquirido. T2* hepático y concentración hepática de hierro únicamente si se adquirió protocolo validado específico.",
+        "placeholder": "Miocardio septal: T2* [ms], R2* [s⁻¹] si calculado, localización/ROI y calidad de ajuste [ ]. Indicar si la medida es interpretable; describir artefacto, pérdida severa de señal o fitting no fiable. Interpretar respecto al campo magnético y rangos/umbrales validados para equipo, secuencia y método; usar únicamente valores de referencia y umbrales validados para el campo, secuencia y método; no trasladar directamente los umbrales de 1,5 T a 3 T. VI: VTD/VTS indexados, FE y masa; VD: VTD/VTS indexados y FE; aurícula izquierda/áreas [ ]. T1 nativo solo si adquirido. T2* hepático y concentración hepática de hierro únicamente si se adquirió protocolo validado específico.",
         "order": 1
       },
       {
@@ -4872,7 +4872,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuantificación T2* miocárdica [normal/disminuida/no interpretable] con valor y campo [ ]; función VI/VD [ ]; correlación con sobrecarga férrica [ ]. No convertir T2* a concentración tisular ni asignar grado de riesgo con ecuación/umbral no validado para campo y secuencia empleados.",
+        "placeholder": "Cuantificación T2* miocárdica [normal/disminuida/no interpretable] con valor y campo [ ]; función VI/VD [ ]; correlación con sobrecarga férrica [ ]. La conversión a concentración tisular o la asignación de grado de sobrecarga/riesgo solo procede con ecuación y umbrales validados para el campo y secuencia empleados.",
         "order": 2
       },
       {
