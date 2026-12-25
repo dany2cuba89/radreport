@@ -3323,4 +3323,4 @@ def test_tanda_221_abdominal_splenic_and_hip_ultrasound_templates_have_no_hidden
     assert "no usar índice de área fijo universal" in spleen_text
     assert "nervio ciático en segmento evaluado" in adult_text
     assert "plano coronal estándar" in infant_text
-    assert "no estrés en arnés/férula" in infant_text
+    assert "estrés rutinario en arnés/férula" in infant_text
