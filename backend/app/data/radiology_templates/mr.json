@@ -2953,11 +2953,11 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM cardíaca sincronizada con ECG: cine SSFP en ejes estándar y stack de eje corto para volúmenes/función; realce tardío con gadolinio (LGE) tras intervalo apropiado. Incluir T1/T2 mapping u otras secuencias solo si adquiridas. Registrar contraste, calidad y limitaciones."
+        "text": "RM cardíaca sincronizada con ECG: cine SSFP en ejes estándar y stack de eje corto para volúmenes/función; realce tardío con gadolinio (LGE) tras intervalo apropiado. Incluir T1/T2 mapping u otras secuencias solo si adquiridas. Registrar contraste, calidad y limitaciones. Indicación [infarto agudo/antiguo, síndrome coronario, disfunción ventricular, viabilidad, seguimiento]. Registrar fecha de inicio del evento y tiempo desde infarto/revascularización hasta RM; tipo/territorio de revascularización y estado de injertos si conocido. "
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventrículos: volúmenes telediastólico/ telesistólico indexados, FEVI/FEVD, masa y motilidad segmentaria. LGE: presencia, patrón isquémico/no isquémico, localización por segmentos AHA, extensión y transmuralidad; microvascular obstruction o trombo si evaluables. Describir edema/hemorragia intramiocárdica solo si secuencias apropiadas adquiridas. No inferir viabilidad a partir de perfusión no realizada."
+        "text": "Ventrículos: volúmenes telediastólico/ telesistólico indexados, FEVI/FEVD, masa y motilidad segmentaria. LGE: presencia, patrón isquémico/no isquémico, localización por segmentos AHA, extensión y transmuralidad; microvascular obstruction o trombo si evaluables. Describir edema/hemorragia intramiocárdica solo si secuencias apropiadas adquiridas. No inferir viabilidad a partir de perfusión no realizada. Cuantificar LGE por segmento AHA y transmuralidad en categorías 0, ≤25%, 26–50%, 51–75% y 76–100% cuando sea fiable; describir patrón subendocárdico/transmural territorial compatible con isquemia frente a patrón no isquémico. Relacionar LGE con grosor parietal y motilidad; si se adquirió dobutamina a baja dosis, informar reserva contráctil como cambio de engrosamiento/motilidad. "
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -2974,7 +2974,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cardíaca sincronizada con ECG: cine SSFP en ejes estándar y stack de eje corto para volúmenes/función; realce tardío con gadolinio (LGE) tras intervalo apropiado. Incluir T1/T2 mapping u otras secuencias solo si adquiridas. Registrar contraste, calidad y limitaciones.",
+        "placeholder": "RM cardíaca sincronizada con ECG: cine SSFP en ejes estándar y stack de eje corto para volúmenes/función; realce tardío con gadolinio (LGE) tras intervalo apropiado. Incluir T1/T2 mapping u otras secuencias solo si adquiridas. Registrar contraste, calidad y limitaciones. Indicación [infarto agudo/antiguo, síndrome coronario, disfunción ventricular, viabilidad, seguimiento]. Registrar fecha de inicio del evento y tiempo desde infarto/revascularización hasta RM; tipo/territorio de revascularización y estado de injertos si conocido. ",
         "order": 0
       },
       {
@@ -2982,7 +2982,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventrículos: volúmenes telediastólico/ telesistólico indexados, FEVI/FEVD, masa y motilidad segmentaria. LGE: presencia, patrón isquémico/no isquémico, localización por segmentos AHA, extensión y transmuralidad; microvascular obstruction o trombo si evaluables. Describir edema/hemorragia intramiocárdica solo si secuencias apropiadas adquiridas. No inferir viabilidad a partir de perfusión no realizada.",
+        "placeholder": "Ventrículos: volúmenes telediastólico/ telesistólico indexados, FEVI/FEVD, masa y motilidad segmentaria. LGE: presencia, patrón isquémico/no isquémico, localización por segmentos AHA, extensión y transmuralidad; microvascular obstruction o trombo si evaluables. Describir edema/hemorragia intramiocárdica solo si secuencias apropiadas adquiridas. No inferir viabilidad a partir de perfusión no realizada. Cuantificar LGE por segmento AHA y transmuralidad en categorías 0, ≤25%, 26–50%, 51–75% y 76–100% cuando sea fiable; describir patrón subendocárdico/transmural territorial compatible con isquemia frente a patrón no isquémico. Relacionar LGE con grosor parietal y motilidad; si se adquirió dobutamina a baja dosis, informar reserva contráctil como cambio de engrosamiento/motilidad. ",
         "order": 1
       },
       {
@@ -3018,11 +3018,11 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM cardíaca sincronizada con ECG. Cine en ejes estándar y stack de eje corto. Perfusión de primer paso durante estrés farmacológico (agente, dosis y respuesta) con gadolinio; perfusión de reposo solo si adquirida. Registrar preparación y factores que alteren respuesta vasodilatadora (cafeína/metilxantinas), presión arterial, frecuencia, síntomas, ECG, interrupción y reversión farmacológica. Añadir LGE, mapping o cuantificación de flujo solo si se realizaron. Documentar campo, secuencia, resolución y artefactos."
+        "text": "RM cardíaca sincronizada con ECG. Cine en ejes estándar y stack de eje corto. Perfusión de primer paso durante estrés farmacológico (agente, dosis y respuesta) con gadolinio; perfusión de reposo solo si adquirida. Registrar preparación y factores que alteren respuesta vasodilatadora (cafeína/metilxantinas), presión arterial, frecuencia, síntomas, ECG, interrupción y reversión farmacológica. Añadir LGE, mapping o cuantificación de flujo solo si se realizaron. Documentar campo, secuencia, resolución y artefactos. Registrar presión arterial, frecuencia cardíaca, ritmo/ECG y síntomas antes, durante el estrés, en pico y recuperación; fármaco/infusión/dosis, respuesta, objetivo alcanzado, interrupción, aminofilina u otra reversión y eventos adversos. Registrar cafeína/metilxantinas y preparación cuando corresponda. "
       },
       "Hallazgos": {
         "required": true,
-        "text": "Función/volúmenes ventriculares y motilidad regional. Perfusión por segmentos AHA: localización, extensión, intensidad y persistencia del defecto; distinguir defecto subendocárdico territorial de artefacto de banda oscura, movimiento o susceptibilidad. Comparar estrés/reposo solo cuando ambos estén disponibles. LGE (si adquirido) como hallazgo tisular separado. Si cuantitativa, informar flujo miocárdico y reserva con método/unidades y referencias del centro; no mezclar con lectura visual."
+        "text": "Función/volúmenes ventriculares y motilidad regional. Perfusión por segmentos AHA: localización, extensión, intensidad y persistencia del defecto; distinguir defecto subendocárdico territorial de artefacto de banda oscura, movimiento o susceptibilidad. Comparar estrés/reposo solo cuando ambos estén disponibles. LGE (si adquirido) como hallazgo tisular separado. Si cuantitativa, informar flujo miocárdico y reserva con método/unidades y referencias del centro; no mezclar con lectura visual. Para cada segmento del modelo AHA de 17 segmentos, describir presencia/ausencia, transmuralidad y persistencia del defecto (≤5, >5–10 o >10 latidos si el método lo permite), número de segmentos y territorio sospechado. Comparar con perfusión de reposo o LGE co-registrados solo si fueron adquiridos; clasificar como isquemia, infarto, mixto o normal cuando la combinación de secuencias lo permita. Diferenciar artefactos de banda oscura, movimiento y susceptibilidad. "
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -3039,7 +3039,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]. Campo/secuencia [ ], estrés [agente, dosis, hora], gadolinio [tipo/dosis], cine [ ], perfusión de primer paso durante estrés [ ], reposo [sí/no], LGE/mapping [ ]. Preparación/cafeína [ ], respuesta hemodinámica [ ], síntomas/ECG [ ], reversión [ ], calidad [ ].",
+        "placeholder": "Indicación [ ]. Campo/secuencia [ ], estrés [agente, dosis, hora], gadolinio [tipo/dosis], cine [ ], perfusión de primer paso durante estrés [ ], reposo [sí/no], LGE/mapping [ ]. Preparación/cafeína [ ], respuesta hemodinámica [ ], síntomas/ECG [ ], reversión [ ], calidad [ ]. Registrar presión arterial, frecuencia cardíaca, ritmo/ECG y síntomas antes, durante el estrés, en pico y recuperación; fármaco/infusión/dosis, respuesta, objetivo alcanzado, interrupción, aminofilina u otra reversión y eventos adversos. Registrar cafeína/metilxantinas y preparación cuando corresponda. ",
         "order": 0
       },
       {
@@ -3047,7 +3047,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "FEVI/FEVD, volúmenes y motilidad [ ]. Perfusión por segmentos AHA [ ], defecto [localización, transmuralidad, extensión, persistencia], artefactos [ ]. Comparación reposo [ ]. LGE [patrón/localización/extensión] si adquirido. Flujo cuantitativo [método, unidades, valores y referencia] si disponible.",
+        "placeholder": "FEVI/FEVD, volúmenes y motilidad [ ]. Perfusión por segmentos AHA [ ], defecto [localización, transmuralidad, extensión, persistencia], artefactos [ ]. Comparación reposo [ ]. LGE [patrón/localización/extensión] si adquirido. Flujo cuantitativo [método, unidades, valores y referencia] si disponible. Para cada segmento del modelo AHA de 17 segmentos, describir presencia/ausencia, transmuralidad y persistencia del defecto (≤5, >5–10 o >10 latidos si el método lo permite), número de segmentos y territorio sospechado. Comparar con perfusión de reposo o LGE co-registrados solo si fueron adquiridos; clasificar como isquemia, infarto, mixto o normal cuando la combinación de secuencias lo permita. Diferenciar artefactos de banda oscura, movimiento y susceptibilidad. ",
         "order": 1
       },
       {
