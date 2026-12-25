@@ -304,3 +304,14 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - QUS calcáneo: se aclara que el calcáneo es el sitio QUS clínicamente validado; QUS no equivale a DXA central ni la sustituye para decisiones terapéuticas.
 - Fuentes: ACR Acute Spinal Trauma 2024 (https://acsearch.acr.org/docs/69359/Narrative/); ACR Acute Hand and Wrist Trauma (https://acsearch.acr.org/docs/69418/Narrative); ISCD Official Adult Positions 2023 (https://iscd.org/official-positions-2023/); ISCD Adult DXA Sample Report 2025 (https://iscd.org/wp-content/uploads/2025/03/US-ADULT-DXA-SAMPLE-REPORT-2025.pdf).
 - Los cinco UUID se marcan REVISADA_Y_CORREGIDA_T170. Validación final independiente y aprobación clínica permanecen en **0/425**. Se añade prueba de regresión T170, aún no declarada ejecutada.
+
+### Actualización tras Tanda 171 (2026-12-25)
+- Segunda pasada semántica completa: **80/425**; pendientes: **345/425**.
+- CR: **35/117** completadas; **82/117** pendientes.
+- Discografía: se limita a selección invasiva cuando el resultado pueda cambiar manejo; se exige documentar presión, volumen, velocidad, respuesta concordante y discos control; se explicitan falsos positivos, discitis y límites causales.
+- Escápula: se precisan estructuras y extensión glenoidea; TC para fracturas complejas/desplazadas o planificación, y RM cuando la pregunta sea de partes blandas.
+- Articulación esternoclavicular: se evita presentar radiografía focal como estudio inicial rutinario de luxación; TC para confirmar/describir desplazamiento y relación mediastínica, con contraste si sospecha vascular.
+- Esternón: se explicitan limitaciones de radiografía negativa y papel de TC en trauma significativo/lesión retroesternal o intratorácica.
+- Tránsito gastroduodenal: se refuerzan recubrimiento/distensión y documentación de segmentos evaluados; selección de contraste según fuga/perforación y riesgo de aspiración; no inferir histología.
+- Fuentes: ACR Practice Parameter for Esophagrams and Upper GI Examinations (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=46); ACR Acute Shoulder Pain 2024 (https://www.sciencedirect.com/science/article/pii/S1546144025001218); consenso multidisciplinario sobre uso de radiografía (https://pubs.rsna.org/doi/pdf/10.1148/radiol.252309); StatPearls Lumbar Provocative Discography (https://www.ncbi.nlm.nih.gov/books/NBK572119/); NASS Diagnosis & Treatment of Low Back Pain (https://www.spine.org/portals/0/assets/downloads/researchclinicalcare/guidelines/lowbackpain.pdf); revisión sobre discografía provocativa (https://pmc.ncbi.nlm.nih.gov/articles/PMC3097593/).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T171. Validación final independiente y aprobación clínica permanecen en **0/425**; la prueba T171 se añade, no se declara ejecutada.
