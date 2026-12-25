@@ -3416,4 +3416,4 @@ def test_tanda_224_neurosonography_salivary_shoulder_liver_and_breast_templates_
     assert "nivel de obstrucción" in salivary_text
     assert "labrum" in shoulder_text and "subcoracoideo" in shoulder_text
     assert "no traducir automáticamente" in liver_text
-    assert "elastografía complementaria" in breast_text
+    assert "elastografía consignada como complemento" in breast_text
