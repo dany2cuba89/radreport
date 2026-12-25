@@ -3750,31 +3750,14 @@
     "body_part": "CARDIO-CARDIOPATÍA CONGÉNITA",
     "version": "1.0",
     "description": "Seguimiento anatómico, funcional y hemodinámico de pacientes con circulación univentricular paliada tipo Fontan. Plantilla dedicada; no sustituye protocolos de otras cardiopatías congénitas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación/etapa quirúrgica [ ]. Tipo de conexión cavopulmonar (Glenn/Fontan extracardíaco o túnel lateral), fecha, fenestración y permeabilidad conocida [ ]. Sedación/anestesia si aplica. Cine bSSFP ventricular en stack y planos largos; angiografía según indicación; contraste de fase en aorta, arterias pulmonares, venas cavas/conducto Fontan y venas pulmonares según anatomía. Registrar VENC, FC, plano, aliasing/corrección de fondo y calidad."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Ventrículo dominante: VTD/VTS indexados, FE, masa, motilidad y morfología [ ]. Válvula AV común/sistémica: regurgitación/estenosis [ ]. Conexión Fontan: calibre, estrechamiento, trombo, obstrucción y flujo; Glenn/ramas pulmonares y distribución de flujo derecha/izquierda [ ]. Fenestración y flujo [ ]. Colaterales venovenosas y aortopulmonares [ ]. Retorno venoso sistémico/pulmonar [ ]. Hígado y estructuras extracardíacas solo si cubiertos. Flujos netos y balance; no forzar Qp/Qs si anatomía/colaterales invalidan supuestos."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Resumir función del ventrículo dominante, válvula AV, permeabilidad de la vía Fontan, ramas pulmonares, fenestración y colaterales. Cuantificar distribución de flujo cuando las medidas sean técnicamente válidas. Señalar limitaciones y no atribuir fisiología de presión a partir de RM sin cateterismo."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Integrar con historia quirúrgica y equipo de cardiopatías congénitas. Si se sospecha obstrucción, trombo o complicación hemodinámica relevante, recomendar evaluación dirigida/cateterismo según contexto; no inferir presiones invasivas por RM."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Etapa y tipo de Fontan [ ], fecha/cirugías [ ], fenestración [ ], ritmo [ ]. Cine ventricular [ ], angiografía [ ], contraste de fase: vasos/planos, VENC, FC, corrección de fondo/aliasing [ ], calidad [ ].",
+        "placeholder": "Indicación [seguimiento rutinario / deterioro clínico / hipoxemia / arritmia / sospecha de trombo u obstrucción]. Anatomía quirúrgica y tipo de Fontan (atriopulmonar, túnel lateral, conducto extracardíaco), fecha, fenestración y reintervenciones [ ]. Cine bSSFP de ventrículo sistémico y anatomía; angiografía según indicación; contraste de fase en aorta, ramas pulmonares, SVC/IVC/conducto y venas pulmonares según pregunta. Documentar VENC, plano perpendicular, FC, aliasing/corrección de fondo y calidad. Contraste IV según pregunta y protocolo; no inferir hemodinámica invasiva.",
         "order": 0
       },
       {
@@ -3782,7 +3765,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventrículo dominante: VTD/VTS indexados, FE, masa/motilidad [ ]. Válvula AV [ ]. Glenn/conducto Fontan: calibre, estenosis, trombo, obstrucción [ ]. Ramas pulmonares y distribución de flujo [ ]. Fenestración [ ]. Colaterales venovenosas/aortopulmonares [ ]. Retorno venoso [ ]. Flujos por vaso y balance [ ]; Qp/Qs solo si válido y con limitaciones explícitas.",
+        "placeholder": "Ventrículo sistémico/dominante: morfología, VTD/VTS indexados, FE, masa y motilidad [ ]; válvula AV sistémica: regurgitación/estenosis [ ]. Vía Glenn/Fontan: calibre, estenosis, compresión, trombo, fenestración/fuga [ ]. Ramas pulmonares: diámetros y distribución diferencial de flujo [ ]. Venas cavas/hepáticas/pulmonares [ ]. Colaterales veno-venosas y aortopulmonares [si evaluables]; flujos por vaso y balance, método de estimación de colaterales [ ]. Residual shunt [ ]. Hígado/linfáticos solo si incluidos y evaluados. No forzar Qp/Qs ni inferir presiones/resistencias si colaterales, streaming o anatomía hacen inválidos los supuestos; señalar limitaciones.",
         "order": 1
       },
       {
@@ -3790,7 +3773,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Función ventricular [ ]; vía Fontan y ramas pulmonares [ ]; fenestración/colaterales [ ]; distribución de flujo [ ]; limitaciones [ ].",
+        "placeholder": "Función del ventrículo sistémico [ ]; válvula AV [ ]; permeabilidad y anatomía de vía Fontan/Glenn [ ]; ramas pulmonares y flujo [ ]; fenestración, trombo y colaterales [ ]; lesiones residuales [ ]; limitaciones de flujo/medición [ ]. La RM no mide directamente presión Fontan ni resistencia vascular pulmonar.",
         "order": 2
       },
       {
@@ -3798,14 +3781,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con equipo congénito y antecedentes quirúrgicos. RM no mide directamente presión Fontan ni sustituye cateterismo.",
+        "placeholder": "Integrar con historia quirúrgica y equipo ACHD. Ante nueva hipoxemia, hipotensión o sospecha de trombo/émbolo, evaluación anatómica dirigida urgente; la ecocardiografía transtorácica puede no delinear toda la vía Fontan. Si hay deterioro progresivo o sospecha hemodinámica, considerar cateterismo: la imagen no invasiva no siempre cuantifica presiones/resistencias. Evaluación hepática y de órganos extracardíacos según programa Fontan, sin asumir que RM cardíaca los cubre.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -3815,31 +3798,14 @@
     "body_part": "CARDIO-CARDIOPATÍA CONGÉNITA",
     "version": "1.0",
     "description": "Seguimiento de tetralogía de Fallot reparada: cuantificación de volúmenes/función del VD, insuficiencia pulmonar, tracto de salida y anatomía de arterias pulmonares. No sustituye evaluación específica de otras lesiones congénitas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Fecha/tipo de reparación, parche transanular/conducto valvulado y reintervenciones [ ]. Cine bSSFP stack ventricular y planos del tracto de salida VD; angiografía de arterias pulmonares/aorta según cobertura. Contraste de fase en arteria pulmonar principal y aorta ascendente; ramas si necesario. Registrar VENC, FC, plano, corrección de fondo/aliasing, calidad y contraste."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "VD: VTD/VTS indexados, FE, masa [ ]. Insuficiencia pulmonar: volumen/fracción regurgitante [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal y ramas: diámetros/estenosis/flujo [ ]. VI: VTD/VTS/FE [ ]. Válvulas tricúspide/aórtica [ ]. VSD residual/colaterales [ ]. LGE si adquirido [ ]. En tetralogía de Fallot reparada, describir aneurisma/disquinesia del parche del tracto de salida del ventrículo derecho y su relación con función y volúmenes."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Función/volúmenes VD [ ]; insuficiencia pulmonar [ ]; tracto de salida y ramas [ ]; lesiones residuales [ ]; función VI [ ]; comparación [ ]. Valorar si los hallazgos y la función del VD respaldan eventual reemplazo valvular pulmonar; la indicación requiere integración clínica y multidisciplinaria, no se establece por RM aislada."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Comparar con RM previa mediante técnica y contornos comparables. Integrar con cardiología congénita; considerar evaluación de intervención según evolución clínica, volúmenes/función VD, insuficiencia pulmonar y lesiones residuales, no por un único parámetro aislado."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Reparación y fecha [ ], parche/conducto y reintervenciones [ ]. Cine VD/VI y tracto de salida [ ], angiografía [ ], contraste de fase AP/aorta/ramas [ ], VENC/FC/corrección/aliasing [ ], calidad [ ].",
+        "placeholder": "Fecha/tipo de reparación, parche transanular/conducto valvulado, reintervenciones [ ]. Cine bSSFP stack completo de ambos ventrículos y planos del tracto de salida VD; angiografía/3D de arterias pulmonares y aorta según cobertura. Contraste de fase en arteria pulmonar principal y aorta ascendente; ramas si necesario. Registrar VENC, FC, plano, corrección de fondo/aliasing y calidad. LGE y mapping si adquiridos. Antes de intervención, registrar si anatomía coronaria ha sido caracterizada por modalidad apropiada; no asumir evaluación coronaria por CMR estándar.",
         "order": 0
       },
       {
@@ -3847,7 +3813,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VD: VTD/VTS indexados, FE, masa [ ]. Insuficiencia pulmonar: volumen/fracción regurgitante [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal y ramas: diámetros/estenosis/flujo [ ]. VI: VTD/VTS/FE [ ]. Válvulas tricúspide/aórtica [ ]. VSD residual/colaterales [ ]. LGE si adquirido [ ]. En tetralogía de Fallot reparada, describir aneurisma/disquinesia del parche del tracto de salida del ventrículo derecho y su relación con función y volúmenes.",
+        "placeholder": "VD/VI: VTD/VTS indexados, FE, masa y motilidad regional [ ]; contornos completos y convención de fase [ ]. Insuficiencia pulmonar: volumen y fracción regurgitante [ ]; estenosis [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal/ramas: diámetros, estenosis y flujos diferenciales [ ]. Válvula tricúspide/aórtica [ ]; VSD residual/shunts y colaterales aortopulmonares [ ]. LGE/cicatriz [si adquirido]. Describir relación entre carga de volumen, función y anatomía; no inferir umbral terapéutico aislado.",
         "order": 1
       },
       {
@@ -3855,7 +3821,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Función/volúmenes VD [ ]; insuficiencia pulmonar [ ]; tracto de salida y ramas [ ]; lesiones residuales [ ]; función VI [ ]; comparación [ ]. Valorar si los hallazgos y la función del VD respaldan eventual reemplazo valvular pulmonar; la indicación requiere integración clínica y multidisciplinaria, no se establece por RM aislada.",
+        "placeholder": "Volúmenes y función VD [ ]; fracción regurgitante pulmonar [ ]; anatomía/estenosis de RVOT y ramas pulmonares [ ]; shunt residual/colaterales [ ]; función VI [ ]; cicatriz [ ]; comparación con estudios previos comparables [ ]. La RM cuantifica secuelas y contribuye a decidir momento de intervención, pero el reemplazo valvular pulmonar requiere integración clínica, ecocardiográfica, funcional y multidisciplinaria.",
         "order": 2
       },
       {
@@ -3863,14 +3829,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar con estudios seriados técnicamente comparables. Decisiones de intervención deben integrar clínica, tendencias de volumen/función VD y evaluación del equipo congénito.",
+        "placeholder": "Comparar con RM previa mediante técnica, cobertura y contornos comparables. Integrar con cardiología congénita; considerar intervención según síntomas, grado de disfunción valvular, tendencias de volúmenes/función VD, función VI, capacidad funcional y lesiones residuales. Antes de intervención delinear origen/curso coronario y valorar riesgo de compresión por modalidad apropiada; no recomendar reemplazo valvular por un único parámetro.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -3895,7 +3861,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Miocardio septal: T2* [ms], R2* [s⁻¹] si calculado, localización/ROI y calidad de ajuste [ ]. Indicar si la medida es interpretable; describir artefacto, pérdida severa de señal o fitting no fiable. Interpretar respecto al campo magnético y rangos/umbrales validados para equipo, secuencia y método; usar únicamente valores de referencia y umbrales validados para el campo, secuencia y método; no trasladar directamente los umbrales de 1,5 T a 3 T. VI: VTD/VTS indexados, FE y masa; VD: VTD/VTS indexados y FE; aurícula izquierda/áreas [ ]. T1 nativo solo si adquirido. T2* hepático y concentración hepática de hierro únicamente si se adquirió protocolo validado específico.",
+        "placeholder": "Miocardio septal: T2* [ms], R2* [s⁻¹] si calculado, ROI y calidad de ajuste [ ]. Indicar si medida interpretable; artefactos, pérdida severa de señal o fitting no fiable [ ]. Interpretar solo con referencias validadas para campo, secuencia, TE, método y ROI. En protocolo validado a 1,5 T, T2* <20 ms indica sobrecarga miocárdica clínicamente relevante y <10 ms sobrecarga grave; no extrapolar esos umbrales a 3 T ni a secuencias no equivalentes. VI: VTD/VTS indexados, FE y masa; VD: VTD/VTS y FE [ ]. T1 nativo solo si adquirido. T2* hepático y concentración hepática de hierro solo si protocolo hepático específico validado.",
         "order": 1
       },
       {
@@ -3903,7 +3869,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuantificación T2* miocárdica [normal/disminuida/no interpretable] con valor y campo [ ]; función VI/VD [ ]; correlación con sobrecarga férrica [ ]. La conversión a concentración tisular o la asignación de grado de sobrecarga/riesgo solo procede con ecuación y umbrales validados para el campo y secuencia empleados.",
+        "placeholder": "T2* miocárdico [normal/disminuido/no interpretable], valor [ms], campo y método [ ]; clasificación solo con umbrales validados para esa técnica; función VI/VD [ ]; concordancia con sobrecarga sistémica [ ]. No asignar grado de sobrecarga ni riesgo si calidad/umbral no validado. T2* cardíaco y hepático son mediciones independientes.",
         "order": 2
       },
       {
@@ -3918,7 +3884,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -3966,7 +3932,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -3999,7 +3965,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [no sugestivos/equívocos/sugestivos] de afectación cardíaca por sarcoidosis en contexto clínico [ ]. Describir patrón LGE y función; reconocer que LGE es inespecífico y puede solaparse con miocarditis/otras miocardiopatías. Ausencia de LGE no excluye afectación temprana ni enfermedad cuando la probabilidad clínica es moderada/alta. CMR caracteriza fibrosis/estructura; no confirma por sí sola actividad inflamatoria ni histología.",
+        "placeholder": "Hallazgos [no sugestivos/equívocos/sugestivos] de afectación cardíaca por sarcoidosis en contexto clínico [ ]. Describir patrón LGE, función y edema/mapping [ ]. LGE es inespecífico y puede solaparse con miocarditis y otras miocardiopatías; representa lesión/fibrosis y no prueba por sí solo inflamación activa. CMR normal reduce probabilidad en contexto de baja sospecha, pero no excluye enfermedad temprana si la probabilidad clínica es alta.",
         "order": 2
       },
       {
@@ -4007,14 +3973,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con ECG/Holter, clínica, biopsia extracardíaca si disponible y FDG-PET cardíaco para actividad inflamatoria/seguimiento cuando indicado. Si probabilidad clínica moderada/alta persiste pese a CMR normal o equívoca, considerar FDG-PET según equipo multidisciplinario. No asignar diagnóstico definitivo ni riesgo arrítmico solo por LGE; integrar función, arritmias y contexto clínico.",
+        "placeholder": "Integrar con ECG/Holter, clínica, biopsia extracardíaca si disponible y FDG-PET cardíaco para actividad inflamatoria/seguimiento cuando indicado. Si sospecha clínica alta persiste pese a CMR normal, negativa o equívoca, considerar FDG-PET; CMR y PET son complementarias (fibrosis/estructura frente a actividad metabólica). No asignar diagnóstico definitivo, actividad inflamatoria ni riesgo arrítmico solo por LGE.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v1"
   },
   {
