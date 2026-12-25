@@ -1340,6 +1340,7 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 1. ACR–ACNM–SNMMI–SPR, *Practice Parameter for the Performance of Nuclear Medicine Imaging of Infection and Inflammation*: utilidad de leucocitos marcados, indicaciones y limitaciones. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=19&ReleaseId=2
 2. EANM, *Clinical indications, image acquisition and data interpretation for white blood cells and anti-granulocyte monoclonal antibody scintigraphy*: tiempos, adquisición y análisis de leucocitos marcados. https://pmc.ncbi.nlm.nih.gov/articles/PMC6097781/
 3. EANM/SNMMI, *Guideline/procedure standard for [18F]FDG hybrid PET use in infection and inflammation in adults v2.0*: adquisición, interpretación y limitaciones en infección musculoesquelética y prótesis. https://link.springer.com/article/10.1007/s00259-024-06915-3
+5. EANM — *Evidence-based guideline on imaging infection in vascular grafts*: recomienda cautela con FDG-PET/CT durante los primeros 4 meses por falsos positivos inflamatorios y preferencia por leucocitos marcados en ese periodo. https://pmc.ncbi.nlm.nih.gov/articles/PMC9308572/
 4. SNMMI, *Appropriate Use Criteria for the Use of Nuclear Medicine in Musculoskeletal Infection Imaging*: selección de modalidades en osteomielitis complicada e infección de material ortopédico. https://pmc.ncbi.nlm.nih.gov/articles/PMC8612196/
 
 **Límite:** esta tanda no valida todavía los protocolos de gammagrafía hepatoesplénica, oncología ni terapia metabólica; permanecen pendientes de cotejo.
