@@ -13,7 +13,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - UUID del catálogo actual con revisión individual documentada: **420**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 420 plantillas sigue en curso.
 
 ## Corregido / revisado
 
