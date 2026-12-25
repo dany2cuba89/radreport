@@ -550,3 +550,21 @@ def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
     assert extended["is_active"] is True
     assert "femoropoplíteo" in extended["name"].lower()
     assert all(not (section["default_text"] or "").strip() for section in pelvic["sections"])
+
+
+def test_tanda_109_gastric_emptying_solid_liquid_and_dual_phase_are_separate():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    umbrella = by_id["e21a6a10-9c3d-4a5b-8f21-001000000001"]
+    solid = by_id["f1a0c00a-0001-4000-8000-000000000001"]
+    liquid = by_id["f1a0c00a-0001-4000-8000-000000000002"]
+    dual = by_id["f1a0c00a-0001-4000-8000-000000000003"]
+
+    assert umbrella["is_active"] is False
+    assert "paraguas histórica retirada" in umbrella["description"].lower()
+    assert solid["is_active"] and "sólida" in solid["name"].lower()
+    assert liquid["is_active"] and "líquida" in liquid["name"].lower()
+    assert dual["is_active"] and "dual" in dual["name"].lower()
+    assert "no aplicar sus referencias" in solid["description"].lower()
+    assert "no aplicar umbrales de comida sólida" in liquid["sections"][1]["placeholder"].lower()
+    assert "no intercambiar umbrales" in dual["sections"][1]["placeholder"].lower()
+    assert all(not (section["default_text"] or "").strip() for item in (solid, liquid, dual) for section in item["sections"])
