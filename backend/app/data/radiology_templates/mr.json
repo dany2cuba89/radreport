@@ -2712,25 +2712,8 @@
     "id": "82e2ac30-ed18-4414-8c90-f41848348dfa",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral - Venografía-RM (Senos Venosos)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Venografía por RM (MRV) de senos venosos cerebrales con TOF o contraste, reconstrucciones MIP."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Senos venosos cerebrales permeables, sin trombosis, estenosis ni anomalía. Flujo venoso conservado."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Venografía-RM cerebral: [Normal / Trombosis venosa / Estenosis / Malformación venosa / Compresión]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Anticoagulación si trombosis; neurología/hematología. Seguimiento con MRV."
-      }
-    },
+    "description": "Venografía-RM dedicada a senos venosos cerebrales y venas corticales para sospecha de trombosis, estenosis o anomalía venosa; no sustituye venografía cervical, portal ni central.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2745,7 +2728,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Seno sagital superior [calibre y flujo], signo de vacío de flujo [sí/no], variante de seno alto [...]; seno transverso derecho [calibre/hipoplásico] y seno transverso izquierdo [...]; seno sigmoideo y yugular interna [permeable/estenosis/trombosis]. Trombosis de seno [localización], extensión a venas corticales [sí/no], infarto venoso/hemorragia asociada [...]. Seno recto, vena de Galeno y senos petrosos [...]; seno occipital [...]. Senos cavernosos con simetría y realce [...] (si contraste). Variantes: seno transverso unilateral hipoplásico [sí/no], venas anastomóticas de Trolard/Labbé [...].",
+        "placeholder": "Seno sagital superior [calibre/flujo]; senos transversos y sigmoideos por lado [calibre, hipoplasia/agenesia, permeabilidad]; senos recto/petrosos/cavernosos y vena de Galeno [ ]; venas corticales principales [ ]. Defecto de señal/llenado y extensión de trombo [ ]; infarto venoso/hemorragia asociada [ ]. Diferenciar hipoplasia/flujo lento y artefacto TOF de trombosis; comparar secuencias fuente y, si hay duda, considerar técnica contrastada o CTV. Describir variantes anatómicas.",
         "order": 1
       },
       {
@@ -2753,7 +2736,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Trombosis venosa cerebral [sí/no valorable] en [seno/localización] con/sin extensión cortical; permeabilidad del resto de senos [conservada]; hallazgo incidental [estenosis dural/fístula dural/aracnoidogranulación] [...].",
+        "placeholder": "Venografía-RM cerebral: [senos permeables / trombosis en ... / estenosis / variante anatómica / estudio limitado], con extensión y complicaciones [ ]. No diagnosticar trombosis por asimetría aislada de flujo.",
         "order": 2
       },
       {
@@ -2761,7 +2744,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Anticoagulación si trombosis confirmada según guía; repetir venografía a 3-6 meses para recanalización; angio-TC/venografía si duda en seno transverso y evitar sobreinterpretar hipoplasia.",
+        "placeholder": "Correlacionar con clínica y estudios previos. Si la distinción entre hipoplasia, flujo lento y trombosis cambia la conducta, completar con MRV contrastada o CTV. Anticoagulación y duración según equipo clínico/guía, no por informe aislado; seguimiento por imagen individualizado, sin intervalo fijo universal.",
         "order": 3
       }
     ],
