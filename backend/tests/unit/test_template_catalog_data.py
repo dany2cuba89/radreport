@@ -535,6 +535,32 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_separated():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    mrcp = by_id["c907427e-eb5f-49a6-af4a-13470ca39e1b"]
+    pancreas = by_id["657d1962-d0af-4d71-8eab-a8f96bfd49a9"]
+    liver = by_id["5f57416d-2c33-475f-a855-a62a735ced24"]
+    renal = by_id["17d55fff-a8a9-451e-bfc4-781fe0308f97"]
+    adrenal = by_id["f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819"]
+
+    assert "árbol biliar" in mrcp["description"].lower()
+    assert "caracterización hepática multifásica" in mrcp["description"].lower()
+    assert "no incluir de rutina protocolo hepático gadoxetato" in mrcp["sections"][0]["placeholder"].lower()
+    assert "no asignar li-rads" in mrcp["sections"][1]["placeholder"].lower()
+    assert "no recomendar seguimiento de ipmn" in mrcp["sections"][3]["placeholder"].lower()
+    assert "rm pancreática dedicada" in pancreas["description"].lower()
+    assert "no usar como protocolo primario de coledocolitiasis" in pancreas["sections"][0]["placeholder"].lower()
+    assert "no usar li-rads" in pancreas["sections"][2]["placeholder"].lower()
+    assert "li-rads ct/mri v2018 solo en adultos" in liver["description"].lower()
+    assert "solo en población elegible" in liver["sections"][2]["placeholder"].lower()
+    assert "mrCP solo si existe pregunta biliar adicional" in liver["sections"][0]["placeholder"].lower()
+    assert "suprarrenal" in renal["description"].lower() and "plantilla específica separada" in renal["description"].lower()
+    assert "no utilizar esta plantilla para caracterizar suprarrenales" in renal["sections"][0]["placeholder"].lower()
+    assert "bosniak v2019" in renal["sections"][1]["placeholder"].lower()
+    assert "rm suprarrenal" in adrenal["name"].lower()
+
+
 def test_tanda_134_duplicate_supra_aortic_and_carotid_duplex_templates_consolidated():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
     assert "616e8add-6a03-4aa1-a8fe-6f2dece5cbaa" not in by_id
