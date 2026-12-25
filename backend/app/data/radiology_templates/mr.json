@@ -2165,32 +2165,15 @@
     "id": "eab5c02a-fe2a-4762-854e-48c97791cd8b",
     "body_part": "VASCULAR ARTERIAL PERIFÉRICA",
     "version": "1.0",
-    "description": "Evaluación de enfermedad arterial periférica de miembros inferiores. El territorio aortoilíaco se incluye solo si está adquirido; no sustituye una angio-RM aórtica dedicada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-RM de miembros inferiores con/sin contraste según indicación y protocolo, cobertura y estaciones documentadas. Puede incluir abdomen/pelvis y eje aortoilíaco cuando se solicita runoff completo. Revisar MIP y cortes fuente; consignar calidad de estación distal y artefactos."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Documentar por lado y segmento realmente cubierto: aorta distal/ilíacas si incluidas, femorales común, profunda y superficial, poplítea, tibial anterior, tibial posterior y peronea. Estenosis (localización, longitud y grado estimado), oclusión, reconstitución, colaterales, aneurisma y vasos de salida al pie si visibles. Calidad por estación y limitaciones [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Enfermedad arterial periférica [ ], lado, segmentos y extensión [ ]; vasos distales/runoff [ ]; limitaciones [ ]. No asignar Rutherford/TASC si faltan datos clínicos o anatómicos necesarios."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con clínica, índice tobillo-brazo/Doppler y equipo vascular. CTA/angiografía si se requiere cartografía adicional para intervención. No indicar revascularización ni tratamiento farmacológico automáticamente."
-      }
-    },
+    "description": "Angio-RM para cartografía de enfermedad arterial periférica de miembros inferiores cuando la anatomía es necesaria para planificar revascularización u otra decisión vascular. La cobertura aortoilíaca se incluye solo si se adquiere; no sustituye una angio-RM aórtica dedicada ni es prueba de cribado inicial de claudicación.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [claudicación / isquemia crónica amenazante / isquemia aguda / planificación]. Cobertura [aortoilíaca + bilateral / unilateral / miembros desde ... hasta ...]; técnica [CE-MRA bolus-chase / no contrastada], estaciones, temporización y reconstrucciones. Documentar contraste, calidad y limitaciones por estación.",
+        "placeholder": "Indicación y objetivo clínico [claudicación limitante con planificación / isquemia crónica amenazante / isquemia aguda / otra]. Cobertura [aortoilíaca + bilateral / unilateral / miembros desde ... hasta ...]; técnica [CE-MRA bolus-chase / no contrastada validada], estaciones, temporización y reconstrucciones. CE-MRA suele ser apropiada para cartografía bilateral; técnica no contrastada según contraindicación/protocolo. Documentar contraste, calidad y limitaciones por estación.",
         "order": 0
       },
       {
@@ -2214,7 +2197,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y pruebas fisiológicas. CTA/angiografía según necesidad de planificación y decisión del equipo vascular; comunicar sospecha de isquemia aguda según protocolo urgente.",
+        "placeholder": "Correlacionar con clínica, índice tobillo-brazo/Doppler y equipo vascular. CTA/angiografía según necesidad de planificación y decisión del equipo vascular; comunicar sospecha de isquemia aguda según protocolo urgente. No recomendar revascularización ni tratamiento farmacológico automáticamente.",
         "order": 3
       }
     ],
@@ -2230,32 +2213,15 @@
     "id": "df349bd7-629d-492a-b625-094ed43e031e",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "Evaluación dedicada del globo ocular, contenido orbitario, nervios ópticos y vías ópticas anteriores según indicación. Distingue enfermedad intraocular, del nervio, del ápice y de tejidos orbitarios; el contraste se adapta a la sospecha clínica.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de órbitas con T1/T2 y secuencias con supresión grasa, planos finos axial/coronal y oblicuos alineados con nervios ópticos; DWI y T1 postcontraste con supresión grasa cuando la indicación lo requiera. Añadir cobertura cerebral/quiasmática según sospecha. Documentar lateralidad, contraste, calidad y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Globos y contenido intraocular [ ]; nervios ópticos por segmentos intraorbitario, canalicular y prequiasmático [calibre/señal/realce]; vainas y grasa perineural [ ]; quiasma y vías ópticas incluidas [ ]; músculos extraoculares [vientres/tendones], grasa intraconal/extraconal, ápice, glándula lagrimal, paredes orbitarias y senos adyacentes. Lesión: localización, dimensiones, señal, realce, difusión y relación con estructuras [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgo principal [ ], lado y compartimento [ ], extensión [ ], efecto sobre nervio/globo/ápice/quiasma [ ], características y limitaciones [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación neurooftalmológica/oftalmológica y con exploración visual. Ampliar a RM cerebral, angio-RM o TC según sospecha específica; no recomendar seguimiento universal ni biopsia sin caracterización y contexto multidisciplinario."
-      }
-    },
+    "description": "RM dedicada del globo ocular, contenido orbitario, nervios ópticos y vías ópticas anteriores según indicación. El protocolo debe adaptarse al escenario: ante sospecha de neuritis óptica, incluir secuencias finas con supresión grasa y T1 postgadolinio; para otras masas/infección, ajustar contraste y cobertura. No sustituye TC para detalle óseo/calcificación.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y lateralidad [pérdida visual / neuritis / proptosis / masa / orbitopatía / infección / otra]. Secuencias T1/T2 con supresión grasa, STIR, DWI/ADC y T1 postcontraste [según indicación]; planos finos y oblicuos del nervio óptico. Cobertura de quiasma/vías ópticas [ ]. Contraste y calidad [ ].",
+        "placeholder": "Indicación y lateralidad [pérdida visual / sospecha de neuritis óptica / proptosis / masa / orbitopatía / infección / otra]. Secuencias T1/T2, STIR o T2 con supresión grasa, DWI/ADC y planos finos axial/coronal/oblicuos del nervio óptico. Si se sospecha neuritis óptica, incluir T1 FS postgadolinio; en otras indicaciones, contraste según pregunta. Cobertura de quiasma/vías ópticas [ ]. Calidad y limitaciones [ ].",
         "order": 0
       },
       {
@@ -2295,7 +2261,7 @@
     "modality": "MR",
     "body_part": "SUPRARRENAL",
     "version": "1.0",
-    "description": "RM dedicada a caracterización de lesión suprarrenal, especialmente secuencias chemical-shift.",
+    "description": "RM dedicada para caracterización de masa suprarrenal indeterminada, especialmente mediante chemical-shift para detectar lípidos intracelulares. La selección de RM depende de tamaño, características en TC previa, antecedentes oncológicos y evaluación hormonal; no sustituye la valoración endocrinológica ni implica que toda incidentaloma requiera RM.",
     "defaults": {},
     "sections": [
       {
@@ -2311,7 +2277,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir glándula y lesión por lado: tamaño en tres ejes, morfología, homogeneidad, señal T1/T2, caída de señal fuera de fase cualitativa/índice si se midió, difusión, realce y necrosis/hemorragia. Describir relación con vasos/órganos y hallazgos adicionales. T2 hiperintenso no es específico de feocromocitoma; no asignar histología solo por señal.",
+        "placeholder": "Describir glándula y lesión por lado: tamaño en tres ejes, morfología, homogeneidad, señal T1/T2, caída de señal fuera de fase cualitativa/índice si se midió, difusión, realce y necrosis/hemorragia. La caída homogénea de señal apoya adenoma rico en lípidos; caída heterogénea no es diagnóstica y puede observarse en otras lesiones. Describir relación con vasos/órganos y hallazgos adicionales. T2 hiperintenso no es específico de feocromocitoma; no asignar histología solo por señal.",
         "order": 1
       },
       {
@@ -2343,7 +2309,7 @@
     "modality": "MR",
     "body_part": "BASE DE CRANEO",
     "version": "1.0",
-    "description": "Secuencias 3D fuertemente T2 para evaluar posible fuga de LCR y comunicación con senos/nasofaringe; no equivale a cine de flujo ni a mielografía dinámica.",
+    "description": "Cisternografía-RM no invasiva con secuencias 3D fuertemente T2 para buscar comunicación de LCR y meningoencefalocele en sospecha de fuga de base de cráneo. Habitualmente complementa TC de alta resolución de base craneal; no equivale a cine de flujo de LCR ni a mielografía dinámica para fugas espinales.",
     "defaults": {},
     "sections": [
       {
@@ -2351,7 +2317,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de base de cráneo/cisternografía no invasiva con secuencia 3D isotrópica fuertemente T2 de alta resolución (CISS/FIESTA/SPACE u otra equivalente), reconstrucciones multiplanares y T2/FLAIR/T1 convencionales; T1 postgadolinio si se requiere valorar paquimeninge o inflamación. Incluir senos paranasales y base craneal según sitio sospechado. No administrar gadolinio intratecal de rutina; su uso es off-label y no es primera línea.",
+        "placeholder": "RM de base de cráneo/cisternografía no invasiva con secuencia 3D isotrópica submilimétrica fuertemente T2 (CISS/FIESTA/SPACE u otra equivalente), reconstrucciones multiplanares y T2/FLAIR/T1 convencionales. Cubrir techo etmoidal, lámina cribosa, esfenoides y/o peñasco según localización sospechada; revisar TC de alta resolución de base craneal si disponible. T1 postgadolinio solo si se requiere valorar paquimeninge o diferenciar contenido de meningocele. No administrar gadolinio intratecal de rutina.",
         "order": 0
       },
       {
@@ -2375,7 +2341,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y beta-2 transferrina si existe rinorrea/otorrea. Si persiste alta sospecha y MRI no localiza la fuga, discutir CT de alta resolución para defecto óseo y mielografía dinámica/DSM/CTM con equipo especializado. No recomendar cisternografía radionúclida ni gadolinio intratecal como primera línea.",
+        "placeholder": "Correlacionar con clínica y beta-2 transferrina si existe rinorrea/otorrea. La TC de alta resolución de base craneal es fundamental para el defecto óseo; la cisternografía-RM 3D T2 complementa la evaluación de comunicación de LCR/encefalocele. Si persiste fuga confirmada y no se localiza, discutir CT cisternography u otra técnica invasiva con equipo especializado. El gadolinio intratecal es off-label y no es primera línea; no confundir con DSM/CTM para fugas espinales.",
         "order": 3
       }
     ],
@@ -2391,7 +2357,7 @@
     "modality": "MR",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Localización preoperatoria de lesión o extensión MRI-only cuando biopsia o localización con otra modalidad no es factible; procedimiento distinto de biopsia percutánea.",
+    "description": "Localización preoperatoria de lesión MRI-only cuando la biopsia percutánea no es factible, es no diagnóstica/discordante, o existe lesión histológicamente confirmada que requiere marcaje quirúrgico y no puede localizarse con otra modalidad. Procedimiento distinto de biopsia percutánea; no debe sustituirla cuando es factible y está indicada.",
     "defaults": {},
     "sections": [
       {
@@ -2399,7 +2365,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Marcaje/localización mamaria guiada por RM en bobina de intervención, decúbito prono. Revisar MRI diagnóstica, mamografía/US, biopsia y clip previo. Localizar lesión/clip, administrar gadolinio si se requiere para visualizar blanco, calcular coordenadas y colocar guía (wire u otro dispositivo aprobado para el procedimiento). Registrar lado, localización, distancia al pezón, profundidad, dispositivo, posición, anestesia, complicaciones y mamografía de confirmación. No realizar biopsia en este procedimiento salvo que se haya solicitado por separado.",
+        "placeholder": "Antes del procedimiento, revisar MRI diagnóstica, mamografía/US, histología, clip y plan con cirujano; confirmar indicación de excisión y por qué la biopsia percutánea o localización con otra modalidad no es apropiada. Marcaje/localización en bobina de intervención, decúbito prono; contraste IV para visualizar el blanco según protocolo. Calcular coordenadas y colocar guía (wire u otro dispositivo compatible/aprobado). Registrar lado, localización, distancia al pezón, profundidad, dispositivo, trayecto, complicaciones y método de confirmación. Para wire, coordinar el mismo día de cirugía cuando sea posible. No realizar biopsia en este procedimiento salvo solicitud separada.",
         "order": 0
       },
       {
@@ -2407,7 +2373,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Blanco de localización [lesión/clip] en [lado/cuadrante], a [cm] del pezón, tamaño [mm], profundidad [mm]. Dispositivo colocado con punta a [mm] del blanco, trayecto y extensión cubiertos; confirmación por RM y mamografía postprocedimiento [sí/no], migración [sí/no]. Complicaciones [hematoma/ninguna].",
+        "placeholder": "Blanco [lesión/clip] en [lado/cuadrante], a [cm] del pezón, tamaño [mm], profundidad [mm]. Dispositivo y tipo [ ], posición/punta respecto al blanco [ ], trayecto y extensión cubiertos [ ]. Confirmación posprocedimiento según dispositivo/protocolo [p. ej., mamografía en dos proyecciones para wire], migración [sí/no]. Complicaciones [ ].",
         "order": 1
       },
       {
@@ -2415,7 +2381,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Marcaje prequirúrgico guiado por RM de [lado/localización] [completado/cancelado], dispositivo en posición [adecuada/no adecuada], con confirmación por imagen [sí/no].",
+        "placeholder": "Marcaje prequirúrgico guiado por RM de [lado/localización] [completado/cancelado], dispositivo [tipo] en posición [adecuada/no adecuada], con confirmación por imagen [método/resultado].",
         "order": 2
       },
       {
