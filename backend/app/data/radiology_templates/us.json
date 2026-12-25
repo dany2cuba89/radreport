@@ -4137,7 +4137,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lado, territorio sensitivo, antecedente de esguince/trauma, cirugía de Aquiles o tobillo, cicatriz, biopsia o procedimiento y electrodiagnóstico disponible. Utilizar transductor lineal de alta frecuencia y huella pequeña si es necesario; identificar nervio sural distal junto a vena safena menor, superficial al gastrocnemio y lateral al tendón de Aquiles, y seguirlo proximalmente por pantorrilla posterolateral hacia la unión de contribuciones surales cuando sea visible; continuar distalmente al maléolo lateral y dorso-lateral del pie. Rastrear en eje corto y confirmar anomalías en eje largo. Considerar variaciones de origen/ramificación y comunicación con nervio fibular superficial. Comparar lado contralateral si aporta valor; documentar límites por calibre pequeño y profundidad.",
+        "placeholder": "Lado, territorio sensitivo, esguince/trauma, cirugía de Aquiles/tobillo, cicatriz/biopsia/procedimiento y electrodiagnóstico [ ]. Transductor lineal alta frecuencia y huella pequeña si es necesario; comenzar retromaleolar lateral o dorso-lateral del pie y seguir proximalmente, identificando relación con vena safena menor, tendón de Aquiles y fascia crural. Rastrear en eje corto por pantorrilla distal/media; longitudinal en anomalías. Registrar variantes de formación/ramificación y comunicación con fibular superficial. Comparar contralateral si útil; documentar límites por calibre pequeño/profundidad.",
         "order": 0
       },
       {
@@ -4145,7 +4145,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio sural por niveles (pantorrilla proximal/media/distal, retromaleolar lateral y ramas distales visibles): trayecto y relación con vena safena menor/Aquiles/gastrocnemio [ ], calibre/área transversal con sitio y método [ ], patrón fascicular y ecogenicidad [ ]. Engrosamiento, aplanamiento, edema, hiperemia, neuroma, discontinuidad, atrapamiento, adherencia a cicatriz o compresión externa [ ]. Variantes de formación, comunicaciones y ramas visibles [ ]. Dolor reproducido con presión focal [ ]. Comparación contralateral y segmentos no evaluables [ ].",
+        "placeholder": "Nervio sural por niveles (retromaleolar lateral, pantorrilla distal/media y ramas distales): trayecto y relación con safena menor/Aquiles [ ], calibre/CSA solo en nivel reproducible, sitio y método [ ], fascículos/ecogenicidad [ ]. Engrosamiento, aplanamiento, edema, hiperemia, neuroma, discontinuidad, atrapamiento, adherencia a cicatriz o compresión [ ]. Variantes/comunicaciones [ ]. Dolor con presión focal [ ]. Comparación contralateral y segmentos no evaluables [ ].",
         "order": 1
       },
       {
@@ -4153,7 +4153,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio sural [sin alteración estructural visible / con alteración focal] en [lado y nivel], con [características y causa asociada]. Neuroma/lesión posquirúrgica [si corresponde]. Variantes y limitaciones [ ].",
+        "placeholder": "Nervio sural [sin alteración estructural visible / con alteración focal] en [lado/nivel], con [características y causa asociada]. Neuroma/lesión posquirúrgica [ ]. Variantes y limitaciones [ ]. No inferir severidad funcional por diámetro/CSA aislados.",
         "order": 2
       },
       {
@@ -4161,14 +4161,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con territorio sensitivo y electrodiagnóstico cuando sea necesario. Por su pequeño calibre y variabilidad anatómica, la no visualización no excluye lesión; considerar RM si se sospecha lesión profunda, masa o compromiso de tejidos adyacentes no caracterizado. No inferir severidad funcional por diámetro aislado.",
+        "placeholder": "Correlacionar con territorio sensitivo y electrodiagnóstico si necesario. Por pequeño calibre y variabilidad, no visualización no excluye lesión; considerar RM si lesión profunda, masa o compromiso de tejidos adyacentes no caracterizado. No aplicar umbral universal de CSA.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-25T00:00:00"
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Safeno y Rama Infrapatelar",
@@ -4183,7 +4184,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lado, territorio sensitivo, antecedente de artroplastia/artroscopia de rodilla, cirugía de safena, trauma, cicatriz y electrodiagnóstico si existe. Con transductor lineal de alta frecuencia, paciente supino y cadera en rotación externa según tolerancia, identificar nervio safeno en canal aductor profundo al sartorio y próximo a arteria femoral; seguir desde femoral distal/canal aductor hasta hiato y región medial de rodilla, rama infrapatelar y trayecto subcutáneo medial de pierna junto a vena safena magna cuando visible. Rastrear en eje corto y confirmar longitudinalmente anomalías. La rama infrapatelar tiene origen/ramificación variable, a veces proximal al canal. Diferenciar nervio safeno de nervio para vasto medial. Documentar segmentos no visibles y comparar lado contralateral.",
+        "placeholder": "Lado, territorio sensitivo, artroplastia/artroscopia de rodilla, cirugía de safena, trauma, cicatriz y electrodiagnóstico [ ]. Transductor lineal alta frecuencia; supino y cadera en rotación externa según tolerancia. Identificar nervio safeno en canal aductor profundo al sartorio y junto a arteria femoral; seguir hacia hiato aductor y rama infrapatelar, así como trayecto superficial medial si visible. Rastrear en eje corto, longitudinal en anomalías; evaluar membrana vastoaductora, sartorio, vasto medial, cicatrices/material. Diferenciar nervio safeno de nervio para vasto medial; registrar segmentos no visibles y variantes.",
         "order": 0
       },
       {
@@ -4191,7 +4192,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio safeno en canal aductor: localización respecto a arteria femoral, sartorio y membrana vastoaductora [ ], calibre/área transversal con nivel y método [ ], fascículos/ecogenicidad/continuidad [ ]. Sitio de salida del canal e irritación/compresión [ ]. Rama infrapatelar: origen/variantes, trayecto, calibre, neuroma, discontinuidad o adherencia a cicatriz [ ]. Relación con portales artroscópicos, prótesis, incisiones, vena safena magna y masas [ ]. Reproducción de síntomas con presión focal [ ]. Comparación contralateral y limitaciones [ ].",
+        "placeholder": "Nervio safeno en canal aductor: relación con arteria femoral/sartorio/membrana vastoaductora [ ], calibre/CSA con nivel/método [ ], fascículos/ecogenicidad/continuidad [ ]. Salida del canal y compresión [ ]. Rama infrapatelar: origen/trayecto/calibre, neuroma, discontinuidad o adherencia a cicatriz [ ]. Relación con portales artroscópicos, prótesis, incisiones, safena magna y masas [ ]. Reproducción de síntomas [ ]. Comparación/limitaciones [ ].",
         "order": 1
       },
       {
@@ -4199,7 +4200,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio safeno [sin alteración visible / con alteración focal] en [canal aductor / región medial de rodilla / rama infrapatelar], [lado], con [hallazgos]. Neuroma/atrapamiento/cicatriz asociado [ ]. Diferenciar de lesión del nervio para vasto medial cuando corresponda. Limitaciones [ ].",
+        "placeholder": "Nervio safeno [sin alteración visible / con alteración focal] en [canal aductor/región medial de rodilla/rama infrapatelar], [lado], con [hallazgos]. Neuroma/atrapamiento/cicatriz [ ]. Diferenciar de nervio para vasto medial cuando corresponda. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -4207,14 +4208,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con distribución sensitiva y antecedentes quirúrgicos; considerar electrodiagnóstico si se requiere caracterización funcional. Si se sospecha masa profunda o lesión proximal del nervio femoral/plexo lumbar, ampliar estudio mediante RM según indicación. No asignar causalidad a una alteración morfológica sin concordancia clínica.",
+        "placeholder": "Correlacionar con territorio sensitivo y antecedentes quirúrgicos; considerar electrodiagnóstico si se requiere caracterización funcional. Si masa profunda o lesión proximal del nervio femoral/plexo lumbar, ampliar mediante RM según indicación. No asignar causalidad a alteración morfológica sin concordancia clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-25T00:00:00"
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Histerosonografía con Infusión Salina (SIS)",
@@ -4222,7 +4224,7 @@
     "id": "ad7b4fc5-8e96-42a3-bd54-6f0a1c2e3b45",
     "body_part": "ÚTERO",
     "version": "1.0",
-    "description": "Histerosonografía (SIS) con instilación transcervical de solución salina estéril bajo guía ecográfica para delinear la cavidad endometrial. Evalúa pólipos, miomas submucosos, sinequias y nicho de cesárea; no evalúa permeabilidad tubárica (HyCoSy es procedimiento separado).",
+    "description": "Ecografía transvaginal con infusión transcervical de solución salina estéril para caracterización de la cavidad endometrial. No evalúa permeabilidad tubárica salvo que se realice HyCoSy como procedimiento separado o adicional.",
     "defaults": {},
     "sections": [
       {
@@ -4230,7 +4232,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [sangrado uterino anormal/infertilidad/pérdida recurrente/anomalía intracavitaria]; fase del ciclo y FUR [ ]; excluir embarazo (prueba si indicada), infección pélvica activa/PID y presencia de DIU; alergias a látex/antisépticos [ ]. Programar preferentemente fase folicular temprana, tras finalizar sangrado y antes de ovulación (ideal antes del día 10 en ciclos regulares). Ecografía transvaginal basal previa y registro de útero/anexos. Consentimiento, asepsia, catéter transcervical [tipo/balloon], purgar aire, instilar solución salina estéril lentamente en tiempo real; documentar volumen/tolerancia/complicaciones. Si balloon, obtener imágenes adicionales tras desinflarlo.",
+        "placeholder": "Indicación [sangrado uterino anormal / pólipo / mioma submucoso / sinequias / infertilidad / nicho de cesárea / otra]. Confirmar ausencia de embarazo (prueba si clínicamente indicada); programar fase folicular temprana tras menstruación y antes de ovulación si ciclos regulares. No proceder con dolor inusual, cervicitis o secreción purulenta sin evaluación. Ecografía transvaginal basal documentada (útero, endometrio, miometrio, anexos y orientación). Consentimiento, alergias a látex/antiséptico, asepsia y catéter [ ]. Purgar catéter con solución estéril para evitar aire; instilar solución salina estéril lentamente bajo guía en tiempo real. Documentar tolerancia, distensión, balón y limitaciones.",
         "order": 0
       },
       {
@@ -4238,7 +4240,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía basal: útero, endometrio y miometrio [ ]; anexos/ovarios y líquido libre [ ]. SIS: distensión de cavidad [adecuada/inadecuada], paredes anterior/posterior, simetría y contorno; endometrio por capas en plano sagital (suma de capas) [ ]; pólipo [localización y 3 dimensiones/base]; mioma submucoso [FIGO, 3 dimensiones y porcentaje de proyección intracavitaria]; sinequias [localización/extensión]; anomalía mülleriana [ ]; nicho de cesárea [ ]. Canal cervical y cavidad inferior tras desinflar balón [ ]. Documentar áreas no distendidas, sangrado y limitaciones.",
+        "placeholder": "Endometrio basal: medir cada capa por separado en plano sagital y sumar; uniformidad/simetría [ ]. Cavidad durante distensión: pólipo [localización/tres ejes/base], mioma submucoso [FIGO, tres ejes/profundidad], sinequias [ ], anomalía mülleriana [ ], nicho de cesárea/istmocele [ ], líquido [ ]. Canal cervical y segmento uterino inferior; si se usó balón, imágenes tras desinflarlo para evaluar canal y segmento inferior. Miometrio/anexos solo según cobertura. Distensión adecuada [sí/no], dolor/espasmo/reflujo, limitaciones [ ].",
         "order": 1
       },
       {
@@ -4246,7 +4248,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "SIS [cavidad adecuadamente distendida sin lesión focal / pólipo / mioma submucoso / sinequias / anomalía / nicho de cesárea / estudio limitado-no diagnóstico], con localización y medidas [ ]. No inferir permeabilidad tubárica.",
+        "placeholder": "SIS [cavidad sin lesión focal / pólipo / mioma submucoso / sinequias / anomalía / nicho / no diagnóstica], con localización, tamaño, FIGO y limitaciones [ ]. No inferir permeabilidad tubárica.",
         "order": 2
       },
       {
@@ -4254,7 +4256,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con ecografía TV basal e indicación clínica. Histeroscopia/biopsia según hallazgo y criterio ginecológico. Si cavidad no se distiende o lesión no se delimita, considerar repetir/alternativa según contexto. SIS no demuestra permeabilidad tubárica; para ello usar HyCoSy/HSG. Si fiebre, dolor persistente o sangrado inusual posprocedimiento, contactar equipo tratante.",
+        "placeholder": "Correlacionar con ecografía transvaginal basal e indicación. Histeroscopia/biopsia según hallazgo y criterio ginecológico. No realizar/interpretar como HyCoSy si no se administró contraste y no se evaluó paso tubárico. Indicar valoración si fiebre, dolor persistente o sangrado inusual tras el procedimiento.",
         "order": 3
       }
     ],
@@ -4270,7 +4272,7 @@
     "id": "be8c5d06-9fa7-43b4-ce65-7a1b2d3e4f56",
     "body_part": "ÚTERO Y TROMPAS DE FALOPIO",
     "version": "1.0",
-    "description": "HyCoSy/sonosalpingografía para evaluar permeabilidad tubárica mediante instilación transcervical de contraste ecográfico (salina-aire, microburbujas o espuma) y visualización dinámica del paso tubárico y derrame peritoneal. No equivale a SIS simple, cuyo objetivo es la cavidad endometrial.",
+    "description": "Ecografía transvaginal dinámica con instilación transcervical de contraste ecográfico para evaluar permeabilidad tubárica en estudio de infertilidad. Diferente de SIS simple, cuyo objetivo es la cavidad endometrial.",
     "defaults": {},
     "sections": [
       {
@@ -4278,7 +4280,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [infertilidad/confirmación de oclusión/otra]; fase del ciclo/FUR [ ]; excluir embarazo y evaluar infección pélvica/cervicitis; alergias a látex/antisépticos/contraste [ ]. Fase folicular temprana tras menstruación y antes de ovulación; consentimiento y asepsia. Ecografía TV basal previa (útero, anexos, líquido libre). Catéter transcervical/balloon [ ]; medio [salina-aire/espuma/microburbujas], volumen administrado [ ]; instilación gradual bajo observación TV en tiempo real. Registrar dolor, espasmo, reflujo, tolerancia y limitaciones.",
+        "placeholder": "Indicación de estudio de infertilidad, antecedentes de EPI/cirugía/ectópico y lateralidad conocida [ ]. Confirmar ausencia de embarazo (prueba si indicada); fase folicular temprana tras menstruación y antes de ovulación. Posponer ante dolor inusual o secreción purulenta hasta evaluación. Ecografía transvaginal basal pélvica y cavidad [ ]. Asepsia, consentimiento, alergias a látex/antiséptico. Catéter transcervical con balón [ ]; purgar antes de insertar; medio [salina-aire/espuma/microburbujas/contraste autorizado], instilación gradual bajo guía transvaginal en tiempo real. Documentar tolerancia, espasmo, reflujo y limitaciones.",
         "order": 0
       },
       {
@@ -4286,7 +4288,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Útero/cavidad [ ]; cornua y segmento intersticial de cada trompa: visualización de burbujas/microburbujas/espuma [ ]; trayecto tubárico visible [ ]; paso y derrame peritoneal en fondo de saco [ ]. Trompa derecha [permeable/obstrucción aparente/no visualizada/no concluyente]; izquierda [ ]. Cantidad/cambio de líquido en fondo de saco [ ]. Reflujo por cérvix, espasmo, dolor, presión insuficiente, catéter/balloon y artefactos [ ]. La visualización completa de todos los segmentos puede no ser posible; ausencia de spill aislada no confirma obstrucción.",
+        "placeholder": "Útero/cavidad y líquido basal [ ]. Visualización de ambos cuernos en plano transversal [ ]. Trompa derecha e izquierda: paso de contraste desde porción intersticial/isthmica a ampolla/fimbrias [ ], derrame peritoneal [ ], lado y trayecto observado [ ]. Aumento de líquido en fondo de saco [ ]; rotación del paciente si realizada [ ]. Espasmo, reflujo, obstrucción aparente, adherencias/loculación o limitación por gas/miomas [ ]. Documentar si solo se ve paso proximal y si la visualización distal es incompleta. Ausencia de visualización aislada no equivale a obstrucción.",
         "order": 1
       },
       {
@@ -4294,7 +4296,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "HyCoSy [permeabilidad bilateral / permeabilidad unilateral / sospecha de obstrucción derecha/izquierda / no concluyente], sustentado por paso del contraste y derrame peritoneal [ ]. Limitaciones/posible espasmo o reflujo [ ]. No declarar obstrucción definitiva si la visualización/técnica fue insuficiente.",
+        "placeholder": "HyCoSy [permeabilidad bilateral / evidencia de permeabilidad al menos unilateral sin lateralización segura / sospecha de obstrucción derecha/izquierda / no concluyente]. Describir segmentos con paso/no paso y derrame [ ]. La falta de paso puede deberse a espasmo tubárico, reflujo o limitación técnica; no diagnosticar obstrucción definitiva por no visualización aislada.",
         "order": 2
       },
       {
@@ -4302,7 +4304,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con historia de infertilidad y otros estudios. Si no concluyente o sospecha de obstrucción, considerar HSG fluoroscópica u otra evaluación; espasmo tubárico puede simular obstrucción. No inferir integridad funcional tubárica ni fertilidad por permeabilidad ecográfica aislada. Antibiótico profiláctico no rutinario salvo antecedente de PID/protocolo específico.",
+        "placeholder": "Correlacionar con historia de infertilidad y calidad técnica. Si no concluyente o sospecha persistente de obstrucción, considerar HSG fluoroscópica u otra evaluación según equipo. SIS simple no demuestra permeabilidad tubárica. Explicar que derrame pélvico demuestra al menos una trompa permeable, pero no necesariamente identifica cuál si no se visualizó el trayecto.",
         "order": 3
       }
     ],
@@ -4318,14 +4320,14 @@
     "id": "c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4",
     "body_part": "CIRCULACIÓN INTRACRANEAL",
     "version": "1.0",
-    "description": "Monitorización TCD de señales microembólicas (HITS/MES) en vaso y ventana definidos.",
+    "description": "Monitorización TCD dirigida a detectar y cuantificar señales microembólicas (HITS/MES) en vaso intracraneal definido durante un periodo registrado. Distinta del estudio de shunt derecha-izquierda con contraste y del Doppler de vasoespasmo.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ictus/estenosis carotídea/fuente embólica/procedimiento cardíaco/otra]; vaso y lado [ACM derecha/izquierda/ambas]; profundidad [ ]; ventana [ ]; duración efectiva [min] (AIUM recomienda al menos 30 min para monitorización MES); fijación de sonda [ ]; condiciones basales, ritmo, tratamiento antitrombótico y maniobras [ ]. Monitorización continua con muestra de espectro y audio; si detección automática, revisar manualmente todos los eventos. Registrar periodos sin señal y calidad.",
+        "placeholder": "Indicación [ictus/TIA/estenosis carotídea/cirugía/otra]; vaso [ACM derecha/izquierda/ambas/otro], profundidad [ ], ventana [ ], método de monitorización [imagen/no imagen], fijación [ ], duración planificada y real [min]. Registrar condiciones basales, ritmo/PA y tratamiento antitrombótico si relevante. Para detección MES, monitorización del vaso objetivo al menos 30 min cuando factible, documentando periodos sin señal, artefactos, movimiento y calidad de ventana. No confundir con test de shunt con suero agitado/Valsalva.",
         "order": 0
       },
       {
@@ -4333,7 +4335,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "HITS/MES: número total y tasa por tiempo [ ]; lado/vaso/profundidad; distribución temporal; duración (<300 ms típico), amplitud (≥3 dB sobre fondo), señal unidireccional, sonido característico («chirp/moan») y confirmación visual/auditiva; descarte de artefactos por movimiento, sonda, ruido o turbulencia. Indicar si software automático y revisión manual. Duración real de monitorización y segmentos sin señal [ ]. No contar microburbujas provocadas como MES espontáneas; prueba de shunt es protocolo separado.",
+        "placeholder": "HITS/MES: número total [ ], lado/vaso/profundidad, distribución temporal, intensidad [dB sobre fondo], duración [ms], dirección/unidireccionalidad y patrón espectral/sonoro característico. Aplicar criterios: señal transitoria habitualmente <300 ms, ≥3 dB sobre fondo, unidireccional y sonido tipo chirp/moan; descartar artefactos de movimiento/equipo. Confirmación visual y auditiva de cada señal; si software automático, revisión manual. Duración efectiva [ ], periodos sin señal/segmentos no monitorizados [ ].",
         "order": 1
       },
       {
@@ -4341,7 +4343,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Monitorización TCD [sin MES detectadas / MES aisladas / MES frecuentes], total [ ] en [ ] min, tasa [ ] por hora, vaso/lado [ ], calidad [ ]. Ausencia de MES solo durante el periodo/vaso monitorizado; no excluye embolización fuera de ese intervalo.",
+        "placeholder": "Monitorización TCD [sin HITS/MES detectadas / MES aisladas / MES frecuentes], total [ ] en [ ] min, vaso/lado/profundidad [ ]. Calidad y limitaciones [ ]. Ausencia durante la ventana monitorizada no excluye embolización fuera del periodo ni en otros territorios.",
         "order": 2
       },
       {
@@ -4349,7 +4351,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con etiología y contexto clínico. Si detección automática, confirmar eventos manualmente. No inferir fuente ni riesgo embólico global por recuento aislado; estudio no sustituye evaluación etiológica ni monitorización prolongada si indicada.",
+        "placeholder": "Interpretar según vaso, duración, ventana y calidad; correlacionar con etiología y tratamiento. Si la pregunta es shunt derecha-izquierda, realizar protocolo específico con contraste agitado y Valsalva, no extrapolar este estudio MES. No convertir número aislado de MES en recomendación terapéutica automática.",
         "order": 3
       }
     ],
