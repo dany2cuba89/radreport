@@ -2609,19 +2609,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de referencia con marcador cutáneo; asepsia y canulación suave del orificio externo con catéter fino sin forzar ni crear falsa vía. Inyección lenta de contraste hidrosoluble bajo fluoroscopia y proyecciones AP/oblicuas/lateral según anatomía. Registrar localización del orificio, tipo de acceso, volumen aproximado, tolerancia y si existe drenaje/catéter previo. No realizar inyección forzada; valorar abortar si dolor intenso, resistencia o sospecha de sepsis no controlada."
+        "text": "Radiografía de referencia con marcador cutáneo; documentar orificio externo y localización. Asepsia y canulación suave con catéter fino, sin forzar ni crear falsa vía. Inyectar lentamente contraste hidrosoluble bajo fluoroscopia, con proyecciones AP/oblicuas/lateral según anatomía; registrar volumen aproximado, tolerancia, drenaje/catéter previo y segmentos no opacificados. No realizar o interrumpir ante sepsis no controlada, dolor intenso o resistencia; evitar inyección a presión."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Trayecto [origen cutáneo, dirección, longitud, calibre, ramificaciones y cavidades]. Comunicación demostrada con [órgano/asa intestinal/vejiga/otra estructura] [sí/no/no concluyente]. Si termina ciegamente, describirlo como seno/sinus; colección o absceso asociado [ ]. Reflujo a estructuras adyacentes, obstrucción por detritos o limitación por falta de opacificación [ ]. No afirmar ausencia de comunicación si el estudio es técnicamente limitado."
+        "text": "Describir trayecto desde el orificio cutáneo: dirección, longitud, calibre, ramificaciones, cavidades y relación con estructuras vecinas. Comunicación con órgano/asa/vejiga [demostrada/no demostrada/no concluyente]. Trayecto ciego: seno/sinus. Colección/absceso, reflujo, obstrucción por detritos y limitaciones por edema o falta de opacificación [ ]. No excluir comunicación proximal/distal si el contraste no progresa."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Fistulografía: trayecto con comunicación demostrada con ... / Sinografía: trayecto ciego sin comunicación demostrada / estudio no concluyente]. Extensión y complicaciones [ ]."
+        "text": "[Fistulografía: comunicación demostrada con ... / Sinografía: trayecto ciego sin comunicación demostrada / estudio no concluyente]. Extensión, ramificaciones y colección asociada [ ]. Aclarar limitaciones técnicas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con cirugía y clínica. TC o RM puede ser necesaria si se requiere valorar extensión extraluminal, absceso o anatomía no opacificada. No recomendar cirugía ni tratamiento específico de forma automática."
+        "text": "Correlacionar con cirugía y clínica. En fístulas perianales/rectales, RM pélvica o TC suele ser preferible para cartografiar absceso y trayectos complejos; en fístula enterocutánea, fistulografía puede complementar TC con contraste IV. TC/RM si extensión extraluminal o anatomía no opacificada. No realizar en sepsis no controlada ni recomendar tratamiento automáticamente."
       }
     },
     "sections": [
@@ -2630,7 +2630,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de referencia con marcador cutáneo; asepsia y canulación suave del orificio externo con catéter fino sin forzar ni crear falsa vía. Inyección lenta de contraste hidrosoluble bajo fluoroscopia y proyecciones AP/oblicuas/lateral según anatomía. Registrar localización del orificio, tipo de acceso, volumen aproximado, tolerancia y si existe drenaje/catéter previo. No realizar inyección forzada; valorar abortar si dolor intenso, resistencia o sospecha de sepsis no controlada.",
+        "placeholder": "Radiografía de referencia con marcador cutáneo; documentar orificio externo y localización. Asepsia y canulación suave con catéter fino, sin forzar ni crear falsa vía. Inyectar lentamente contraste hidrosoluble bajo fluoroscopia, con proyecciones AP/oblicuas/lateral según anatomía; registrar volumen aproximado, tolerancia, drenaje/catéter previo y segmentos no opacificados. No realizar o interrumpir ante sepsis no controlada, dolor intenso o resistencia; evitar inyección a presión.",
         "order": 0
       },
       {
@@ -2638,7 +2638,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Trayecto [origen cutáneo, dirección, longitud, calibre, ramificaciones y cavidades]. Comunicación demostrada con [órgano/asa intestinal/vejiga/otra estructura] [sí/no/no concluyente]. Si termina ciegamente, describirlo como seno/sinus; colección o absceso asociado [ ]. Reflujo a estructuras adyacentes, obstrucción por detritos o limitación por falta de opacificación [ ]. No afirmar ausencia de comunicación si el estudio es técnicamente limitado.",
+        "placeholder": "Describir trayecto desde el orificio cutáneo: dirección, longitud, calibre, ramificaciones, cavidades y relación con estructuras vecinas. Comunicación con órgano/asa/vejiga [demostrada/no demostrada/no concluyente]. Trayecto ciego: seno/sinus. Colección/absceso, reflujo, obstrucción por detritos y limitaciones por edema o falta de opacificación [ ]. No excluir comunicación proximal/distal si el contraste no progresa.",
         "order": 1
       },
       {
@@ -2646,7 +2646,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Fistulografía: trayecto con comunicación demostrada con ... / Sinografía: trayecto ciego sin comunicación demostrada / estudio no concluyente]. Extensión y complicaciones [ ].",
+        "placeholder": "[Fistulografía: comunicación demostrada con ... / Sinografía: trayecto ciego sin comunicación demostrada / estudio no concluyente]. Extensión, ramificaciones y colección asociada [ ]. Aclarar limitaciones técnicas.",
         "order": 2
       },
       {
@@ -2654,14 +2654,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con cirugía y clínica. TC o RM puede ser necesaria si se requiere valorar extensión extraluminal, absceso o anatomía no opacificada. No recomendar cirugía ni tratamiento específico de forma automática.",
+        "placeholder": "Correlacionar con cirugía y clínica. En fístulas perianales/rectales, RM pélvica o TC suele ser preferible para cartografiar absceso y trayectos complejos; en fístula enterocutánea, fistulografía puede complementar TC con contraste IV. TC/RM si extensión extraluminal o anatomía no opacificada. No realizar en sepsis no controlada ni recomendar tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "curated_clinical_audit"
   },
   {
@@ -2674,19 +2674,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Glándula [parótida/submandibular] y lado [ ]; canulación del conducto [Stenon/Wharton]; contraste hidrosoluble [tipo/volumen]; inyección bajo fluoroscopia [ ]; proyecciones y fase posestimulación/evacuación [si realizada]."
+        "text": "Indicar glándula [parótida/submandibular], lado y pregunta ductal. Confirmar ausencia de sialadenitis aguda y reacción previa relevante a contraste yodado. Canulación atraumática de Stenon/Wharton e inyección retrógrada lenta de contraste yodado hidrosoluble bajo fluoroscopia; registrar volumen, proyecciones y fase de evacuación/estimulación solo si realizada. Interrumpir ante dolor intenso, resistencia o extravasación."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Conducto principal y ramas intraglandulares opacificadas; calibre, contorno, estenosis, defectos de repleción/litiasis, sialectasias, extravasación y retención del contraste; tiempo de evacuación solo si medido. Documentar ramas no opacificadas y dificultad de canulación."
+        "text": "Árbol ductal principal y ramas opacificadas; calibre, contorno, estenosis, defectos de repleción/cálculos, sialectasias, extravasación y retención. Describir nivel de obstrucción y ramas no opacificadas; tiempo de evacuación solo si medido. No interpretar burbujas de aire como cálculos ni asumir visualización completa si la canulación fue limitada."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Sialografía: [árbol ductal sin alteración demostrada / estenosis / sialectasias / defecto de repleción / extravasación / estudio no diagnóstico]."
+        "text": "Sialografía [árbol ductal sin alteración demostrada / estenosis / sialectasias / defecto de repleción / extravasación / no diagnóstica], con localización y lado [ ]. Hallazgos ductales no establecen por sí solos Sjögren ni malignidad."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Técnica invasiva de uso seleccionado; ecografía suele ser primera evaluación. Correlacionar con síntomas y US/TC/RM; no inferir Sjögren ni etiología autoinmune solo por sialectasias."
+        "text": "Estudio invasivo de uso seleccionado, principalmente para enfermedad ductal crónica/estenosis cuando la imagen no invasiva no resuelve la pregunta. Ecografía suele ser primera evaluación; RM-sialografía/TC según sospecha. Contraindicada en sialadenitis aguda; evitar si reacción grave a contraste yodado. No usar como cribado de masa glandular."
       }
     },
     "sections": [
@@ -2695,7 +2695,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándula [parótida/submandibular] y lado [ ]; canulación del conducto [Stenon/Wharton]; contraste hidrosoluble [tipo/volumen]; inyección bajo fluoroscopia [ ]; proyecciones y fase posestimulación/evacuación [si realizada].",
+        "placeholder": "Indicar glándula [parótida/submandibular], lado y pregunta ductal. Confirmar ausencia de sialadenitis aguda y reacción previa relevante a contraste yodado. Canulación atraumática de Stenon/Wharton e inyección retrógrada lenta de contraste yodado hidrosoluble bajo fluoroscopia; registrar volumen, proyecciones y fase de evacuación/estimulación solo si realizada. Interrumpir ante dolor intenso, resistencia o extravasación.",
         "order": 0
       },
       {
@@ -2703,7 +2703,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Conducto principal y ramas intraglandulares opacificadas; calibre, contorno, estenosis, defectos de repleción/litiasis, sialectasias, extravasación y retención del contraste; tiempo de evacuación solo si medido. Documentar ramas no opacificadas y dificultad de canulación.",
+        "placeholder": "Árbol ductal principal y ramas opacificadas; calibre, contorno, estenosis, defectos de repleción/cálculos, sialectasias, extravasación y retención. Describir nivel de obstrucción y ramas no opacificadas; tiempo de evacuación solo si medido. No interpretar burbujas de aire como cálculos ni asumir visualización completa si la canulación fue limitada.",
         "order": 1
       },
       {
@@ -2711,7 +2711,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sialografía: [árbol ductal sin alteración demostrada / estenosis / sialectasias / defecto de repleción / extravasación / estudio no diagnóstico].",
+        "placeholder": "Sialografía [árbol ductal sin alteración demostrada / estenosis / sialectasias / defecto de repleción / extravasación / no diagnóstica], con localización y lado [ ]. Hallazgos ductales no establecen por sí solos Sjögren ni malignidad.",
         "order": 2
       },
       {
@@ -2719,15 +2719,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Técnica invasiva de uso seleccionado; ecografía suele ser primera evaluación. Correlacionar con síntomas y US/TC/RM; no inferir Sjögren ni etiología autoinmune solo por sialectasias.",
+        "placeholder": "Estudio invasivo de uso seleccionado, principalmente para enfermedad ductal crónica/estenosis cuando la imagen no invasiva no resuelve la pregunta. Ecografía suele ser primera evaluación; RM-sialografía/TC según sospecha. Contraindicada en sialadenitis aguda; evitar si reacción grave a contraste yodado. No usar como cribado de masa glandular.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Histerosalpingografía (HSG)",
@@ -2739,19 +2739,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación [ ]; fecha de última menstruación/fase del ciclo [ ]; exclusión de embarazo según protocolo [ ]; infección pélvica activa/sangrado [ ]; consentimiento y antecedentes de reacción a contraste [ ]. Cateterización cervical [tipo/dispositivo]; contraste yodado hidrosoluble [tipo/volumen]; fluoroscopia durante llenado uterino y tubárico; proyecciones [ ]; maniobras/compresión [ ]; tolerancia, dificultad y limitaciones [ ]. Registrar intravasación o extravasación si ocurre."
+        "text": "Indicación [ ]; fecha de última menstruación y fase del ciclo [ ]; realizar en fase folicular temprana, habitualmente tras finalizar menstruación y antes de ovulación (aprox. días 7–11 según ciclo/protocolo). Excluir embarazo; prueba el día del procedimiento si existe incertidumbre. No realizar con embarazo posible/no excluido, infección pélvica activa o sangrado vaginal activo significativo. Consentimiento, antecedentes de reacción a contraste yodado e infección pélvica [ ]. Cateterización cervical [ ]; contraste yodado hidrosoluble e inyección lenta a baja presión bajo fluoroscopia; registrar proyecciones, tolerancia, maniobras y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Canal cervical [ ]; cavidad uterina: forma, contorno, defectos de llenado, sinequias o extravasación [ ]; trompa derecha: opacificación por segmentos, calibre, contorno, dilatación/obstrucción y nivel [ ]; trompa izquierda: idem [ ]; derrame peritoneal libre o loculado por lado [ ]; intravasación venosa/linfática [ ]; reflujo o llenado incompleto [ ]; limitaciones [ ]. No inferir permeabilidad si no hay opacificación y derrame demostrable."
+        "text": "Canal cervical [ ]; cavidad uterina: contorno, defectos de llenado, sinequias y extravasación [ ]; trompa derecha e izquierda por separado: opacificación segmentaria, calibre, contorno, dilatación/obstrucción y nivel [ ]; derrame peritoneal libre o loculado por lado [ ]; intravasación venosa/linfática [ ]; reflujo, espasmo tubárico, llenado incompleto y limitaciones [ ]. La permeabilidad requiere opacificación tubárica y derrame peritoneal; la ausencia de derrame no distingue siempre obstrucción verdadera de espasmo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cavidad uterina [ ]; permeabilidad tubárica derecha [demostrada/no demostrada/no concluyente]; izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no caracteriza por sí sola el contorno uterino externo para diferenciar todas las anomalías müllerianas."
+        "text": "Cavidad uterina [ ]; permeabilidad derecha [demostrada/no demostrada/no concluyente] e izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no define por sí sola el contorno uterino externo ni clasifica todas las anomalías müllerianas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con historia clínica y antecedentes de cirugía/infección. Hallazgo proximal unilateral puede requerir correlación o confirmación adicional según contexto; no indicar tratamiento de infertilidad desde la plantilla."
+        "text": "Correlacionar con historia clínica, cirugía e infección previa. Si se observa intravasación, detener la inyección y documentar extensión. Una obstrucción proximal puede deberse a espasmo o posición del catéter y requerir correlación/repetición o evaluación selectiva según contexto. Ecografía/sonohisterografía o RM para caracterización uterina adicional. No indicar tratamiento de infertilidad desde la plantilla."
       }
     },
     "sections": [
@@ -2760,7 +2760,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]; fecha de última menstruación/fase del ciclo [ ]; exclusión de embarazo según protocolo [ ]; infección pélvica activa/sangrado [ ]; consentimiento y antecedentes de reacción a contraste [ ]. Cateterización cervical [tipo/dispositivo]; contraste yodado hidrosoluble [tipo/volumen]; fluoroscopia durante llenado uterino y tubárico; proyecciones [ ]; maniobras/compresión [ ]; tolerancia, dificultad y limitaciones [ ]. Registrar intravasación o extravasación si ocurre.",
+        "placeholder": "Indicación [ ]; fecha de última menstruación y fase del ciclo [ ]; realizar en fase folicular temprana, habitualmente tras finalizar menstruación y antes de ovulación (aprox. días 7–11 según ciclo/protocolo). Excluir embarazo; prueba el día del procedimiento si existe incertidumbre. No realizar con embarazo posible/no excluido, infección pélvica activa o sangrado vaginal activo significativo. Consentimiento, antecedentes de reacción a contraste yodado e infección pélvica [ ]. Cateterización cervical [ ]; contraste yodado hidrosoluble e inyección lenta a baja presión bajo fluoroscopia; registrar proyecciones, tolerancia, maniobras y limitaciones.",
         "order": 0
       },
       {
@@ -2768,7 +2768,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Canal cervical [ ]; cavidad uterina: forma, contorno, defectos de llenado, sinequias o extravasación [ ]; trompa derecha: opacificación por segmentos, calibre, contorno, dilatación/obstrucción y nivel [ ]; trompa izquierda: idem [ ]; derrame peritoneal libre o loculado por lado [ ]; intravasación venosa/linfática [ ]; reflujo o llenado incompleto [ ]; limitaciones [ ]. No inferir permeabilidad si no hay opacificación y derrame demostrable.",
+        "placeholder": "Canal cervical [ ]; cavidad uterina: contorno, defectos de llenado, sinequias y extravasación [ ]; trompa derecha e izquierda por separado: opacificación segmentaria, calibre, contorno, dilatación/obstrucción y nivel [ ]; derrame peritoneal libre o loculado por lado [ ]; intravasación venosa/linfática [ ]; reflujo, espasmo tubárico, llenado incompleto y limitaciones [ ]. La permeabilidad requiere opacificación tubárica y derrame peritoneal; la ausencia de derrame no distingue siempre obstrucción verdadera de espasmo.",
         "order": 1
       },
       {
@@ -2776,7 +2776,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cavidad uterina [ ]; permeabilidad tubárica derecha [demostrada/no demostrada/no concluyente]; izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no caracteriza por sí sola el contorno uterino externo para diferenciar todas las anomalías müllerianas.",
+        "placeholder": "Cavidad uterina [ ]; permeabilidad derecha [demostrada/no demostrada/no concluyente] e izquierda [ ]; nivel de obstrucción si visible [ ]; hallazgos asociados [ ]. La HSG no define por sí sola el contorno uterino externo ni clasifica todas las anomalías müllerianas.",
         "order": 2
       },
       {
@@ -2784,7 +2784,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con historia clínica y antecedentes de cirugía/infección. Hallazgo proximal unilateral puede requerir correlación o confirmación adicional según contexto; no indicar tratamiento de infertilidad desde la plantilla.",
+        "placeholder": "Correlacionar con historia clínica, cirugía e infección previa. Si se observa intravasación, detener la inyección y documentar extensión. Una obstrucción proximal puede deberse a espasmo o posición del catéter y requerir correlación/repetición o evaluación selectiva según contexto. Ecografía/sonohisterografía o RM para caracterización uterina adicional. No indicar tratamiento de infertilidad desde la plantilla.",
         "order": 3
       }
     ],
@@ -2792,7 +2792,7 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
-    "content_source": "export_fallback"
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Articulaciones Acromioclaviculares (AP y Outlet ± Zanca)",
@@ -2801,14 +2801,31 @@
     "body_part": "HOMBRO",
     "version": "1.0",
     "description": "Radiografía dirigida de articulaciones acromioclaviculares; AP erecta y vista outlet/lateral colimada a la articulación, con Zanca u otras proyecciones complementarias cuando estén indicadas.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía dirigida de ambas articulaciones AC o lado sintomático; AP erecta y Zanca (haz 10–15° cefálico) cuando se requiera valorar separación. Añadir axilar/axial o Alexander/cross-body si se sospecha desplazamiento posterior o inestabilidad horizontal. Comparación bilateral solo si aporta; vistas con carga/estrés no rutinarias y solo si solicitadas. Registrar proyecciones realmente adquiridas y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Articulación AC: alineación, anchura, desplazamiento superior y posterior, distancia coracoclavicular y comparación contralateral si adquirida; cortical distal clavicular/acromial, fractura y partes blandas visibles. La vista AP/Zanca valora principalmente desplazamiento vertical; la inestabilidad horizontal requiere vista axial/Alexander adecuada."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Articulación AC [alineación conservada / ensanchamiento / desplazamiento superior / posterior / cambios degenerativos / fractura]. Clasificación Rockwood solo si las proyecciones permiten evaluar desplazamiento vertical y, cuando corresponda, horizontal; indicar limitaciones."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TC si trauma complejo o fractura que requiere caracterización. RM/US si la pregunta es ligamentaria o de partes blandas y cambia el manejo. No inferir estabilidad horizontal ni asignar Rockwood definitivo sin vista apropiada; no solicitar vistas de estrés de rutina."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de articulaciones acromioclaviculares [unilateral/bilateral], AP erecta y vista outlet/lateral colimada a la articulación. Proyección Zanca [si realizada]; comparación bilateral y vistas de estrés/carga o Alexander [solo si solicitadas e indicadas]. No incluir proyección Serendipity en este estudio: corresponde a la articulación esternoclavicular.",
+        "placeholder": "Radiografía dirigida de ambas articulaciones AC o lado sintomático; AP erecta y Zanca (haz 10–15° cefálico) cuando se requiera valorar separación. Añadir axilar/axial o Alexander/cross-body si se sospecha desplazamiento posterior o inestabilidad horizontal. Comparación bilateral solo si aporta; vistas con carga/estrés no rutinarias y solo si solicitadas. Registrar proyecciones realmente adquiridas y limitaciones.",
         "order": 0
       },
       {
@@ -2816,7 +2833,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación acromioclavicular: alineación, anchura, desplazamiento superior/posterior, distancia coracoclavicular, edema de partes blandas, fractura distal de clavícula/acromion; comparación contralateral si adquirida. Registrar si se realizó vista con carga/outlet y limitaciones.",
+        "placeholder": "Articulación AC: alineación, anchura, desplazamiento superior y posterior, distancia coracoclavicular y comparación contralateral si adquirida; cortical distal clavicular/acromial, fractura y partes blandas visibles. La vista AP/Zanca valora principalmente desplazamiento vertical; la inestabilidad horizontal requiere vista axial/Alexander adecuada.",
         "order": 1
       },
       {
@@ -2824,7 +2841,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación acromioclavicular: [alineación conservada / ensanchamiento / desplazamiento / lesión compatible con separación AC / artrosis / fractura]. Clasificación Rockwood solo si el protocolo y las vistas permiten evaluarla.",
+        "placeholder": "Articulación AC [alineación conservada / ensanchamiento / desplazamiento superior / posterior / cambios degenerativos / fractura]. Clasificación Rockwood solo si las proyecciones permiten evaluar desplazamiento vertical y, cuando corresponda, horizontal; indicar limitaciones.",
         "order": 2
       },
       {
@@ -2832,15 +2849,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC si trauma complejo o sospecha de fractura; RM/US si pregunta sobre ligamentos o tejidos blandos. No inferir estabilidad horizontal sin vista apropiada.",
+        "placeholder": "TC si trauma complejo o fractura que requiere caracterización. RM/US si la pregunta es ligamentaria o de partes blandas y cambia el manejo. No inferir estabilidad horizontal ni asignar Rockwood definitivo sin vista apropiada; no solicitar vistas de estrés de rutina.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Hombro (AP y Proyecciones Dirigidas)",
@@ -2849,14 +2866,31 @@
     "body_part": "HOMBRO",
     "version": "1.0",
     "description": "Radiografía de hombro con al menos dos proyecciones, una de ellas AP o Grashey; Y escapular, axilar, Velpeau u otras según la pregunta clínica.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Lado [derecho/izquierdo]; obtener al menos dos proyecciones ortogonales, una AP (rotación interna/externa o Grashey según indicación) y una segunda Y escapular o axilar. Velpeau si el paciente no tolera abducción; no forzar movimiento. Registrar proyecciones realmente adquiridas, posición, limitaciones por dolor/inmovilización y si la articulación queda parcialmente excluida."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Alineación glenohumeral en proyecciones disponibles [ ]; articulación AC [ ]; corticales de clavícula distal, acromion, escápula y húmero proximal [ ]; fractura/luxación [ ]; espacio acromiohumeral solo si medible; cambios degenerativos/calcificaciones [ ]; tejidos blandos solo si visibles. Aclarar si no hay vista axial/Y suficiente para valorar luxación posterior o alineación."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos óseos y articulares del hombro [lado] [ ]. Alineación glenohumeral [conservada/alterada/no valorable] según proyecciones disponibles. No excluir luxación o fractura oculta si la serie es incompleta."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Radiografía es el estudio inicial habitual en dolor agudo. Si radiografías normales/indeterminadas y persiste sospecha de fractura oculta, TC sin contraste o RM sin contraste según pregunta; US/RM si sospecha de manguito y la evaluación clínica lo justifica. No recomendar RM automáticamente ni excluir lesión del manguito/labrum por radiografía simple."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado [derecho/izquierdo]; obtener al menos dos proyecciones, una AP o Grashey; segunda vista y adicionales [Y escapular, axilar, Velpeau u otra] según indicación, movilidad y tolerancia. Registrar vistas realmente adquiridas y limitaciones por dolor/inmovilización. No afirmar serie completa si faltan proyecciones.",
+        "placeholder": "Lado [derecho/izquierdo]; obtener al menos dos proyecciones ortogonales, una AP (rotación interna/externa o Grashey según indicación) y una segunda Y escapular o axilar. Velpeau si el paciente no tolera abducción; no forzar movimiento. Registrar proyecciones realmente adquiridas, posición, limitaciones por dolor/inmovilización y si la articulación queda parcialmente excluida.",
         "order": 0
       },
       {
@@ -2864,7 +2898,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación glenohumeral en las proyecciones disponibles [ ]; articulación acromioclavicular [ ]; corticales de clavícula distal, acromion, escápula y húmero proximal [ ]; fractura/luxación [ ]; espacio acromiohumeral [solo si medible]; cambios degenerativos/calcificaciones [ ]; tejidos blandos [solo hallazgos visibles]. No clasificar tipo de acromion ni excluir lesión del manguito por radiografía simple.",
+        "placeholder": "Alineación glenohumeral en proyecciones disponibles [ ]; articulación AC [ ]; corticales de clavícula distal, acromion, escápula y húmero proximal [ ]; fractura/luxación [ ]; espacio acromiohumeral solo si medible; cambios degenerativos/calcificaciones [ ]; tejidos blandos solo si visibles. Aclarar si no hay vista axial/Y suficiente para valorar luxación posterior o alineación.",
         "order": 1
       },
       {
@@ -2872,7 +2906,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos óseos y articulares del hombro [lado] [ ]. Aclarar si la alineación no puede valorarse por ausencia de proyección adecuada.",
+        "placeholder": "Hallazgos óseos y articulares del hombro [lado] [ ]. Alineación glenohumeral [conservada/alterada/no valorable] según proyecciones disponibles. No excluir luxación o fractura oculta si la serie es incompleta.",
         "order": 2
       },
       {
@@ -2880,7 +2914,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si persiste sospecha de lesión del manguito, labrum o fractura oculta, considerar ecografía, RM o TC según la pregunta clínica; no recomendar RM automáticamente.",
+        "placeholder": "Radiografía es el estudio inicial habitual en dolor agudo. Si radiografías normales/indeterminadas y persiste sospecha de fractura oculta, TC sin contraste o RM sin contraste según pregunta; US/RM si sospecha de manguito y la evaluación clínica lo justifica. No recomendar RM automáticamente ni excluir lesión del manguito/labrum por radiografía simple.",
         "order": 3
       }
     ],
@@ -2888,7 +2922,7 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
-    "content_source": "export_fallback"
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Brazo / Húmero (AP y Lateral)",
