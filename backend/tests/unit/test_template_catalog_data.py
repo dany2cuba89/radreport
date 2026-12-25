@@ -2748,7 +2748,7 @@ def test_tanda_202_breast_mammography_ductography_and_biopsy_templates_are_disti
     cnb = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
     post = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
     assert "no es la prueba inicial" in duct and "secreción patológica" in duct
-    assert "2d sintetizadas" in dbt and "cems" not in dbt
+    assert "2d sintetizadas" in dbt and "no son equivalentes a cem" in dbt
     assert "paciente asintomática" in screening and "bi-rads 0" in screening
     assert "cnb" in cnb and "no vab" in cnb and "concordancia radiológico-patológica" in cnb
     assert "mastectomía total" in post and "cirugía conservadora" in post
