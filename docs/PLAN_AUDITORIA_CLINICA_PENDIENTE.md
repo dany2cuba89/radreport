@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 129 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
+Última actualización: Tanda 130 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **419**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
+- Plantillas oficiales distribuidas: **421**, todas activas.
+- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 75; NM 40; PT 2; US 108.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **419**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **419**.
+- UUID únicos: **421**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **421**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 419 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 419 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 421 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 130: se desagrupa RM de columna posquirúrgica en tres protocolos: fibrosis epidural/hernia recidivante, infección espinal (discitis-osteomielitis/absceso epidural) y sospecha de fuga de LCR con mielografía RM no invasiva. Se elimina el control fijo a 6–8 semanas y el uso opcional de mielografía RM intratecal como si fuera rutinario. Fuentes ACR Suspected Spine Infection, ACR Myelography/Cisternography y consenso SIH 2023. +2 plantillas MR.
+
 
 - Tanda 129: revisión de tres plantillas de RM prostática. Se separan mpMRI diagnóstica prebiopsia, mapeo de blancos para fusión y vigilancia activa; se limita PI-RADS a caracterización inicial/lesiones y se actualiza PRECISE v2 (3-V/3-NonV/X, comparación basal y previa). Se eliminan recomendaciones de biopsia/seguimiento automático y defaults contradictorios. Fuentes ACR/ESUR PI-RADS v2.1 y PRECISE v2 2024. Prueba de no regresión; sin cambio en conteo.
 
@@ -119,9 +122,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 419 definiciones, 419 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 421 definiciones, 421 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 419 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 421 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
