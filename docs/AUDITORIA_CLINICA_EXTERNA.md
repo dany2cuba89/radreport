@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 77):** auditoría en curso. Hay 398 UUID únicos con revisión individual documentada, de un catálogo de 521 definiciones; quedan 123 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 78):** auditoría en curso. Hay 408 UUID únicos con revisión individual documentada, de un catálogo de 521 definiciones; quedan 113 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2077,3 +2077,28 @@ La revisión de CR detectó dos plantillas activas de cavografía que mezclaban 
 6. **ACR–SIR Standards for Diagnostic Arteriography** y guías de intervencionismo visceral: la adquisición debe limitarse a territorios cateterizados y a la pregunta clínica; la selección de intervención depende del hallazgo y contexto, no del nombre genérico del procedimiento.
 
 **Límites:** angiografía renal/mesentérica/celíaca por catéter no se presenta como prueba inicial rutinaria cuando CTA/MRA/Doppler son apropiados. La recomendación de anticoagulación, angioplastia, stent, embolización o cirugía no se automatiza. Las mediciones hemodinámicas se informan solo si se obtuvieron y con su método.
+
+
+## Tanda 78 — Corrección de plantillas musculoesqueléticas y densitométricas
+
+El análisis de grupos con placeholders idénticos encontró contaminación entre articulación acromioclavicular y hombro, mano y muñeca, así como un protocolo dinámico cervical que no describía flexión/extensión. Dos DEXA compartían contenido aunque una incluía VFA/TBS. También había duplicados de rodilla y senos paranasales.
+
+### Cambios aplicados
+
+- **Articulación acromioclavicular** `b02eeb2d-7d3f-4b7c-ad83-6aaf43389064`: se sustituyó el texto de hombro glenohumeral por alineación AC, distancia coracoclavicular, desplazamiento, vistas Zanca/Alexander/axilar y limitaciones para clasificación.
+- **Mano** `42744721-14fd-4c0b-bb54-d1f8246eaa91` y **mano + muñeca** `ebc8d17c-04a9-430c-ae41-4d97805a32ae`: ahora separan anatomía de falanges/metacarpianos frente a radio/ulna distal y carpo. Se indica que una serie de mano no sustituye una serie de muñeca.
+- **Cervical flexión-extensión** `de7e5593-4f8a-44be-bea3-e7235f9ff63d`: ahora exige comparar alineación dinámica y excursión alcanzada; una movilidad limitada no excluye inestabilidad.
+- **DXA central** `7477c241-938f-4ccc-a60b-dfbd0161036f` se diferencia de **DXA con VFA/TBS** `52590944-9bc6-40a6-b499-b77085428f12`; VFA y TBS se informan solo cuando se realizan, con limitaciones técnicas. Se evita que la plantilla central sugiera VFA/TBS sin adquisición.
+- **Rodilla:** se conserva `8f2c1810-1204-47c2-a6c6-44ee74b31515` con proyección axial patelofemoral y túnel; se retira el duplicado `333a79de-cb75-4aaa-befe-5508b1fe8ec9`.
+- **Senos paranasales:** se conserva la plantilla con Waters, Caldwell y lateral `05ba1048-5658-45e2-8b16-df131477edbd`; se retira el duplicado parcial `bc0f2589-7fad-4ec5-8204-1874a11cdca1`.
+
+### Fuentes externas contrastadas
+
+1. **ISCD Official Positions 2023.** Define sitios válidos para diagnóstico DXA, uso de T-scores/Z-scores por edad/estado menopáusico, requisitos de reporte, VFA y limitaciones de TBS. TBS no debe usarse aislado para decidir tratamiento. https://iscd.org/official-positions-2023/
+2. **ACR–ASSR–SPR–SSR Practice Parameter for Spine Radiography.** Las vistas flexión/extensión son adicionales para evaluación seleccionada de inestabilidad cervical; una excursión limitada no permite excluirla y puede requerirse RM. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=152
+3. **ACR Appropriateness Criteria — Acute Shoulder Pain (2024).** Radiografía de hombro es la imagen inicial habitual; la evaluación de lesión AC requiere vistas dirigidas y no debe confundirse con proyecciones glenohumerales. https://acsearch.acr.org/docs/69433/narrative/
+4. **The Diagnosis and Treatment of Acute Dislocation of the Acromioclavicular Joint.** Describe evaluación radiográfica específica AC con vistas Zanca, axilar y Alexander, y la importancia de desplazamiento vertical/horizontal. https://pmc.ncbi.nlm.nih.gov/articles/PMC6435864/
+5. **ACR Appropriateness Criteria — Acute Hand and Wrist Trauma.** Recomienda vistas adecuadas de cada región; las series de mano y muñeca no son intercambiables y dos proyecciones pueden ser insuficientes en trauma. https://acsearch.acr.org/docs/.
+6. **Hand Tips & Tricks: Wrist and Hand Radiography.** Explica que la mano y la muñeca requieren series específicas y que la muñeca no queda posicionada correctamente en una serie de mano. https://www.upoj.org/wp-content/uploads/v27/035_Buterbaugh.pdf
+
+**Límites:** las vistas dinámicas cervicales se reservan para indicaciones seleccionadas y no deben forzarse. No se infiere lesión ligamentaria, estabilidad horizontal AC o diagnóstico de osteoporosis por técnicas/sitios no validados. La recomendación de tratamiento se mantiene fuera de la plantilla.
