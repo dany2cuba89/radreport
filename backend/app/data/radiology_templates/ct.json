@@ -541,7 +541,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de columna cervical, dorsal o lumbar con grosor de 1 mm, reconstrucciones axiales, sagitales, coronales y oblicuas dirigidas a forámenes, ventana ósea de alta resolución y partes blandas. Protocolo no contrastado; puede realizarse en carga si se evalúa inestabilidad o escoliosis.",
+        "placeholder": "TC de columna cervical, torácica o lumbar según pregunta clínica, habitualmente sin contraste IV. Registrar región y cobertura, espesor/reconstrucciones, algoritmo óseo, MPR sagital/coronal y reconstrucciones oblicuas dirigidas cuando proceda. Documentar dosis y limitaciones. Evitar imponer grosor fijo de 1 mm o adquisición en carga como requisito universal: parámetros y posición dependen del equipo, región y objetivo. La RM es preferible para médula, raíces, discos y tejidos blandos; CT caracteriza mejor hueso.",
         "order": 0
       },
       {
@@ -549,7 +549,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos vertebrales [altura, cortical y alineación]; osteofitos [ ]; espacios discales [ ]; vacío discal [ ]; escoliosis/rotación [ ]; forámenes por nivel [permeabilidad/estenosis y causa]; canal central [diámetro/estenosis]; facetas [ ]; pars [ ]; partes blandas paravertebrales [solo si incluidas y valorables]; fractura o lesión destructiva [ ]. No afirmar ausencia de masas ni normalidad de partes blandas fuera del campo.",
+        "placeholder": "Por nivel: cuerpos vertebrales [altura, cortical, osteofitos]; alineación [ ]; espacios discales [ ]; vacío discal [ ]; escoliosis/rotación [ ]; forámenes [estenosis, lado, nivel y causa ósea]; canal central [ ]; facetas [ ]; pars [ ]; fractura/lesión destructiva [ ]; partes blandas paravertebrales solo si incluidas y valorables. Diferenciar estenosis ósea de componente discal/ligamentoso no caracterizable por completo en CT. No afirmar ausencia de masa ni normalidad de estructuras fuera del campo.",
         "order": 1
       },
       {
@@ -557,7 +557,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Enfermedad degenerativa de columna ... leve, moderada o severa con estenosis foraminal ... / hernia discal calcificada / escoliosis ...]. Sin fractura aguda ni lesión destructiva.",
+        "placeholder": "Resumir cambios degenerativos por nivel y lado, osteofitos, artrosis facetaria, estenosis central/foraminal y causa ósea demostrable. Describir escoliosis, deformidad o fractura si existen. No atribuir compresión neural ni caracterizar tejidos blandos más allá de lo demostrado por CT; señalar limitaciones y correlación con RM si la pregunta incluye médula/raíces.",
         "order": 2
       },
       {
@@ -565,7 +565,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con clínica y estudios previos. La RM es la modalidad complementaria cuando se requiere valorar médula, raíces, discos, ligamentos o tejidos blandos; no recomendarla automáticamente si la pregunta es exclusivamente ósea. No generar tratamiento ni seguimiento automático.",
         "order": 3
       }
     ],
@@ -589,7 +589,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Plataforma espectral [doble fuente/doble capa/otra]; contraste IV [sí/no, fase]; protocolo [ ]; mapas de yodo, imágenes virtuales sin contraste y reconstrucciones monoenergéticas [realizadas]; calidad y artefactos [ ]. Registrar si se adquirió fase basal real.",
+        "placeholder": "TC de cráneo con adquisición espectral [doble fuente/doble capa/dual-energy según plataforma]. Registrar si hubo contraste IV y fase, cobertura, protocolo, reconstrucciones convencionales, mapas de yodo, imágenes virtuales sin contraste (VNC) y series monoenergéticas realmente generadas; documentar calidad, movimiento y artefactos. Indicar si existe adquisición basal verdadera. No asumir que VNC equivale en todas las circunstancias a una serie basal convencional ni que la adquisición espectral incluye angio-TC.",
         "order": 0
       },
       {
@@ -597,7 +597,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima [ ]; hemorragia/hiperdensidad [localización y volumen si calculado]; mapas de yodo [presencia/ausencia de captación en foco]; imágenes virtuales sin contraste [correlación]; edema/infarto [ ]; sistema ventricular/cisternas/línea media [ ]; hueso/senos [solo si evaluables]; limitaciones y artefactos espectrales [ ].",
+        "placeholder": "Evaluar primero imágenes convencionales: parénquima [ ]; hiperdensidad/hemorragia [localización]; edema/infarto [ ]; sistema ventricular/cisternas/línea media [ ]. Correlacionar foco con mapas de yodo y VNC cuando estén disponibles para apoyar diferenciación entre yodo y sangre; describir concordancia y limitaciones. Hueso/senos solo si evaluables. No inferir perfusión, permeabilidad vascular ni descartar hemorragia a partir de un mapa aislado.",
         "order": 1
       },
       {
@@ -605,7 +605,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo principal [ ]; caracterización espectral [yodo/hemorragia/indeterminado] según concordancia entre mapas y adquisiciones; limitaciones [ ]. No inferir perfusión ni descartar sangrado si el protocolo no permite esa conclusión.",
+        "placeholder": "Hallazgo principal [ ]; caracterización espectral [compatible con yodo / compatible con sangre / indeterminada] sustentada por imágenes convencionales y mapas disponibles; limitaciones [ ]. Diferenciar hallazgo de imagen VNC de una verdadera serie sin contraste cuando corresponda.",
         "order": 2
       },
       {
@@ -613,7 +613,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con adquisición basal y contexto clínico. Si se requiere evaluación vascular, indicar angio-TC solo si está justificada y no fue ya realizada; no derivar conclusiones de una serie espectral aislada.",
+        "placeholder": "Correlacionar con serie convencional/basal y contexto clínico. Si persiste incertidumbre entre yodo y hemorragia, recomendar correlación o control según situación clínica y protocolo institucional. Para evaluación arterial o venosa se requiere angio-TC/venografía-TC dedicada, si está indicada; no derivar esas conclusiones de la TC espectral convencional.",
         "order": 3
       }
     ],
@@ -637,7 +637,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de perfusión cerebral dinámica tras administración intravenosa de contraste yodado. Registrar equipo, cobertura anatómica en eje Z, modo de adquisición (cobertura amplia o shuttle), duración y frecuencia de muestreo, acceso/contraste/volumen/velocidad y calidad de la curva arterial/venosa según protocolo local. Documentar software y versión de posprocesamiento, mapas generados (p. ej., CBF, CBV, MTT, TTP, Tmax), método/umbrales utilizados para estimación de core e hipoperfusión y cualquier limitación. No imponer volumen, velocidad, cobertura ni umbrales universales: dependen del equipo, software validado y protocolo institucional. La TAC simple y la angio-TAC son adquisiciones complementarias y deben describirse solo si se realizaron.",
+        "placeholder": "TC de perfusión cerebral dinámica tras contraste yodado IV, en el contexto de evaluación multimodal de ictus cuando esté indicada y disponible sin retrasar el tratamiento de reperfusión. Registrar equipo, cobertura anatómica, modo de adquisición, duración/frecuencia de muestreo, contraste/volumen/velocidad, calidad de curvas arterial y venosa, software/versión, mapas y umbrales validados localmente. La TC simple y angio-TC son adquisiciones separadas; documentarlas solo si se realizaron. No imponer parámetros, umbrales ni volúmenes universales.",
         "order": 0
       },
       {
@@ -645,7 +645,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad técnica: [diagnóstica / limitada por movimiento, bolo, bajo gasto, cobertura incompleta u otra causa]. Cobertura: [...]. Posprocesamiento: [software/versión]. Mapas disponibles: [...]. Describir alteraciones de CBF, CBV, MTT/TTP/Tmax y su distribución territorial. Si el software proporciona segmentación, consignar volumen estimado de core, tejido hipoperfundido, mismatch y umbrales exactos empleados; indicar método/software y advertir limitaciones. Valorar simetría, retraso de llegada del bolo, artefactos y posible truncamiento de curvas. No trasladar ASPECTS desde CTP: si se realizó TAC simple, su evaluación parenquimatosa se informa por separado. No asumir que CTA oclusiva forma parte de esta adquisición.",
+        "placeholder": "Calidad técnica [diagnóstica/limitada por movimiento, bolo, bajo gasto, cobertura incompleta, retraso o truncamiento de curvas]. Cobertura [ ]; software/versión [ ]; mapas disponibles [CBF, CBV, MTT, TTP, Tmax u otros]. Describir defecto y distribución territorial. Si existe segmentación válida, consignar core, tejido hipoperfundido, mismatch y umbrales exactos/software; valorar retraso de llegada, artefactos y curvas truncadas. No trasladar ASPECTS desde CTP: ASPECTS corresponde a evaluación parenquimatosa en TC simple cuando está indicada. No asumir CTA oclusiva.",
         "order": 1
       },
       {
@@ -653,7 +653,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir si existe defecto de perfusión, territorio y extensión; consignar volúmenes y mismatch únicamente cuando el posprocesamiento sea técnicamente válido, con umbrales/software identificados. Expresar limitaciones por movimiento, bajo gasto, retraso del bolo, cobertura o artefactos. No convertir los mapas en una decisión terapéutica automática ni calificar por sí solos al paciente como candidato/no candidato a reperfusión. ASPECTS corresponde a la TAC simple y debe informarse por separado.",
+        "placeholder": "Resumir presencia, territorio y extensión del defecto de perfusión; consignar volúmenes/mismatch solo si el posprocesamiento es técnicamente válido y con software/umbrales identificados. Expresar limitaciones por cobertura, movimiento, bajo gasto, retraso o truncamiento de curvas. La perfusión aporta información para selección en escenarios definidos, pero no determina por sí sola elegibilidad ni sustituye valoración clínica/vascular.",
         "order": 2
       },
       {
@@ -661,14 +661,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "No retrasar tratamiento de reperfusión para obtener perfusión cuando la estrategia clínica no la requiere. Correlacionar con TC simple, angio-TC, clínica y protocolo de ictus. No convertir mapas o umbrales en recomendación terapéutica automática ni generar intervalos de seguimiento.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
