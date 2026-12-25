@@ -2608,3 +2608,32 @@ def test_tanda_197_cervical_intracranial_pulmonary_pelvic_and_mesenteric_cta_are
     assert "no excluir tep" in pe and "dímero" in pe
     assert "no declarar permeabilidad distal/runoff" in pelvis
     assert "isquemia mesentérica aguda" in mesenteric and "fase venosa portal" in mesenteric
+
+def test_tanda_198_dental_sinus_tmj_renal_cta_and_cerebral_ctv_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "c6b2a1d4-5e7f-4a8b-9c0d-1e2f3a4b5c6d",
+        "d7c3b2e5-6f80-4b9c-a1d2-2f3a4b5c6d7e",
+        "e8d4c3f6-7a91-4cad-b2e3-3a4b5c6d7e8f",
+        "d8a4b6c2-1f30-4e7a-9b51-6c2d8e0f4a71",
+        "f1a0c003-0001-4000-8000-000000000001",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    dental = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    sinus = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    tmj = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    renal = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    ctv = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no es examen de cribado" in dental and "canal mandibular" in dental
+    assert "no usar cbct para rinosinusitis aguda" in sinus and "tejidos blandos" in sinus
+    assert "mri es preferible" in tmj and "desplazamiento discal" in tmj
+    assert "egfr <30" in renal and "no atribuir hipertensión" in renal
+    assert "retardo optimizado" in ctv and "fase arterial cta" in ctv
