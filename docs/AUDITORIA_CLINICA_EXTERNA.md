@@ -3311,6 +3311,24 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 147 — RM cardíaca isquémica: viabilidad y perfusión de estrés (MR)
+
+**Resultado:** revisión de las dos plantillas existentes de cardiopatía isquémica/viabilidad y perfusión de estrés. Se confirma que son protocolos diferentes: la primera caracteriza cicatriz, extensión transmural, función y potencial de recuperación; la segunda evalúa isquemia inducible bajo estrés farmacológico. La presencia de cine y LGE en ambas no justifica fusionarlas.
+
+**Ajustes implementados:**
+- En viabilidad se documentan fecha del evento y tiempo desde infarto/revascularización, territorio/tipo de revascularización y estado de injertos si conocido.
+- El LGE se informa por segmentos AHA y categorías de transmuralidad (0, ≤25%, 26–50%, 51–75%, 76–100%) cuando la medición sea fiable; se describe patrón isquémico frente a no isquémico y su relación con grosor parietal/motilidad. Reserva contráctil solo si se adquirió dobutamina a baja dosis.
+- En perfusión de estrés se registran variables hemodinámicas/ECG y síntomas en basal, etapas de estrés, pico y recuperación; agente/dosis, respuesta, objetivo alcanzado, interrupción, reversión (p. ej. aminofilina) y eventos adversos; además de preparación/cafeína cuando corresponda.
+- Se refuerza el análisis visual por modelo AHA de 17 segmentos, extensión/transmuralidad y persistencia del defecto; la comparación con reposo/LGE se hace solo si esas secuencias fueron adquiridas. Se exige distinguir defectos verdaderos de artefactos y no inferir anatomía coronaria ni indicar revascularización automáticamente.
+
+**Fuentes externas contrastadas:**
+1. SCMR — *Guidelines for Reporting Cardiovascular Magnetic Resonance Examinations* (2022): apartados de cardiopatía isquémica crónica/viabilidad, perfusión vasodilatadora y función bajo estrés; segmentación AHA de 17 segmentos, extensión/transmuralidad de LGE, persistencia de defectos y comparación con LGE/perfusión de reposo. https://pmc.ncbi.nlm.nih.gov/articles/PMC9052489/
+2. SCMR — *Standardized Cardiovascular Magnetic Resonance Imaging Protocols: 2020 Update*: módulos para cardiopatía isquémica crónica/viabilidad, dobutamina a baja dosis para reserva contráctil y perfusión de estrés/reposo. https://pmc.ncbi.nlm.nih.gov/articles/PMC7038611/
+3. ACR — *Practice Parameter for the Performance of Cardiac Magnetic Resonance Imaging*: documentación con modelo de 17 segmentos para función, perfusión, viabilidad e infarto. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=179&ReleaseId=2
+4. SCMR — *Cardiac MRI Stress Perfusion Studies Template* (aprobación 2025): marco estructurado de informe para perfusión de estrés. https://scmr.org/wp-content/uploads/2026/02/SCMR-Stress-Perfusion-Template.pdf
+
+**Resultado de contenido:** se mantienen separadas las dos indicaciones y se enriquecen técnica/hallazgos sin imponer umbrales universales de viabilidad ni convertir la RM en una orden de revascularización. Prueba de regresión ampliada. Sin cambio de conteo. La selección del estrés y la interpretación cuantitativa dependen de protocolo, equipo y contexto clínico.
+
 ## Tanda 146 — RM cardíaca para miocarditis: Lake Louise revisado y control de mapping (MR)
 
 **Resultado:** se revisó la plantilla específica de miocarditis frente a los criterios Lake Louise revisados (2018), el consenso SCMR sobre mapping T1/T2/ECV y el documento ACC 2024. Se conserva separada de RM de cardiopatía isquémica/viabilidad, perfusión de estrés, fenotipado de miocardiopatías y cardiopatía congénita.
