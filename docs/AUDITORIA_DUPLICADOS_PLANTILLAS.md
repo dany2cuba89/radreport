@@ -227,3 +227,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Cervical/dorsal/lumbar:** mantener tres plantillas por segmento anatómico. La técnica y hallazgos se solapan, pero la cobertura, niveles, anatomía neural y patrones de enfermedad son diferentes. Contraste no forma parte rutinaria de las tres.
 - **Variantes simple/contraste:** nombre agrupado no debe provocar administración automática de gadolinio. Se conserva un único estudio segmentario con elección de protocolo según pregunta clínica; contraste IV y angiografía son decisiones distintas.
 - **Defaults retirados:** alineación normal, canal amplio, médula normal, discos normales, ausencia de metástasis/infección, diagnósticos por nivel y recomendaciones automáticas de cirugía, rehabilitación, vertebroplastia o control.
+
+
+## Triage de duplicados — Tanda 208 (cuello, salivales, hombro, hígado, biopsia mamaria)
+
+- **RM cuello vs RM glándulas salivales:** conservar separadas. La primera responde a masas no tiroideas/no salivales y adenopatías; la segunda caracteriza parótidas/submandibulares/sublinguales, extensión perineural y enfermedad ductal. La ACR separa explícitamente masas parotídeas de otras masas cervicales.
+- **RM glándulas salivales vs sialografía-RM:** no son duplicadas. La primera estudia masa/parenquima y extensión local; la segunda es una adquisición ductal complementaria para obstrucción/sialadenitis seleccionada. No crear un estudio aislado de sialografía si no existe indicación diferenciada en el catálogo.
+- **RM hombro sin contraste IV vs artro-RM:** no son equivalentes ni deben agruparse como un solo procedimiento. Artro-RM requiere punción e inyección intraarticular; la plantilla convencional no debe describir distensión, contraste intraarticular ni resultados de artrografía. Se mantiene el estudio convencional separado.
+- **RM hepática multifásica vs RM hepática convencional/MRCP:** LI-RADS requiere estudio dinámico adecuado y población de riesgo elegible; MRCP es una pregunta biliar adicional, no fase obligatoria. Se conserva protocolo dedicado.
+- **Biopsia mamaria guiada por RM vs marcaje/localización prequirúrgica:** procedimientos distintos. Biopsia obtiene tejido y puede dejar clip; wire/semilla/localización es intervención posterior para cirugía. Se mantiene una sola plantilla de biopsia y no se le atribuye localización quirúrgica automática.
+- **Defaults retirados:** ninguna normalidad, éxito técnico, clip, biopsia, histología o recomendación fija se da por realizada sin documentarla.
