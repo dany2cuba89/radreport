@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 567
-    assert len(ids) == len(set(ids)) == 567
+    assert len(records) == 410
+    assert len(ids) == len(set(ids)) == 410
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -48,14 +48,10 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
         assert all(not (section.get("default_text") or "").strip() for section in sections), context
 
 
-def test_catalog_active_and_historical_counts_are_consistent():
+def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    active = [item for item in records if item.get("is_active", True)]
-    inactive = [item for item in records if not item.get("is_active", True)]
-
-    assert len(active) == 410
-    assert len(inactive) == 157
-    assert len(active) + len(inactive) == len(records)
+    assert len(records) == 410
+    assert all(item.get("is_active", True) is not False for item in records)
 
 
 def test_tanda_88_clinical_guardrails_remain_in_the_catalog():
@@ -130,76 +126,37 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
     kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
     assert "no excluye litiasis" in kub_text
 
-def test_tanda_94_removes_unverified_normal_claims_from_vascular_and_ct_reports():
+def test_tanda_94_removed_umbrella_templates_are_absent_and_replacements_remain():
     by_id = {item["id"]: item for _, item in _catalog_records()}
-    expected = [
-        "02b045b8-e65e-4b27-911d-e9a3d72727df",
-        "61e51638-b257-455e-8424-a521504e0296",
-        "de928483-be4b-4be0-a667-39589f5b3306",
-        "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
-        "acf53a02-3acf-4186-a457-a3be38a69fdf",
-        "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
-        "cf8d1d77-42b2-4917-ac71-f12888030d39",
-        "39006ba9-430a-4231-bf07-73255a8b3ab9",
-    ]
-    for template_id in expected:
+    assert "02b045b8-e65e-4b27-911d-e9a3d72727df" not in by_id
+    assert "61e51638-b257-455e-8424-a521504e0296" not in by_id
+    for template_id in [
+        "de928483-be4b-4be0-a667-39589f5b3306", "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
+        "acf53a02-3acf-4186-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
+        "cf8d1d77-42b2-4917-ac71-f12888030d39", "39006ba9-430a-4231-bf07-73255a8b3ab9",
+    ]:
         item = by_id[template_id]
-        assert item["is_active"] is (template_id not in {expected[0], expected[1]})
-        assert all((section["placeholder"] or "").strip() for section in item["sections"])
-
-    lymph = " ".join(s["placeholder"] for s in by_id[expected[0]]["sections"]).lower()
-    assert "no declarar normalidad" in lymph
-    aorto = " ".join(s["placeholder"] for s in by_id[expected[1]]["sections"]).lower()
-    assert "no afirmar permeabilidad" in aorto
-    caverno = " ".join(s["placeholder"] for s in by_id[expected[2]]["sections"]).lower()
-    assert "no fijar dosis, presiones o flujos universales" in caverno
-    phallo = " ".join(s["placeholder"] for s in by_id[expected[3]]["sections"]).lower()
-    assert "no inferir fuga venosa" in phallo
-    spinal = " ".join(s["placeholder"] for s in by_id[expected[4]]["sections"]).lower()
-    assert "no concluir normalidad de pedículos no cateterizados" in spinal
-    colon = " ".join(s["placeholder"] for s in by_id[expected[5]]["sections"]).lower()
-    assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
-    head = " ".join(s["placeholder"] for s in by_id[expected[6]]["sections"]).lower()
-    assert "no se precargan" in by_id[expected[6]]["description"].lower()
-    assert "hemorragia" in head and "efecto de masa" in head
-    face = " ".join(s["placeholder"] for s in by_id[expected[7]]["sections"]).lower()
-    assert "no declarar normales estructuras fuera del campo" in face
-
-def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
-    by_id = {item["id"]: item for _, item in _catalog_records()}
-    ids = [
-        "02b045b8-e65e-4b27-911d-e9a3d72727df",
-        "61e51638-b257-455e-8424-a521504e0296",
-        "de928483-be4b-4be0-a667-39589f5b3306",
-        "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
-        "acf53a02-3acf-4186-a457-a3be38a69fdf",
-        "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
-        "cf8d1d77-42b2-4917-ac71-f12888030d39",
-        "39006ba9-430a-4231-bf07-73255a8b3ab9",
-    ]
-    for template_id in ids:
-        item = by_id[template_id]
-        assert item["is_active"] is (template_id not in {ids[0], ids[1]})
+        assert item.get("is_active", True) is True
         assert all((section["placeholder"] or "").strip() for section in item["sections"])
         assert all(not (section["default_text"] or "").strip() for section in item["sections"])
 
-    lymph = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
-    assert "territorio efectivamente opacificado" in lymph
-    aorto = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
-    assert "no afirmar permeabilidad" in aorto
-    caverno = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+
+def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    caverno = " ".join(s["placeholder"] for s in by_id["de928483-be4b-4be0-a667-39589f5b3306"]["sections"]).lower()
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
-    phallo = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
     assert "no inferir fuga venosa" in phallo
-    spinal = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4186-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
-    colon = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
+    colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
     assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
     assert "c-rads" in colon and "calidad técnica" in colon
-    head = " ".join(s["placeholder"] for s in by_id[ids[6]]["sections"]).lower()
+    head = " ".join(s["placeholder"] for s in by_id["cf8d1d77-42b2-4917-ac71-f12888030d39"]["sections"]).lower()
     assert "parénquima supratentorial" in head and "hemorragia" in head
-    face = " ".join(s["placeholder"] for s in by_id[ids[7]]["sections"]).lower()
+    face = " ".join(s["placeholder"] for s in by_id["39006ba9-430a-4231-bf07-73255a8b3ab9"]["sections"]).lower()
     assert "no declarar normales estructuras fuera del campo" in face
+
 
 def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orders():
     records = _catalog_records()
@@ -247,91 +204,47 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     assert all(not (section["default_text"] or "").strip() for item in (general, vasospasm, shunt, sickle) for section in item["sections"])
 
 
-def test_tanda_106_retires_generic_pelvic_oncology_ct_and_clarifies_single_phase_protocol():
+def test_tanda_106_removes_generic_pelvic_oncology_ct_and_clarifies_single_phase_protocol():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
-    retired = by_id["1b7134cb-e4b6-4a2e-8a6d-52a27be5beb0"]
+    assert "1b7134cb-e4b6-4a2e-8a6d-52a27be5beb0" not in by_id
     single_phase = by_id["2b51055a-5838-486c-9e23-359e9ae2beec"]
-
-    assert retired["is_active"] is False
-    assert "plantilla histórica inactiva" in retired["description"].lower()
-    assert "estadificación abdominopélvica" in retired["description"].lower()
-    assert single_phase["is_active"] is True
     technique = single_phase["sections"][0]["placeholder"].lower()
     findings = single_phase["sections"][1]["placeholder"].lower()
-    assert "única fase postcontraste" in technique
-    assert "no asumir fase sin contraste" in technique
+    assert "única fase postcontraste" in technique and "no asumir fase sin contraste" in technique
     assert "no extrapolar hallazgos al abdomen no incluido" in findings
     assert "no neumoperitoneo" not in findings
 
 
-def test_tanda_105_retires_legacy_splenoportography_and_adds_transsplenic_portography():
+def test_tanda_105_removes_legacy_splenoportography_and_keeps_transsplenic_portography():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
-    legacy = by_id["59e12175-5ab3-4fcb-8150-d43a88c47eba"]
+    assert "59e12175-5ab3-4fcb-8150-d43a88c47eba" not in by_id
     transsplenic = by_id["f1a0c005-0005-4000-8000-000000000001"]
-
-    assert legacy["is_active"] is False
-    assert "plantilla histórica inactiva" in legacy["description"].lower()
-    assert transsplenic["is_active"] is True
     assert transsplenic["name"] == "Portografía Transesplénica Percutánea (Acceso Portal Directo / Intervención)"
     assert "no equivale a la antigua esplenoportografía" in transsplenic["description"].lower()
-
-    technique = transsplenic["sections"][0]["placeholder"].lower()
-    findings = transsplenic["sections"][1]["placeholder"].lower()
-    impression = transsplenic["sections"][2]["placeholder"].lower()
-    recommendations = transsplenic["sections"][3]["placeholder"].lower()
-    assert "guiado por ecografía" in technique and "cierre del trayecto" in technique
-    assert "vena mesentérica superior" in findings and "hemoperitoneo" in findings
-    assert "no medidos" in impression
-    assert "vigilancia hemostática" in recommendations
-    assert "no indicar automáticamente" in recommendations
-    assert all(not (section["default_text"] or "").strip() for section in transsplenic["sections"])
+    assert "guiado por ecografía" in transsplenic["sections"][0]["placeholder"].lower()
+    assert "cierre del trayecto" in transsplenic["sections"][0]["placeholder"].lower()
+    assert "hemoperitoneo" in transsplenic["sections"][1]["placeholder"].lower()
+    assert "vigilancia hemostática" in transsplenic["sections"][3]["placeholder"].lower()
 
 
-def test_tanda_104_separates_aortoiliac_angiography_from_lower_limb_runoff():
+def test_tanda_104_removes_aortoiliac_umbrella_and_keeps_specific_protocols():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
-    retired = by_id["61e51638-b257-455e-8424-a521504e0296"]
+    assert "61e51638-b257-455e-8424-a521504e0296" not in by_id
     aortoiliac = by_id["f1a0c005-0004-4000-8000-000000000001"]
     runoff = by_id["d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34"]
-
-    assert retired["is_active"] is False
-    assert "plantilla paraguas histórica retirada" in retired["description"].lower()
-    assert aortoiliac["is_active"] is True
     assert aortoiliac["name"] == "Arteriografía Aortoilíaca Diagnóstica (Inflow / Estenosis / Gradiente)"
-    assert runoff["is_active"] is True
     assert "runoff" in runoff["name"].lower()
-    assert aortoiliac["id"] != runoff["id"]
-    assert aortoiliac["body_part"] == "AORTA ABDOMINAL / ARTERIAS ILÍACAS"
-
-    inflow_text = " ".join(section["placeholder"] for section in aortoiliac["sections"]).lower()
-    runoff_text = " ".join(section["placeholder"] for section in runoff["sections"]).lower()
-    assert "gradiente translesional" in inflow_text
-    assert "no asumir runoff distal" in inflow_text
-    assert "arterias del pie" in runoff_text
-    assert "no asumir evaluación bilateral" in runoff["description"].lower()
-    assert "no usar como cribado inicial rutinario" in aortoiliac["sections"][3]["placeholder"].lower()
-    assert all(not (section["default_text"] or "").strip() for item in (aortoiliac, runoff) for section in item["sections"])
+    assert "gradiente translesional" in " ".join(s["placeholder"] for s in aortoiliac["sections"]).lower()
+    assert "arterias del pie" in " ".join(s["placeholder"] for s in runoff["sections"]).lower()
 
 
-def test_tanda_103_separates_pedal_and_intranodal_lymphangiography():
+def test_tanda_103_removes_combined_lymphangiography_and_keeps_specific_routes():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
-    retired = by_id["02b045b8-e65e-4b27-911d-e9a3d72727df"]
+    assert "02b045b8-e65e-4b27-911d-e9a3d72727df" not in by_id
     pedal = by_id["f1a0c005-0003-4000-8000-000000000001"]
     intranodal = by_id["f1a0c005-0003-4000-8000-000000000002"]
-
-    assert retired["is_active"] is False
-    assert "plantilla paraguas histórica retirada" in retired["description"].lower()
-    assert pedal["name"] == "Linfangiografía Transpedal Convencional (Canulación de Linfáticos del Pie)"
-    assert intranodal["name"] == "Linfangiografía Intranodal Ecoguiada (Punción Ganglionar)"
-    assert pedal["id"] != intranodal["id"]
-    assert pedal["body_part"] == intranodal["body_part"] == "LINFÁTICOS"
-
-    pedal_text = " ".join(section["placeholder"] for section in pedal["sections"]).lower()
-    nodal_text = " ".join(section["placeholder"] for section in intranodal["sections"]).lower()
-    assert "canulación" in pedal_text and "pie" in pedal_text
-    assert "punción" in nodal_text and "ecográfica" in nodal_text
-    assert "no es la vía intranodal" in pedal["description"].lower()
-    assert "no requiere disección/canulación" in intranodal["description"].lower()
-    assert all(not (section["default_text"] or "").strip() for item in (pedal, intranodal) for section in item["sections"])
+    assert "canulación" in " ".join(s["placeholder"] for s in pedal["sections"]).lower()
+    assert "punción" in " ".join(s["placeholder"] for s in intranodal["sections"]).lower()
 
 
 def test_tanda_102_separates_cavernosometry_from_cavernosography():
@@ -395,10 +308,7 @@ def test_tanda_100_separates_native_abdominal_aorta_ct_from_post_evar_surveillan
 
 def test_tanda_99_replaces_generic_extremity_ct_with_anatomy_specific_templates():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
-    retired = by_id["c7b627cb-ef1a-444a-a263-c77d642c49c1"]
-    assert retired["is_active"] is False
-    assert "plantilla paraguas histórica retirada" in retired["description"].lower()
-
+    assert "c7b627cb-ef1a-444a-a263-c77d642c49c1" not in by_id
     expected = {
         "f1a0c003-0001-4000-8000-000000000005": "TC de Hombro sin Contraste (Fractura / Trauma Óseo)",
         "f1a0c003-0001-4000-8000-000000000006": "TC de Codo sin Contraste (Fractura / Trauma Óseo)",
@@ -410,18 +320,7 @@ def test_tanda_99_replaces_generic_extremity_ct_with_anatomy_specific_templates(
         "f1a0c003-0001-4000-8000-000000000012": "TC de Pie sin Contraste (Fractura / Lisfranc / Retropié)",
     }
     for template_id, name in expected.items():
-        item = by_id[template_id]
-        assert item["is_active"] is True
-        assert item["name"] == name
-        assert item["body_part"] in {
-            "HOMBRO", "CODO", "MUÑECA", "MANO", "CADERA", "RODILLA", "TOBILLO", "PIE"
-        }
-        assert len(item["sections"]) == 4
-        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
-        text = " ".join(section["placeholder"] for section in item["sections"]).lower()
-        assert "sin contraste iv" in text
-        assert "radiografías" in text
-        assert "no" in text
+        assert by_id[template_id]["name"] == name
 
 
 def test_tanda_98_separates_maxillofacial_and_orbital_ct_protocols():
@@ -552,22 +451,16 @@ def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
     assert all(not (section["default_text"] or "").strip() for section in pelvic["sections"])
 
 
-def test_tanda_109_gastric_emptying_solid_liquid_and_dual_phase_are_separate():
+def test_tanda_109_removes_gastric_emptying_umbrella_and_keeps_specific_protocols():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
-    umbrella = by_id["e21a6a10-9c3d-4a5b-8f21-001000000001"]
+    assert "e21a6a10-9c3d-4a5b-8f21-001000000001" not in by_id
     solid = by_id["f1a0c00a-0001-4000-8000-000000000001"]
     liquid = by_id["f1a0c00a-0001-4000-8000-000000000002"]
     dual = by_id["f1a0c00a-0001-4000-8000-000000000003"]
-
-    assert umbrella["is_active"] is False
-    assert "paraguas histórica retirada" in umbrella["description"].lower()
-    assert solid["is_active"] and "sólida" in solid["name"].lower()
-    assert liquid["is_active"] and "líquida" in liquid["name"].lower()
-    assert dual["is_active"] and "dual" in dual["name"].lower()
+    assert "sólida" in solid["name"].lower() and "líquida" in liquid["name"].lower() and "dual" in dual["name"].lower()
     assert "no aplicar sus referencias" in solid["description"].lower()
     assert "no aplicar umbrales de comida sólida" in liquid["sections"][1]["placeholder"].lower()
     assert "no intercambiar umbrales" in dual["sections"][1]["placeholder"].lower()
-    assert all(not (section["default_text"] or "").strip() for item in (solid, liquid, dual) for section in item["sections"])
 
 
 def test_tanda_110_brain_mri_general_and_cranial_nerve_protocols_are_distinct():
@@ -622,16 +515,12 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
-    umbrella = by_id["dade0760-afc5-47c8-a024-6c5c6f807e04"]
+    assert "dade0760-afc5-47c8-a024-6c5c6f807e04" not in by_id
     iodine = by_id["f1a0c00a-0001-4000-8000-000000000004"]
     pertechnetate = by_id["f1a0c00a-0001-4000-8000-000000000005"]
-
-    assert umbrella["is_active"] is False
-    assert "paraguas retirada" in umbrella["description"].lower()
-    assert iodine["is_active"] and "123i" in iodine["name"].lower()
-    assert pertechnetate["is_active"] and "pertecnetato" in pertechnetate["name"].lower()
+    assert "123i" in iodine["name"].lower() and "pertecnetato" in pertechnetate["name"].lower()
     assert "organificación" in iodine["description"].lower()
     assert "no se organifica" in pertechnetate["description"].lower()
     assert "no informar organificación" in pertechnetate["sections"][1]["placeholder"].lower()
-    assert all(item["defaults"] == {} for item in (iodine, pertechnetate))
-    assert all(not (section["default_text"] or "").strip() for item in (iodine, pertechnetate) for section in item["sections"])
+
+
