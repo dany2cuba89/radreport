@@ -407,3 +407,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Gestación múltiple vs singleton:** mantener protocolo dedicado por corionicidad/amnionicidad, identificación estable, discordancia y complicaciones específicas TTTS/TAPS/sFGR.
 - **3D/4D vs ecografía anatómica 2D:** 3D/4D se mantiene como adquisición complementaria, no se fusiona con el protocolo diagnóstico 2D ni se presenta como sustituto.
 - No se justifican splits adicionales ni fusiones.
+
+
+## Triage de agrupaciones y duplicados — Tanda 227
+
+- **Ecografía pancreática vs abdomen completo/superior:** mantener plantilla pancreática focal por medición del conducto, proceso unciforme, colédoco distal y región peripancreática; el examen completo/superior puede no documentar con detalle todos esos elementos. Si se trata de un examen general, usar plantilla abdominal correspondiente.
+- **Paratiroides vs masas cervicales/tiroides:** mantener separada por localización preoperatoria tras diagnóstico bioquímico, búsqueda de glándulas ectópicas y relación con tiroides/tráquea/esófago; no confundir con diagnóstico de hiperparatiroidismo.
+- **Masa superficial general vs masa/adenopatía cervical:** mantener separadas. La segunda requiere mapa por niveles cervicales y criterios ganglionares; la primera caracteriza planos superficiales y relación con fascia/músculo/paquete neurovascular.
+- **Pelvis transabdominal vs transvaginal:** mantener protocolos por vía/ventana y alcance complementario; no duplicar resultados ni afirmar estructuras no visualizadas.
+- No se justifica split adicional ni fusión.
