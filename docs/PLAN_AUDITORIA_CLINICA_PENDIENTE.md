@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 178 (2026-12-25). Segunda pasada semántica: 115/425; pendientes: 310/425. CR: 70/117 completadas; 47/117 pendientes.
+Última actualización: Tanda 179 (2026-12-25). Segunda pasada semántica: 120/425; pendientes: 305/425. CR: 75/117 completadas; 42/117 pendientes.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -11,8 +11,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Registros inactivos/históricos en los ocho JSON: **0**.
 - UUID únicos: **425**; duplicados: **0**.
 - UUID con entrada histórica en la auditoría documental: **425/425**. Esto acredita trazabilidad, no conformidad clínica.
-- Plantillas con segunda pasada semántica completa registrada en el ledger: **115/425** (PT: 3; DX: 5; NM: 37; CR: 70).
-- Pendientes de segunda pasada semántica: **310/425**.
+- Plantillas con segunda pasada semántica completa registrada en el ledger: **120/425** (PT: 3; DX: 5; NM: 37; CR: 75).
+- Pendientes de segunda pasada semántica: **305/425**.
 - Validación final independiente completada: **0/425**.
 - Plantillas aprobadas para liberación clínica: **0/425**.
 
@@ -395,3 +395,14 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Tórax inspiración/espiración: se restringe a sospecha seleccionada de atrapamiento/obstrucción; se documenta comparación de volúmenes y se explicita que radiografía normal no excluye cuerpo extraño.
 - Telecardiograma PA: se documenta distancia larga según protocolo (aprox. 180 cm/72 in), criterios técnicos para medición cardiotorácica y límites para inferir función; lateral permanece como estudio separado.
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T178; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; test T178 añadido, no declarado ejecutado.
+
+
+### Actualización tras Tanda 179 (2026-12-25)
+- Segunda pasada semántica completa: **120/425**; pendientes: **305/425**.
+- CR: **75/117** completadas; **42/117** pendientes.
+- Uretrografía retrógrada: se especifica técnica masculina, oblicua aproximada de 30°, volumen adulto típico según protocolo, contraste no forzado y RUG antes de instrumentación ciega; se distingue de VCUG y de evaluación endoscópica femenina.
+- Urografía intravenosa: se documenta que ha sido casi completamente sustituida por TC-urografía en adultos y uro-RM en niños; se limita a escenarios seleccionados y se explicitan indicaciones/limitaciones y seguridad del contraste.
+- DICC: se separan cavernosometría funcional y cavernosografía anatómica; se reconoce su uso infrecuente, se evita umbral universal y se desaconseja inferir fuga o indicar tratamiento por parámetro aislado.
+- Faloarteriografía: se restringe a pacientes seleccionados considerados para revascularización, típicamente jóvenes con insuficiencia arterial postraumática; no evalúa fuga venosa.
+- DSA cerebral: se exige documentar vasos realmente cateterizados, fases, adquisiciones, parámetros de radiación, variantes, territorios no estudiados y comunicación de hallazgos críticos.
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T179; cuatro secciones y defaults completos/sincronizados. Validación final independiente y aprobación clínica permanecen en **0/425**; test T179 añadido, no declarado ejecutado.
