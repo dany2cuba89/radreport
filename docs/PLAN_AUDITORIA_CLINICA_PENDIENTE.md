@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 119 (separación de radiografía lumbar estática y dinámica de flexión-extensión).
+Última actualización: Tanda 119 (separación de procedimientos biliares percutáneos).
 
 ## Estado global verificado desde los ocho JSON
 
