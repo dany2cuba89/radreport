@@ -3311,6 +3311,24 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 146 — RM cardíaca para miocarditis: Lake Louise revisado y control de mapping (MR)
+
+**Resultado:** se revisó la plantilla específica de miocarditis frente a los criterios Lake Louise revisados (2018), el consenso SCMR sobre mapping T1/T2/ECV y el documento ACC 2024. Se conserva separada de RM de cardiopatía isquémica/viabilidad, perfusión de estrés, fenotipado de miocardiopatías y cardiopatía congénita.
+
+**Ajustes clínicos implementados:**
+- Para ECV se solicita registrar hematocrito (preferentemente antes o dentro de las 24 h), momento postcontraste y método.
+- T1, T2 y ECV deben interpretarse con referencias locales validadas para campo, equipo y secuencia; se exige revisar mapas y controles de calidad antes de utilizar los valores diagnósticamente.
+- Se explicitan derrame/pericarditis y disfunción sistólica regional/global como criterios de apoyo, sin confundirlos con los dos dominios principales.
+- Se aclara que un marcador aislado T1-based o T2-based puede apoyar inflamación en un contexto clínico adecuado, pero tiene menor especificidad y no equivale a cumplir el criterio principal combinado: al menos un marcador T2 (edema) más uno T1 (lesión miocárdica).
+
+**Fuentes externas contrastadas:**
+1. ACC — *2024 Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and Management of Myocarditis*: criterios Lake Louise revisados, limitaciones por momento/técnica, dependencia de campo y secuencia, rangos normales locales y control de calidad de mapas. https://www.jacc.org/doi/10.1016/j.jacc.2024.10.080
+2. Ferreira et al. — *Cardiovascular Magnetic Resonance in Nonischemic Myocardial Inflammation: Expert Recommendations*, JACC 2018: fundamento de los dos dominios T1/T2 y criterios de apoyo. https://www.jacc.org/doi/10.1016/j.jacc.2018.09.072
+3. SCMR/EACVI — *Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2* and extracellular volume*: hematocrito, tiempos de adquisición ECV, requisitos técnicos y validación de valores de mapping. https://pmc.ncbi.nlm.nih.gov/articles/PMC5633041/
+4. SCMR — *Guidelines for reporting cardiovascular magnetic resonance examinations* (2022): campos y secuencias recomendadas para informes CMR. https://events.scmr.org/wp-content/uploads/2024/08/Reporting-CMR.pdf
+
+**Resultado de contenido:** se refuerza la interpretación cuantitativa y el uso correcto de los criterios revisados sin introducir umbrales universales. Prueba de regresión ampliada. Sin cambio de conteo. No sustituye la correlación clínica, bioquímica ni la validación local de secuencias/mapas.
+
 ## Tanda 145 — RM prostática: diagnóstico, mapeo prebiopsia y vigilancia activa (MR)
 
 **Resultado:** se revisaron las tres plantillas prostáticas activas y se mantiene su separación clínica:
