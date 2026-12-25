@@ -168,7 +168,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda convexa 2-5 MHz; ayuno de 6-8 h, decúbito supino y lateral derecho; evaluación de hígado, vesícula y vía biliar, páncreas y bazo; cortes subcostales, intercostales e inclinados; Doppler color de porta y venas hepáticas y esplénicas; maniobra de decúbito para movilizar gases colónicos.",
+        "placeholder": "Ecografía de abdomen superior en ayuno [ ]; transductor convexo; posición [ ]; limitaciones por gas/habitus [ ]; órganos y segmentos visualizados [hígado, vesícula, vía biliar, páncreas, bazo]. Doppler portal solo si solicitado y adquirido.",
         "order": 0
       },
       {
@@ -176,7 +176,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado [14 cm], contorno [liso], parénquima homogéneo [sin esteatosis / con aumento de ecogenicidad y atenuación posterior], sin nódulos [ni quistes]. Vesícula [distendida, pared 2-3 mm, sin litiasis ni lodo], colédoco [4 mm]. Páncreas [cabeza 2,8 cm, homogéneo, sin masas ni calcificaciones], Wirsung [1,8 mm]. Bazo [12 cm, homogéneo], [polo inferior accesorio]. Porta [permeable, hepatópeto]. Sin líquido perihepático ni esplénico.",
+        "placeholder": "Hígado: tamaño/contorno/ecogenicidad/lesiones. Vesícula: pared/contenido/litiasis; colédoco [medición y nivel]. Páncreas: segmentos visualizados, conducto y lesiones. Bazo: dimensiones y parénquima. Vena porta: permeabilidad/dirección/velocidad únicamente si se realizó Doppler; no inferir flujo hepatópeto por ecografía B-mode. Documentar estructuras no visualizadas.",
         "order": 1
       },
       {
@@ -184,7 +184,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Órganos abdominales superiores [sin alteraciones / hígado esteatósico leve; barro biliar; esplenomegalia leve de 13,5 cm]. Vía biliar [no dilatada].",
+        "placeholder": "Ecografía abdominal superior: [hallazgos por órgano / sin alteración significativa en órganos visualizados / estudio limitado].",
         "order": 2
       },
       {
@@ -192,14 +192,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si se requiere evaluación vascular portal, realizar Doppler hepático dedicado. Correlacionar dilatación biliar o lesión focal con pruebas de laboratorio e imagen adicional según indicación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía de abdomen superior en ayuno [ ]; transductor convexo; posición [ ]; limitaciones por gas/habitus [ ]; órganos y segmentos visualizados [hígado, vesícula, vía biliar, páncreas, bazo]. Doppler portal solo si solicitado y adquirido."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Hígado: tamaño/contorno/ecogenicidad/lesiones. Vesícula: pared/contenido/litiasis; colédoco [medición y nivel]. Páncreas: segmentos visualizados, conducto y lesiones. Bazo: dimensiones y parénquima. Vena porta: permeabilidad/dirección/velocidad únicamente si se realizó Doppler; no inferir flujo hepatópeto por ecografía B-mode. Documentar estructuras no visualizadas."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía abdominal superior: [hallazgos por órgano / sin alteración significativa en órganos visualizados / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si se requiere evaluación vascular portal, realizar Doppler hepático dedicado. Correlacionar dilatación biliar o lesión focal con pruebas de laboratorio e imagen adicional según indicación."
+      }
+    }
   },
   {
     "name": "Ecografía de Bazo (Tamaño, Parénquima, Lesiones)",
@@ -1406,19 +1424,19 @@
     }
   },
   {
-    "name": "Ecografía Mamaria - Post-Quirúrgica / Post-Radioterapia / Prótesis",
+    "name": "Ecografía Mamaria Postquirúrgica / Post-Radioterapia",
     "modality": "US",
     "id": "69cf8295-d09a-4cfd-9ddc-672197ab93c9",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Mamaria - Post-Quirúrgica / Post-Radioterapia / Prótesis",
+    "description": "Ecografía mamaria dirigida a cambios posquirúrgicos, radioterapia, colecciones y recurrencia local; evaluación de implantes es protocolo separado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía con transductor lineal 10-14 MHz sobre mama [derecha/izquierda] operada y/o irradiada; se explora cicatriz, lecho quirúrgico, piel, parrilla costal y axila; en prótesis se estudia [subglandular/subpectoral], cápsula, pliegues y continuidad, con cortes tangenciales y barrido de toda la interfaz; se compara con estudios previos.",
+        "placeholder": "Antecedentes de cirugía/radioterapia [tipo/fecha/lado]; localización de cicatriz/lecho quirúrgico [ ]; región sintomática/marcador [ ]; transductor de alta frecuencia; comparación con mamografía/RM/US previos.",
         "order": 0
       },
       {
@@ -1426,7 +1444,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cambios posquirúrgicos en [cuadrante] con engrosamiento dérmico y tractos fibrosos, sin colección [o colección de ] mm; [ ] colección heterogénea de [ ] mm. Prótesis [ ], [íntegra/con signos de ruptura intracapsular: línea de implantación/signo del salami], cápsula [ ] mm. Resto de parénquima [ ]; ganglios axilares [ ].",
+        "placeholder": "Piel y tejido subcutáneo; cicatriz, distorsión y fibrosis; colección/seroma/hematoma [localización, dimensiones]; lesión focal en lecho [morfología, orientación, márgenes, vascularidad]; ganglios regionales. No evaluar integridad de implante en este protocolo.",
         "order": 1
       },
       {
@@ -1434,7 +1452,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cambios posquirúrgicos o posradioterapia en mama [ ] sin recidiva ecográfica evidente; [colección/seroma en evolución]. Prótesis [íntegra/ruptura capsular]. BI-RADS [1/2/4].",
+        "placeholder": "Ecografía mamaria postratamiento: [cambios esperables / colección / lesión focal sospechosa / estudio limitado].",
         "order": 2
       },
       {
@@ -1442,14 +1460,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlación con mamografía/RM según edad, indicación y tratamiento; biopsia si lesión sospechosa. No atribuir toda lesión a cicatriz ni sustituir vigilancia oncológica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Antecedentes de cirugía/radioterapia [tipo/fecha/lado]; localización de cicatriz/lecho quirúrgico [ ]; región sintomática/marcador [ ]; transductor de alta frecuencia; comparación con mamografía/RM/US previos."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Piel y tejido subcutáneo; cicatriz, distorsión y fibrosis; colección/seroma/hematoma [localización, dimensiones]; lesión focal en lecho [morfología, orientación, márgenes, vascularidad]; ganglios regionales. No evaluar integridad de implante en este protocolo."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía mamaria postratamiento: [cambios esperables / colección / lesión focal sospechosa / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con mamografía/RM según edad, indicación y tratamiento; biopsia si lesión sospechosa. No atribuir toda lesión a cicatriz ni sustituir vigilancia oncológica."
+      }
+    }
   },
   {
     "name": "Ecografía mamaria bilateral (duplicado paraguas retirado)",
@@ -2998,7 +3034,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía tiroidea con sonda lineal 12-18 MHz en supino con cuello extendido; barrido completo de lóbulos derecho e izquierdo, istmo de [ ] mm y lóbulo piramidal [ ]; ganglios de niveles II-VI; elastografía shear-wave del nódulo índice, con cuantificación en kPa y m/s, comparando la rigidez con el parénquima tiroideo normal adyacente.",
+        "placeholder": "Ecografía tiroidea de alta frecuencia; registrar cada nódulo relevante en tres ejes; elastografía [strain/SWE] solo si realizada, con fabricante, equipo, transductor, ROI, método y calidad; documentar sistema de riesgo utilizado [ACR TI-RADS u otro].",
         "order": 0
       },
       {
@@ -3006,7 +3042,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lóbulo derecho de [ ] x [ ] x [ ] mm, izquierdo de [ ] x [ ] x [ ] mm, istmo de [ ] mm; volumen total de [ ] mL; ecogenicidad [ ]. Nódulo [ ] en [ ] de [ ] x [ ] x [ ] mm, [sólido/mixto], margen [ ], [microcalcificaciones], elastografía de [ ] kPa ( [ ] m/s) [blanda/intermedia/dura]. Ganglios de niveles II-VI de [ ] mm, [ ].",
+        "placeholder": "Nódulos: composición, ecogenicidad, forma, márgenes, focos ecogénicos/calcificaciones, extensión extratiroidea y dimensiones. Calcular ACR TI-RADS solo con los cinco dominios B-mode establecidos; elastografía [técnica, kPa o m/s, valor/ratio y calidad] como dato complementario separado, no suma puntos TI-RADS. Ganglios por nivel y características.",
         "order": 1
       },
       {
@@ -3014,7 +3050,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulo tiroideo [ ] con ACR TI-RADS [ ] y elastografía [sugestiva de benignidad/rigidez aumentada]; ganglios cervicales [ ]. Parénquima tiroideo [ ].",
+        "placeholder": "Tiroides: categoría ACR TI-RADS [TR1–TR5] y puntuación basada solo en B-mode; elastografía complementaria [resultado técnico].",
         "order": 2
       },
       {
@@ -3022,14 +3058,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Aplicar umbrales de PAAF/seguimiento según categoría y tamaño de ACR TI-RADS y contexto clínico. No utilizar un umbral universal de kPa para malignidad ni incorporar elastografía al puntaje ACR TI-RADS.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía tiroidea de alta frecuencia; registrar cada nódulo relevante en tres ejes; elastografía [strain/SWE] solo si realizada, con fabricante, equipo, transductor, ROI, método y calidad; documentar sistema de riesgo utilizado [ACR TI-RADS u otro]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Nódulos: composición, ecogenicidad, forma, márgenes, focos ecogénicos/calcificaciones, extensión extratiroidea y dimensiones. Calcular ACR TI-RADS solo con los cinco dominios B-mode establecidos; elastografía [técnica, kPa o m/s, valor/ratio y calidad] como dato complementario separado, no suma puntos TI-RADS. Ganglios por nivel y características."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Tiroides: categoría ACR TI-RADS [TR1–TR5] y puntuación basada solo en B-mode; elastografía complementaria [resultado técnico]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Aplicar umbrales de PAAF/seguimiento según categoría y tamaño de ACR TI-RADS y contexto clínico. No utilizar un umbral universal de kPa para malignidad ni incorporar elastografía al puntaje ACR TI-RADS."
+      }
+    }
   },
   {
     "name": "Ecografía MSK de Tobillo y Pie (Aquiles, Peroneos, Tendón Tibial Posterior, Fascia Plantar y Articulaciones)",
@@ -3712,7 +3766,7 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Doppler Transcraneal Espectral (hasta 3 territorios / adicionales)",
+    "name": "Doppler Transcraneal Espectral (Circulación Intracraneal / Vasoespasmo)",
     "modality": "US",
     "id": "d890fa99-e3ab-431c-ae38-e4cd8566b349",
     "body_part": "VASCULAR CEREBRAL",
@@ -3724,7 +3778,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Doppler transcraneal con sonda sectorial phased-array de 2 MHz por ventanas transtemporal, transorbitaria, suboccipital y retromandibular; se insonoran hasta tres territorios (ACM, ACA, ACP, vertebral/basilar) y se añaden los territorios adicionales solicitados, con Doppler pulsado a 50-60 mm de profundidad, corrección de ángulo y registro espectral bilateral.",
+        "placeholder": "Ventanas acústicas [transtemporal/suboccipital/transorbitaria]; arterias insonadas [ACM/ACA/ACP/basilar/vertebrales/otras]; profundidad y lado; velocidades PSV/EDV/VM e índice de pulsatilidad; ángulo/dirección; contexto [edad, Hto, fiebre, anemia, CO2, sedación] cuando relevante.",
         "order": 0
       },
       {
@@ -3732,7 +3786,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventana transtemporal bilateral permeable: ACM con flujo anterógrado, velocidad media [55-80 cm/s], pico sistólico [90-140 cm/s] e índice de pulsatilidad [0,8-1,1]; ACA y ACP con dirección y velocidad esperadas. Ventana suboccipital permeable: basilar [35-55 cm/s] y vertebrales [30-50 cm/s]. Territorios adicionales [arteria oftálmica/vertebral contralateral]: [hallazgo]. Sin inversión de flujo ni bradiquinesia; índice de Lindegaard [<3]. [Asimetría >30%, vasoespasmo o alteración focal en territorio X].",
+        "placeholder": "Registrar valores medidos por vaso, lado y profundidad; relación de Lindegaard si se calcula (VM ACM/VM carótida extracraneal ipsilateral); simetría, dirección, turbulencia, ventana ausente y limitaciones. No insertar rangos normales universales ni diagnosticar vasoespasmo por velocidad aislada; interpretar según edad y contexto hemodinámico.",
         "order": 1
       },
       {
@@ -3740,7 +3794,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Flujo intracraneal dentro de límites habituales en los territorios explorados, sin datos de estenosis hemodinámicamente significativa, vasoespasmo ni robo. [Hipoperfusión focal / vasoespasmo leve-moderado en territorio X / flujo preservado sin colaterales].",
+        "placeholder": "Doppler transcraneal: [flujo y velocidades dentro de referencia del laboratorio / patrón compatible con vasoespasmo / hiperemia / aumento de resistencia / ventana inadecuada]. Incluir valores y criterios empleados.",
         "order": 2
       },
       {
@@ -3748,14 +3802,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Comparar con estudios seriados bajo técnica y condiciones comparables. En HSA, correlacionar con clínica y otros estudios; CTA/DSA si sospecha de vasoespasmo clínicamente significativo o discordancia.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ventanas acústicas [transtemporal/suboccipital/transorbitaria]; arterias insonadas [ACM/ACA/ACP/basilar/vertebrales/otras]; profundidad y lado; velocidades PSV/EDV/VM e índice de pulsatilidad; ángulo/dirección; contexto [edad, Hto, fiebre, anemia, CO2, sedación] cuando relevante."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Registrar valores medidos por vaso, lado y profundidad; relación de Lindegaard si se calcula (VM ACM/VM carótida extracraneal ipsilateral); simetría, dirección, turbulencia, ventana ausente y limitaciones. No insertar rangos normales universales ni diagnosticar vasoespasmo por velocidad aislada; interpretar según edad y contexto hemodinámico."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Doppler transcraneal: [flujo y velocidades dentro de referencia del laboratorio / patrón compatible con vasoespasmo / hiperemia / aumento de resistencia / ventana inadecuada]. Incluir valores y criterios empleados."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comparar con estudios seriados bajo técnica y condiciones comparables. En HSA, correlacionar con clínica y otros estudios; CTA/DSA si sospecha de vasoespasmo clínicamente significativo o discordancia."
+      }
+    }
   },
   {
     "name": "Eco-Doppler Carotídeo / Vertebral (Intima-Media, Placas, Estenosis, Flujo)",
@@ -3770,7 +3842,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Barrido carotídeo-vertebral con sonda lineal 7-12 MHz en dos planos; medición de íntima-media distal en pared posterior de carótida común a 1 cm del bulbo; caracterización de placas (grosor, ecoestructura, superficie), cálculo de estenosis por velocidades y área, y relación ICA/CCA en Doppler pulsado a 60°; vertebrales en V0-V1/V2 y maniobra de compresión para robo.",
+        "placeholder": "Eco-Doppler bilateral de carótidas comunes, bulbos, carótidas internas/externas y vertebrales; Doppler color y espectral; ángulo de insonación ≤60°; documentar velocidades ICA PSV/EDV, CCA PSV y ratio ICA/CCA; placa y morfología.",
         "order": 0
       },
       {
@@ -3778,7 +3850,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Íntima-media carotídea derecha [0,7] mm e izquierda [0,8] mm, [curva/focal engrosada]. Placas: [bulbo derecho, placa mixta de 2,3 mm de espesor sin ulceración]; [bulbo izquierdo sin placas]. Estenosis: derecha [<50% por criterios SRU, VS <125 cm/s], izquierda [50-69%, VS 130-220 cm/s, relación 2,0-3,9, sin flujo distorsionado]. Vertebrales: flujo anterógrado bilateral [sin signos de robo subclavio], calibres [2,8/3,2 mm].",
+        "placeholder": "IMT solo si medida con técnica estandarizada. Placa: localización, espesor, composición/superficie. ICA: PSV/EDV, ratio ICA/CCA, aliasing, turbulencia y flujo distal; vertebrales: dirección y velocidad; subclavia si evaluada. Clasificar con criterios IAC 2023 y considerar el conjunto de placa, escala de grises y Doppler; registrar limitaciones, stent o endarterectomía.",
         "order": 1
       },
       {
@@ -3786,7 +3858,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estenosis carotídea [derecha 50-69% / izquierda <50%] según criterios SRU, con equivalencia NASCET/ECST; placa [estable/heterogénea de bajo riesgo]. Sin oclusión ni robo vertebral.",
+        "placeholder": "Eco-Doppler carotídeo: [sin estenosis hemodinámicamente significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], lado y segmento. Para 50–69%, considerar PSV 180–230 cm/s o PSV 125–180 con ratio ICA/CCA ≥2,0 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, con correlación morfológica.",
         "order": 2
       },
       {
@@ -3794,14 +3866,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Aplicar criterios validados por laboratorio y técnica; documentar discrepancias entre velocidades, placa y espectro. No usar PSV aislada ni criterios SRU antiguos sin actualización; CTA/MRA si discordancia o planificación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Eco-Doppler bilateral de carótidas comunes, bulbos, carótidas internas/externas y vertebrales; Doppler color y espectral; ángulo de insonación ≤60°; documentar velocidades ICA PSV/EDV, CCA PSV y ratio ICA/CCA; placa y morfología."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "IMT solo si medida con técnica estandarizada. Placa: localización, espesor, composición/superficie. ICA: PSV/EDV, ratio ICA/CCA, aliasing, turbulencia y flujo distal; vertebrales: dirección y velocidad; subclavia si evaluada. Clasificar con criterios IAC 2023 y considerar el conjunto de placa, escala de grises y Doppler; registrar limitaciones, stent o endarterectomía."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Eco-Doppler carotídeo: [sin estenosis hemodinámicamente significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], lado y segmento. Para 50–69%, considerar PSV 180–230 cm/s o PSV 125–180 con ratio ICA/CCA ≥2,0 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, con correlación morfológica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Aplicar criterios validados por laboratorio y técnica; documentar discrepancias entre velocidades, placa y espectro. No usar PSV aislada ni criterios SRU antiguos sin actualización; CTA/MRA si discordancia o planificación."
+      }
+    }
   },
   {
     "name": "Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO)",
@@ -3809,7 +3899,7 @@
     "id": "b7feaa49-9be1-4c14-b635-90ebec3f25bd",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO)",
+    "description": "Plantilla estándar para Eco-Doppler Transcraneal (Arterias Cerebrales, Vasoespasmo, Microburbujas, PFO) Retirada del selector en Tanda 86: mezclaba Doppler de vasoespasmo, monitorización de microémbolos y prueba de shunt derecha-izquierda con microburbujas; son adquisiciones e interpretaciones distintas. Se conserva el UUID para informes históricos.",
     "sections": [
       {
         "id": "technique",
@@ -3844,7 +3934,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00"
@@ -4184,7 +4274,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía hepatobiliar con sonda convexa 3.5-6 MHz, ayuno de 8 horas, en decúbito supino y lateral izquierdo; se explora la vesícula en longitudinal y transversal, con pared, distensión, contenido y colédoco en el porta hepatis, y vías intrahepáticas; cambios posturales para movilizar cálculos o barro; Doppler si se sospecha colecistitis o colangitis.",
+        "placeholder": "Ecografía hepatobiliar en ayuno [ ]; posición y ventanas [ ]; evaluación de vesícula, vía biliar intrahepática y colédoco a lo largo del trayecto hasta cabeza pancreática si visible. Medir colédoco inner-to-inner en porta hepatis y distal si posible.",
         "order": 0
       },
       {
@@ -4192,7 +4282,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vesícula [distendida/contraída], pared de [ ] mm [regular/estratificada], contenido [anecoico/barro biliar/lodo], [ ] litiasis de [ ] mm con sombra acústica [móvil]. Signo de Murphy ecográfico [presente/ausente]. Colédoco de [ ] mm [normal hasta 6 mm / ], con [ ] litiasis en [ ]; vías intrahepáticas de [ ] mm. Hígado [ ], esteatosis [ ].",
+        "placeholder": "Vesícula: distensión, pared, contenido/litiasis móvil con sombra, Murphy ecográfico, líquido perivesicular. Vía biliar: calibre y pared; colédoco medido [ ] mm en [nivel]; segmentos visualizados y causa obstructiva [ ]. Interpretar calibre según edad, colecistectomía, opioides, síntomas y pruebas hepáticas; no aplicar 6 mm como corte universal. Hígado/páncreas solo según cobertura.",
         "order": 1
       },
       {
@@ -4200,7 +4290,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vesícula biliar con [litiasis sin signos inflamatorios/colecistitis aguda/barro biliar/pólipo de ] mm]. Colédoco de [ ] mm [dilatado/normal]. [Riesgo de coledocolitiasis].",
+        "placeholder": "Ecografía hepatobiliar: [colelitiasis / colecistitis probable / dilatación biliar / coledocolitiasis visible / sin hallazgo obstructivo demostrado / estudio limitado].",
         "order": 2
       },
       {
@@ -4208,14 +4298,32 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con clínica y pruebas hepáticas. Si sospecha de obstrucción persiste con ecografía negativa, considerar MRCP/EUS/TC según escenario. El diámetro aislado no determina intervención.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía hepatobiliar en ayuno [ ]; posición y ventanas [ ]; evaluación de vesícula, vía biliar intrahepática y colédoco a lo largo del trayecto hasta cabeza pancreática si visible. Medir colédoco inner-to-inner en porta hepatis y distal si posible."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Vesícula: distensión, pared, contenido/litiasis móvil con sombra, Murphy ecográfico, líquido perivesicular. Vía biliar: calibre y pared; colédoco medido [ ] mm en [nivel]; segmentos visualizados y causa obstructiva [ ]. Interpretar calibre según edad, colecistectomía, opioides, síntomas y pruebas hepáticas; no aplicar 6 mm como corte universal. Hígado/páncreas solo según cobertura."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía hepatobiliar: [colelitiasis / colecistitis probable / dilatación biliar / coledocolitiasis visible / sin hallazgo obstructivo demostrado / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con clínica y pruebas hepáticas. Si sospecha de obstrucción persiste con ecografía negativa, considerar MRCP/EUS/TC según escenario. El diámetro aislado no determina intervención."
+      }
+    }
   },
   {
     "id": "f1a0c001-0001-4000-8000-000000000001",
@@ -5970,6 +6078,201 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Monitorización de Señales Microembólicas por Doppler Transcraneal",
+    "modality": "US",
+    "id": "c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4",
+    "body_part": "CIRCULACIÓN INTRACRANEAL",
+    "version": "1.0",
+    "description": "Monitorización TCD de señales microembólicas (HITS/MES) en vaso y ventana definidos.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vaso/arteria monitorizada [ACM derecha/izquierda/ambas/otra]; profundidad [ ]; ventana [ ]; duración real [min]; fijación de sonda [ ]; indicación [ ]; condiciones basales y tratamiento antitrombótico [si relevante].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Señales microembólicas (HITS/MES): número total [ ]; lado/vaso; distribución temporal; intensidad/duración y características espectrales; confirmación visual/auditiva y descarte de artefactos; duración efectiva y segmentos sin señal. Si se utilizó detección automática, indicar revisión manual.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Monitorización TCD: [sin MES detectadas / MES aisladas / MES frecuentes], total [ ] durante [ ] min en [vaso/lado].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "El resultado depende de duración, vaso y calidad de ventana; no extrapolar ausencia de MES a ausencia de embolización fuera del periodo monitorizado. Correlacionar con etiología y tratamiento.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Vaso/arteria monitorizada [ACM derecha/izquierda/ambas/otra]; profundidad [ ]; ventana [ ]; duración real [min]; fijación de sonda [ ]; indicación [ ]; condiciones basales y tratamiento antitrombótico [si relevante]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Señales microembólicas (HITS/MES): número total [ ]; lado/vaso; distribución temporal; intensidad/duración y características espectrales; confirmación visual/auditiva y descarte de artefactos; duración efectiva y segmentos sin señal. Si se utilizó detección automática, indicar revisión manual."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Monitorización TCD: [sin MES detectadas / MES aisladas / MES frecuentes], total [ ] durante [ ] min en [vaso/lado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "El resultado depende de duración, vaso y calidad de ventana; no extrapolar ausencia de MES a ausencia de embolización fuera del periodo monitorizado. Correlacionar con etiología y tratamiento."
+      }
+    }
+  },
+  {
+    "name": "Prueba de Shunt Derecha-Izquierda con Microburbujas por Doppler Transcraneal",
+    "modality": "US",
+    "id": "d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6",
+    "body_part": "CIRCULACIÓN INTRACRANEAL",
+    "version": "1.0",
+    "description": "TCD con contraste agitado para detectar paso de señales microembólicas compatible con shunt derecha-izquierda.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; contraste agitado [preparación/volumen]; vía [ ]; inyecciones [número]; maniobra de Valsalva [adecuada/no adecuada] y tiempo; reposo/Valsalva; monitorización [segundos/minutos].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Señales de alta intensidad (HITS) tras inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia; patrón en cortina [sí/no]; reproducibilidad; calidad de Valsalva y limitaciones. Aplicar escala de cuantificación validada localmente si se utiliza. TCD detecta shunt, pero no localiza por sí solo origen intracardíaco vs intrapulmonar.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Prueba de shunt derecha-izquierda: [negativa / positiva de bajo grado / moderada / alta carga], según escala y protocolo [ ]; condiciones de provocación [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecocardiografía con burbujas/TEE si se requiere localización anatómica o evaluación de PFO. No diagnosticar PFO anatómico ni recomendar cierre solo por TCD positivo.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; contraste agitado [preparación/volumen]; vía [ ]; inyecciones [número]; maniobra de Valsalva [adecuada/no adecuada] y tiempo; reposo/Valsalva; monitorización [segundos/minutos]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Señales de alta intensidad (HITS) tras inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia; patrón en cortina [sí/no]; reproducibilidad; calidad de Valsalva y limitaciones. Aplicar escala de cuantificación validada localmente si se utiliza. TCD detecta shunt, pero no localiza por sí solo origen intracardíaco vs intrapulmonar."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Prueba de shunt derecha-izquierda: [negativa / positiva de bajo grado / moderada / alta carga], según escala y protocolo [ ]; condiciones de provocación [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con ecocardiografía con burbujas/TEE si se requiere localización anatómica o evaluación de PFO. No diagnosticar PFO anatómico ni recomendar cierre solo por TCD positivo."
+      }
+    }
+  },
+  {
+    "name": "Ecografía de Implantes Mamarios (Integridad / Complicaciones)",
+    "modality": "US",
+    "id": "e8f90123-4567-4c89-9d01-f2a3b4c5d6e7",
+    "body_part": "MAMA / IMPLANTES",
+    "version": "1.0",
+    "description": "Evaluación ecográfica de implantes mamarios por sospecha clínica de complicación; no es cribado universal de implantes asintomáticos.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Tipo de implante [silicona/salino], fecha y lado [ ]; síntomas [dolor/deformidad/aumento de volumen/masa]; motivo [sospecha de ruptura/seroma/complicación/adenopatía]; transductor de alta frecuencia; comparación previa [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Implante y cápsula: contorno, pliegues, líquido periprotésico, signos ecográficos de ruptura intracapsular/extracapsular cuando visibles; silicona libre/granulomas; colección; masa capsular; ganglios axilares/silicona. Describir limitaciones por sombra, localización retropectoral y tipo de implante.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía de implante: [sin complicación demostrada / sospecha de ruptura / seroma / masa capsular / silicona extracapsular / estudio limitado].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "En sospecha de ruptura intracapsular de implante de silicona, MRI sin contraste suele ser la prueba más apropiada; la selección de US/MRI depende de tipo de implante, edad y escenario ACR. Si seroma tardío o masa capsular, evaluación especializada y aspiración/citología según protocolo. No usar US como cribado universal de asintomáticas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Tipo de implante [silicona/salino], fecha y lado [ ]; síntomas [dolor/deformidad/aumento de volumen/masa]; motivo [sospecha de ruptura/seroma/complicación/adenopatía]; transductor de alta frecuencia; comparación previa [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Implante y cápsula: contorno, pliegues, líquido periprotésico, signos ecográficos de ruptura intracapsular/extracapsular cuando visibles; silicona libre/granulomas; colección; masa capsular; ganglios axilares/silicona. Describir limitaciones por sombra, localización retropectoral y tipo de implante."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Ecografía de implante: [sin complicación demostrada / sospecha de ruptura / seroma / masa capsular / silicona extracapsular / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "En sospecha de ruptura intracapsular de implante de silicona, MRI sin contraste suele ser la prueba más apropiada; la selección de US/MRI depende de tipo de implante, edad y escenario ACR. Si seroma tardío o masa capsular, evaluación especializada y aspiración/citología según protocolo. No usar US como cribado universal de asintomáticas."
+      }
+    },
     "content_source": "curated_clinical_audit"
   }
 ]
