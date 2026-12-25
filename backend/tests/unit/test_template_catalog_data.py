@@ -520,6 +520,30 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_120_upper_extremity_radiography_views_and_joint_scope_are_correct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    elbow = by_id["deee4639-7a1f-49cc-97fe-f8cf9e3ca139"]
+    shoulder = by_id["fba69f10-3f15-4a06-820d-fe12433d3819"]
+    ac = by_id["b02eeb2d-7d3f-4b7c-ad83-6aaf43389064"]
+    sc = by_id["fffd6534-e808-4224-97a6-2cbfa3e0bfc5"]
+    hand = by_id["42744721-14fd-4c0b-bb54-d1f8246eaa91"]
+    wrist = by_id["3f3c1ff2-3ae4-4825-99ff-831c71d2ea94"]
+    finger = by_id["a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be"]
+
+    assert "ap y lateral" in elbow["name"].lower()
+    assert "oblicuas" in elbow["sections"][0]["placeholder"].lower()
+    assert "al menos dos proyecciones" in shoulder["sections"][0]["placeholder"].lower()
+    assert "pa, oblicua y lateral" in hand["name"].lower()
+    assert "pa, oblicua y lateral" in wrist["name"].lower()
+    assert "pa, oblicua y lateral" in finger["name"].lower()
+    assert "serendipity" not in ac["name"].lower()
+    assert "outlet/lateral" in ac["sections"][0]["placeholder"].lower()
+    assert "serendipity" not in ac["sections"][0]["placeholder"].lower()
+    assert "serendipity" in sc["sections"][0]["placeholder"].lower()
+    assert "tomografía" in sc["sections"][3]["placeholder"].lower()
+
+
 def test_tanda_119_percutaneous_biliary_procedures_are_separated_by_procedure():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     ptc = by_id["8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56"]
