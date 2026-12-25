@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (25-12-2026, tras Tanda 107):** el inventario contiene 561 UUID; 561 UUID tienen revisión individual documentada, incluidas las plantillas específicas y la sustitución documentada de la plantilla histórica en Tanda 105. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (25-12-2026, tras Tanda 107):** el inventario contiene 562 UUID; 562 UUID tienen revisión individual documentada, incluidas las plantillas específicas y la sustitución documentada de la plantilla histórica en Tanda 105. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2889,17 +2889,21 @@ Se identificaron dos plantillas activas que se solapaban: una genérica de Doppl
 
 ### Plantillas resultantes
 
-- `ec84a895-f0d1-4ceb-bb37-3718b4faa763` — Doppler transcraneal general para protocolos específicos distintos de la vigilancia seriada de vasoespasmo por HSA aneurismática. Se exige identificar método y protocolo; en anemia falciforme no se intercambian umbrales de Doppler no imagen y dúplex con imagen.
+- `ec84a895-f0d1-4ceb-bb37-3718b4faa763` — Doppler transcraneal hemodinámico general, sin mezclar criterios específicos de vasoespasmo, shunt o drepanocitosis.
 - `d890fa99-e3ab-431c-ae38-e4cd8566b349` — Doppler transcraneal dedicado a vigilancia de vasoespasmo en HSA aneurismática: día desde el sangrado, tendencias seriadas, velocidades por territorio, relación de Lindegaard, ventanas limitadas y correlación clínica. No se permite excluir isquemia cerebral tardía por un TCD normal.
+- `d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6` — Prueba de shunt derecha-izquierda con microburbujas por TCD; se mejora la documentación de inyección, reposo/Valsalva, calidad de maniobra y límites para localizar PFO.
+- `f1a0c006-0001-4000-8000-000000000007` — Cribado de riesgo de ictus en drepanocitosis pediátrica, con ACI distal/ACM proximal y separación explícita de TAMMV (no imagen) y TAMX (imagen).
 
 ### Fuentes externas cotejadas
 
 1. **AHA/ASA 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage**, sección 8.2. Considera razonable el monitoreo con TCD para detectar vasoespasmo y predecir isquemia cerebral tardía (COR 2a, LOE B-NR); describe la dependencia del operador, ventanas acústicas y factores fisiológicos que afectan la medición. https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000436
 2. **ASH 2020 Guidelines for Sickle Cell Disease: Cerebrovascular Disease.** El cribado pediátrico requiere método y criterios específicos (TAMMV, técnica Doppler no imagen); no se deben transferir umbrales a TCD dúplex de imagen ni usar PSV como sustituto. https://pmc.ncbi.nlm.nih.gov/articles/PMC7189278/
 3. **AHA/ASA 2024 Guideline for the Primary Prevention of Stroke**, sección de enfermedad falciforme. Reitera que los umbrales difieren entre Doppler dedicado y TCD de imagen y que debe documentarse la técnica utilizada. https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000475
+4. **Italian Society of Neurosonology and Cerebral Haemodynamics — Position Statement on Right-to-Left Shunt and TCD (2025).** Describe c-TCD con microburbujas, adquisición basal y con Valsalva, duración del registro y gradación del shunt; el TCD detecta el paso funcional pero no localiza anatómicamente PFO. https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2025.1668891/full
+5. **Transcranial Doppler With Microbubbles: Screening Test to Detect and Grade Right-to-Left Shunt After an Ischemic Stroke (Stroke, 2024).** Revisa protocolo cTCD y su uso como detección funcional de shunt derecha-izquierda. https://www.ahajournals.org/doi/10.1161/STROKEAHA.124.046907
 
 ### Pruebas añadidas
 
-Se verifica que la plantilla general no ofrezca vasoespasmo como indicación mezclada, que la específica nombre HSA aneurismática, exija tendencia y Lindegaard cuando se mida, documente ventanas y prohíba excluir isquemia tardía por un TCD normal.
+Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, shunt con microburbujas y cribado de drepanocitosis; se comprueba que TAMMV/TAMX no se intercambian y que el TCD de shunt no atribuye localización anatómica.
 
 **Límites:** TCD es una prueba hemodinámica indirecta, dependiente de operador y ventanas. No sustituye el examen neurológico ni CTA/CTP/DSA cuando la sospecha clínica lo requiere. Los criterios y umbrales deben corresponder a la indicación, edad, equipo y método.
