@@ -17,7 +17,7 @@ El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 15
 
 ## Corregido / revisado
 
-- Tanda 140: se retiran dos duplicados FDG-PET/CT clasificados en NM y ya definidos en PT; SSTR-DOTATATE PET se reclasifica a PT. Totales: NM 37, PT 3, 418 plantillas activas. Se amplía el registro de intervalo de captación y cautelas de FDG infeccioso.
+- Tanda 140 (comprobación histórica completada): se recuperaron las tres definiciones NM inmediatamente anteriores a la reclasificación. Las dos entradas FDG (oncológica e infección/inflamación) eran duplicaciones de modalidad, no dos indicaciones que debieran fusionarse: ambas siguen como plantillas PT distintas, con cuatro secciones propias y contenido clínico específico. La entrada SSTR-DOTATATE se conserva en PT; su definición anterior coincide en contenido con la canónica al excluir los metadatos de modalidad/territorio. La viabilidad miocárdica perfusión/18F-FDG permanece en NM y separada de ambos PET FDG. Se añadió regresión para proteger estas tres fronteras clínicas y las cuatro secciones. Totales verificados desde los ocho JSON: NM 37, PT 3, 418 activas.
 - Tanda 139: se diferencian explícitamente TC craneal sin contraste, postcontraste IV de fase única y adquisición simple+postcontraste. Se renombra la plantilla postcontraste para evitar que se interprete como doble fase. Las dos variantes contrastadas quedan limitadas a indicaciones seleccionadas; no se presentan como estudio rutinario inicial de trauma/ictus. Cotejo con ACR–ASNR–SPR CT Head Practice Parameter y ACR Appropriateness Criteria. Sin cambio de conteo.
 
 
