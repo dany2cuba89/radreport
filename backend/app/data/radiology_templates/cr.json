@@ -5649,37 +5649,20 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Colangiografía Transhepática Percutánea (PTC) y Evaluación de Drenaje Biliar",
+    "name": "Colangiografía Transhepática Percutánea Diagnóstica (PTC)",
     "modality": "CR",
     "id": "8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Opacificación percutánea transhepática de conductos biliares, con o sin drenaje/intervención.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Acceso transhepático [derecho/izquierdo/segmento]; guía [ecografía/fluoroscopia]; conducto puncturado [ ]; contraste inyectado [tipo/volumen]; proyecciones [ ]. Catéter/guía [tipo/calibre/posición]. Procedimientos asociados [drenaje externo/interno-externo/angioplastia/stent/extracción de cálculo/recambio]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Conductos intrahepáticos opacificados por segmento y lateralidad; nivel y longitud de obstrucción; paso de contraste al colédoco/duodeno; fuga biliar [sitio]; comunicación entre sistemas [ ]; drenaje de segmentos aislados [ ]. Catéter previo: posición, permeabilidad y trayecto. Documentar ramas no opacificadas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Colangiografía transhepática: [anatomía sin obstrucción / obstrucción a nivel... / fuga / estenosis / litiasis]. Drenaje [externo/interno-externo/no colocado] y resultado técnico [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Cuidados y plan del catéter según protocolo de radiología intervencionista; registrar débito y signos de infección/obstrucción. Seguimiento clínico y de laboratorio. No asumir que colangiografía diagnóstica equivale a drenaje exitoso."
-      }
-    },
+    "description": "Procedimiento diagnóstico de acceso transhepático con punción de un conducto biliar e inyección de contraste para delinear anatomía y patología; no incluye colocación de drenaje, stent ni extracción de cálculos.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso transhepático [derecho/izquierdo/segmento]; guía [ecografía/fluoroscopia]; conducto puncturado [ ]; contraste inyectado [tipo/volumen]; proyecciones [ ]. Catéter/guía [tipo/calibre/posición]. Procedimientos asociados [drenaje externo/interno-externo/angioplastia/stent/extracción de cálculo/recambio].",
+        "placeholder": "Indicación [obstrucción, fuga, colangitis, anatomía posquirúrgica, otra]; revisión de imagen previa y coagulación/riesgo hemorrágico según contexto. Punción percutánea transhepática de conducto [segmento/lado] bajo guía [ecográfica/fluoroscópica]; calibre de aguja [ ]; contraste [tipo/volumen] y proyecciones [ ]. Registrar segmentos abordados, tolerancia y limitaciones. Esta plantilla es para colangiografía diagnóstica; no describir colocación de drenaje, stent o extracción de cálculos si no se realizaron.",
         "order": 0
       },
       {
@@ -5687,7 +5670,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Conductos intrahepáticos opacificados por segmento y lateralidad; nivel y longitud de obstrucción; paso de contraste al colédoco/duodeno; fuga biliar [sitio]; comunicación entre sistemas [ ]; drenaje de segmentos aislados [ ]. Catéter previo: posición, permeabilidad y trayecto. Documentar ramas no opacificadas.",
+        "placeholder": "Conductos intrahepáticos opacificados por segmento y lateralidad; calibre y distribución; nivel y longitud de obstrucción/estenosis; paso de contraste al colédoco y duodeno; defectos de repleción/cálculos; fuga biliar [sitio]; comunicación entre sistemas [ ]; ramas no opacificadas y limitaciones. No inferir permeabilidad de segmentos no opacificados.",
         "order": 1
       },
       {
@@ -5695,7 +5678,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colangiografía transhepática: [anatomía sin obstrucción / obstrucción a nivel... / fuga / estenosis / litiasis]. Drenaje [externo/interno-externo/no colocado] y resultado técnico [ ].",
+        "placeholder": "Colangiografía transhepática diagnóstica: [anatomía / nivel de obstrucción / estenosis / litiasis / fuga demostrada / estudio limitado]. No se realizó drenaje ni otra intervención [si corresponde].",
         "order": 2
       },
       {
@@ -5703,7 +5686,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cuidados y plan del catéter según protocolo de radiología intervencionista; registrar débito y signos de infección/obstrucción. Seguimiento clínico y de laboratorio. No asumir que colangiografía diagnóstica equivale a drenaje exitoso.",
+        "placeholder": "Correlacionar con estudios previos y contexto clínico. Si se requiere descompresión biliar o intervención, documentarla en el informe específico de drenaje, stent o extracción; no asumir que la colangiografía diagnóstica equivale a drenaje exitoso.",
         "order": 3
       }
     ],
@@ -5711,7 +5694,7 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "curated_clinical_audit"
+    "content_source": "content_v2"
   },
   {
     "name": "Colangiografía Intraoperatoria",
@@ -7022,6 +7005,198 @@
         "required": false,
         "default_text": "",
         "placeholder": "Vigilancia hemostática del acceso esplénico y seguimiento clínico/imágenes según protocolo del equipo intervencionista. Comunicar inmediatamente sospecha de sangrado o complicación del acceso. Anticoagulación, trombólisis adicional, seguimiento y nuevas intervenciones dependen de etiología, riesgo hemorrágico y equipo hepatovascular; no indicar automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Drenaje Biliar Percutáneo Transhepático (PTBD)",
+    "modality": "CR",
+    "id": "76b199d3-c370-4b1c-882d-dde4ed8689f4",
+    "body_part": "VÍAS BILIARES",
+    "version": "1.0",
+    "description": "Procedimiento terapéutico de acceso biliar transhepático con colocación de catéter externo o interno-externo para descompresión o derivación biliar.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y objetivo [descompresión por obstrucción/colangitis, fuga biliar, optimización pretratamiento, otro]; lado/segmento diana [ ]; guía [ecografía/fluoroscopia]; acceso transhepático [ ]; paso de guía a través de estenosis [sí/no]; técnica [Seldinger/trocar]; tipo/calibre de catéter [externo/interno-externo], posición de punta y orificios laterales [ ]. Registrar contraste, muestras, tolerancia y complicaciones. No incluir como realizados stent o extracción de cálculos si no se efectuaron.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Conductos opacificados y segmentos drenados [ ]; nivel/longitud de obstrucción o fuga [ ]; paso de guía y contraste al intestino [ ]; posición de punta y orificios laterales del catéter [ ]; flujo biliar externo/interno [ ]; ramas aisladas/no drenadas [ ]; complicaciones inmediatas [ ]. Documentar si se dejó drenaje externo temporal por imposibilidad de cruzar la obstrucción.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Drenaje biliar percutáneo transhepático: [catéter externo / interno-externo] en [segmento], con resultado técnico [exitoso / parcial / no completado]. Describir si se logró drenaje interno y qué segmentos permanecen sin drenaje.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Registrar débito, permeabilidad y cuidados del catéter según protocolo del equipo. Seguimiento clínico/laboratorio e imagen según obstrucción, infección y respuesta; no imponer intervalos universales. Stent o extracción de cálculos, si realizados, se documentan además en su plantilla específica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Colocación de Stent Biliar Percutáneo",
+    "modality": "CR",
+    "id": "e47bdc17-8d07-4f72-b9c6-589ece56341e",
+    "body_part": "VÍAS BILIARES",
+    "version": "1.0",
+    "description": "Intervención terapéutica para desplegar una prótesis biliar plástica o metálica a través de una estenosis/obstrucción mediante acceso percutáneo.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [estenosis benigna/maligna, obstrucción, otra]; acceso biliar existente o creado [ ]; guía y catéter de soporte [ ]; segmento/nivel de lesión [ ]; tipo de stent [plástico/metálico, cubierto/no cubierto], diámetro y longitud [ ]; método de despliegue [ ]; registrar predilatación, colangiografía de control y drenaje asociado solo si realizados. No confundir con la colocación de un catéter de drenaje aislado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nivel y longitud de estenosis/obstrucción; relación con confluencia y ramas segmentarias; cruce de la lesión [ ]; posición proximal/distal y expansión del stent [ ]; flujo de contraste a través de la prótesis y drenaje [ ]; ramas no cubiertas/aisladas [ ]; complicaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colocación percutánea de stent biliar [tipo, calibre y longitud] a nivel [ ], con resultado técnico [satisfactorio / parcial / no completado] y flujo [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Seguimiento clínico y de laboratorio, y control de permeabilidad según indicación y protocolo local. No asumir permeabilidad a largo plazo por el control inmediato ni recomendar recambios a intervalos fijos.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Extracción Percutánea de Cálculos Biliares",
+    "modality": "CR",
+    "id": "4b6088fd-4efa-4a1a-abb6-5904c758f7f2",
+    "body_part": "VÍAS BILIARES",
+    "version": "1.0",
+    "description": "Procedimiento terapéutico percutáneo de extracción de litiasis del árbol biliar a través de acceso transhepático o tracto de drenaje maduro.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [litiasis residual/intrahepática/colédoco, otra]; acceso [tracto de drenaje existente / acceso transhepático]; madurez del tracto y catéter [ ]; guía [fluoroscopia]; colangiografía inicial [ ]; técnica de extracción [balón de oclusión/cesta/otra]; registrar dilatación papilar o esfinteroplastia si realizada, protección del acceso y drenaje final.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Número, tamaño y localización de cálculos [ ]; defectos de repleción residuales [ ]; paso a duodeno [ ]; extracción completa/parcial [ ]; colangiografía final y permeabilidad [ ]; lesión ductal, hemobilia, fuga u otras complicaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Extracción percutánea de litiasis biliar [completa / parcial / no lograda], con [sin] defectos de repleción residuales demostrables y resultado de drenaje [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Plan de drenaje temporal, control y retiro/recambio del catéter según evolución y protocolo local. No declarar aclaramiento completo si persisten segmentos no opacificados o defectos de repleción.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Colangiografía por Catéter Biliar y Recambio de Drenaje",
+    "modality": "CR",
+    "id": "524ef15e-5750-448e-87b7-f716a6bd8fa4",
+    "body_part": "VÍAS BILIARES",
+    "version": "1.0",
+    "description": "Evaluación de permeabilidad y anatomía biliar mediante inyección de contraste a través de un catéter biliar ya existente, con recambio/recolocación cuando esté indicado; no incluye nueva punción transhepática.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Catéter biliar preexistente [tipo/calibre, fecha y motivo de colocación, segmento]; indicación [control de permeabilidad, obstrucción, fuga, recambio programado/urgente]; acceso externo al catéter y contraste inyectado [ ]; colangiografía bajo fluoroscopia [ ]; guía y técnica de recambio [si realizado]; nuevo catéter [tipo/calibre/posición]. No describir nueva punción transhepática si no se efectuó.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Posición y trayecto del catéter previo; permeabilidad, acodamiento, desplazamiento u obstrucción; conductos opacificados, paso de contraste al duodeno, estenosis/fuga/cálculos [ ]; segmentos no opacificados; posición y flujo del nuevo catéter tras recambio [ ]; complicaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colangiografía por catéter biliar: [permeable / obstruido / desplazado / fuga / hallazgo ductal]. Catéter [mantenido / recambiado / recolocado / retirado] con posición final [ ] y resultado técnico [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Cuidados, lavado y seguimiento del catéter según protocolo local y situación clínica. Programar nuevo control o recambio según indicación individual; no imponer un intervalo fijo ni asumir que un colangiograma normal elimina la necesidad de seguimiento.",
         "order": 3
       }
     ],
