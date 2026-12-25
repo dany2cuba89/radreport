@@ -1106,3 +1106,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - **TOS arterial:** se precisan maniobras protocolizadas, posición/ángulo, síntomas y recuperación; la compresión posicional aislada puede existir en asintomáticos y no confirma síndrome. CTA/MRA posicional puede definir anatomía cuando la sospecha es significativa.
 - Se mantienen separados bypass protésico/autógeno, mapeo de bypass/mapeo de acceso, DASS y TOS arterial: difieren en conducto, propósito, anatomía y criterios. No se crean registros adicionales.
 - Fuentes: ACC/AHA PAD Guideline 2024; KDOQI Vascular Access Guideline 2019; AIUM Postoperative Hemodialysis Access Ultrasound; ASDIN white paper on HAIDI; Society for Vascular Surgery Thoracic Outlet Syndrome.
+
+
+### Tanda 235 — bypass, mapeo venoso, acceso AV, DASS y TOS arterial (2026-12-25)
+- Segunda pasada acumulada: **404/430 entradas de auditoría**; pendientes **26/430**. US: **80/106 entradas revisadas**; **26 pendientes**. Catálogo activo: **429 plantillas**.
+- Bypass protésico EEII: se detalla inflow, anastomosis proximal, cuerpo, anastomosis distal y outflow con PSV/ratios/ondas y comparación; no extrapolar criterios de injerto venoso autólogo. Vigilancia sistemática de prótesis no tiene la misma evidencia que bypass venoso; no intervalos automáticos. ACC/AHA PAD 2024.
+- Mapeo de vena autóloga EEII: GSV/SSV por niveles, diámetro interno sin compresión, profundidad, continuidad, tributarias, trombo y longitud; no usar diámetro mínimo universal para declarar aptitud.
+- Mapeo preoperatorio FAV/AVG: arteria/vena, diámetro, profundidad, distensibilidad con/sin torniquete, calcificación, trombo, drenaje central y colaterales; no umbral único ni aptitud por un valor aislado. KDOQI 2019.
+- DASS/DHIS: presión digital/DBI y PPG en reposo y con compresión del acceso, flujo arterial distal y correlación sintomática; no diagnosticar ni indicar ligadura por presión aislada.
+- TOS arterial: subclavia/axilar en reposo y posiciones provocadoras graduadas, síntomas, cambios de onda y recuperación. Compresión posicional puede ocurrir en asintomáticos; no diagnosticar síndrome por maniobra positiva aislada. Radiografía/CTA/MRA según sospecha y lesión estructural.
+- No se crean registros adicionales; se mantienen separados bypass protésico/autólogo, mapeo de conducto EEII/acceso AV EESS, DASS y TOS arterial por pregunta y criterios.
+- Fuentes: ACC/AHA PAD 2024 (https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013); KDOQI Vascular Access 2019 (https://www.ajkd.org/article/S0272-6386(19)31137-0/fulltext); SVS Vascular Access guideline (https://vascular.org/clinical-practice-guidelines); ACR TOS imaging (https://acsearch.acr.org/docs/3083064/Narrative/).
+- Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
