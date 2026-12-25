@@ -1021,8 +1021,8 @@ Fuente: ACR–SAR–SPR, *Practice Parameter for the Performance of Abdominal Ra
 - `2c37048f-c5fd-4da7-8b3c-1ec525c1e809`: mezclaba gammagrafía con leucocitos y FDG-PET.
 
 ### Plantillas nuevas
-- **Gammagrafía con Leucocitos Autólogos Marcados (In-111 / Tc-99m HMPAO)** — `f1a0c005-0001-4000-8000-000000000001`. Se documentan trazador, marcaje, control de calidad, tiempos de adquisición y, cuando corresponda, comparación con médula ósea. La interpretación no diagnostica infección protésica por captación inespecífica aislada.
-- **PET/TC con 18F-FDG para Infección e Inflamación** — `f1a0c005-0001-4000-8000-000000000002`. Se documentan glucemia, preparación, actividad, intervalo, cobertura, SUV cuando proceda y correlación anatómica. Se advierte sobre captación posquirúrgica y alrededor de material protésico.
+- **Gammagrafía con Leucocitos Autólogos Marcados (In-111 / Tc-99m HMPAO)** — `f1a0c005-0002-4000-8000-000000000001`. Se documentan trazador, marcaje, control de calidad, tiempos de adquisición y, cuando corresponda, comparación con médula ósea. La interpretación no diagnostica infección protésica por captación inespecífica aislada.
+- **PET/TC con 18F-FDG para Infección e Inflamación** — `f1a0c005-0002-4000-8000-000000000002`. Se documentan glucemia, preparación, actividad, intervalo, cobertura, SUV cuando proceda y correlación anatómica. Se advierte sobre captación posquirúrgica y alrededor de material protésico.
 
 ### Fuentes externas contrastadas
 1. ACR–ACNM–SNMMI–SPR, *Practice Parameter for the Performance of Nuclear Medicine Imaging of Infection and Inflammation*: utilidad de leucocitos marcados, indicaciones y limitaciones. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=19&ReleaseId=2
@@ -1216,8 +1216,8 @@ AAPM, *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembo
 **Resultado:** dos plantillas activas refinadas, sin altas ni bajas. Se separan explícitamente las ventanas de adquisición y limitaciones de leucocitos marcados con 111In-oxina frente a 99mTc-HMPAO, y se amplía la preparación/contexto clínico de PET/TC con FDG para infección e inflamación.
 
 ### Registros revisados
-- `f1a0c005-0001-4000-8000-000000000001`: **Gammagrafía con leucocitos autólogos marcados**. Se especifica que In-111 suele adquirirse en ventana tardía (18–30 h), con imágenes tempranas selectivas; Tc-99m-HMPAO requiere imágenes tempranas y tardías (habitualmente 2–4 h y, según indicación, 20–24 h), con consideración de elución y excreción hepatobiliar/intestinal. Se añade recuento leucocitario y calidad/identidad del marcaje, corrección por decaimiento para comparar evolución, y uso selectivo de gammagrafía medular comparativa. Se advierte que HMPAO puede ser menos adecuado para procesos abdominales por actividad intestinal fisiológica.
-- `f1a0c005-0001-4000-8000-000000000002`: **PET/TC con 18F-FDG para infección e inflamación**. Se amplía la documentación de fiebre y marcadores inflamatorios, glucemia, antibióticos/glucocorticoides, inmunosupresión, vacunación, cirugía/trauma reciente y tipo de TC. Se añade supresión miocárdica específica cuando se evalúa infección/inflamación cardíaca, revisión de PET no corregido por atenuación en presencia de metal y cautela con captación protésica o posquirúrgica. Se elimina cualquier interpretación basada en un SUV aislado o umbral universal.
+- `f1a0c005-0002-4000-8000-000000000001`: **Gammagrafía con leucocitos autólogos marcados**. Se especifica que In-111 suele adquirirse en ventana tardía (18–30 h), con imágenes tempranas selectivas; Tc-99m-HMPAO requiere imágenes tempranas y tardías (habitualmente 2–4 h y, según indicación, 20–24 h), con consideración de elución y excreción hepatobiliar/intestinal. Se añade recuento leucocitario y calidad/identidad del marcaje, corrección por decaimiento para comparar evolución, y uso selectivo de gammagrafía medular comparativa. Se advierte que HMPAO puede ser menos adecuado para procesos abdominales por actividad intestinal fisiológica.
+- `f1a0c005-0002-4000-8000-000000000002`: **PET/TC con 18F-FDG para infección e inflamación**. Se amplía la documentación de fiebre y marcadores inflamatorios, glucemia, antibióticos/glucocorticoides, inmunosupresión, vacunación, cirugía/trauma reciente y tipo de TC. Se añade supresión miocárdica específica cuando se evalúa infección/inflamación cardíaca, revisión de PET no corregido por atenuación en presencia de metal y cautela con captación protésica o posquirúrgica. Se elimina cualquier interpretación basada en un SUV aislado o umbral universal.
 
 ### Fuentes externas contrastadas
 1. ACR–ACNM–SNMMI–SPR, *Practice Parameter for the Performance of Nuclear Medicine Imaging of Infection and Inflammation*: selección de trazador, indicaciones, recuento leucocitario, ventanas de imagen In-111 (18–30 h) y Tc-99m-HMPAO (0.5–3 h hasta 24 h), utilidad de imágenes medulares comparativas y SPECT/CT. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=19&ReleaseId=2
@@ -2775,8 +2775,8 @@ La plantilla «Cavernosografía y/o Cavernosometría» agrupaba dos componentes 
 ### Plantillas resultantes
 
 - `de928483-be4b-4be0-a667-39589f5b3306` — DICC combinado: registra por separado parámetros funcionales y hallazgos anatómicos.
-- `f1a0c005-0001-4000-8000-000000000001` — Cavernosometría dinámica: presión intracavernosa, flujo para inducir/mantener rigidez y decaimiento de presión; no presupone venografía.
-- `f1a0c005-0001-4000-8000-000000000002` — Cavernosografía dinámica: opacificación y localización de drenaje/fuga; no presupone medición manométrica.
+- `f1a0c005-0002-4000-8000-000000000001` — Cavernosometría dinámica: presión intracavernosa, flujo para inducir/mantener rigidez y decaimiento de presión; no presupone venografía.
+- `f1a0c005-0002-4000-8000-000000000002` — Cavernosografía dinámica: opacificación y localización de drenaje/fuga; no presupone medición manométrica.
 
 ### Fuentes externas cotejadas
 
