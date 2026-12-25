@@ -754,3 +754,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se vaciaron defaults y default_text de las cinco plantillas; cuatro secciones completas y placeholders actualizados.
 - Fuentes: ACR Myelopathy 2026 update (https://www.sciencedirect.com/science/article/pii/S1546144026002930); NICE NG234, recomendaciones 1.5.2–1.5.6 (https://www.nice.org.uk/guidance/ng234/chapter/Recommendations); ACR Cervical Pain/Radiculopathy revised 2024 (https://acsearch.acr.org/docs/69426/Narrative/); ACR Thoracic Back Pain 2024 (https://acsearch.acr.org/docs/3195158/Narrative); ACR Low Back Pain (https://acsearch.acr.org/docs/69483/Narrative/).
 - Validación independiente final y aprobación institucional siguen **0/425**.
+
+
+### Actualización tras Tanda 208 (2026-12-25)
+- Segunda pasada: **261/425**; pendientes **164/425**. MR: 30/83 revisadas; 53 pendientes.
+- RM cuello: se limita a masa no tiroidea/no salival y adenopatías; contraste suele ser útil en masa sospechosa no pulsátil; se separa el algoritmo vascular y se evita ARM de rutina. No confundir con masa parotídea.
+- RM glándulas salivales: protocolo dedicado de glándulas, extensión perineural y base de cráneo según pregunta. Sialografía-RM queda reservada a patología ductal; no es sinónimo de RM de cuello ni de sialografía fluoroscópica. Histología no inferible por RM.
+- RM hombro sin contraste IV: se distingue de artro-RM directa. Se elimina descripción de distensión articular, clip o artrografía si no se efectuaron; limitaciones para labrum quedan explícitas. ACR considera MRI sin contraste o artro-RM según contexto clínico y temporalidad.
+- RM hepática: se refuerza elegibilidad LI-RADS CT/MRI v2018, exclusiones, calidad y agente de contraste. Se corrige distinción de fase transicional con gadoxetato (no equipararla al lavado portal); LR-NC, LR-M y LR-TIV se diferencian; observaciones tratadas requieren algoritmo de respuesta al tratamiento.
+- Biopsia mamaria MRI-only: se separa biopsia de localización prequirúrgica. Se retira uso rutinario de semilla/alambre, se exige visualización fiable del blanco, se define cancelación si no se visualiza y se documentan dispositivo, muestras, clip, posición y control posbiopsia. Anatomía patológica y addendum no tienen plazo universal.
+- Se vaciaron defaults y default_text de las cinco plantillas; cuatro secciones y placeholders completos.
+- Fuentes: ACR Neck Mass/Adenopathy (https://acsearch.acr.org/docs/69504/Narrative/); ACR Sialadenitis/Salivary Gland Disorders (https://acsearch.acr.org/docs/69500/Narrative/); ACR Acute Shoulder Pain 2024 (https://acsearch.acr.org/docs/69433/narrative/); ACR Chronic Shoulder Pain (https://acsearch.acr.org/docs/3101482/narrative/); ACR LI-RADS CT/MRI v2018 (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS); ACR LI-RADS technical FAQ (https://radssupport.acr.org/support/solutions/articles/11000079466-technique); CAR Breast Intervention and Biopsy Procedures 2026 (https://journals.sagepub.com/doi/10.1177/08465371261451254).
+- Validación independiente final y aprobación institucional permanecen 0/425.
