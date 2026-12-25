@@ -1409,7 +1409,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y evidencia de expresión SSTR en imagen; evaluación multidisciplinaria. Registrar ciclo [n/total], actividad prescrita/administrada, producto/lote, fecha, aminoácidos nefroprotectores, premedicación, acceso IV, función renal, hemograma, función hepática y consentimiento. Documentar desviaciones del protocolo.",
+        "placeholder": "Indicación y evidencia de expresión SSTR en imagen; evaluación multidisciplinaria. Registrar ciclo [n/total], actividad prescrita/administrada, producto/lote, fecha, análogos de somatostatina [formulación, última dosis y fecha], aminoácidos nefroprotectores [formulación, inicio/duración], premedicación, acceso IV, función renal, hemograma, función hepática y consentimiento. Documentar radioprotección, instrucciones para manejo de fluidos/excretas y prevención de contaminación, así como desviaciones del protocolo.",
         "order": 0
       },
       {
