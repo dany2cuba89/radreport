@@ -2695,3 +2695,30 @@ def test_tanda_200_wrist_hand_hip_knee_and_ankle_ct_are_distinct():
     assert "mri sin contraste es apropiada" in hip and "pelvis completa" in hip
     assert "meseta tibial" in knee and "meniscal" not in knee
     assert "ottawa ankle rules" in ankle and "estabilidad ligamentaria" in ankle
+
+
+def test_tanda_201_foot_evar_aortic_trauma_and_abdominopelvic_trauma_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "f1a0c003-0001-4000-8000-000000000012",
+        "f1a0c003-0001-4000-8000-000000000013",
+        "f1a0c003-0001-4000-8000-000000000014",
+        "5ec0c70c-f899-495e-a4b5-298cad22f917",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    foot = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    evar = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    aortic_trauma = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    abdominopelvic = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    assert "lisfranc" in foot and "estabilidad ligamentaria" in foot
+    assert "endofuga" in evar and "volumen" in evar and "fases" in evar
+    assert "grado svs" in aortic_trauma and "fase arterial" in aortic_trauma
+    assert "fase portovenosa" in abdominopelvic and "contraste oral de rutina" in abdominopelvic
