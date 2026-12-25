@@ -148,7 +148,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
     assert "no inferir fuga venosa" in phallo
-    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4216-a457-a3be38a69fdf"]["sections"]).lower()
+    spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4186-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
     assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
@@ -184,7 +184,7 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     tumor = by_id["a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1"]["sections"][3]["placeholder"].lower()
     assert "no inferir biopsia" in tumor
     prostate = by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"][3]["placeholder"].lower()
-    assert "no indicar biopsia" in prostate
+    assert "considerar biopsia dirigida y sistemática según riesgo individual" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
 
@@ -518,7 +518,7 @@ def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
     assert "1 día" in mpi_1d["name"].lower() and "2 días" in mpi_2d["name"].lower()
     assert "estrés primero" in mpi_1d["sections"][0]["placeholder"].lower()
     assert "no existe comparación de reposo" in mpi_1d["sections"][1]["placeholder"].lower()
-    assert "dos días" in mpi_2d["sections"][0]["placeholder"].lower()
+    assert "protocolo de 2 días" in mpi_2d["sections"][0]["placeholder"].lower()
     assert "no describir defectos de perfusión" in muga_stress["sections"][0]["placeholder"].lower()
     assert "cmr no está disponible" in muga_oncology["sections"][0]["placeholder"].lower()
 
@@ -772,7 +772,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
     assert "perfusión miocárdica de estrés" in stress["name"].lower()
     assert "perfusión de primer paso durante estrés" in stress["sections"][0]["placeholder"].lower()
-    assert "criterios revisados" in myocarditis["sections"][2]["placeholder"].lower()
+    assert "criterios lake louise revisados" in myocarditis["sections"][2]["placeholder"].lower()
     assert "al menos un marcador t1-based y uno t2-based" in myocarditis["defaults"]["Técnica"]["text"].lower()
     assert "no establece etiología genética" in cardiomyopathy["sections"][2]["placeholder"].lower()
     assert "no calcular qp/qs" in congenital["sections"][1]["placeholder"].lower()
