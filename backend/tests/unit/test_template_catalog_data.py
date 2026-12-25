@@ -2782,3 +2782,33 @@ def test_tanda_203_cem_diagnostic_views_implants_and_vacuum_biopsy_are_distinct(
     assert "recombinadas" in cem and "contraste yodado" in cem and "baja energía" in cem
     assert "adicionales" in views and "estudio diagnóstico de base" in views
     assert "eklund" in eklund and "no es protocolo específico de rotura" in eklund
+
+
+def test_tanda_204_mr_mrcp_tmj_mandible_hip_and_stroke_protocols_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "c907427e-eb5f-49a6-af4a-13470ca39e1b",
+        "b969d09d-d5e5-42f0-bc5a-be309edcc857",
+        "f10c7325-3fb9-4035-8797-bca34b975100",
+        "4485e17c-dbcc-4cf4-aa77-f9428ba73f7d",
+        "3aaa2fdb-814a-4f75-a02c-efb7ce465870",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    mrcp = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    tmj = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    jaw = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    hip = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    stroke = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "t2 fuertemente ponderadas" in mrcp and "no es requisito" in mrcp
+    assert "boca cerrada y abierta" in tmj and "t2 cuando" in tmj
+    assert "artefacto dental" in jaw and "cbct" in jaw
+    assert "no es artro-rm" in hip and "radiografías" in hip
+    assert "dwi" in stroke and "no retrasar" in stroke and "no es rutinario" in stroke
