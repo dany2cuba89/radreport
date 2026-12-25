@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 559 UUID; 559 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–103. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 104):** el inventario contiene 560 UUID; 560 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–104. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2814,3 +2814,24 @@ La plantilla «Linfangiografía (Convencional / Intranodal según técnica)» me
 Se protege el retiro de la plantilla paraguas, los accesos técnicos diferenciados y la prohibición de atribuir opacificación o normalidad a territorios no visualizados.
 
 **Límites:** la selección del acceso depende de la localización de la fuga, anatomía, experiencia y objetivo intervencionista. La plantilla no indica automáticamente embolización ni sustituye la planificación del equipo de radiología intervencionista.
+
+
+## Tanda 104 — separación de arteriografía aortoilíaca y runoff de miembro inferior
+
+La plantilla «Angiografía Aorto-Ilio-Femoro-Poplítea (± Runoff Distal)» mezclaba la caracterización del inflow aortoilíaco con el estudio femoropoplíteo e infrapoplíteo. Se retira como plantilla activa y se mantiene una definición específica para cada territorio:
+
+- `61e51638-b257-455e-8424-a521504e0296` — plantilla paraguas histórica conservada inactiva.
+- `f1a0c005-0004-4000-8000-000000000001` — **Arteriografía Aortoilíaca Diagnóstica**: aorta distal, bifurcación e ilíacas; gradiente translesional solo si realmente medido; no presupone runoff.
+- `d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34` — **Angiografía Diagnóstica de Miembro Inferior (Runoff)**: inflow/outflow, femoropoplíteas, tibiales y vasos del pie según cobertura; no presupone evaluación bilateral.
+
+### Fuentes externas cotejadas
+
+1. **2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease.** La angiografía por catéter (junto con dúplex, CTA o MRA) es útil para definir anatomía y estrategia cuando se considera revascularización en claudicación limitante refractaria o isquemia crónica amenazante; no la propone como cribado universal. https://pmc.ncbi.nlm.nih.gov/articles/pmid/38743805/
+2. **ACR Appropriateness Criteria — Management of Iliac Artery Occlusive Disease.** En claudicación estable inicial, la angiografía dirigida por catéter suele ser no apropiada como primera prueba; CTA/MRA/dúplex y manejo médico se consideran antes según escenario. https://acsearch.acr.org/docs/69341/Narrative
+3. **ACR Appropriateness Criteria — Lower Extremity Arterial Claudication: Imaging Assessment for Revascularization.** La imagen anatómica se selecciona para planificar revascularización y debe cubrir el territorio relevante; la evaluación no invasiva puede preceder a la angiografía invasiva. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=2
+
+### Pruebas añadidas
+
+Se protege la retirada de la plantilla combinada, la separación del territorio aortoilíaco frente al runoff distal, la medición condicional del gradiente y la prohibición de asumir evaluación distal o bilateral no adquirida.
+
+**Límites:** la angiografía invasiva no es estudio inicial de rutina. El territorio y la necesidad de mediciones hemodinámicas dependen de la pregunta clínica, estudios previos y estrategia vascular.
