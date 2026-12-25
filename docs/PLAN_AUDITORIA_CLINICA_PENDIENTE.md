@@ -6,10 +6,10 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 ## Estado global
 
-- Definiciones hardcoded: **522**.
-- Activas: **378**.
+- Definiciones hardcoded: **525**.
+- Activas: **381**.
 - Inactivas/históricas: **144**.
-- UUID únicos: **522**.
+- UUID únicos: **525**.
 - UUID del catálogo con revisión individual documentada: **442**.
 - Pendientes de revisión individual: **80**.
 
@@ -33,7 +33,7 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 ## Pendientes por UUID
 
-### CR — 36 pendientes
+### CR — 35 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
 - `97e3ed5a-9211-4376-939c-a148512de33c` — Radiografía de Antebrazo (AP y Lateral)
 - `0b55450b-3262-47a9-844c-d45df8ac7a1c` — Artrografía multirregional (retirada del selector; sustituida por protocolos articulares individuales) (inactiva/histórica)
@@ -52,7 +52,6 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `27ad66c1-05cb-4697-98a7-6f28286da1ce` — Sialografía (Glándulas Salivales)
 - `cce02fb9-1044-40f5-97e3-52ecfeb0aa98` — Radiografía de Brazo / Húmero (AP y Lateral)
 - `3df016d0-2f95-467b-96e7-73f30cf54f79` — Biopsia Percutánea (TAC / US / RMN guiada) - Órgano / Lesión
-- `a8c9523a-1dc2-46f5-8786-a520052a4c25` — Drenaje Percutáneo (Absceso / Colección / Biliar / Nefrostomía / Toracostomía / Biliar Interno/Externo)
 - `45345550-177d-42a5-b132-5cda1601f625` — Mamografía Bilateral (CC y MLO) / Unilateral / Estereotáctica con BAAF (inactiva/histórica)
 - `fdb6d6da-f951-4a1c-a931-9ffb0de3de5a` — Radiografía de Mandíbula (AP, Lateral, Towne)
 - `3f3c1ff2-3ae4-4825-99ff-831c71d2ea94` — Radiografía de Muñeca (AP, Lateral, Oblicua)
@@ -140,3 +139,10 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Ejecutar pytest, build y pruebas de integración del selector.
 - Verificar migración Alembic en entorno de prueba.
 - No se ha ejecutado merge ni despliegue.
+
+
+## Estado tras Tanda 82
+
+- Total: **525** definiciones; **381** activas; **144** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
+- Auditoría individual: **428 UUID del catálogo** documentados; **97 pendientes**. Inventario por UUID/modalidad: este archivo.
