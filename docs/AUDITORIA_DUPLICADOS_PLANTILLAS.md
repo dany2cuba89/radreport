@@ -521,7 +521,7 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - No se identifican splits ni fusiones adicionales.
 
 
-## Triage de agrupaciones y duplicados — Tanda 237
+## Triage de agrupaciones y duplicados — Tanda 236 (neurosonografía)
 
 - **TOS venoso vs TVP de miembro superior:** mantener separados. TVP estándar busca trombosis/permeabilidad con compresión seriada donde posible; TOS venoso añade evaluación dinámica costoclavicular, síntomas posicionales, colaterales y límites centrales. El TOS puede ser trombótico o no trombótico.
 - **Plexo braquial vs ecografía cervical/MSK o TOS vascular:** mantener separado. El plexo requiere rastreo neural C5–T1 por niveles y tiene limitaciones propias; no se sustituye por Doppler de vasos ni por ecografía cervical genérica.
@@ -537,3 +537,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Cubital/codo vs codo MSK:** mantener separados. El protocolo regional incluye nervio cubital como estructura anatómica; el neuromuscular cuantifica CSA/diámetro, localiza compresión y evalúa movilidad en todo el trayecto pertinente.
 - **Ciático vs cadera MSK:** mantener separados. Cadera MSK examina tendones/articulaciones y puede ver segmento glúteo si indicado; protocolo ciático sigue el nervio extrapelviano y documenta neuropatía focal, con límites profundos explícitos.
 - No se justifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 238
+
+- **Nervio fibular común vs ecografía MSK de rodilla/tobillo:** mantener separado. El protocolo rastrea el nervio alrededor de cabeza/cuello fibular y busca neuropatía/ganglión tibiofibular; no es un survey tendinoso/articular.
+- **Nervio tibial/túnel tarsiano vs ecografía MSK de tobillo:** mantener separado por objetivo neural, trayecto retromaleolar, ramas plantares y evaluación de masas/variantes. La ecografía no es prueba rutinaria aislada de túnel tarsiano.
+- **Neuroma de Morton vs ecografía MSK de pie:** mantener protocolo focal para nervio interdigital y diferenciación de bursa; el examen MSK general puede no incluir maniobra dinámica dirigida.
+- **Nervio radial y ramas vs ecografía MSK de codo/muñeca:** mantener separado por rastreo neural del surco espiral, bifurcación y ramas profundas/superficiales; no duplicar el examen articular/tendinoso.
+- **Nervio cutáneo femoral lateral vs ecografía de cadera/plexo lumbar:** mantener separado por trayecto sensitivo focal alrededor de EIAS/ligamento inguinal y variantes; no evalúa raíces ni plexo intrapélvico.
+- No crear plantillas separadas por CSA, nivel de medición o rama si se trata del mismo nervio/procedimiento; se documentan como campos del protocolo anatómico correspondiente.
