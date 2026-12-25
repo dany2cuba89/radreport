@@ -1129,3 +1129,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - **Cuerpo extraño:** se documentan material sospechado, artefacto, profundidad, orientación, marca cutánea y relación con estructuras; una ecografía negativa no excluye objetos pequeños/profundos/no conspicuos.
 - Se mantienen separados shunt TCD, MES TCD y vasoespasmo; implantes y cribado mamario; absceso, hematoma y cuerpo extraño. No se crean registros adicionales.
 - Fuentes: AIUM TCD Practice Parameter; ACR Breast Implant Evaluation 2025; FDA Breast Implant Labeling/Complications; AIUM MSK Ultrasound Practice Parameter; reviews of soft-tissue infection ultrasound.
+
+
+### Tanda 240 — desagregación de hernias y cierre de segunda pasada (2026-12-25)
+- **Segunda pasada completada: 431/431 filas de auditoría. Pendientes: 0.** La ampliación de una fila se debe a una desagregación clínica real, no a duplicación artificial.
+- **Catálogo activo: 430 plantillas** (antes 429). **US: 106 plantillas activas** (antes 105). Registro de auditoría: 431 filas; la diferencia de una fila respecto al catálogo corresponde al registro histórico consolidado de elastografía tiroidea, que no es plantilla activa.
+- **Desagregación real: hernia de pared abdominal vs hernia inguinal/femoral.** La plantilla original conserva solo hernias umbilicales, ventrales, incisionales, lumbares y Spigel. Se crea `f1a0c002-0005-4000-8000-000000000001` para hernias inguinales directas/indirectas y femorales. Los flujos requieren territorios, maniobras y referencias anatómicas diferentes: pared/peritoneo/capas musculares frente a vasos epigástricos inferiores, ligamento inguinal y vasos femorales. El catálogo aumenta de 429 a 430.
+- **Ganglión:** se refuerza documentación de comunicación articular/tendinosa solo si demostrada, Doppler/compresibilidad y diferenciación de lesión sólida/vascular; no aspiración automática.
+- **Ecografía MSK de mano y pie:** se precisan coberturas anatómicas, maniobras dinámicas y límites frente a muñeca/tobillo y protocolos neuromusculares dedicados.
+- **TCD pediátrico en drepanocitosis:** se explicitan edades 2–16 años y fenotipos HbSS/HbSβ0, vasos ACI distal/ACM proximal, TAMMV en TCD no imagen frente a TAMX en TCCD y umbrales diferentes; no usar PSV ni indicar transfusión desde el informe.
+- **Ecografía 11–14 semanas:** se precisa TN válida con CRL 45–84 mm, plano medio-sagital, feto neutro, amnios separado, tres mediciones y uso de la mayor; se refuerza anatomía temprana mínima sistemática. No calcular riesgo con marcadores aislados.
+- Las seis entradas originales quedan revisadas; se incorpora la séptima plantilla de hernia inguinal/femoral como nueva fila revisada. **Validación clínica final: 0/431 aprobadas; liberación clínica: 0/431 aprobadas.** La segunda pasada no equivale a validación final ni autorización de producción.
+- Fuentes: ACR Appropriateness Criteria Hernia (2022); AIUM Abdomen/Retroperitoneum Practice Parameter; AIUM MSK Ultrasound Practice Parameter (2023); ASH SCD Cerebrovascular Guideline (2020); ISUOG 11–14-week Ultrasound Guideline (2023); ACR Breast Implant Evaluation 2025 (tanda previa).
+- No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
