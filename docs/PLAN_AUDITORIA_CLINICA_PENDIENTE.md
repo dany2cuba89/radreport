@@ -528,3 +528,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se identificaron **seis grupos MR** con defaults heredados idénticos en protocolos distintos: seis protocolos cerebrales; mielopatía vs neuroeje completo; RM hombro vs artro-RM; biopsia mamaria guiada por RM vs RM mamaria unilateral; muñeca vs mano; tobillo vs pie.
 - Se sincronizaron los defaults de esos **16 protocolos MR** con sus cuatro placeholders específicos. No se fusionaron ni eliminaron plantillas; se conserva la separación anatómica/técnica/indicación. Se añadió regresión que impide volver a compartir esos defaults genéricos.
 - Pendiente: revisar los **66 desajustes restantes** (MG 10, MR 38, NM 15, PT 1, US 2) antes de decidir sincronización, limpieza o retirada de defaults. No asumir que una diferencia entre defaults y placeholders es duplicidad semántica.
+
+
+
+### Actualización tras Tanda 189 (2026-12-25)
+- Segunda pasada semántica: **167/425**; pendientes: **258/425**.
+- CR 117/117, DX 5/5, NM 37/37 y PT 3/3 completas; CT **5/64** completadas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- CT abdomen/pelvis sin contraste para urolitiasis: cotejo ACR 2023; se confirma que es el protocolo inicial apropiado en sospecha de litiasis en escenarios definidos y que no excluye lesión visceral/vascular traumática.
+- CT abdominal de fase única: cotejo ACR dolor abdominal; fase seleccionada por pregunta clínica, sin añadir fases ni contraste oral de rutina y sin inferir realce/lavado no adquiridos.
+- CT hepática multifásica: cotejo ACR LI-RADS CT/MRI; categoría solo en población de riesgo y con protocolo adecuado.
+- CT pancreática multifásica: cotejo ACR PDAC; protocolo dedicado, fase pancreática/portal y relación vascular, sin inferir histología ni resecabilidad fuera de criterios.
+- CT renal multifásica: cotejo ACR masa renal indeterminada y Bosniak v2019; caracterización de realce por fases y clasificación Bosniak solo para lesiones quísticas.
+- Las cinco plantillas ya tenían cuatro secciones específicas y `defaults: {}`; se registran `REVISADA_SIN_CAMBIOS_T189` y se añade regresión. Validación final independiente/aprobación institucional siguen en **0/425**; CI no ejecutado.
+- Fuentes: ACR *Acute Onset Flank Pain—Suspicion of Stone Disease* (https://acsearch.acr.org/docs/69362/Narrative/); ACR *Acute Nonlocalized Abdominal Pain* (https://acsearch.acr.org/docs/69467/Narrative/); ACR *LI-RADS CT/MRI* (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS); ACR *Screening, Locoregional Assessment, and Surveillance of Pancreatic Ductal Adenocarcinoma* (https://acsearch.acr.org/docs/3099847/Narrative); ACR *Indeterminate Renal Mass* (https://acsearch.acr.org/docs/69367/Narrative/).
