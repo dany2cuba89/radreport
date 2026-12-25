@@ -2812,3 +2812,33 @@ def test_tanda_204_mr_mrcp_tmj_mandible_hip_and_stroke_protocols_are_distinct():
     assert "artefacto dental" in jaw and "cbct" in jaw
     assert "no es artro-rm" in hip and "radiografías" in hip
     assert "dwi" in stroke and "no retrasar" in stroke and "no es rutinario" in stroke
+
+
+def test_tanda_205_csf_dementia_epilepsy_ms_and_tumor_mr_templates_are_safe_and_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "bb399104-2010-442b-9989-c0a3625a9996",
+        "c1554187-3913-4a39-8cd6-8e7b2e15c213",
+        "51c52205-3e95-4d0d-a329-d997d128b8b5",
+        "b04a19ef-8738-423f-a416-57b2ff9d0938",
+        "a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    csf = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    dementia = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    epilepsy = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    ms = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    tumor = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "contraste de fase" in csf and "no selecciona pacientes" in csf
+    assert "no diagnosticar alzheimer" in dementia and "volumetría" in dementia
+    assert "harness-mri" in epilepsy and "no es rutinario" in epilepsy
+    assert "mcdonald 2024" in ms and "no declarar cumplidos criterios" in ms
+    assert "no asignar grado tumoral" in tumor and "rano 2.0" in tumor
