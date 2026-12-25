@@ -528,6 +528,31 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_128_breast_mri_screening_diagnostic_and_staging_are_separated():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    diagnostic_bilateral = by_id["0f7ff885-7506-4b77-a8ae-0671def71814"]
+    screening = by_id["a4582f70-d1f7-42a4-8f40-c3d7f7b5bc36"]
+    staging = by_id["f55add54-2558-4bbb-9bb1-af9e01b66ef7"]
+    diagnostic_unilateral = by_id["6f73529b-35c7-452c-b396-f690653e64ac"]
+
+    assert "problema diagnóstico" in diagnostic_bilateral["name"].lower()
+    assert "no es cribado" in diagnostic_bilateral["description"].lower()
+    assert "no usar esta plantilla para cribado" in diagnostic_bilateral["sections"][0]["placeholder"].lower()
+    assert "cribado" in screening["name"].lower()
+    assert "paciente asintomática" in screening["sections"][0]["placeholder"].lower()
+    assert "no incluir estadificación" in screening["sections"][0]["placeholder"].lower()
+    assert "no recomendar pet/tc" in screening["sections"][3]["placeholder"].lower()
+    assert "estadificación" in staging["name"].lower()
+    assert "cáncer de mama histológicamente confirmado" in staging["sections"][0]["placeholder"].lower()
+    assert "no usar como cribado" in staging["sections"][0]["placeholder"].lower()
+    assert "no declarar respuesta patológica completa" in staging["sections"][2]["placeholder"].lower()
+    assert "unilateral" in diagnostic_unilateral["name"].lower()
+    for item in (diagnostic_bilateral, screening, staging):
+        assert item["defaults"] == {}
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+
 def test_tanda_127_mammography_templates_keep_screening_diagnostic_and_interventions_distinct():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mg"}
     ductography = by_id["09acd410-0fe5-430a-b53e-548a5e32e045"]
