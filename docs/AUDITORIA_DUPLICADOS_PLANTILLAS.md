@@ -267,3 +267,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **RM hipófisis con dinámica vs sin dinámica:** una plantilla dedicada puede cubrir ambas variantes de adquisición según la indicación. Dinámica no es obligatoria para toda patología selar; no se duplica el catálogo por una secuencia opcional.
 - **Masa nasosinusal vs rinosinusitis no complicada:** no fusionar. La RM se reserva aquí para masa, extensión de tejidos blandos/perineural/orbitaria/intracraneal y complicaciones; TC es complementaria para hueso.
 - **Defaults eliminados:** rodilla (normalidad meniscal/ligamentaria/cartilaginosa y manejo automático), hipófisis y cavidad nasosinusal (técnica/hallazgos/conclusiones/recomendaciones prellenados).
+
+
+## Triage de agrupaciones y duplicados — Tanda 212
+
+- **RM tobillo simple / contraste IV:** se normaliza como RM de tobillo sin contraste IV. La RM convencional sin contraste responde a la mayoría de preguntas musculoesqueléticas (lesión osteocondral, inestabilidad, tendones); contraste IV se reserva a masa, infección, sinovitis u otra pregunta específica. No crear dos plantillas solo por contraste. Artro-RM es procedimiento intraarticular diferente.
+- **RM vesical VI-RADS:** mantener como protocolo dedicado de estadificación local. VI-RADS requiere T2, DWI/ADC y DCE; si DCE no se realiza o la calidad es insuficiente, no asignar categoría VI-RADS. La plantilla no sustituye cistoscopia/TURBT ni histología.
+- **Angio-RM cervical vs intracraneal:** conservar separadas. La primera evalúa vasos extracraneales desde arco/orígenes hasta base de cráneo; la segunda evalúa el polígono de Willis y circulación intracraneal. No son duplicados por compartir modalidad MRA.
+- **Angio-RM arterial vs venografía-RM:** mantener separadas por compartimento vascular y pregunta clínica. La MRV no debe interpretarse como MRA.
+- **Trombosis venosa cerebral:** la pérdida de señal TOF puede deberse a flujo lento o complejo; correlacionar con imágenes fuente, anatomía, secuencias sensibles a sangre y CE-MRV/CTV cuando proceda. No concluir trombosis por asimetría aislada de senos transversos.
+- **Defaults retirados:** tobillo, vejiga, angio-RM cervical e intracraneal y MRV cerebral. Los placeholders quedan como guía de captura, no como hallazgos preseleccionados.
