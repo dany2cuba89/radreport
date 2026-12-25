@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 76):** auditoría en curso. Hay 386 UUID únicos con revisión individual documentada, de un catálogo de 516 definiciones; quedan 130 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
+**Estado global (24-12-2026, tras Tanda 77):** auditoría en curso. Hay 398 UUID únicos con revisión individual documentada, de un catálogo de 521 definiciones; quedan 123 por cotejar individualmente. El contador representa plantillas revisadas individualmente, no el número de cambios ni las referencias generales de modalidad. Una referencia general de modalidad no valida automáticamente cada estudio.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2049,3 +2049,31 @@ La revisión por grupos de placeholders idénticos encontró contaminación entr
 5. **Gundersen Health System — Sternoclavicular Joint Radiographic Protocol.** Ejemplo técnico de vistas PA y oblicuas bilaterales para demostrar articulaciones esternoclaviculares; se utiliza como referencia de posicionamiento local, no como norma universal. https://www.gundersenhealth.org/sites/default/files/imaging-protocol/Imaging-Protocol-XR-Thorax-Sterno-Clavicular-Joints.pdf
 
 **Límites:** los hallazgos se limitan a anatomía y proyecciones realmente adquiridas. QUS no se informa como DXA; la radiografía simple no excluye patología cuando la técnica o proyección no permite evaluarla. La plantilla no debe generar indicaciones terapéuticas automáticas.
+
+
+## Tanda 77 — Separación de cavografía y arteriografía visceral por territorio
+
+La revisión de CR detectó dos plantillas activas de cavografía que mezclaban cava superior e inferior, y una plantilla de angiografía que agrupaba arterias renales, mesentéricas y tronco celíaco. También existía una IVU que mezclaba urografía intravenosa con radiografía simple KUB, y una esplenoportografía que proponía TIPS automáticamente por un umbral aislado.
+
+### Cambios aplicados
+
+- Se retiraron dos paraguas de cavografía, UUID `f70fa995-add2-4d54-8c63-4cf922f0f7b4` y `7224365e-4d7c-40f9-b883-f8b2825d9fa2`; se añadieron:
+  - **Cavografía de Vena Cava Superior** — `d1e2f3a4-b5c6-4789-8a01-2b3c4d5e6f70`: venas braquiocefálicas, SVC, colaterales torácicas y dispositivos.
+  - **Cavografía de Vena Cava Inferior** — `e2f3a4b5-c6d7-4890-9a12-3c4d5e6f7081`: cava infrarrenal/suprarrenal, confluencia ilíaca, venas renales/hepáticas solo si opacificadas y filtro de VCI si presente.
+- Se retiró angiografía visceral/renal/mesentérica/celíaca paraguas `5d94cb56-2447-4798-8758-c2fe7981131b`; se añadieron tres estudios selectivos:
+  - **Arteriografía Selectiva de Arterias Renales** — `f3a4b5c6-d7e8-4901-ab23-4d5e6f708192`: arterias principales/accesorias, ramas, lesiones y gradiente translesional solo si medido.
+  - **Arteriografía Mesentérica Selectiva** — `a4b5c6d7-e8f9-4012-bc34-5e6f708192a3`: vasos realmente cateterizados, fases, extravasación, oclusión y colaterales.
+  - **Arteriografía Selectiva del Tronco Celíaco y Ramas Hepatoesplénicas** — `b5c6d7e8-f901-4123-cd45-6f708192a3b4`: variantes del tronco, ramas hepáticas/esplénica/gástrica y hallazgos de sangrado/trauma/tumor según territorio.
+- Se retiró la plantilla mixta IVU/KUB `121ead60-a48e-4f54-9091-93534805ebbb`; se mantiene KUB `ae073379-7025-4faa-8b12-c95ff93033bc` y se corrigió la IVU dedicada `44a5107c-974f-4abb-8f2e-9c8a3e0ef6c7`.
+- Se corrigió esplenoportografía `59e12175-5ab3-4fcb-8150-d43a88c47eba`: se eliminó el rango fijo universal de presión portal y la recomendación automática de TIPS; el informe exige especificar sitio/método de medición y gradiente de referencia.
+
+### Fuentes externas contrastadas
+
+1. **ACR–SIR Practice Parameter for Renal Artery Stenosis in Adults.** La angiografía renal por catéter es una prueba invasiva de referencia para escenarios seleccionados, especialmente tras imagen no invasiva equívoca o cuando se considera intervención; el gradiente translesional y la significación hemodinámica deben documentarse cuando se midan. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=184
+2. **ACR Appropriateness Criteria — Renovascular Hypertension.** La arteriografía renal no es estudio inicial rutinario ni vigilancia de primera línea; dúplex, CTA o MRA se seleccionan según función renal y contexto. https://acsearch.acr.org/docs/69374/Narrative/
+3. **ESVS 2025 Clinical Practice Guidelines on Mesenteric and Renal Arteries and Veins.** Para sospecha de isquemia mesentérica aguda se recomienda CTA urgente multifásica; DSA puede diferenciar algunos mecanismos, pero rara vez se utiliza solo con finalidad diagnóstica. https://lucris.lub.lu.se/ws/files/231452907/ESVS_GL_final.pdf
+4. **Mesenteric artery stenosis — Angiography.** Describe aortografía y cateterización selectiva de tronco celíaco, AMS y AMI; los territorios y fases adquiridos deben individualizarse según la indicación. https://www.ncbi.nlm.nih.gov/books/NBK27423/
+5. **First International Consensus on Fibromuscular Dysplasia.** Para arteriografía renal en FMD se describen aortografía/angiografía selectiva, ramas, aneurisma/disección y gradiente translesional; la angioplastia y el uso de stent no se indican automáticamente. https://journals.sagepub.com/doi/full/10.1177/1358863X18821816
+6. **ACR–SIR Standards for Diagnostic Arteriography** y guías de intervencionismo visceral: la adquisición debe limitarse a territorios cateterizados y a la pregunta clínica; la selección de intervención depende del hallazgo y contexto, no del nombre genérico del procedimiento.
+
+**Límites:** angiografía renal/mesentérica/celíaca por catéter no se presenta como prueba inicial rutinaria cuando CTA/MRA/Doppler son apropiados. La recomendación de anticoagulación, angioplastia, stent, embolización o cirugía no se automatiza. Las mediciones hemodinámicas se informan solo si se obtuvieron y con su método.
