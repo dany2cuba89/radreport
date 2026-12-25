@@ -388,3 +388,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Ecografía hepática ± Doppler ± elastografía vs ecografía abdominal completa/superior:** mantener como flujo específico hepático multiparamétrico. Doppler/elastografía son componentes opcionales del mismo estudio, no razones para duplicar plantillas por modalidad añadida.
 - **Ecografía mamaria diagnóstica vs intervencionismo mamario guiado:** mantener separadas; la primera caracteriza y asigna BI-RADS, la segunda documenta consentimiento/procedimiento/dispositivo/muestras/complicaciones.
 - No se identifican divisiones adicionales justificadas.
+
+
+## Triage de agrupaciones y duplicados — Tanda 225
+
+- **Biopsia mamaria guiada vs ecografía mamaria diagnóstica:** mantener separadas. Una caracteriza y categoriza la lesión; la otra documenta consentimiento, time-out, anestesia, dispositivo, muestras, marcador y complicaciones.
+- **Mama postquirúrgica/post-radioterapia vs ecografía de implantes:** mantener separadas. El primer flujo evalúa lecho, fibrosis, colecciones y recurrencia; el segundo integridad/complicaciones del implante.
+- **Ecografía mamaria unilateral vs bilateral:** mantener separadas por alcance y pregunta clínica (focal/seguimiento unilateral frente a evaluación bilateral diagnóstica). Usar la misma lexicón BI-RADS sin duplicar criterios.
+- **Muñeca MSK vs mano MSK:** mantener separadas por anatomía y FOV. La muñeca incluye carpo, compartimentos extensores, flexores/canal carpiano y Guyon; mano incluye metacarpianos/falanges, MCP/IP, poleas y placas volares.
+- **Cervicometría vs ecografía obstétrica de datación/estructural:** mantener separada por pregunta clínica y técnica transvaginal estandarizada; no incorporar la medición de longitud cervical como hallazgo automático en toda ecografía obstétrica.
+- No se justifican splits adicionales ni fusiones.
