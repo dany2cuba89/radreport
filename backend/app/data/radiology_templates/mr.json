@@ -4841,5 +4841,101 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000005",
+    "name": "RM Cardíaca para Cuantificación de Sobrecarga Férrica (T2*)",
+    "modality": "MR",
+    "body_part": "CARDIO-RM CARDIOMIOPATÍAS ESPECÍFICAS",
+    "version": "1.0",
+    "description": "Cuantificación no invasiva de hierro miocárdico en hemocromatosis, talasemia u otras condiciones de sobrecarga transfusional. Plantilla dedicada a T2*; no equivale a la evaluación genérica de miocardiopatía ni a cuantificación hepática aislada.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, etiología y carga transfusional/quelación [ ]. Campo magnético [preferir 1,5 T para T2*], fabricante/secuencia y calidad [ ]. Adquirir multi-eco GRE T2* (preferiblemente dark-blood si disponible), documentar número/espaciado de ecos y TE; ROI en septo interventricular de corte eje corto medio, evitando sangre, artefactos y bordes. Registrar método de ajuste/curva y si se realizó T2* hepático separado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Miocardio septal: T2* [ms], R2* [s⁻¹] si calculado, localización/ROI y calidad de ajuste [ ]. Indicar si la medida es interpretable; describir artefacto, pérdida severa de señal o fitting no fiable. Interpretar respecto al campo magnético y rangos/umbrales validados para equipo, secuencia y método; no aplicar umbrales de 1,5 T a 3 T. VI: VTD/VTS indexados, FE y masa; VD: VTD/VTS indexados y FE; aurícula izquierda/áreas [ ]. T1 nativo solo si adquirido. T2* hepático y concentración hepática de hierro únicamente si se adquirió protocolo validado específico.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cuantificación T2* miocárdica [normal/disminuida/no interpretable] con valor y campo [ ]; función VI/VD [ ]; correlación con sobrecarga férrica [ ]. No convertir T2* a concentración tisular ni asignar grado de riesgo con ecuación/umbral no validado para campo y secuencia empleados.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación con ferritina, saturación de transferrina, historia transfusional y tratamiento quelante. Comparación seriada con mismo campo, secuencia, ROI y método cuando sea posible. La T2* cardíaca y hepática son mediciones independientes.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000006",
+    "name": "RM Cardíaca para Sospecha de Amiloidosis",
+    "modality": "MR",
+    "body_part": "CARDIO-RM CARDIOMIOPATÍAS ESPECÍFICAS",
+    "version": "1.0",
+    "description": "Caracterización morfofuncional y tisular ante sospecha de amiloidosis cardíaca. CMR puede apoyar la probabilidad de infiltración, pero no determina de forma fiable el subtipo AL frente a ATTR ni sustituye el algoritmo hematológico/nuclear.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y contexto sistémico [ ], biomarcadores/ECG/eco [ ]. Cine bSSFP 2/3/4 cámaras y stack eje corto para ambos ventrículos; evaluar aurículas. LGE preferiblemente PSIR, documentando dificultad de nulling e inversión; T1 nativo y mapping postcontraste/ECV si disponibles; T2 si adquirido. Para ECV registrar hematocrito, momento de extracción, contraste/dosis, tiempo postinyección y método. Campo, secuencia, calidad y rangos locales [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "VI/VD: volúmenes indexados, FE, masa y espesores; geometría/remodelado [ ]. Aurículas: área/volumen, engrosamiento y función contráctil [ ]. Válvulas/engrosamiento, derrame pericárdico/pleural y trombo auricular/ventricular [ ]. LGE: patrón difuso subendocárdico/transmural, distribución biventricular, calidad PSIR y dificultad de anulación; no cuantificar porcentaje de LGE como medida de carga amiloide. T1 nativo [ms], ECV [%] y T2 [ms] con referencia local/field strength; describir artefactos y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Probabilidad por imagen [no sugestiva/equívoca/sugestiva/altamente sugestiva] según combinación de morfología, LGE, nulling, T1 nativo y ECV. Señalar limitaciones y diagnósticos diferenciales. La CMR no distingue de forma definitiva AL de ATTR; hallazgos sugestivos requieren completar estudio etiológico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación con cadenas ligeras libres séricas, inmunofijación sérica/urinaria y gammagrafía con trazador óseo según algoritmo clínico vigente; derivación hematológica/cardiológica según resultados. No etiquetar ATTR ni excluir AL por patrón de RM aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
   }
 ]
