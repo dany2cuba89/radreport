@@ -122,3 +122,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **LDCT de cribado vs TC de nódulo incidental:** no duplicadas. Lung-RADS v2026 es para programa de cribado; Fleischner 2017 se aplica a nódulos incidentales en pacientes elegibles. No intercambiar categorías ni recomendaciones.
 - **HRCT EPID/vía aérea vs TC tórax convencional:** pueden compartir anatomía y parte de la adquisición inspiratoria, pero HRCT añade reconstrucción y series dirigidas (espiración/prono) según la pregunta intersticial/pequeña vía aérea; la TC convencional no debe declarar que se adquirieron.
 - **TC de nódulo incidental vs HRCT:** no duplicadas. La primera caracteriza/monitoriza nódulos en contexto incidental; HRCT caracteriza patrón parenquimatoso difuso y enfermedad de pequeña vía aérea. No fusionar criterios Fleischner y UIP.
+
+## Triage de duplicados — Tanda 196
+
+- **TC tórax con contraste IV vs angio-TC pulmonar/CTA aórtica:** no duplicadas. La fase venosa aporta evaluación pleural, mediastínica y de pared; la CTA se temporiza para un lecho vascular concreto. Una fase no dedicada no excluye TEP ni enfermedad aórtica.
+- **TC torácica oncológica vs TC tórax contrastada general:** comparten contraste y cobertura, pero la primera incorpora contexto de estadificación/seguimiento, comparación longitudinal y RECIST formal cuando aplica. No imponer RECIST ni respuesta tumoral en todo estudio contrastado.
+- **CTA aortoilíaca/femoropoplítea vs CTA runoff de miembros inferiores:** pueden solaparse, pero no son equivalentes si la primera termina en poplíteas y la segunda incluye tibiales/pedales; nunca declarar vasos distales normales si no están cubiertos/opacificados.
+- **CTA de aorta abdominal nativa vs CTA post-EVAR:** no duplicadas. La primera caracteriza anatomía nativa/aneurisma/disección; la segunda debe evaluar endoprótesis, endoleak, sac size y complicaciones con protocolo de vigilancia específico.
+- **CTA aorta abdominal vs CTA aorta torácica:** segmentos y preguntas distintas; en síndrome aórtico o planificación de novo puede requerirse evaluación de toda la aorta. No atribuir Stanford A/B desde un estudio abdominal aislado ni declarar extensión distal normal desde una CTA torácica que no incluya abdomen/pelvis.
