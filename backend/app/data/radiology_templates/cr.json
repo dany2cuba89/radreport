@@ -4819,7 +4819,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, heparinización/flush según protocolo y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional."
+        "text": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, sistema biplano si disponible (preferido para reducir carga de contraste), adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, operador con entrenamiento/acreditación específica, lavado continuo o doble del catéter según protocolo para reducir embolia, heparinización y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional."
       },
       "Hallazgos": {
         "required": true,
@@ -4840,7 +4840,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, heparinización/flush según protocolo y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional.",
+        "placeholder": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, sistema biplano si disponible (preferido para reducir carga de contraste), adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, operador con entrenamiento/acreditación específica, lavado continuo o doble del catéter según protocolo para reducir embolia, heparinización y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional.",
         "order": 0
       },
       {
