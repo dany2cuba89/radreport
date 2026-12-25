@@ -725,7 +725,7 @@
     "id": "a80b9f54-8323-4010-a535-6babea61cd23",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Adquisición precontraste y postcontraste IV para una pregunta clínica seleccionada cuando ambas fases aportan información; no equivale a postcontraste aislado ni es protocolo inicial rutinario de trauma/ictus. No sustituye angio-TC ni venografía-TC.",
+    "description": "Protocolo combinado simple y postcontraste IV reservado a una pregunta clínica concreta en la que ambas fases aporten información y no exista alternativa más apropiada. No es protocolo inicial rutinario de trauma, ictus, masa ni infección; ACR no respalda de forma general la TC craneal sin y con contraste como estudio inicial. La RM suele ser preferible para caracterización intracraneal cuando es viable. No sustituye CTA/CTV.",
     "defaults": {},
     "sections": [
       {
@@ -733,7 +733,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de cráneo en fase simple y postcontraste yodado IV [indicación]; volumen/flujo y tiempo de adquisición [ ]; cortes y reconstrucciones [ ]; cobertura [ ]; ventanas [ ]. No describir fase angiográfica/venográfica salvo que se haya realizado un protocolo específico con tiempos y cobertura adecuados.",
+        "placeholder": "Adquisición craneal sin contraste y postcontraste yodado IV únicamente con justificación clínica documentada para ambas fases. Registrar indicación y qué pregunta responde cada fase, contraste/volumen/flujo/retardo, cobertura, espesor y reconstrucciones. Confirmar si una fase basal reciente puede responder la pregunta sin repetirla. No realizar ambas fases por rutina ni describir fase angiográfica/venográfica sin protocolo dedicado.",
         "order": 0
       },
       {
@@ -741,7 +741,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase simple: parénquima [ ]; hemorragia/calcificación/hiperdensidad [ ]; efecto de masa [ ]. Fase postcontraste: lesión [localización, dimensiones, patrón/intensidad de realce]; meninges [ ]; infección/colección [ ]; edema y desviación de línea media [ ]; sistema ventricular/cisternas [ ]; hueso [solo si evaluado]; senos durales/vasos [no evaluables para permeabilidad sin fase angiográfica/venográfica dedicada]; limitaciones [ ].",
+        "placeholder": "Fase simple: parénquima [ ]; hemorragia/calcificación/hiperdensidad [ ]; efecto de masa [ ]. Fase postcontraste: lesión [localización, dimensiones y patrón de realce]; meninges [ ]; infección/colección [ ]; edema y línea media [ ]; sistema ventricular/cisternas [ ]. Senos durales y arterias: no concluir permeabilidad ni excluir trombosis sin CTV/CTA dedicada. Documentar limitaciones y correlación entre fases.",
         "order": 1
       },
       {
@@ -749,7 +749,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo principal [ ]; patrón de realce [ ]; extensión/efecto de masa [ ]; limitaciones [ ]. No concluir ausencia de trombosis venosa ni permeabilidad arterial si no se realizó angio-TC/venografía-TC.",
+        "placeholder": "Hallazgo principal [ ]; patrón de realce y comparación con fase simple [ ]; extensión/efecto de masa [ ]; limitaciones [ ]. Explicar el aporte específico de cada fase. No inferir permeabilidad arterial/venosa ni excluir trombosis por TC convencional.",
         "order": 2
       },
       {
@@ -757,7 +757,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Justificar la doble fase frente a una TC simple, postcontraste aislada o RM. En sospecha de ictus/trauma, seguir protocolo específico de TC simple y, si corresponde, CTA/CTV; no añadir contraste rutinariamente. Para caracterización de lesión intracraneal, considerar RM según contexto. No generar recomendaciones automáticas.",
         "order": 3
       }
     ],
@@ -773,7 +773,7 @@
     "id": "b74a6a9a-115d-4f28-9f39-d799e1580c8b",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Adquisición únicamente postcontraste IV para una pregunta clínica seleccionada; no presupone fase simple previa. La combinación simple+postcontraste es otro protocolo y ambos deben reservarse para escenarios justificados; no es estudio de primera línea rutinario de trauma/ictus.",
+    "description": "Adquisición craneal únicamente postcontraste IV para una pregunta clínica seleccionada, cuando esté justificada y la RM no sea viable o no responda oportunamente la pregunta. No presupone fase simple previa, no equivale a protocolo combinado y no es primera línea rutinaria de trauma/ictus. No sustituye CTA/CTV.",
     "defaults": {},
     "sections": [
       {
@@ -781,7 +781,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de cráneo postcontraste yodado IV para pregunta clínica seleccionada. Registrar si existe TAC simple previa o si se adquirió fase sin contraste adicional, dosis/volumen y concentración del contraste, fase/retardo real, cobertura y reconstrucciones. No describir fase angiográfica/venográfica salvo que se haya realizado un protocolo específico con tiempos y cobertura adecuados. No asumir que hubo fase simple si no se adquirió.",
+        "placeholder": "TC de cráneo postcontraste yodado IV en fase/retardo adaptados a la pregunta clínica. Registrar indicación, contraste/volumen/flujo, retardo, cobertura, reconstrucciones y si existe TC simple previa (fecha y disponibilidad). No añadir fase simple de rutina ni asumir que una fase simple previa forma parte de este examen. No describir fase angiográfica/venográfica sin adquisición dedicada.",
         "order": 0
       },
       {
@@ -789,7 +789,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir parénquima, espacios extraaxiales, sistema ventricular, meninges, lesiones y patrón de realce, con localización, dimensiones y efecto de masa. Señalar fase adquirida y limitaciones. Evaluar órbitas, senos paranasales y calota solo en la cobertura incluida. No afirmar permeabilidad ni excluir trombosis de senos durales con una TAC craneal contrastada convencional; la valoración venosa requiere CTV/MRV dedicada. No dejar hallazgos normales precargados.",
+        "placeholder": "Describir parénquima, espacios extraaxiales, sistema ventricular, meninges, lesiones y patrón de realce, con localización, dimensiones y efecto de masa. Señalar fase adquirida y limitaciones. Evaluar órbitas, senos y calota solo en cobertura. No afirmar permeabilidad ni excluir trombosis de senos durales con TC convencional; CTV/MRV dedicada si esa es la pregunta. No dejar hallazgos normales precargados.",
         "order": 1
       },
       {
@@ -797,7 +797,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Síntesis de los hallazgos demostrables en la fase adquirida, con localización, dimensiones, realce y complicaciones. Si la pregunta clínica es trombosis venosa cerebral, indicar que una TAC contrastada convencional no sustituye la CTV/MRV y describir solo signos indirectos efectivamente visibles.",
+        "placeholder": "Síntesis de los hallazgos demostrables en la fase adquirida, con localización, dimensiones, patrón de realce y complicaciones. Declarar limitaciones derivadas de no disponer de fase basal. Para sospecha de trombosis venosa cerebral, una TC postcontraste convencional no sustituye CTV/MRV.",
         "order": 2
       },
       {
@@ -805,14 +805,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Explicitar si la pregunta requiere RM con y sin contraste, más sensible para muchas lesiones intracraneales, o CTA/CTV dedicada para evaluación vascular. No solicitar automáticamente TC basal adicional ni seguimiento; justificar cualquier complemento según contexto clínico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -829,7 +829,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC multidetector de macizo facial sin contraste IV, con cortes finos y reconstrucciones multiplanares en planos axial, coronal y sagital; incluir desde frontal hasta mandíbula según mecanismo y sospecha clínica. Registrar cobertura, artefactos dentales, movimiento y limitaciones. No añadir contraste para la evaluación inicial rutinaria de fractura facial.",
+        "placeholder": "TC multidetector de macizo facial sin contraste IV para trauma óseo, con adquisición fina y reconstrucciones axial, coronal y sagital en algoritmos óseo y de partes blandas. Cobertura según mecanismo/sospecha desde frontal hasta mandíbula cuando proceda; documentar cobertura real, artefactos dentales y movimiento. Contraste IV no mejora detección de fractura; no usar este protocolo para caracterizar infección o masa.",
         "order": 0
       },
       {
@@ -837,7 +837,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir por separado huesos nasales, frontal, paredes y rebordes orbitarios incluidos, cigomas/arcos cigomáticos, maxilares, procesos pterigoideos, mandíbula y articulaciones temporomandibulares cuando estén en campo. Para cada fractura: localización, desplazamiento, conminución, extensión articular, escalón y compromiso de conductos/forámenes. Evaluar senos y hemoseno, tejidos blandos y cuerpos extraños radiopacos. No afirmar normalidad de estructuras fuera de cobertura.",
+        "placeholder": "Describir por separado huesos nasales, frontal, paredes/rebordes orbitarios incluidos, cigomas/arcos, maxilares, procesos pterigoideos, mandíbula y ATM cuando estén en campo. Por fractura: localización, desplazamiento, conminución, extensión articular, escalón y compromiso de conductos/forámenes. Evaluar hemoseno, tejidos blandos y cuerpos extraños radiopacos. Clasificar Le Fort/NOE solo si se cumplen criterios anatómicos. No afirmar normalidad fuera de cobertura.",
         "order": 1
       },
       {
@@ -845,7 +845,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC maxilofacial: [sin fractura facial aguda identificable / fractura(s) en ... con ... / lesión ósea focal / estudio limitado]. Clasificar Le Fort, NOE u otro patrón solo cuando se cumplan criterios anatómicos y se describa la extensión.",
+        "placeholder": "TC maxilofacial: [sin fractura aguda identificable / fractura(s) en ... con ... / lesión ósea focal / estudio limitado]. Precisar patrón y estructuras afectadas; mencionar limitaciones por artefacto dental. No inferir lesión ocular ni intracraneal fuera del campo.",
         "order": 2
       },
       {
@@ -853,7 +853,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración maxilofacial y ocular según territorio. Si la sospecha se limita a órbita, preferir TC orbitaria dedicada; si hay sospecha de lesión intracraneal, solicitar protocolo de cráneo separado. No añadir recomendaciones automáticas.",
+        "placeholder": "Correlacionar con exploración maxilofacial y ocular. Si la sospecha es lesión orbitaria aislada, preferir TC de órbitas dedicada; si hay sospecha intracraneal, realizar protocolo de cráneo separado. Para infección/masa de partes blandas, usar protocolo contrastado pertinente, no este protocolo traumático.",
         "order": 3
       }
     ],
@@ -869,7 +869,7 @@
     "id": "a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1",
     "body_part": "MACIZO FACIAL",
     "version": "1.0",
-    "description": "TC contrastada del macizo facial para infección, colección, masa o extensión de tejidos blandos faciales/dentales; no es el protocolo inicial de trauma óseo.",
+    "description": "TC contrastada de macizo facial para infección, colección, complicación inflamatoria o masa de partes blandas/dental. Contraste IV permite delimitar abscesos y extensión; no es protocolo inicial de trauma óseo ni de sinusitis no complicada.",
     "defaults": {},
     "sections": [
       {
@@ -877,7 +877,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC multidetector de macizo facial con contraste yodado IV, fase postcontraste adaptada a la pregunta clínica; cortes finos y reconstrucciones multiplanares. Registrar cobertura desde región frontal/maxilar hasta mandíbula según sospecha, fase adquirida, calidad de realce, artefactos dentales y limitaciones. No añadir fase simple de rutina si no está indicada.",
+        "placeholder": "TC multidetector de macizo facial con contraste yodado IV, fase postcontraste adaptada a infección/masa. Registrar indicación, cobertura desde base de cráneo/frontal hasta mandíbula según sospecha, contraste/volumen/flujo/retardo, cortes finos y reconstrucciones multiplanares. Valorar artefactos dentales y calidad del realce. No añadir fase simple rutinariamente; no sustituye CTA/CTV si la pregunta es vascular.",
         "order": 0
       },
       {
@@ -885,7 +885,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir compartimentos faciales y espacios profundos incluidos; foco odontógeno/dentario, tejidos blandos, celulitis, flemón, colección con realce periférico, gas, extensión a espacios masticador, bucal, submandibular, sublingual y parafaríngeo según cobertura. Evaluar senos paranasales, erosión ósea y extensión orbitaria solo si están incluidos. Precisar dimensiones y relaciones anatómicas de masas/colecciones; no declarar ausencia de extensión fuera del campo.",
+        "placeholder": "Describir foco odontógeno/dentario y compartimentos faciales/espacios profundos incluidos: celulitis, flemón, colección con realce periférico, gas y extensión a espacios masticador, bucal, submandibular, sublingual, parafaríngeo u otros. Medir colección en tres ejes y describir loculaciones, relación con vía aérea, vasos y estructuras críticas. Evaluar senos, erosión ósea y extensión orbitaria/intracraneal solo si incluidos. No declarar ausencia de extensión fuera del campo ni llamar absceso a una colección no organizada.",
         "order": 1
       },
       {
@@ -893,7 +893,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC maxilofacial contrastada: [celulitis/flemón sin colección organizada / absceso en ... de ... mm / masa en ... / extensión a ... / estudio limitado]. Señalar origen probable y complicaciones demostradas; diferenciar hallazgos no concluyentes.",
+        "placeholder": "TC maxilofacial contrastada: [celulitis/flemón sin colección organizada / colección compatible con absceso en ... de ... / masa en ... / extensión a ... / estudio limitado]. Identificar probable foco y complicaciones demostradas; describir relación con vía aérea/órbita/espacios profundos y límites del estudio.",
         "order": 2
       },
       {
@@ -901,14 +901,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración odontológica, ORL o maxilofacial. Si el proceso se limita a órbita, utilizar TC de órbitas con contraste; si se sospecha extensión intracraneal, considerar RM según contexto. Valoración urgente solo ante complicaciones demostradas.",
+        "placeholder": "Correlacionar con examen odontológico, ORL o maxilofacial. Si la enfermedad se extiende a órbita o compartimento intracraneal, considerar protocolo dedicado y/o RM según pregunta. Comunicar directamente hallazgos urgentes demostrados, como compromiso de vía aérea o extensión complicada. No generar recomendaciones automáticas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -917,7 +917,7 @@
     "id": "619a4de5-eac0-4674-8049-41e6819f102a",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "TC de partes blandas cervicales para masa, adenopatía, infección o extensión tumoral; la tiroides y vasos se describen según cobertura y fase adquirida.",
+    "description": "TC de partes blandas cervicales con contraste IV para masa no pulsátil, adenopatía, infección o extensión tumoral. El contraste es importante para caracterizar necrosis ganglionar y abscesos profundos. No es CTA; no permite concluir permeabilidad arterial/venosa salvo evaluación incidental limitada.",
     "defaults": {},
     "sections": [
       {
@@ -925,7 +925,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cobertura [base de cráneo-tórax superior]; contraste IV [sí/no/contraindicación], fase [ ]; cortes/reconstrucciones [ ]; artefactos dentales/movimiento [ ]; pregunta clínica [masa/infección/adenopatía/otra].",
+        "placeholder": "TC de cuello con contraste yodado IV; fase postcontraste venosa/tejidos blandos y cobertura base de cráneo a entrada torácica, ampliada según sospecha. Registrar indicación, contraste/volumen/flujo/retardo, reconstrucciones axial/coronal/sagital, artefactos dentales y limitaciones. Evitar protocolo sin y con contraste de rutina. Si masa pulsátil o sospecha vascular, considerar CTA dedicada según pregunta clínica.",
         "order": 0
       },
       {
@@ -933,7 +933,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por compartimentos y niveles ganglionares: naso/oro/hipofaringe y laringe [ ]; espacios profundos [ ]; glándulas salivales [ ]; tiroides [ ]; ganglios por nivel [número, eje corto, necrosis, conglomerado, extensión extranodal]; colección [tamaño, realce periférico, gas, extensión]; vasos [solo si opacificados en fase adecuada]; hueso/columna [solo si valorable]; vía aérea [calibre/compromiso]; extensión inferior [ ].",
+        "placeholder": "Por compartimentos: naso/oro/hipofaringe y laringe [ ]; espacios profundos [ ]; glándulas salivales [ ]; tiroides solo si incluida [ ]; ganglios por niveles [número, eje corto, morfología, necrosis, conglomerado, extensión extranodal]; colección [tamaño, realce periférico, gas, extensión]; origen dental [ ]; vasos [solo realce/relación en fase disponible, no sustituye CTA]; hueso/columna [solo si valorable]; vía aérea [calibre/compromiso]; extensión inferior [ ]. Medir masas y describir relación con estructuras críticas.",
         "order": 1
       },
       {
@@ -941,7 +941,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo principal [masa/adenopatía/colección], localización, extensión y relación con estructuras críticas [ ]; ganglios [ ]; compromiso de vía aérea/vasos [si demostrado].",
+        "placeholder": "Hallazgo principal [masa/adenopatía/colección], localización, dimensiones, compartimento y extensión [ ]; ganglios [niveles y características]; probable foco infeccioso [ ]; compromiso de vía aérea/estructuras críticas [solo si demostrado]. Diferenciar inflamación, flemón y colección organizada con cautela.",
         "order": 2
       },
       {
@@ -949,7 +949,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si existe colección con compromiso de vía aérea, extensión profunda o hallazgo vascular urgente, comunicar directamente y documentar. No declarar permeabilidad vascular ni normalidad de órganos no evaluados; correlacionar con examen endoscópico/US según pregunta clínica.",
+        "placeholder": "Si colección profunda, extensión rápida, compromiso de vía aérea o complicación vascular demostrada, comunicación directa urgente según protocolo institucional. Correlacionar con examen clínico/endoscópico y US cuando la pregunta sea superficial o tiroidea/salival. No declarar permeabilidad vascular ni normalidad de órganos fuera de cobertura; CTA solo si existe pregunta vascular específica.",
         "order": 3
       }
     ],
