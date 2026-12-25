@@ -854,7 +854,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble."
+        "text": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de insuflación de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble."
       },
       "Hallazgos": {
         "required": true,
@@ -875,7 +875,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble.",
+        "placeholder": "Indicación seleccionada, síntomas, antecedentes endoscópicos/quirúrgicos, biopsia o polipectomía reciente, preparación y tolerancia [ ]. Confirmar ausencia de contraindicación: colitis aguda/megacolon tóxico, sospecha de perforación no aclarada, obstrucción maligna aguda, falta de cooperación o intervención endoscópica reciente relevante. Preparación colónica adecuada para doble contraste, salvo contraindicación. Suspensión baritada de alta densidad (≥80% p/v) seguida de insuflación de aire, vía rectal y dispositivo; documentar volumen/técnica, distensión, recubrimiento, fluoroscopia y proyecciones. No utilizar para ostomía/fístula ni para evaluar fuga posoperatoria cuando corresponde contraste único hidrosoluble.",
         "order": 0
       },
       {
@@ -1244,7 +1244,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]."
+        "text": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]. No forzar el movimiento ante dolor agudo, inestabilidad, trauma reciente o sospecha de fractura; detener si aparecen síntomas limitantes."
       },
       "Hallazgos": {
         "required": true,
@@ -1265,7 +1265,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible].",
+        "placeholder": "Radiografías laterales lumbares en posición neutra/de pie [si adquirida], flexión activa y extensión activa, registrando postura, cooperación, dolor, excursión, niveles incluidos y calidad. Indicación clínica específica [ ]; documentar si el paciente no puede completar el movimiento. No forzar flexión/extensión ni realizar ante sospecha de fractura aguda no aclarada, dolor intenso o contraindicación clínica. Comparación con RM supina o radiografía lateral de pie [si disponible]. No forzar el movimiento ante dolor agudo, inestabilidad, trauma reciente o sospecha de fractura; detener si aparecen síntomas limitantes.",
         "order": 0
       },
       {
@@ -2101,7 +2101,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ante sospecha de luxación aguda o lesión posterior, TC como modalidad de elección para confirmar y definir desplazamiento; añadir contraste IV/angio-TC si la evaluación clínica plantea lesión vascular o mediastínica. No retrasar valoración urgente por vistas radiográficas adicionales."
+        "text": "Ante sospecha de luxación aguda o lesión posterior, TC como modalidad de elección para confirmar y definir desplazamiento; añadir contraste IV/angio-TC si la evaluación clínica plantea lesión vascular o mediastínica. No retrasar valoración urgente por vistas radiográficas adicionales. TC para definir desplazamiento posterior, fragmentos óseos o lesión asociada cuando la pregunta clínica lo requiera."
       }
     },
     "sections": [
@@ -2134,7 +2134,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante sospecha de luxación aguda o lesión posterior, TC como modalidad de elección para confirmar y definir desplazamiento; añadir contraste IV/angio-TC si la evaluación clínica plantea lesión vascular o mediastínica. No retrasar valoración urgente por vistas radiográficas adicionales.",
+        "placeholder": "Ante sospecha de luxación aguda o lesión posterior, TC como modalidad de elección para confirmar y definir desplazamiento; añadir contraste IV/angio-TC si la evaluación clínica plantea lesión vascular o mediastínica. No retrasar valoración urgente por vistas radiográficas adicionales. TC para definir desplazamiento posterior, fragmentos óseos o lesión asociada cuando la pregunta clínica lo requiera.",
         "order": 3
       }
     ],
@@ -2284,7 +2284,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico."
+        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor (incluida acalasia), estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico."
       },
       "Hallazgos": {
         "required": true,
@@ -2305,7 +2305,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfagia retroesternal, sospecha de trastorno motor, estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico.",
+        "placeholder": "Indicación [disfagia retroesternal, sospecha de trastorno motor (incluida acalasia), estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico.",
         "order": 0
       },
       {
@@ -3776,24 +3776,7 @@
     "body_part": "RÓTULA / ARTICULACIÓN PATELOFEMORAL",
     "version": "1.0",
     "description": "Estudio dirigido de rótula y articulación patelofemoral con proyección lateral y axial (Merchant/Skyline/Laurin) según indicación y tolerancia. Es complementario, no sustituto, de la serie estándar de rodilla.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografías de rótula [derecha/izquierda]: lateral verdadera y proyección axial patelofemoral [Merchant/Skyline/Laurin u otra] [realmente obtenidas]. Registrar flexión/posición lograda, carga [sí/no], marcador, dolor/limitación y si se omitió alguna vista. No forzar flexión ante trauma agudo, sospecha de fractura o dolor intenso; añadir AP de rodilla solo si realizada."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Rótula: corticales, fractura/fragmentación, altura y posición [ ]; alineación y congruencia patelofemoral, inclinación/desplazamiento lateral y subluxación [ ]; facetas, espacio articular y morfología troclear visible [ ]; fragmento osteocondral/calcificación [ ]; derrame y partes blandas [ ]. Describir limitaciones por proyección, rotación o flexión insuficiente. La radiografía no caracteriza por completo cartílago, retináculos ni ligamentos estabilizadores."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Rótula/articulación patelofemoral [derecha/izquierda]: [alineación conservada / inclinación o subluxación / fractura / fragmento osteocondral visible / cambios degenerativos / estudio limitado], con hallazgo específico y proyecciones que lo sustentan."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TC sin contraste si se requiere caracterizar fractura, conminución o fragmento óseo; RM sin contraste si la pregunta incluye cartílago, lesión osteocondral, retináculo o estabilizadores mediales. Para maltracking, RM caracteriza cartílago y tejidos blandos; TC puede aportar morfología ósea y mediciones para planificación. No inferir integridad ligamentaria o cartilaginosa desde radiografía simple."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -4364,7 +4347,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones."
+        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones. Para derrame pleural, colocar el lado sospechoso en posición dependiente; para neumotórax, colocar el lado sospechoso hacia arriba."
       },
       "Hallazgos": {
         "required": true,
@@ -4385,7 +4368,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones.",
+        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones. Para derrame pleural, colocar el lado sospechoso en posición dependiente; para neumotórax, colocar el lado sospechoso hacia arriba.",
         "order": 0
       },
       {
@@ -4819,7 +4802,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, sistema biplano si disponible (preferido para reducir carga de contraste), adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, operador con entrenamiento/acreditación específica, lavado continuo o doble del catéter según protocolo para reducir embolia, heparinización y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional."
+        "text": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, sistema biplano si disponible (preferido para reducir carga de contraste), adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, operador con entrenamiento/acreditación específica, lavado continuo o doble del catéter según protocolo para reducir embolia, heparinización y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional. Registrar explícitamente vasos no cateterizados."
       },
       "Hallazgos": {
         "required": true,
@@ -4827,7 +4810,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angiografía cerebral: [sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados."
+        "text": "Angiografía cerebral: [estudio parcial sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados."
       },
       "Recomendaciones": {
         "required": false,
@@ -4840,7 +4823,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, sistema biplano si disponible (preferido para reducir carga de contraste), adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, operador con entrenamiento/acreditación específica, lavado continuo o doble del catéter según protocolo para reducir embolia, heparinización y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional.",
+        "placeholder": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, sistema biplano si disponible (preferido para reducir carga de contraste), adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, operador con entrenamiento/acreditación específica, lavado continuo o doble del catéter según protocolo para reducir embolia, heparinización y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional. Registrar explícitamente vasos no cateterizados.",
         "order": 0
       },
       {
@@ -4856,7 +4839,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía cerebral: [sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados.",
+        "placeholder": "Angiografía cerebral: [estudio parcial sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados.",
         "order": 2
       },
       {
@@ -4892,7 +4875,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angiografía carotídea [derecha/izquierda/bilateral] con [hallazgo], segmento y extensión definidos; estenosis cuantificada por NASCET [porcentaje] cuando sea aplicable / near-occlusion / oclusión / disección / pseudoaneurisma / sin lesión significativa en los vasos estudiados. Delimitar expresamente territorios no cateterizados o no evaluables; no denominar estudio completo si solo se examinó un territorio."
+        "text": "Angiografía carotídea [derecha/izquierda/bilateral] con [hallazgo], segmento y extensión definidos; estenosis cuantificada por NASCET [porcentaje] cuando sea aplicable / near-occlusion / oclusión / disección / pseudoaneurisma / sin lesión significativa en los vasos estudiados. Delimitar expresamente territorios no cateterizados o no evaluables; no denominar estudio completo si solo se examinó un territorio. Enumerar territorios no estudiados y no inferir normalidad fuera de la adquisición."
       },
       "Recomendaciones": {
         "required": false,
@@ -4921,7 +4904,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía carotídea [derecha/izquierda/bilateral] con [hallazgo], segmento y extensión definidos; estenosis cuantificada por NASCET [porcentaje] cuando sea aplicable / near-occlusion / oclusión / disección / pseudoaneurisma / sin lesión significativa en los vasos estudiados. Delimitar expresamente territorios no cateterizados o no evaluables; no denominar estudio completo si solo se examinó un territorio.",
+        "placeholder": "Angiografía carotídea [derecha/izquierda/bilateral] con [hallazgo], segmento y extensión definidos; estenosis cuantificada por NASCET [porcentaje] cuando sea aplicable / near-occlusion / oclusión / disección / pseudoaneurisma / sin lesión significativa en los vasos estudiados. Delimitar expresamente territorios no cateterizados o no evaluables; no denominar estudio completo si solo se examinó un territorio. Enumerar territorios no estudiados y no inferir normalidad fuera de la adquisición.",
         "order": 2
       },
       {
@@ -4953,7 +4936,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Documentar por pedículo y nivel: origen, trayecto y opacificación; arterias radiculomedulares anteriores/posteriores y arteria de Adamkiewicz cuando identificadas; arterias espinales anterior/posterior; punto de shunt/nidus; arterias aferentes; vena de drenaje y tiempo de tránsito; fístula dural/perimedular, MAV, aneurisma/pseudoaneurisma, tumor blush, vasoespasmo u oclusión; variantes y calidad técnica. Registrar la fase venosa y los niveles sin opacificación diagnóstica."
+        "text": "Documentar por pedículo y nivel: origen, trayecto y opacificación; arterias radiculomedulares anteriores/posteriores y arteria de Adamkiewicz cuando identificadas; arterias espinales anterior/posterior; punto de shunt/nidus; arterias aferentes; vena de drenaje y tiempo de tránsito; fístula dural/perimedular, MAV, aneurisma/pseudoaneurisma, tumor blush, vasoespasmo u oclusión; variantes y calidad técnica. Registrar la fase venosa y los niveles sin opacificación diagnóstica. Documentar pedículos no cateterizados y niveles no evaluados; no extrapolar ausencia de lesión a esos territorios."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -4978,7 +4961,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Documentar por pedículo y nivel: origen, trayecto y opacificación; arterias radiculomedulares anteriores/posteriores y arteria de Adamkiewicz cuando identificadas; arterias espinales anterior/posterior; punto de shunt/nidus; arterias aferentes; vena de drenaje y tiempo de tránsito; fístula dural/perimedular, MAV, aneurisma/pseudoaneurisma, tumor blush, vasoespasmo u oclusión; variantes y calidad técnica. Registrar la fase venosa y los niveles sin opacificación diagnóstica.",
+        "placeholder": "Documentar por pedículo y nivel: origen, trayecto y opacificación; arterias radiculomedulares anteriores/posteriores y arteria de Adamkiewicz cuando identificadas; arterias espinales anterior/posterior; punto de shunt/nidus; arterias aferentes; vena de drenaje y tiempo de tránsito; fístula dural/perimedular, MAV, aneurisma/pseudoaneurisma, tumor blush, vasoespasmo u oclusión; variantes y calidad técnica. Registrar la fase venosa y los niveles sin opacificación diagnóstica. Documentar pedículos no cateterizados y niveles no evaluados; no extrapolar ausencia de lesión a esos territorios.",
         "order": 1
       },
       {
@@ -5603,7 +5586,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir inflow aortoilíaco [si incluido], femoral común/profunda/superficial, poplítea, tronco tibioperoneo, tibial anterior, tibial posterior, peronea y vasos del pie/arco plantar solo si visualizados. Para cada lesión: segmento, longitud, estenosis/oclusión, calcificación, trombo/émbolo, colaterales, reconstitución y flujo distal. Valorar runoff por vasos realmente permeables hasta tobillo/pie; declarar limitación por calcificación, movimiento, bajo gasto o llenado tardío. No extrapolar a segmentos no adquiridos."
+        "text": "Describir inflow aortoilíaco [si incluido], femoral común/profunda/superficial, poplítea, tronco tibioperoneo, tibial anterior, tibial posterior, peronea y vasos del pie/arco plantar solo si visualizados. Para cada lesión: segmento, longitud, estenosis/oclusión, calcificación, trombo/émbolo, colaterales, reconstitución y flujo distal. Valorar runoff por vasos realmente permeables hasta tobillo/pie; declarar limitación por calcificación, movimiento, bajo gasto o llenado tardío. No extrapolar a segmentos no adquiridos. Precisar arterias del pie realmente opacificadas y arco plantar si se adquirió."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -5628,7 +5611,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir inflow aortoilíaco [si incluido], femoral común/profunda/superficial, poplítea, tronco tibioperoneo, tibial anterior, tibial posterior, peronea y vasos del pie/arco plantar solo si visualizados. Para cada lesión: segmento, longitud, estenosis/oclusión, calcificación, trombo/émbolo, colaterales, reconstitución y flujo distal. Valorar runoff por vasos realmente permeables hasta tobillo/pie; declarar limitación por calcificación, movimiento, bajo gasto o llenado tardío. No extrapolar a segmentos no adquiridos.",
+        "placeholder": "Describir inflow aortoilíaco [si incluido], femoral común/profunda/superficial, poplítea, tronco tibioperoneo, tibial anterior, tibial posterior, peronea y vasos del pie/arco plantar solo si visualizados. Para cada lesión: segmento, longitud, estenosis/oclusión, calcificación, trombo/émbolo, colaterales, reconstitución y flujo distal. Valorar runoff por vasos realmente permeables hasta tobillo/pie; declarar limitación por calcificación, movimiento, bajo gasto o llenado tardío. No extrapolar a segmentos no adquiridos. Precisar arterias del pie realmente opacificadas y arco plantar si se adquirió.",
         "order": 1
       },
       {
@@ -5855,7 +5838,7 @@
     "id": "8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Colangiografía transhepática percutánea diagnóstica para delinear la vía biliar cuando MRCP/ERCP no resuelven la pregunta, el acceso endoscópico no es factible o se necesita definición anatómica de una obstrucción alta/fuga. No confundir la opacificación diagnóstica con drenaje biliar terapéutico.",
+    "description": "Colangiografía transhepática percutánea diagnóstica para delinear la vía biliar cuando MRCP/ERCP no resuelven la pregunta, el acceso endoscópico no es factible o se necesita definición anatómica de una obstrucción alta/fuga. No confundir la opacificación diagnóstica con drenaje biliar terapéutico. No incluye colocación de drenaje, stent ni extracción de cálculos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -6001,7 +5984,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica."
+        "text": "Uso selectivo: reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica."
       }
     },
     "sections": [
@@ -6034,7 +6017,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica.",
+        "placeholder": "Uso selectivo: reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica.",
         "order": 3
       }
     ],
