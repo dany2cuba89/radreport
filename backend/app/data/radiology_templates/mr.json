@@ -5,32 +5,15 @@
     "id": "c907427e-eb5f-49a6-af4a-13470ca39e1b",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "MRCP centrada en árbol biliar y conducto pancreático; estudio no invasivo para obstrucción, estenosis, coledocolitiasis y fuga.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Estudio realizado según protocolo estándar."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado: [esteatosis / hierro / lesiones: hemangioma / FNH / adenoma / HCC / metástasis - LI-RADS]. VB: [litiasis / coledocolitiasis / colangitis / colangiocarcinoma - MRCP]. Páncreas: [normal / pancreatitis aguda/crónica / IPMN / quiste pancreático / adenocarcinoma - conducto Wirsung]. Bazo/Riñones/Suprarrenales: [normales / hallazgo]. Vasos: [permeables / trombosis porta/hepática]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN abdominal: [Normal / LI-RADS X / MRCP: Litiasis / IPMN / Neoplasia]"
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Colangiopancreatografía retrógrada endoscópica (CPRE) si litiasis coledoco / estenosis. Biopsia/ resección si LI-RADS 4-5."
-      }
-    },
+    "description": "MRCP centrada en el árbol biliar para obstrucción, estenosis, coledocolitiasis o fuga; la caracterización hepática multifásica y la RM pancreática de quistes/IPMN tienen protocolos dedicados.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN abdominal centrada en hígado-páncreas con colangiografía: T2 axial/coronal, T2 3D isotrópico con reconstrucción MIP, MRCP por slab gruesa en apnea (2D), T1 con/sin grasa, DWI/ADC y fase dinámica arterial tardía, portal y transicional con gadoxetato; cobertura de vía biliar intra/extrahepática y páncreas.",
+        "placeholder": "MRCP de vías biliares: T2 3D fuertemente ponderado con reconstrucciones MIP, slab gruesa 2D, T2 axial/coronal, T1 en fase/fuera de fase y DWI/ADC según pregunta. Cobertura de conductos intra/extrahepáticos, colédoco, ampolla y conducto pancreático visible. Contraste IV/dinámicas solo si se requiere caracterizar tumor, inflamación o complicación; no incluir de rutina protocolo hepático gadoxetato ni fases hepatobiliares.",
         "order": 0
       },
       {
@@ -38,7 +21,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vía biliar intrahepática [mm] dilatada/no [...]; colédoco [mm], estenosis [hallazgo], nivel de amputación [...]; lesión causal [cálculo/colangiocarcinoma/ampuloma]. Vesícula [litiasis/pared]. Páncreas con conducto [mm], quistes [mm] y nódulos [...]; comunicación ductal. Hígado con lesiones focales [mm] y esteatosis [...]; vena porta y hepáticas permeables [...].",
+        "placeholder": "Conductos intrahepáticos por segmento, calibre y distribución; colédoco [diámetro], nivel/longitud de estenosis u obstrucción, defecto de llenado compatible con cálculo, amputación, fuga y comunicación con duodeno; vesícula [litiasis/pared], ampolla y conducto pancreático principal solo en lo visible. Describir variante anatómica, ramas no opacificadas y limitaciones. No asignar LI-RADS ni caracterizar quistes/IPMN pancreáticos en este protocolo.",
         "order": 1
       },
       {
@@ -46,7 +29,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Obstrucción biliar [nivel] por [causa] con dilatación del árbol [grado]; quistes pancreáticos [IPMN]; hígado sin lesiones LI-RADS significativas [...].",
+        "placeholder": "MRCP: [árbol biliar sin dilatación / dilatación biliar con nivel y causa probable / coledocolitiasis / estenosis / fuga / estudio limitado]. Describir conducto pancreático solo si hay hallazgo relevante, sin sustituir RM pancreática dedicada.",
         "order": 2
       },
       {
@@ -54,7 +37,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "CPRE/ecoendoscopia si colangitis o dilatación con sospecha obstructiva; vigilancia de IPMN según guía; RMN de control si persisten cambios en 3-6 meses.",
+        "placeholder": "CPRE si hay obstrucción biliar tratable, colangitis o coledocolitiasis según clínica; ecoendoscopia si lesión ampular/pancreática requiere caracterización. No recomendar seguimiento de IPMN ni comité LI-RADS desde este protocolo; utilizar plantillas pancreática o hepática dedicadas.",
         "order": 3
       }
     ],
@@ -1449,32 +1432,15 @@
     "id": "5f57416d-2c33-475f-a855-a62a735ced24",
     "body_part": "HÉPATICA",
     "version": "1.0",
-    "description": "RM hepática para caracterización/estadificación de lesiones, con LI-RADS solo en población elegible y técnica adecuada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN hepática multiparamétrica: T1/T2, difusión, secuencias in/out-phase, dinámicas con contraste hepatoespecífico (primovial, portal, retrasada, hepatobiliar)."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Hígado de tamaño y contorno normales; sin lesiones focales. Parénquima sin signos de cirrosis ni esteatosis. Vesícula y vías biliares normales. [Si lesión: segmento, tamaño, realce arterial, lavado, cápsula, categoría LI-RADS]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN hepática LI-RADS: [Sin lesión / LI-RADS 1 / 2 / 3 / 4 / 5 / M]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Vigilancia cada 6 meses si LI-RADS 1-2 en paciente de riesgo. Comité hepatobiliar/biopsia si LI-RADS 4-5 según protocolo."
-      }
-    },
+    "description": "RM hepática multifásica para caracterización de observaciones focales y HCC; LI-RADS CT/MRI v2018 solo en adultos de población de riesgo elegible y con estudio multifásico técnicamente adecuado.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Protocolo hepático LI-RADS: T2 axial y coronal, T1 química, DWI/ADC (b 0-50-800), contraste hepatobiliar (gadoxetato) con fases arterial (late arterial), portal (60-90 s), transicional (3-5 min) y hepatobiliar (20 min) en T1 3D FS; MRCP en T2 para árbol biliar y mapa segmentario de Couinaud.",
+        "placeholder": "RM hepática multifásica: T1 en/fuera de fase, T2, DWI/ADC, T1 3D FS precontraste y fases dinámicas arterial tardía, portal y transicional con contraste extracelular o hepatobiliar según pregunta; fase hepatobiliar si gadoxetato. Registrar agente, dosis, temporización, calidad y antecedentes de cirrosis, hepatitis B crónica o HCC previo. MRCP solo si existe pregunta biliar adicional; no incluirla como sustituto de MRCP dedicada.",
         "order": 0
       },
       {
@@ -1482,7 +1448,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Segmento [II-VIII], lesión de [mm] con realce arterial no periférico [APHE], lavado no periférico [sí/no], cápsula [sí/no], umbral de crecimiento [...], realce hepatobiliar [hipointenso/iso/hiperintenso]; LI-RADS [LR-4/5]. Hígado cirrótico [F4/no], hipertensión portal [esplenomegalia/varices/ascitis] [...]. Nódulos adicionales [mm] [...]. Venas hepáticas y porta permeables [...], trombosis tumoral [...]. Realce de la pared [...].",
+        "placeholder": "Por observación: segmento Couinaud, tamaño, APHE no periférico, lavado no periférico, cápsula, crecimiento umbral, patrón de realce, difusión y fase hepatobiliar si adquirida; relación vascular/invasión tumoral. Describir cirrosis/hipertensión portal y hallazgos adicionales. Aplicar LI-RADS solo en población elegible (cirrosis apropiada, hepatitis B crónica o HCC actual/previo); si no, describir sin asignar categoría.",
         "order": 1
       },
       {
@@ -1490,7 +1456,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "HCC LI-RADS 5 [definitivo/probable] en segmento []; sin invasión vascular macroscópica [confirmado]; nódulo LR-[...] en vigilancia.",
+        "placeholder": "Observación hepática [LR-1/2/3/4/5/M/TIV/NC] solo si el paciente y el protocolo cumplen criterios LI-RADS CT/MRI v2018; en otro contexto, describir diagnóstico diferencial sin categoría LI-RADS.",
         "order": 2
       },
       {
@@ -1498,7 +1464,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Discusión en comité de hígado; tratamiento curativo/trasplante si criterios de Milán; RMN de control cada 3-6 meses según LI-RADS y AFP; precaución con gadoxetato si bilirrubina muy elevada.",
+        "placeholder": "Conducta según categoría, población de riesgo y comité hepatobiliar. No asignar LR-5 fuera de población elegible ni si fases esenciales faltan; no recomendar trasplante/ablación automáticamente. Seguimiento y AFP según guía HCC y contexto individual.",
         "order": 3
       }
     ],
@@ -1853,32 +1819,15 @@
     "id": "657d1962-d0af-4d71-8eab-a8f96bfd49a9",
     "body_part": "PANCREÁTICA",
     "version": "1.0",
-    "description": "RM pancreática dedicada y MRCP para lesiones quísticas, IPMN, ducto pancreático y enfermedad ductal.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN abdominal con colangiopancreatografía por RM (MRCP) con secuencias T2 3D, T1 dinámico y difusión."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Páncreas de tamaño, señal y contornos normales; conducto de Wirsung no dilatado. Vías biliares intra/extrahepáticas de calibre normal, sin cálculos ni estenosis. Vesícula sin litiasis. Sin quistes ni masas pancreáticas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN pancreática/MRCP: [Normal / Litiasis coledociana / Estenosis biliar / Pancreatitis / IPMN / Tumor pancreático]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Gastroenterología/cirugía HPB. CPRE si coledocolitiasis/estenosis. Seguimiento según guías en IPMN."
-      }
-    },
+    "description": "RM pancreática dedicada para masas, quistes, IPMN y ducto pancreático; incluye MRCP como secuencia para el sistema ductal, pero no es una MRCP biliar primaria.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN pancreática y colangiografía por RMN: T2 SSFSE axial y coronal, T2 3D grueso (slab) y fino (1-3 mm) tipo MRCP con respiración libre/apnea, T1 axial con y sin saturación grasa, T1 química, DWI/ADC y fase dinámica pancreática (arterial tardía, venosa) con contraste; opcional secretina y reconstrucciones MIP del árbol biliar.",
+        "placeholder": "RM pancreática: T2 SSFSE axial/coronal, T2 3D MRCP de ducto pancreático, T1 axial con/sin supresión grasa, T1 química, DWI/ADC y T1 dinámico postcontraste (arterial tardía/portal) según indicación; secretina solo si pregunta ductal funcional específica. Registrar calidad y limitaciones. No usar como protocolo primario de coledocolitiasis/fuga biliar.",
         "order": 0
       },
       {
@@ -1886,7 +1835,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Páncreas de tamaño [...], parénquima con señal T1 hiperintensa conservada [...]; conducto pancreático principal [mm], dilatado [no/sí] y comunicación con lesiones quísticas [...]. Lesiones quísticas en cabeza/cuerpo/cola, número, tamaño [mm], pared, septos, nódulos murales, realce [sí/no], criterios de alto riesgo [...]. Colédoco [mm], estenosis [sí/no], cálculos [defecto de llenado]; vesícula [...]. Ampolloma [...]. Realce pancreático homogéneo [...].",
+        "placeholder": "Páncreas: tamaño, contorno y señal T1; conducto pancreático principal [mm], dilatación/estenosis y comunicación ductal; lesiones sólidas [localización/tamaño/realce/restricción]; quistes [número, tamaño, pared, septos, nódulos murales, realce], relación con conducto principal y ramas; signos de pancreatitis crónica/aguda. Describir vía biliar distal solo si afecta la lesión pancreática; no convertir el informe en caracterización completa de coledocolitiasis.",
         "order": 1
       },
       {
@@ -1894,7 +1843,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "IPMN de rama/cepa principal [cabeza/cuerpo/cola] con criterios [preocupantes/alto riesgo]; pancreatitis crónica [leve/moderada] con calcificaciones [...]; coledocolitiasis [ausente/presente].",
+        "placeholder": "RM pancreática: [lesión sólida / quiste o IPMN de rama / conducto principal / mixto / pancreatitis / estudio sin lesión focal], con criterios de riesgo y relación ductal. No usar LI-RADS.",
         "order": 2
       },
       {
@@ -1902,7 +1851,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia de IPMN con RMN/MRCP a 6-12 meses según criterios de Fukuoka; CPRE si colédoco >8 mm o clínica; evaluación quirúrgica si criterios de alto riesgo.",
+        "placeholder": "Seguimiento de quistes/IPMN según guías vigentes y características de riesgo; ecoendoscopia/biopsia si hay signos preocupantes y el resultado cambia manejo. CPRE solo ante indicación ductal/obstructiva específica, no por quiste incidental aislado. Para obstrucción biliar primaria usar MRCP dedicada.",
         "order": 3
       }
     ],
@@ -2192,32 +2141,15 @@
     "id": "17d55fff-a8a9-451e-bfc4-781fe0308f97",
     "body_part": "RENAL/SUPRARRENAL",
     "version": "1.0",
-    "description": "RM renal para caracterización de masas y quistes; protocolo suprarrenal dedicado separado.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN abdominal con secuencias T1/T2/in-out-phase, difusión y contraste dinámico, planos axial/coronal."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Riñones de tamaño y señal normales; sin masas ni quistes complejos. Glándulas suprarrenales de morfología normal sin nódulos. [Si lesión: tamaño, señal T1/T2, realce, lavado, adenoma/mielolipoma/carcinoma]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN renal/suprarrenal: [Normal / Quiste simple / Adenoma suprarrenal / Mielolipoma / Carcinoma renal / Feocromocitoma / Metástasis]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Urología/endocrinología. Seguimiento o cirugía según características; correlación bioquímica si nódulo suprarrenal."
-      }
-    },
+    "description": "RM renal dedicada para caracterización de masas sólidas y quísticas; la caracterización de nódulos suprarrenales tiene una plantilla específica separada.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN dedicada renal/suprarrenal: T2 axial/coronal, T1 química in/opposed phase para grasa microscópica, T1 FS pre/post, DWI/ADC, secuencia dinámica con contraste (cortical, medular, nefrográfica, excretora) y fase tardía; para suprarrenal, cortes finos y mapa de realce; opcional T1 con contraste hepatobiliar para incidentaloma.",
+        "placeholder": "RM renal: T2 axial/coronal, T1 en/fuera de fase, T1 FS pre y postgadolinio con fases cortical, nefrográfica y excretora cuando indicada, DWI/ADC y sustracción si hay señal T1 alta. Registrar lateralidad, tamaño, protocolo, contraste, función renal y calidad. No utilizar esta plantilla para caracterizar suprarrenales.",
         "order": 0
       },
       {
@@ -2225,7 +2157,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñón [derecho/izquierdo], lesión exofítica/endofítica de [mm] en polo [superior/medio/inferior], T2 [hiper/iso/hipointensa], caída de señal en opposed phase [sí/no], restricción en difusión [sí/no], realce [sí/no] y patrón [homogéneo/heterogéneo]; pared [mm], grasa macroscópica [...]; Bosniak [I/II/IIF/III/IV]. Suprarrenal: nódulo [mm], descenso en opposed phase [>30%], lavado [sí/no], señal T2 [...]. Vena renal y cava permeables [...]. Corteza renal y vía excretora [...].",
+        "placeholder": "Por riñón: lesión exofítica/endofítica, polo/tercio, tamaño en tres ejes, señal T1/T2, grasa macroscópica/microscópica, realce y patrón, restricción, necrosis/hemorragia, relación con seno/vasos/sistema colector. Para masa quística, describir septos, pared, nódulos y realce; asignar Bosniak v2019 solo si el protocolo permite evaluar realce y la lesión está completamente caracterizada. Vena renal/cava y vía excretora según cobertura. Suprarrenales solo como hallazgo incidental, sin caracterización.",
         "order": 1
       },
       {
@@ -2233,7 +2165,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión renal compatible con [quiste Bosniak/angiomiolipoma/carcinoma de células renales/oncocitoma] [...]; adenoma suprarrenal [confirmado/posible] vs [feocromocitoma/metástasis].",
+        "placeholder": "Masa renal [sólida/quística] compatible con [diagnóstico por imagen/diferencial], Bosniak v2019 [I/II/IIF/III/IV si aplicable], lado, tamaño y relación anatómica. No diagnosticar histología por RM.",
         "order": 2
       },
       {
@@ -2241,7 +2173,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia Bosniak IIF con RMN/TC a 6-12 meses; cirugía parcial si Bosniak III-IV o carcinoma; correlación hormonal para incidentaloma adrenal y control con RMN química.",
+        "placeholder": "Manejo/seguimiento según tamaño, Bosniak v2019, función renal, comorbilidad y guías urológicas. No recomendar cirugía automáticamente; si hay lesión suprarrenal incidental que requiera caracterización, usar RM suprarrenal dedicada y evaluación hormonal.",
         "order": 3
       }
     ],
