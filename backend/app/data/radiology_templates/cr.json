@@ -1427,37 +1427,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Telerradiografía Cefalométrica (Ortodoncia / Cirugía Ortognática)",
+    "name": "Telerradiografía Cefalométrica Lateral (Ortodoncia / Cirugía Ortognática)",
     "modality": "CR",
     "id": "a8d26dd9-61cb-4d75-8252-dca508094df5",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Telerradiografía cefalométrica para análisis dentoesquelético y planificación ortodóncica/ortognática.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Telerradiografía cefalométrica [lateral/PA] en cefalostato; posición natural de cabeza [ ]; dientes en oclusión céntrica [sí/no]; labios en reposo [sí/no]; magnificación/calibración [ ]; análisis solicitado [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Relación maxilomandibular y base craneal; maxila [SNA si medido]; mandíbula [SNB si medido]; discrepancia sagital [ANB/Wits si medidos]; patrón vertical [plano mandibular/ángulos si medidos]; relación incisiva [inclinación/protrusión si medida]; tejidos blandos [perfil nasolabial/labial si evaluado]. Identificar puntos anatómicos no definibles, asimetría/proyección y limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Cefalometría: [patrón esquelético clase I/II/III / componente vertical / relación dentoalveolar / perfil de tejidos blandos], según mediciones realmente efectuadas."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Interpretar con evaluación clínica y ortodóncica/maxilofacial. No inferir crecimiento futuro ni indicar tratamiento a partir de una radiografía aislada; evitar mediciones no solicitadas/no trazadas."
-      }
-    },
+    "description": "Proyección lateral cefalométrica para análisis sagital y vertical dentoesquelético en casos con indicación ortodóncica/ortognática; no combina la proyección PA.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telerradiografía cefalométrica [lateral/PA] en cefalostato; posición natural de cabeza [ ]; dientes en oclusión céntrica [sí/no]; labios en reposo [sí/no]; magnificación/calibración [ ]; análisis solicitado [ ].",
+        "placeholder": "Telerradiografía cefalométrica lateral en cefalostato; posición natural de cabeza [ ]; dientes en oclusión céntrica [sí/no]; labios [reposo/posición solicitada]; magnificación/calibración [ ]; método de trazado [ ]. No incluir proyección PA en esta plantilla.",
         "order": 0
       },
       {
@@ -1465,7 +1448,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Relación maxilomandibular y base craneal; maxila [SNA si medido]; mandíbula [SNB si medido]; discrepancia sagital [ANB/Wits si medidos]; patrón vertical [plano mandibular/ángulos si medidos]; relación incisiva [inclinación/protrusión si medida]; tejidos blandos [perfil nasolabial/labial si evaluado]. Identificar puntos anatómicos no definibles, asimetría/proyección y limitaciones.",
+        "placeholder": "Relación maxilomandibular sagital y base craneal: maxila [SNA si medido], mandíbula [SNB si medido], discrepancia [ANB/Wits si medidos]; patrón vertical [ángulos/planos si medidos]; relación e inclinación incisiva [ ]; tejidos blandos/perfil [si evaluados]. Registrar puntos no definibles, superposición y limitaciones. No informar medidas no trazadas.",
         "order": 1
       },
       {
@@ -1473,7 +1456,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cefalometría: [patrón esquelético clase I/II/III / componente vertical / relación dentoalveolar / perfil de tejidos blandos], según mediciones realmente efectuadas.",
+        "placeholder": "Cefalometría lateral: [relación sagital y patrón vertical dentoesquelético / perfil de tejidos blandos], según las mediciones realmente efectuadas.",
         "order": 2
       },
       {
@@ -1481,7 +1464,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Interpretar con evaluación clínica y ortodóncica/maxilofacial. No inferir crecimiento futuro ni indicar tratamiento a partir de una radiografía aislada; evitar mediciones no solicitadas/no trazadas.",
+        "placeholder": "Interpretar con examen clínico y plan ortodóncico/maxilofacial. No inferir crecimiento futuro ni indicar tratamiento a partir de una radiografía aislada; no solicitar ni asumir PA salvo indicación específica.",
         "order": 3
       }
     ],
@@ -1492,37 +1475,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Telerradiografía de Cráneo (Cefalometría)",
+    "name": "Telerradiografía Cefalométrica PA (Análisis Transversal / Asimetría)",
     "modality": "CR",
     "id": "64e71b27-0f8a-4c4b-bf8b-396440500975",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Telerradiografía lateral de cráneo para evaluación cefalométrica dentofacial.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Telerradiografía lateral de cráneo en cefalostato; posición natural de cabeza [ ]; oclusión [ ]; labios [reposo/sonrisa]; escala/calibración [ ]; análisis cefalométrico [método]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Base craneal y puntos cefalométricos visibles; maxila y mandíbula en relación sagital/vertical; incisivos superiores e inferiores; plano oclusal; tejidos blandos faciales si incluidos. Registrar medidas/ángulos solo si se trazaron; anotar superposición, rotación, asimetría y limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Cefalometría lateral: [relación maxilomandibular / patrón vertical / relación dentoalveolar / tejidos blandos], de acuerdo con el análisis realizado."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con examen clínico y plan ortodóncico. La cefalometría es una herramienta selectiva, no un examen de cribado universal ni sustituto de imágenes específicas para patología."
-      }
-    },
+    "description": "Proyección cefalométrica posteroanterior para evaluación transversal y de asimetría dentofacial en indicaciones seleccionadas; complementa, no sustituye, la lateral.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telerradiografía lateral de cráneo en cefalostato; posición natural de cabeza [ ]; oclusión [ ]; labios [reposo/sonrisa]; escala/calibración [ ]; análisis cefalométrico [método].",
+        "placeholder": "Telerradiografía cefalométrica PA en cefalostato; posición natural de cabeza y plano medio sagital alineado [ ]; oclusión céntrica [ ]; calibración/magnificación [ ]; motivo de evaluación transversal/asimetría [ ]. Registrar rotación, inclinación y limitaciones. No incluir proyección lateral en esta plantilla.",
         "order": 0
       },
       {
@@ -1530,7 +1496,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Base craneal y puntos cefalométricos visibles; maxila y mandíbula en relación sagital/vertical; incisivos superiores e inferiores; plano oclusal; tejidos blandos faciales si incluidos. Registrar medidas/ángulos solo si se trazaron; anotar superposición, rotación, asimetría y limitaciones.",
+        "placeholder": "Simetría facial y ósea derecha/izquierda; anchura y posición transversal de maxila y mandíbula; altura de ramas y cuerpo mandibular por lado; líneas medias dentales/esqueléticas; inclinación del plano oclusal; anchura de cavidad nasal y estructuras orbitarias solo si evaluables. Medidas solo si se trazaron con método validado. No aplicar SNA/SNB/ANB ni inferir relación sagital a partir de PA.",
         "order": 1
       },
       {
@@ -1538,7 +1504,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cefalometría lateral: [relación maxilomandibular / patrón vertical / relación dentoalveolar / tejidos blandos], de acuerdo con el análisis realizado.",
+        "placeholder": "Cefalometría PA: [simetría transversal conservada / discrepancia transversal / asimetría dentofacial derecha-izquierda / inclinación oclusal / estudio limitado], según análisis realmente realizado.",
         "order": 2
       },
       {
@@ -1546,7 +1512,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen clínico y plan ortodóncico. La cefalometría es una herramienta selectiva, no un examen de cribado universal ni sustituto de imágenes específicas para patología.",
+        "placeholder": "Correlacionar con examen clínico y evaluación ortodóncica/maxilofacial. La PA se reserva para asimetría/discrepancia transversal seleccionada; no es cribado rutinario. Considerar CBCT solo si la pregunta tridimensional puede cambiar el manejo.",
         "order": 3
       }
     ],
@@ -3667,32 +3633,15 @@
     "id": "05ba1048-5658-45e2-8b16-df131477edbd",
     "body_part": "SENOS PARANASALES",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Senos Paranasales (Waters, Caldwell, Lateral)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Radiografía de senos paranasales en Waters, Caldwell y lateral; posición erecta [sí/no]; calidad y superposición [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Senos maxilares, frontales, etmoidales y esfenoidales según visualización; niveles hidroaéreos, opacificación, engrosamiento mucoso, expansión/remodelación ósea y asimetría. Documentar senos no valorables; radiografía simple tiene sensibilidad limitada para enfermedad sinonasal."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Senos paranasales: [sin opacidad/nivel evidente / opacificación / nivel hidroaéreo / lesión ósea / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "TC de senos paranasales para evaluación anatómica, enfermedad crónica, complicaciones o planificación quirúrgica. No usar radiografía simple como sustituto de TC cuando esta esté indicada."
-      }
-    },
+    "description": "Radiografía simple de senos paranasales de utilidad muy limitada; no indicada para diagnosticar rinosinusitis aguda no complicada ni como estudio rutinario de rinosinusitis crónica. Mantener solo para indicaciones excepcionales justificadas.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de senos paranasales en Waters, Caldwell y lateral; posición erecta [sí/no]; calidad y superposición [ ].",
+        "placeholder": "Radiografía de senos paranasales [Waters/Caldwell/lateral] solo ante indicación excepcional documentada y según disponibilidad; registrar motivo, posición erecta [sí/no], calidad, superposición y vistas realmente obtenidas. No solicitar como imagen inicial de rinosinusitis aguda no complicada ni como estudio rutinario de enfermedad crónica.",
         "order": 0
       },
       {
@@ -3700,7 +3649,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos maxilares, frontales, etmoidales y esfenoidales según visualización; niveles hidroaéreos, opacificación, engrosamiento mucoso, expansión/remodelación ósea y asimetría. Documentar senos no valorables; radiografía simple tiene sensibilidad limitada para enfermedad sinonasal.",
+        "placeholder": "Senos maxilares, frontales, etmoidales y esfenoidales según visualización; niveles hidroaéreos, opacificación o engrosamiento mucoso si visibles. Documentar senos no valorables y limitaciones. Los hallazgos radiográficos no distinguen de forma fiable etiología viral/bacteriana ni sustituyen evaluación clínica/endoscópica.",
         "order": 1
       },
       {
@@ -3708,7 +3657,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos paranasales: [sin opacidad/nivel evidente / opacificación / nivel hidroaéreo / lesión ósea / estudio limitado].",
+        "placeholder": "Hallazgos radiográficos sinonasales [ ], con limitación inherente de sensibilidad/especificidad. No concluir rinosinusitis bacteriana ni severidad clínica a partir de radiografía simple.",
         "order": 2
       },
       {
@@ -3716,7 +3665,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC de senos paranasales para evaluación anatómica, enfermedad crónica, complicaciones o planificación quirúrgica. No usar radiografía simple como sustituto de TC cuando esta esté indicada.",
+        "placeholder": "Para enfermedad crónica, complicaciones, sospecha de masa o planificación quirúrgica, TC de senos/maxilofacial sin contraste según escenario; para rinosinusitis aguda no complicada no se recomienda imagen rutinaria. No usar radiografía simple para guiar antibióticos.",
         "order": 3
       }
     ],
