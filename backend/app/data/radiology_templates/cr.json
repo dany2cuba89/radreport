@@ -3580,23 +3580,23 @@
     "id": "26fda4b0-73b4-45be-a0f7-ab87847abe5c",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "Proyección AP de pelvis para evaluación del anillo pélvico y ambas caderas en el campo; no sustituye vistas dirigidas de cadera.",
+    "description": "Proyección AP de pelvis para evaluación inicial del anillo pélvico y ambas caderas incluidas en el campo. No sustituye proyecciones dedicadas de cadera ni TC en trauma de alta energía.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Proyección AP de pelvis [supino/de pie]; rotación y centrado [ ]; marcador; inclusión de sacro, sínfisis, articulaciones sacroilíacas y caderas [ ]; trauma/embarazo/limitaciones de posicionamiento [ ]. Proyecciones adicionales de cadera [solo si realizadas]."
+        "text": "Proyección AP de pelvis [supino/de pie]; indicar rotación, centrado, calidad y marcador. Documentar inclusión de sacro, sínfisis, articulaciones sacroilíacas, acetábulos y ambas caderas; trauma/mecanismo, embarazo cuando pertinente y limitaciones de posicionamiento. Proyecciones adicionales de cadera o inlet/outlet [solo si solicitadas y realizadas]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Anillo pélvico: continuidad de líneas arcuatas, ramas púbicas, sínfisis y sacro visible [ ]; articulaciones sacroilíacas [ ]; caderas derecha e izquierda por separado: alineación, espacio articular, cabeza/cuello femoral y acetábulo [ ]; fractura, diástasis, luxación o lesión focal [ ]; prótesis/material [ ]; partes blandas [si visibles]. En trauma, describir limitaciones por rotación/superposición."
+        "text": "Anillo pélvico: continuidad de líneas arcuatas, ramas púbicas, sínfisis, sacro visible y articulaciones sacroilíacas [ ]; acetábulos [ ]; caderas derecha e izquierda por separado: alineación, espacios articulares, cabeza/cuello femoral y congruencia [ ]; fractura, diástasis, luxación o lesión focal [ ]; prótesis/material [ ]; partes blandas [si visibles]. En trauma, consignar rotación/superposición y segmentos no evaluables."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos del anillo pélvico y caderas [ ]. Fractura/diástasis/luxación [ ] si demostrada. No excluir lesión sacra o acetabular oculta si la técnica es limitada."
+        "text": "Pelvis y anillo pélvico [sin alteración ósea aguda visible / fractura / diástasis / luxación / hallazgo focal / estudio limitado], con localización y desplazamiento si demostrables. Describir cada cadera por separado. Una AP aislada no excluye fractura oculta de cadera, sacro o acetábulo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si persiste sospecha clínica de fractura de cadera/anillo pélvico con radiografía negativa o limitada, considerar TC o RM según contexto y disponibilidad; no usar esta proyección aislada para descartar fractura oculta."
+        "text": "Ante sospecha persistente de fractura de cadera con radiografías negativas o indeterminadas, RM sin contraste o TC sin contraste son estudios siguientes apropiados según contexto; si la sospecha persiste tras TC negativa, considerar RM. En trauma pélvico de alta energía o sospecha de lesión compleja del anillo, TC es necesaria para caracterización; no usar esta proyección aislada para descartar lesión oculta."
       }
     },
     "sections": [
@@ -3605,7 +3605,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Proyección AP de pelvis [supino/de pie]; rotación y centrado [ ]; marcador; inclusión de sacro, sínfisis, articulaciones sacroilíacas y caderas [ ]; trauma/embarazo/limitaciones de posicionamiento [ ]. Proyecciones adicionales de cadera [solo si realizadas].",
+        "placeholder": "Proyección AP de pelvis [supino/de pie]; indicar rotación, centrado, calidad y marcador. Documentar inclusión de sacro, sínfisis, articulaciones sacroilíacas, acetábulos y ambas caderas; trauma/mecanismo, embarazo cuando pertinente y limitaciones de posicionamiento. Proyecciones adicionales de cadera o inlet/outlet [solo si solicitadas y realizadas].",
         "order": 0
       },
       {
@@ -3613,7 +3613,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Anillo pélvico: continuidad de líneas arcuatas, ramas púbicas, sínfisis y sacro visible [ ]; articulaciones sacroilíacas [ ]; caderas derecha e izquierda por separado: alineación, espacio articular, cabeza/cuello femoral y acetábulo [ ]; fractura, diástasis, luxación o lesión focal [ ]; prótesis/material [ ]; partes blandas [si visibles]. En trauma, describir limitaciones por rotación/superposición.",
+        "placeholder": "Anillo pélvico: continuidad de líneas arcuatas, ramas púbicas, sínfisis, sacro visible y articulaciones sacroilíacas [ ]; acetábulos [ ]; caderas derecha e izquierda por separado: alineación, espacios articulares, cabeza/cuello femoral y congruencia [ ]; fractura, diástasis, luxación o lesión focal [ ]; prótesis/material [ ]; partes blandas [si visibles]. En trauma, consignar rotación/superposición y segmentos no evaluables.",
         "order": 1
       },
       {
@@ -3621,7 +3621,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos del anillo pélvico y caderas [ ]. Fractura/diástasis/luxación [ ] si demostrada. No excluir lesión sacra o acetabular oculta si la técnica es limitada.",
+        "placeholder": "Pelvis y anillo pélvico [sin alteración ósea aguda visible / fractura / diástasis / luxación / hallazgo focal / estudio limitado], con localización y desplazamiento si demostrables. Describir cada cadera por separado. Una AP aislada no excluye fractura oculta de cadera, sacro o acetábulo.",
         "order": 2
       },
       {
@@ -3629,7 +3629,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si persiste sospecha clínica de fractura de cadera/anillo pélvico con radiografía negativa o limitada, considerar TC o RM según contexto y disponibilidad; no usar esta proyección aislada para descartar fractura oculta.",
+        "placeholder": "Ante sospecha persistente de fractura de cadera con radiografías negativas o indeterminadas, RM sin contraste o TC sin contraste son estudios siguientes apropiados según contexto; si la sospecha persiste tras TC negativa, considerar RM. En trauma pélvico de alta energía o sospecha de lesión compleja del anillo, TC es necesaria para caracterización; no usar esta proyección aislada para descartar lesión oculta.",
         "order": 3
       }
     ],
@@ -3645,23 +3645,23 @@
     "id": "fe22a51e-7ad6-4e52-a79f-55f0b8df9410",
     "body_part": "PIE",
     "version": "1.0",
-    "description": "Radiografía del pie con proyecciones AP, oblicua y lateral; carga solo cuando se solicita y se adquiere.",
+    "description": "Serie radiográfica del pie con proyecciones AP, oblicua y lateral; las vistas en carga se obtienen cuando la indicación y la tolerancia lo permiten. Las radiografías normales no excluyen lesión de Lisfranc ni fractura oculta.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Lado [derecho/izquierdo]; proyecciones AP, oblicua y lateral [realmente obtenidas]; en carga [sí/no]; marcador; región de interés [ ]; limitaciones por dolor, inmovilización o superposición. Vistas en carga/axiales focales solo si realizadas."
+        "text": "Lado [derecho/izquierdo]; proyecciones AP, oblicua y lateral [realmente obtenidas]; en carga [sí/no] y motivo si no se realiza; marcador, región de interés y limitaciones por dolor, inmovilización o superposición. Comparativa contralateral, vistas en carga adicionales o proyecciones focales [solo si indicadas y realizadas]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación tarsometatarsiana y de Lisfranc [ ]; arcos y alineación global [ ]; corticales de tarso, metatarsianos y falanges [ ]; articulaciones tarsianas, MTF e IF [ ]; fractura, luxación, lesión focal, erosiones y cambios degenerativos [ ]; tejidos blandos/cuerpo extraño [ ]. Ángulo/medición de deformidad solo si técnica adecuada y medido."
+        "text": "Alineación tarsometatarsiana y complejo de Lisfranc: alineación de 1.º–2.º metatarsianos con cuneiformes, intervalo entre bases del 1.º–2.º metatarsianos y fragmento de avulsión [ ]; articulaciones de Chopart, arcos y alineación global [ ]; corticales de tarso, metatarsianos y falanges [ ]; articulaciones tarsianas, metatarsofalángicas e interfalángicas [ ]; fractura, luxación, lesión focal, erosiones, cambios degenerativos, tejidos blandos/cuerpo extraño [ ]. Medidas angulares solo con técnica y proyección adecuadas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos del pie [lado], localización y extensión [ ]. Aclarar si la carga no se realizó cuando la pregunta depende de ella."
+        "text": "Pie [derecho/izquierdo]: [sin lesión ósea aguda visible / fractura / diástasis o malalineación tarsometatarsiana / luxación / lesión focal / cambios degenerativos / estudio limitado], con localización y desplazamiento. Indicar expresamente si no se obtuvieron imágenes en carga cuando la estabilidad de Lisfranc es la pregunta clínica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si sospecha de lesión de Lisfranc, fractura oculta o lesión de partes blandas persiste, considerar vistas en carga cuando sean seguras o TC/RM según contexto. No inferir pie plano/cavo ni deformidad funcional desde proyecciones no realizadas."
+        "text": "Ante sospecha de lesión de Lisfranc, lesión tendinosa o fractura/luxación oculta con radiografías normales o equívocas, TC sin contraste o RM sin contraste son estudios siguientes apropiados; TC caracteriza mejor fragmentos óseos y RM el complejo ligamentario. Obtener vistas en carga solo si son seguras y tolerables; no forzar apoyo en trauma agudo doloroso ni inferir pie plano/cavo o deformidad funcional desde proyecciones no realizadas."
       }
     },
     "sections": [
@@ -3670,7 +3670,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado [derecho/izquierdo]; proyecciones AP, oblicua y lateral [realmente obtenidas]; en carga [sí/no]; marcador; región de interés [ ]; limitaciones por dolor, inmovilización o superposición. Vistas en carga/axiales focales solo si realizadas.",
+        "placeholder": "Lado [derecho/izquierdo]; proyecciones AP, oblicua y lateral [realmente obtenidas]; en carga [sí/no] y motivo si no se realiza; marcador, región de interés y limitaciones por dolor, inmovilización o superposición. Comparativa contralateral, vistas en carga adicionales o proyecciones focales [solo si indicadas y realizadas].",
         "order": 0
       },
       {
@@ -3678,7 +3678,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación tarsometatarsiana y de Lisfranc [ ]; arcos y alineación global [ ]; corticales de tarso, metatarsianos y falanges [ ]; articulaciones tarsianas, MTF e IF [ ]; fractura, luxación, lesión focal, erosiones y cambios degenerativos [ ]; tejidos blandos/cuerpo extraño [ ]. Ángulo/medición de deformidad solo si técnica adecuada y medido.",
+        "placeholder": "Alineación tarsometatarsiana y complejo de Lisfranc: alineación de 1.º–2.º metatarsianos con cuneiformes, intervalo entre bases del 1.º–2.º metatarsianos y fragmento de avulsión [ ]; articulaciones de Chopart, arcos y alineación global [ ]; corticales de tarso, metatarsianos y falanges [ ]; articulaciones tarsianas, metatarsofalángicas e interfalángicas [ ]; fractura, luxación, lesión focal, erosiones, cambios degenerativos, tejidos blandos/cuerpo extraño [ ]. Medidas angulares solo con técnica y proyección adecuadas.",
         "order": 1
       },
       {
@@ -3686,7 +3686,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos del pie [lado], localización y extensión [ ]. Aclarar si la carga no se realizó cuando la pregunta depende de ella.",
+        "placeholder": "Pie [derecho/izquierdo]: [sin lesión ósea aguda visible / fractura / diástasis o malalineación tarsometatarsiana / luxación / lesión focal / cambios degenerativos / estudio limitado], con localización y desplazamiento. Indicar expresamente si no se obtuvieron imágenes en carga cuando la estabilidad de Lisfranc es la pregunta clínica.",
         "order": 2
       },
       {
@@ -3694,7 +3694,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si sospecha de lesión de Lisfranc, fractura oculta o lesión de partes blandas persiste, considerar vistas en carga cuando sean seguras o TC/RM según contexto. No inferir pie plano/cavo ni deformidad funcional desde proyecciones no realizadas.",
+        "placeholder": "Ante sospecha de lesión de Lisfranc, lesión tendinosa o fractura/luxación oculta con radiografías normales o equívocas, TC sin contraste o RM sin contraste son estudios siguientes apropiados; TC caracteriza mejor fragmentos óseos y RM el complejo ligamentario. Obtener vistas en carga solo si son seguras y tolerables; no forzar apoyo en trauma agudo doloroso ni inferir pie plano/cavo o deformidad funcional desde proyecciones no realizadas.",
         "order": 3
       }
     ],
@@ -3710,15 +3710,32 @@
     "id": "8f2c1810-1204-47c2-a6c6-44ee74b31515",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Radiografía de rodilla con AP y lateral; túnel intercondíleo solo si está indicado. La evaluación patelofemoral axial tiene plantilla específica de rótula.",
-    "defaults": {},
+    "description": "Radiografía de rodilla con proyecciones AP y lateral; añadir carga, túnel intercondíleo o proyecciones adicionales según indicación. La evaluación axial patelofemoral dedicada corresponde a la plantilla específica de rótula.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía de rodilla [derecha/izquierda] en AP y lateral [realmente obtenidas]; carga [sí/no] según indicación y tolerancia. Proyección AP en carga/Rosenberg y túnel intercondíleo [solo si solicitadas y realizadas]; registrar flexión, centrado, marcador, limitaciones y si la articulación patelofemoral se muestra adecuadamente. No asumir proyección axial patelofemoral."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Compartimentos femorotibiales medial y lateral: alineación, espacios articulares, osteofitos, esclerosis, corticales, cóndilos, eminencias y mesetas tibiales [ ]; fractura/lesión osteocondral [ ]; derrame y partes blandas [ ]; material quirúrgico [ ]. Alineación patelofemoral solo si se evalúa adecuadamente en las proyecciones obtenidas; describir túnel intercondíleo solo si se realizó."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Rodilla [derecha/izquierda]: [sin lesión ósea aguda visible / fractura / artrosis por compartimento / lesión osteocondral / derrame / hallazgo focal], especificando localización y limitaciones. No excluir lesión meniscal, ligamentaria o condral mediante radiografía simple."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Si persiste sospecha de fractura oculta tras radiografías negativas, considerar TC o RM según el patrón clínico; para sospecha de lesión meniscal, ligamentaria, tendinosa u osteocondral, RM sin contraste suele ser el estudio complementario preferido. En dolor crónico, la radiografía es imagen inicial; si se sospecha maltracking patelofemoral, obtener proyecciones dedicadas y considerar RM o TC según la pregunta. La proyección de túnel no sustituye la axial patelofemoral."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP y lateral; carga [sí/no] según indicación y tolerancia. Proyección de túnel intercondíleo [Rosenberg/notch] solo si solicitada y realizada. La proyección axial patelofemoral no forma parte de esta plantilla; usar la plantilla específica de rótula cuando se adquiera.",
+        "placeholder": "Radiografía de rodilla [derecha/izquierda] en AP y lateral [realmente obtenidas]; carga [sí/no] según indicación y tolerancia. Proyección AP en carga/Rosenberg y túnel intercondíleo [solo si solicitadas y realizadas]; registrar flexión, centrado, marcador, limitaciones y si la articulación patelofemoral se muestra adecuadamente. No asumir proyección axial patelofemoral.",
         "order": 0
       },
       {
@@ -3726,7 +3743,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Compartimentos femorotibiales medial/lateral; alineación, espacios, osteofitos, esclerosis, corticales, cóndilos, eminencias, derrame y partes blandas. Alineación patelofemoral solo si se muestra adecuadamente; evaluación axial detallada de rótula requiere proyección dedicada. Evaluar túnel intercondíleo solo si se obtuvo.",
+        "placeholder": "Compartimentos femorotibiales medial y lateral: alineación, espacios articulares, osteofitos, esclerosis, corticales, cóndilos, eminencias y mesetas tibiales [ ]; fractura/lesión osteocondral [ ]; derrame y partes blandas [ ]; material quirúrgico [ ]. Alineación patelofemoral solo si se evalúa adecuadamente en las proyecciones obtenidas; describir túnel intercondíleo solo si se realizó.",
         "order": 1
       },
       {
@@ -3734,7 +3751,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rodilla: [sin alteración ósea aguda / fractura / artrosis por compartimento / lesión osteocondral / derrame / hallazgo patelofemoral].",
+        "placeholder": "Rodilla [derecha/izquierda]: [sin lesión ósea aguda visible / fractura / artrosis por compartimento / lesión osteocondral / derrame / hallazgo focal], especificando localización y limitaciones. No excluir lesión meniscal, ligamentaria o condral mediante radiografía simple.",
         "order": 2
       },
       {
@@ -3742,7 +3759,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC/RM según sospecha de fractura oculta, lesión meniscal/ligamentaria o cartílago; correlacionar con clínica.",
+        "placeholder": "Si persiste sospecha de fractura oculta tras radiografías negativas, considerar TC o RM según el patrón clínico; para sospecha de lesión meniscal, ligamentaria, tendinosa u osteocondral, RM sin contraste suele ser el estudio complementario preferido. En dolor crónico, la radiografía es imagen inicial; si se sospecha maltracking patelofemoral, obtener proyecciones dedicadas y considerar RM o TC según la pregunta. La proyección de túnel no sustituye la axial patelofemoral.",
         "order": 3
       }
     ],
@@ -3758,15 +3775,32 @@
     "id": "49b9074c-ab38-4b96-ae88-4c2a2e711aaa",
     "body_part": "RÓTULA / ARTICULACIÓN PATELOFEMORAL",
     "version": "1.0",
-    "description": "Estudio dirigido de rótula y articulación patelofemoral con proyección lateral y axial (Merchant/Skyline/Sunrise) según indicación y tolerancia; separado de la serie estándar de rodilla.",
-    "defaults": {},
+    "description": "Estudio dirigido de rótula y articulación patelofemoral con proyección lateral y axial (Merchant/Skyline/Laurin) según indicación y tolerancia. Es complementario, no sustituto, de la serie estándar de rodilla.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografías de rótula [derecha/izquierda]: lateral verdadera y proyección axial patelofemoral [Merchant/Skyline/Laurin u otra] [realmente obtenidas]. Registrar flexión/posición lograda, carga [sí/no], marcador, dolor/limitación y si se omitió alguna vista. No forzar flexión ante trauma agudo, sospecha de fractura o dolor intenso; añadir AP de rodilla solo si realizada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Rótula: corticales, fractura/fragmentación, altura y posición [ ]; alineación y congruencia patelofemoral, inclinación/desplazamiento lateral y subluxación [ ]; facetas, espacio articular y morfología troclear visible [ ]; fragmento osteocondral/calcificación [ ]; derrame y partes blandas [ ]. Describir limitaciones por proyección, rotación o flexión insuficiente. La radiografía no caracteriza por completo cartílago, retináculos ni ligamentos estabilizadores."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Rótula/articulación patelofemoral [derecha/izquierda]: [alineación conservada / inclinación o subluxación / fractura / fragmento osteocondral visible / cambios degenerativos / estudio limitado], con hallazgo específico y proyecciones que lo sustentan."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TC sin contraste si se requiere caracterizar fractura, conminución o fragmento óseo; RM sin contraste si la pregunta incluye cartílago, lesión osteocondral, retináculo o estabilizadores mediales. Para maltracking, RM caracteriza cartílago y tejidos blandos; TC puede aportar morfología ósea y mediciones para planificación. No inferir integridad ligamentaria o cartilaginosa desde radiografía simple."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías de rótula [derecha/izquierda]: lateral y proyección axial patelofemoral [Merchant/Skyline/Sunrise] según protocolo y tolerancia. Registrar flexión/posición realmente lograda, carga [sí/no], dolor/limitación y si la proyección axial se omitió. No forzar flexión ante trauma o sospecha de fractura aguda.",
+        "placeholder": "Radiografías de rótula [derecha/izquierda]: lateral verdadera y proyección axial patelofemoral [Merchant/Skyline/Laurin u otra] [realmente obtenidas]. Registrar flexión/posición lograda, carga [sí/no], marcador, dolor/limitación y si se omitió alguna vista. No forzar flexión ante trauma agudo, sospecha de fractura o dolor intenso; añadir AP de rodilla solo si realizada.",
         "order": 0
       },
       {
@@ -3774,7 +3808,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Rótula: corticales, fractura/fragmentación, altura y posición [ ]; alineación y congruencia patelofemoral, inclinación/desplazamiento lateral, subluxación [ ]; facetas y espacio articular [ ]; fragmento osteocondral/calcificación [ ]; derrame y partes blandas [ ]. Describir limitaciones por proyección o flexión insuficiente; la radiografía no caracteriza por completo cartílago ni retináculos.",
+        "placeholder": "Rótula: corticales, fractura/fragmentación, altura y posición [ ]; alineación y congruencia patelofemoral, inclinación/desplazamiento lateral y subluxación [ ]; facetas, espacio articular y morfología troclear visible [ ]; fragmento osteocondral/calcificación [ ]; derrame y partes blandas [ ]. Describir limitaciones por proyección, rotación o flexión insuficiente. La radiografía no caracteriza por completo cartílago, retináculos ni ligamentos estabilizadores.",
         "order": 1
       },
       {
@@ -3782,7 +3816,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rótula/articulación patelofemoral: [alineación conservada / inclinación o subluxación / fractura / lesión osteocondral visible / cambios degenerativos / estudio limitado], con lado y hallazgo específico.",
+        "placeholder": "Rótula/articulación patelofemoral [derecha/izquierda]: [alineación conservada / inclinación o subluxación / fractura / fragmento osteocondral visible / cambios degenerativos / estudio limitado], con hallazgo específico y proyecciones que lo sustentan.",
         "order": 2
       },
       {
@@ -3790,7 +3824,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC si se requiere caracterizar fractura/comminución o fragmento óseo; RM si la pregunta es cartílago, lesión osteocondral, retináculo o estabilizadores mediales. No inferir integridad ligamentaria o cartilaginosa desde radiografía simple.",
+        "placeholder": "TC sin contraste si se requiere caracterizar fractura, conminución o fragmento óseo; RM sin contraste si la pregunta incluye cartílago, lesión osteocondral, retináculo o estabilizadores mediales. Para maltracking, RM caracteriza cartílago y tejidos blandos; TC puede aportar morfología ósea y mediciones para planificación. No inferir integridad ligamentaria o cartilaginosa desde radiografía simple.",
         "order": 3
       }
     ],
@@ -3806,23 +3840,23 @@
     "id": "be64a7d7-ffb2-4f56-96e3-657be8d880e1",
     "body_part": "SACRO/CÓCCIX",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Sacro y Cóccix",
+    "description": "Radiografías focales de sacro y cóccix para evaluación ósea seleccionada. Su sensibilidad es limitada; la indicación de imagen se individualiza y no deben sustituir TC/RM cuando se sospecha lesión sacra oculta, neoplasia o infección.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografías AP del sacro y cóccix con angulación adecuada y lateral centrada; indicar si se obtuvo vista dinámica sentada/de pie por coccigodinia y si hubo limitación por dolor o superposición intestinal."
+        "text": "Radiografías AP con angulación adecuada y lateral centrada de sacro/cóccix [realmente obtenidas]; indicar región incluida, marcador, posición y limitaciones por dolor, rotación o superposición intestinal. Vistas dinámicas sentada/de pie [solo si solicitadas y realizadas por coccigodinia persistente]; no asumir que forman parte de la serie convencional."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Sacro y cóccix: alineación, corticales, segmentos, variantes, fractura o desplazamiento [ ]. Articulación sacrococcígea e intercoccígeas [ ]. Forámenes sacros visibles [ ]. Articulaciones sacroilíacas solo si están incluidas y evaluables; no inferir luxación sacroilíaca a partir de una serie focal sacrococcígea. Partes blandas presacras [ ]."
+        "text": "Sacro y cóccix: alineación, corticales, segmentos, variantes, fractura o desplazamiento [ ]; articulación sacrococcígea e intercoccígeas [ ]; forámenes sacros visibles [ ]; articulaciones sacroilíacas solo si están incluidas y evaluables. No inferir integridad del anillo pélvico ni descartar fractura sacra oculta con esta serie focal. Partes blandas presacras [si evaluables]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Sacro/cóccix: [sin lesión ósea aguda / fractura / desplazamiento o subluxación sacrococcígea / variante / lesión focal]. Limitaciones [ ]."
+        "text": "Sacro/cóccix [sin lesión ósea aguda visible / fractura / desplazamiento o subluxación sacrococcígea / variante / lesión focal / estudio limitado], con localización y desplazamiento demostrables. Explicitar que la radiografía no excluye fractura oculta, infección ni neoplasia cuando exista sospecha clínica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si la sospecha clínica de fractura oculta persiste, considerar TC/RM según mecanismo y síntomas. Las vistas dinámicas del cóccix se reservan para coccigodinia seleccionada y deben identificarse expresamente."
+        "text": "En trauma pélvico de alta energía, TC es el estudio de elección para diagnosticar y clasificar lesiones osteoarticulares del anillo pélvico/sacro. Ante sospecha de fractura sacra por baja energía o microtrauma, RM suele ser más sensible; TC también caracteriza lesión ósea. Para sospecha de neoplasia o infección, RM suele ser la modalidad más sensible. En coccigodinia persistente seleccionada, las vistas dinámicas, TC o RM pueden considerarse según evaluación especializada; las radiografías no son de rutina determinantes en dolor agudo de baja energía."
       }
     },
     "sections": [
@@ -3831,7 +3865,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías AP del sacro y cóccix con angulación adecuada y lateral centrada; indicar si se obtuvo vista dinámica sentada/de pie por coccigodinia y si hubo limitación por dolor o superposición intestinal.",
+        "placeholder": "Radiografías AP con angulación adecuada y lateral centrada de sacro/cóccix [realmente obtenidas]; indicar región incluida, marcador, posición y limitaciones por dolor, rotación o superposición intestinal. Vistas dinámicas sentada/de pie [solo si solicitadas y realizadas por coccigodinia persistente]; no asumir que forman parte de la serie convencional.",
         "order": 0
       },
       {
@@ -3839,7 +3873,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Sacro y cóccix: alineación, corticales, segmentos, variantes, fractura o desplazamiento [ ]. Articulación sacrococcígea e intercoccígeas [ ]. Forámenes sacros visibles [ ]. Articulaciones sacroilíacas solo si están incluidas y evaluables; no inferir luxación sacroilíaca a partir de una serie focal sacrococcígea. Partes blandas presacras [ ].",
+        "placeholder": "Sacro y cóccix: alineación, corticales, segmentos, variantes, fractura o desplazamiento [ ]; articulación sacrococcígea e intercoccígeas [ ]; forámenes sacros visibles [ ]; articulaciones sacroilíacas solo si están incluidas y evaluables. No inferir integridad del anillo pélvico ni descartar fractura sacra oculta con esta serie focal. Partes blandas presacras [si evaluables].",
         "order": 1
       },
       {
@@ -3847,7 +3881,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sacro/cóccix: [sin lesión ósea aguda / fractura / desplazamiento o subluxación sacrococcígea / variante / lesión focal]. Limitaciones [ ].",
+        "placeholder": "Sacro/cóccix [sin lesión ósea aguda visible / fractura / desplazamiento o subluxación sacrococcígea / variante / lesión focal / estudio limitado], con localización y desplazamiento demostrables. Explicitar que la radiografía no excluye fractura oculta, infección ni neoplasia cuando exista sospecha clínica.",
         "order": 2
       },
       {
@@ -3855,7 +3889,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la sospecha clínica de fractura oculta persiste, considerar TC/RM según mecanismo y síntomas. Las vistas dinámicas del cóccix se reservan para coccigodinia seleccionada y deben identificarse expresamente.",
+        "placeholder": "En trauma pélvico de alta energía, TC es el estudio de elección para diagnosticar y clasificar lesiones osteoarticulares del anillo pélvico/sacro. Ante sospecha de fractura sacra por baja energía o microtrauma, RM suele ser más sensible; TC también caracteriza lesión ósea. Para sospecha de neoplasia o infección, RM suele ser la modalidad más sensible. En coccigodinia persistente seleccionada, las vistas dinámicas, TC o RM pueden considerarse según evaluación especializada; las radiografías no son de rutina determinantes en dolor agudo de baja energía.",
         "order": 3
       }
     ],
