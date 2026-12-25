@@ -4600,19 +4600,19 @@
     "defaults": {}
   },
   {
-    "name": "Ecografía Dinámica de Hernia de Pared Abdominal o Región Inguinal",
+    "name": "Ecografía Dinámica de Hernia de Pared Abdominal",
     "modality": "US",
     "id": "d4a7c9f1-5e63-4124-bda5-8f9012345678",
     "body_part": "PARTES BLANDAS",
     "version": "1.0",
-    "description": "Evaluación dinámica de defecto herniario, contenido y reducibilidad; diferenciada de la caracterización de masas superficiales.",
+    "description": "Evaluación dinámica de defectos de pared abdominal (umbilical, ventral, incisional, lumbar o Spigel), contenido y reducibilidad. No incluye hernias inguinales/femorales, que requieren protocolo de ingle con referencias vasculares específicas.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía dirigida a [pared abdominal/región inguinal/región femoral/otra], lado [ ], en reposo y durante Valsalva/tos; explorar en decúbito y posición erecta si es necesario y tolerado. Transductor lineal de alta resolución; documentar referencias anatómicas, vasos epigástricos inferiores cuando corresponda y limitaciones técnicas.",
+        "placeholder": "Indicación y punto sintomático [umbilical/epigástrico/ventral/incisional/lumbar/Spigel], lado [ ], cicatriz/abordaje previo [ ]. Transductor lineal alta resolución; menor frecuencia si defecto profundo. Explorar en reposo y durante Valsalva/tos, en decúbito y de pie si es necesario/tolerado. Identificar capas musculares, línea alba/semilunar, cicatriz y peritoneo; cine dinámico en planos ortogonales. Documentar limitaciones y maniobras realizadas.",
         "order": 0
       },
       {
@@ -4620,7 +4620,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Defecto de pared en [sitio], dimensiones del cuello en reposo [ ] mm y con maniobra [ ] mm; contenido [grasa/omento/asa/otro], saco [ ], movimiento con Valsalva [ ], reducibilidad [espontánea/manual/no reducible/no evaluable], cambios con posición [ ], relación con vasos epigástricos inferiores y estructuras vecinas [ ]. Dolor provocado [ ]. Si no se demuestra defecto, describir hallazgos alternativos sin diagnosticar hernia.",
+        "placeholder": "Defecto fascial en [sitio], plano y relación con línea alba/semilunar/cicatriz [ ]; cuello [ ] mm en reposo y [ ] mm con Valsalva; saco [ ] y contenido [grasa/omento/asa/otro], movimiento/peristalsis [ ], reducibilidad [espontánea/manual/no reducible/no evaluable], cambios de tamaño con posición [ ], dolor provocado [ ]. Diástasis de rectos si presente [ ]. Piel/tejidos y estructuras vecinas [ ]. Si no se demuestra defecto, describir hallazgos alternativos sin diagnosticar hernia.",
         "order": 1
       },
       {
@@ -4628,7 +4628,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hernia [tipo y lado, solo si la anatomía permite clasificarla], con defecto [ ] mm, contenido [ ] y reducibilidad [ ]. / No se demuestra hernia en las condiciones del examen. Limitaciones [ ].",
+        "placeholder": "Hernia de pared abdominal [tipo y sitio si anatomía permite], defecto [ ] mm, contenido [ ], reducibilidad [ ], relación con cicatriz/estructuras [ ]. / No se demuestra hernia en las condiciones del examen. Limitaciones [ ]. No clasificar hernia inguinal/femoral en este protocolo.",
         "order": 2
       },
       {
@@ -4636,14 +4636,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración física y síntomas. La ausencia de hernia durante un examen técnicamente limitado no la excluye; no establecer urgencia ni conducta quirúrgica automáticamente.",
+        "placeholder": "Correlacionar con exploración física y síntomas. Si sospecha persiste con estudio limitado/negativo, considerar CT/MRI según localización y contexto. La no demostración en un examen técnicamente limitado no excluye hernia; no establecer urgencia ni conducta quirúrgica automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Quiste Ganglionar / Ganglión",
@@ -4658,7 +4658,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía focal de [región/articulación/tendón] y lado [ ], con transductor lineal de alta frecuencia. Explorar en planos ortogonales y documentar relación con cápsula articular, ligamento y vaina tendinosa; usar Doppler y compresión suave. Maniobras dinámicas según localización y tolerancia.",
+        "placeholder": "Ecografía focal de [región/articulación/tendón] y lado [ ], transductor lineal alta frecuencia. Explorar en planos ortogonales y documentar relación con cápsula articular, ligamento y vaina tendinosa; usar Doppler color/power y compresión suave. Maniobras dinámicas según localización/tolerancia. Registrar si es superficial o profundo y cualquier limitación.",
         "order": 0
       },
       {
@@ -4666,7 +4666,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [quística/complexa] en [localización], dimensiones [ ] x [ ] x [ ] mm, forma [ ], pared [ ], contenido [anecoico/ecos internos/septos], refuerzo posterior [ ], compresibilidad [ ], vascularidad interna [ ] y periférica [ ]. Cuello o comunicación con articulación/vaina [demostrado/no demostrado/no valorable]. Relación con nervios, vasos y tendones [ ].",
+        "placeholder": "Lesión [quística/complexa] en [localización], dimensiones [ ] x [ ] x [ ] mm, forma [ ], pared [ ], contenido [anecoico/ecos internos/septos], refuerzo posterior [ ], compresibilidad [ ], vascularidad interna [ausente/presente] y periférica [ ]. Cuello/comunicación con articulación/vaina [demostrado/no demostrado/no valorable]. Relación con nervios, vasos y tendones [ ]. Cambios inflamatorios [ ].",
         "order": 1
       },
       {
@@ -4689,7 +4689,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía MSK de Mano",
@@ -4704,7 +4704,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia; explorar mano [derecha/izquierda], dedo(s) [ ], superficies palmar y dorsal, tendones flexores/extensores, poleas, placas volares, articulaciones MCP/IP y tejidos blandos. Maniobras dinámicas de flexoextensión y evaluación de deslizamiento tendinoso según indicación. Doppler si sospecha inflamatoria o lesión vascular.",
+        "placeholder": "Sonda lineal alta frecuencia; mano [derecha/izquierda], dedo(s) [ ], superficie palmar/dorsal. Evaluar flexores/extensores, poleas A1–A5, placas volares, ligamentos colaterales, articulaciones MCP/IP y tejidos blandos según indicación. Maniobras dinámicas de flexoextensión para deslizamiento/atrapamiento de tendones y poleas; Doppler si sospecha inflamatoria/vascular. No extender conclusiones a muñeca/carpianos no examinados.",
         "order": 0
       },
       {
@@ -4712,7 +4712,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendones flexores/extensores [continuidad, tenosinovitis, rotura]; poleas A1-A5 [engrosamiento/rotura/atrapamiento dinámico]; placas volares y ligamentos colaterales [ ]; articulaciones MCP/IP [derrame/sinovitis/erosión]; masas, quistes o cuerpos extraños [localización, dimensiones y relación]; nervios digitales solo si evaluados [ ].",
+        "placeholder": "Tendones flexores/extensores [continuidad, tenosinovitis, rotura, deslizamiento]; poleas A1–A5 [engrosamiento/rotura/atrapamiento dinámico]; placas volares/ligamentos colaterales [ ]; articulaciones MCP/IP [derrame/sinovitis/erosión]; masas/quistes/cuerpos extraños [localización, dimensiones y relación]; nervios digitales solo si evaluados [ ]. Dinámica anormal [ ] y maniobra [ ].",
         "order": 1
       },
       {
@@ -4735,7 +4735,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía MSK de Pie",
@@ -4750,7 +4750,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia; evaluar pie [derecho/izquierdo] en planos longitudinal/transversal: fascia plantar, tendones distales, articulaciones tarsometatarsianas y metatarsofalángicas, placas plantares, espacios intermetatarsianos y tejidos blandos según indicación. Maniobras dinámicas de carga/compresión cuando proceda. No incluir evaluación completa del tobillo ni protocolos neuromusculares de nervios interdigitales.",
+        "placeholder": "Sonda lineal alta frecuencia; pie [derecho/izquierdo], región sintomática [antepié/mediopié/retropié]. Explorar planos longitudinal/transversal fascia plantar, tendones distales, articulaciones tarsometatarsianas/metatarsofalángicas, placas plantares y tejidos blandos según indicación. Maniobras dinámicas de carga, dorsiflexión/plantarflexión y compresión cuando proceda. No incluir evaluación completa del tobillo ni protocolos neuromusculares de nervios interdigitales; esos estudios tienen plantillas propias.",
         "order": 0
       },
       {
@@ -4758,7 +4758,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fascia plantar [espesor en origen, ecogenicidad, desgarro, entesofito]; tendones distales [ ]; articulaciones y placas plantares [ ]; espacios intermetatarsianos [ ]; masas/quistes/cuerpo extraño [ ]; corticales accesibles [ ]; tejidos blandos [ ]. Neuroma interdigital solo si se realiza protocolo dedicado y se documenta correlación clínica.",
+        "placeholder": "Fascia plantar [espesor en origen, ecogenicidad, desgarro, entesofito]; tendones [continuidad/tenosinovitis/rotura]; articulaciones/placas plantares [ ]; espacios intermetatarsianos [solo si evaluados, sin etiquetar neuroma sin protocolo dedicado]; masas/quistes/cuerpo extraño [ ]; corticales accesibles [ ]; tejidos blandos [ ]. Hallazgo dinámico con maniobra [ ]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -4781,7 +4781,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Doppler Transcraneal de Cribado en Drepanocitosis Pediátrica (Riesgo de Ictus)",
@@ -4789,7 +4789,7 @@
     "id": "f1a0c006-0001-4000-8000-000000000007",
     "body_part": "CIRCULACIÓN INTRACRANEAL",
     "version": "1.0",
-    "description": "Protocolo de cribado hemodinámico de riesgo de ictus en niños con enfermedad falciforme, especialmente HbSS o HbSβ0, mediante medición validada de velocidad media máxima temporal en ACI distal y ACM proximal. No es un TCD general ni de vasoespasmo.",
+    "description": "Cribado hemodinámico de riesgo de ictus en niños de 2–16 años con enfermedad falciforme HbSS o HbSβ0 mediante TCD validado, especialmente ACI distal y ACM proximal. La técnica no imagen y la técnica con imagen (TCCD) tienen umbrales distintos; no intercambiarlos ni extrapolar a HbSC.",
     "defaults": {},
     "sections": [
       {
@@ -4797,7 +4797,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y fenotipo [HbSS / HbSβ0 / otro], edad, estado clínico basal, fecha de última transfusión, hemoglobina/hematocrito si disponibles y tratamiento modificador. Identificar técnica [TCD no imagen / TCD con imagen (TCCD)] y equipo/protocolo validado; registrar insonación de ACI distal y ACM proximal bilateral, profundidad, ventana y método de medición TAMMV o TAMX según técnica. Documentar calidad y limitaciones; no intercambiar umbrales entre TCD no imagen y TCCD.",
+        "placeholder": "Indicación/fenotipo [HbSS/HbSβ0/otro], edad, estado clínico basal, última transfusión, hemoglobina/hematocrito si disponibles y tratamiento. Técnica [TCD no imagen/TCCD con imagen], equipo/protocolo validado y método de velocidad media máxima [TAMMV/TAMX]. Insonar ACI distal y ACM proximal bilateral, profundidad, ventana y calidad de envolvente. Documentar fiebre, anemia aguda, hipoxemia, transfusión reciente u otros factores que alteren velocidades. No intercambiar umbrales entre técnicas ni usar PSV.",
         "order": 0
       },
       {
@@ -4805,7 +4805,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado y segmento (ACM proximal / ACI distal): TAMMV o TAMX según técnica, unidades, calidad de envolvente, profundidad y ventana; registrar valores individuales y comparabilidad con estudios previos. Anotar transfusión reciente, fiebre, anemia aguda, hipoxemia u otros factores que puedan alterar velocidades. No sustituir la velocidad media máxima por PSV ni usar arterias no validadas para estratificación.",
+        "placeholder": "Por lado/segmento ACI distal y ACM proximal: TAMMV o TAMX según técnica, cm/s, profundidad, ventana, calidad de envolvente y comparabilidad [ ]. Registrar todos los valores individuales y comparación con previos. TCD no imagen: umbral alto riesgo según protocolo STOP/ASH (≥200 cm/s, confirmar en mediciones repetidas según criterio); TCCD: umbral distinto (TAMX ≥185 cm/s en mediciones repetidas). No usar PSV ni arterias no validadas para estratificación.",
         "order": 1
       },
       {
@@ -4813,7 +4813,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cribado TCD en drepanocitosis: [categoría según protocolo validado y técnica utilizada / no concluyente]. Indicar técnica (no imagen o con imagen), vasos y valores que sustentan la categoría. No emitir diagnóstico de infarto ni decisión transfusional desde el informe radiológico.",
+        "placeholder": "Cribado TCD [normal/condicional/anormal/no concluyente] según técnica validada [TCD no imagen/TCCD], vasos y valores [ ]. Indicar si cumple umbral de alto riesgo específico de la técnica. No emitir diagnóstico de infarto ni decisión transfusional desde el informe radiológico.",
         "order": 2
       },
       {
@@ -4821,7 +4821,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar resultados anormales o no concluyentes al equipo de hematología/neurología pediátrica según circuito local. Repetición, confirmación y prevención primaria del ictus deben seguir la guía vigente y el programa especializado; no indicar transfusión ni hidroxiurea automáticamente.",
+        "placeholder": "En HbSS/HbSβ0 entre 2–16 años, cribado anual según ASH/NHLBI y programa local; otros genotipos requieren individualización. Comunicar resultado anormal o no concluyente al equipo de hematología/neurología pediátrica. Confirmación, repetición y prevención primaria deben seguir guía vigente; no indicar transfusión ni hidroxiurea automáticamente.",
         "order": 3
       }
     ],
@@ -4837,7 +4837,7 @@
     "id": "311abde2-3249-4533-b1a7-b035b3282f9d",
     "body_part": "OBSTÉTRICA",
     "version": "1.0",
-    "description": "Estudio específico entre 11+0 y 14+0 semanas para translucencia nucal y evaluación anatómica temprana; requiere CRL 45–84 mm para interpretación validada de TN y operador entrenado.",
+    "description": "Ecografía obstétrica entre 11+0 y 14+0 semanas para translucencia nucal (TN) y anatomía temprana. La interpretación validada de TN requiere CRL 45–84 mm, plano medio-sagital y operador entrenado; no es equivalente a ecografía de datación del primer trimestre.",
     "defaults": {},
     "sections": [
       {
@@ -4845,7 +4845,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana. Edad gestacional y FUR/FIV [ ]; CRL debe estar entre 45 y 84 mm para medición validada de TN. Obtener plano medio-sagital verdadero, feto en posición neutra, imagen ampliada cabeza-tórax, membrana amniótica separada; medir TN con calipers sobre bordes internos y realizar tres mediciones en imágenes separadas, usar la mayor. Evaluar anatomía temprana mínima según ISUOG 11–14 semanas; documentar vistas no obtenidas. Hueso nasal, ductus venoso y regurgitación tricuspídea solo si forman parte de protocolo de cribado validado y por operador acreditado. No calcular riesgo cromosómico fuera de algoritmo validado.",
+        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana. Edad gestacional/FUR/FIV [ ]; CRL en posición neutra y plano correcto [ ] mm. Para TN validada, CRL 45–84 mm; obtener plano medio-sagital verdadero, feto neutro, imagen ampliada cabeza-tórax y amnios separado. Medir en máximo grosor con calipers sobre márgenes ecogénicos; tres mediciones en imágenes separadas y usar la mayor. Evaluar anatomía temprana mínima ISUOG; documentar vistas no obtenidas. Hueso nasal, ductus venoso y regurgitación tricuspídea solo si forman parte de protocolo validado y operador acreditado. No calcular riesgo fuera de algoritmo validado.",
         "order": 0
       },
       {
@@ -4853,7 +4853,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "CRL [ ] mm; TN [ ] mm y percentil [ ] según curva validada; hueso nasal [ ], ductus venoso onda a [ ], válvula tricúspide [ ] solo si evaluados. Anatomía temprana: cráneo/plexos coroideos, línea media, perfil/cara, corazón y ritmo, pared abdominal, estómago, vejiga, extremidades, columna y placenta según ventana. Número fetal y corionicidad/amnionicidad [ ]; marcadores/alteraciones [ ]; limitaciones [ ].",
+        "placeholder": "CRL [ ] mm; TN [ ] mm, percentil/curva solo si CRL 45–84 mm y técnica válida. Hueso nasal [ ], ductus venoso onda a [ ], válvula tricúspide [ ] solo si evaluados. Anatomía temprana: cráneo/contorno, falx y plexos coroideos; perfil/cara/cuello; corazón y ritmo; pared abdominal; estómago; vejiga; cuatro extremidades y segmentos; placenta; columna y otras estructuras según ventana. Número fetal/corionicidad/amnionicidad [ ]; hallazgos [ ]; vistas no obtenidas/limitaciones [ ].",
         "order": 1
       },
       {
@@ -4861,7 +4861,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio de 11–14 semanas: TN [ ] mm (percentil/curva), CRL [ ] mm, anatomía temprana [sin anomalía identificada en estructuras evaluables / hallazgos descritos], limitaciones [ ]. No diagnosticar aneuploidía ni calcular riesgo individual con marcadores aislados.",
+        "placeholder": "Estudio 11–14 semanas: CRL [ ] mm; TN [ ] mm (percentil/curva solo si CRL 45–84 mm), anatomía temprana [sin anomalía en estructuras evaluables / hallazgos descritos], limitaciones [ ]. No diagnosticar aneuploidía ni calcular riesgo individual con marcadores aislados; si CRL fuera de rango, TN no válida para algoritmo.",
         "order": 2
       },
       {
@@ -4878,5 +4878,52 @@
     "created_at": "2026-12-25T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
+  },
+  {
+    "name": "Ecografía Dinámica de Hernia Inguinal y Femoral",
+    "modality": "US",
+    "id": "f1a0c002-0005-4000-8000-000000000001",
+    "body_part": "REGIÓN INGUINAL / FEMORAL",
+    "version": "1.0",
+    "description": "Evaluación dinámica dirigida de hernias inguinales directas/indirectas y femorales. Separada de hernias de pared abdominal porque requiere referencias de vasos epigástricos inferiores, ligamento inguinal y vasos femorales.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, lado, dolor/bulto, síntomas con esfuerzo, cirugía/recidiva y limitaciones [ ]. Transductor lineal alta frecuencia; explorar supino en reposo y Valsalva/tos, con cine dinámico. Si no se demuestra hernia supino y la sospecha persiste, repetir de pie si es posible. Identificar arteria epigástrica inferior en su origen desde ilíaca externa, ligamento inguinal, arteria/vena femoral y canal inguinal. Explorar región inguinal y femoral en planos transversal/longitudinal; comparar lado contralateral solo si indicado. Documentar maniobras y calidad.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lado y región [ ]. Defecto/cuello [ ] mm en reposo y [ ] mm con Valsalva; saco y contenido [grasa/omento/asa/otro], peristalsis [ ], reducibilidad [espontánea/manual/no reducible/no evaluable], cambio de tamaño de pie [ ]. Relación con vasos epigástricos inferiores [medial/lateral/no definida], ligamento inguinal y vasos femorales [ ]. Clasificación [directa/indirecta/femoral/indeterminada] solo si referencias anatómicas demostradas. Dolor provocado [ ], cambios de piel/tejidos [ ], limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hernia inguinal [directa/indirecta] o femoral [derecha/izquierda], con cuello [ ] mm, contenido [ ] y reducibilidad [ ], sustentada por relación anatómica [ ]. / No se demuestra hernia en las condiciones del examen. Limitaciones [ ]. No inferir incarceración/estrangulación solo por irreducibilidad ecográfica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración física y síntomas. Si sospecha clínica persiste con ecografía negativa/limitada, considerar MRI con Valsalva o CT según escenario. Si hay dolor intenso, irreducibilidad clínica, vómitos o signos de obstrucción/isquemia, valoración quirúrgica urgente; el informe ecográfico no debe retrasarla. No indicar cirugía automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   }
 ]
