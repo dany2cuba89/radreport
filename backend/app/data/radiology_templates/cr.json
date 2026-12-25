@@ -7199,14 +7199,31 @@
     "body_part": "AORTA ABDOMINAL / ARTERIAS ILÍACAS",
     "version": "1.0",
     "description": "DSA diagnóstica selectiva del segmento aortoilíaco para caracterizar enfermedad de inflow, estenosis u oclusión ilíaca y gradiente translesional cuando se mida. No incluye automáticamente angiografía femoropoplítea ni runoff infrapoplíteo; no es imagen inicial universal de PAD.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Arteriografía aortoilíaca por catéter/DSA. Registrar indicación y evaluación fisiológica/no invasiva previa, acceso arterial, catéter, proyecciones, contraste, dosis y cobertura real. Medir gradiente proximal/distal solo si está clínicamente indicado y realmente adquirido, con método/condiciones. Indicar si la adquisición incluye solo inflow o se extiende a femorales/runoff; no asumir extensión distal."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Aorta abdominal distal y bifurcación: calibre, placa, aneurisma, disección, trombo y lesiones focales según campo. Ilíacas comunes, internas y externas por lado: origen, longitud y severidad estimada de estenosis, oclusión, calcificación, colaterales, reconstitución y flujo. Describir relación con ramas y zonas de aterrizaje si se planifica intervención. Gradiente translesional solo si fue medido, con método y condiciones; no inferir significación hemodinámica por porcentaje angiográfico aislado. Femorales/runoff solo si se adquirieron y deben describirse como extensión adicional."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Enfermedad aortoilíaca [lado/segmento], con estenosis u oclusión, extensión y colaterales. Gradiente [valor/unidades/condiciones] únicamente si medido. Aclarar si la evaluación se limitó a inflow aortoilíaco o si incluyó territorios distales; no afirmar permeabilidad femoropoplítea o infrapoplítea fuera de cobertura."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Reservar para casos en que la anatomía invasiva pueda modificar revascularización, especialmente claudicación limitante refractaria a tratamiento médico/ejercicio o isquemia crónica amenazante. Dúplex, CTA o MRA son alternativas de planificación. No usar como cribado diagnóstico inicial rutinario."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteriografía aortoilíaca por catéter con sustracción digital. Registrar indicación y estudios no invasivos previos, acceso arterial [sitio/lado], catéter y posición, proyecciones (incluidas oblicuas si realizadas), contraste/volumen, cobertura realmente adquirida, presión proximal/distal y gradiente translesional solo si medidos, dosis y limitaciones. Documentar si se extendió a miembros inferiores; no asumir runoff distal.",
+        "placeholder": "Arteriografía aortoilíaca por catéter/DSA. Registrar indicación y evaluación fisiológica/no invasiva previa, acceso arterial, catéter, proyecciones, contraste, dosis y cobertura real. Medir gradiente proximal/distal solo si está clínicamente indicado y realmente adquirido, con método/condiciones. Indicar si la adquisición incluye solo inflow o se extiende a femorales/runoff; no asumir extensión distal.",
         "order": 0
       },
       {
@@ -7230,7 +7247,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La angiografía invasiva se reserva para escenarios en que la anatomía detallada pueda cambiar la estrategia de revascularización o resolver incertidumbre tras imagen no invasiva; no usar como cribado inicial rutinario. Documentar las intervenciones realizadas, si las hubo. La decisión de revascularizar corresponde al equipo vascular según síntomas, hemodinámica, riesgo y anatomía completa.",
+        "placeholder": "Reservar para casos en que la anatomía invasiva pueda modificar revascularización, especialmente claudicación limitante refractaria a tratamiento médico/ejercicio o isquemia crónica amenazante. Dúplex, CTA o MRA son alternativas de planificación. No usar como cribado diagnóstico inicial rutinario.",
         "order": 3
       }
     ],
@@ -7247,14 +7264,31 @@
     "body_part": "BAZO / SISTEMA PORTAL",
     "version": "1.0",
     "description": "Acceso percutáneo transesplénico guiado por imagen al sistema venoso portal para portografía directa y, cuando esté indicado, tratamiento endovascular de trombosis/oclusión portal o facilitar recanalización. No equivale a la antigua esplenoportografía diagnóstica por punción esplénica ni a la medición indirecta HVPG.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso transesplénico percutáneo al sistema portal bajo guía ecográfica/fluoroscópica, reservado para escenarios seleccionados (p. ej., oclusión portal, recanalización/intervención cuando el acceso transhepático o transyugular sea difícil/no factible). Registrar vaso/rama esplénica, trayecto, guía/catéter, portografía, maniobras, presiones solo si medidas y cierre/embolización del trayecto."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir vena esplénica, confluencia esplenoportal, porta principal/ramas y mesentérica superior solo si opacificadas; trombo, extensión, estenosis, colaterales, cavernomatosis y flujo. Registrar presión portal directa y referencia solo si medidas; no equipararla a HVPG. Documentar hemostasia, cierre del trayecto, extravasación, hematoma/hemoperitoneo y territorios no evaluados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Portografía transesplénica: [anatomía portal y permeabilidad / trombosis u oclusión con extensión]. Intervención [no realizada / realizada: maniobra y resultado]. Presión/gradiente [valor, unidades, referencia y método / no medidos]. Cierre del acceso [resultado] y complicaciones [ ]. No inferir éxito clínico a largo plazo a partir de permeabilidad angiográfica inmediata."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilar sangrado del acceso esplénico y documentar método de cierre/embolización. Acceso transesplénico es alternativa especializada, no estudio diagnóstico de rutina; anticoagulación, trombólisis y seguimiento se individualizan. Comunicar de inmediato sospecha de hemorragia."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y objetivo [mapeo portal / trombosis / recanalización / intervención]. Acceso transesplénico percutáneo guiado por ecografía [lado, sitio y vaso esplénico/ramo seleccionado]; calibre y sistema de acceso [ ]; cateterización y portografía directa [territorio opacificado, proyecciones, contraste]. Presiones [sitio, valor, unidad y referencia] solo si se midieron. Maniobras realizadas [cruce de oclusión / trombectomía / trombólisis / angioplastia / stent / embolización de colaterales / otras]; material y resultado técnico. Cierre del trayecto esplénico [método/material] y comprobación final. Registrar dosis, sedación, anticoagulación/trombólisis concomitante y limitaciones; no asumir que todas las maniobras se realizaron.",
+        "placeholder": "Acceso transesplénico percutáneo al sistema portal bajo guía ecográfica/fluoroscópica, reservado para escenarios seleccionados (p. ej., oclusión portal, recanalización/intervención cuando el acceso transhepático o transyugular sea difícil/no factible). Registrar vaso/rama esplénica, trayecto, guía/catéter, portografía, maniobras, presiones solo si medidas y cierre/embolización del trayecto.",
         "order": 0
       },
       {
@@ -7262,7 +7296,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vena esplénica, confluencia esplenoportal, vena porta principal y ramas intrahepáticas: permeabilidad, calibre, estenosis/oclusión, trombo y extensión; vena mesentérica superior y confluencia si opacificadas. Colaterales portosistémicas, cavernomatosis, varices y dirección de flujo cuando demostrable. Describir paso del contraste, recanalización y flujo tras intervención. Presión portal y presión de referencia/gradiente solo si medidos, con sitio y método; no equiparar presión portal directa con HVPG. Trayecto transesplénico y hemostasia/cierre; extravasación, hematoma, hemoperitoneo u otras complicaciones si presentes. Territorios no visualizados y limitaciones.",
+        "placeholder": "Describir vena esplénica, confluencia esplenoportal, porta principal/ramas y mesentérica superior solo si opacificadas; trombo, extensión, estenosis, colaterales, cavernomatosis y flujo. Registrar presión portal directa y referencia solo si medidas; no equipararla a HVPG. Documentar hemostasia, cierre del trayecto, extravasación, hematoma/hemoperitoneo y territorios no evaluados.",
         "order": 1
       },
       {
@@ -7278,7 +7312,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia hemostática del acceso esplénico y seguimiento clínico/imágenes según protocolo del equipo intervencionista. Comunicar inmediatamente sospecha de sangrado o complicación del acceso. Anticoagulación, trombólisis adicional, seguimiento y nuevas intervenciones dependen de etiología, riesgo hemorrágico y equipo hepatovascular; no indicar automáticamente.",
+        "placeholder": "Vigilar sangrado del acceso esplénico y documentar método de cierre/embolización. Acceso transesplénico es alternativa especializada, no estudio diagnóstico de rutina; anticoagulación, trombólisis y seguimiento se individualizan. Comunicar de inmediato sospecha de hemorragia.",
         "order": 3
       }
     ],
@@ -7295,14 +7329,31 @@
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
     "description": "Procedimiento terapéutico de acceso biliar transhepático con colocación de catéter externo o interno-externo para descompresión o derivación biliar.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "PTBD: registrar indicación y alternativas consideradas (ERCP/EUS según anatomía, disponibilidad y situación clínica), sepsis/colangitis, coagulación/plaquetas, imagen previa, antibióticos según protocolo, lado/segmento diana, guía ecográfica/fluoroscópica, acceso, contraste, cruce de lesión y tipo/calibre/posición de catéter externo o interno-externo. No asumir stent ni extracción de cálculos."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Conductos opacificados y segmentos drenados [ ]; nivel/longitud de obstrucción o fuga [ ]; paso de guía y contraste al intestino [ ]; posición de punta y orificios laterales del catéter [ ]; flujo biliar externo/interno [ ]; ramas aisladas/no drenadas [ ]; complicaciones inmediatas [ ]. Documentar si se dejó drenaje externo temporal por imposibilidad de cruzar la obstrucción."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Drenaje biliar percutáneo transhepático: [catéter externo / interno-externo] en [segmento], con resultado técnico [exitoso / parcial / no completado]. Describir si se logró drenaje interno y qué segmentos permanecen sin drenaje."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Registrar débito, permeabilidad, lavado/cuidados y plan individual de internalización, colangiografía o recambio. En colangitis, ERCP suele preferirse cuando es factible; PTBD es alternativa si ERCP/EUS no es factible o el contexto clínico/anatómico lo justifica. No imponer intervalo universal."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y objetivo [descompresión por obstrucción/colangitis, fuga biliar, optimización pretratamiento, otro]; lado/segmento diana [ ]; guía [ecografía/fluoroscopia]; acceso transhepático [ ]; paso de guía a través de estenosis [sí/no]; técnica [Seldinger/trocar]; tipo/calibre de catéter [externo/interno-externo], posición de punta y orificios laterales [ ]. Registrar contraste, muestras, tolerancia y complicaciones. No incluir como realizados stent o extracción de cálculos si no se efectuaron.",
+        "placeholder": "PTBD: registrar indicación y alternativas consideradas (ERCP/EUS según anatomía, disponibilidad y situación clínica), sepsis/colangitis, coagulación/plaquetas, imagen previa, antibióticos según protocolo, lado/segmento diana, guía ecográfica/fluoroscópica, acceso, contraste, cruce de lesión y tipo/calibre/posición de catéter externo o interno-externo. No asumir stent ni extracción de cálculos.",
         "order": 0
       },
       {
@@ -7326,7 +7377,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Registrar débito, permeabilidad y cuidados del catéter según protocolo del equipo. Seguimiento clínico/laboratorio e imagen según obstrucción, infección y respuesta; no imponer intervalos universales. Stent o extracción de cálculos, si realizados, se documentan además en su plantilla específica.",
+        "placeholder": "Registrar débito, permeabilidad, lavado/cuidados y plan individual de internalización, colangiografía o recambio. En colangitis, ERCP suele preferirse cuando es factible; PTBD es alternativa si ERCP/EUS no es factible o el contexto clínico/anatómico lo justifica. No imponer intervalo universal.",
         "order": 3
       }
     ],
@@ -7343,14 +7394,31 @@
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
     "description": "Intervención terapéutica para desplegar una prótesis biliar plástica o metálica a través de una estenosis/obstrucción mediante acceso percutáneo.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Stent biliar percutáneo: registrar indicación/etiología, infección activa y control previo, anatomía y drenaje existente, nivel/longitud de estenosis, guía, tipo de prótesis (plástica/metálica; cubierta/no cubierta), diámetro/longitud, despliegue, predilatación y drenaje asociado solo si realizados. Diferenciar stent de catéter de drenaje."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir relación del stent con confluencia y ramas segmentarias, posición proximal/distal, expansión, flujo y segmentos aislados/no drenados. Documentar colangiografía de control, complicaciones y drenaje externo residual; no inferir permeabilidad a largo plazo por imagen inmediata."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Colocación percutánea de stent biliar [tipo, calibre y longitud] a nivel [ ], con resultado técnico [satisfactorio / parcial / no completado] y flujo [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Indicación y tipo de stent dependen de etiología, anatomía, infección y plan terapéutico. En infección biliar activa, priorizar descompresión/control de infección y decidir stent definitivo según contexto. Seguimiento de permeabilidad individualizado; no fijar recambio automático."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [estenosis benigna/maligna, obstrucción, otra]; acceso biliar existente o creado [ ]; guía y catéter de soporte [ ]; segmento/nivel de lesión [ ]; tipo de stent [plástico/metálico, cubierto/no cubierto], diámetro y longitud [ ]; método de despliegue [ ]; registrar predilatación, colangiografía de control y drenaje asociado solo si realizados. No confundir con la colocación de un catéter de drenaje aislado.",
+        "placeholder": "Stent biliar percutáneo: registrar indicación/etiología, infección activa y control previo, anatomía y drenaje existente, nivel/longitud de estenosis, guía, tipo de prótesis (plástica/metálica; cubierta/no cubierta), diámetro/longitud, despliegue, predilatación y drenaje asociado solo si realizados. Diferenciar stent de catéter de drenaje.",
         "order": 0
       },
       {
@@ -7358,7 +7426,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel y longitud de estenosis/obstrucción; relación con confluencia y ramas segmentarias; cruce de la lesión [ ]; posición proximal/distal y expansión del stent [ ]; flujo de contraste a través de la prótesis y drenaje [ ]; ramas no cubiertas/aisladas [ ]; complicaciones [ ].",
+        "placeholder": "Describir relación del stent con confluencia y ramas segmentarias, posición proximal/distal, expansión, flujo y segmentos aislados/no drenados. Documentar colangiografía de control, complicaciones y drenaje externo residual; no inferir permeabilidad a largo plazo por imagen inmediata.",
         "order": 1
       },
       {
@@ -7374,7 +7442,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Seguimiento clínico y de laboratorio, y control de permeabilidad según indicación y protocolo local. No asumir permeabilidad a largo plazo por el control inmediato ni recomendar recambios a intervalos fijos.",
+        "placeholder": "Indicación y tipo de stent dependen de etiología, anatomía, infección y plan terapéutico. En infección biliar activa, priorizar descompresión/control de infección y decidir stent definitivo según contexto. Seguimiento de permeabilidad individualizado; no fijar recambio automático.",
         "order": 3
       }
     ],
@@ -7391,14 +7459,31 @@
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
     "description": "Procedimiento terapéutico percutáneo de extracción de litiasis del árbol biliar a través de acceso transhepático o tracto de drenaje maduro.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Extracción percutánea de cálculos por acceso biliar transhepático existente o creado; uso seleccionado cuando ERCP no es factible/ha fallado, anatomía alterada o litiasis intrahepática. Registrar madurez/seguridad del tracto, drenaje/descompresión previa si colangitis, guía, colangiografía, técnica (balón/cesta/litotricia) y dilatación papilar solo si realizada."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Número/tamaño/localización de cálculos, segmentos tratados, defectos residuales, paso al duodeno, extracción completa/parcial, colangiografía final, flujo y drenaje. Registrar hemobilia, lesión ductal, fuga, pancreatitis u otras complicaciones. No declarar limpieza completa en segmentos no opacificados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Extracción percutánea de litiasis biliar [completa / parcial / no lograda], con [sin] defectos de repleción residuales demostrables y resultado de drenaje [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Documentar drenaje final y plan de control/retiro según madurez del tracto y flujo demostrado. La extracción percutánea es alternativa seleccionada; no presentarla como primera línea universal frente a ERCP. No retirar drenaje ni declarar aclaramiento si persisten defectos o segmentos no evaluados."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [litiasis residual/intrahepática/colédoco, otra]; acceso [tracto de drenaje existente / acceso transhepático]; madurez del tracto y catéter [ ]; guía [fluoroscopia]; colangiografía inicial [ ]; técnica de extracción [balón de oclusión/cesta/otra]; registrar dilatación papilar o esfinteroplastia si realizada, protección del acceso y drenaje final.",
+        "placeholder": "Extracción percutánea de cálculos por acceso biliar transhepático existente o creado; uso seleccionado cuando ERCP no es factible/ha fallado, anatomía alterada o litiasis intrahepática. Registrar madurez/seguridad del tracto, drenaje/descompresión previa si colangitis, guía, colangiografía, técnica (balón/cesta/litotricia) y dilatación papilar solo si realizada.",
         "order": 0
       },
       {
@@ -7406,7 +7491,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Número, tamaño y localización de cálculos [ ]; defectos de repleción residuales [ ]; paso a duodeno [ ]; extracción completa/parcial [ ]; colangiografía final y permeabilidad [ ]; lesión ductal, hemobilia, fuga u otras complicaciones [ ].",
+        "placeholder": "Número/tamaño/localización de cálculos, segmentos tratados, defectos residuales, paso al duodeno, extracción completa/parcial, colangiografía final, flujo y drenaje. Registrar hemobilia, lesión ductal, fuga, pancreatitis u otras complicaciones. No declarar limpieza completa en segmentos no opacificados.",
         "order": 1
       },
       {
@@ -7422,7 +7507,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Plan de drenaje temporal, control y retiro/recambio del catéter según evolución y protocolo local. No declarar aclaramiento completo si persisten segmentos no opacificados o defectos de repleción.",
+        "placeholder": "Documentar drenaje final y plan de control/retiro según madurez del tracto y flujo demostrado. La extracción percutánea es alternativa seleccionada; no presentarla como primera línea universal frente a ERCP. No retirar drenaje ni declarar aclaramiento si persisten defectos o segmentos no evaluados.",
         "order": 3
       }
     ],
@@ -7439,14 +7524,31 @@
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
     "description": "Evaluación de permeabilidad y anatomía biliar mediante inyección de contraste a través de un catéter biliar ya existente, con recambio/recolocación cuando esté indicado; no incluye nueva punción transhepática.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Colangiografía a través de catéter biliar preexistente. Registrar indicación, tipo/calibre/posición y fecha del drenaje, contraste y proyecciones, presión/inyección si relevante, guía y maniobra de recambio solo si realizada; identificar si se trata de control, desobstrucción, recolocación, recambio o retirada. No describir nueva punción transhepática si no ocurrió."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Posición, integridad, acodamiento, migración y permeabilidad del catéter; conductos opacificados, nivel de obstrucción/fuga/cálculos, paso al duodeno, ramas aisladas y segmentos no opacificados. Si hubo recambio, documentar catéter nuevo, punta/orificios laterales y flujo final. Complicaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Colangiografía por catéter biliar: [permeable / obstruido / desplazado / fuga / hallazgo ductal]. Catéter [mantenido / recambiado / recolocado / retirado] con posición final [ ] y resultado técnico [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Plan de lavado/cuidados y nuevo control o recambio según indicación, material, débito, permeabilidad y protocolo local. No imponer intervalo fijo ni inferir que colangiograma normal elimina necesidad de seguimiento."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Catéter biliar preexistente [tipo/calibre, fecha y motivo de colocación, segmento]; indicación [control de permeabilidad, obstrucción, fuga, recambio programado/urgente]; acceso externo al catéter y contraste inyectado [ ]; colangiografía bajo fluoroscopia [ ]; guía y técnica de recambio [si realizado]; nuevo catéter [tipo/calibre/posición]. No describir nueva punción transhepática si no se efectuó.",
+        "placeholder": "Colangiografía a través de catéter biliar preexistente. Registrar indicación, tipo/calibre/posición y fecha del drenaje, contraste y proyecciones, presión/inyección si relevante, guía y maniobra de recambio solo si realizada; identificar si se trata de control, desobstrucción, recolocación, recambio o retirada. No describir nueva punción transhepática si no ocurrió.",
         "order": 0
       },
       {
@@ -7454,7 +7556,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Posición y trayecto del catéter previo; permeabilidad, acodamiento, desplazamiento u obstrucción; conductos opacificados, paso de contraste al duodeno, estenosis/fuga/cálculos [ ]; segmentos no opacificados; posición y flujo del nuevo catéter tras recambio [ ]; complicaciones [ ].",
+        "placeholder": "Posición, integridad, acodamiento, migración y permeabilidad del catéter; conductos opacificados, nivel de obstrucción/fuga/cálculos, paso al duodeno, ramas aisladas y segmentos no opacificados. Si hubo recambio, documentar catéter nuevo, punta/orificios laterales y flujo final. Complicaciones [ ].",
         "order": 1
       },
       {
@@ -7470,7 +7572,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Cuidados, lavado y seguimiento del catéter según protocolo local y situación clínica. Programar nuevo control o recambio según indicación individual; no imponer un intervalo fijo ni asumir que un colangiograma normal elimina la necesidad de seguimiento.",
+        "placeholder": "Plan de lavado/cuidados y nuevo control o recambio según indicación, material, débito, permeabilidad y protocolo local. No imponer intervalo fijo ni inferir que colangiograma normal elimina necesidad de seguimiento.",
         "order": 3
       }
     ],
