@@ -2445,4 +2445,4 @@ def test_tanda_191_spine_and_head_ct_protocols_preserve_distinct_scope():
     assert "no imponer grosor fijo" in degenerative and "la rm es preferible" in degenerative
     assert "vnc equivale" in spectral and "mapa aislado" in spectral
     assert "sin retrasar el tratamiento" in perfusion and "curvas truncadas" in perfusion
-    assert "tc simple" in head and "cta/ctv" in head
+    assert "tc simple" in head and "angio-tc/venografía-tc" in head
