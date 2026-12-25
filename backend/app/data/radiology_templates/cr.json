@@ -5205,23 +5205,23 @@
     "id": "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Artrografía glenohumeral; documentar la técnica de acceso y la distribución del contraste, sin asumir que se realizó RM o TC posterior.",
+    "description": "Artrografía glenohumeral directa para indicaciones seleccionadas, especialmente inestabilidad/labrum o estudio posoperatorio cuando la RM convencional es indeterminada o discordante. La inyección y la adquisición artro-RM/artro-TC son actos diferenciados; no asumir que se realizaron ambas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Articulación glenohumeral derecha/izquierda. Guía [fluoroscópica/ecográfica]. Abordaje [anterior/posterior]. Contraste [tipo y volumen administrado según protocolo local]. Confirmación intraarticular y modalidad posterior [radiografía/TC/RM/no realizada]."
+        "text": "Articulación glenohumeral [derecha/izquierda]. Indicación y modalidad posterior planificada [artro-RM/artro-TC/artrografía convencional]. Asepsia, anestesia local, guía [fluoroscópica/ecográfica], abordaje, posición de aguja y confirmación intraarticular con contraste [tipo, concentración y volumen realmente administrado]. Registrar anestésico/medicación adicional, incidencias y si la adquisición posterior se completó; no aplicar volumen fijo si hay resistencia o distensión suficiente."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir distribución intraarticular del contraste y cualquier extravasación o comunicación anómala. Si se adquirió artro-TC o artro-RM, describir específicamente: labrum glenoideo por sectores, cartílago, cápsula/recesos, intervalo rotador, anclaje del bíceps y estructuras del manguito rotador visibles. No consignar estructuras no evaluadas en la modalidad adquirida."
+        "text": "Describir primero la inyección: distensión y distribución intraarticular, extravasación, comunicación con bursa subacromial-subdeltoidea u otro compartimento y posible fuga por trayecto de aguja. Si se adquirió artro-RM/artro-TC, evaluar labrum por sectores, complejo capsuloligamentario (incluido IGHL/HAGL cuando visible), cartílago, cápsula/recesos, intervalo rotador y anclaje del bíceps. El manguito rotador se valora según modalidad; una artrografía convencional negativa no excluye desgarro parcial."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Artrografía glenohumeral: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir lesión y localización]."
+        "text": "Artrografía glenohumeral [inyección intraarticular confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión labral/capsuloligamentaria/condral y localización]. Delimitar calidad, estructuras no evaluadas y si el estudio fue incompleto."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Recomendaciones solo si responden a la pregunta clínica y a los hallazgos documentados."
+        "text": "Uso selectivo tras radiografías y valoración clínica; en sospecha de labrum/inestabilidad, artro-RM o RM sin contraste pueden ser alternativas según contexto y disponibilidad. No recomendar artrografía invasiva rutinaria ni maniobras provocativas/ABER de rutina. Comunicar complicación aguda o hallazgo urgente al equipo tratante."
       }
     },
     "sections": [
@@ -5230,7 +5230,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación glenohumeral derecha/izquierda. Guía [fluoroscópica/ecográfica]. Abordaje [anterior/posterior]. Contraste [tipo y volumen administrado según protocolo local]. Confirmación intraarticular y modalidad posterior [radiografía/TC/RM/no realizada].",
+        "placeholder": "Articulación glenohumeral [derecha/izquierda]. Indicación y modalidad posterior planificada [artro-RM/artro-TC/artrografía convencional]. Asepsia, anestesia local, guía [fluoroscópica/ecográfica], abordaje, posición de aguja y confirmación intraarticular con contraste [tipo, concentración y volumen realmente administrado]. Registrar anestésico/medicación adicional, incidencias y si la adquisición posterior se completó; no aplicar volumen fijo si hay resistencia o distensión suficiente.",
         "order": 0
       },
       {
@@ -5238,7 +5238,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución intraarticular del contraste y cualquier extravasación o comunicación anómala. Si se adquirió artro-TC o artro-RM, describir específicamente: labrum glenoideo por sectores, cartílago, cápsula/recesos, intervalo rotador, anclaje del bíceps y estructuras del manguito rotador visibles. No consignar estructuras no evaluadas en la modalidad adquirida.",
+        "placeholder": "Describir primero la inyección: distensión y distribución intraarticular, extravasación, comunicación con bursa subacromial-subdeltoidea u otro compartimento y posible fuga por trayecto de aguja. Si se adquirió artro-RM/artro-TC, evaluar labrum por sectores, complejo capsuloligamentario (incluido IGHL/HAGL cuando visible), cartílago, cápsula/recesos, intervalo rotador y anclaje del bíceps. El manguito rotador se valora según modalidad; una artrografía convencional negativa no excluye desgarro parcial.",
         "order": 1
       },
       {
@@ -5246,7 +5246,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Artrografía glenohumeral: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir lesión y localización].",
+        "placeholder": "Artrografía glenohumeral [inyección intraarticular confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión labral/capsuloligamentaria/condral y localización]. Delimitar calidad, estructuras no evaluadas y si el estudio fue incompleto.",
         "order": 2
       },
       {
@@ -5254,7 +5254,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendaciones solo si responden a la pregunta clínica y a los hallazgos documentados.",
+        "placeholder": "Uso selectivo tras radiografías y valoración clínica; en sospecha de labrum/inestabilidad, artro-RM o RM sin contraste pueden ser alternativas según contexto y disponibilidad. No recomendar artrografía invasiva rutinaria ni maniobras provocativas/ABER de rutina. Comunicar complicación aguda o hallazgo urgente al equipo tratante.",
         "order": 3
       }
     ],
@@ -5270,23 +5270,23 @@
     "id": "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d802",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Artrografía coxofemoral; separar la documentación de la inyección de los hallazgos de TC/RM artrográfica cuando se hayan adquirido.",
+    "description": "Artrografía coxofemoral directa, principalmente para evaluación seleccionada de labrum/cartílago o planificación, cuando la pregunta clínica y la imagen previa lo justifican. Separar la inyección de los hallazgos de artro-RM/artro-TC y no usarla como estudio inicial del dolor crónico de cadera.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Articulación coxofemoral derecha/izquierda. Guía [fluoroscópica/ecográfica]. Posición y abordaje empleados. Contraste [tipo y volumen administrado según protocolo local]. Confirmación de posición intraarticular y modalidad posterior [radiografía/TC/RM/no realizada]."
+        "text": "Cadera [derecha/izquierda]. Indicación clínica y radiografías previas. Modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Asepsia, anestesia local, guía [fluoroscópica/ecográfica], posición y abordaje, confirmación intraarticular, contraste [tipo/concentración/volumen realmente administrado], anestésico si se usó, incidencias y tolerancia. Detener la inyección ante resistencia o distensión suficiente; no imponer volumen universal."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir distribución intraarticular del contraste, extravasación y comunicaciones. Si se adquirió artro-TC/RM, evaluar labrum acetabular por sectores, cartílago acetabular y femoral, unión cabeza-cuello, cápsula, ligamento redondo y cuerpos libres; describir morfología tipo CAM/pincer solo si el protocolo y las imágenes permiten evaluarla."
+        "text": "Describir distribución intraarticular, distensión, extravasación y comunicaciones. Si se adquirió artro-RM/artro-TC, evaluar labrum acetabular por sectores, cartílago acetabular/femoral, unión cabeza-cuello, cápsula, ligamento redondo y cuerpos libres según cobertura/calidad. Caracterización CAM/pincer requiere correlación con radiografías/TC y mediciones apropiadas; no inferir morfología ni lesión fuera de las imágenes."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Artrografía coxofemoral: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir]."
+        "text": "Artrografía coxofemoral [inyección confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión labral/condral y localización]. Especificar limitaciones y estructuras no evaluables."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Recomendaciones solo si están justificadas por la indicación y los hallazgos."
+        "text": "Radiografías son la imagen inicial habitual del dolor crónico. RM sin contraste y artro-RM son alternativas según sospecha de lesión labral/impingement y calidad del equipo; reservar la inyección directa para casos seleccionados. El valor de artro-RM disminuye con artrosis moderada-avanzada. No recomendarla de rutina ni inferir indicación quirúrgica automática."
       }
     },
     "sections": [
@@ -5295,7 +5295,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación coxofemoral derecha/izquierda. Guía [fluoroscópica/ecográfica]. Posición y abordaje empleados. Contraste [tipo y volumen administrado según protocolo local]. Confirmación de posición intraarticular y modalidad posterior [radiografía/TC/RM/no realizada].",
+        "placeholder": "Cadera [derecha/izquierda]. Indicación clínica y radiografías previas. Modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Asepsia, anestesia local, guía [fluoroscópica/ecográfica], posición y abordaje, confirmación intraarticular, contraste [tipo/concentración/volumen realmente administrado], anestésico si se usó, incidencias y tolerancia. Detener la inyección ante resistencia o distensión suficiente; no imponer volumen universal.",
         "order": 0
       },
       {
@@ -5303,7 +5303,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución intraarticular del contraste, extravasación y comunicaciones. Si se adquirió artro-TC/RM, evaluar labrum acetabular por sectores, cartílago acetabular y femoral, unión cabeza-cuello, cápsula, ligamento redondo y cuerpos libres; describir morfología tipo CAM/pincer solo si el protocolo y las imágenes permiten evaluarla.",
+        "placeholder": "Describir distribución intraarticular, distensión, extravasación y comunicaciones. Si se adquirió artro-RM/artro-TC, evaluar labrum acetabular por sectores, cartílago acetabular/femoral, unión cabeza-cuello, cápsula, ligamento redondo y cuerpos libres según cobertura/calidad. Caracterización CAM/pincer requiere correlación con radiografías/TC y mediciones apropiadas; no inferir morfología ni lesión fuera de las imágenes.",
         "order": 1
       },
       {
@@ -5311,7 +5311,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Artrografía coxofemoral: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir].",
+        "placeholder": "Artrografía coxofemoral [inyección confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión labral/condral y localización]. Especificar limitaciones y estructuras no evaluables.",
         "order": 2
       },
       {
@@ -5319,7 +5319,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendaciones solo si están justificadas por la indicación y los hallazgos.",
+        "placeholder": "Radiografías son la imagen inicial habitual del dolor crónico. RM sin contraste y artro-RM son alternativas según sospecha de lesión labral/impingement y calidad del equipo; reservar la inyección directa para casos seleccionados. El valor de artro-RM disminuye con artrosis moderada-avanzada. No recomendarla de rutina ni inferir indicación quirúrgica automática.",
         "order": 3
       }
     ],
@@ -5335,23 +5335,23 @@
     "id": "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d803",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Artrografía de rodilla; no mezclar con criterios de labrum de cadera u hombro.",
+    "description": "Artrografía de rodilla para indicaciones seleccionadas, no como estudio inicial del dolor crónico. La artro-RM puede ser útil en escenarios concretos (p. ej., menisco posoperatorio o lesión condral) cuando la RM convencional es indeterminada y el resultado puede cambiar el manejo.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Rodilla derecha/izquierda. Guía [fluoroscópica/ecográfica]. Abordaje empleado. Contraste [tipo y volumen administrado según protocolo local]. Confirmación intraarticular y modalidad posterior [radiografía/TC/RM/no realizada]."
+        "text": "Rodilla [derecha/izquierda]. Indicación y antecedente quirúrgico relevante [meniscectomía/reparación/otro/ninguno]. Modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Asepsia, anestesia local, guía [fluoroscópica/ecográfica], abordaje, confirmación intraarticular, contraste [tipo/concentración/volumen realmente administrado], medicación adicional, incidencias y tolerancia. Registrar distensión y no forzar ante resistencia."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir distribución intraarticular del contraste, extravasación y comunicaciones. Si se adquirió artro-TC/RM, evaluar meniscos (cuernos y segmentos), cartílago femorotibial y patelofemoral, ligamentos cruzados y colaterales visibles, retináculos, cápsula y cuerpos libres. Especificar compartimento y localización de cada lesión."
+        "text": "Describir distribución intraarticular, extravasación y comunicaciones. Si se adquirió artro-RM/artro-TC, evaluar meniscos por cuerno/cuerpo y compartimento, cartílago femorotibial/patelofemoral, ligamentos cruzados/colaterales visibles, retináculos, cápsula y cuerpos libres. En menisco operado, distinguir señal/cambios posquirúrgicos de rotura recurrente y correlacionar con el procedimiento previo; describir calidad y estructuras no evaluadas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Artrografía de rodilla: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir compartimento y lesión]."
+        "text": "Artrografía de rodilla [inyección confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión, compartimento y localización]. Especificar si la evaluación fue limitada o incompleta."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Recomendaciones solo si están justificadas por la indicación y los hallazgos."
+        "text": "Radiografía es la imagen inicial habitual. No recomendar artro-RM rutinaria para dolor crónico ni sustituir RM convencional en todos los casos; considerar uso selectivo, especialmente cuando cambios posoperatorios dificultan distinguir re-rotura meniscal o lesión condral y el resultado influirá en la conducta. No inferir lesión ligamentaria por extravasación aislada."
       }
     },
     "sections": [
@@ -5360,7 +5360,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rodilla derecha/izquierda. Guía [fluoroscópica/ecográfica]. Abordaje empleado. Contraste [tipo y volumen administrado según protocolo local]. Confirmación intraarticular y modalidad posterior [radiografía/TC/RM/no realizada].",
+        "placeholder": "Rodilla [derecha/izquierda]. Indicación y antecedente quirúrgico relevante [meniscectomía/reparación/otro/ninguno]. Modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Asepsia, anestesia local, guía [fluoroscópica/ecográfica], abordaje, confirmación intraarticular, contraste [tipo/concentración/volumen realmente administrado], medicación adicional, incidencias y tolerancia. Registrar distensión y no forzar ante resistencia.",
         "order": 0
       },
       {
@@ -5368,7 +5368,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución intraarticular del contraste, extravasación y comunicaciones. Si se adquirió artro-TC/RM, evaluar meniscos (cuernos y segmentos), cartílago femorotibial y patelofemoral, ligamentos cruzados y colaterales visibles, retináculos, cápsula y cuerpos libres. Especificar compartimento y localización de cada lesión.",
+        "placeholder": "Describir distribución intraarticular, extravasación y comunicaciones. Si se adquirió artro-RM/artro-TC, evaluar meniscos por cuerno/cuerpo y compartimento, cartílago femorotibial/patelofemoral, ligamentos cruzados/colaterales visibles, retináculos, cápsula y cuerpos libres. En menisco operado, distinguir señal/cambios posquirúrgicos de rotura recurrente y correlacionar con el procedimiento previo; describir calidad y estructuras no evaluadas.",
         "order": 1
       },
       {
@@ -5376,7 +5376,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Artrografía de rodilla: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir compartimento y lesión].",
+        "placeholder": "Artrografía de rodilla [inyección confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión, compartimento y localización]. Especificar si la evaluación fue limitada o incompleta.",
         "order": 2
       },
       {
@@ -5384,7 +5384,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendaciones solo si están justificadas por la indicación y los hallazgos.",
+        "placeholder": "Radiografía es la imagen inicial habitual. No recomendar artro-RM rutinaria para dolor crónico ni sustituir RM convencional en todos los casos; considerar uso selectivo, especialmente cuando cambios posoperatorios dificultan distinguir re-rotura meniscal o lesión condral y el resultado influirá en la conducta. No inferir lesión ligamentaria por extravasación aislada.",
         "order": 3
       }
     ],
@@ -5400,23 +5400,23 @@
     "id": "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d804",
     "body_part": "TOBILLO",
     "version": "1.0",
-    "description": "Artrografía tibiotalar; especificar si se opacificó además la articulación subtalar.",
+    "description": "Artrografía tibiotalar directa para preguntas seleccionadas sobre comunicación articular/lesión ligamentaria o evaluación complementaria. No es prueba inicial habitual del dolor crónico ni reemplaza RM/TC sin contraste para la mayoría de lesiones osteocondrales, artrosis o impingement.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Tobillo derecho/izquierdo. Guía [fluoroscópica/ecográfica]. Abordaje empleado. Contraste [tipo y volumen administrado según protocolo local]. Articulación opacificada [tibiotalar/subtalar/ambas]. Confirmación intraarticular y modalidad posterior [radiografía/TC/RM/no realizada]."
+        "text": "Tobillo [derecho/izquierdo]. Indicación y modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Asepsia, anestesia local, guía fluoroscópica o ecográfica, abordaje [anteromedial/lateral], confirmación intraarticular, contraste [tipo/concentración/volumen realmente administrado], incidencias y tolerancia. Especificar articulación opacificada [tibiotalar/subtalar/ambas] y no forzar la inyección ante resistencia."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir distribución del contraste en la articulación efectivamente opacificada, extravasación y comunicaciones. Si se adquirió artro-TC/RM, evaluar superficies condrales, domo talar, plafón tibial, recesos, ligamentos evaluables y cuerpos libres. No atribuir hallazgos a articulación no opacificada ni no incluida en las imágenes."
+        "text": "Describir distribución en la articulación efectivamente opacificada, distensión, extravasación y comunicaciones. Si se adquirió artro-RM/artro-TC, evaluar superficies condrales, domo talar, plafón tibial, recesos y ligamentos incluidos según secuencias/cobertura. Una comunicación con vaina tendinosa puede apoyar rotura ligamentaria completa en contexto apropiado, pero no diagnosticarla por sí sola; diferenciar fuga por trayecto de aguja. No atribuir hallazgos a articulación no opacificada."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Artrografía de tobillo: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir]."
+        "text": "Artrografía de tobillo [inyección confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión y localización]. Precisar articulación, cobertura y limitaciones."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Recomendaciones solo si están justificadas por la indicación y los hallazgos."
+        "text": "Radiografías son iniciales; para la mayoría de lesiones osteocondrales, artrosis o impingement se prefieren RM o TC sin contraste. La artro-RM no es rutinaria para dolor crónico ni lesión osteocondral; considerar artrografía solo ante pregunta seleccionada, como lesión ligamentaria compleja/discordancia diagnóstica. No inferir integridad ligamentaria ni estabilidad a partir de una inyección aislada."
       }
     },
     "sections": [
@@ -5425,7 +5425,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tobillo derecho/izquierdo. Guía [fluoroscópica/ecográfica]. Abordaje empleado. Contraste [tipo y volumen administrado según protocolo local]. Articulación opacificada [tibiotalar/subtalar/ambas]. Confirmación intraarticular y modalidad posterior [radiografía/TC/RM/no realizada].",
+        "placeholder": "Tobillo [derecho/izquierdo]. Indicación y modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Asepsia, anestesia local, guía fluoroscópica o ecográfica, abordaje [anteromedial/lateral], confirmación intraarticular, contraste [tipo/concentración/volumen realmente administrado], incidencias y tolerancia. Especificar articulación opacificada [tibiotalar/subtalar/ambas] y no forzar la inyección ante resistencia.",
         "order": 0
       },
       {
@@ -5433,7 +5433,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución del contraste en la articulación efectivamente opacificada, extravasación y comunicaciones. Si se adquirió artro-TC/RM, evaluar superficies condrales, domo talar, plafón tibial, recesos, ligamentos evaluables y cuerpos libres. No atribuir hallazgos a articulación no opacificada ni no incluida en las imágenes.",
+        "placeholder": "Describir distribución en la articulación efectivamente opacificada, distensión, extravasación y comunicaciones. Si se adquirió artro-RM/artro-TC, evaluar superficies condrales, domo talar, plafón tibial, recesos y ligamentos incluidos según secuencias/cobertura. Una comunicación con vaina tendinosa puede apoyar rotura ligamentaria completa en contexto apropiado, pero no diagnosticarla por sí sola; diferenciar fuga por trayecto de aguja. No atribuir hallazgos a articulación no opacificada.",
         "order": 1
       },
       {
@@ -5441,7 +5441,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Artrografía de tobillo: [inyección intraarticular confirmada / extravasación / comunicación anómala]. Hallazgos de artro-TC/RM, si se realizaron: [describir].",
+        "placeholder": "Artrografía de tobillo [inyección confirmada / extravasación / comunicación]. Si se realizó artro-RM/artro-TC: [lesión y localización]. Precisar articulación, cobertura y limitaciones.",
         "order": 2
       },
       {
@@ -5449,7 +5449,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendaciones solo si están justificadas por la indicación y los hallazgos.",
+        "placeholder": "Radiografías son iniciales; para la mayoría de lesiones osteocondrales, artrosis o impingement se prefieren RM o TC sin contraste. La artro-RM no es rutinaria para dolor crónico ni lesión osteocondral; considerar artrografía solo ante pregunta seleccionada, como lesión ligamentaria compleja/discordancia diagnóstica. No inferir integridad ligamentaria ni estabilidad a partir de una inyección aislada.",
         "order": 3
       }
     ],
@@ -5465,23 +5465,23 @@
     "id": "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805",
     "body_part": "MUÑECA",
     "version": "1.0",
-    "description": "Artrografía de muñeca; documentar compartimentos radiocarpiano, mediocarpiano y radiocubital distal según los que se hayan inyectado.",
+    "description": "Artrografía de muñeca con inyección de uno o más compartimentos para preguntas seleccionadas sobre ligamentos intrínsecos, complejo fibrocartílago triangular o cartílago. La selección depende de la pregunta clínica y del campo magnético; no es estudio inicial rutinario.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Muñeca derecha/izquierda. Guía [fluoroscópica/ecográfica]. Compartimento(s) inyectado(s) [radiocarpiano/mediocarpiano/radiocubital distal]. Contraste [tipo y volumen según protocolo local]. Registrar si se realizaron inyecciones compartimentales múltiples y la confirmación de posición."
+        "text": "Muñeca [derecha/izquierda]. Indicación y modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Registrar compartimento(s) inyectado(s) [radiocarpiano/mediocarpiano/radiocubital distal], número y secuencia de inyecciones, guía fluoroscópica/ecográfica, abordaje, confirmación de posición, contraste [tipo/concentración/volumen por compartimento], incidencias y tolerancia. Si se comparan imágenes fluoroscópicas y RM, conservar correspondencia de lateralidad/compartimento."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir distribución del contraste por compartimentos y cualquier comunicación entre ellos. Si se adquirió artro-TC/RM, evaluar complejo fibrocartílago triangular (CFCT), ligamentos escafolunar y lunopiramidal, superficies condrales, cápsula y cuerpos libres; localizar y caracterizar cada defecto. No inferir rotura solo por comunicación sin correlación anatómica."
+        "text": "Describir distribución del contraste en cada compartimento inyectado y comunicaciones entre radiocarpiano, mediocarpiano y radiocubital distal. Si se adquirió artro-RM/artro-TC, evaluar CFCT, ligamentos escafolunar y lunopiramidal, cartílago y cuerpos libres según cobertura. Una comunicación intercompartimental aislada no demuestra por sí sola rotura clínicamente significativa; correlacionar con localización, morfología y hallazgos directos. No inferir normalidad de compartimentos no inyectados/no incluidos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Artrografía de muñeca: [inyección confirmada / comunicación intercompartimental / extravasación]. Hallazgos de artro-TC/RM, si se realizaron: [describir estructura y localización]."
+        "text": "Artrografía de muñeca [inyección confirmada / comunicación intercompartimental / extravasación]. Si se realizó artro-RM/artro-TC: [estructura, lesión y localización]. Precisar compartimentos evaluados y limitaciones."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Recomendaciones solo si están justificadas por la indicación y los hallazgos."
+        "text": "Radiografías son la evaluación inicial habitual. En dolor crónico con radiografías normales o inespecíficas, artro-RM puede ser apropiada ante sospecha de lesión de ligamento intrínseco, CFCT o cartílago; a 3 T la RM convencional puede ser alternativa, mientras que a 1,5 T o menos la artro-RM puede aportar más. No usar para sospecha primaria de tendinopatía/tenosinovitis ni como prueba rutinaria."
       }
     },
     "sections": [
@@ -5490,7 +5490,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Muñeca derecha/izquierda. Guía [fluoroscópica/ecográfica]. Compartimento(s) inyectado(s) [radiocarpiano/mediocarpiano/radiocubital distal]. Contraste [tipo y volumen según protocolo local]. Registrar si se realizaron inyecciones compartimentales múltiples y la confirmación de posición.",
+        "placeholder": "Muñeca [derecha/izquierda]. Indicación y modalidad posterior [artro-RM/artro-TC/fluoroscopia/no realizada]. Registrar compartimento(s) inyectado(s) [radiocarpiano/mediocarpiano/radiocubital distal], número y secuencia de inyecciones, guía fluoroscópica/ecográfica, abordaje, confirmación de posición, contraste [tipo/concentración/volumen por compartimento], incidencias y tolerancia. Si se comparan imágenes fluoroscópicas y RM, conservar correspondencia de lateralidad/compartimento.",
         "order": 0
       },
       {
@@ -5498,7 +5498,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución del contraste por compartimentos y cualquier comunicación entre ellos. Si se adquirió artro-TC/RM, evaluar complejo fibrocartílago triangular (CFCT), ligamentos escafolunar y lunopiramidal, superficies condrales, cápsula y cuerpos libres; localizar y caracterizar cada defecto. No inferir rotura solo por comunicación sin correlación anatómica.",
+        "placeholder": "Describir distribución del contraste en cada compartimento inyectado y comunicaciones entre radiocarpiano, mediocarpiano y radiocubital distal. Si se adquirió artro-RM/artro-TC, evaluar CFCT, ligamentos escafolunar y lunopiramidal, cartílago y cuerpos libres según cobertura. Una comunicación intercompartimental aislada no demuestra por sí sola rotura clínicamente significativa; correlacionar con localización, morfología y hallazgos directos. No inferir normalidad de compartimentos no inyectados/no incluidos.",
         "order": 1
       },
       {
@@ -5506,7 +5506,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Artrografía de muñeca: [inyección confirmada / comunicación intercompartimental / extravasación]. Hallazgos de artro-TC/RM, si se realizaron: [describir estructura y localización].",
+        "placeholder": "Artrografía de muñeca [inyección confirmada / comunicación intercompartimental / extravasación]. Si se realizó artro-RM/artro-TC: [estructura, lesión y localización]. Precisar compartimentos evaluados y limitaciones.",
         "order": 2
       },
       {
@@ -5514,7 +5514,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Recomendaciones solo si están justificadas por la indicación y los hallazgos.",
+        "placeholder": "Radiografías son la evaluación inicial habitual. En dolor crónico con radiografías normales o inespecíficas, artro-RM puede ser apropiada ante sospecha de lesión de ligamento intrínseco, CFCT o cartílago; a 3 T la RM convencional puede ser alternativa, mientras que a 1,5 T o menos la artro-RM puede aportar más. No usar para sospecha primaria de tendinopatía/tenosinovitis ni como prueba rutinaria.",
         "order": 3
       }
     ],
