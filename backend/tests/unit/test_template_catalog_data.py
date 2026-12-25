@@ -3294,3 +3294,33 @@ def test_tanda_220_congenital_and_infiltrative_cardiac_mr_templates_have_no_hidd
     assert "no extrapolar esos umbrales a 3 t" in iron_text
     assert "no distingue de forma definitiva al de attr" in amyloid_text
     assert "fdg-pet" in sarcoid_text and "cmr normal" in sarcoid_text
+
+
+
+def test_tanda_221_abdominal_splenic_and_hip_ultrasound_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "79fe2c44-0d74-4436-ada6-882a2c77bd3a",
+        "b4707649-dbb5-4bfe-867c-23ec649e0f6b",
+        "11406064-1241-44c1-b396-03e9f7b0f82e",
+        "3ba683fb-3c1d-4f14-b453-2d8e95d2fb03",
+        "dbbf2b80-3554-4ece-b2b6-2418af1fa90a",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    complete, upper, spleen, adult_hip, infant_hip = [by_id[i] for i in ids]
+    assert "ambos riñones" in complete["description"].lower()
+    assert "no incluye evaluación sistemática renal" in upper["description"].lower()
+    spleen_text = " ".join(section["placeholder"] for section in spleen["sections"]).lower()
+    adult_text = " ".join(section["placeholder"] for section in adult_hip["sections"]).lower()
+    infant_text = " ".join(section["placeholder"] for section in infant_hip["sections"]).lower()
+    assert "no usar índice de área fijo universal" in spleen_text
+    assert "nervio ciático en segmento evaluado" in adult_text
+    assert "plano coronal estándar" in infant_text
+    assert "no estrés en arnés/férula" in infant_text
