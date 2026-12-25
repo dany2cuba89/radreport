@@ -120,6 +120,19 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
         assert "estudio realizado según protocolo estándar" not in text
         assert "sin fracturas vertebrales" not in text
 
+        default_labels = {
+            "technique": "Técnica",
+            "findings": "Hallazgos",
+            "impression": "Impresión Diagnóstica",
+            "recommendations": "Recomendaciones",
+        }
+        for section in item["sections"]:
+            label = default_labels[section["id"]]
+            assert item["defaults"][label]["text"] == section["placeholder"], (
+                f"{template_id}/{label}: report default must match the reviewed section"
+            )
+            assert "estudio realizado según protocolo estándar" not in item["defaults"][label]["text"].lower()
+
     hsg = by_id["2bd7920e-6fa6-41a0-875e-12eeae8a3793"]
     hsg_text = " ".join(section["placeholder"] for section in hsg["sections"]).lower()
     assert "trompa derecha" in hsg_text and "trompa izquierda" in hsg_text
