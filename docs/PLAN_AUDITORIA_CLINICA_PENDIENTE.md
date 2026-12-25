@@ -2,15 +2,15 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 103 (separación de linfangiografía transpedal e intranodal).
+Última actualización: Tanda 104 (separación de arteriografía aortoilíaca y runoff de miembro inferior).
 
 ## Estado global verificado desde los ocho JSON
 
-- Definiciones hardcoded: **559**.
+- Definiciones hardcoded: **560**.
 - Activas: **407**.
-- Inactivas/históricas: **152**.
-- UUID únicos: **559**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **559**.
+- Inactivas/históricas: **153**.
+- UUID únicos: **560**; duplicados: **0**.
+- UUID del catálogo con revisión individual documentada: **560**.
 - Pendientes de revisión individual por UUID: **0**.
 
 El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
@@ -19,7 +19,8 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–103 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–104 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 104: se retira el paraguas de angiografía aorto-ilio-femoro-poplítea y se separa el estudio aortoilíaco del runoff de miembro inferior, con referencias ACC/AHA 2024 y ACR y prueba específica.
 - Tanda 103: se retira la plantilla combinada de linfangiografía y se crean protocolos transpedal e intranodal ecoguiado, con accesos, campos y objetivos separados.
 - Tanda 102: se separa cavernosometría (presión/flujo) de cavernosografía (opacificación/localización de fuga) y se mantiene el DICC combinado para sesiones que incluyan ambos componentes, con fuentes AUA/EAU/ICS.
 - Tanda 101: se separa la angio-TC de aorta torácica nativa (aneurisma/síndrome aórtico agudo) de la angio-TC de trauma con sospecha de lesión aórtica, con fuente ACR Major Blunt Trauma 2025.
@@ -56,7 +57,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - **CI #31 aprobado** únicamente para el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`; no valida los cambios posteriores.
 - Las ejecuciones #32 y #33 fueron canceladas en el job backend; no se consideran validación completa.
 - Los cambios de las Tandas 97–103 están pendientes de una ejecución completa de CI sobre el HEAD actual.
-- Catálogo en la rama actual: 559 definiciones (407 activas, 152 inactivas), ocho modalidades, UUID únicos y secciones válidas.
+- Catálogo en la rama actual: 560 definiciones (407 activas, 153 inactivas), ocho modalidades, UUID únicos y secciones válidas.
 - Python compileall: correcto; los controles adicionales del workflow no forman parte del alcance de la auditoría de plantillas.
 - Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
