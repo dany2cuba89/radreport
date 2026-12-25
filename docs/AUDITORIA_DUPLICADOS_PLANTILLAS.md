@@ -72,3 +72,12 @@ Además, el escaneo global detectó 82 plantillas con defaults no sincronizados 
 ## Triage de duplicados — Tanda 189
 
 Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin contraste para litiasis; (2) CT abdominal de fase única para indicaciones no traumáticas seleccionadas; (3) CT hepática multifásica; (4) CT pancreática multifásica; (5) CT renal multifásica. Cambian la pregunta clínica, las fases de adquisición, los órganos/estructuras prioritarios y los criterios de interpretación. Mantenerlos separados; no convertir la fase única en un protocolo multifásico genérico.
+
+
+
+## Triage de duplicados — Tanda 190
+
+- **CCTA vs CAC:** no duplicadas. CCTA evalúa lumen/placa y estenosis con contraste; CAC cuantifica calcio coronario sin contraste y no permite inferir estenosis.
+- **CCTA/CAC vs TAVI:** no duplicadas. TAVI es un protocolo estructural y vascular de planificación del implante, con medición anular y evaluación de accesos; no sustituye el estudio coronario dedicado.
+- **Colono-TC:** procedimiento con preparación e insuflación colónica y clasificación C-RADS; no es una TC abdominopélvica convencional.
+- **TC-mielografía vs mielografía fluoroscópica:** estudios complementarios del mismo procedimiento cuando ambos se realizan, no duplicados. La TC-mielografía es la adquisición seccional posterior al contraste intratecal; el selector debe distinguirla de la TC simple y no sugerir que se realizó si no hubo contraste.
