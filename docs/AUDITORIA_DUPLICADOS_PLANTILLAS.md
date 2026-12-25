@@ -38,3 +38,13 @@ Esto no demuestra que no existan duplicados semánticos: dos procedimientos pued
 ## Estado
 
 Esta primera pasada detecta **cero duplicados exactos por identidad** y varios grupos de contenido heredado compartido que necesitan limpieza. La auditoría semántica completa de los 425 títulos y sus secciones continúa; esta nota no certifica ausencia absoluta de duplicados clínicos ni aprobación clínica.
+
+
+
+## Triage adicional de duplicados — Tanda 186
+
+- **Mielografía torácica vs lumbar:** no duplicadas; comparten técnica intratecal, pero la región diana, distribución y cobertura son diferentes.
+- **Cavernosometría vs cavernosografía:** no duplicadas como pruebas individuales: la primera mide presión/flujo (función) y la segunda representa la anatomía del drenaje. Existe además una plantilla DICC combinada. La combinada es un procedimiento compuesto, no reemplaza los componentes cuando se realizan de forma aislada; verificar el selector de la app antes de cualquier consolidación.
+- **Linfangiografía transpedal vs intranodal:** no duplicadas; son accesos diferentes. La intranodal suele preferirse para mapeo central; la transpedal mantiene usos periféricos seleccionados.
+
+Las seis permanecen activas. La decisión se basa en procedimiento, acceso, función y territorio, no en similitud de términos.
