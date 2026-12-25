@@ -3677,7 +3677,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, edema/pesadez, congestión/cianosis, colaterales superficiales y relación con esfuerzo/elevación [ ]. Inicio agudo/crónico y sospecha de trombosis por esfuerzo [ ]. Antecedentes de catéter/PICC/marcapasos, cáncer, trombosis, cirugía o acceso HD [ ]. Modo B/color/espectral. Evaluar yugular interna, subclavia, axilar y braquiales; cefálica/basílica/colaterales si indicado. Compresión solo en segmentos accesibles; no intentar comprimir subclavia bajo clavícula. En neutro documentar permeabilidad, color, espontaneidad, fasicidad respiratoria/cardiaca y aumento distal. Repetir maniobras protocolizadas (abducción/rotación externa, hiperabducción/costoclavicular) con ángulo, duración, síntomas y cambios de flujo/colapso. Comparar lado contralateral. Evitar maniobras forzadas; registrar limitaciones anatómicas.",
+        "placeholder": "Indicación, lado, edema/pesadez, congestión/cianosis, colaterales superficiales y relación con esfuerzo/elevación [ ]. Inicio agudo/crónico y sospecha de trombosis por esfuerzo [ ]. Antecedentes de catéter/PICC/marcapasos, cáncer, trombosis, cirugía o acceso HD [ ]. Modo B/color/espectral. Evaluar yugular interna, subclavia, axilar y braquiales; cefálica/basílica/colaterales si indicado. Compresión solo en segmentos accesibles; no intentar comprimir subclavia bajo clavícula. En neutro documentar permeabilidad, color, espontaneidad, fasicidad respiratoria/cardiaca y aumento distal. Si no hay trombosis aguda ni dolor limitante, repetir maniobras protocolizadas (abducción/rotación externa, hiperabducción/costoclavicular) con ángulo, duración, síntomas y cambios de flujo/colapso. No realizar provocación si trombosis aguda confirmada/sospechada o isquemia/congestión severa. Comparar lado contralateral y registrar limitaciones anatómicas.",
         "order": 0
       },
       {
@@ -3685,7 +3685,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado/segmento: yugular interna, subclavia, axilar, braquiales y venas superficiales [permeabilidad, compresibilidad donde posible, material intraluminal, calibre, color, espectro/fasicidad]. Si trombo: vena, extensión, oclusividad, características agudas/crónicas/indeterminadas sin datación por ecogenicidad aislada, relación con esfuerzo/dispositivo [ ]. Colaterales torácicas/hombro [ ]. En neutro y cada posición: cambio de calibre/luz, colapso/estenosis, flujo color, señal espectral, fasicidad, aumento distal y recuperación [ ]; síntomas reproducidos [ ]. Documentar segmentos centrales no visualizados: ecografía no excluye enfermedad braquiocefálica ni de VCS. El estrechamiento subclavio posicional puede ocurrir en asintomáticos.",
+        "placeholder": "Por lado/segmento: yugular interna, subclavia, axilar, braquiales y venas superficiales [permeabilidad, compresibilidad donde posible, material intraluminal, calibre, color, espectro/fasicidad]. Si trombo: vena, extensión, oclusividad, características agudas/crónicas/indeterminadas sin datación por ecogenicidad aislada, relación con esfuerzo/dispositivo [ ]. Colaterales torácicas/hombro [ ]. En neutro y cada posición segura: cambio de calibre/luz, colapso/estenosis, flujo color, señal espectral, fasicidad, aumento distal y recuperación [ ]; síntomas reproducidos [ ]. Documentar segmentos centrales no visualizados: ecografía no excluye enfermedad braquiocefálica ni de VCS. El estrechamiento subclavio posicional puede ocurrir en asintomáticos.",
         "order": 1
       },
       {
@@ -3723,7 +3723,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, distribución de dolor/sensibilidad/debilidad, inicio, trauma, cirugía, radioterapia, neoplasia, sospecha inflamatoria/neuralgia amiotrófica y electrodiagnóstico previo [ ]. Sonda lineal alta frecuencia (>12 MHz si profundidad lo permite), menor frecuencia para segmentos profundos; presión mínima. Evaluación sistemática bilateral desde ramos ventrales C5–T1 extraforaminales, intervalo interescalénico/troncos, región supraclavicular, divisiones visibles, infraclavicular/cordones y axila/ramas terminales accesibles. Usar escalenos, arteria subclavia/axilar y referencias óseas. Cortes transversales como eje principal y longitudinales de hallazgos. Registrar segmentos no visualizados; no afirmar evaluación de raíces intraforaminales/intraspinales ni de todo el segmento retroclavicular.",
+        "placeholder": "Indicación, lado, distribución de dolor/sensibilidad/debilidad, inicio, trauma, cirugía, radioterapia, neoplasia, sospecha inflamatoria/neuralgia amiotrófica y electrodiagnóstico previo [ ]. Sonda lineal alta frecuencia (>12 MHz si profundidad lo permite), menor frecuencia para segmentos profundos; presión mínima. Evaluación sistemática bilateral, iniciando por lado sano/menos afectado, desde ramos ventrales C5–T1 extraforaminales, intervalo interescalénico/troncos, región supraclavicular, divisiones visibles, segmento retroclavicular accesible, infraclavicular/cordones y axila/ramas terminales accesibles. Usar escalenos, arteria subclavia/axilar y referencias óseas. Cortes transversales como eje principal y longitudinales de hallazgos. Registrar segmentos no visualizados; C8/T1, costoclavicular y cordones retropectorales pueden ser difíciles; no afirmar evaluación de raíces intraforaminales/intraspinales.",
         "order": 0
       },
       {
@@ -3769,7 +3769,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Síntomas/lateralidad, distribución sensitiva/motora, duración, mano dominante, diabetes/neuropatía, cirugía/tratamiento y electrodiagnóstico [ ]. Sonda lineal alta frecuencia; muñeca neutra, mano relajada y presión mínima. Identificar nervio mediano en eje corto en entrada del túnel a nivel pisiforme/escafoides; trazar CSA dentro del borde hiperecogénico del epineuro, registrando sitio exacto y método. Seguir en eje corto desde antebrazo distal hasta túnel y palma; longitudinal en segmento anormal. Medir referencia proximal en antebrazo y relación muñeca/antebrazo solo si técnica local validada. Evaluar canal y causas secundarias; Doppler color para variantes vasculares.",
+        "placeholder": "Síntomas/lateralidad, distribución sensitiva/motora, duración, mano dominante, diabetes/neuropatía, cirugía/tratamiento y electrodiagnóstico [ ]. Sonda lineal alta frecuencia; muñeca neutra, mano relajada y presión mínima. Identificar nervio mediano en eje corto en entrada del túnel a nivel pisiforme/escafoides; trazar CSA dentro del borde hiperecogénico del epineuro. Registrar nivel exacto y método. Medir CSA de referencia en antebrazo, idealmente a distancia estandarizada (p. ej., 12 cm proximal al pliegue de muñeca) y relación muñeca/antebrazo solo si técnica local validada. Seguir en eje corto desde antebrazo distal hasta túnel y palma; longitudinal en segmento anormal. Evaluar canal y causas secundarias; Doppler color para variantes vasculares.",
         "order": 0
       },
       {
@@ -3777,7 +3777,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio mediano: CSA en entrada [ ] mm², plano/nivel y trazado [ ]; CSA proximal de antebrazo [ ] mm²; relación muñeca/antebrazo [ ] si calculada; calibre, aplanamiento, abombamiento del retináculo, ecogenicidad y fascículos [ ]. Distribución del engrosamiento [ ]. Variantes/causas secundarias: nervio bífido, arteria mediana persistente, rama motora recurrente, músculo accesorio, tenosinovitis, ganglión, tumor o anomalía vascular [ ]. Comparación contralateral [ ].",
+        "placeholder": "Nervio mediano: CSA en entrada (pisiforme) [ ] mm², plano/nivel y trazado [ ]; CSA proximal de antebrazo [ ] mm², distancia [ ]; relación muñeca/antebrazo [ ] si calculada; calibre, aplanamiento, abombamiento del retináculo, ecogenicidad y fascículos [ ]. Distribución del engrosamiento [ ]. Variantes/causas secundarias: nervio bífido, arteria mediana persistente, rama motora recurrente, músculo accesorio, tenosinovitis, ganglión, tumor o anomalía vascular [ ]. Comparación contralateral [ ]. No aplicar punto de corte sin método/valores de referencia del laboratorio.",
         "order": 1
       },
       {
@@ -3823,7 +3823,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio cubital por segmentos: CSA [ ] mm² y/o diámetro [ ], nivel exacto/método; calibre proximal/distal, relación focal si validada, ecogenicidad, patrón fascicular, hiperemia, aplanamiento/desplazamiento [ ]. Máximo engrosamiento [ ]. Durante flexión: permanece en surco / subluxación / dislocación anterior; grado, ángulo y reproducibilidad [ ]. Estructuras asociadas [retináculo, osteofitos, deformidad, flexor cubital del carpo, músculo accesorio, masa, ganglión, vaso]. Comparación contralateral [ ].",
+        "placeholder": "Nervio cubital por segmentos: CSA [ ] mm² y/o diámetro [ ], nivel exacto/método (máximo en epicóndilo medial y referencias proximal/distal); calibre proximal/distal, relación focal si validada, ecogenicidad, patrón fascicular, hiperemia, aplanamiento/desplazamiento [ ]. Máximo engrosamiento [ ]. Durante flexión: permanece en surco / subluxación / dislocación anterior; grado, ángulo y reproducibilidad [ ]. Estructuras asociadas [retináculo, osteofitos, deformidad, flexor cubital del carpo, músculo accesorio, masa, ganglión, vaso]. Comparación contralateral [ ]. La inestabilidad dinámica aislada puede existir en asintomáticos.",
         "order": 1
       },
       {
@@ -3861,7 +3861,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lateralidad, motivo, distribución de síntomas, antecedentes de trauma/cirugía y electrodiagnóstico [ ]. Transductor lineal alta frecuencia; menor frecuencia/convexo si profundidad lo exige; gel abundante y presión mínima. Posición prona o lateral según tolerancia. Rastreo en eje corto desde región glútea profunda/subglútea, próximo a tuberosidad isquiática y profundo al glúteo mayor, por muslo posterior hasta bifurcación tibial/fibular si accesible; longitudinal en segmentos anormales. Registrar niveles anatómicos, método reproducible de medida y comparación contralateral cuando aporte. Explorar punto de sensibilidad y relación con piriforme/rotadores cortos, isquion, isquiotibiales, cicatrices o prótesis. Anotar segmentos no visualizados por profundidad.",
+        "placeholder": "Lateralidad, motivo, distribución de síntomas, antecedentes de trauma/cirugía y electrodiagnóstico [ ]. Transductor lineal alta frecuencia; menor frecuencia/convexo si profundidad lo exige; gel abundante y presión mínima. Posición prona o lateral según tolerancia. Rastreo en eje corto desde región glútea profunda/subglútea, próximo a tuberosidad isquiática y profundo al glúteo mayor, por muslo posterior hasta bifurcación tibial/fibular si accesible; longitudinal en segmentos anormales. La región glútea proximal es profunda y puede no ser valorable; documentar nivel exacto, método reproducible de medida y comparación contralateral. Explorar punto de sensibilidad y relación con piriforme/rotadores cortos, isquion, isquiotibiales, cicatrices o prótesis. Anotar segmentos no visualizados por profundidad.",
         "order": 0
       },
       {
