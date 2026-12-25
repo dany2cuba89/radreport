@@ -562,12 +562,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "Mielo-TAC de Columna (Contraste Intratecal)",
+    "name": "Mielo-TC de Columna (Contraste Intratecal)",
     "modality": "CT",
     "id": "d4ee5551-c158-4958-8cc6-725ecf0200ce",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "CT posmielografía para preguntas seleccionadas sobre espacio subaracnoideo, raíces, canal o fuga de LCR; procedimiento distinto de CT simple de columna.",
+    "description": "TC posterior a administración intratecal de contraste para evaluar saco dural, raíces, canal, estenosis o fuga de LCR. No confundir con TC simple de columna.",
     "defaults": {},
     "sections": [
       {
@@ -575,7 +575,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de columna con cortes axiales de 0,6-1 mm y reconstrucciones sagitales, coronales, 3D en curva (escoliosis) y reformateos multiplanares; se realiza mielo-TAC si se administró contraste intratecal (punción lumbar y sedestación) para evaluar saco dural, raíces y fístulas de LCR; topograma inicial.",
+        "placeholder": "Confirmar administración intratecal y registrar nivel/vía de punción, contraste y volumen, posición del paciente, extensión del contraste, tiempo hasta TC, región adquirida y proyecciones/reconstrucciones. Registrar si hubo bloqueo de ascenso, extravasación, reacción o limitaciones. No describir mielografía si no se administró contraste intratecal.",
         "order": 0
       },
       {
@@ -583,7 +583,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación vertebral [recta en plano sagital / escoliosis de ...° con rotación apical en ... / rectificación de lordosis cervical]. Cuerpos vertebrales de altura conservada; [fractura por compresión de ... con colapso ...% / listesis L4-L5 grado I / osteofitos y discopatía degenerativa multinivel]. Espacios intervertebrales conservados o [pinzamiento L4-L5, L5-S1]. Canal medular de diámetro anteroposterior ... mm; [estenosis foraminal ... / herniación discal / lipomatosis epidural]. Mielo-TAC si procede: bloqueo de saco dural en ... con colapso de raíces.",
+        "placeholder": "Por nivel: alineación y numeración [ ]; cuerpos vertebrales [ ]; discos [ ]; canal y saco dural [calibre/contorno]; raíces [disposición, agrupamiento, compresión]; recesos laterales y forámenes [ ]; osteofitos/hernia [ ]; bloqueo parcial/completo [nivel]; fuga/extravasación de LCR [ ]; estructuras no opacificadas o no evaluables [ ].",
         "order": 1
       },
       {
@@ -591,7 +591,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de columna sin fractura aguda / escoliosis ... / espondilolistesis ... / mielo-TAC con estenosis del canal en ... por ... / fuga de LCR ...]. [Clasificación de Magerl o degenerativa si trauma].",
+        "placeholder": "Hallazgo principal por nivel [ ]; grado y extensión de estenosis [ ]; compresión radicular [ ]; bloqueo o fuga demostrados [ ]. No declarar normalidad de niveles no opacificados o no adquiridos.",
         "order": 2
       },
       {
@@ -599,14 +599,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con clínica y RM/TC previas. Si se sospecha fuga de LCR, especificar localización y limitaciones; no atribuir fuga si solo existe opacificación incompleta.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -706,12 +706,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cráneo Espectral / Dual Energy",
+    "name": "TC de Cráneo Espectral (Dual Energy)",
     "modality": "CT",
     "id": "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Cráneo Espectral / Dual Energy",
+    "description": "TC de cráneo con adquisición espectral para caracterización de material hiperdenso, diferenciación yodo/hemorragia u otras aplicaciones disponibles; no sustituye angio-TC si no se adquirió.",
     "defaults": {},
     "sections": [
       {
@@ -719,7 +719,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de cráneo con adquisición de energía dual (espectral) en dos niveles de kV o detector de doble capa, reconstrucciones virtuales sin contraste, mapas de yodo, ventana virtual monocromática de 40-80 keV y ventana estándar. Evaluación de hemorragia, perfusión de contraste, hueso y edema; puede combinarse con angio-TAC.",
+        "placeholder": "Plataforma espectral [doble fuente/doble capa/otra]; contraste IV [sí/no, fase]; protocolo [ ]; mapas de yodo, imágenes virtuales sin contraste y reconstrucciones monoenergéticas [realizadas]; calidad y artefactos [ ]. Registrar si se adquirió fase basal real.",
         "order": 0
       },
       {
@@ -727,7 +727,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima cerebral sin lesión hipodensa aguda ni edema. Mapa de yodo: [foco hiperdenso real sin captación de yodo compatible con hemorragia aguda intracerebral / extravasación de yodo / lesión que capta yodo / trombosis vascular]. Sistema ventricular [simétrico / asimétrico, con hidrocefalia]. Línea media centrada. Surcos y cisternas conservados. Reconstrucción virtual sin contraste discrimina [hematoma ... mL / ausencia de hemorragia]. Hueso sin fractura y senos bien neumatizados.",
+        "placeholder": "Parénquima [ ]; hemorragia/hiperdensidad [localización y volumen si calculado]; mapas de yodo [presencia/ausencia de captación en foco]; imágenes virtuales sin contraste [correlación]; edema/infarto [ ]; sistema ventricular/cisternas/línea media [ ]; hueso/senos [solo si evaluables]; limitaciones y artefactos espectrales [ ].",
         "order": 1
       },
       {
@@ -735,7 +735,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC espectral de cráneo con hemorragia intracerebral aguda en ... de ... mL, sin extensión ventricular / sin signos de sangrado activo tras contraste / infarto ... en territorio ...]. [ASPECTS y NIHSS en contexto de ictus].",
+        "placeholder": "Hallazgo principal [ ]; caracterización espectral [yodo/hemorragia/indeterminado] según concordancia entre mapas y adquisiciones; limitaciones [ ]. No inferir perfusión ni descartar sangrado si el protocolo no permite esa conclusión.",
         "order": 2
       },
       {
@@ -743,14 +743,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con adquisición basal y contexto clínico. Si se requiere evaluación vascular, indicar angio-TC solo si está justificada y no fue ya realizada; no derivar conclusiones de una serie espectral aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1172,12 +1172,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cuello con Contraste IV (Masa / Infección)",
+    "name": "TC de Cuello con Contraste IV (Masa / Infección)",
     "modality": "CT",
     "id": "619a4de5-eac0-4674-8049-41e6819f102a",
     "body_part": "CUELLO",
     "version": "1.0",
-    "description": "CT de partes blandas cervicales para masa, adenopatía, infección o extensión tumoral; CTA vascular es un protocolo separado.",
+    "description": "TC de partes blandas cervicales para masa, adenopatía, infección o extensión tumoral; la tiroides y vasos se describen según cobertura y fase adquirida.",
     "defaults": {},
     "sections": [
       {
@@ -1185,7 +1185,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de cuello con cortes axiales de 1 mm desde base de cráneo hasta clavículas, reconstrucciones coronales y sagitales; fase simple para litiasis o calcio o fase con contraste yodado (60-90 s) para adenopatías, abscesos y tumores. Ventana de partes blandas y ósea; se registra si se administró contraste.",
+        "placeholder": "Cobertura [base de cráneo-tórax superior]; contraste IV [sí/no/contraindicación], fase [ ]; cortes/reconstrucciones [ ]; artefactos dentales/movimiento [ ]; pregunta clínica [masa/infección/adenopatía/otra].",
         "order": 0
       },
       {
@@ -1193,7 +1193,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Órganos cervicales: tiroides de tamaño y densidad [normales / nódulo ... mm / bocio]; glándulas salivales sin masas; faringe y laringe con luz aérea permeable; cuerdas vocales [simétricas / lesión ...]. Espacios cervicales profundos con planos grasos conservados; [adenopatías reactivas / adenopatía necrótica nivel II ... mm / colección compatible con absceso / masa retrofaríngea]. Columna cervical sin fractura ni lesión lítica. Vasos carotídeos y yugulares permeables [sin trombosis / con placa]. No neumomediastino.",
+        "placeholder": "Por compartimentos y niveles ganglionares: naso/oro/hipofaringe y laringe [ ]; espacios profundos [ ]; glándulas salivales [ ]; tiroides [ ]; ganglios por nivel [número, eje corto, necrosis, conglomerado, extensión extranodal]; colección [tamaño, realce periférico, gas, extensión]; vasos [solo si opacificados en fase adecuada]; hueso/columna [solo si valorable]; vía aérea [calibre/compromiso]; extensión inferior [ ].",
         "order": 1
       },
       {
@@ -1201,7 +1201,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de cuello simple o contrastado sin hallazgos patológicos / Adenopatía cervical sospechosa ... / Absceso ... / Nódulo tiroideo incidental / Trombosis yugular]. [Sin compromiso de vía aérea]",
+        "placeholder": "Hallazgo principal [masa/adenopatía/colección], localización, extensión y relación con estructuras críticas [ ]; ganglios [ ]; compromiso de vía aérea/vasos [si demostrado].",
         "order": 2
       },
       {
@@ -1209,14 +1209,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si existe colección con compromiso de vía aérea, extensión profunda o hallazgo vascular urgente, comunicar directamente y documentar. No declarar permeabilidad vascular ni normalidad de órganos no evaluados; correlacionar con examen endoscópico/US según pregunta clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1542,12 +1542,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Mediastino (Masa / Adenopatías)",
+    "name": "TC de Mediastino (Masa / Adenopatías)",
     "modality": "CT",
     "id": "41744b66-d5f1-4152-a7b0-2b18bcdcf5a8",
     "body_part": "MEDIASTINO",
     "version": "1.0",
-    "description": "CT torácica dirigida a caracterización de masa mediastinal; una fase con o sin contraste según pregunta, no ambas de rutina.",
+    "description": "TC torácica dirigida a masa mediastínica, adenopatías o lesión mediastinal; describir compartimento, relación vascular y extensión pleuropulmonar realmente evaluada.",
     "defaults": {},
     "sections": [
       {
@@ -1555,7 +1555,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de mediastino dirigido con cortes de 1-2 mm desde vértice a diafragma, reconstrucciones MPR coronales y sagitales; fase simple y contraste yodado en fase portal o arterial según indicación (masa mediastínica, adenopatías, infección o vaso). Ventana mediastínica (40/400 UH) y pulmonar.",
+        "placeholder": "Cobertura [ ]; contraste IV [sí/no], fase [ ]; espesor/reconstrucciones [ ]; ventanas [ ]; indicación [ ]; comparación [ ].",
         "order": 0
       },
       {
@@ -1563,7 +1563,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Mediastino anterior, medio y posterior sin masas ni adenopatías patológicas; timo [de aspecto fibroadiposo / tejido tímico residual / lesión ...]. Se observa [adenopatías paratraqueales y subcarinales de ... mm con realce homogéneo / masa mediastínica anterior con invasión de grandes vasos / quiste broncogénico en ... / colección mediastínica con gas / masa de partes blandas en mediastino posterior]. Grandes vasos permeables [o compresión]. Tráquea y bronquios principales permeables. Pleura sin derrame; parénquima pulmonar adyacente sin infiltración.",
+        "placeholder": "Compartimentos mediastínicos [prevascular/anterior, visceral/medio, paravertebral/posterior] y lesión [origen, dimensiones, atenuación, realce, componente quístico/graso/calcificado]; ganglios por estación [ ]; relación/invasión/compresión de grandes vasos [ ]; tráquea y bronquios [ ]; pericardio [ ]; pleura/pulmón [solo si incluidos]; timo [si visible]; extensión a pared/columna [ ]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -1571,7 +1571,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de mediastino sin adenopatías ni masas / adenopatías mediastínicas ... compatibles con ... / masa mediastínica anterior sospechosa de timoma o linfoma / mediastinitis con colección]. [Estadio o clasificación si corresponde]",
+        "placeholder": "Masa/adenopatías [compartimento, tamaño, características y extensión]; diagnósticos diferenciales según patrón [ ]; hallazgos asociados [ ].",
         "order": 2
       },
       {
@@ -1579,14 +1579,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con antecedentes, pruebas de laboratorio y estudios previos. Sugerir caracterización adicional o muestreo solo cuando la lesión y el contexto lo justifiquen; no asignar histología por TC.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1703,12 +1703,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Pelvis Simple",
+    "name": "TC de Pelvis sin Contraste",
     "modality": "CT",
     "id": "404ba098-fbe4-4168-9ff7-f87e746b17d1",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Pelvis Simple",
+    "description": "TC pélvica sin contraste IV para indicaciones seleccionadas; la valoración de órganos pélvicos y vasos es limitada sin contraste.",
     "defaults": {},
     "sections": [
       {
@@ -1716,7 +1716,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de pelvis simple sin contraste intravenoso ni oral, cortes de 1-3 mm, reconstrucciones coronales y sagitales, ventana de partes blandas y ósea; evaluación de vejiga, órganos pélvicos, huesos, espacios extraperitoneales y litiasis.",
+        "placeholder": "Cobertura [crestas ilíacas a periné/otra]; contraste oral/IV [ ]; motivo [litiasis/trauma/hueso/otro]; cortes y reconstrucciones [ ]; calidad y limitaciones [ ].",
         "order": 0
       },
       {
@@ -1724,7 +1724,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vejiga [distendida / semi vacía] sin cálculos radiopacos [o cálculo vesical ... mm]; pared vesical fina. Próstata de tamaño [normal / aumentada]; vesículas seminales simétricas. Útero y anexos [no valorables sin contraste / sin masas calcificadas]. Recto con contenido fecal [o sin alteraciones]. Pelvis ósea sin fractura ni lesión lítica; articulaciones sacroilíacas y coxofemorales conservadas. No líquido libre ni colecciones. [Calcificaciones vasculares ilíacas / flebolitos]. Tejidos blandos sin masas ni enfisema.",
+        "placeholder": "Vejiga [distensión, pared, contenido, cálculo]; órganos reproductivos [solo si valorables sin contraste]; recto/colon distal [ ]; ganglios [ ]; líquido/colecciones [ ]; pelvis ósea [cortical, fractura, lesión focal]; articulaciones [ ]; vasos/calcificaciones [ ]; tejidos blandos [ ]; dispositivos [ ]. No declarar órganos pélvicos normales si no son caracterizables en estudio simple.",
         "order": 1
       },
       {
@@ -1732,7 +1732,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de pelvis simple sin hallazgos significativos / litiasis vesical ... / próstata aumentada / fractura ... / calcificaciones vasculares]. Sin colección ni líquido libre.",
+        "placeholder": "Hallazgos pélvicos [ ]; litiasis/fractura/masa/colección [ ]; limitaciones por ausencia de contraste [ ].",
         "order": 2
       },
       {
@@ -1740,14 +1740,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si la pregunta requiere caracterización de masa, infección, vasos o vísceras, considerar ecografía o TC/RM con protocolo apropiado; no atribuir normalidad a órganos no caracterizables.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1799,12 +1799,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Base de Cráneo y Silla Turca (Evaluación Ósea)",
+    "name": "TC Ósea de Base de Cráneo y Silla Turca",
     "modality": "CT",
     "id": "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
     "body_part": "SELLA TÚRCICA",
     "version": "1.0",
-    "description": "Evaluación de base de cráneo, silla turca y canales óseos; la caracterización de lesiones hipofisarias es preferentemente por RM.",
+    "description": "TC de alta resolución para anatomía ósea de base de cráneo, silla turca y canales óseos; no sustituye RM dedicada para caracterización de hipófisis o microadenoma.",
     "defaults": {},
     "sections": [
       {
@@ -1812,7 +1812,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de base de cráneo y silla turca con cortes finos de 0,625-1 mm axiales, MPR coronales y sagitales alineadas al eje hipotálamo-hipofisario, ventana ósea y de partes blandas; simple o con contraste yodado (adquisición tardía 90-120 s). Incluye evaluación de foramen oval, canal carotídeo, peñasco y senos esfenoidales.",
+        "placeholder": "Cobertura [ ]; contraste IV [sí/no, fase]; cortes finos y reconstrucciones [ ]; ventana ósea/partes blandas [ ]; motivo [fractura/erosión/anatomía preoperatoria/otra]; artefactos [ ].",
         "order": 0
       },
       {
@@ -1820,7 +1820,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silla turca de dimensiones y morfología [normales / aumentada de tamaño / remodelación del suelo]. Hipófisis con [adenoma hipofisario de ... mm con extensión supraselar o quiasmática / microadenoma hipocaptante en fase tardía / silla vacía / quiste de Rathke / apoplejía hipofisaria]. Quiasma óptico [sin desplazamiento / comprimido]. Hueso esfenoides, clivus y ápex petroso sin lisis, fractura ni erosión. Conductos carotídeos y forámenes de la base sin alteraciones. Senos esfenoidales neumatizados [o velados]. No lesiones del seno cavernoso.",
+        "placeholder": "Silla turca [dimensiones, remodelación, erosión, calcificación]; clivus/esfenoides/peñascos [cortical, lesión lítica/esclerótica, fractura]; canales carotídeos y forámenes [solo si evaluables]; senos esfenoidales [ ]; conductos auditivos internos/ápex petroso [si incluidos]; componente de partes blandas [ ]; extensión a seno cavernoso/quiasma solo si caracterizable; limitaciones [ ].",
         "order": 1
       },
       {
@@ -1828,7 +1828,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de base de cráneo y silla turca sin alteraciones / Macroadenoma hipofisario ... mm con extensión supraselar / Microadenoma / Quiste de Rathke / Silla turca vacía / Fractura de peñasco ...]. [Clasificación de Knosp si se dispone de RMN].",
+        "placeholder": "Hallazgos óseos de base de cráneo/silla turca [ ]; lesión [sitio y extensión]; limitaciones para contenido selar/hipofisario [ ].",
         "order": 2
       },
       {
@@ -1836,14 +1836,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si la pregunta clínica es adenoma hipofisario, compresión quiasmática o lesión de partes blandas selares, recomendar RM dedicada según contexto; no diagnosticar microadenoma ni aplicar Knosp desde TC ósea.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -2056,12 +2056,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax - Ingreso Urgencias (Trauma / Neumotórax)",
+    "name": "TC de Tórax en Trauma (Urgencias)",
     "modality": "CT",
     "id": "67323a6b-6fc2-483b-8174-d6966cff554d",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Tórax - Ingreso Urgencias (Trauma / Neumotórax)",
+    "description": "TC torácica para trauma; contraste y fase se seleccionan según estabilidad y sospecha de lesión vascular. La evaluación cardíaca funcional y de taponamiento no se sustituye por TC.",
     "defaults": {},
     "sections": [
       {
@@ -2069,7 +2069,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax urgente de vértice a diafragma, cortes de 1-1,5 mm, reconstrucciones axiales, MIP y MPR; con contraste yodado en fase arterial o portal según inestabilidad o sospecha vascular (trauma). Se realiza en contexto de urgencias, incluyendo detección de neumotórax, contusión, hemotórax, fracturas costales y lesión aórtica.",
+        "placeholder": "Contexto traumático [mecanismo/estabilidad]; contraste IV [sí/no], fase [arterial/venosa]; cobertura [ ]; reconstrucciones pulmón/mediastino/hueso [ ]; artefactos y limitaciones [ ].",
         "order": 0
       },
       {
@@ -2077,7 +2077,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Se observa [neumotórax derecho pequeño-moderado de ... mm con colapso parcial del lóbulo ... / neumotórax a tensión con desplazamiento mediastínico / hemotórax ... / contusión pulmonar en lóbulo ... / fracturas costales de arcos ... / enfisema subcutáneo / neumomediastino]. Aorta [sin signos de lesión / hematoma periaórtico / pseudoaneurisma / disección]. Vía aérea [permeable / tubo endotraqueal en carina]. Corazón sin taponamiento; derrame pericárdico [no/leve]. No bronquio principal seccionado. Diafragma íntegro. Columna cervical y torácica sin fractura inestable.",
+        "placeholder": "Pulmones [contusión/laceración/aspiración]; pleura [neumotórax/hemotórax]; mediastino [hematoma/neumomediastino]; aorta y vasos [solo si contraste/fase adecuados]; corazón/pericardio [derrame, sin inferir taponamiento fisiológico]; vía aérea [lesión/dispositivo]; diafragma [solo si evaluable]; costillas/esternón/columna/escápulas [fracturas]; pared torácica [enfisema/hematoma]; hallazgos abdominales altos [si incluidos].",
         "order": 1
       },
       {
@@ -2085,7 +2085,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de tórax urgente con neumotórax ... / hemoneumotórax / contusión pulmonar y fracturas costales sin lesión aórtica / traumatismo torácico con fractura de ...]. [Sin signos de taponamiento ni lesión vascular mayor]",
+        "placeholder": "Lesiones torácicas traumáticas [localización, extensión y gravedad]; lesión vascular [si demostrada]; neumotórax/hemotórax [ ]; lesiones óseas [ ]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -2093,23 +2093,23 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Comunicar de inmediato hallazgos que amenacen la vida (p. ej., lesión aórtica, neumotórax a tensión, hemorragia activa) y documentar la comunicación. No declarar ausencia de lesión vascular si no se administró contraste/fase adecuada; no concluir ausencia de taponamiento por TC.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax - Pesquisa Nódulo Pulmonar (Low Dose)",
+    "name": "TC de Tórax de Baja Dosis para Tamizaje Pulmonar",
     "modality": "CT",
     "id": "09ec57ae-3d1c-4035-b992-0630996ca8f1",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Tórax - Pesquisa Nódulo Pulmonar (Low Dose)",
+    "description": "TC de baja dosis sin contraste para cribado de cáncer pulmonar en población elegible; la categoría y conducta deben seguir la versión vigente de ACR Lung-RADS (actualmente v2026).",
     "defaults": {},
     "sections": [
       {
@@ -2117,7 +2117,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax de baja dosis (low dose, ~1-1,5 mSv) sin contraste, adquisición volumétrica de vértice a diafragma en inspiración, cortes de 1-1,5 mm y reconstrucciones axiales, coronales, MIP y nodular; tamizaje pulmonar en pacientes de alto riesgo. Sin contraste intravenoso.",
+        "placeholder": "TC volumétrica de baja dosis sin contraste [ ]; protocolo/dosis (CTDIvol/DLP si disponibles) [ ]; inspiración y calidad [ ]; comparación con estudios previos [ ]; cobertura y reconstrucciones [ ]; indicación/criterios de elegibilidad del programa [ ].",
         "order": 0
       },
       {
@@ -2125,7 +2125,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima pulmonar en ventana pulmonar y mediastínica. Se observa [nódulo sólido de ... mm en lóbulo superior derecho, con bordes ... / nódulo subsólido / múltiples micronódulos / enfisema centrilobulillar / alteraciones fibrosas]. No se identifica nódulo mayor de 30 mm ni masa. Adenopatías mediastínicas [no patológicas / ... mm]. Pleura sin derrame ni placas; no neumotórax. Coronarias con calcificaciones [score visual]. Vía aérea central permeable. Estructuras extratorácicas [tiroides, mamas] sin hallazgos relevantes.",
+        "placeholder": "Nódulos por lóbulo/segmento: tipo [sólido/vidrio deslustrado/parte sólida/cavitario/airway]; tamaño medio y/o volumen según Lung-RADS vigente [ ]; componente sólido [ ]; morfología/márgenes [ ]; número y crecimiento [ ]; quistes atípicos [ ]; hallazgos infecciosos/inflamatorios [ ]; enfisema/fibrosis/coronarias y otros hallazgos incidentales [ ]; calidad y regiones no evaluables [ ].",
         "order": 1
       },
       {
@@ -2133,7 +2133,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC low dose de tamizaje sin nódulos pulmonares (Lung-RADS 1 negativa) / nódulo pulmonar sólido ... mm clasificado Lung-RADS 3 o 4A, seguimiento / enfisema sin nódulo]. [Riesgo según modelo de Brock si aplica]",
+        "placeholder": "Lung-RADS v2026 [categoría/modificador S] y justificación basada en el hallazgo más sospechoso; hallazgos extracolónicos/extra-pulmonares relevantes [ ]. No asignar categoría negativa si el estudio es incompleto o los pulmones no son evaluables.",
         "order": 2
       },
       {
@@ -2141,14 +2141,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Aplicar la recomendación de manejo correspondiente a Lung-RADS v2026 y al programa de cribado; los hallazgos incidentales se gestionan por separado. No mantener automáticamente categorías o umbrales de versiones antiguas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -2248,12 +2248,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Tórax Simple (Convencional)",
+    "name": "TC de Tórax Simple (Convencional)",
     "modality": "CT",
     "id": "8427e723-1925-4a85-aad6-5ed42a56ad34",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TAC de tórax sin contraste para evaluación general; HRCT tiene plantilla separada.",
+    "description": "TC de tórax sin contraste para evaluación general; HRCT de alta resolución y protocolos de nódulo/tamizaje tienen plantillas independientes.",
     "defaults": {},
     "sections": [
       {
@@ -2261,7 +2261,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax simple sin contraste: protocolo convencional con cortes de 1-1,5 mm o alta resolución (HRCT) con cortes de 0,625 mm cada 1 mm e intervalos de 0,5-1 mm, reconstrucciones axiales, coronales y MIP; ventana pulmonar, mediastínica y ósea. Adquisición en inspiración y espiración si se sospecha enfermedad obstructiva o de la pequeña vía aérea.",
+        "placeholder": "TC de tórax sin contraste; protocolo [convencional/alta resolución/espiración/prono]; cobertura [ ]; espesor/reconstrucciones [ ]; ventanas [ ]; contraste IV [no]; indicación [ ]; calidad/artefactos [ ].",
         "order": 0
       },
       {
@@ -2269,7 +2269,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima pulmonar con [atenuación homogénea / patrón reticular basal y periférico con panalización subpleural / vidrio deslustrado difuso / bronquiectasias cilíndricas en lóbulos inferiores / áreas de atrapamiento aéreo en espiración / enfisema centrilobulillar]. Nódulos [no / micronódulos centrilobulillares]. Pleura sin derrame ni engrosamiento [o mínimo]. Mediastino sin adenopatías significativas; tráquea y bronquios principales permeables. Corazón de tamaño normal. No neumotórax. Estructuras óseas sin fracturas.",
+        "placeholder": "Pulmones [opacidades, nódulos, patrón intersticial, enfisema, bronquiectasias, atelectasia]; vía aérea [ ]; pleura [ ]; mediastino/ganglios [ ]; corazón/pericardio [solo hallazgos morfológicos visibles]; grandes vasos [limitado sin contraste]; pared torácica/huesos [ ]; abdomen superior [solo si incluido]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -2277,7 +2277,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[HRCT de tórax con patrón ... compatible con neumonía intersticial usual (UIP) / neumonitis por hipersensibilidad / bronquiectasias ... / enfisema / TAC de tórax sin hallazgos significativos]. [Categoría de Grainger y Kradin o bronquiectasias según Reiff].",
+        "placeholder": "Hallazgos pulmonares y mediastínicos principales [ ]; patrón/distribución [ ]; limitaciones por ausencia de contraste o protocolo [ ].",
         "order": 2
       },
       {
@@ -2285,14 +2285,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Si la pregunta requiere caracterización vascular, mediastínica o de realce de lesiones, considerar protocolo con contraste apropiado. No inferir permeabilidad vascular ni normalidad cardíaca funcional desde TC simple.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
