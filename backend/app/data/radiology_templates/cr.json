@@ -2224,37 +2224,20 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Esofagograma (Simple o Doble Contraste)",
+    "name": "Esofagograma de Contraste Único",
     "modality": "CR",
     "id": "3948e695-fc22-4144-966f-b59887220691",
     "body_part": "ESÓFAGO",
     "version": "1.0",
-    "description": "Estudio fluoroscópico del esófago para evaluación morfológica y funcional según indicación.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación [disfagia sólida/líquida/odinofagia/reflujo/sospecha de fuga/otra]; contraste [bario/hidrosoluble] y técnica [simple/doble]; posiciones [ ]; degluciones observadas y registro fluoroscópico/vídeo [ ]; tableta/bolo sólido [si indicado y administrado]; maniobras de reflujo [si realizadas]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Faringe y esófago cervical solo si incluidos; trayecto, calibre, distensibilidad y mucosa esofágica; peristalsis y aclaramiento; unión gastroesofágica y hiato; estenosis, anillos, divertículos, membranas, defectos de repleción, hernia, fuga o aspiración [ ]. Reflujo gastroesofágico solo si observado durante el protocolo; correlacionar con síntomas reportados. Documentar limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Esofagograma: [sin alteraciones estructurales/funcionales significativas / trastorno de motilidad sospechado / estenosis / anillo / divertículo / hernia hiatal / fuga / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Manometría, endoscopia o pH-impedanciometría según pregunta clínica. Si hay aspiración significativa, considerar evaluación de deglución orofaríngea específica; no sustituirla por esofagograma."
-      }
-    },
+    "description": "Estudio fluoroscópico del esófago con contraste único para evaluar anatomía, tránsito y motilidad; puede utilizar contraste hidrosoluble cuando se sospecha fuga/perforación o el contexto posoperatorio lo requiere.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfagia sólida/líquida/odinofagia/reflujo/sospecha de fuga/otra]; contraste [bario/hidrosoluble] y técnica [simple/doble]; posiciones [ ]; degluciones observadas y registro fluoroscópico/vídeo [ ]; tableta/bolo sólido [si indicado y administrado]; maniobras de reflujo [si realizadas].",
+        "placeholder": "Indicación [disfagia sólida/líquida, odinofagia, sospecha de trastorno motor, fuga posquirúrgica u otra]. Contraste [bario de baja densidad / hidrosoluble si sospecha de fuga o indicación específica]; registrar posiciones, degluciones, observación fluoroscópica/vídeo y evaluación de motilidad. Para motilidad, realizar degluciones individuales en posición prona/RAO según tolerancia y riesgo de aspiración; valorar vaciamiento en posición erecta. Tableta/bolo sólido solo si está indicado y es seguro. No administrar agente efervescente ni describir técnica de doble contraste si no se realizó.",
         "order": 0
       },
       {
@@ -2262,7 +2245,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Faringe y esófago cervical solo si incluidos; trayecto, calibre, distensibilidad y mucosa esofágica; peristalsis y aclaramiento; unión gastroesofágica y hiato; estenosis, anillos, divertículos, membranas, defectos de repleción, hernia, fuga o aspiración [ ]. Reflujo gastroesofágico solo si observado durante el protocolo; correlacionar con síntomas reportados. Documentar limitaciones.",
+        "placeholder": "Evaluar trayecto, calibre, distensibilidad y mucosa del esófago durante distensión y, cuando proceda, relieve mucoso; motilidad, peristalsis, aclaramiento y vaciamiento; unión gastroesofágica/hiato; estenosis, anillos, divertículos, membranas, defectos de repleción, hernia, fuga o aspiración [ ]. Reflujo solo si observado durante el protocolo. Documentar segmentos no evaluados y limitaciones. Si se observa aspiración significativa, considerar finalizar y recomendar estudio específico de deglución según contexto.",
         "order": 1
       },
       {
@@ -2270,7 +2253,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esofagograma: [sin alteraciones estructurales/funcionales significativas / trastorno de motilidad sospechado / estenosis / anillo / divertículo / hernia hiatal / fuga / estudio limitado].",
+        "placeholder": "Esofagograma de contraste único: [hallazgos estructurales / alteración de motilidad / estenosis o anillo / divertículo / hernia / fuga demostrada / estudio limitado]. Precisar si la evaluación de motilidad fue diagnóstica.",
         "order": 2
       },
       {
@@ -2278,7 +2261,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Manometría, endoscopia o pH-impedanciometría según pregunta clínica. Si hay aspiración significativa, considerar evaluación de deglución orofaríngea específica; no sustituirla por esofagograma.",
+        "placeholder": "Correlacionar con clínica y endoscopia/manometría según pregunta. Si la pregunta es disfagia orofaríngea, el estudio de elección puede ser videofluoroscopia de deglución modificada, no sustituida por el esofagograma. No recomendar pH-impedanciometría, endoscopia o tratamiento de forma automática.",
         "order": 3
       }
     ],
@@ -2287,6 +2270,54 @@
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "export_fallback"
+  },
+  {
+    "name": "Esofagograma Bifásico (Doble Contraste)",
+    "modality": "CR",
+    "id": "eeed4092-ac2f-4927-b951-33daf66dbb1b",
+    "body_part": "ESÓFAGO",
+    "version": "1.0",
+    "description": "Estudio fluoroscópico bifásico con fase de contraste único y doble contraste (bario de alta densidad más agente efervescente) para evaluación de mucosa esofágica; requiere cooperación y tolerancia del paciente.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [disfagia retroesternal, sospecha de esofagitis/lesión mucosa, anillo/estenosis u otra]. Confirmar capacidad de cooperación y riesgo de aspiración. Registrar fase de contraste único y fase de doble contraste; agente efervescente y bario de alta densidad según protocolo, posiciones y proyecciones. Observar motilidad en fase de contraste único y recubrimiento mucoso/distensión en fase de doble contraste. En disfagia líquida o sospecha de acalasia, valorar comenzar con deglución de bario de baja densidad antes del agente efervescente/alta densidad. No utilizar doble contraste si no es tolerado o está contraindicado; en sospecha de fuga utilizar inicialmente contraste hidrosoluble y protocolo de contraste único.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir recubrimiento mucoso y distensión esofágica, irregularidad, erosiones/úlceras, defectos de repleción, estenosis, anillos, divertículos, hernia y unión gastroesofágica. Integrar motilidad y vaciamiento observados en la fase de contraste único. Registrar segmentos no recubiertos, espasmo, superposición, aspiración, limitaciones y tolerancia. No afirmar mucosa normal en segmentos con recubrimiento insuficiente.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Esofagograma bifásico: [sin alteración mucosa/estructural significativa / irregularidad mucosa / úlcera o placa / anillo o estenosis / hernia / trastorno motor observado / estudio limitado]. Precisar calidad de recubrimiento y distensión.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con endoscopia u otras pruebas según hallazgos. Si el paciente no tolera el doble contraste, utilizar/considerar esofagograma de contraste único. Para disfagia orofaríngea, solicitar evaluación de deglución modificada cuando esté indicada. No indicar endoscopia, manometría ni tratamiento automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   },
   {
     "name": "Radiografía de Extremidad para Longitud (Escaneograma)",
