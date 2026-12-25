@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 120 (separación de procedimientos biliares percutáneos).
+Última actualización: Tanda 121 (separación de procedimientos biliares percutáneos).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **417**, todas activas.
-- Distribución actualizada: CR 116; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
+- Plantillas oficiales distribuidas: **418**, todas activas.
+- Distribución actualizada: CR 117; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **417**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **417**.
+- UUID únicos: **418**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **418**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 417 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 417 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 418 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 121: se separa la proyección axial patelofemoral/rótula de la serie estándar de rodilla, creando plantilla específica lateral + axial de rótula. La plantilla de rodilla conserva AP/lateral y túnel intercondíleo opcional; la axial patelofemoral deja de ser una opción dentro de la misma. Cotejo con ACR Practice Parameter for Radiography of the Extremities. +1 plantilla CR.
+
 
 - Tanda 120: auditoría de diez plantillas de miembro superior. Se corrigen proyecciones mínimas de mano, muñeca y dedos (PA, oblicua y lateral), se limita la serie de codo a AP/lateral con vistas adicionales según indicación, se aclara mínimo de dos vistas de hombro, y se corrige la confusión entre articulaciones AC y SC: Serendipity pertenece a SC, no a AC; se añade como vista selectiva en la plantilla esternoclavicular y se indica TC ante sospecha de luxación. Prueba de no regresión; sin cambio en conteo.
 
@@ -92,9 +95,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 417 definiciones, 417 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 418 definiciones, 418 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 417 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 418 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
