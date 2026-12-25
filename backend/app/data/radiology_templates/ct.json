@@ -946,12 +946,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TC de Macizo Facial y/o Órbitas",
+    "name": "TC Maxilofacial sin Contraste (Trauma / Fractura)",
     "modality": "CT",
     "id": "39006ba9-430a-4231-bf07-73255a8b3ab9",
-    "body_part": "CRÁNEO",
+    "body_part": "MACIZO FACIAL",
     "version": "1.0",
-    "description": "TC de macizo facial, órbitas o ambos según solicitud; el informe delimita el territorio adquirido y no precarga hallazgos normales de órbitas o senos.",
+    "description": "TC dedicada de macizo facial sin contraste IV para trauma óseo y sospecha de fractura facial. La órbita solo se describe en la medida en que esté incluida; no sustituye un protocolo orbitario dedicado.",
     "defaults": {},
     "sections": [
       {
@@ -959,7 +959,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Territorio [macizo facial/órbitas/ambos]; contraste IV [sí/no e indicación]; cortes finos y reconstrucciones multiplanares [ ]; ventanas ósea y de partes blandas [ ]; cobertura [ ]; artefactos/limitaciones [ ].",
+        "placeholder": "TC multidetector de macizo facial sin contraste IV, con cortes finos y reconstrucciones multiplanares en planos axial, coronal y sagital; incluir desde frontal hasta mandíbula según mecanismo y sospecha clínica. Registrar cobertura, artefactos dentales, movimiento y limitaciones. No añadir contraste para la evaluación inicial rutinaria de fractura facial.",
         "order": 0
       },
       {
@@ -967,7 +967,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Huesos faciales por región [frontal, nasales, maxilares, cigomas, paredes orbitarias, mandíbula]; fractura [sitio, desplazamiento, conminución]; órbitas: globo [ ], músculos extraoculares [ ], nervio óptico [ ], grasa intra/extraconal [ ], hematoma [ ]; seno/hemoseno [solo si incluido]; conductos/forámenes [ ]; cuerpo extraño [ ]; tejidos blandos [ ]; limitaciones [ ]. No declarar normales estructuras fuera del campo.",
+        "placeholder": "Describir por separado huesos nasales, frontal, paredes y rebordes orbitarios incluidos, cigomas/arcos cigomáticos, maxilares, procesos pterigoideos, mandíbula y articulaciones temporomandibulares cuando estén en campo. Para cada fractura: localización, desplazamiento, conminución, extensión articular, escalón y compromiso de conductos/forámenes. Evaluar senos y hemoseno, tejidos blandos y cuerpos extraños radiopacos. No afirmar normalidad de estructuras fuera de cobertura.",
         "order": 1
       },
       {
@@ -975,7 +975,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fracturas y lesiones faciales/orbitarias [ ]; compromiso de contenido orbitario [ ]; complicaciones [ ]; limitaciones [ ]. Clasificación Le Fort/NOE solo si se cumplen los criterios anatómicos y se especifica.",
+        "placeholder": "TC maxilofacial: [sin fractura facial aguda identificable / fractura(s) en ... con ... / lesión ósea focal / estudio limitado]. Clasificar Le Fort, NOE u otro patrón solo cuando se cumplan criterios anatómicos y se describa la extensión.",
         "order": 2
       },
       {
@@ -983,7 +983,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración oftalmológica/maxilofacial. Sugerir valoración urgente solo ante hallazgos que la justifiquen (p. ej., atrapamiento, lesión del globo, hematoma orbitario con compromiso); no añadir recomendaciones automáticas.",
+        "placeholder": "Correlacionar con exploración maxilofacial y ocular según territorio. Si la sospecha se limita a órbita, preferir TC orbitaria dedicada; si hay sospecha de lesión intracraneal, solicitar protocolo de cráneo separado. No añadir recomendaciones automáticas.",
         "order": 3
       }
     ],
@@ -1059,12 +1059,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Órbitas y Macizo Facial con Contraste (Infección / Masa)",
+    "name": "TC Maxilofacial con Contraste IV (Infección / Masa)",
     "modality": "CT",
     "id": "a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1",
-    "body_part": "CRÁNEO/FACIAL",
+    "body_part": "MACIZO FACIAL",
     "version": "1.0",
-    "description": "Estudio contrastado de órbitas y macizo facial para infección, masa o extensión de tejidos blandos; distinto de trauma óseo.",
+    "description": "TC contrastada del macizo facial para infección, colección, masa o extensión de tejidos blandos faciales/dentales; no es el protocolo inicial de trauma óseo.",
     "defaults": {},
     "sections": [
       {
@@ -1072,7 +1072,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de macizo facial y órbitas con fase simple y fase contrastada (contraste yodado 60-90 s) según sospecha de infección orbitaria, masa o trauma con compromiso vascular; cortes de 0,6-1 mm, MPR axiales, coronales y sagitales, ventana ósea y de partes blandas; 3D si planificación quirúrgica.",
+        "placeholder": "TC multidetector de macizo facial con contraste yodado IV, fase postcontraste adaptada a la pregunta clínica; cortes finos y reconstrucciones multiplanares. Registrar cobertura desde región frontal/maxilar hasta mandíbula según sospecha, fase adquirida, calidad de realce, artefactos dentales y limitaciones. No añadir fase simple de rutina si no está indicada.",
         "order": 0
       },
       {
@@ -1080,7 +1080,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Órbitas con [celulitis preseptal / celulitis orbitaria con realce de grasa, proptosis y engrosamiento del recto medial / absceso subperióstico ... mm / masa orbitaria extraconal con realce homogéneo ... / linfoma orbitario / glioma del nervio óptico]. Senos etmoidales y maxilares [con velamiento y erosión de la lámina papirácea / aireados]. Globos oculares con [exoftalmos ... mm / esclera engrosada / colección]. Seno cavernoso [sin trombosis / trombosis con defecto de repleción]. No extensión intracraneana [o absceso epidural frontal]. Hueso facial sin fractura.",
+        "placeholder": "Describir compartimentos faciales y espacios profundos incluidos; foco odontógeno/dentario, tejidos blandos, celulitis, flemón, colección con realce periférico, gas, extensión a espacios masticador, bucal, submandibular, sublingual y parafaríngeo según cobertura. Evaluar senos paranasales, erosión ósea y extensión orbitaria solo si están incluidos. Precisar dimensiones y relaciones anatómicas de masas/colecciones; no declarar ausencia de extensión fuera del campo.",
         "order": 1
       },
       {
@@ -1088,7 +1088,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de macizo facial y órbitas con celulitis orbitaria ... y absceso subperióstico / masa orbitaria ... / sinusitis complicada / sin procesos infiltrativos]. [Estadio de Chandler si infección orbitaria].",
+        "placeholder": "TC maxilofacial contrastada: [celulitis/flemón sin colección organizada / absceso en ... de ... mm / masa en ... / extensión a ... / estudio limitado]. Señalar origen probable y complicaciones demostradas; diferenciar hallazgos no concluyentes.",
         "order": 2
       },
       {
@@ -1096,7 +1096,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con exploración odontológica, ORL o maxilofacial. Si el proceso se limita a órbita, utilizar TC de órbitas con contraste; si se sospecha extensión intracraneal, considerar RM según contexto. Valoración urgente solo ante complicaciones demostradas.",
         "order": 3
       }
     ],
@@ -3191,6 +3191,102 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "TC de Órbitas sin Contraste (Trauma / Cuerpo Extraño)",
+    "modality": "CT",
+    "id": "f1a0c003-0001-4000-8000-000000000003",
+    "body_part": "ÓRBITAS",
+    "version": "1.0",
+    "description": "TC dedicada de órbitas sin contraste para trauma orbitario, fractura, cuerpo extraño radiopaco o lesión ósea; el campo limitado no sustituye TC maxilofacial si se sospechan lesiones faciales adicionales.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TC de órbitas sin contraste IV, cortes finos con reconstrucciones axiales, coronales y sagitales en ventanas ósea y de partes blandas. Registrar lateralidad/síntoma, cobertura, artefactos y limitaciones. En trauma directo orbitario puede ser suficiente el campo orbitario; ampliar a TC maxilofacial si el mecanismo o la exploración sugieren lesiones faciales adicionales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Globos oculares: contorno, posición, cristalino y contenido visible [ ]; paredes orbitarias y canal óptico [fractura, desplazamiento, fragmentos]; músculos extraoculares [integridad, atrapamiento]; nervios ópticos [solo si evaluables]; grasa intra/extraconal [ ]; hematoma retrobulbar/subperióstico [ ]; cuerpo extraño radiopaco [localización]; enfisema orbitario [ ]. Describir lado, dimensiones y efecto de masa. No excluir lesión de tejidos blandos no evaluables ni extensión facial fuera del campo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TC de órbitas: [sin lesión ósea aguda ni complicación orbitaria identificable / fractura de ... / cuerpo extraño ... / hematoma ... / atrapamiento ... / estudio limitado]. Indicar lado, extensión y compromiso del contenido orbitario.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Ante atrapamiento muscular, lesión del globo, hematoma retrobulbar con compromiso o lesión del canal óptico, comunicar según circuito urgente. Si se sospechan lesiones maxilares/mandibulares/nasales adicionales, completar con TC maxilofacial; no inferir lesiones intracraneales.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "TC de Órbitas con Contraste IV (Celulitis / Absceso / Masa)",
+    "modality": "CT",
+    "id": "f1a0c003-0001-4000-8000-000000000004",
+    "body_part": "ÓRBITAS",
+    "version": "1.0",
+    "description": "TC contrastada dedicada a infección/inflamación orbitaria o masa; elige TC maxilofacial si el foco o extensión probable rebasa el campo orbitario.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TC de órbitas con contraste yodado IV, adquisición postcontraste en fase adecuada a la sospecha de infección/inflamación o masa; cortes finos y reconstrucciones multiplanares. Registrar cobertura, calidad de realce, artefactos y limitaciones. No realizar fases pre y postcontraste de rutina si no existe indicación específica.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Compartimentos preseptal, postseptal, intraconal y extraconal; grasa orbitaria, músculos extraoculares, glándula lagrimal, nervios ópticos y ápice orbitario [según evaluabilidad]. Describir celulitis/flemón, colección/absceso con dimensiones y realce periférico, masa y patrón de realce, proptosis, erosión ósea y extensión a senos adyacentes. Valorar vena oftálmica superior y seno cavernoso solo si la cobertura y opacificación permiten hacerlo. No declarar ausencia de extensión fuera del campo.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "TC de órbitas contrastada: [sin signos de infección orbitaria / celulitis preseptal / celulitis postseptal / absceso ... / masa ... / estudio limitado]. Precisar lado, compartimento, extensión y complicaciones demostradas.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Si el origen o extensión incluye maxilar, dentición o espacios faciales fuera del campo orbitario, completar con TC maxilofacial contrastada. Considerar RM para mejor caracterización de tejidos blandos o extensión intracraneal según contexto. Comunicar de inmediato absceso, compromiso del ápice o trombosis venosa sospechada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   }
 ]
