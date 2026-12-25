@@ -2752,3 +2752,33 @@ def test_tanda_202_breast_mammography_ductography_and_biopsy_templates_are_disti
     assert "paciente asintomática" in screening and "bi-rads 0" in screening
     assert "cnb" in cnb and "no vab" in cnb and "concordancia radiológico-patológica" in cnb
     assert "mastectomía total" in post and "cirugía conservadora" in post
+
+
+def test_tanda_203_cem_diagnostic_views_implants_and_vacuum_biopsy_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mg"}
+    ids = [
+        "3240b4b3-7ff7-4b4d-b207-05443a62fd54",
+        "b13072d2-9142-4a21-b85f-617b2d464c1c",
+        "91d25915-31ab-4fbe-a454-c6e96bc172f8",
+        "485008db-5b8a-4f75-bd95-aa9143dbf645",
+        "16d138f0-9773-4eee-9146-45b87bf8e2e7",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    vab = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    diagnostic = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    cem = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    views = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    eklund = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "vab" in vab and "concordancia" in vab and "calcificaciones" in vab
+    assert "bi-rads final" in diagnostic and "síntoma" in diagnostic
+    assert "recombinadas" in cem and "contraste yodado" in cem and "baja energía" in cem
+    assert "adicionales" in views and "examen diagnóstico" in views
+    assert "eklund" in eklund and "no es protocolo específico de rotura" in eklund
