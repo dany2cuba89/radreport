@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 161 (segunda pasada semántica de tres protocolos NM).
+Última actualización: Tanda 162 (2026-12-25). Segunda pasada semántica: 34/425; pendientes: 391/425. NM: 26/37 completadas; 11/37 pendientes.
 
 ## Estado global verificado desde los ocho JSON
 
@@ -227,3 +227,11 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - NM: **23/37** completadas y **14/37** pendientes.
 - T161: leucocitos autólogos marcados, gammagrafía hepatoesplénica con sulfuro coloidal y ¹²³I-MIBG. Se armonizan ventanas ¹¹¹In/HMPAO y umbrales de leucocitos, adquisición reticuloendotelial y límites de defectos focales, preparación/fármacos interferentes y adquisición MIBG.
 - Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. La prueba T161 se añadió, pero no se declara ejecutada.
+
+
+### Actualización tras Tanda 162 (2026-12-25)
+- Segunda pasada semántica completa: **34/425**; pendientes: **391/425**.
+- NM: **26/37** completadas y **11/37** pendientes.
+- T162: rastreo corporal diagnóstico con ¹²³I/¹³¹I, administración terapéutica de ¹³¹I y terapia ¹⁷⁷Lu-DOTATATE. Se separan indicaciones y documentos de rastreo diagnóstico, terapia y rastreo posterapéutico; se incorporan selección por riesgo/respuesta, preparación TSH/yodo, verificación de embarazo/lactancia, dosimetría/actividad neta y radioprotección; para PRRT se precisan selección SSTR, controles analíticos, protección renal con lisina/arginina, secuencia de infusión y seguimiento hematológico/renal/hepático.
+- Fuentes: ATA 2025 DTC Management Guidelines (https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/); ATA 2025 Recommendations 35–38 y 49 (https://journals.sagepub.com/doi/10.1177/10507256251363120); NANETS/SNMMI Procedure Standard for ¹⁷⁷Lu-DOTATATE (https://pmc.ncbi.nlm.nih.gov/articles/PMC12079155/); FDA DailyMed LUTATHERA prescribing information (https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=72d1a024-00b7-418a-b36e-b2cb48f2ab55); EMA LUTATHERA product information (https://www.ema.europa.eu/en/documents/product-information/lutathera-epar-product-information_en.pdf).
+- Validación final independiente y aprobación clínica para liberación permanecen en **0/425**. La prueba T162 se añade, pero no se declara ejecutada. CI se comprobará sobre el nuevo HEAD.
