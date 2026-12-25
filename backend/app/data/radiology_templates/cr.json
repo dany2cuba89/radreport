@@ -4620,7 +4620,7 @@
     "id": "71ac5cd2-5930-44ea-9950-e36e7fab0131",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Plantilla estándar para Biopsia Percutánea (TAC/US/RMN guiada) - Órgano/Lesión",
+    "description": "Plantilla estándar para Biopsia Percutánea (TAC/US/RMN guiada) - Órgano/Lesión Retirada del selector en Tanda 74: duplicaba biopsia percutánea y tenía placeholders contaminados por procedimientos intervencionistas ajenos. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4673,7 +4673,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -4750,7 +4750,7 @@
     "id": "62b42387-6188-4bff-8ad9-91963ff73743",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Plantilla estándar para Drenaje Percutáneo (Absceso/Colección/Biliar/Nefrostomía/Toracostomía)",
+    "description": "Plantilla estándar para Drenaje Percutáneo (Absceso/Colección/Biliar/Nefrostomía/Toracostomía) Retirada del selector en Tanda 74: duplicaba drenaje percutáneo y tenía placeholders contaminados por procedimientos intervencionistas ajenos. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4803,7 +4803,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -4815,7 +4815,7 @@
     "id": "61824315-e8ff-4483-ae3f-f75b7cc4784d",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Informe de procedimiento percutáneo guiado por imagen",
+    "description": "Informe de procedimiento percutáneo guiado por imagen Retirada del selector en Tanda 74: mezclaba biopsia, drenaje, angiografía, embolización, TACE/TARE, ablación, vertebro/cifoplastia, stent y TIPS. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4868,7 +4868,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -4880,7 +4880,7 @@
     "id": "26064e18-c633-4ff7-948b-80a52a31df08",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Procedimientos vasculares/oncológicos/vertebrales intervencionistas",
+    "description": "Procedimientos vasculares/oncológicos/vertebrales intervencionistas Retirada del selector en Tanda 74: mezclaba procedimientos vasculares, oncológicos y vertebrales. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4933,7 +4933,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -4945,7 +4945,7 @@
     "id": "0585599f-085f-4256-9035-8842e2db93b1",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Plantilla estándar para Procedimientos Vasculares (Angioplastia, Stent, Embolización, TACE, TARE, Ablación)",
+    "description": "Plantilla estándar para Procedimientos Vasculares (Angioplastia, Stent, Embolización, TACE, TARE, Ablación) Retirada del selector en Tanda 74: mezclaba angioplastia, stent, embolización, TACE/TARE y ablación. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -4998,35 +4998,35 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "export_fallback"
   },
   {
-    "name": "TIPS (Shunt Portosistémico Transyugular)",
+    "name": "Creación o revisión de TIPS (Derivación Portosistémica Intrahepática Transyugular)",
     "modality": "CR",
     "id": "55956787-9dea-43f5-b29f-2cf33663a1af",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Plantilla estándar para TIPS (Shunt Portosistémico Transyugular)",
+    "description": "Procedimiento endovascular transyugular para creación o revisión de derivación portosistémica intrahepática.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica. Cateterización de vena hepática [ ]; venografía inicial y medición de presiones portales/sistémicas según protocolo. Punción portal transhepática; trayecto intrahepático; stent cubierto [tipo/diámetro/longitud]; angioplastia [si realizada]. Registrar radiación y contraste cuando disponibles."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Procedimiento: [Angio diagnóstica / Embolización (partículas/coils/glue/Onco) / TACE (doxorrubicina+lipiodol+embolización) / TARE (Y-90 microsferas) / Ablación RFA/MWA/Crio (tumor hepático/renal/pulmonar/hueso) / Vertebroplastia/Cifoplastia (cemento PMMA) / Stent vascular/biliar/uretral / TIPS (shunt portosistémico) / Dilatación]. Acceso: [femoral/radial/yugular/hepática]. Material: [catéteres, microcatéteres, guías, dispositivos]. Contrastación: [volumen, tipo]. Complicaciones: [ninguna / hematoma acceso / trombosis/embolismo no diana / isquemia / fístula / sangrado - grado]. Resultado técnico: [exitoso / parcial / fallido]."
+        "text": "Indicación [hemorragia variceal/ascitis refractaria/otras]. Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto y posición del stent desde vena hepática hasta rama portal. Flujo y opacificación intrahepática. Presión portal y presión venosa sistémica antes/después; gradiente portosistémico calculado [mmHg]. Embolización concomitante [sí/no y territorio]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Procedimiento intervencionista: [Exitoso / Complicación: X]. Control imagen post-procedimiento."
+        "text": "TIPS [creado/revisado/no completado]. Gradiente portosistémico pre [ ] y post [ ] mmHg; cambio [ ]. Flujo y permeabilidad angiográfica final [ ]. Complicaciones [ninguna/hemorragia/lesión vascular/hemobilia u otra]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Control imagen 24-48h / 1-3 meses (TACE/TARE/ablación - respuesta RECIST/mRECIST). Marcadores tumorales. Re-tratamiento si residual."
+        "text": "Vigilancia Doppler según protocolo institucional y situación clínica; documentar fecha basal y comparar velocidades/flujo. Seguimiento por hepatología. No inferir gradiente ni función del shunt a partir de una sola velocidad Doppler ni indicar revisión por umbrales aislados."
       }
     },
     "sections": [
@@ -5035,7 +5035,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica. Cateterización de vena hepática [ ]; venografía inicial y medición de presiones portales/sistémicas según protocolo. Punción portal transhepática; trayecto intrahepático; stent cubierto [tipo/diámetro/longitud]; angioplastia [si realizada]. Registrar radiación y contraste cuando disponibles.",
         "order": 0
       },
       {
@@ -5043,7 +5043,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento: [Angio diagnóstica / Embolización (partículas/coils/glue/Onco) / TACE (doxorrubicina+lipiodol+embolización) / TARE (Y-90 microsferas) / Ablación RFA/MWA/Crio (tumor hepático/renal/pulmonar/hueso) / Vertebroplastia/Cifoplastia (cemento PMMA) / Stent vascular/biliar/uretral / TIPS (shunt portosistémico) / Dilatación]. Acceso: [femoral/radial/yugular/hepática]. Material: [catéteres, microcatéteres, guías, dispositivos]. Contrastación: [volumen, tipo]. Complicaciones: [ninguna / hematoma acceso / trombosis/embolismo no diana / isquemia / fístula / sangrado - grado]. Resultado técnico: [exitoso / parcial / fallido].",
+        "placeholder": "Indicación [hemorragia variceal/ascitis refractaria/otras]. Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto y posición del stent desde vena hepática hasta rama portal. Flujo y opacificación intrahepática. Presión portal y presión venosa sistémica antes/después; gradiente portosistémico calculado [mmHg]. Embolización concomitante [sí/no y territorio].",
         "order": 1
       },
       {
@@ -5051,7 +5051,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento intervencionista: [Exitoso / Complicación: X]. Control imagen post-procedimiento.",
+        "placeholder": "TIPS [creado/revisado/no completado]. Gradiente portosistémico pre [ ] y post [ ] mmHg; cambio [ ]. Flujo y permeabilidad angiográfica final [ ]. Complicaciones [ninguna/hemorragia/lesión vascular/hemobilia u otra].",
         "order": 2
       },
       {
@@ -5059,7 +5059,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control imagen 24-48h / 1-3 meses (TACE/TARE/ablación - respuesta RECIST/mRECIST). Marcadores tumorales. Re-tratamiento si residual.",
+        "placeholder": "Vigilancia Doppler según protocolo institucional y situación clínica; documentar fecha basal y comparar velocidades/flujo. Seguimiento por hepatología. No inferir gradiente ni función del shunt a partir de una sola velocidad Doppler ni indicar revisión por umbrales aislados.",
         "order": 3
       }
     ],
@@ -5070,28 +5070,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Vertebroplastia / Cifoplastia",
+    "name": "Vertebroplastia o Cifoplastia Percutánea",
     "modality": "CR",
     "id": "14bfec3a-c0c6-4265-b878-571b09ca8784",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Plantilla estándar para Vertebroplastia / Cifoplastia",
+    "description": "Aumento vertebral percutáneo con cemento bajo guía fluoroscópica o por TC.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s) y cánula(s) [ ]; balón de cifoplastia [sí/no, presión/volumen si registrado]; cemento [tipo/viscosidad/volumen por nivel]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Procedimiento: [Angio diagnóstica / Embolización (partículas/coils/glue/Onco) / TACE (doxorrubicina+lipiodol+embolización) / TARE (Y-90 microsferas) / Ablación RFA/MWA/Crio (tumor hepático/renal/pulmonar/hueso) / Vertebroplastia/Cifoplastia (cemento PMMA) / Stent vascular/biliar/uretral / TIPS (shunt portosistémico) / Dilatación]. Acceso: [femoral/radial/yugular/hepática]. Material: [catéteres, microcatéteres, guías, dispositivos]. Contrastación: [volumen, tipo]. Complicaciones: [ninguna / hematoma acceso / trombosis/embolismo no diana / isquemia / fístula / sangrado - grado]. Resultado técnico: [exitoso / parcial / fallido]."
+        "text": "Morfología y altura vertebral tratada; posición de las cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Procedimiento intervencionista: [Exitoso / Complicación: X]. Control imagen post-procedimiento."
+        "text": "Vertebroplastia/cifoplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Control imagen 24-48h / 1-3 meses (TACE/TARE/ablación - respuesta RECIST/mRECIST). Marcadores tumorales. Re-tratamiento si residual."
+        "text": "Vigilancia clínica neurológica y del dolor; instrucciones postprocedimiento según protocolo local. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente."
       }
     },
     "sections": [
@@ -5100,7 +5100,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s) y cánula(s) [ ]; balón de cifoplastia [sí/no, presión/volumen si registrado]; cemento [tipo/viscosidad/volumen por nivel].",
         "order": 0
       },
       {
@@ -5108,7 +5108,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento: [Angio diagnóstica / Embolización (partículas/coils/glue/Onco) / TACE (doxorrubicina+lipiodol+embolización) / TARE (Y-90 microsferas) / Ablación RFA/MWA/Crio (tumor hepático/renal/pulmonar/hueso) / Vertebroplastia/Cifoplastia (cemento PMMA) / Stent vascular/biliar/uretral / TIPS (shunt portosistémico) / Dilatación]. Acceso: [femoral/radial/yugular/hepática]. Material: [catéteres, microcatéteres, guías, dispositivos]. Contrastación: [volumen, tipo]. Complicaciones: [ninguna / hematoma acceso / trombosis/embolismo no diana / isquemia / fístula / sangrado - grado]. Resultado técnico: [exitoso / parcial / fallido].",
+        "placeholder": "Morfología y altura vertebral tratada; posición de las cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones.",
         "order": 1
       },
       {
@@ -5116,7 +5116,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento intervencionista: [Exitoso / Complicación: X]. Control imagen post-procedimiento.",
+        "placeholder": "Vertebroplastia/cifoplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ].",
         "order": 2
       },
       {
@@ -5124,7 +5124,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control imagen 24-48h / 1-3 meses (TACE/TARE/ablación - respuesta RECIST/mRECIST). Marcadores tumorales. Re-tratamiento si residual.",
+        "placeholder": "Vigilancia clínica neurológica y del dolor; instrucciones postprocedimiento según protocolo local. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente.",
         "order": 3
       }
     ],
@@ -7805,7 +7805,7 @@
     "id": "aa516e4e-a312-41d7-af1c-cfab75d0c57d",
     "body_part": "UTERO",
     "version": "1.0",
-    "description": "Permeabilidad tubárica / cavidad uterina",
+    "description": "Permeabilidad tubárica / cavidad uterina Retirada del selector en Tanda 74: mezclaba histerosalpingografía fluoroscópica con histerosonografía ecográfica. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -7858,7 +7858,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -9235,7 +9235,7 @@
     "id": "5482689e-ebdf-441b-8e88-ebffda950b3e",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Plantilla estándar para Colangiografía (Endoscópica CPRE / Percutánea / Transoperatoria)",
+    "description": "Plantilla estándar para Colangiografía (Endoscópica CPRE / Percutánea / Transoperatoria) Retirada del selector en Tanda 74: mezclaba rutas endoscópica, percutánea e intraoperatoria de colangiografía. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9288,7 +9288,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -9300,7 +9300,7 @@
     "id": "53dd4f68-a4ed-4098-b66c-a8fe6a86ca66",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Estudio de vías biliares",
+    "description": "Estudio de vías biliares Retirada del selector en Tanda 74: mezclaba rutas endoscópica, percutánea e intraoperatoria de colangiografía. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9353,7 +9353,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -9365,7 +9365,7 @@
     "id": "99ca97e4-acaa-4d94-aa58-92d40e6e2c0c",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Estudio de vías biliares",
+    "description": "Estudio de vías biliares Retirada del selector en Tanda 74: mezclaba rutas percutánea, por catéter-T, intraoperatoria y endoscópica. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9418,7 +9418,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -10138,5 +10138,200 @@
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "template_data"
+  },
+  {
+    "name": "Colangiopancreatografía Retrógrada Endoscópica (CPRE)",
+    "modality": "CR",
+    "id": "7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45",
+    "body_part": "VÍAS BILIARES Y PANCREÁTICAS",
+    "version": "1.0",
+    "description": "Procedimiento endoscópico con canulación e inyección retrógrada de contraste bajo fluoroscopia.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Endoscopio hasta segunda porción duodenal; papila [nativa/postesfinterotomía/alterada]. Canulación [selectiva/difícil]; conducto opacificado [colédoco/hepático/pancreático]. Contraste [tipo/volumen si registrado]; fluoroscopia y proyecciones [ ]. Intervenciones asociadas [esfinterotomía/dilatación/extracción de cálculos/biopsia o cepillado/stent/drenaje]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Árbol biliar opacificado [segmentos]; calibre y contorno; defectos de repleción [número/tamaño/localización]; estenosis [nivel/longitud]; fuga [sitio]; drenaje hacia duodeno. Conducto pancreático solo si fue canulado/opacificado. Documentar llenado incompleto y segmentos no visualizados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "CPRE: [colangiograma sin alteraciones / coledocolitiasis / estenosis / fuga / otra]. Intervención efectuada [ ]. Drenaje final [adecuado/limitado/no logrado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilancia pos-CPRE según protocolo por pancreatitis, sangrado, perforación o colangitis. Correlacionar con resultados de muestras. No asumir éxito terapéutico por la sola opacificación."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Endoscopio hasta segunda porción duodenal; papila [nativa/postesfinterotomía/alterada]. Canulación [selectiva/difícil]; conducto opacificado [colédoco/hepático/pancreático]. Contraste [tipo/volumen si registrado]; fluoroscopia y proyecciones [ ]. Intervenciones asociadas [esfinterotomía/dilatación/extracción de cálculos/biopsia o cepillado/stent/drenaje].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Árbol biliar opacificado [segmentos]; calibre y contorno; defectos de repleción [número/tamaño/localización]; estenosis [nivel/longitud]; fuga [sitio]; drenaje hacia duodeno. Conducto pancreático solo si fue canulado/opacificado. Documentar llenado incompleto y segmentos no visualizados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "CPRE: [colangiograma sin alteraciones / coledocolitiasis / estenosis / fuga / otra]. Intervención efectuada [ ]. Drenaje final [adecuado/limitado/no logrado].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Vigilancia pos-CPRE según protocolo por pancreatitis, sangrado, perforación o colangitis. Correlacionar con resultados de muestras. No asumir éxito terapéutico por la sola opacificación.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Colangiografía Transhepática Percutánea (PTC) y Evaluación de Drenaje Biliar",
+    "modality": "CR",
+    "id": "8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56",
+    "body_part": "VÍAS BILIARES",
+    "version": "1.0",
+    "description": "Opacificación percutánea transhepática de conductos biliares, con o sin drenaje/intervención.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso transhepático [derecho/izquierdo/segmento]; guía [ecografía/fluoroscopia]; conducto puncturado [ ]; contraste inyectado [tipo/volumen]; proyecciones [ ]. Catéter/guía [tipo/calibre/posición]. Procedimientos asociados [drenaje externo/interno-externo/angioplastia/stent/extracción de cálculo/recambio]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Conductos intrahepáticos opacificados por segmento y lateralidad; nivel y longitud de obstrucción; paso de contraste al colédoco/duodeno; fuga biliar [sitio]; comunicación entre sistemas [ ]; drenaje de segmentos aislados [ ]. Catéter previo: posición, permeabilidad y trayecto. Documentar ramas no opacificadas."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Colangiografía transhepática: [anatomía sin obstrucción / obstrucción a nivel... / fuga / estenosis / litiasis]. Drenaje [externo/interno-externo/no colocado] y resultado técnico [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Cuidados y plan del catéter según protocolo de radiología intervencionista; registrar débito y signos de infección/obstrucción. Seguimiento clínico y de laboratorio. No asumir que colangiografía diagnóstica equivale a drenaje exitoso."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso transhepático [derecho/izquierdo/segmento]; guía [ecografía/fluoroscopia]; conducto puncturado [ ]; contraste inyectado [tipo/volumen]; proyecciones [ ]. Catéter/guía [tipo/calibre/posición]. Procedimientos asociados [drenaje externo/interno-externo/angioplastia/stent/extracción de cálculo/recambio].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Conductos intrahepáticos opacificados por segmento y lateralidad; nivel y longitud de obstrucción; paso de contraste al colédoco/duodeno; fuga biliar [sitio]; comunicación entre sistemas [ ]; drenaje de segmentos aislados [ ]. Catéter previo: posición, permeabilidad y trayecto. Documentar ramas no opacificadas.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colangiografía transhepática: [anatomía sin obstrucción / obstrucción a nivel... / fuga / estenosis / litiasis]. Drenaje [externo/interno-externo/no colocado] y resultado técnico [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Cuidados y plan del catéter según protocolo de radiología intervencionista; registrar débito y signos de infección/obstrucción. Seguimiento clínico y de laboratorio. No asumir que colangiografía diagnóstica equivale a drenaje exitoso.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Colangiografía Intraoperatoria",
+    "modality": "CR",
+    "id": "9c6a3eb4-7f85-4192-bc43-5e8a0b1c4d67",
+    "body_part": "VÍAS BILIARES",
+    "version": "1.0",
+    "description": "Opacificación fluoroscópica intraoperatoria del árbol biliar, habitualmente durante cirugía hepatobiliar.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Contexto quirúrgico [ ]; acceso al conducto cístico o vía biliar [ ]; catéter [ ]; inyección de contraste bajo fluoroscopia; proyecciones [ ]. Registrar exploración del colédoco u otra intervención concomitante."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Opacificación de conducto cístico, hepáticos derecho/izquierdo, hepático común y colédoco según visualización; defectos de repleción; calibre; paso de contraste al duodeno; fuga/extravasación; variantes anatómicas relevantes para cirugía. Señalar segmentos no visualizados o estudio limitado."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Colangiografía intraoperatoria: [sin defectos de repleción y paso duodenal / sospecha de coledocolitiasis / lesión o fuga / variante anatómica / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar hallazgos relevantes al equipo quirúrgico en el acto operatorio. La conducta de exploración, extracción o reparación corresponde al equipo tratante."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Contexto quirúrgico [ ]; acceso al conducto cístico o vía biliar [ ]; catéter [ ]; inyección de contraste bajo fluoroscopia; proyecciones [ ]. Registrar exploración del colédoco u otra intervención concomitante.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Opacificación de conducto cístico, hepáticos derecho/izquierdo, hepático común y colédoco según visualización; defectos de repleción; calibre; paso de contraste al duodeno; fuga/extravasación; variantes anatómicas relevantes para cirugía. Señalar segmentos no visualizados o estudio limitado.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colangiografía intraoperatoria: [sin defectos de repleción y paso duodenal / sospecha de coledocolitiasis / lesión o fuga / variante anatómica / estudio limitado].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar hallazgos relevantes al equipo quirúrgico en el acto operatorio. La conducta de exploración, extracción o reparación corresponde al equipo tratante.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   }
 ]
