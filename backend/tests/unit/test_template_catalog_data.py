@@ -243,7 +243,7 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     assert "drepanocitosis" in sickle["name"].lower()
     assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
     assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
-    assert "no identifica por sí solo su localización anatómica" in shunt["sections"][1]["placeholder"].lower()
+    assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
     assert all(not (section["default_text"] or "").strip() for item in (general, vasospasm, shunt, sickle) for section in item["sections"])
 
 
