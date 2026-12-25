@@ -2529,3 +2529,36 @@ La revisión de las dos plantillas densitométricas activas detectó una discord
 
 Se añade una prueba de catálogo que protege la distinción DXA central frente a VFA/TBS, la nomenclatura DXA y los límites de uso de TBS. La revisión de esta tanda no convierte la plantilla en una herramienta de diagnóstico automático ni sustituye la interpretación clínica.
 
+## Tanda 93 — eliminación de textos genéricos en radiografía y HSG
+
+La inspección directa de las plantillas activas encontró 11 registros con «Estudio realizado según protocolo estándar» y/o hallazgos normales preescritos que podían afirmar estructuras normales sin que el usuario documentara lo observado. Se reemplazaron técnica y hallazgos por campos anatómicos/procedimentales específicos, con vistas y estructuras condicionales a la adquisición real.
+
+### Plantillas actualizadas (CR)
+
+- `a33d93bb-071f-4b6d-8eff-664c4a616cee` — columna cervical: cobertura C1-T1, odontoides y unión cervicotorácica solo si evaluables; se evita que una serie incompleta descarte lesión.
+- `a181ce5d-6d27-41c5-8ed7-b95aba359fbf` — columna torácica: numeración, uniones, acuñamiento y niveles realmente incluidos.
+- `8abc3ff0-6958-4866-bcde-fccdd2f7c825` — columna lumbar: niveles, pars, facetas, listesis y vistas dinámicas solo si adquiridas.
+- `ee08946c-9d41-4c1e-a3ce-ffc64ddb46d8` — región lumbosacra: L4-S1 y sacroilíacas solo en campo visible.
+- `b47e3489-0a69-4e42-8573-ea5677b91db5` — costillas: lateralidad, arcos evaluados, proyecciones y radiografía de tórax asociada; no se extrapola a lado no estudiado.
+- `2bd7920e-6fa6-41a0-875e-12eeae8a3793` — HSG: exclusión de embarazo según protocolo, fase del ciclo, cavidad, trompas derecha/izquierda por separado, derrame peritoneal, obstrucción e intravasación; no se preasume permeabilidad.
+- `fba69f10-3f15-4a06-820d-fe12433d3819` — hombro: vistas efectivamente realizadas y alineación solo en proyecciones que la permiten; se elimina la afirmación automática de acromion tipo I/II y ausencia de calcificación.
+- `26fda4b0-73b4-45be-a0f7-ab87847abe5c` — pelvis AP: anillo pélvico y caderas por separado; se limitan conclusiones al campo.
+- `fe22a51e-7ad6-4e52-a79f-55f0b8df9410` — pie: vistas, carga y evaluación de Lisfranc/deformidad condicionadas a técnica real.
+- `5ca1e76b-86a2-40a0-b1b8-ab856a4dd474` — tobillo: mortaja, sindesmosis y mediciones solo si valorables; no se declara integridad ligamentaria por radiografía.
+- `ae073379-7025-4faa-8b12-c95ff93033bc` — KUB: calcificaciones radiopacas y limitaciones; se aclara que no excluye litiasis.
+
+### Fuentes externas cotejadas
+
+1. **ACR Practice Parameter for the Performance of Hysterosalpingography (revisado 2022).** HSG evalúa canal cervical, cavidad uterina, trompas y cavidad peritoneal durante la inyección transcervical de contraste bajo fluoroscopia; el documento también describe exclusión de embarazo, cautelas por infección/sangrado y riesgo de intravasación. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=139&ReleaseId=2
+2. **ACR–ASSR–SPR–SSR Practice Parameter for the Performance of Spine Radiography (revisado 2022).** Define vistas rutinarias y cobertura de columna cervical, torácica y lumbosacra, con vistas adicionales según indicación; destaca que la unión cervicotorácica debe evaluarse cuando sea necesario y que la imagen avanzada puede ser preferible ante sospecha de lesión medular/ligamentaria. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=152&ReleaseId=2
+3. **ACR–SPR–SSR Practice Parameter for Radiography of the Extremities.** Especifica las vistas habituales por región: hombro, pelvis, tobillo y pie; las vistas adicionales dependen del escenario clínico. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12
+4. **ACR Appropriateness Criteria — Chronic Shoulder Pain.** Describe combinaciones de AP interna/externa, Grashey, Y escapular y axilar; las vistas axilar/Y se añaden cuando existe pregunta de inestabilidad o luxación. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=241
+5. **ACR Appropriateness Criteria — Rib Fractures.** La radiografía de tórax suele ser apropiada en trauma menor limitado a costillas; las vistas dedicadas de costillas pueden ser apropiadas en escenarios seleccionados y no sustituyen la valoración de complicaciones torácicas. https://acsearch.acr.org/docs/69450/Narrative/
+6. **ACR Appropriateness Criteria — Acute Onset Flank Pain / Urolithiasis.** KUB puede mostrar cálculos radiopacos, pero no todos son visibles y flebolitos/calcificaciones vasculares pueden simularlos; la TC sin contraste es habitualmente la modalidad más apropiada en la sospecha inicial de cólico renal en adultos no embarazados. https://acsearch.acr.org/docs/69362/Narrative/
+
+### Pruebas añadidas
+
+Se añade una prueba que protege estos 11 UUID contra el retorno de técnica genérica y hallazgos normales automáticos, y exige que HSG describa ambas trompas, intravasación y exclusión de embarazo, y que KUB conserve su advertencia de sensibilidad limitada.
+
+**Límites:** las recomendaciones de ACR son parámetros de práctica y criterios de adecuación, no reglas rígidas ni certificación del protocolo de cada centro. La plantilla no debe imponer proyecciones, intervenciones ni conclusiones que no se hayan realizado o demostrado.
+
