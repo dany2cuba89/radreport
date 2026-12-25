@@ -3311,6 +3311,27 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 143 — Doppler transcraneal: separación de indicaciones (US)
+
+**Resultado:** se revisaron cinco protocolos con objetivos fisiológicos y criterios de interpretación distintos. Se mantienen independientes: (1) TCD hemodinámico general; (2) vigilancia seriada de vasoespasmo en hemorragia subaracnoidea aneurismática; (3) monitorización de señales microembólicas (HITS/MES); (4) detección funcional de shunt derecha-izquierda con microburbujas y maniobra provocadora; y (5) cribado pediátrico de riesgo de ictus en enfermedad falciforme.
+
+Se verifican estos límites clínicos en las cuatro secciones de cada plantilla:
+
+- El TCD hemodinámico general informa vasos, ventanas, profundidades y velocidades efectivamente muestreados; no se convierte en diagnóstico anatómico de estenosis ni incorpora contraste/maniobras de un estudio de shunt.
+- En vasoespasmo post-HSA se registra tendencia seriada y relación de Lindegaard cuando procede. La velocidad aislada no basta para diagnosticar vasoespasmo; el TCD no diagnostica por sí solo isquemia cerebral tardía (DCI). CTA/CTP/angiografía se consideran según clínica y discordancia, no como recomendación automática.
+- La monitorización de HITS/MES informa duración, vaso, ventana, calidad y revisión manual de señales automáticas. Un resultado negativo solo describe el periodo y territorio monitorizados; no excluye embolización fuera de ese muestreo.
+- El TCD con burbujas detecta y gradúa funcionalmente shunt derecha-izquierda, pero no localiza por sí solo el origen intracardíaco frente al intrapulmonar ni demuestra PFO anatómico. La ecocardiografía/TEE se reserva para caracterización anatómica cuando esté indicada.
+- En drepanocitosis pediátrica se documentan fenotipo, edad, transfusión/tratamiento y técnica (TCD no imagen frente a TCCD). Se distingue TAMMV de TAMX y se prohíbe sustituirlos por PSV o intercambiar umbrales entre técnicas; la categoría se remite al protocolo validado del centro y a la guía vigente.
+
+**Fuentes externas contrastadas:**
+1. AHA/ASA — *2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage*: TCD seriado es razonable para detectar vasoespasmo y ayudar a predecir DCI; CTA/CTP aportan evaluación complementaria en pacientes seleccionados. https://www.ahajournals.org/doi/10.1161/STR.0000000000000436
+2. ASH — *2020 Guidelines for Sickle Cell Disease: Prevention, Diagnosis, and Treatment of Cerebrovascular Disease*: criterios de cribado por TCD en niños con HbSS/HbSβ0; los umbrales difieren entre técnica no imagen y TCD con imagen, y no se debe basar la decisión en PSV. https://ashpublications.org/bloodadvances/article/4/8/1554/454384/American-Society-of-Hematology-2020-guidelines-for
+3. ACR — *Practice Parameter for the Performance of Transcranial Doppler Ultrasound*: alcance de los procedimientos TCD, monitorización de embolia, detección de shunt y requisitos de interpretación/documentación. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=160
+4. Alexandrov et al. — *Practice Standards for Transcranial Doppler (TCD) Ultrasound. Part II: Clinical Indications and Expected Outcomes*: indicaciones establecidas y diferenciación entre hemodinámica, vasoespasmo, embolia y shunt. https://pubmed.ncbi.nlm.nih.gov/20977531/
+5. *Standards in Neurosonology. Part II*: protocolo de detección de shunt derecha-izquierda, maniobra de Valsalva, graduación de señales y limitación anatómica del TCD. https://pmc.ncbi.nlm.nih.gov/articles/PMC4834370/
+
+**Resultado de contenido:** las cinco indicaciones quedan diferenciadas y se amplía la prueba de regresión para impedir que la monitorización microembólica se fusione con el estudio de shunt. Sin cambio en el conteo del catálogo. Esta revisión de plantillas no sustituye acreditación del laboratorio, control de calidad del equipo ni validación clínica local.
+
 ## Tanda 142 — Cardiología nuclear: perfusión, ERNA/MUGA, ATTR y viabilidad
 
 **Resultado:** cotejo de seis plantillas cardíacas NM contra guías de ASNC/SCMR/ESC:
