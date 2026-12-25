@@ -3726,7 +3726,7 @@ def test_tanda_234_pediatric_emergency_and_transplant_ultrasound_templates_are_c
     adnexal_text = " ".join(section["placeholder"] for section in adnexal["sections"]).lower()
     transplant_text = " ".join(section["placeholder"] for section in transplant["sections"]).lower()
     assert "piloroespasmo" in pylorus_text and "umbral aislado" in pylorus_text
-    assert "utd p1/p2/p3" in urinary_text and "nivel hiliar" in urinary_text
+    assert "utd [p1/p2/p3" in urinary_text and "nivel hiliar" in urinary_text
     assert "flujo arterial conservado no descarta torsión" in scrotal_text
     assert "irrigación dual" in adnexal_text and "signo del remolino" in adnexal_text
     assert "arterias múltiples" in transplant_text and "no diagnosticar rechazo por ri" in transplant_text
