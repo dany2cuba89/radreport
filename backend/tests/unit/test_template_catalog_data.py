@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 559
-    assert len(ids) == len(set(ids)) == 559
+    assert len(records) == 560
+    assert len(ids) == len(set(ids)) == 560
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -54,7 +54,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     inactive = [item for item in records if not item.get("is_active", True)]
 
     assert len(active) == 407
-    assert len(inactive) == 152
+    assert len(inactive) == 153
     assert len(active) + len(inactive) == len(records)
 
 
@@ -229,6 +229,31 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_104_separates_aortoiliac_angiography_from_lower_limb_runoff():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    retired = by_id["61e51638-b257-455e-8424-a521504e0296"]
+    aortoiliac = by_id["f1a0c005-0004-4000-8000-000000000001"]
+    runoff = by_id["d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34"]
+
+    assert retired["is_active"] is False
+    assert "plantilla paraguas histórica retirada" in retired["description"].lower()
+    assert aortoiliac["is_active"] is True
+    assert aortoiliac["name"] == "Arteriografía Aortoilíaca Diagnóstica (Inflow / Estenosis / Gradiente)"
+    assert runoff["is_active"] is True
+    assert "runoff" in runoff["name"].lower()
+    assert aortoiliac["id"] != runoff["id"]
+    assert aortoiliac["body_part"] == "AORTA ABDOMINAL / ARTERIAS ILÍACAS"
+
+    inflow_text = " ".join(section["placeholder"] for section in aortoiliac["sections"]).lower()
+    runoff_text = " ".join(section["placeholder"] for section in runoff["sections"]).lower()
+    assert "gradiente translesional" in inflow_text
+    assert "no asumir runoff distal" in inflow_text
+    assert "arterias del pie" in runoff_text
+    assert "no asumir evaluación bilateral" in runoff["description"].lower()
+    assert "no usar como cribado inicial rutinario" in aortoiliac["sections"][3]["placeholder"].lower()
+    assert all(not (section["default_text"] or "").strip() for item in (aortoiliac, runoff) for section in item["sections"])
+
 
 def test_tanda_103_separates_pedal_and_intranodal_lymphangiography():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
