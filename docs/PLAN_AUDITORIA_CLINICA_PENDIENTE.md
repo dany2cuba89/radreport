@@ -2,16 +2,16 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 77.
+Última actualización: Tanda 78.
 
 ## Estado global
 
 - Definiciones hardcoded: **521**.
-- Activas: **383**.
-- Inactivas/históricas: **138**.
+- Activas: **381**.
+- Inactivas/históricas: **140**.
 - UUID únicos: **521**.
-- UUID con revisión individual documentada: **398**.
-- Pendientes de revisión individual: **123**.
+- UUID con revisión individual documentada: **408**.
+- Pendientes de revisión individual: **113**.
 
 «Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
 
@@ -19,15 +19,16 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–77 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-- Tanda 74: separación de paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy; corrección de TIPS/vertebroplastia.
-- Tanda 75: depuración de duplicados de fluoroscopia gastrointestinal y separación del tránsito oral frente a enteroclisis.
-- Tanda 76: corrección de contaminación entre cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón, vistas de tórax y abdomen.
-- Tanda 77: separación de cavografía superior/inferior y arteriografía renal/mesentérica/celíaca; IVU separada de KUB; esplenoportografía sin recomendación automática de TIPS.
+- Tandas 1–78 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
+- Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
+- Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
+- Tanda 77: cavografía superior/inferior y arteriografía renal/mesentérica/celíaca separadas; IVU separada de KUB.
+- Tanda 78: AC/hombro, mano/muñeca, flexión-extensión cervical y DXA/VFA/TBS diferenciadas; duplicados de rodilla y senos retirados.
 
 ## Pendientes por UUID
 
-### CR — 59 pendientes
+### CR — 49 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
 - `a4f2514d-2c9f-4b4c-acb7-c61dd72cb897` — Radiografía Simple de Abdomen (Erecto y Decúbito)
 - `97e3ed5a-9211-4376-939c-a148512de33c` — Radiografía de Antebrazo (AP y Lateral)
@@ -40,14 +41,11 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `deee4639-7a1f-49cc-97fe-f8cf9e3ca139` — Radiografía de Codo (AP, Lateral, Oblicuas)
 - `64c5bc31-85bf-4613-92dd-098635f67fda` — Radiografía Simple Columna (Cervical, Dorsal, Lumbar, Dorsolumbar, Lumbosacra, Total, Odontoides) (inactiva/histórica)
 - `50db81bc-5a0b-4bc2-ad0d-0d93ad4cd9f1` — Radiografía de Columna Total (Escaneograma)
-- `de7e5593-4f8a-44be-bea3-e7235f9ff63d` — Radiografía de Columna Cervical Flexión-Extensión
 - `9afcc4d7-bf5c-43de-8301-e0bf47b0444b` — Radiografía de Cráneo (AP y Lateral)
 - `f7143b95-7388-40f5-a94a-cdedcff0f5ab` — Radiografía de Cráneo AP y Lateral (inactiva/histórica)
 - `7ec24268-c987-4f7c-9c5c-a7b559950656` — Radiografía de Cráneo Carrasquilla (Base de Cráneo) (inactiva/histórica)
 - `a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be` — Radiografía de Dedo(s) (AP, Lateral, Oblicua)
-- `7477c241-938f-4ccc-a60b-dfbd0161036f` — Densitometría Ósea (DEXA - Columna / Cadera / Cuerpo Total)
 - `be9bf3cb-d580-48d4-9ccf-c95410149bae` — Densitometría Ósea DEXA (Columna / Cadera / Cuello Femoral / Antebrazo / Femur / Vertebral / Cuerpo Total / Ultrasónica)
-- `52590944-9bc6-40a6-b499-b77085428f12` — Densitometría Ósea DEXA (Columna Lumbar / Cadera / Cuello Femoral / Antebrazo / Cuerpo Total / VFA / TBS)
 - `11296449-734d-4be5-b33a-fa5492fa8fba` — Discoografía / Discografía
 - `51aab183-e30f-4e92-aedc-76bbac45ab32` — Radiografía de Escápula
 - `b11defb6-6efd-45dc-94b6-7865633c79b3` — Radiografía Simple Extremidad (Hombro, Codo, Muñeca, Mano, Rodilla, Tobillo, Pie, Dedo, Clavícula, Escápula, Mortise, Túnel) (inactiva/histórica)
@@ -56,20 +54,13 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `bfc2a448-d60b-466f-b526-6bc94946f525` — Radiografía de Fémur (AP y Lateral)
 - `06c3d27d-87a5-45ad-a4e9-ac47e37c0f70` — Fistulografía / Senografía
 - `27ad66c1-05cb-4697-98a7-6f28286da1ce` — Sialografía (Glándulas Salivales)
-- `b02eeb2d-7d3f-4b7c-ad83-6aaf43389064` — Radiografía de Articulación Acromioclavicular (Zanca / Serendipidad)
 - `cce02fb9-1044-40f5-97e3-52ecfeb0aa98` — Radiografía de Brazo / Húmero (AP y Lateral)
 - `3df016d0-2f95-467b-96e7-73f30cf54f79` — Biopsia Percutánea (TAC / US / RMN guiada) - Órgano / Lesión
 - `a8c9523a-1dc2-46f5-8786-a520052a4c25` — Drenaje Percutáneo (Absceso / Colección / Biliar / Nefrostomía / Toracostomía / Biliar Interno/Externo)
 - `45345550-177d-42a5-b132-5cda1601f625` — Mamografía Bilateral (CC y MLO) / Unilateral / Estereotáctica con BAAF (inactiva/histórica)
 - `fdb6d6da-f951-4a1c-a931-9ffb0de3de5a` — Radiografía de Mandíbula (AP, Lateral, Towne)
-- `42744721-14fd-4c0b-bb54-d1f8246eaa91` — Radiografía de Mano (AP, Oblicua)
-- `ebc8d17c-04a9-430c-ae41-4d97805a32ae` — Radiografía de Mano y Muñeca (AP, Lateral y Oblicua)
 - `3f3c1ff2-3ae4-4825-99ff-831c71d2ea94` — Radiografía de Muñeca (AP, Lateral, Oblicua)
-- `8f2c1810-1204-47c2-a6c6-44ee74b31515` — Radiografía de Rodilla (AP, Lateral, Axilar y Túnel)
-- `333a79de-cb75-4aaa-befe-5508b1fe8ec9` — Radiografía de Rodilla (AP, Lateral, Axilar/Skyline, Túnel)
 - `be64a7d7-ffb2-4f56-96e3-657be8d880e1` — Radiografía de Sacro y Cóccix
-- `bc0f2589-7fad-4ec5-8204-1874a11cdca1` — Radiografía de Senos Paranasales (Waters y Lateral)
-- `05ba1048-5658-45e2-8b16-df131477edbd` — Radiografía de Senos Paranasales (Waters, Caldwell, Lateral)
 - `4bfd7516-2234-44c0-b59b-5cf63b2eb780` — Radiografía de Pierna / Tibia-Peroné (AP y Lateral)
 - `cf005ab6-cca7-4b2b-93b3-8f8c61a69c90` — Radiografía Simple Tórax (PA/Lateral / AP Portátil / Lordótica / Telecardiograma Simple/Completo/Perfilograma / Distancia) (inactiva/histórica)
 - `9e0714ba-02d0-41e6-a860-31f881e089d9` — Radiografía de Tórax (AP Portátil)
