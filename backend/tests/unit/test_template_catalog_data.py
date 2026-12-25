@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 421
-    assert len(ids) == len(set(ids)) == 421
+    assert len(records) == 420
+    assert len(ids) == len(set(ids)) == 420
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 421
+    assert len(records) == 420
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -1075,3 +1075,20 @@ def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
     assert "no informar organificación" in pertechnetate["sections"][1]["placeholder"].lower()
 
 
+
+
+def test_tanda_138_renal_and_bladder_ultrasound_has_one_template_with_optional_transabdominal_prostate():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
+    assert "c5f35fbc-1ee4-46df-993e-e437a8662b21" not in by_id
+    renal = by_id["195d715b-1c96-4b6c-b00a-c877dd8ee2eb"]
+
+    assert "evaluación prostática transabdominal" in renal["description"].lower()
+    assert "no sustituye ecografía prostática transrectal" in renal["description"].lower()
+    technique = renal["sections"][0]["placeholder"].lower()
+    findings = renal["sections"][1]["placeholder"].lower()
+    assert "si se solicita evaluación prostática transabdominal" in technique
+    assert "solo si solicitada y visualizada" in findings
+    assert "no equivale a estudio transrectal" in findings
+    assert "no asignar bosniak" in findings
+    assert "no asignar categoría bosniak" in renal["sections"][2]["placeholder"].lower()
+    assert "no sustituye la evaluación especializada" in renal["sections"][3]["placeholder"].lower()
