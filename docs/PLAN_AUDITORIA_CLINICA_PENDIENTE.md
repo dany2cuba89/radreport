@@ -1118,3 +1118,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - No se crean registros adicionales; se mantienen separados bypass protésico/autólogo, mapeo de conducto EEII/acceso AV EESS, DASS y TOS arterial por pregunta y criterios.
 - Fuentes: ACC/AHA PAD 2024 (https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013); KDOQI Vascular Access 2019 (https://www.ajkd.org/article/S0272-6386(19)31137-0/fulltext); SVS Vascular Access guideline (https://vascular.org/clinical-practice-guidelines); ACR TOS imaging (https://acsearch.acr.org/docs/3083064/Narrative/).
 - Validación final/liberación clínica siguen pendientes; no se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+
+### Tanda 237 — TOS venoso y neurosonografía periférica (2026-12-25)
+- Segunda pasada acumulada: **409/430 filas de auditoría**; pendientes **21/430**. US: **85/106 filas revisadas**, **21 pendientes**. Catálogo activo: **429 plantillas**.
+- **TOS venoso:** se refuerza evaluación en neutro y maniobras protocolizadas, compresión solo donde es anatómicamente posible y documentación de segmentos centrales no valorables. El colapso/reducción de calibre con abducción puede verse en asintomáticos; correlacionar con síntomas, trombosis, colaterales y anatomía. ACR TOS y estándares SVS.
+- **Plexo braquial:** rastreo sistemático de C5–T1 extraforaminales, troncos, divisiones/cordones y ramas accesibles; se explicitan límites de raíces intraforaminales, lesión preganglionar y región retroclavicular. RM y electrodiagnóstico siguen siendo complementarios.
+- **Nervio mediano/túnel carpiano:** CSA en entrada con trazado dentro del epineuro, referencia antebraquial opcional y método reproducible. No usar un corte universal para diagnóstico ni graduar severidad electrofisiológica con US aislada.
+- **Nervio cubital/codo:** rastreo del nervio completo, CSA/diámetro en niveles reproducibles y dinámica de subluxación. AANEM recomienda medir CSA o diámetro para confirmar/localizar neuropatía (nivel B); subluxación aislada no equivale a neuropatía.
+- **Nervio ciático:** se delimita el segmento extrapelviano accesible y los límites por profundidad; no se extrapola a raíces/plexo lumbosacro ni se atribuye síndrome piriforme por proximidad anatómica aislada.
+- Se mantienen separados TOS venoso, TVP convencional de EESS, plexo braquial y nervios mediano/cubital/ciático: difieren en objetivo, territorio y técnica. No se fusionan en una plantilla neuromuscular genérica.
+- Fuentes: ACR Thoracic Outlet Syndrome; SVS Reporting Standards for TOS; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); AANEM Evidence-based Guideline for Ulnar Neuropathy at Elbow (2021); systematic review of median nerve ultrasound (2021).
