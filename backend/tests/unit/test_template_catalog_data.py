@@ -3571,7 +3571,7 @@ def test_tanda_229_cervical_mapping_ankle_prostate_and_thyroid_elastography_cons
     biopsy_text = " ".join(section["placeholder"] for section in biopsy["sections"]).lower()
     thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
     assert "niveles ii–vi" in nodes_text
-    assert "cuatro regiones" in ankle_text
+    assert "anterior, medial, lateral y posterior" in ankle_text
     assert "ápex a base" in trus_text and "no asignar pi-rads" in trus_text
     assert "vía de aguja" in biopsy_text and "transperineal" in biopsy_text and "transrectal" in biopsy_text
     assert "elastografía" in thyroid_text and "no aplicar cortes universales" in thyroid_text
