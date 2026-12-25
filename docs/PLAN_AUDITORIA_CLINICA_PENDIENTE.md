@@ -326,3 +326,15 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 - Fémur: se exige cobertura de cadera y rodilla o declarar exclusiones; se condiciona TC/RM a sospecha de fractura oculta/extensión.
 - Fuentes: ACR Practice Parameter for Esophagrams and Upper GI Examinations (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=46); ACR Dysphagia (https://acsearch.acr.org/docs/69471/Narrative); POSNA Leg Length Discrepancy (https://posna.org/physician-education/study-guide/leg-length-discrepancy-(lld)); revisión sistemática de LLD (https://pmc.ncbi.nlm.nih.gov/articles/PMC8687568/); ACR Inflammatory Ear Disease 2024 (https://acsearch.org/list/TopicNarrativePdf?topicId=338); ACR–SPR–SSR Radiography of the Extremities (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12); ACR Major Blunt Trauma 2025 (https://www.jacr.org/article/S1546-1440(26)00057-8/pdf).
 - Cinco UUID marcados REVISADA_Y_CORREGIDA_T172. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T172 se añade, no se declara ejecutado.
+
+
+### Actualización tras Tanda 173 (2026-12-25)
+- Segunda pasada semántica completa: **90/425**; pendientes: **335/425**.
+- CR: **45/117** completadas; **72/117** pendientes.
+- Fistulografía/sinografía: se diferencia trayecto con comunicación frente a seno ciego; se limita la inyección y se explicitan sepsis, obstrucción del trayecto y papel diferencial de TC/RM según localización.
+- Sialografía: uso seleccionado para enfermedad ductal crónica; contraindicada en sialadenitis aguda; US suele ser primera evaluación y RM/TC complementan según pregunta.
+- HSG: ventana folicular temprana, exclusión de embarazo e infección, baja presión, interrupción ante intravasación y cautela con obstrucción proximal por posible espasmo.
+- Articulación AC: Zanca 10–15° cefálica; axilar/Alexander para desplazamiento posterior/horizontal; vistas de estrés no rutinarias.
+- Hombro: dos vistas ortogonales, Y/axilar/Velpeau según tolerancia; TC/RM/US según fractura oculta o lesión de partes blandas.
+- Fuentes: ACR Gastrointestinal Fistulas 2026 (https://www.sciencedirect.com/science/article/pii/S1546144026005661); ACR Anorectal Disease (https://acsearch.acr.org/docs/3102384/Narrative/); RadiologyInfo Fistulogram/Sinogram (https://www.radiologyinfo.org/en/info/fistulogram-sinogram); ESR Core Knowledge Head and Neck Imaging (https://www.myesr.org/app/uploads/2025/05/ESR_Modern_eBook_10.pdf); ACR Practice Parameter for Hysterosalpingography (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=139); ACR Acute Shoulder Pain 2024 (https://acsearch.acr.org/docs/69433/narrative/); revisión de lesión AC (https://pmc.ncbi.nlm.nih.gov/articles/PMC9940602/).
+- Cinco UUID marcados REVISADA_Y_CORREGIDA_T173. Validación final independiente y aprobación clínica permanecen en **0/425**; el test T173 se añade, no se declara ejecutado.
