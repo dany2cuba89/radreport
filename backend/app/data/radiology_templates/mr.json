@@ -3296,7 +3296,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Próstata con BPH [grado]; lesión [muy probablemente significativa, PI-RADS 4/5] en [sector]; lesión clínicamente significativa [presente/no/material] según PI-RADS v2.1; sin adenopatías sospechosas; estadificación local [T2/T3a/T3b].",
+        "placeholder": "Próstata con BPH [grado]; lesión índice [sector/tamaño] PI-RADS [categoría] con justificación; extensión extracapsular/vesículas seminales [ ]; ganglios pélvicos [sin hallazgos sospechosos/aumentados por estación y eje corto/no evaluables]; huesos incluidos [ ]; limitaciones [ ]. No afirmar ausencia de adenopatías si la cobertura o calidad no lo permite.",
         "order": 2
       },
       {
