@@ -204,7 +204,7 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     assert "no incluir contraste con microburbujas" in general["sections"][0]["placeholder"].lower()
     assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
     assert "no diagnosticar isquemia cerebral tardía solo por doppler" in vasospasm["sections"][2]["placeholder"].lower()
-    assert "no localizar" in microemboli["sections"][3]["placeholder"].lower()
+    assert "no extrapolar ausencia de mes" in microemboli["sections"][3]["placeholder"].lower()
     assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
     assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
     assert "no sustituir la velocidad media máxima por psv" in sickle["sections"][1]["placeholder"].lower()
