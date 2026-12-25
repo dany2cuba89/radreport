@@ -5855,15 +5855,32 @@
     "id": "8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Procedimiento diagnóstico de acceso transhepático con punción de un conducto biliar e inyección de contraste para delinear anatomía y patología; no incluye colocación de drenaje, stent ni extracción de cálculos.",
-    "defaults": {},
+    "description": "Colangiografía transhepática percutánea diagnóstica para delinear la vía biliar cuando MRCP/ERCP no resuelven la pregunta, el acceso endoscópico no es factible o se necesita definición anatómica de una obstrucción alta/fuga. No confundir la opacificación diagnóstica con drenaje biliar terapéutico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y pregunta [obstrucción alta/fuga/anatomía alterada/otra]; estudios previos (US/TC/MRCP/ERCP) y motivo por el que no bastan [ ]. Evaluar riesgo hemorrágico: hemograma/plaquetas, coagulación, anticoagulantes/antiagregantes y plan de manejo según protocolo; ascitis, infección/colangitis, alergias y función renal [ ]. Consentimiento y profilaxis antibiótica según contexto/protocolo. Punción transhepática del conducto [segmento/lado] bajo guía ecográfica, aguja y acceso [ ]; contraste [tipo/volumen], presión/inyección y proyecciones fluoroscópicas [ ]. Documentar si solo se realizó PTC diagnóstica o si hubo procedimiento terapéutico separado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir conductos realmente opacificados por segmento y lado: periféricos, sectoriales, hepáticos derecho/izquierdo, hepático común, colédoco y paso al duodeno si visible. Calibre, nivel/longitud de estenosis u obstrucción, defectos de repleción, cálculos, fuga (sitio y trayecto), comunicación entre sistemas y variantes. Documentar extravasación, opacificación incompleta, segmentos no opacificados, presión de inyección y limitaciones; no inferir permeabilidad de ramas no visualizadas."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "PTC diagnóstica: [nivel/longitud de obstrucción / estenosis / litiasis / fuga demostrada / anatomía alterada / no concluyente], con lado y segmentos evaluados. Precisar paso de contraste al duodeno si se demostró. Diferenciar hallazgo de opacificación de éxito de drenaje; indicar expresamente si no se colocó drenaje ni stent."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con MRCP/TC/ERCP y contexto hepatobiliar. Si se necesita descompresión, drenaje, dilatación, extracción o stent, documentar como intervención separada con dispositivo, posición y resultado; no asumirlo por la colangiografía diagnóstica. Vigilar y comunicar complicaciones relevantes (hemorragia, hemobilia, sepsis/colangitis, fuga biliar)."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [obstrucción, fuga, colangitis, anatomía posquirúrgica, otra]; revisión de imagen previa y coagulación/riesgo hemorrágico según contexto. Punción percutánea transhepática de conducto [segmento/lado] bajo guía [ecográfica/fluoroscópica]; calibre de aguja [ ]; contraste [tipo/volumen] y proyecciones [ ]. Registrar segmentos abordados, tolerancia y limitaciones. Esta plantilla es para colangiografía diagnóstica; no describir colocación de drenaje, stent o extracción de cálculos si no se realizaron.",
+        "placeholder": "Indicación y pregunta [obstrucción alta/fuga/anatomía alterada/otra]; estudios previos (US/TC/MRCP/ERCP) y motivo por el que no bastan [ ]. Evaluar riesgo hemorrágico: hemograma/plaquetas, coagulación, anticoagulantes/antiagregantes y plan de manejo según protocolo; ascitis, infección/colangitis, alergias y función renal [ ]. Consentimiento y profilaxis antibiótica según contexto/protocolo. Punción transhepática del conducto [segmento/lado] bajo guía ecográfica, aguja y acceso [ ]; contraste [tipo/volumen], presión/inyección y proyecciones fluoroscópicas [ ]. Documentar si solo se realizó PTC diagnóstica o si hubo procedimiento terapéutico separado.",
         "order": 0
       },
       {
@@ -5871,7 +5888,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Conductos intrahepáticos opacificados por segmento y lateralidad; calibre y distribución; nivel y longitud de obstrucción/estenosis; paso de contraste al colédoco y duodeno; defectos de repleción/cálculos; fuga biliar [sitio]; comunicación entre sistemas [ ]; ramas no opacificadas y limitaciones. No inferir permeabilidad de segmentos no opacificados.",
+        "placeholder": "Describir conductos realmente opacificados por segmento y lado: periféricos, sectoriales, hepáticos derecho/izquierdo, hepático común, colédoco y paso al duodeno si visible. Calibre, nivel/longitud de estenosis u obstrucción, defectos de repleción, cálculos, fuga (sitio y trayecto), comunicación entre sistemas y variantes. Documentar extravasación, opacificación incompleta, segmentos no opacificados, presión de inyección y limitaciones; no inferir permeabilidad de ramas no visualizadas.",
         "order": 1
       },
       {
@@ -5879,7 +5896,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colangiografía transhepática diagnóstica: [anatomía / nivel de obstrucción / estenosis / litiasis / fuga demostrada / estudio limitado]. No se realizó drenaje ni otra intervención [si corresponde].",
+        "placeholder": "PTC diagnóstica: [nivel/longitud de obstrucción / estenosis / litiasis / fuga demostrada / anatomía alterada / no concluyente], con lado y segmentos evaluados. Precisar paso de contraste al duodeno si se demostró. Diferenciar hallazgo de opacificación de éxito de drenaje; indicar expresamente si no se colocó drenaje ni stent.",
         "order": 2
       },
       {
@@ -5887,7 +5904,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con estudios previos y contexto clínico. Si se requiere descompresión biliar o intervención, documentarla en el informe específico de drenaje, stent o extracción; no asumir que la colangiografía diagnóstica equivale a drenaje exitoso.",
+        "placeholder": "Correlacionar con MRCP/TC/ERCP y contexto hepatobiliar. Si se necesita descompresión, drenaje, dilatación, extracción o stent, documentar como intervención separada con dispositivo, posición y resultado; no asumirlo por la colangiografía diagnóstica. Vigilar y comunicar complicaciones relevantes (hemorragia, hemobilia, sepsis/colangitis, fuga biliar).",
         "order": 3
       }
     ],
@@ -5903,23 +5920,23 @@
     "id": "9c6a3eb4-7f85-4192-bc43-5e8a0b1c4d67",
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
-    "description": "Opacificación fluoroscópica intraoperatoria del árbol biliar, habitualmente durante cirugía hepatobiliar.",
+    "description": "Opacificación fluoroscópica intraoperatoria del árbol biliar, habitualmente durante colecistectomía, para aclarar anatomía, sospecha de coledocolitiasis o posible lesión biliar. Su uso es selectivo; no sustituye la documentación quirúrgica ni garantiza por sí sola prevención de lesión.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Contexto quirúrgico [ ]; acceso al conducto cístico o vía biliar [ ]; catéter [ ]; inyección de contraste bajo fluoroscopia; proyecciones [ ]. Registrar exploración del colédoco u otra intervención concomitante."
+        "text": "Contexto e indicación [anatomía incierta / sospecha de coledocolitiasis / sospecha de lesión / uso selectivo por dificultad técnica]. Procedimiento y fase quirúrgica [ ]; acceso por conducto cístico/colédoco [ ]; catéter, fijación y posición [ ]; contraste [tipo/volumen], presión, proyecciones y fluoroscopia [ ]. Documentar si se visualizó la unión cístico-coledociana, si hubo dificultad de canulación o extravasación y si se adquirieron imágenes completas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Opacificación de conducto cístico, hepáticos derecho/izquierdo, hepático común y colédoco según visualización; defectos de repleción; calibre; paso de contraste al duodeno; fuga/extravasación; variantes anatómicas relevantes para cirugía. Señalar segmentos no visualizados o estudio limitado."
+        "text": "Describir opacificación del conducto cístico, hepático común, hepáticos derecho e izquierdo, ramas intrahepáticas y colédoco según visualización. Registrar variantes/ductos aberrantes (incluido ducto sectorial o de Luschka si visible), defectos de repleción, calibre, paso al duodeno, fuga/extravasación, interrupción o lesión. Señalar falta de opacificación del cístico o árbol proximal, segmentos no visualizados, superposición, llenado insuficiente y calidad técnica."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Colangiografía intraoperatoria: [sin defectos de repleción y paso duodenal / sospecha de coledocolitiasis / lesión o fuga / variante anatómica / estudio limitado]."
+        "text": "Colangiografía intraoperatoria: [anatomía delineada / defecto de repleción sospechoso / paso duodenal conservado / fuga o lesión sospechada / variante / estudio incompleto]. Especificar estructuras demostradas y limitaciones; no declarar normalidad del árbol proximal si no se opacificó."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar hallazgos relevantes al equipo quirúrgico en el acto operatorio. La conducta de exploración, extracción o reparación corresponde al equipo tratante."
+        "text": "Comunicar de inmediato hallazgos relevantes al equipo quirúrgico y conservar/adjuntar imágenes cuando sea posible. En sospecha de lesión, documentar localización y extensión y coordinar evaluación especializada. El uso rutinario de IOC para reducir lesión biliar no está establecido; se favorece uso selectivo ante anatomía incierta, cirugía difícil o sospecha de lesión/coledocolitiasis. La conducta terapéutica corresponde al equipo tratante."
       }
     },
     "sections": [
@@ -5928,7 +5945,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Contexto quirúrgico [ ]; acceso al conducto cístico o vía biliar [ ]; catéter [ ]; inyección de contraste bajo fluoroscopia; proyecciones [ ]. Registrar exploración del colédoco u otra intervención concomitante.",
+        "placeholder": "Contexto e indicación [anatomía incierta / sospecha de coledocolitiasis / sospecha de lesión / uso selectivo por dificultad técnica]. Procedimiento y fase quirúrgica [ ]; acceso por conducto cístico/colédoco [ ]; catéter, fijación y posición [ ]; contraste [tipo/volumen], presión, proyecciones y fluoroscopia [ ]. Documentar si se visualizó la unión cístico-coledociana, si hubo dificultad de canulación o extravasación y si se adquirieron imágenes completas.",
         "order": 0
       },
       {
@@ -5936,7 +5953,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Opacificación de conducto cístico, hepáticos derecho/izquierdo, hepático común y colédoco según visualización; defectos de repleción; calibre; paso de contraste al duodeno; fuga/extravasación; variantes anatómicas relevantes para cirugía. Señalar segmentos no visualizados o estudio limitado.",
+        "placeholder": "Describir opacificación del conducto cístico, hepático común, hepáticos derecho e izquierdo, ramas intrahepáticas y colédoco según visualización. Registrar variantes/ductos aberrantes (incluido ducto sectorial o de Luschka si visible), defectos de repleción, calibre, paso al duodeno, fuga/extravasación, interrupción o lesión. Señalar falta de opacificación del cístico o árbol proximal, segmentos no visualizados, superposición, llenado insuficiente y calidad técnica.",
         "order": 1
       },
       {
@@ -5944,7 +5961,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colangiografía intraoperatoria: [sin defectos de repleción y paso duodenal / sospecha de coledocolitiasis / lesión o fuga / variante anatómica / estudio limitado].",
+        "placeholder": "Colangiografía intraoperatoria: [anatomía delineada / defecto de repleción sospechoso / paso duodenal conservado / fuga o lesión sospechada / variante / estudio incompleto]. Especificar estructuras demostradas y limitaciones; no declarar normalidad del árbol proximal si no se opacificó.",
         "order": 2
       },
       {
@@ -5952,7 +5969,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar hallazgos relevantes al equipo quirúrgico en el acto operatorio. La conducta de exploración, extracción o reparación corresponde al equipo tratante.",
+        "placeholder": "Comunicar de inmediato hallazgos relevantes al equipo quirúrgico y conservar/adjuntar imágenes cuando sea posible. En sospecha de lesión, documentar localización y extensión y coordinar evaluación especializada. El uso rutinario de IOC para reducir lesión biliar no está establecido; se favorece uso selectivo ante anatomía incierta, cirugía difícil o sospecha de lesión/coledocolitiasis. La conducta terapéutica corresponde al equipo tratante.",
         "order": 3
       }
     ],
@@ -5968,23 +5985,23 @@
     "id": "c5d6e7f8-9012-4a34-bc56-d7e8f9012345",
     "body_part": "INTESTINO",
     "version": "1.0",
-    "description": "Examen fluoroscópico del intestino delgado con administración de contraste a través de sonda enteral posicionada distal al píloro.",
+    "description": "Enteroclisis fluoroscópica con infusión de contraste por sonda nasoenteral distal al píloro para distender de forma controlada el intestino delgado. Técnica invasiva y hoy de uso selectivo; CT/MR enterografía suelen preferirse para la mayoría de las preguntas inflamatorias o extramurales.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación [ ]; preparación [ ]; colocación y posición final de sonda nasoenteral [ ]; contraste [bario/hidrosoluble], método/ritmo de infusión [según protocolo y tolerancia]; fluoroscopia continua/intermitente y proyecciones [ ]; tolerancia/limitaciones [ ]."
+        "text": "Indicación precisa [obstrucción intermitente/de bajo grado / evaluación mucosa seleccionada / otra]; estudios previos y motivo para enteroclisis en lugar de CT/MR enterografía o tránsito oral [ ]. Preparación, contraindicaciones/riesgo de aspiración y tolerancia [ ]; colocación de sonda nasoenteral, método de guía y posición final distal al píloro [ ]; contraste [bario/hidrosoluble], volumen, velocidad de infusión y agente farmacológico si se utilizó [ ]. Registrar fluoroscopia, colimación, dosis/radiación disponible, proyecciones, compresión y limitaciones. No realizar ni forzar en paciente inestable o que no tolere intubación/infusión."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distensión y recubrimiento del duodeno, yeyuno e íleon; distribución y calibre de asas; pliegues y patrón mucoso; motilidad; estenosis, transición, divertículos, fístulas, defectos de repleción o fuga [ ]; segmentos no distendidos/no evaluables [ ]."
+        "text": "Distensión y recubrimiento por segmentos de duodeno, yeyuno e íleon; distribución del contraste, calibre, pliegues, patrón mucoso, motilidad, tránsito y segmentos no distendidos. Describir estenosis, transición, dilatación preestenótica, adherencias sugeridas, defectos de repleción, divertículos, fístulas, fuga y signos indirectos de inflamación. Distinguir limitación por superposición de asas de hallazgo real; no afirmar evaluación transmural/extramural completa."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Enteroclisis: [sin alteraciones significativas / estenosis / alteración mucosa / fístula / obstrucción / estudio limitado]."
+        "text": "Enteroclisis: [sin alteración significativa / estenosis de bajo grado / dilatación y punto de transición / alteración mucosa / fístula / fuga / estudio limitado], con localización y extensión. Precisar si la distensión fue adecuada y qué segmentos se evaluaron."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC/RM enterografía, endoscopia o evaluación adicional según indicación. La enteroclisis es invasiva y se reserva para escenarios seleccionados; no es intercambiable con el tránsito oral ni con enterografía por TC/RM."
+        "text": "Reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica."
       }
     },
     "sections": [
@@ -5993,7 +6010,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]; preparación [ ]; colocación y posición final de sonda nasoenteral [ ]; contraste [bario/hidrosoluble], método/ritmo de infusión [según protocolo y tolerancia]; fluoroscopia continua/intermitente y proyecciones [ ]; tolerancia/limitaciones [ ].",
+        "placeholder": "Indicación precisa [obstrucción intermitente/de bajo grado / evaluación mucosa seleccionada / otra]; estudios previos y motivo para enteroclisis en lugar de CT/MR enterografía o tránsito oral [ ]. Preparación, contraindicaciones/riesgo de aspiración y tolerancia [ ]; colocación de sonda nasoenteral, método de guía y posición final distal al píloro [ ]; contraste [bario/hidrosoluble], volumen, velocidad de infusión y agente farmacológico si se utilizó [ ]. Registrar fluoroscopia, colimación, dosis/radiación disponible, proyecciones, compresión y limitaciones. No realizar ni forzar en paciente inestable o que no tolere intubación/infusión.",
         "order": 0
       },
       {
@@ -6001,7 +6018,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distensión y recubrimiento del duodeno, yeyuno e íleon; distribución y calibre de asas; pliegues y patrón mucoso; motilidad; estenosis, transición, divertículos, fístulas, defectos de repleción o fuga [ ]; segmentos no distendidos/no evaluables [ ].",
+        "placeholder": "Distensión y recubrimiento por segmentos de duodeno, yeyuno e íleon; distribución del contraste, calibre, pliegues, patrón mucoso, motilidad, tránsito y segmentos no distendidos. Describir estenosis, transición, dilatación preestenótica, adherencias sugeridas, defectos de repleción, divertículos, fístulas, fuga y signos indirectos de inflamación. Distinguir limitación por superposición de asas de hallazgo real; no afirmar evaluación transmural/extramural completa.",
         "order": 1
       },
       {
@@ -6009,7 +6026,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enteroclisis: [sin alteraciones significativas / estenosis / alteración mucosa / fístula / obstrucción / estudio limitado].",
+        "placeholder": "Enteroclisis: [sin alteración significativa / estenosis de bajo grado / dilatación y punto de transición / alteración mucosa / fístula / fuga / estudio limitado], con localización y extensión. Precisar si la distensión fue adecuada y qué segmentos se evaluaron.",
         "order": 2
       },
       {
@@ -6017,7 +6034,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC/RM enterografía, endoscopia o evaluación adicional según indicación. La enteroclisis es invasiva y se reserva para escenarios seleccionados; no es intercambiable con el tránsito oral ni con enterografía por TC/RM.",
+        "placeholder": "Reservar para escenarios seleccionados, especialmente sospecha de obstrucción intermitente/de bajo grado cuando el resultado pueda modificar conducta y la intubación sea tolerable. CT enteroclysis puede superar la fluoroscópica en evaluación extraluminal; CT/MR enterografía son preferibles en muchas preguntas de Crohn/enfermedad mural. No usar como estudio rutinario ni en cuadro agudo/inestable; individualizar modalidad según pregunta clínica.",
         "order": 3
       }
     ],
@@ -6035,19 +6052,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [femoral/yugular/braquial]; catéter [ ]; inyección de contraste en cava superior o selectiva [ ]; proyecciones AP/oblicuas/lateral [ ]; indicación [síndrome de vena cava superior/obstrucción/catéter/dispositivo/otra]."
+        "text": "Indicación y pregunta [oclusión central / trombosis asociada a catéter o electrodo / compresión / planificación de angioplastia-stent / otra]. Estudios previos (dúplex, TC/CTV, RM/MRV) y motivo para venografía invasiva [ ]. Acceso venoso [femoral/yugular/braquial], lado, catéter y sitio de inyección [periférico/selectivo]; contraste, volumen/tasa, proyecciones AP/oblicuas/lateral, fases y cobertura [ ]. Registrar maniobras, medición de gradiente de presión solo si realizada, radiación y complicaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Venas braquiocefálicas derecha e izquierda y vena cava superior: calibre, permeabilidad, estenosis/oclusión, trombo, compresión extrínseca y colaterales [azigos/hemiazigos/mamarias internas/vertebrales/otras]. Relación con catéter, electrodo o dispositivo [ ]. Extensión a aurícula derecha solo si opacificada."
+        "text": "Describir venas yugulares/subclavias si opacificadas, braquiocefálicas derecha e izquierda, confluencia y VCS hasta aurícula derecha según cobertura. Estenosis/oclusión (nivel, longitud y grado si medible), trombo, compresión extrínseca, colaterales (ácigos/hemiazigos, mamarias internas, vertebrales, pared torácica) y dirección del drenaje. Relación con catéter, electrodo o dispositivo; diferenciar defecto intraluminal de compresión. No inferir extensión a segmentos no opacificados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cavografía superior: [permeabilidad conservada / estenosis / oclusión / trombosis / compresión extrínseca / circulación colateral]. Nivel y extensión [ ]."
+        "text": "Cavografía superior: [permeabilidad / estenosis / oclusión / trombosis / compresión / circulación colateral], con nivel, extensión y territorios evaluados. Indicar si se identificó drenaje a través de colaterales y si se midió gradiente; no asignar etiología cuando no esté demostrada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica y TC/RM venosa cuando sea necesario. La anticoagulación, trombólisis o colocación de stent depende de etiología, síntomas y plan terapéutico; no es automática."
+        "text": "Para sospecha inicial aguda o crónica de obstrucción VCS, CT con contraste/CTV o MRV/MRA suelen ser apropiadas; la venografía por catéter no es estudio inicial rutinario. Reservar para casos seleccionados con diagnóstico no invasivo insuficiente o cuando se planifica intervención. No indicar anticoagulación, trombólisis, angioplastia o stent automáticamente; integrar causa, síntomas, anatomía y plan multidisciplinario."
       }
     },
     "sections": [
@@ -6056,7 +6073,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [femoral/yugular/braquial]; catéter [ ]; inyección de contraste en cava superior o selectiva [ ]; proyecciones AP/oblicuas/lateral [ ]; indicación [síndrome de vena cava superior/obstrucción/catéter/dispositivo/otra].",
+        "placeholder": "Indicación y pregunta [oclusión central / trombosis asociada a catéter o electrodo / compresión / planificación de angioplastia-stent / otra]. Estudios previos (dúplex, TC/CTV, RM/MRV) y motivo para venografía invasiva [ ]. Acceso venoso [femoral/yugular/braquial], lado, catéter y sitio de inyección [periférico/selectivo]; contraste, volumen/tasa, proyecciones AP/oblicuas/lateral, fases y cobertura [ ]. Registrar maniobras, medición de gradiente de presión solo si realizada, radiación y complicaciones.",
         "order": 0
       },
       {
@@ -6064,7 +6081,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Venas braquiocefálicas derecha e izquierda y vena cava superior: calibre, permeabilidad, estenosis/oclusión, trombo, compresión extrínseca y colaterales [azigos/hemiazigos/mamarias internas/vertebrales/otras]. Relación con catéter, electrodo o dispositivo [ ]. Extensión a aurícula derecha solo si opacificada.",
+        "placeholder": "Describir venas yugulares/subclavias si opacificadas, braquiocefálicas derecha e izquierda, confluencia y VCS hasta aurícula derecha según cobertura. Estenosis/oclusión (nivel, longitud y grado si medible), trombo, compresión extrínseca, colaterales (ácigos/hemiazigos, mamarias internas, vertebrales, pared torácica) y dirección del drenaje. Relación con catéter, electrodo o dispositivo; diferenciar defecto intraluminal de compresión. No inferir extensión a segmentos no opacificados.",
         "order": 1
       },
       {
@@ -6072,7 +6089,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cavografía superior: [permeabilidad conservada / estenosis / oclusión / trombosis / compresión extrínseca / circulación colateral]. Nivel y extensión [ ].",
+        "placeholder": "Cavografía superior: [permeabilidad / estenosis / oclusión / trombosis / compresión / circulación colateral], con nivel, extensión y territorios evaluados. Indicar si se identificó drenaje a través de colaterales y si se midió gradiente; no asignar etiología cuando no esté demostrada.",
         "order": 2
       },
       {
@@ -6080,7 +6097,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y TC/RM venosa cuando sea necesario. La anticoagulación, trombólisis o colocación de stent depende de etiología, síntomas y plan terapéutico; no es automática.",
+        "placeholder": "Para sospecha inicial aguda o crónica de obstrucción VCS, CT con contraste/CTV o MRV/MRA suelen ser apropiadas; la venografía por catéter no es estudio inicial rutinario. Reservar para casos seleccionados con diagnóstico no invasivo insuficiente o cuando se planifica intervención. No indicar anticoagulación, trombólisis, angioplastia o stent automáticamente; integrar causa, síntomas, anatomía y plan multidisciplinario.",
         "order": 3
       }
     ],
@@ -6088,7 +6105,8 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "curated_clinical_audit"
+    "content_source": "curated_clinical_audit",
+    "description": "Venografía invasiva de venas braquiocefálicas y vena cava superior, principalmente para definir anatomía y planificar o realizar intervención en obstrucción central seleccionada. CT/CTV y MR/MRV son las modalidades iniciales habituales para sospecha de síndrome de vena cava superior."
   },
   {
     "name": "Cavografía de Vena Cava Inferior",
@@ -6098,19 +6116,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [femoral/yugular]; catéter [ ]; inyección de contraste en VCI [infrarrenal/suprarrenal]; proyecciones AP/lateral/oblicuas [ ]; indicación [trombosis/filtro/obstrucción/compresión/planificación intervencionista/otra]."
+        "text": "Indicación [trombosis/obstrucción/compresión/anomalía anatómica/filtro de VCI: colocación, control o recuperación]. Revisar TC/RM previa y función renal, coagulación, alergia y acceso [femoral/yugular]; catéter, sitio de inyección (infrarrenal/suprarrenal/ selectivo), contraste, volumen/tasa, proyecciones AP/lateral/oblicuas y cobertura. Si hay filtro, documentar tipo/modelo conocido, motivo, fecha de colocación y objetivo [evaluación/recuperación]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vena cava inferior desde confluencia ilíaca hasta segmento suprahepático [según cobertura]; calibre, permeabilidad, trombo, estenosis, membrana, compresión extrínseca y colaterales [ ]; venas ilíacas comunes [ ]; venas renales y hepáticas solo si opacificadas. Filtro de VCI [posición, inclinación, integridad, penetración, trombo asociado] si presente."
+        "text": "Describir VCI desde confluencia ilíaca hasta segmento suprahepático/aurícula derecha según cobertura; calibre, permeabilidad, trombo, estenosis, membrana, compresión, colaterales y variantes (duplicación/VCI izquierda). Venas ilíacas, renales y hepáticas solo si opacificadas. Si hay filtro: posición y nivel respecto a venas renales, inclinación, integridad/fractura, penetración/perforación, trombo dentro o adyacente, oclusión y colaterales; distinguir hallazgo visible de estructuras no evaluadas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cavografía inferior: [permeabilidad conservada / trombosis / estenosis / membrana / compresión / hallazgo de filtro]. Extensión y segmentos evaluados [ ]."
+        "text": "Cavografía inferior: [permeabilidad conservada / trombosis / estenosis / membrana / compresión / variante / hallazgo del filtro], con nivel y extensión. Precisar segmentos evaluados y, en filtro, posición, inclinación, integridad y trombo asociado; no inferir ausencia de complicaciones fuera de cobertura."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con TC/RM venosa y contexto clínico. Anticoagulación, trombectomía, angioplastia o manejo del filtro dependen de indicación y equipo tratante; no automatizar."
+        "text": "Correlacionar con TC/RM venosa y contexto clínico. En recuperación de filtro recuperable, la cavografía durante el procedimiento permite evaluar trombo y anatomía antes de extracción; documentar resultado técnico y complicaciones. Anticoagulación, trombectomía, angioplastia, stent o recuperación dependen de indicación, riesgo y equipo tratante; no automatizar."
       }
     },
     "sections": [
@@ -6119,7 +6137,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [femoral/yugular]; catéter [ ]; inyección de contraste en VCI [infrarrenal/suprarrenal]; proyecciones AP/lateral/oblicuas [ ]; indicación [trombosis/filtro/obstrucción/compresión/planificación intervencionista/otra].",
+        "placeholder": "Indicación [trombosis/obstrucción/compresión/anomalía anatómica/filtro de VCI: colocación, control o recuperación]. Revisar TC/RM previa y función renal, coagulación, alergia y acceso [femoral/yugular]; catéter, sitio de inyección (infrarrenal/suprarrenal/ selectivo), contraste, volumen/tasa, proyecciones AP/lateral/oblicuas y cobertura. Si hay filtro, documentar tipo/modelo conocido, motivo, fecha de colocación y objetivo [evaluación/recuperación].",
         "order": 0
       },
       {
@@ -6127,7 +6145,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vena cava inferior desde confluencia ilíaca hasta segmento suprahepático [según cobertura]; calibre, permeabilidad, trombo, estenosis, membrana, compresión extrínseca y colaterales [ ]; venas ilíacas comunes [ ]; venas renales y hepáticas solo si opacificadas. Filtro de VCI [posición, inclinación, integridad, penetración, trombo asociado] si presente.",
+        "placeholder": "Describir VCI desde confluencia ilíaca hasta segmento suprahepático/aurícula derecha según cobertura; calibre, permeabilidad, trombo, estenosis, membrana, compresión, colaterales y variantes (duplicación/VCI izquierda). Venas ilíacas, renales y hepáticas solo si opacificadas. Si hay filtro: posición y nivel respecto a venas renales, inclinación, integridad/fractura, penetración/perforación, trombo dentro o adyacente, oclusión y colaterales; distinguir hallazgo visible de estructuras no evaluadas.",
         "order": 1
       },
       {
@@ -6135,7 +6153,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cavografía inferior: [permeabilidad conservada / trombosis / estenosis / membrana / compresión / hallazgo de filtro]. Extensión y segmentos evaluados [ ].",
+        "placeholder": "Cavografía inferior: [permeabilidad conservada / trombosis / estenosis / membrana / compresión / variante / hallazgo del filtro], con nivel y extensión. Precisar segmentos evaluados y, en filtro, posición, inclinación, integridad y trombo asociado; no inferir ausencia de complicaciones fuera de cobertura.",
         "order": 2
       },
       {
@@ -6143,7 +6161,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con TC/RM venosa y contexto clínico. Anticoagulación, trombectomía, angioplastia o manejo del filtro dependen de indicación y equipo tratante; no automatizar.",
+        "placeholder": "Correlacionar con TC/RM venosa y contexto clínico. En recuperación de filtro recuperable, la cavografía durante el procedimiento permite evaluar trombo y anatomía antes de extracción; documentar resultado técnico y complicaciones. Anticoagulación, trombectomía, angioplastia, stent o recuperación dependen de indicación, riesgo y equipo tratante; no automatizar.",
         "order": 3
       }
     ],
@@ -6151,7 +6169,8 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
-    "content_source": "curated_clinical_audit"
+    "content_source": "curated_clinical_audit",
+    "description": "Venografía invasiva de vena cava inferior para delineación anatómica, evaluación de trombosis/obstrucción o planificación y control de procedimientos sobre filtros. La TC/RM venosa suele proporcionar la evaluación preprocedimiento; la cavografía se reserva para preguntas seleccionadas o intervención."
   },
   {
     "name": "Arteriografía Selectiva de Arterias Renales",
