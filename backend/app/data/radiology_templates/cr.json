@@ -4555,23 +4555,23 @@
     "id": "0bb8b701-3cc2-430c-adc8-7a610597c40c",
     "body_part": "URETRA",
     "version": "1.0",
-    "description": "Opacificación retrógrada de la uretra mediante instilación de contraste a través del meato, principalmente para evaluar lesión, estenosis y falsa vía. La evaluación miccional/anterógrada corresponde a cistouretrografía miccional (VCUG).",
+    "description": "Uretrografía retrógrada fluoroscópica, principalmente para evaluación de uretra masculina anterior y lesión uretral traumática/estenosis. En sospecha de lesión traumática, realizar antes de instrumentación uretral ciega; la fase miccional/anterógrada corresponde a VCUG y la evaluación femenina suele requerir endoscopia.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Con asepsia, colocar adaptador/catéter de punta apropiada en fosa navicular o meato sin avanzar a través de una lesión sospechada; instilar suavemente contraste hidrosoluble bajo fluoroscopia, con proyección oblicua posterior adecuada y pene extendido en varón. Documentar segmento uretral opacificado, volumen aproximado y limitaciones. Evitar sondaje uretral ciego previo si se sospecha lesión traumática."
+        "text": "Uretrografía retrógrada bajo fluoroscopia. Registrar indicación, mecanismo y signos de trauma, sexo/anatomía relevante, estabilidad hemodinámica, técnica de oclusión del meato, tipo/concentración y volumen de contraste, proyección oblicua aproximada de 30° y angulación del haz, segmentos opacificados y limitaciones. En adulto masculino, el volumen suele ser 20–30 mL según protocolo y tolerancia; no forzar inyección. Si se sospecha lesión traumática, realizar antes de cateterismo uretral ciego; posponer hasta estabilización si el paciente está inestable."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Uretra anterior: meato, fosa navicular, uretra peneana y bulbar [calibre/continuidad]. Estenosis [sitio, longitud y calibre mínimo]; extravasación [sitio y extensión], falsa vía, divertículo o defecto de repleción [ ]. Uretra posterior/cuello vesical [solo si opacificados]. Documentar si no se demuestra paso proximal por espasmo, obstrucción o técnica limitada; no inferir evaluación miccional ni reflujo vesicoureteral."
+        "text": "Uretra anterior: meato/fosa navicular, peneana y bulbar [calibre, contorno, continuidad]. Uretra posterior y cuello vesical solo si opacificados. Estenosis [localización, longitud y calibre], extravasación [sitio/extensión], falsa vía, divertículo o defecto de repleción. Describir paso de contraste a vejiga o interrupción; la extravasación confirma lesión, pero la distinción parcial/completa puede no ser fiable en todos los casos. No inferir fase miccional ni reflujo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Uretrografía retrógrada: [sin alteración demostrable / estenosis: sitio y longitud / lesión parcial / disrupción completa / falsa vía / otra]. Segmentos no evaluados [ ]."
+        "text": "Uretrografía retrógrada: [sin alteración demostrable / estenosis anterior: sitio y longitud / lesión con extravasación / interrupción / falsa vía / estudio limitado]. Especificar uretra anterior/posterior realmente evaluada y si hubo opacificación vesical. No clasificar con certeza parcial vs completa si la imagen no lo permite."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Ante sospecha de lesión uretral traumática, comunicar hallazgos y correlacionar con urología; evitar instrumentación uretral ciega previa al estudio. La fase miccional para uretra posterior y reflujo requiere VCUG separada cuando esté indicada."
+        "text": "Ante trauma con sangre en meato o sospecha de lesión uretral, comunicar y coordinar con urología; evitar instrumentación ciega previa. VCUG separada si se necesita fase miccional/uretra posterior o reflujo. En sospecha de lesión uretral femenina, la evaluación suele ser cistouretroscopia y vaginoscopia, no extrapolar automáticamente este protocolo masculino."
       }
     },
     "sections": [
@@ -4580,7 +4580,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Con asepsia, colocar adaptador/catéter de punta apropiada en fosa navicular o meato sin avanzar a través de una lesión sospechada; instilar suavemente contraste hidrosoluble bajo fluoroscopia, con proyección oblicua posterior adecuada y pene extendido en varón. Documentar segmento uretral opacificado, volumen aproximado y limitaciones. Evitar sondaje uretral ciego previo si se sospecha lesión traumática.",
+        "placeholder": "Uretrografía retrógrada bajo fluoroscopia. Registrar indicación, mecanismo y signos de trauma, sexo/anatomía relevante, estabilidad hemodinámica, técnica de oclusión del meato, tipo/concentración y volumen de contraste, proyección oblicua aproximada de 30° y angulación del haz, segmentos opacificados y limitaciones. En adulto masculino, el volumen suele ser 20–30 mL según protocolo y tolerancia; no forzar inyección. Si se sospecha lesión traumática, realizar antes de cateterismo uretral ciego; posponer hasta estabilización si el paciente está inestable.",
         "order": 0
       },
       {
@@ -4588,7 +4588,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Uretra anterior: meato, fosa navicular, uretra peneana y bulbar [calibre/continuidad]. Estenosis [sitio, longitud y calibre mínimo]; extravasación [sitio y extensión], falsa vía, divertículo o defecto de repleción [ ]. Uretra posterior/cuello vesical [solo si opacificados]. Documentar si no se demuestra paso proximal por espasmo, obstrucción o técnica limitada; no inferir evaluación miccional ni reflujo vesicoureteral.",
+        "placeholder": "Uretra anterior: meato/fosa navicular, peneana y bulbar [calibre, contorno, continuidad]. Uretra posterior y cuello vesical solo si opacificados. Estenosis [localización, longitud y calibre], extravasación [sitio/extensión], falsa vía, divertículo o defecto de repleción. Describir paso de contraste a vejiga o interrupción; la extravasación confirma lesión, pero la distinción parcial/completa puede no ser fiable en todos los casos. No inferir fase miccional ni reflujo.",
         "order": 1
       },
       {
@@ -4596,7 +4596,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Uretrografía retrógrada: [sin alteración demostrable / estenosis: sitio y longitud / lesión parcial / disrupción completa / falsa vía / otra]. Segmentos no evaluados [ ].",
+        "placeholder": "Uretrografía retrógrada: [sin alteración demostrable / estenosis anterior: sitio y longitud / lesión con extravasación / interrupción / falsa vía / estudio limitado]. Especificar uretra anterior/posterior realmente evaluada y si hubo opacificación vesical. No clasificar con certeza parcial vs completa si la imagen no lo permite.",
         "order": 2
       },
       {
@@ -4604,14 +4604,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante sospecha de lesión uretral traumática, comunicar hallazgos y correlacionar con urología; evitar instrumentación uretral ciega previa al estudio. La fase miccional para uretra posterior y reflujo requiere VCUG separada cuando esté indicada.",
+        "placeholder": "Ante trauma con sangre en meato o sospecha de lesión uretral, comunicar y coordinar con urología; evitar instrumentación ciega previa. VCUG separada si se necesita fase miccional/uretra posterior o reflujo. En sospecha de lesión uretral femenina, la evaluación suele ser cistouretroscopia y vaginoscopia, no extrapolar automáticamente este protocolo masculino.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "curated_clinical_audit"
   },
   {
@@ -4620,23 +4620,23 @@
     "id": "44a5107c-974f-4abb-8f2e-9c8a3e0ef6c7",
     "body_part": "RIÑONES, URÉTERES Y VEJIGA",
     "version": "1.0",
-    "description": "Urografía intravenosa para evaluación del nefrograma, sistemas colectores, uréteres y vejiga.",
+    "description": "Urografía excretora/IVU con contraste yodado intravenoso y secuencia radiográfica temporizada. Actualmente ha sido casi completamente sustituida por TC-urografía en adultos y uro-RM en niños; reservar para circunstancias seleccionadas donde sea apropiada o no estén disponibles/indicadas técnicas seccionales.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Contraste yodado intravenoso [tipo/volumen]; imágenes [nefrográfica/excretora/tardía/postmiccional] y tiempos [ ]; compresión abdominal [sí/no]; proyecciones [ ]; función renal/antecedentes relevantes [ ]."
+        "text": "Urografía excretora (IVU): documentar indicación precisa, alternativas consideradas y motivo para elegir esta técnica; prueba de embarazo cuando corresponda, antecedentes de reacción a contraste, función renal/riesgos relevantes y protocolo de contraste yodado según manual institucional. Registrar imagen basal, tipo/concentración/volumen de contraste, tiempos de adquisición, fases nefrográfica/excretora/tardía y postmiccional si realizadas, compresión (sí/no) y limitaciones. No aplicar dosis o tiempos universales; adaptar al paciente y pregunta clínica."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Riñones: tamaño, posición, nefrograma y simetría; sistemas pielocaliciales y uréteres opacificados por segmentos; tiempo de excreción; defectos de repleción, estenosis, dilatación o extravasación; vejiga [contorno/capacidad/defecto] y residuo posmiccional si evaluado. No asumir normalidad de uréteres no visualizados."
+        "text": "Riñones: tamaño, posición y contornos visibles; nefrograma, simetría y tiempo de aparición/excreción. Sistemas pielocaliciales y uréteres por segmentos realmente opacificados: calibre, dilatación, estenosis, defectos de repleción, extravasación y variantes. Vejiga: contorno/defectos y residuo postmiccional solo si se adquirió. Registrar asimetría o retraso excretor y segmentos no visualizados; no declarar normales uréteres no opacificados. IVU no caracteriza adecuadamente pequeñas masas parenquimatosas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Urografía intravenosa: [excreción bilateral / retraso o ausencia de excreción / hidronefrosis / defecto de repleción / extravasación / estudio limitado]."
+        "text": "Urografía excretora: [excreción bilateral simétrica / retraso unilateral o bilateral / obstrucción o dilatación / defecto de repleción / extravasación / anomalía anatómica / estudio limitado]. Precisar lado, nivel y fase; declarar segmentos no evaluables. No expresar función renal cuantitativa a partir del tiempo de excreción aislado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Uro-TC, ecografía o evaluación urológica según hallazgos. No inferir función renal cuantitativa ni excluir litiasis radiolúcida con urografía simple."
+        "text": "En adultos, TC-urografía suele ser la técnica seccional preferida cuando está indicada; uro-RM puede ser alternativa según edad, embarazo y contexto. IVU no es estudio inicial habitual de hematuria ni de trauma renal agudo; TC es la modalidad de elección en trauma renal. Puede conservar utilidad selectiva en obstrucción, anatomía o seguimiento de litiasis recurrente cuando las técnicas seccionales no son adecuadas/disponibles. Correlacionar contraste y riesgo individual; no excluir lesión parenquimatosa pequeña."
       }
     },
     "sections": [
@@ -4645,7 +4645,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Contraste yodado intravenoso [tipo/volumen]; imágenes [nefrográfica/excretora/tardía/postmiccional] y tiempos [ ]; compresión abdominal [sí/no]; proyecciones [ ]; función renal/antecedentes relevantes [ ].",
+        "placeholder": "Urografía excretora (IVU): documentar indicación precisa, alternativas consideradas y motivo para elegir esta técnica; prueba de embarazo cuando corresponda, antecedentes de reacción a contraste, función renal/riesgos relevantes y protocolo de contraste yodado según manual institucional. Registrar imagen basal, tipo/concentración/volumen de contraste, tiempos de adquisición, fases nefrográfica/excretora/tardía y postmiccional si realizadas, compresión (sí/no) y limitaciones. No aplicar dosis o tiempos universales; adaptar al paciente y pregunta clínica.",
         "order": 0
       },
       {
@@ -4653,7 +4653,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones: tamaño, posición, nefrograma y simetría; sistemas pielocaliciales y uréteres opacificados por segmentos; tiempo de excreción; defectos de repleción, estenosis, dilatación o extravasación; vejiga [contorno/capacidad/defecto] y residuo posmiccional si evaluado. No asumir normalidad de uréteres no visualizados.",
+        "placeholder": "Riñones: tamaño, posición y contornos visibles; nefrograma, simetría y tiempo de aparición/excreción. Sistemas pielocaliciales y uréteres por segmentos realmente opacificados: calibre, dilatación, estenosis, defectos de repleción, extravasación y variantes. Vejiga: contorno/defectos y residuo postmiccional solo si se adquirió. Registrar asimetría o retraso excretor y segmentos no visualizados; no declarar normales uréteres no opacificados. IVU no caracteriza adecuadamente pequeñas masas parenquimatosas.",
         "order": 1
       },
       {
@@ -4661,7 +4661,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Urografía intravenosa: [excreción bilateral / retraso o ausencia de excreción / hidronefrosis / defecto de repleción / extravasación / estudio limitado].",
+        "placeholder": "Urografía excretora: [excreción bilateral simétrica / retraso unilateral o bilateral / obstrucción o dilatación / defecto de repleción / extravasación / anomalía anatómica / estudio limitado]. Precisar lado, nivel y fase; declarar segmentos no evaluables. No expresar función renal cuantitativa a partir del tiempo de excreción aislado.",
         "order": 2
       },
       {
@@ -4669,14 +4669,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Uro-TC, ecografía o evaluación urológica según hallazgos. No inferir función renal cuantitativa ni excluir litiasis radiolúcida con urografía simple.",
+        "placeholder": "En adultos, TC-urografía suele ser la técnica seccional preferida cuando está indicada; uro-RM puede ser alternativa según edad, embarazo y contexto. IVU no es estudio inicial habitual de hematuria ni de trauma renal agudo; TC es la modalidad de elección en trauma renal. Puede conservar utilidad selectiva en obstrucción, anatomía o seguimiento de litiasis recurrente cuando las técnicas seccionales no son adecuadas/disponibles. Correlacionar contraste y riesgo individual; no excluir lesión parenquimatosa pequeña.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -4685,23 +4685,23 @@
     "id": "de928483-be4b-4be0-a667-39589f5b3306",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Estudio hemodinámico combinado de cuerpos cavernosos que integra medición de presión/flujo (cavernosometría) y opacificación radiológica para localizar drenaje venoso (cavernosografía). Reservado a casos seleccionados; los dos componentes se documentan por separado.",
+    "description": "Procedimiento invasivo combinado de cavernosometría dinámica y cavernosografía para evaluación selectiva de disfunción veno-oclusiva en pacientes cuidadosamente seleccionados. Actualmente se realiza con poca frecuencia; separar mediciones hemodinámicas de anatomía venosa y no aplicar umbrales ni tratamientos automáticos.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Procedimiento realizado [cavernosometría dinámica/cavernosografía/ambos]; indicación [ ]; agente vasoactivo y dosis [ ]; sitio/calibre de punción intracavernosa [ ]; solución/contraste y velocidad de infusión [ ]; presión intracavernosa basal y durante infusión [ ]; flujo requerido para mantener presión [ ]; tiempo de respuesta [ ]; DSA/proyecciones si cavernosografía [ ]; complicaciones [ ]."
+        "text": "DICC combinado [cavernosometría / cavernosografía / ambos]. Documentar indicación excepcional y decisión urológica/andrológica, evaluación previa (historia, Doppler peneano dinámico y respuesta a fármaco si disponibles), consentimiento, agente vasoactivo/dosis/vía/tiempo, acceso intracavernoso, transductores y calibración, solución salina/contraste, velocidad y protocolo de infusión, presión y flujo registrados, secuencia fluoroscópica/DSA, proyecciones, dosis y eventos adversos. Registrar explícitamente si ambos componentes se completaron. Parámetros y fármacos según protocolo validado; no imponer cifras universales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Respuesta eréctil [ ]; presión intracavernosa y curva temporal [ ]; flujo de infusión requerido [ ]; respuesta tras suspensión [ ]; en cavernosografía: opacificación y drenaje venoso [sitio/tiempo]; fuga venosa demostrada [territorio]; extravasación o limitaciones [ ]. PSV/EDV/RI solo si se realizó Doppler separado, con sus mediciones y tiempos; no importar umbrales de Doppler a cavernosometría."
+        "text": "Cavernosometría: presión intracavernosa basal y seriada, presión de equilibrio, flujo requerido para inducir/mantener rigidez, respuesta tras detener infusión y calidad de respuesta farmacológica; indicar condiciones de medición. Cavernosografía: patrón de opacificación, vías de drenaje, territorio y tiempo de fuga demostrada, extensión y limitaciones. Presentar por separado datos funcionales y anatómicos; no diagnosticar fuga venosa por un solo valor, ni mezclar métricas de Doppler con cavernosometría."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Resultado hemodinámico [ ]; fuga venosa [demostrada/no demostrada/no concluyente] en el territorio estudiado; limitaciones [ ]. No asignar etiología neurogénica o mixta desde este procedimiento aislado."
+        "text": "DICC: componente hemodinámico [compatible / no compatible / indeterminado con disfunción veno-oclusiva, según protocolo y contexto]; cavernosografía [fuga demostrada con localización / sin fuga identificable / no concluyente]. Especificar componentes realizados, condiciones técnicas, datos cuantitativos realmente medidos y limitaciones. Evitar una conclusión etiológica definitiva si respuesta farmacológica/técnica fue insuficiente."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con historia, exploración y evaluación urológica. No recomendar prótesis, cirugía ni tratamiento farmacológico automáticamente."
+        "text": "Correlacionar con clínica y Doppler dinámico. Cavernosometría/cavernosografía son pruebas invasivas infrecuentes y de uso selectivo; la arteriografía pudenda se reserva para candidatos a revascularización. No recomendar ligadura venosa: no se recomienda por resultados duraderos pobres. No derivar automáticamente a cirugía, embolización o prótesis; decisión individual por equipo especializado."
       }
     },
     "sections": [
@@ -4710,7 +4710,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "DICC combinado. Documentar indicación y estudios previos (incluido Doppler dinámico), agente vasoactivo/dosis/vía/tiempo según protocolo local, respuesta de rigidez, acceso intracavernoso, transductor y calibración, solución/contraste y parámetros de infusión, secuencia de medición y adquisición fluoroscópica, proyecciones, dosis y limitaciones. Registrar si ambos componentes se completaron; no fijar dosis, presiones o flujos universales.",
+        "placeholder": "DICC combinado [cavernosometría / cavernosografía / ambos]. Documentar indicación excepcional y decisión urológica/andrológica, evaluación previa (historia, Doppler peneano dinámico y respuesta a fármaco si disponibles), consentimiento, agente vasoactivo/dosis/vía/tiempo, acceso intracavernoso, transductores y calibración, solución salina/contraste, velocidad y protocolo de infusión, presión y flujo registrados, secuencia fluoroscópica/DSA, proyecciones, dosis y eventos adversos. Registrar explícitamente si ambos componentes se completaron. Parámetros y fármacos según protocolo validado; no imponer cifras universales.",
         "order": 0
       },
       {
@@ -4718,7 +4718,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cavernosometría: presión intracavernosa basal y seriada, presión de equilibrio, flujo para inducir y mantener rigidez, presión/tiempo de decaimiento tras detener infusión, respuesta clínica y calidad técnica. Cavernosografía: patrón de opacificación y vías de drenaje, sitio(s) de fuga demostrados, tiempo de aparición, extensión y drenaje superficial/profundo/crural/pélvico según visualización. Separar hallazgos funcionales y anatómicos; no inferir fuga venosa solo por un parámetro aislado.",
+        "placeholder": "Cavernosometría: presión intracavernosa basal y seriada, presión de equilibrio, flujo requerido para inducir/mantener rigidez, respuesta tras detener infusión y calidad de respuesta farmacológica; indicar condiciones de medición. Cavernosografía: patrón de opacificación, vías de drenaje, territorio y tiempo de fuga demostrada, extensión y limitaciones. Presentar por separado datos funcionales y anatómicos; no diagnosticar fuga venosa por un solo valor, ni mezclar métricas de Doppler con cavernosometría.",
         "order": 1
       },
       {
@@ -4726,7 +4726,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DICC: [parámetros funcionales compatibles/no compatibles/no concluyentes con disfunción veno-oclusiva] y cavernosografía [fuga demostrada: localización / sin fuga identificable / estudio limitado]. Indicar explícitamente qué componente se realizó y cuáles no fueron evaluables.",
+        "placeholder": "DICC: componente hemodinámico [compatible / no compatible / indeterminado con disfunción veno-oclusiva, según protocolo y contexto]; cavernosografía [fuga demostrada con localización / sin fuga identificable / no concluyente]. Especificar componentes realizados, condiciones técnicas, datos cuantitativos realmente medidos y limitaciones. Evitar una conclusión etiológica definitiva si respuesta farmacológica/técnica fue insuficiente.",
         "order": 2
       },
       {
@@ -4734,7 +4734,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, respuesta farmacológica y Doppler peneano. DICC es invasivo y de uso selectivo; no convertir hallazgos aislados en indicación automática de ligadura, embolización o revascularización. La conducta depende de evaluación urológica/andrológica y selección del paciente.",
+        "placeholder": "Correlacionar con clínica y Doppler dinámico. Cavernosometría/cavernosografía son pruebas invasivas infrecuentes y de uso selectivo; la arteriografía pudenda se reserva para candidatos a revascularización. No recomendar ligadura venosa: no se recomienda por resultados duraderos pobres. No derivar automáticamente a cirugía, embolización o prótesis; decisión individual por equipo especializado.",
         "order": 3
       }
     ],
@@ -4750,23 +4750,23 @@
     "id": "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Arteriografía selectiva de la circulación arterial peneana en escenarios seleccionados; no evalúa por sí sola la competencia venosa ni sustituye el Doppler farmacológico.",
+    "description": "Arteriografía selectiva de arterias pudendas internas y circulación peneana mediante catéter/DSA, reservada a pacientes seleccionados, típicamente jóvenes con insuficiencia arterial postraumática confirmada y considerados para revascularización. No evalúa competencia veno-oclusiva.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación y evaluación previa [ ]; acceso arterial [ ]; catéter y selectividad [ ]; arterias ilíacas internas/pudendas/cavernosas cateterizadas [ ]; vasodilatador intracavernoso [agente/dosis/tiempo] si administrado; contraste [ ]; DSA y proyecciones [ ]; complicaciones [ ]."
+        "text": "Arteriografía pudenda interna/selectiva peneana. Documentar indicación y evaluación previa, especialmente Doppler peneano dinámico y antecedente de trauma pélvico/perineal; justificar consideración de revascularización. Registrar acceso arterial, catéter y selectividad, vasos cateterizados, lateralidad, agente vasoactivo intracavernoso y tiempo si administrado, contraste, DSA/proyecciones y fases, parámetros de radiación, complicaciones y territorios no estudiados. No realizar como estudio rutinario de disfunción eréctil."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Arterias ilíacas internas y ramas pudendas [lado, origen, variantes]; arterias peneanas/cavernosas [trayecto, calibre, estenosis, oclusión, lesión, colaterales]; sitio y grado de lesión [ ]; opacificación distal [ ]; asimetría [ ]; extravasación [ ]; limitaciones [ ]. No inferir fuga venosa a partir de una arteriografía."
+        "text": "Arterias ilíacas internas y ramas pudendas: origen, variantes y trayecto; arterias cavernosas/dorsales y ramas visibles: calibre, estenosis, oclusión, lesión traumática, colaterales y opacificación distal. Describir sitio/lado y extensión de lesión arterial. Registrar respuesta farmacológica y limitaciones. No inferir disfunción veno-oclusiva ni fuga venosa a partir de arteriografía."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos de la circulación arterial peneana [ ]; lesión focal [sitio/lado] si demostrada; variantes anatómicas [ ]."
+        "text": "Arteriografía pudenda: [anatomía arterial sin lesión focal / lesión estenótica u oclusiva: sitio y lado / variante anatómica / estudio limitado]. Aclarar si la lesión candidata a revascularización está demostrada y qué territorios fueron estudiados."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con indicación y evaluación urológica. La decisión de revascularización u otro tratamiento requiere valoración especializada; no sugerir implante ni cirugía automáticamente."
+        "text": "Reservar interpretación y conducta a equipo urológico/andrológico y vascular especializado. La arteriografía se indica solo cuando se considera revascularización peneana, típicamente en pacientes jóvenes seleccionados con lesión arterial postraumática. La competencia veno-oclusiva requiere evaluación independiente; no recomendar revascularización ni cirugía automáticamente."
       }
     },
     "sections": [
@@ -4775,7 +4775,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y evaluación previa [ ]; acceso arterial [ ]; catéter y selectividad [ ]; arterias ilíacas internas/pudendas/cavernosas cateterizadas [ ]; vasodilatador intracavernoso [agente/dosis/tiempo] si administrado; contraste [ ]; DSA y proyecciones [ ]; complicaciones [ ].",
+        "placeholder": "Arteriografía pudenda interna/selectiva peneana. Documentar indicación y evaluación previa, especialmente Doppler peneano dinámico y antecedente de trauma pélvico/perineal; justificar consideración de revascularización. Registrar acceso arterial, catéter y selectividad, vasos cateterizados, lateralidad, agente vasoactivo intracavernoso y tiempo si administrado, contraste, DSA/proyecciones y fases, parámetros de radiación, complicaciones y territorios no estudiados. No realizar como estudio rutinario de disfunción eréctil.",
         "order": 0
       },
       {
@@ -4783,7 +4783,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arterias ilíacas internas y ramas pudendas [lado, origen, variantes]; arterias peneanas/cavernosas [trayecto, calibre, estenosis, oclusión, lesión, colaterales]; sitio y grado de lesión [ ]; opacificación distal [ ]; asimetría [ ]; extravasación [ ]; limitaciones [ ]. No inferir fuga venosa a partir de una arteriografía.",
+        "placeholder": "Arterias ilíacas internas y ramas pudendas: origen, variantes y trayecto; arterias cavernosas/dorsales y ramas visibles: calibre, estenosis, oclusión, lesión traumática, colaterales y opacificación distal. Describir sitio/lado y extensión de lesión arterial. Registrar respuesta farmacológica y limitaciones. No inferir disfunción veno-oclusiva ni fuga venosa a partir de arteriografía.",
         "order": 1
       },
       {
@@ -4791,7 +4791,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos de la circulación arterial peneana [ ]; lesión focal [sitio/lado] si demostrada; variantes anatómicas [ ].",
+        "placeholder": "Arteriografía pudenda: [anatomía arterial sin lesión focal / lesión estenótica u oclusiva: sitio y lado / variante anatómica / estudio limitado]. Aclarar si la lesión candidata a revascularización está demostrada y qué territorios fueron estudiados.",
         "order": 2
       },
       {
@@ -4799,7 +4799,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con indicación y evaluación urológica. La decisión de revascularización u otro tratamiento requiere valoración especializada; no sugerir implante ni cirugía automáticamente.",
+        "placeholder": "Reservar interpretación y conducta a equipo urológico/andrológico y vascular especializado. La arteriografía se indica solo cuando se considera revascularización peneana, típicamente en pacientes jóvenes seleccionados con lesión arterial postraumática. La competencia veno-oclusiva requiere evaluación independiente; no recomendar revascularización ni cirugía automáticamente.",
         "order": 3
       }
     ],
@@ -4815,23 +4815,23 @@
     "id": "6855cd08-4a75-41f1-a7c8-ded0cf9c2164",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Angiografía por catéter y sustracción digital de la circulación intracraneal. Documentar los vasos realmente cateterizados y las fases adquiridas; no asumir estudio completo de arco aórtico o vasos cervicales si no se realizaron.",
+    "description": "Angiografía cerebral diagnóstica por catéter con sustracción digital (DCA/DSA) para evaluación de territorios intracraneales seleccionados. El informe debe reflejar pregunta clínica, vasos realmente cateterizados, fases adquiridas, variantes, hallazgos y limitaciones; no asumir estudio completo si fue parcial.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Angiografía por catéter con sustracción digital. Registrar acceso, vasos selectivamente cateterizados (carótidas internas y/o sistema vertebrobasilar), lado, proyecciones y fases arterial, capilar y venosa obtenidas. Añadir adquisiciones rotacionales/3D solo si se realizaron. Especificar limitaciones técnicas y territorios no estudiados."
+        "text": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, heparinización/flush según protocolo y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Carótida interna intracraneal derecha/izquierda: [permeable; estenosis/oclusión y segmento]. Cerebral anterior (A1-A2 y comunicante anterior), cerebral media (M1 y ramas), cerebral posterior y sistema vertebrobasilar: [anatomía, calibre y llenado]. Aneurisma [sitio, cuello, dimensiones y orientación]; malformación/fístula arteriovenosa [arterias aferentes, nidus o punto fistuloso, drenaje venoso]; vasoespasmo [segmento y grado]; circulación colateral y fase venosa [ ]. Describir variantes anatómicas y territorios no opacificados."
+        "text": "Describir por cada vaso realmente estudiado: origen, trayecto, calibre, estenosis/oclusión, disección, aneurisma (vaso, cuello, dimensiones, orientación), malformación arteriovenosa/fístula (aferencias, nidus/punto fistuloso, drenaje y tiempos), vasoespasmo, trombo, circulación colateral y fase venosa. Incluir variantes anatómicas y territorios no opacificados. Para lesiones, precisar proyecciones que las demuestran y relación con ramas/perforantes cuando visible."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angiografía cerebral: [sin anomalía angiográfica demostrable en los territorios estudiados / aneurisma / malformación arteriovenosa / fístula dural o pial / estenosis / oclusión / vasoespasmo / variante anatómica], con localización y lateralidad. Precisar si la evaluación fue parcial."
+        "text": "Angiografía cerebral: [sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar de forma directa y documentada los hallazgos urgentes o potencialmente inestables al equipo responsable. Cualquier recomendación de tratamiento endovascular, cirugía o seguimiento debe individualizarse por el equipo neurovascular; no se genera automáticamente a partir de la plantilla."
+        "text": "Comunicar de inmediato hallazgos urgentes o complicaciones al equipo responsable y documentar la comunicación. Recomendaciones de tratamiento endovascular, cirugía o seguimiento deben individualizarse en equipo neurovascular según anatomía, clínica y riesgos. Registrar complicaciones del acceso y neurológicas, así como el plan posprocedimiento conforme al protocolo local."
       }
     },
     "sections": [
@@ -4840,7 +4840,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía por catéter con sustracción digital. Registrar acceso, vasos selectivamente cateterizados (carótidas internas y/o sistema vertebrobasilar), lado, proyecciones y fases arterial, capilar y venosa obtenidas. Añadir adquisiciones rotacionales/3D solo si se realizaron. Especificar limitaciones técnicas y territorios no estudiados.",
+        "placeholder": "Angiografía cerebral diagnóstica por catéter/DSA. Registrar indicación y pregunta clínica, consentimiento, acceso y lado, sistema de catéteres, vasos selectivamente cateterizados (carótidas comunes/internas, vertebrales y ramas según objetivo), proyecciones, series y fases arterial-capilar-venosa, adquisiciones rotacionales/3D si realizadas, contraste y volumen, sedación, parámetros de radiación, heparinización/flush según protocolo y complicaciones. Documentar vasos no cateterizados, limitaciones y si el estudio es parcial. Técnica y seguridad conforme a protocolo neurointervencionista institucional.",
         "order": 0
       },
       {
@@ -4848,7 +4848,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Carótida interna intracraneal derecha/izquierda: [permeable; estenosis/oclusión y segmento]. Cerebral anterior (A1-A2 y comunicante anterior), cerebral media (M1 y ramas), cerebral posterior y sistema vertebrobasilar: [anatomía, calibre y llenado]. Aneurisma [sitio, cuello, dimensiones y orientación]; malformación/fístula arteriovenosa [arterias aferentes, nidus o punto fistuloso, drenaje venoso]; vasoespasmo [segmento y grado]; circulación colateral y fase venosa [ ]. Describir variantes anatómicas y territorios no opacificados.",
+        "placeholder": "Describir por cada vaso realmente estudiado: origen, trayecto, calibre, estenosis/oclusión, disección, aneurisma (vaso, cuello, dimensiones, orientación), malformación arteriovenosa/fístula (aferencias, nidus/punto fistuloso, drenaje y tiempos), vasoespasmo, trombo, circulación colateral y fase venosa. Incluir variantes anatómicas y territorios no opacificados. Para lesiones, precisar proyecciones que las demuestran y relación con ramas/perforantes cuando visible.",
         "order": 1
       },
       {
@@ -4856,7 +4856,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía cerebral: [sin anomalía angiográfica demostrable en los territorios estudiados / aneurisma / malformación arteriovenosa / fístula dural o pial / estenosis / oclusión / vasoespasmo / variante anatómica], con localización y lateralidad. Precisar si la evaluación fue parcial.",
+        "placeholder": "Angiografía cerebral: [sin anomalía demostrable en territorios estudiados / aneurisma / MAV / fístula dural o pial / estenosis / oclusión / disección / vasoespasmo / otro]. Localización, lateralidad y características relevantes [ ]. Precisar alcance del estudio, vasos no estudiados y limitaciones; no concluir normalidad de territorios no cateterizados.",
         "order": 2
       },
       {
@@ -4864,14 +4864,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar de forma directa y documentada los hallazgos urgentes o potencialmente inestables al equipo responsable. Cualquier recomendación de tratamiento endovascular, cirugía o seguimiento debe individualizarse por el equipo neurovascular; no se genera automáticamente a partir de la plantilla.",
+        "placeholder": "Comunicar de inmediato hallazgos urgentes o complicaciones al equipo responsable y documentar la comunicación. Recomendaciones de tratamiento endovascular, cirugía o seguimiento deben individualizarse en equipo neurovascular según anatomía, clínica y riesgos. Registrar complicaciones del acceso y neurológicas, así como el plan posprocedimiento conforme al protocolo local.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
