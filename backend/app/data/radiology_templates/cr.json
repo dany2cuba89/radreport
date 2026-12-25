@@ -5335,7 +5335,7 @@
     "id": "02b045b8-e65e-4b27-911d-e9a3d72727df",
     "body_part": "LINFÁTICOS",
     "version": "1.0",
-    "description": "Estudio fluoroscópico de vasos y ganglios linfáticos con contraste, según vía de acceso realmente utilizada. La técnica y el territorio opacificado condicionan la interpretación.",
+    "description": "Plantilla paraguas histórica retirada en Tanda 103. Sustituida por linfangiografía transpedal convencional y linfangiografía intranodal ecoguiada, que tienen accesos y objetivos técnicos diferentes.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5388,7 +5388,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
@@ -11386,6 +11386,102 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con clínica, Doppler dinámico y, si se realizó, cavernosometría. El procedimiento es invasivo y de uso selectivo; no recomendar tratamiento venoso automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Linfangiografía Transpedal Convencional (Canulación de Linfáticos del Pie)",
+    "modality": "CR",
+    "id": "f1a0c005-0003-4000-8000-000000000001",
+    "body_part": "LINFÁTICOS",
+    "version": "1.0",
+    "description": "Linfangiografía invasiva mediante tinción, disección y canulación de un vaso linfático dorsal del pie. Técnica laboriosa y lenta, conservando utilidad en fugas linfáticas infrainguinales y casos seleccionados; no es la vía intranodal.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso transpedal [derecho/izquierdo/bilateral]. Documentar inyección intradérmica de colorante en espacios interdigitales, identificación del vaso linfático, incisión/disección y canulación, contraste oleoso [tipo/volumen según protocolo], velocidad/tiempo de inyección, fluoroscopia seriada, proyecciones y tiempo total de seguimiento. Registrar dificultad, extravasación en el sitio de acceso, ruptura de vaso y limitaciones. No fijar volumen o velocidad universales.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vasos linfáticos del pie y trayecto ascendente por pierna [ ]; progresión por región inguinal/pélvica/retroperitoneal/abdominal/torácica según opacificación y tiempo; conducto torácico/cisterna del quilo [solo si visualizados]; obstrucción, colaterales, reflujo dérmico, extravasación o fuga [localización]; drenaje venoso [si demostrado]. Describir asimetría y territorios no opacificados; no asumir normalidad por falta de progresión.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Linfangiografía transpedal: [fuga linfática en ... / obstrucción ... / progresión y drenaje en territorio opacificado / estudio limitado]. Indicar lado, sitio y extensión demostrada; no inferir ausencia de fuga en territorios no visualizados.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación y estudios previos. La vía transpedal puede ser prolongada y técnicamente exigente; la selección de acceso y eventual intervención depende del equipo de radiología intervencionista. No prescribir embolización o cirugía automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Linfangiografía Intranodal Ecoguiada (Punción Ganglionar)",
+    "modality": "CR",
+    "id": "f1a0c005-0003-4000-8000-000000000002",
+    "body_part": "LINFÁTICOS",
+    "version": "1.0",
+    "description": "Linfangiografía invasiva mediante punción percutánea ecoguiada de ganglios inguinales e inyección de contraste oleoso para opacificar linfáticos centrales; no requiere disección/canulación de linfáticos del pie.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso intranodal [inguinal derecho/izquierdo/bilateral u otra estación justificada], bajo guía ecográfica. Registrar ganglio puncionado, trayecto de aguja, confirmación de posición, contraste oleoso [tipo/volumen según protocolo], velocidad/tiempo de inyección, fluoroscopia seriada, proyecciones, campo y tiempo de seguimiento. Documentar extravasación perinodal, dificultad de acceso y limitaciones. No describir canulación transpedal si no se realizó.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Opacificación de ganglios de acceso y vasos eferentes; progresión hacia cadenas ilíacas, retroperitoneales, cisterna del quilo y conducto torácico solo si visualizados; fugas/colecciones linfáticas [sitio, lado, extensión], reflujo, obstrucción, colaterales y drenaje venoso [si demostrado]. Precisar si se opacificó el territorio central y qué segmentos quedaron no evaluables. No asumir normalidad de linfáticos no opacificados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Linfangiografía intranodal: [fuga linfática en ... / obstrucción ... / opacificación central ... / estudio limitado]. Especificar estación de acceso, progresión y sitio de fuga si demostrado; no inferir ausencia de fuga si no se visualizó el territorio sospechoso.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con indicación, cirugía previa y estudios de imagen. La técnica puede utilizarse como guía para intervenciones linfáticas seleccionadas; no indicar embolización automáticamente ni extrapolar el resultado a territorios no opacificados.",
         "order": 3
       }
     ],
