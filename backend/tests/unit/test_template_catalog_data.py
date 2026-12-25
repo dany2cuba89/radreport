@@ -3147,3 +3147,28 @@ def test_tanda_215_renal_mesenteric_hip_and_venous_mrv_are_distinct_and_have_no_
     assert "sistema venoso iliocavo" in iliocavo["name"].lower()
     assert "no asignar relevancia clínica" in iliocavo["sections"][2]["placeholder"].lower()
     assert "budd-chiari" in portal["description"].lower()
+
+
+def test_tanda_216_gynecologic_mr_templates_have_no_hidden_defaults_and_respect_scoring_limits():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0001-4000-8000-000000000009",
+        "f1a0c002-0001-4000-8000-000000000010",
+        "f1a0c002-0001-4000-8000-000000000011",
+        "f1a0c002-0001-4000-8000-000000000012",
+        "f1a0c002-0001-4000-8000-000000000013",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+
+    endometriosis, fibroids, cervix, endometrium, adnexal = [by_id[i] for i in ids]
+    assert "enfermedad peritoneal superficial microscópica" in endometriosis["description"].lower()
+    assert "zona de unión aislado" in fibroids["sections"][1]["placeholder"].lower()
+    assert "evaluación sistémica" in cervix["sections"][2]["placeholder"].lower()
+    assert "lvsi" in endometrium["sections"][1]["placeholder"].lower()
+    assert "no-dce" in adnexal["sections"][0]["placeholder"].lower()
+    assert "sin forzar score" in adnexal["sections"][2]["placeholder"].lower()
