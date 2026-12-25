@@ -1646,3 +1646,27 @@ def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reportin
     assert "1–3 s/cuadro" in by_id[ids[6]]["sections"][0]["placeholder"]
     assert "No aplicar puntos de corte de comida sólida" in by_id[ids[7]]["sections"][1]["placeholder"]
     assert "¹¹¹In-DTPA" in by_id[ids[8]]["sections"][0]["placeholder"]
+
+
+def test_tanda_165_abdominal_radiographs_keep_projection_and_indication_limits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    supine = by_id["f8887bce-2bc5-4740-8de2-f27a5fe3f3c1"]
+    erect = by_id["c53f9af5-ed3c-4626-905c-3b9ac578335a"]
+    series = by_id["c6c08c83-2228-43af-b54c-0cad7e610c35"]
+    pediatric = by_id["c2d30e06-9b96-4c7c-acd8-a713a63277b1"]
+    kub = by_id["390db0cd-8f88-47ee-964b-d3bc664e7da0"]
+    assert "no excluye neumoperitoneo" in supine["description"].lower()
+    assert "niveles hidroaéreos" in supine["sections"][1]["placeholder"].lower()
+    assert "hemidiafragmas" in erect["sections"][0]["placeholder"].lower()
+    assert "decúbito lateral izquierdo" in erect["sections"][0]["placeholder"].lower()
+    assert "proyecciones realmente adquiridas" in series["sections"][0]["placeholder"].lower()
+    assert "no asumir que se adquirió la serie completa" in series["sections"][0]["placeholder"].lower()
+    assert "edad gestacional" in pediatric["sections"][0]["placeholder"].lower()
+    assert "enterocolitis necrosante" in pediatric["sections"][1]["placeholder"].lower()
+    assert "radiopacos" in kub["description"].lower()
+    assert "no excluye litiasis" in kub["sections"][2]["placeholder"].lower()
+    for item in (supine, erect, series, pediatric, kub):
+        assert item["is_active"]
+        assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
+        assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
