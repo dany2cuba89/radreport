@@ -9,8 +9,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Definiciones hardcoded: **533**.
 - Activas: **384**.
 - Inactivas/históricas: **149**.
-- UUID únicos: **528**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **528**.
+- UUID únicos: **533**; duplicados: **0**.
+- UUID del catálogo con revisión individual documentada: **533**.
 - Pendientes de revisión individual por UUID: **0**.
 
 El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
