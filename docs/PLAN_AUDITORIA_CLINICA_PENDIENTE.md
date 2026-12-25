@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 84B.
+Última actualización: Tanda 85.
 
 ## Estado global
 
@@ -10,8 +10,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Activas: **378**.
 - Inactivas/históricas: **147**.
 - UUID únicos: **525**.
-- UUID del catálogo con revisión individual documentada: **459**.
-- Pendientes de revisión individual: **66**.
+- UUID del catálogo con revisión individual documentada: **467**.
+- Pendientes de revisión individual: **58**.
 
 «Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
@@ -31,22 +31,17 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Tanda 82: 16 paraguas históricos CT/MR/NM/PET revisados como inactivos sustituidos.
 - Tanda 83: PET SSTR y 123I-MIBG revisados.
 - Tanda 84: drenajes percutáneos separados por órgano; ecografía escrotal, peneana, prostática y de cuello delimitadas; correcciones de riñón/vejiga, abdomen, rodilla y suprarrenales.
+- Tanda 85: radiografías de cadera, calcáneo, codo, antebrazo, sacro/cóccix, dedos y tórax portátil delimitadas a técnica y región realmente adquiridas.
 
 ## Pendientes por UUID
 
-### CR — 35 pendientes
+### CR — 27 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
-- `97e3ed5a-9211-4376-939c-a148512de33c` — Radiografía de Antebrazo (AP y Lateral)
 - `0b55450b-3262-47a9-844c-d45df8ac7a1c` — Artrografía multirregional (retirada del selector; sustituida por protocolos articulares individuales) (inactiva/histórica)
-- `3204ff79-b1ad-4380-b62b-40bf9e1ecfc2` — Radiografía de Articulación Temporomandibular (Boca Abierta/Cerrada)
-- `6d0e31f3-fb2c-4efe-ae68-12391af43b8b` — Radiografía de Cadera (AP y Rana/Lauenstein)
-- `4f2be252-9874-4db8-b383-bd3453e5ee6e` — Radiografía de Calcáneo (Axilar)
 - `a83bd84f-ce0e-46e1-86c9-54a17ddbc38c` — Radiografía de Clavícula
-- `deee4639-7a1f-49cc-97fe-f8cf9e3ca139` — Radiografía de Codo (AP, Lateral, Oblicuas)
 - `64c5bc31-85bf-4613-92dd-098635f67fda` — Radiografía Simple Columna (Cervical, Dorsal, Lumbar, Dorsolumbar, Lumbosacra, Total, Odontoides) (inactiva/histórica)
 - `f7143b95-7388-40f5-a94a-cdedcff0f5ab` — Radiografía de Cráneo AP y Lateral (inactiva/histórica)
 - `7ec24268-c987-4f7c-9c5c-a7b559950656` — Radiografía de Cráneo Carrasquilla (Base de Cráneo) (inactiva/histórica)
-- `a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be` — Radiografía de Dedo(s) (AP, Lateral, Oblicua)
 - `51aab183-e30f-4e92-aedc-76bbac45ab32` — Radiografía de Escápula
 - `b11defb6-6efd-45dc-94b6-7865633c79b3` — Radiografía Simple Extremidad (Hombro, Codo, Muñeca, Mano, Rodilla, Tobillo, Pie, Dedo, Clavícula, Escápula, Mortise, Túnel) (inactiva/histórica)
 - `bfc2a448-d60b-466f-b526-6bc94946f525` — Radiografía de Fémur (AP y Lateral)
@@ -56,10 +51,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `45345550-177d-42a5-b132-5cda1601f625` — Mamografía Bilateral (CC y MLO) / Unilateral / Estereotáctica con BAAF (inactiva/histórica)
 - `fdb6d6da-f951-4a1c-a931-9ffb0de3de5a` — Radiografía de Mandíbula (AP, Lateral, Towne)
 - `3f3c1ff2-3ae4-4825-99ff-831c71d2ea94` — Radiografía de Muñeca (AP, Lateral, Oblicua)
-- `be64a7d7-ffb2-4f56-96e3-657be8d880e1` — Radiografía de Sacro y Cóccix
 - `4bfd7516-2234-44c0-b59b-5cf63b2eb780` — Radiografía de Pierna / Tibia-Peroné (AP y Lateral)
 - `cf005ab6-cca7-4b2b-93b3-8f8c61a69c90` — Radiografía Simple Tórax (PA/Lateral / AP Portátil / Lordótica / Telecardiograma Simple/Completo/Perfilograma / Distancia) (inactiva/histórica)
-- `9e0714ba-02d0-41e6-a860-31f881e089d9` — Radiografía de Tórax (AP Portátil)
 - `3dd1a38a-695e-44f4-9411-3378242be041` — Radiografía de Tórax (Lordótica) (inactiva/histórica)
 - `f0bd089b-1b23-4e09-a660-393b309a24ad` — Radiografía de Tórax AP Portátil (inactiva/histórica)
 - `413059e6-64fc-474e-948a-6051043aa99b` — Radiografía de Tórax Lordótica (inactiva/histórica)
@@ -134,3 +127,10 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Total: **525** definiciones; **378** activas; **147** inactivas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
 - Auditoría individual: **446 UUID del catálogo** documentados; **79 pendientes**. Inventario exacto por UUID/modalidad: este archivo.
+
+
+## Estado tras Tanda 85
+
+- Total: **525** definiciones; **378** activas; **147** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
+- Auditoría individual: **467 UUID del catálogo** documentados; **58 pendientes**. Inventario exacto por UUID/modalidad: este archivo.
