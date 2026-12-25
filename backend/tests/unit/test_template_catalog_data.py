@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 555
-    assert len(ids) == len(set(ids)) == 555
+    assert len(records) == 557
+    assert len(ids) == len(set(ids)) == 557
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,7 +53,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 404
+    assert len(active) == 406
     assert len(inactive) == 151
     assert len(active) + len(inactive) == len(records)
 
@@ -229,6 +229,27 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_102_separates_cavernosometry_from_cavernosography():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    combined = by_id["de928483-be4b-4be0-a667-39589f5b3306"]
+    cavernosometry = by_id["f1a0c005-0001-4000-8000-000000000001"]
+    cavernosography = by_id["f1a0c005-0001-4000-8000-000000000002"]
+
+    assert combined["name"] == "Estudio DICC Combinado (Cavernosometría + Cavernosografía Dinámica)"
+    assert "combinado" in combined["description"].lower()
+    assert cavernosometry["name"] == "Cavernosometría Dinámica (Presión / Flujo Intracavernoso)"
+    assert cavernosography["name"] == "Cavernosografía Dinámica (Venografía de Cuerpos Cavernosos)"
+
+    manometry = " ".join(section["placeholder"] for section in cavernosometry["sections"]).lower()
+    venography = " ".join(section["placeholder"] for section in cavernosography["sections"]).lower()
+    assert "presión intracavernosa" in manometry and "flujo" in manometry
+    assert "no incluye venografía" in cavernosometry["description"].lower()
+    assert "vías de drenaje" in venography and "sitio" in venography
+    assert "no incluye medición manométrica" in cavernosography["description"].lower()
+    assert "no emitir indicación automática" in cavernosometry["sections"][3]["placeholder"].lower()
+    assert all(not (section["default_text"] or "").strip() for item in (cavernosometry, cavernosography) for section in item["sections"])
+
 
 def test_tanda_101_separates_native_aortic_disease_cta_from_traumatic_aortic_injury():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
