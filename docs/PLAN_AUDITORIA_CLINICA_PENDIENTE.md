@@ -1142,3 +1142,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Las seis entradas originales quedan revisadas; se incorpora la séptima plantilla de hernia inguinal/femoral como nueva fila revisada. **Validación clínica final: 0/431 aprobadas; liberación clínica: 0/431 aprobadas.** La segunda pasada no equivale a validación final ni autorización de producción.
 - Fuentes: ACR Appropriateness Criteria Hernia (2022); AIUM Abdomen/Retroperitoneum Practice Parameter; AIUM MSK Ultrasound Practice Parameter (2023); ASH SCD Cerebrovascular Guideline (2020); ISUOG 11–14-week Ultrasound Guideline (2023); ACR Breast Implant Evaluation 2025 (tanda previa).
 - No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+
+### Tanda 238 — hernia dinámica, ganglión, mano/pie MSK y drepanocitosis (2026-12-25)
+- Segunda pasada acumulada: **424/430 entradas de auditoría**; pendientes **6/430**. US: **100/106 entradas revisadas**; **6 pendientes**. Catálogo activo: **429 plantillas**.
+- Hernia pared/inguinal: se explicita examen en reposo, Valsalva y bipedestación; cuello, contenido, reducibilidad, relación con vasos epigástricos para directa/indirecta y vasos femorales/ligamento para femoral. No diagnosticar estrangulación por US aislada.
+- Ganglión: se detallan tres ejes, contenido/pared/septos, compresibilidad, vascularidad interna/periférica y cuello/comunicación solo si demostrado; diferenciar bursitis y lesión sólida vascular.
+- Mano MSK: se amplía a poleas A1–A5, flexores/extensores, placas volares, ligamentos colaterales, bandas sagitales/hood extensor y dinámica.
+- Pie MSK: se amplía fascia plantar completa, placas plantares con estrés, espacios intermetatarsianos, maniobra de Mulder y diferenciación neuroma vs bursitis; tobillo y nervios interdigitales siguen protocolos dedicados.
+- TCD drepanocitosis: se alinea con ASH 2020 y AHA 2024; cribado HbSS/HbSβ0 de 2–16 años; TCD no imagen TAMMV normal <170, condicional 170–199, anormal ≥200; TCCD TAMX ≥185 en dos mediciones o >205 en una. Umbrales no intercambiables; no usar PSV ni extrapolar a HbSC. Se mantiene técnica no imagen vs TCCD explícita.
+- No se crean registros adicionales. Validación final/liberación clínica siguen pendientes.
+- Fuentes: AIUM MSK 2023 (https://onlinelibrary.wiley.com/doi/10.1002/jum.16228); Washington Groin Hernia Protocol 2024 (https://depts.washington.edu/usrad/wordpress/wp-content/uploads/2024/04/Hernia-Protocol-3.2024-1.pdf); ASH SCD Cerebrovascular Guideline 2020 (https://ashpublications.org/bloodadvances/article/4/8/1554/454384/); AHA/ASA Primary Stroke Prevention 2024 (https://www.ahajournals.org/doi/10.1161/STR.0000000000000475).
+- No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
