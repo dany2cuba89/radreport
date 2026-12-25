@@ -965,3 +965,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - No se crean registros adicionales. Validación final y liberación clínica siguen pendientes.
 - Fuentes: ACR Ultrasound-Guided Breast Interventional Procedures (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=125&ReleaseId=2); ACR BI-RADS v2025 (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/BI-RADS); AIUM MSK US 2023 (https://onlinelibrary.wiley.com/doi/10.1002/jum.16228); SMFM Consult Series #70 2024 (https://publications.smfm.org/publications/560-society-for-maternal-fetal-medicine-consult-series-70/).
 - No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+
+### Tanda 226 — datación, anatomía, tercer trimestre, gemelar y 3D/4D (2026-12-25)
+- Segunda pasada acumulada: **354/430**; pendientes **76/430**. US: **30/106** revisadas; **76 pendientes**.
+- Datación 1T por CRL: se precisa media de tres mediciones cuando posible, plano neutro y calidad; en ART la EDD se calcula por edad embrionaria/transferencia, no CRL; MSD no es método para EDD y CRL >84 mm no debe usarse para datación. ACOG/AIUM/SMFM; ISUOG.
+- Anatomía 2T: se explicita survey por sistemas (cerebro/cráneo, cara, cuello, columna, cuatro cámaras/tractos/3VT, tórax/diafragma, abdomen, extremidades, placenta/cordón) y registro de vistas no obtenidas. Doppler no universal en gestación de bajo riesgo. ISUOG.
+- Tercer trimestre: se refuerza EDD fiable, biometría/PFE con fórmula/curva, comparación/intervalo de crecimiento, líquido y placenta; Doppler/BPP solo por indicación. No redatar por biometría tardía ni diagnosticar FGR por cifra aislada. ISUOG 2024.
+- Gemelar: corionicidad por membrana/lambda/T y capas antes de 13+6, no solo número de masas placentarias; identificación constante A/B, discordancia, DVP, UA y ACM-PSV para TAPS. Vigilancia ISUOG: DC cada 4 semanas tras primer trimestre/anatomía; MC cada 2 semanas desde 16 semanas, ajustado a complicaciones.
+- 3D/4D: se refuerza como complemento de superficie; no sustituye anatomía 2D ni permite excluir anomalías internas por renderizado normal.
+- No se crean registros adicionales. Validación final y liberación clínica siguen pendientes.
+- Fuentes: ACOG/AIUM/SMFM Methods for Estimating Due Date (https://grin.io/archive/www.acog.org~clinical~clinical-guidance~committee-opinion~articles~2017~05~methods-for-estimating-the-due-date.html); ISUOG 11–14-week scan (https://obgyn.onlinelibrary.wiley.com/doi/full/10.1002/uog.26106); ISUOG mid-trimester scan (https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.24888); ISUOG third-trimester scan 2024 (https://onlinelibrary.wiley.com/doi/full/10.1002/uog.27538); ISUOG twin pregnancy 2025 (https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166).
+- No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
