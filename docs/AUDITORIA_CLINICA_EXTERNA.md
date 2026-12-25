@@ -3308,3 +3308,16 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Prueba de no regresión:** verifica la retirada del paraguas, la independencia de los dos trazadores y que el informe de pertecnetato no atribuya organificación ni RAIU de radioyodo.
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
+
+
+## Tanda 139 — TC de cráneo: sin contraste, postcontraste y simple más postcontraste (CT)
+
+**Resultado:** se confirmó que son tres adquisiciones distintas y no deben confundirse: (1) TC sin contraste IV para escenarios agudos/no agudos según indicación; (2) TC postcontraste de fase única, sin asumir una fase simple previa; y (3) TC con fase simple y postcontraste cuando ambas aportan información para una pregunta seleccionada. Se renombró la segunda como «TC de Cráneo Postcontraste IV (Fase Única; Indicación Seleccionada)» y se reforzó la descripción de la tercera. Ambas variantes contrastadas se limitan a indicaciones justificadas y no se presentan como estudio inicial rutinario de trauma o ictus. Se añade regresión que protege la distinción de fases y prohíbe inferir permeabilidad arterial/venosa desde TC convencional.
+
+**Fuentes externas contrastadas:**
+1. ACR–ASNR–SPR — *Practice Parameter for the Performance of Computed Tomography (CT) of the Head*: el contraste IV puede aumentar sensibilidad para masas, infección o algunas alteraciones vasculares; su uso depende de la indicación y no convierte el estudio en angiografía/venografía. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=76&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Altered Mental Status, Coma, Delirium, and Psychosis*: la TC craneal contrastada puede considerarse ante sospecha de infección, tumor o inflamación, pero no aporta valor significativo como primera línea aguda frente a TC sin contraste; el estudio simple+contraste no tiene respaldo como imagen inicial rutinaria en ese escenario. https://acsearch.acr.org/docs/insufficient/AMS
+3. ACR — *Appropriateness Criteria: Brain Tumors* (2024): MRI sin y con contraste es el examen preferido para evaluación tumoral; CT con o sin contraste no sustituye el protocolo de RM cuando esta está disponible y es apropiada. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=336
+
+**Límite:** no usar la TC postcontraste convencional para declarar permeabilidad de senos durales o arterias; no inferir una fase simple que no se adquirió; no usar simple+contraste como protocolo universal.
+
