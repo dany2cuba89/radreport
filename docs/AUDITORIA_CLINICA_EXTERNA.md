@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global reconciliado tras Tanda 156:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 17/425 han completado segunda pasada semántica (PT 3, DX 5, NM 9), 408/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
+**Estado global reconciliado tras Tanda 157:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 20/425 han completado segunda pasada semántica (PT 3, DX 5, NM 12), 405/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -3310,6 +3310,25 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
+
+## Tanda 157 — Segunda pasada semántica de tres protocolos gastrointestinales NM
+
+**Alcance:** se revisan las cuatro secciones de Meckel, sangrado digestivo con eritrocitos autólogos y vaciamiento gástrico sólido adulto. Se mantienen como estudios independientes.
+
+| UUID | Plantilla | Resultado |
+|---|---|---|
+| `e21a6a10-9c3d-4a5b-8f21-001000000002` | Gammagrafía para divertículo de Meckel | Se especifica la secuencia dinámica (flujo si se realiza y adquisición abdominal de al menos 30 min, con extensión según sospecha), preparación/pretratamiento individualizados, actividad fisiológica tardía y falsos positivos urinarios/inflamatorios/vasculares. Detecta mucosa gástrica ectópica funcionante, no todo divertículo; un resultado negativo no excluye divertículo sin mucosa funcionante. |
+| `e21a6a10-9c3d-4a5b-8f21-001000000003` | Sangrado digestivo con eritrocitos autólogos marcados | Se limita la indicación a sangrado manifiesto activo/recurrente y se desaconseja uso rutinario para sangrado oculto crónico. Se aclaran métodos de marcaje, adquisición dinámica continua inicial de al menos 60 min, cobertura completa y criterios diagnósticos simultáneos: actividad extravascular nueva, aumento de intensidad y movimiento intestinal. Se corrige el riesgo de localizar erróneamente el origen a partir de imágenes tardías tras intervalos sin adquisición. |
+| `f1a0c00a-0001-4000-8000-000000000001` | Vaciamiento gástrico — comida sólida estandarizada adulto | Se refuerza protocolo de 4 h, medición directa a 4 h (no extrapolada), registro de comida/ingesta y referencias específicas, glucemia y confusores farmacológicos, incluidos agonistas GLP-1. Se evita indicar suspensión universal de medicamentos; si falta el punto de 4 h o la comida no es válida, se limita la conclusión. |
+
+**Fuentes externas contrastadas:**
+1. SNMMI/ACNM — *Procedure Standard/Practice Guideline for Gastrointestinal Bleeding Scintigraphy 3.0* (2025; DOI 10.2967/jnmt.124.269004): indicaciones, no ayuno, marcaje de eritrocitos, adquisición dinámica, criterios de actividad extravascular/aumento/movimiento y límites de imágenes tardías. https://snmmi.org/Web/Clinical-Practice/Procedure-Standards/Standards/Gastrointestinal%20Bleeding%20Scintigraphy%203_0
+2. EANM — *TechGuide 2023*, capítulo 5: protocolos de adquisición de Meckel y gammagrafía gastrointestinal, fase de flujo, dinámica mínima de 30 min y extensión cuando la sospecha persiste. https://eanm.org/wp-content/uploads/2024/06/EANM_2023_TechGuide.pdf
+3. SNMMI — *Meckel Diverticulum Scintigraphy 2.0* (actualización pendiente): fundamento del pertecnetato para detectar mucosa gástrica ectópica funcionante y límites de detección. https://snmmi.org/Web/Web/Clinical-Practice/Procedure-Standards/Standards/Meckel-Diverticulum-Scintigraphy-2.0.aspx
+4. AGA — *Clinical Practice Guideline on Management of Gastroparesis* (octubre 2025): preferencia por prueba de vaciamiento de 4 h frente a 2 h o menos, medición directa a 4 h, comida con valores de referencia validados y control de confusores como hiperglucemia, opioides, agonistas GLP-1 y procinéticos. https://www.gastrojournal.org/article/S0016-5085(25)05857-3/fulltext
+5. ACR–ACNM–SNMMI–SPR — *Practice Parameter for the Performance of Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy*: preparación, glucemia y protocolo estandarizado de comida sólida. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
+
+**Pruebas:** se añade `test_tanda_157_meckel_gi_bleeding_and_solid_gastric_emptying`. Las tres plantillas quedan `REVISADA_Y_CORREGIDA_T157`; siguen `PENDIENTE_VALIDACION_FINAL` y `NO_APROBADA_PARA_LIBERACION`. NM 12/37 con segunda pasada; total acumulado 20/425. Sin cambios de inventario.
 
 ## Tanda 156 — Segunda pasada semántica de gammagrafía pulmonar (NM, 3 plantillas)
 
