@@ -3126,31 +3126,14 @@
     "body_part": "ESPECTROSCOPÍA TUMORAL",
     "version": "1.0",
     "description": "MRS como complemento de RM anatómica/perfusión en lesión intracraneal tumoral o indeterminada; no sustituye histología ni debe usarse como cribado.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "¹H-MRS añadida a RM cerebral dirigida. Registrar campo magnético, fabricante/plataforma si pertinente, secuencia (PRESS/STEAM/semi-LASER u otra), TE/TR, voxel único o multivoxel, dimensiones y localización del voxel, número de promedios, supresión de agua, shimming, referencia contralateral y calidad espectral. Especificar si se adquirió antes o después del contraste. No imponer TE/3 T universales."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Indicar lesión anatómica y región muestreada; relación del voxel con componente sólido, necrosis, edema y tejido normal. Describir NAA, Cho, Cr, mI, lactato, lípidos y metabolitos específicos (p. ej., 2-HG) solo si la secuencia permite identificarlos con fiabilidad. Informar ratios y/o cuantificación con método/unidades; señalar contaminación por lípidos, volumen parcial, mala homogeneidad o supresión deficiente. Integrar con difusión, perfusión, realce y evolución."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Patrón metabólico [ ], concordante/no concordante con lesión [ ]. Hallazgos pueden apoyar diferencial o caracterización, pero no establecen histología ni grado tumoral por sí solos. Limitaciones [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con RM convencional, perfusión, antecedentes terapéuticos y anatomía patológica cuando disponible. Para sospecha de recurrencia frente a lesión relacionada con tratamiento, integrar con evolución y otras técnicas; no emitir diagnóstico definitivo por MRS aislada."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación/pregunta [caracterización pretratamiento / diferencial / recurrencia vs cambio postratamiento]. Campo [ ], secuencia [ ], TE/TR [ ], voxel(es) [dimensiones y coordenadas], multivoxel/voxel único [ ], referencia [ ], supresión/shimming [ ], contraste antes/después [ ], calidad [ ].",
+        "placeholder": "Indicación/pregunta [caracterización pretratamiento / diferencial / recurrencia vs cambio postratamiento]. Campo [ ], secuencia [ ], TE/TR [ ], voxel(es) [dimensiones y coordenadas], multivoxel/voxel único [ ], referencia [ ], supresión de agua/shimming [ ], contraste antes/después [ ], calidad y espectro de referencia [ ]. Documentar si la adquisición permite evaluar metabolitos de interés; no asumir sensibilidad equivalente entre campo, secuencia o TE distintos.",
         "order": 0
       },
       {
@@ -3158,7 +3141,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [localización y dimensiones], zona muestreada [ ], componente sólido/necrosis/edema [ ]. Espectro: NAA [ ], Cho [ ], Cr [ ], mI [ ], lactato [ ], lípidos [ ], 2-HG u otro metabolito solo si validado [ ]. Ratios/método [ ]. Artefactos, contaminación y limitaciones [ ]. Correlación con DWI/ADC, perfusión y realce [ ].",
+        "placeholder": "Lesión [localización y dimensiones], zona muestreada [ ], proporción de componente sólido/necrosis/edema [ ]. Espectro: NAA [ ], Cho [ ], Cr [ ], mI [ ], lactato [ ], lípidos [ ], 2-HG u otro metabolito solo si la técnica y el procesamiento están validados [ ]. Ratios o concentraciones, método y unidades [ ]. Artefactos, contaminación por grasa/LCR, volumen parcial y limitaciones [ ]. Correlación con DWI/ADC, perfusión, realce y evolución.",
         "order": 1
       },
       {
@@ -3166,7 +3149,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón espectral [ ], interpretación complementaria [ ], limitaciones [ ]. No inferir histología o grado únicamente por MRS.",
+        "placeholder": "Patrón espectral [ ], interpretación complementaria [ ], concordancia con imagen [ ], limitaciones [ ]. MRS puede apoyar el diferencial o la evaluación de recurrencia frente a cambios terapéuticos, pero no establece por sí sola histología, grado ni respuesta tumoral.",
         "order": 2
       },
       {
@@ -3174,14 +3157,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con RM anatómica, perfusión, evolución clínica y patología. MRS no sustituye biopsia ni criterios de respuesta.",
+        "placeholder": "Integrar con RM anatómica, perfusión, tratamiento recibido, evolución clínica y patología cuando esté disponible. No sustituye biopsia ni criterios de respuesta basados en imagen/criterios específicos del tumor.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -3191,31 +3174,14 @@
     "body_part": "ESPECTROSCOPÍA EPILEPSIA",
     "version": "1.0",
     "description": "MRS complementaria en evaluación seleccionada de epilepsia, especialmente temporal; protocolo y lateralidad deben documentarse y no sustituye RM de protocolo de epilepsia ni EEG.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "¹H-MRS complementaria a RM cerebral con protocolo de epilepsia. Registrar campo, secuencia, TE/TR, voxel y orientación bilateral (hipocampo/temporal mesial u otra región), dimensiones, promedios, supresión de agua, shimming, referencia contralateral y calidad. Ajustar ubicación al foco sospechado y evitar contaminación por LCR, hueso o grasa."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Comparación lado a lado de NAA, Cho, Cr y otros metabolitos detectables; consignar ratios/método y asimetría. Correlacionar con volumen y señal hipocampal, arquitectura, esclerosis mesial temporal y otros hallazgos estructurales. Documentar si el estudio se realizó cerca de una crisis, estado postictal o tratamiento, si conocido. Señalar solapamiento metabólico y artefactos."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Asimetría/patrón metabólico [ ], lado [ ], concordancia con hallazgos estructurales [ ]. MRS puede aportar información lateralizadora complementaria, pero no localiza de forma definitiva la zona epileptógena ni reemplaza EEG/video-EEG."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con semiología, EEG/video-EEG y RM de epilepsia. La selección para cirugía requiere evaluación multidisciplinaria; no emitir lateralización quirúrgica automática."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [epilepsia temporal / foco extratemporal / evaluación prequirúrgica]. Campo [ ], secuencia [ ], TE/TR [ ], voxel derecho [ ], voxel izquierdo [ ], referencia [ ], supresión/shimming y calidad [ ]. Fecha de última crisis si disponible [ ].",
+        "placeholder": "Indicación [epilepsia temporal / foco extratemporal / evaluación prequirúrgica]. Campo [ ], secuencia [ ], TE/TR [ ], voxel derecho [ ], voxel izquierdo [ ], ubicación anatómica y orientación [ ], referencia [ ], supresión/shimming y calidad [ ]. Fecha de última crisis y estado postictal si se conocen [ ]. Evitar contaminación por LCR, hueso y grasa; documentar asimetría de colocación.",
         "order": 0
       },
       {
@@ -3223,7 +3189,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Metabolitos por lado: NAA [ ], Cho [ ], Cr [ ], mI/Glx/lactato si medidos [ ]. Ratios y método [ ]. Asimetría [ ]. Correlación con volumen/señal hipocampal, arquitectura y RM estructural [ ]. Contaminación/artefactos [ ].",
+        "placeholder": "Metabolitos por lado/región: NAA [ ], Cho [ ], Cr [ ], mI/Glx/lactato si medidos [ ]. Ratios, método y calidad [ ]. Asimetría [ ]. Correlación con volumen/señal hipocampal, arquitectura, esclerosis mesial temporal y RM estructural [ ]. Contaminación/artefactos y posibles factores periictales o farmacológicos [ ].",
         "order": 1
       },
       {
@@ -3231,7 +3197,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón [ ], lateralidad sugerida [ ], correlación estructural [ ], limitaciones [ ]. No equiparar asimetría espectral con zona epileptógena confirmada.",
+        "placeholder": "Patrón [ ], lateralidad sugerida [ ], correlación estructural [ ], limitaciones [ ]. MRS puede aportar información lateralizadora complementaria; no equiparar asimetría metabólica con zona epileptógena confirmada ni con lateralización suficiente para cirugía.",
         "order": 2
       },
       {
@@ -3239,14 +3205,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con EEG/video-EEG, semiología y RM de epilepsia; evaluación prequirúrgica multidisciplinaria.",
+        "placeholder": "Integrar con semiología, EEG/video-EEG, RM de epilepsia y evaluación prequirúrgica multidisciplinaria. No utilizar MRS aislada para indicar resección ni para sustituir monitorización electroclínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -3256,31 +3222,14 @@
     "body_part": "ESPECTROSCOPÍA METABÓLICA",
     "version": "1.0",
     "description": "MRS dirigida a sospecha de enfermedad metabólica, mitocondrial, trastorno de sustancia blanca o encefalopatía; metabolitos y regiones según hipótesis clínica.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "¹H-MRS complementaria a RM cerebral. Registrar campo, secuencia, TE/TR, voxel(es), regiones (sustancia blanca afectada y referencia no afectada; ganglios basales/ventrículos u otras según indicación), tamaño, supresión de agua, shimming, promedios y calidad. Elegir TE y localización según metabolito/entidad sospechada; no fijar un protocolo universal. Si se busca un metabolito específico, indicar si la técnica está validada para su detección."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir NAA, Cr, Cho, mI, Glx, lactato y otros picos solo si identificables; registrar localización y distribución, no solo presencia/ausencia. Correlacionar con patrón T2/FLAIR, difusión, afectación simétrica/asimétrica, edad y contexto clínico/laboratorio. Diferenciar lactato real de artefacto lipídico y considerar contaminación ventricular/LCR. No atribuir etiología metabólica específica por un pico aislado."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Patrón metabólico [ ], distribución [ ], concordancia con RM [ ]. Interpretación [compatible con / sugestiva de / inespecífica para] el contexto clínico. Especificar que la MRS aislada no confirma un error innato del metabolismo."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con edad, clínica, bioquímica/metabolitos, genética y evaluación especializada. Seleccionar estudios confirmatorios según hipótesis; no recomendar tratamiento metabólico por MRS aislada."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación/hipótesis [mitocondrial / leucodistrofia / trastorno metabólico / encefalopatía / otra]. Campo [ ], secuencia [ ], TE/TR [ ], voxel(es) y regiones [ ], referencia [ ], metabolito objetivo [ ], calidad y limitaciones [ ].",
+        "placeholder": "Indicación/hipótesis [mitocondrial / leucodistrofia / trastorno metabólico / encefalopatía / otra]. Campo [ ], secuencia [ ], TE/TR [ ], voxel(es) y regiones [ ], referencia [ ], metabolito objetivo [ ], calidad y limitaciones [ ]. Selección de TE y localización adaptada al metabolito sospechado; documentar si el pico buscado es técnicamente resoluble.",
         "order": 0
       },
       {
@@ -3288,7 +3237,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón anatómico T2/FLAIR/DWI [ ]. Metabolitos por región: NAA [ ], Cr [ ], Cho [ ], mI [ ], Glx [ ], lactato [ ], otros picos identificables [ ]. Distribución y comparación con referencia [ ]. Artefactos/contaminación [ ]. Correlación clínica y bioquímica disponible [ ].",
+        "placeholder": "Patrón anatómico T2/FLAIR/DWI [ ]. Metabolitos por región: NAA [ ], Cr [ ], Cho [ ], mI [ ], Glx [ ], lactato [ ], y otros picos (p. ej., alanina, glicina, succinato u otros) solo si se identifican con fiabilidad [ ]. Distribución, simetría y comparación con referencia [ ]. Artefactos/contaminación lipídica o ventricular [ ]. Correlación con edad, clínica y bioquímica disponible [ ].",
         "order": 1
       },
       {
@@ -3296,7 +3245,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón metabólico [ ], distribución [ ], relación con hipótesis [ ], limitaciones [ ]. No confirmar etiología por MRS aislada.",
+        "placeholder": "Patrón metabólico [ ], distribución [ ], relación con hipótesis [ ], limitaciones [ ]. Un pico aislado o un patrón inespecífico no confirma etiología ni un error innato del metabolismo; evitar atribución etiológica sin correlación bioquímica/genética.",
         "order": 2
       },
       {
@@ -3304,14 +3253,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con bioquímica, genética y evaluación neurometabólica. Estudios confirmatorios según sospecha clínica.",
+        "placeholder": "Correlación con edad, bioquímica/metabolitos, genética y evaluación neurometabólica. Estudios confirmatorios dirigidos según hipótesis clínica; no recomendar tratamiento específico por MRS aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -3321,24 +3270,7 @@
     "body_part": "AORTA",
     "version": "1.0",
     "description": "Evaluación dedicada de aorta torácica y/o abdominal para aneurisma, disección, enfermedad congénita, inflamatoria u otra aortopatía. No incluye runoff arterial de miembros inferiores; definir cobertura según la pregunta clínica.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-RM de aorta con cobertura definida por la indicación (torácica, abdominal o toracoabdominal), secuencias anatómicas y angiográficas 3D con/sin contraste según función renal, contraindicación y protocolo local. ECG-gating para raíz/aorta ascendente cuando sea relevante; documentar cobertura, contraste, calidad y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Aorta por segmentos incluidos: raíz, senos, unión sinotubular, ascendente, arco, descendente torácica, hiato, suprarrenal e infrarrenal. Diámetros máximos medidos perpendicularmente al eje central [mm] y nivel exacto. Aneurisma, flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, inflamación y ramas supraaórticas/viscerales/renales solo si cubiertas. Extensión y complicaciones [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Aortopatía [tipo] en [segmento], diámetro máximo [mm], extensión [ ], ramas afectadas [ ], complicaciones [ ]. Segmentos no cubiertos/no valorables [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con estudios previos y modalidad complementaria según sospecha y urgencia. Seguimiento o valoración especializada según diámetro, crecimiento, etiología y contexto clínico; no aplicar umbrales universales ni indicar cirugía automáticamente."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -3353,7 +3285,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir por segmentos incluidos y medir diámetros en plano perpendicular al eje central: raíz/senos, unión sinotubular, ascendente, arco, descendente, hiato, suprarrenal e infrarrenal [solo los cubiertos]. Pared: flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, realce/inflamación [ ]. Ramas y vasos de salida incluidos [ ]. Relación con estructuras, complicaciones y comparación [ ].",
+        "placeholder": "Describir solo segmentos incluidos y medir diámetros en plano perpendicular al eje central, indicando convención/bordes y nivel: raíz/senos, unión sinotubular, ascendente, arco, descendente, hiato, suprarrenal e infrarrenal [solo los cubiertos]. Comparar con técnica y nivel equivalentes. Pared/luz: flap íntimal, luz verdadera/falsa, trombo mural, hematoma, úlcera, realce/inflamación [ ]. Ramas y vasos de salida incluidos [ ]. Relación con estructuras, complicaciones y comparación [ ].",
         "order": 1
       },
       {
@@ -3361,7 +3293,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Aortopatía [ ], segmento [ ], diámetro máximo [mm] y método/plano de medición [ ]; extensión [ ]; ramas [ ]; complicaciones [ ]. Limitaciones y segmentos no cubiertos [ ].",
+        "placeholder": "Aortopatía [ ], segmento [ ], diámetro máximo [mm], nivel y convención/plano de medición [ ]; extensión [ ]; ramas [ ]; complicaciones [ ]. Diferenciar hallazgo estable de cambio real considerando técnica/medición previas. Limitaciones y segmentos no cubiertos [ ].",
         "order": 2
       },
       {
@@ -3376,7 +3308,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v2"
   },
   {
@@ -3385,32 +3317,15 @@
     "id": "f1a0c002-0003-4000-8000-000000000002",
     "body_part": "URETRA",
     "version": "1.0",
-    "description": "Protocolo complementario para anatomía uretral compleja, lesión traumática posterior, estenosis posterior seleccionada, divertículo, fístula, tumor o complicación periuretral. No es estudio inicial rutinario de toda estenosis; RUG/VCUG, endoscopia o ecografía tienen indicaciones de primera línea según el escenario.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM pélvica/uretrográfica de alta resolución con T2 multiplanar y secuencias sensibles a líquido, T1 y DWI; contraste si se sospecha tumor, inflamación activa, absceso o fístula y no está contraindicado. Adaptar cobertura y preparación a anatomía y pregunta clínica; documentar si se utilizó distensión/gel uretral."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Segmento uretral evaluado [anterior/bulbar/peniana/membranosa/prostática]; sitio, longitud y calibre de estenosis [ ]; obliteración [ ]; espongiofibrosis/señal periuretral [ ]; falsa vía, divertículo, litiasis, fístula, extravasación, absceso o masa [ ]; relación con cuello vesical, próstata, cuerpos cavernosos, pubis y esfínter [ ]. En trauma, describir brecha y extremos uretrales/hematoma [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Alteración uretral [ ], segmento [ ], extensión/longitud [ ], complicaciones asociadas [ ]. Indicar si la evaluación es limitada y qué segmentos no se visualizan."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con urología y estudio endoscópico/uretrográfico. RUG ± VCUG continúa siendo referencia habitual para definir localización y longitud de estenosis masculina; RM como complemento en estenosis posterior compleja, trauma pélvico o patología periuretral asociada."
-      }
-    },
+    "description": "RM uretral y periuretral de resolución espacial alta para anatomía compleja: lesión uretral posterior/trauma pélvico, estenosis seleccionada, divertículo (incluido femenino), fístula, tumor o complicación periuretral. Es complementaria y no sustituye de forma universal RUG/VCUG, cistoscopia o ecografía uretral; la elección depende de sexo/anatomía y pregunta clínica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [trauma pélvico/PFUI / estenosis posterior compleja / divertículo / fístula / tumor / absceso / otra]. Cobertura y protocolo de alta resolución [ ]. T2 multiplanar, T1, DWI/ADC y contraste [si indicado]; distensión uretral/gel [sí/no/no aplicable]. Calidad y limitaciones [ ]. Estudios previos RUG/VCUG/cistoscopia [ ].",
+        "placeholder": "Indicación [trauma pélvico/PFUI / estenosis posterior compleja / divertículo uretral / fístula / tumor / absceso / otra]. Sexo/anatomía relevante para el protocolo [ ]. Cobertura y protocolo de alta resolución [ ]. T2 multiplanar, T1, DWI/ADC y contraste [si indicado]; distensión uretral/gel/endoluminal [sí/no/no aplicable]. Calidad y limitaciones [ ]. Estudios previos RUG/VCUG/cistoscopia/ecografía [ ].",
         "order": 0
       },
       {
@@ -3418,7 +3333,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Uretra y segmento evaluado [ ]. Estenosis: sitio, longitud, calibre mínimo y extensión [ ]; obliteración [ ]. Señal de cuerpo esponjoso/espongiofibrosis [ ]. Trauma: discontinuidad, brecha, extremos, hematoma y relación con pubis/esfínter [ ]. Divertículo, falsa vía, fístula, absceso, litiasis o masa [ ]. Relaciones con próstata, cuello vesical y cuerpos cavernosos [ ].",
+        "placeholder": "Uretra y segmento evaluado [ ]. Estenosis: sitio, longitud, calibre mínimo y extensión [ ]; obliteración [ ]. Trauma: discontinuidad, brecha, extremos, hematoma y relación con pubis/esfínter [ ]. Divertículo: localización, tamaño, configuración, ostium si visible, contenido y extensión circunferencial [ ]. Fístula, absceso, litiasis o masa [ ]. Describir relaciones con vagina/vestíbulo y suelo pélvico cuando corresponda, o con próstata, cuello vesical y cuerpos cavernosos según anatomía. Señal periuretral/espongiofibrosis cuando aplique [ ].",
         "order": 1
       },
       {
@@ -3426,7 +3341,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Alteración [ ], segmento [ ], longitud/extensión [ ], complicaciones [ ]. Segmentos no valorables [ ].",
+        "placeholder": "Alteración [ ], segmento [ ], longitud/extensión [ ], relaciones anatómicas y complicaciones [ ]. En divertículo, describir configuración y extensión; en trauma, brecha y alineación. Segmentos no valorables [ ].",
         "order": 2
       },
       {
@@ -3434,14 +3349,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación urológica. Uretrografía retrógrada y/o cistouretrografía miccional según anatomía y sospecha; RM como complemento en casos complejos, no como sustituto universal de RUG/cistoscopia.",
+        "placeholder": "Correlación urológica/uroginecológica. RUG ± VCUG para delinear estenosis masculina y segmento proximal en obliteración; VCUG puede ser útil para visualizar uretra femenina completa. RM como complemento en estenosis posterior compleja, trauma, divertículo, fístula o patología periuretral; no sustituye universalmente RUG/cistoscopia.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "clinical_split_v2"
   },
   {
