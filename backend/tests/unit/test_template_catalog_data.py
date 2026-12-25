@@ -1307,3 +1307,32 @@ def test_tanda_139_head_ct_noncontrast_postcontrast_and_paired_phases_are_distin
     assert "no afirmar permeabilidad" in postcontrast["sections"][1]["placeholder"].lower()
     assert "no es estudio de primera línea rutinario" in postcontrast["description"].lower()
 
+
+
+def test_tanda_153_pet_templates_enforce_quantitative_and_tracer_specific_limits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "pt"}
+    oncology = by_id["1550dbac-e2ce-4851-9f5b-56ad66e03c7f"]
+    infection = by_id["2993652e-77c9-46cf-8a94-76dc3ded711c"]
+    sstr = by_id["f1a0c007-0001-4000-8000-000000000001"]
+
+    oncology_technique = oncology["sections"][0]["placeholder"].lower()
+    oncology_findings = oncology["sections"][1]["placeholder"].lower()
+    oncology_impression = oncology["sections"][2]["placeholder"].lower()
+    assert "actividad administrada y residual para actividad neta" in oncology_technique
+    assert "misma normalización, equipo/reconstrucción armonizada" in oncology_findings
+    assert "no aplicar deauville fuera de linfoma" in oncology_findings
+    assert "no comparar cambios de suv/sul como respuesta" in oncology_impression
+
+    infection_recommendations = infection["sections"][3]["placeholder"].lower()
+    assert "cta es la modalidad anatómica inicial" in infection_recommendations
+    assert "primeros 4 meses posquirúrgicos" in infection_recommendations
+    assert "leucocitos autólogos marcados con spect/ct" in infection_recommendations
+
+    sstr_technique = sstr["sections"][0]["placeholder"].lower()
+    sstr_findings = sstr["sections"][1]["placeholder"].lower()
+    sstr_impression = sstr["sections"][2]["placeholder"].lower()
+    assert "55–75 min para 68ga-dotatate" in sstr_technique
+    assert "45–90 min para 64cu-dotatate" in sstr_technique
+    assert "proceso uncinado pancreático" in sstr_findings
+    assert "krenning adaptada a pet" in sstr_findings
+    assert "no son directamente intercambiables" in sstr_impression
