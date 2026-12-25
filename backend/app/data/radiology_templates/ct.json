@@ -1668,7 +1668,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de pelvis con cortes de 1-2 mm, reconstrucciones multiplanares; fase simple sin contraste o fase con contraste yodado portal (60-70 s) para valorar vísceras pélvicas, adenopatías, colecciones o trauma. Se cubre de crestas ilíacas a sínfisis pubiana; ventana de partes blandas y ósea.",
+        "placeholder": "TC de pelvis con contraste yodado IV en una única fase postcontraste seleccionada según la pregunta clínica; documentar temporización y cobertura real. Reconstrucciones multiplanares y ventanas de partes blandas/ósea. No asumir fase sin contraste, fases nefrográfica/excretora ni cobertura abdominal; extender a abdomen-pelvis cuando la indicación requiera estadificación o evaluación abdominopélvica.",
         "order": 0
       },
       {
@@ -1676,7 +1676,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Huesos pélvicos: [sin fracturas / fractura de rama pubiana / diástasis sacroilíaca / lesiones líticas o blásticas]. Vejiga [distendida de pared fina / engrosada / hematoma intravesical]. Próstata y vesículas seminales de tamaño [normal / aumentado]; en mujeres útero y anexos [normales / quiste / masa]. Recto [sin alteraciones / engrosamiento / colección]. Se observa [líquido libre en fondo de saco / hematoma extraperitoneal / adenopatías ilíacas ... / absceso pélvico]. Vasos ilíacos permeables [o aneurisma o estenosis]. No neumoperitoneo.",
+        "placeholder": "Huesos pélvicos: [sin fracturas / fractura / lesión focal]. Vejiga [distensión, pared, contenido]; próstata y vesículas seminales o útero/anexos según anatomía y pregunta clínica; recto y tejidos perirrectales; cadenas ganglionares pélvicas; líquido libre, hematoma, colección o masa dentro del campo. Vasos ilíacos solo en la medida en que estén opacificados en la fase adquirida. Describir límites de cobertura y no extrapolar hallazgos al abdomen no incluido.",
         "order": 1
       },
       {
@@ -1751,12 +1751,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Pelvis con Contraste (Oncológico / Ginecológico / Urológico)",
+    "name": "TAC de Pelvis con Contraste (Plantilla Histórica Retirada)",
     "modality": "CT",
     "id": "1b7134cb-e4b6-4a2e-8a6d-52a27be5beb0",
     "body_part": "PELVIS",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Pelvis con Contraste (Oncológico / Ginecológico / Urológico)",
+    "description": "Plantilla histórica inactiva. Mezclaba estadificación oncológica, patología ginecológica y urológica bajo el rótulo de CT pelvis aislada. No usar para estadificación abdominopélvica ni para caracterización de masas anexiales; seleccionar un protocolo de abdomen-pelvis, uro-TC o RM/US pélvica según indicación.",
     "defaults": {},
     "sections": [
       {
@@ -1792,7 +1792,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
