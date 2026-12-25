@@ -179,3 +179,11 @@ UUID históricos de otras plantillas.
 - Total: **528** definiciones; **380** activas; **148** inactivas.
 - Auditoría individual: **504 UUID del catálogo** documentados; **24 pendientes**.
 - Tanda 87: 11 plantillas activas CR corregidas y 15 UUID históricos inactivos revisados como sustituidos.
+
+## Estado tras Tanda 88
+
+- Total: **528** definiciones; **380** activas; **148** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 127 (101 activas).
+- UUID únicos: **528**; auditoría individual documentada: **528**; pendientes por UUID: **0**.
+- Tanda 88: revisión individual de los 24 UUID US pendientes; correcciones focales en glándulas salivales, hombro MSK, mama unilateral, riñón/vejiga, ganglios cervicales y ecografía de partes blandas. Los paraguas históricos revisados permanecen inactivos.
+- Pendientes técnicos: pytest, build, integración del selector, migración Alembic y revisión de CI. No se han ejecutado ni se declara merge/deploy.
