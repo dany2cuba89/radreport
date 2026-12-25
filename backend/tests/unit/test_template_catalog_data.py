@@ -556,14 +556,32 @@ def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
     nm_ids = {item["id"] for item in json.loads((CATALOG_DIR / "nm.json").read_text(encoding="utf-8"))}
     pt_ids = {item["id"] for item in json.loads((CATALOG_DIR / "pt.json").read_text(encoding="utf-8"))}
 
-    # FDG oncology/infection have one canonical PT definition each; SSTR DOTATATE is PET, not NM/SPECT.
+    # The historical NM copies were modality duplicates, not separate clinical indications.
     assert "f1a0c005-0001-4000-8000-000000000002" not in by_id
     assert "f1a0c007-0001-4000-8000-000000000003" not in by_id
     assert "f1a0c007-0001-4000-8000-000000000001" not in nm_ids
     assert "f1a0c007-0001-4000-8000-000000000001" in pt_ids
-    assert by_id["1550dbac-e2ce-4851-9f5b-56ad66e03c7f"]["modality"] == "PT"
-    assert by_id["2993652e-77c9-46cf-8a94-76dc3ded711c"]["modality"] == "PT"
-    assert by_id["f1a0c007-0001-4000-8000-000000000001"]["modality"] == "PT"
+
+    oncology = by_id["1550dbac-e2ce-4851-9f5b-56ad66e03c7f"]
+    infection = by_id["2993652e-77c9-46cf-8a94-76dc3ded711c"]
+    sstr = by_id["f1a0c007-0001-4000-8000-000000000001"]
+    viability = by_id["f1a0c009-0001-4000-8000-000000000002"]
+
+    assert oncology["modality"] == infection["modality"] == sstr["modality"] == "PT"
+    assert viability["modality"] == "NM"
+    assert "oncología" in oncology["name"].lower()
+    assert "infección" in infection["name"].lower()
+    assert "viabilidad miocárdica" in viability["name"].lower()
+
+    # The four report sections retain indication-specific content; myocardial viability is not a generic FDG PET.
+    for template in (oncology, infection, viability):
+        assert [section["id"] for section in template["sections"]] == EXPECTED_SECTION_IDS
+        assert [section["label"] for section in template["sections"]] == EXPECTED_SECTION_LABELS
+    assert "neoplasia" in oncology["sections"][0]["placeholder"].lower()
+    assert "microbiología" in infection["sections"][0]["placeholder"].lower()
+    assert "mismatch" in viability["sections"][1]["placeholder"].lower()
+    assert "perfusión en reposo" in viability["sections"][0]["placeholder"].lower()
+    assert not any("viabilidad miocárdica" in item["name"].lower() for item in by_id.values() if item["modality"] == "PT")
 
 
 def test_catalog_modality_totals_match_the_reviewed_inventory():
