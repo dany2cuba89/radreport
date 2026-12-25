@@ -697,7 +697,8 @@ def test_tanda_133_generic_scrotal_umbrella_removed_and_urgent_nonurgent_protoco
     nonurgent = by_id["82d7daa2-f751-4fce-a535-7d7c9e6ca697"]
     urgent = by_id["b8c9d012-4e3f-4a61-9b20-000000000001"]
 
-    assert "no es protocolo" in nonurgent["description"].lower()
+    assert "no urgente" in nonurgent["description"].lower()
+    assert "protocolo urgente independiente" in nonurgent["description"].lower()
     assert "varicocele" in nonurgent["name"].lower()
     assert "no utilizar esta plantilla para escroto agudo" in nonurgent["sections"][1]["placeholder"].lower()
     assert "urgente" in urgent["name"].lower()
@@ -758,7 +759,7 @@ def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated(
     assert "fibrosis epidural" in postoperative["name"].lower()
     assert "infección y fuga de lcr tienen protocolos dedicados" in postoperative["description"].lower()
     assert "no incluir protocolo de infección" in postoperative["sections"][0]["placeholder"].lower()
-    assert "no programar rm a las 6–8 semanas como intervalo universal" in postoperative["sections"][3]["placeholder"].lower()
+    assert "no imponer rm a las 6–8 semanas como intervalo universal" in postoperative["sections"][3]["placeholder"].lower()
     assert "sospecha de infección" in infection["name"].lower()
     infection_technique = infection["sections"][0]["placeholder"].lower()
     assert "pre y posgadolinio" in infection_technique
