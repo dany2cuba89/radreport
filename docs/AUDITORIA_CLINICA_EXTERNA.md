@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 90):** el inventario contiene 539 UUID; los 528 UUID iniciales, cinco UUID de Tanda 89 y seis UUID de Tanda 90 tienen revisión individual documentada. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 91):** el inventario contiene 543 UUID; los 528 UUID iniciales, cinco UUID de Tanda 89, seis UUID de Tanda 90 y cuatro UUID de Tanda 91 tienen revisión individual documentada. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2484,3 +2484,28 @@ La revisión semántica encontró agrupaciones activas que no se justificaban po
 9. **ACR Practice Parameter for MRI of the Fingers or Toes.** Sustenta la evaluación dedicada de tendones flexores/extensores, poleas anulares, placas volares, ligamentos y lesiones de falanges/dedos. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=10
 
 **Límites:** las referencias sustentan diferencias técnicas y de alcance; no certifican la ejecución local ni convierten parámetros de un fabricante o institución en estándares universales.
+
+
+## Tanda 91 — separación de mielografía, TIPS y RM de tobillo/pie
+
+### Cambios en CR
+
+- `55956787-9dea-43f5-b29f-2cf33663a1af` queda como **Creación de TIPS**: acceso inicial, cateterización de vena hepática, punción portal, colocación de stent y gradiente portosistémico pre/post.
+- Se crea `a7c9e1f3-5b6d-4f80-9a12-c3d5e7f90123` — **Revisión de TIPS**, centrada en venografía del shunt implantado, manometría, localización de disfunción y maniobras realizadas (angioplastia, extensión/restenting, trombectomía o embolización solo si se efectuaron).
+- `ecc301a3-d6b9-451b-b0f0-46c83411ea1d` queda como **Mielografía Cervical**.
+- Se crean `b8d0f2a4-6c8e-4012-a345-d6e8f0a1b2c3` — **Mielografía Torácica** y `c9e1f3a5-7d9f-4123-b456-e7f901a2b3c4` — **Mielografía Lumbar**. Cada una documenta región objetivo, distribución del contraste, acceso utilizado y cobertura efectiva; no presupone punción cervical directa ni que se hayan estudiado todos los niveles.
+
+### Cambios en MR
+
+- `e08dc2c9-200d-4794-b859-f09685cc8548` queda como **RM de Tobillo**, con cobertura de mortaja, sindesmosis, ligamentos, tendones y articulación tibiotalar/subtalar; excluye fascia plantar y antepié.
+- Se crea `f8b0d2e4-6a8c-4e10-9f32-b4c6d8e0f123` — **RM de Pie**, centrada en tarso, metatarsianos, falanges, fascia plantar, placas plantares y antepié.
+
+### Fuentes externas contrastadas
+
+1. **EASL Clinical Practice Guidelines on TIPS (Journal of Hepatology, 2025).** Diferencia la creación del TIPS de la revisión de una derivación existente; la revisión se basa en evaluación morfológica angiográfica y medición de gradientes, en contexto de sospecha clínica o Doppler de disfunción. No existe un umbral Doppler aislado que justifique revisión automática. https://www.journal-of-hepatology.eu/article/S0168-8278%2825%2900066-2/fulltext
+2. **ACR–ASNR–SPR Practice Parameter for Myelography and Cisternography.** Describe la administración intratecal y el uso de fluoroscopia/TC-mielografía, con acceso lumbar o cervical según caso y cobertura del territorio opacificado. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64&ReleaseId=2
+3. **RadiologyInfo — Myelography (revisado 2026).** Explica el objetivo anatómico de la mielografía y que el contraste se administra habitualmente por vía lumbar, aunque el acceso cervical puede utilizarse en casos seleccionados; la región objetivo y la distribución deben documentarse. https://www.radiologyinfo.org/en/info/myelography
+4. **ACR Appropriateness Criteria — Chronic Ankle Pain (revisión 2026).** Trata tobillo como región de estudio propia y distingue evaluación de ligamentos, tendones, lesión osteocondral y estructuras profundas. https://acsearch.acr.org/docs/69422/Narrative/
+5. **ACR Appropriateness Criteria — Chronic Foot Pain (revisión 2025).** Trata pie como región diferenciada; contempla fascia, tendones/ligamentos, lesiones óseas, articulaciones y tejidos blandos del pie. https://acsearch.acr.org/docs/69424/Narrative/
+
+**Límites:** la separación de plantillas delimita qué región y qué procedimiento se documentan; no obliga a realizar intervenciones ni a ampliar cobertura anatómica no adquirida.
