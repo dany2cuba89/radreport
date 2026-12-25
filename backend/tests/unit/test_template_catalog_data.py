@@ -92,6 +92,9 @@ def test_dxa_templates_follow_iscd_reporting_positions():
     assert advanced["is_active"] is True
     assert "VFA" in advanced["name"] and "TBS" in advanced["name"]
     advanced_text = " ".join(section["placeholder"] for section in advanced["sections"]).lower()
+    assert "adultos ≥40 años" in advanced_text
+    assert "l1-l4 sin exclusiones" in advanced_text
     assert "artefacto estructural o patológico severo" in advanced_text
     assert "no debe determinar tratamiento por sí solo" in advanced_text
+    assert "no informar cambio seriado de tbs" in advanced_text
 
