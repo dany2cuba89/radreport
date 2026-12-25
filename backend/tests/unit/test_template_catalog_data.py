@@ -1670,3 +1670,28 @@ def test_tanda_165_abdominal_radiographs_keep_projection_and_indication_limits()
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+
+
+def test_tanda_166_forearm_tmj_hip_calcaneus_and_vcug_protocol_limits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    forearm = by_id["97e3ed5a-9211-4376-939c-a148512de33c"]
+    tmj = by_id["3204ff79-b1ad-4380-b62b-40bf9e1ecfc2"]
+    hip = by_id["6d0e31f3-fb2c-4efe-ae68-12391af43b8b"]
+    calcaneus = by_id["4f2be252-9874-4db8-b383-bd3453e5ee6e"]
+    vcug = by_id["ca505a56-2d59-4ce7-94b2-029638d9df97"]
+    assert "codo y muñeca" in forearm["sections"][0]["placeholder"].lower()
+    assert "monteggia/galeazzi" in forearm["sections"][1]["placeholder"].lower()
+    assert "no evalúan directamente el disco" in tmj["description"].lower()
+    assert "cross-table" in hip["sections"][0]["placeholder"].lower()
+    assert "no utilizar proyección en rana" in hip["sections"][3]["placeholder"].lower()
+    assert "un valor normal no excluye fractura" in calcaneus["sections"][1]["placeholder"].lower()
+    assert "böhler reducido" in calcaneus["sections"][3]["placeholder"].lower()
+    assert "por gravedad" in vcug["sections"][0]["placeholder"].lower()
+    assert "fluoroscopia intermitente" in vcug["sections"][0]["placeholder"].lower()
+    assert "uretra completa" in vcug["sections"][1]["placeholder"].lower()
+    assert "fase de aparición" in vcug["sections"][1]["placeholder"].lower()
+    assert "cistografía retrógrada" in vcug["sections"][3]["placeholder"].lower()
+    for item in (forearm, tmj, hip, calcaneus, vcug):
+        assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
+        assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
