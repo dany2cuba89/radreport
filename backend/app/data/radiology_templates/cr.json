@@ -2934,19 +2934,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de húmero [derecho/izquierdo] AP y lateral; incluir hombro y codo en ambas proyecciones cuando sea posible; documentar si una articulación queda fuera de campo."
+        "text": "Radiografía de húmero [derecho/izquierdo] AP y lateral, con proyecciones ortogonales. Incluir la articulación glenohumeral y el codo en ambas vistas cuando sea técnicamente posible; si una articulación queda fuera de campo, indicarlo y no asumir que fue evaluada. Marcador de lado y limitaciones por dolor/posicionamiento [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Húmero proximal, diáfisis y distal: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones glenohumeral y del codo solo si se visualizan adecuadamente."
+        "text": "Húmero proximal, diáfisis y distal: corticales, alineación, fractura y desplazamiento, lesión focal, reacción perióstica y partes blandas [ ]. Describir articulaciones glenohumeral y del codo solo si están incluidas y son valorables; identificar extensión articular de la fractura cuando se vea. No inferir normalidad de articulaciones excluidas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Húmero: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
+        "text": "Húmero [derecho/izquierdo]: [sin lesión ósea aguda visible / fractura en ... con patrón y desplazamiento ... / lesión focal ... / estudio limitado]. Cobertura de hombro y codo [completa/incompleta]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Completar radiografías específicas de hombro/codo si hay dolor localizado o articulación no incluida. TC/RM según hallazgo."
+        "text": "Completar serie específica de hombro o codo si hay dolor localizado, sospecha de lesión articular o cobertura insuficiente. TC sin contraste si fractura compleja o extensión articular necesita caracterización; RM si la pregunta es lesión medular ósea, tumoral o de partes blandas y cambiaría el manejo."
       }
     },
     "sections": [
@@ -2955,7 +2955,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de húmero [derecho/izquierdo] AP y lateral; incluir hombro y codo en ambas proyecciones cuando sea posible; documentar si una articulación queda fuera de campo.",
+        "placeholder": "Radiografía de húmero [derecho/izquierdo] AP y lateral, con proyecciones ortogonales. Incluir la articulación glenohumeral y el codo en ambas vistas cuando sea técnicamente posible; si una articulación queda fuera de campo, indicarlo y no asumir que fue evaluada. Marcador de lado y limitaciones por dolor/posicionamiento [ ].",
         "order": 0
       },
       {
@@ -2963,7 +2963,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Húmero proximal, diáfisis y distal: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones glenohumeral y del codo solo si se visualizan adecuadamente.",
+        "placeholder": "Húmero proximal, diáfisis y distal: corticales, alineación, fractura y desplazamiento, lesión focal, reacción perióstica y partes blandas [ ]. Describir articulaciones glenohumeral y del codo solo si están incluidas y son valorables; identificar extensión articular de la fractura cuando se vea. No inferir normalidad de articulaciones excluidas.",
         "order": 1
       },
       {
@@ -2971,7 +2971,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Húmero: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
+        "placeholder": "Húmero [derecho/izquierdo]: [sin lesión ósea aguda visible / fractura en ... con patrón y desplazamiento ... / lesión focal ... / estudio limitado]. Cobertura de hombro y codo [completa/incompleta].",
         "order": 2
       },
       {
@@ -2979,15 +2979,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Completar radiografías específicas de hombro/codo si hay dolor localizado o articulación no incluida. TC/RM según hallazgo.",
+        "placeholder": "Completar serie específica de hombro o codo si hay dolor localizado, sospecha de lesión articular o cobertura insuficiente. TC sin contraste si fractura compleja o extensión articular necesita caracterización; RM si la pregunta es lesión medular ósea, tumoral o de partes blandas y cambiaría el manejo.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Biopsia Percutánea de Órgano o Lesión (Guiada por Imagen)",
@@ -2999,19 +2999,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación y lesión diana [órgano, segmento, localización, tamaño]; vía percutánea [ ]; guía [TC/US/fluoroscopia]; acceso y trayecto seguro; anestesia/sedación [ ]; aguja [core/FNA/coaxial, calibre]; contraste/planificación [si aplica]; muestras y frascos [ ]."
+        "text": "Indicación, órgano/lesión diana, localización, tamaño y objetivo diagnóstico [ ]; revisión de imagen reciente y planificación de trayecto que evite vasos, vísceras y estructuras críticas [ ]; guía [TC/US/fluoroscopia]; vía y posición [ ]; evaluación de comorbilidad, alergias, medicación antitrombótica y riesgo hemorrágico específico; pruebas de laboratorio según órgano/procedimiento y protocolo local; consentimiento informado [ ]. Anestesia/sedación [ ]; aguja [core/FNA/coaxial, calibre]; número/tipo de muestras planificado [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Confirmación de posición de aguja y trayecto; número de cilindros/aspirados; rotulación por sitio; hemostasia/embolización del trayecto [si realizada]; control inmediato de hemorragia, hematoma, neumotórax u otra complicación específica del órgano. No introducir porcentajes universales ni asumir complicación ausente sin control."
+        "text": "Confirmación de posición de aguja y trayecto en relación con la lesión; número de cilindros/aspirados y sitios muestreados [ ]; adecuación macroscópica si evaluada; rotulación separada por sitio y medio de transporte [formol/fresco/cultivo/otros]. Hemostasia o embolización del trayecto [si realizada]; control de hemorragia, hematoma, neumotórax, lesión de órgano u otra complicación específica [ ]. Si no hubo control por imagen, no afirmar ausencia de complicación."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Biopsia percutánea: [muestra obtenida / parcial / no completada]; objetivo [ ]; número/tipo de muestras [ ]; complicaciones [ ]."
+        "text": "Biopsia percutánea guiada por [ ] de [órgano/lesión]: [muestras obtenidas / muestreo parcial / procedimiento no completado]; [número y tipo de muestras]; complicaciones inmediatas [ ]. La suficiencia diagnóstica definitiva corresponde a anatomía patológica/microbiología."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Enviar muestras a anatomía patológica y asegurar concordancia radiológico-patológica. Seguimiento y observación según órgano, vía, comorbilidad y protocolo local; no indicar cirugía ni tratamiento automáticamente."
+        "text": "Enviar cada muestra al laboratorio correspondiente con identificación y medio adecuados; coordinar microbiología si se sospecha infección y estudios especiales si se requieren. Observación y control postprocedimiento según órgano, vía y riesgo individual. La interrupción/reinicio de anticoagulantes y los umbrales de laboratorio deben seguir la clasificación específica de riesgo y el protocolo institucional, no un valor universal. Asegurar seguimiento del resultado y concordancia radiológico-patológica."
       }
     },
     "sections": [
@@ -3020,7 +3020,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y lesión diana [órgano, segmento, localización, tamaño]; vía percutánea [ ]; guía [TC/US/fluoroscopia]; acceso y trayecto seguro; anestesia/sedación [ ]; aguja [core/FNA/coaxial, calibre]; contraste/planificación [si aplica]; muestras y frascos [ ].",
+        "placeholder": "Indicación, órgano/lesión diana, localización, tamaño y objetivo diagnóstico [ ]; revisión de imagen reciente y planificación de trayecto que evite vasos, vísceras y estructuras críticas [ ]; guía [TC/US/fluoroscopia]; vía y posición [ ]; evaluación de comorbilidad, alergias, medicación antitrombótica y riesgo hemorrágico específico; pruebas de laboratorio según órgano/procedimiento y protocolo local; consentimiento informado [ ]. Anestesia/sedación [ ]; aguja [core/FNA/coaxial, calibre]; número/tipo de muestras planificado [ ].",
         "order": 0
       },
       {
@@ -3028,7 +3028,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Confirmación de posición de aguja y trayecto; número de cilindros/aspirados; rotulación por sitio; hemostasia/embolización del trayecto [si realizada]; control inmediato de hemorragia, hematoma, neumotórax u otra complicación específica del órgano. No introducir porcentajes universales ni asumir complicación ausente sin control.",
+        "placeholder": "Confirmación de posición de aguja y trayecto en relación con la lesión; número de cilindros/aspirados y sitios muestreados [ ]; adecuación macroscópica si evaluada; rotulación separada por sitio y medio de transporte [formol/fresco/cultivo/otros]. Hemostasia o embolización del trayecto [si realizada]; control de hemorragia, hematoma, neumotórax, lesión de órgano u otra complicación específica [ ]. Si no hubo control por imagen, no afirmar ausencia de complicación.",
         "order": 1
       },
       {
@@ -3036,7 +3036,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia percutánea: [muestra obtenida / parcial / no completada]; objetivo [ ]; número/tipo de muestras [ ]; complicaciones [ ].",
+        "placeholder": "Biopsia percutánea guiada por [ ] de [órgano/lesión]: [muestras obtenidas / muestreo parcial / procedimiento no completado]; [número y tipo de muestras]; complicaciones inmediatas [ ]. La suficiencia diagnóstica definitiva corresponde a anatomía patológica/microbiología.",
         "order": 2
       },
       {
@@ -3044,15 +3044,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Enviar muestras a anatomía patológica y asegurar concordancia radiológico-patológica. Seguimiento y observación según órgano, vía, comorbilidad y protocolo local; no indicar cirugía ni tratamiento automáticamente.",
+        "placeholder": "Enviar cada muestra al laboratorio correspondiente con identificación y medio adecuados; coordinar microbiología si se sospecha infección y estudios especiales si se requieren. Observación y control postprocedimiento según órgano, vía y riesgo individual. La interrupción/reinicio de anticoagulantes y los umbrales de laboratorio deben seguir la clasificación específica de riesgo y el protocolo institucional, no un valor universal. Asegurar seguimiento del resultado y concordancia radiológico-patológica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Drenaje Percutáneo de Absceso o Colección",
@@ -3064,19 +3064,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Con guía ecográfica o TC según localización y ventana segura, planificar acceso evitando asas, vasos, pleura u órganos no objetivo. Asepsia y anestesia local; punción/aspiración diagnóstica inicial cuando proceda, seguida de guía y catéter por técnica de Seldinger o trocar. Registrar vía, calibre/tipo, posición de la punta y fenestraciones, volumen y aspecto del aspirado, muestras enviadas y si se deja drenaje."
+        "text": "Localización, tamaño, compartimento y ventana de acceso de la colección [ ]; guía ecográfica o TC; planificación de trayecto evitando asas, vasos, pleura y órganos no objetivo [ ]. Revisar riesgo hemorrágico, medicación antitrombótica, alergias y necesidad de antibióticos según contexto/protocolo; consentimiento [ ]. Asepsia y anestesia local [ ]; punción/aspiración inicial; técnica de Seldinger o trocar [ ]; tipo/calibre del catéter y método de fijación [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Colección [órgano/compartimento, lado, dimensiones y volumen estimado], simple/loculada, contenido [seroso/purulento/hemático/otro], tabiques y relación con estructuras vecinas [ ]. Trayecto de acceso [ ]; catéter [calibre, tipo, posición de la punta y fenestraciones]. Aspirado [volumen/aspecto], muestras [cultivo/citología/química]. Fístula o comunicación [si demostrada]. Complicaciones [ ]. Si solo se realizó aspiración sin catéter, indicarlo expresamente."
+        "text": "Colección [órgano/compartimento, lado, dimensiones], simple/loculada, tabiques y relación con estructuras vecinas [ ]; trayecto [ ]; catéter [tipo/calibre, punta y fenestraciones]; volumen/aspecto del aspirado [ ]; muestras para cultivo/citología/química [ ]. Comunicación/fístula [solo si demostrada]. Contraste por el catéter/abscesograma [si realizado]. Complicaciones [ ]. Si se realizó solo aspiración, indicarlo expresamente."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Drenaje/aspiración percutánea de [colección]: [éxito técnico / parcial / no completado], con [catéter calibre y posición / aspiración sin catéter]."
+        "text": "Drenaje/aspiración percutánea de [colección]: [éxito técnico / parcial / no completado], con [catéter tipo/calibre y posición / aspiración sin catéter]. Muestras enviadas [ ]; complicaciones inmediatas [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Registrar débito, permeabilidad y cuidados del catéter según protocolo local; programar control clínico e imagen según evolución y tipo de colección. La retirada depende de resolución clínica/radiológica y evaluación del equipo; no aplicar un umbral universal de débito ni un plazo fijo."
+        "text": "Cuidados, lavado y registro de débito/permeabilidad según tipo de catéter y protocolo local. Control clínico y por imagen según evolución, etiología y respuesta; abscesograma solo si existe sospecha de comunicación o se necesita valorar el trayecto. La retirada se decide con el equipo tratante según resolución clínica/radiológica, débito y permeabilidad; no aplicar umbral ni plazo fijo universal."
       }
     },
     "sections": [
@@ -3085,7 +3085,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Con guía ecográfica o TC según localización y ventana segura, planificar acceso evitando asas, vasos, pleura u órganos no objetivo. Asepsia y anestesia local; punción/aspiración diagnóstica inicial cuando proceda, seguida de guía y catéter por técnica de Seldinger o trocar. Registrar vía, calibre/tipo, posición de la punta y fenestraciones, volumen y aspecto del aspirado, muestras enviadas y si se deja drenaje.",
+        "placeholder": "Localización, tamaño, compartimento y ventana de acceso de la colección [ ]; guía ecográfica o TC; planificación de trayecto evitando asas, vasos, pleura y órganos no objetivo [ ]. Revisar riesgo hemorrágico, medicación antitrombótica, alergias y necesidad de antibióticos según contexto/protocolo; consentimiento [ ]. Asepsia y anestesia local [ ]; punción/aspiración inicial; técnica de Seldinger o trocar [ ]; tipo/calibre del catéter y método de fijación [ ].",
         "order": 0
       },
       {
@@ -3093,7 +3093,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Colección [órgano/compartimento, lado, dimensiones y volumen estimado], simple/loculada, contenido [seroso/purulento/hemático/otro], tabiques y relación con estructuras vecinas [ ]. Trayecto de acceso [ ]; catéter [calibre, tipo, posición de la punta y fenestraciones]. Aspirado [volumen/aspecto], muestras [cultivo/citología/química]. Fístula o comunicación [si demostrada]. Complicaciones [ ]. Si solo se realizó aspiración sin catéter, indicarlo expresamente.",
+        "placeholder": "Colección [órgano/compartimento, lado, dimensiones], simple/loculada, tabiques y relación con estructuras vecinas [ ]; trayecto [ ]; catéter [tipo/calibre, punta y fenestraciones]; volumen/aspecto del aspirado [ ]; muestras para cultivo/citología/química [ ]. Comunicación/fístula [solo si demostrada]. Contraste por el catéter/abscesograma [si realizado]. Complicaciones [ ]. Si se realizó solo aspiración, indicarlo expresamente.",
         "order": 1
       },
       {
@@ -3101,7 +3101,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Drenaje/aspiración percutánea de [colección]: [éxito técnico / parcial / no completado], con [catéter calibre y posición / aspiración sin catéter].",
+        "placeholder": "Drenaje/aspiración percutánea de [colección]: [éxito técnico / parcial / no completado], con [catéter tipo/calibre y posición / aspiración sin catéter]. Muestras enviadas [ ]; complicaciones inmediatas [ ].",
         "order": 2
       },
       {
@@ -3109,14 +3109,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Registrar débito, permeabilidad y cuidados del catéter según protocolo local; programar control clínico e imagen según evolución y tipo de colección. La retirada depende de resolución clínica/radiológica y evaluación del equipo; no aplicar un umbral universal de débito ni un plazo fijo.",
+        "placeholder": "Cuidados, lavado y registro de débito/permeabilidad según tipo de catéter y protocolo local. Control clínico y por imagen según evolución, etiología y respuesta; abscesograma solo si existe sospecha de comunicación o se necesita valorar el trayecto. La retirada se decide con el equipo tratante según resolución clínica/radiológica, débito y permeabilidad; no aplicar umbral ni plazo fijo universal.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "curated_clinical_audit"
   },
   {
@@ -3129,19 +3129,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica; cateterización de vena hepática [ ]; venografía; punción portal transhepática y rama objetivo [ ]; medición de presiones portal y sistémica antes del shunt; dilatación del trayecto; stent cubierto [tipo/diámetro/longitud]; angioplastia [ ]; embolización concomitante [si realizada]. Registrar contraste, radiación y sedación."
+        "text": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica para acceso y fluoroscopia; cateterización de vena hepática [ ]; venografía y anatomía portal [ ]; punción portal transhepática, rama objetivo y método de localización [ ]; presiones en vena porta principal y VCI a nivel de salida del shunt (o sitio sistémico utilizado) antes de la creación; registrar estado hemodinámico, anestesia/sedación y vasoactivos. Trayecto dilatado; stent cubierto [tipo/diámetro/longitud]; angioplastia y embolización concomitante [si realizadas]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto de punción y posición de la endoprótesis desde vena hepática hasta rama portal; opacificación y flujo final; presiones pre y postprocedimiento y gradiente portosistémico calculado; embolización concomitante y territorio; extravasación u otras complicaciones."
+        "text": "Anatomía y permeabilidad de venas porta/hepáticas; trayecto y posición de la endoprótesis, relación con confluencia portal y salida hepática; flujo y opacificación final; presiones portal y sistémica pre/post y gradiente calculado, especificando sitios de medición; repetir medición tras cada dilatación o embolización relevante. Embolización/colaterales [ ]; extravasación, hemorragia u otras complicaciones [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Creación de TIPS [exitosa/no completada]; endoprótesis [tipo/diámetro/longitud] y posición [ ]; gradiente portosistémico pre [ ] y post [ ] mmHg; flujo/permeabilidad angiográfica final [ ]; complicaciones [ ]."
+        "text": "Creación de TIPS [exitosa/no completada]; stent [tipo/diámetro/longitud], posición y flujo final [ ]; gradiente portosistémico pre [ ] y post [ ] mmHg (sitios de medición [ ]); embolización concomitante [ ]; complicaciones [ ]. Interpretar el gradiente inmediato considerando anestesia, sedación y estado hemodinámico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Documentar el resultado hemodinámico y la fecha basal para la vigilancia según indicación clínica y protocolo institucional. No inferir función del shunt a partir de una velocidad Doppler aislada ni indicar revisión por umbral aislado."
+        "text": "Observación hospitalaria al menos durante la noche y controles de laboratorio postprocedimiento según guía/protocolo. Documentar plan de vigilancia Doppler: las recomendaciones publicadas difieren respecto a imagen rutinaria muy precoz; EASL 2025 propone Doppler a las 4–6 semanas y luego cada 6 meses, mientras la guía norteamericana desaconseja imagen prealta rutinaria en la mayoría de pacientes con stent cubierto. Individualizar según indicación, riesgo y protocolo local. Doppler anormal aislado no indica revisión: integrar clínica y, si hay sospecha de disfunción, venografía/manometría. Seguimiento multidisciplinario hepatología-radiología intervencionista."
       }
     },
     "sections": [
@@ -3150,7 +3150,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica/fluoroscópica; cateterización de vena hepática [ ]; venografía; punción portal transhepática y rama objetivo [ ]; medición de presiones portal y sistémica antes del shunt; dilatación del trayecto; stent cubierto [tipo/diámetro/longitud]; angioplastia [ ]; embolización concomitante [si realizada]. Registrar contraste, radiación y sedación.",
+        "placeholder": "Acceso venoso [yugular derecha/izquierda]; guía ecográfica para acceso y fluoroscopia; cateterización de vena hepática [ ]; venografía y anatomía portal [ ]; punción portal transhepática, rama objetivo y método de localización [ ]; presiones en vena porta principal y VCI a nivel de salida del shunt (o sitio sistémico utilizado) antes de la creación; registrar estado hemodinámico, anestesia/sedación y vasoactivos. Trayecto dilatado; stent cubierto [tipo/diámetro/longitud]; angioplastia y embolización concomitante [si realizadas].",
         "order": 0
       },
       {
@@ -3158,7 +3158,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Anatomía portal y hepática; permeabilidad de vena porta y ramas; trayecto de punción y posición de la endoprótesis desde vena hepática hasta rama portal; opacificación y flujo final; presiones pre y postprocedimiento y gradiente portosistémico calculado; embolización concomitante y territorio; extravasación u otras complicaciones.",
+        "placeholder": "Anatomía y permeabilidad de venas porta/hepáticas; trayecto y posición de la endoprótesis, relación con confluencia portal y salida hepática; flujo y opacificación final; presiones portal y sistémica pre/post y gradiente calculado, especificando sitios de medición; repetir medición tras cada dilatación o embolización relevante. Embolización/colaterales [ ]; extravasación, hemorragia u otras complicaciones [ ].",
         "order": 1
       },
       {
@@ -3166,7 +3166,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Creación de TIPS [exitosa/no completada]; endoprótesis [tipo/diámetro/longitud] y posición [ ]; gradiente portosistémico pre [ ] y post [ ] mmHg; flujo/permeabilidad angiográfica final [ ]; complicaciones [ ].",
+        "placeholder": "Creación de TIPS [exitosa/no completada]; stent [tipo/diámetro/longitud], posición y flujo final [ ]; gradiente portosistémico pre [ ] y post [ ] mmHg (sitios de medición [ ]); embolización concomitante [ ]; complicaciones [ ]. Interpretar el gradiente inmediato considerando anestesia, sedación y estado hemodinámico.",
         "order": 2
       },
       {
@@ -3174,15 +3174,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Documentar el resultado hemodinámico y la fecha basal para la vigilancia según indicación clínica y protocolo institucional. No inferir función del shunt a partir de una velocidad Doppler aislada ni indicar revisión por umbral aislado.",
+        "placeholder": "Observación hospitalaria al menos durante la noche y controles de laboratorio postprocedimiento según guía/protocolo. Documentar plan de vigilancia Doppler: las recomendaciones publicadas difieren respecto a imagen rutinaria muy precoz; EASL 2025 propone Doppler a las 4–6 semanas y luego cada 6 meses, mientras la guía norteamericana desaconseja imagen prealta rutinaria en la mayoría de pacientes con stent cubierto. Individualizar según indicación, riesgo y protocolo local. Doppler anormal aislado no indica revisión: integrar clínica y, si hay sospecha de disfunción, venografía/manometría. Seguimiento multidisciplinario hepatología-radiología intervencionista.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Vertebroplastia Percutánea",
@@ -3194,19 +3194,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s)/cánula(s) [ ]; cemento [tipo/viscosidad/volumen por nivel]. No se utiliza balón de cifoplastia."
+        "text": "Nivel(es) [ ]; indicación y correlación con dolor focal; imagen previa que confirme fractura/lesión y actividad (RM con edema, TC u otra según contexto); evaluar estabilidad, retropulsión/compromiso del canal, infección, coagulopatía y riesgo anestésico. Abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada] con proyecciones ortogonales; anestesia/sedación y monitorización [ ]; cánula(s) [ ]; cemento [tipo/viscosidad/volumen por nivel]. No se utiliza balón de cifoplastia."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Morfología y altura vertebral tratada; posición de cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones."
+        "text": "Morfología y altura vertebral tratada; posición de cánulas; distribución y opacificación del cemento durante inyección; extensión a pedículos [ ]; fuga extraósea [discal/venosa/epidural/paravertebral/foraminal] y relación con canal/forámenes; detener inyección si hay fuga significativa o proximidad a estructuras neurales. Niveles adyacentes y complicaciones inmediatas [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Vertebroplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ]."
+        "text": "Vertebroplastia percutánea en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]; fuga extraósea [ausente/presente, sitio y relevancia]; complicaciones inmediatas [ ]. Resultado técnico no equivale por sí solo a éxito clínico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vigilancia clínica y cuidados postprocedimiento según protocolo institucional. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente."
+        "text": "Vigilancia neurológica, dolor y signos de complicación durante el periodo postprocedimiento según protocolo. Evaluar respuesta mediante dolor, función y calidad de vida, no solo por cambios de altura vertebral. Correlacionar con etiología de fractura y plan de tratamiento de osteoporosis/neoplasia; no recomendar nueva cementación ni tratamiento oncológico automáticamente."
       }
     },
     "sections": [
@@ -3215,7 +3215,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s)/cánula(s) [ ]; cemento [tipo/viscosidad/volumen por nivel]. No se utiliza balón de cifoplastia.",
+        "placeholder": "Nivel(es) [ ]; indicación y correlación con dolor focal; imagen previa que confirme fractura/lesión y actividad (RM con edema, TC u otra según contexto); evaluar estabilidad, retropulsión/compromiso del canal, infección, coagulopatía y riesgo anestésico. Abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada] con proyecciones ortogonales; anestesia/sedación y monitorización [ ]; cánula(s) [ ]; cemento [tipo/viscosidad/volumen por nivel]. No se utiliza balón de cifoplastia.",
         "order": 0
       },
       {
@@ -3223,7 +3223,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Morfología y altura vertebral tratada; posición de cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones.",
+        "placeholder": "Morfología y altura vertebral tratada; posición de cánulas; distribución y opacificación del cemento durante inyección; extensión a pedículos [ ]; fuga extraósea [discal/venosa/epidural/paravertebral/foraminal] y relación con canal/forámenes; detener inyección si hay fuga significativa o proximidad a estructuras neurales. Niveles adyacentes y complicaciones inmediatas [ ].",
         "order": 1
       },
       {
@@ -3231,7 +3231,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vertebroplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ].",
+        "placeholder": "Vertebroplastia percutánea en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]; fuga extraósea [ausente/presente, sitio y relevancia]; complicaciones inmediatas [ ]. Resultado técnico no equivale por sí solo a éxito clínico.",
         "order": 2
       },
       {
@@ -3239,15 +3239,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia clínica y cuidados postprocedimiento según protocolo institucional. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente.",
+        "placeholder": "Vigilancia neurológica, dolor y signos de complicación durante el periodo postprocedimiento según protocolo. Evaluar respuesta mediante dolor, función y calidad de vida, no solo por cambios de altura vertebral. Correlacionar con etiología de fractura y plan de tratamiento de osteoporosis/neoplasia; no recomendar nueva cementación ni tratamiento oncológico automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Tránsito del Intestino Delgado (Small-Bowel Follow-Through)",
