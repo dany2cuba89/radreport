@@ -3543,3 +3543,35 @@ def test_tanda_228_penile_renal_knee_adrenal_and_thyroid_ultrasound_templates_ar
     assert "nervio fibular común" in knee_text and "semimembranoso y gastrocnemio medial" in knee_text
     assert "no usar us negativa para excluir masa" in adrenal_text
     assert "cinco dominios b-mode" in thyroid_text and "tr1–tr5" in thyroid_text
+
+
+
+def test_tanda_229_cervical_mapping_ankle_prostate_and_thyroid_elastography_consolidation():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee",
+        "6f47d85b-f825-4fe5-b6be-f4a497e4c19a",
+        "91d23331-5076-4b8a-b273-6ae745dcf265",
+        "2dc050af-b66f-48b8-a3c8-75ffc51b4aad",
+        "5f0ff94a-dd84-45f9-b714-7ddd6343d569",
+    ]
+    assert "9b54072b-0c93-41be-8a81-d78efa33a3b2" not in by_id
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    nodes, ankle, trus, biopsy, thyroid = [by_id[i] for i in ids]
+    nodes_text = " ".join(section["placeholder"] for section in nodes["sections"]).lower()
+    ankle_text = " ".join(section["placeholder"] for section in ankle["sections"]).lower()
+    trus_text = " ".join(section["placeholder"] for section in trus["sections"]).lower()
+    biopsy_text = " ".join(section["placeholder"] for section in biopsy["sections"]).lower()
+    thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
+    assert "niveles ii–vi" in nodes_text
+    assert "cuatro regiones" in ankle_text
+    assert "ápex a base" in trus_text and "no asignar pi-rads" in trus_text
+    assert "vía de aguja" in biopsy_text and "transperineal" in biopsy_text and "transrectal" in biopsy_text
+    assert "elastografía" in thyroid_text and "no aplicar cortes universales" in thyroid_text
