@@ -2907,3 +2907,21 @@ Se identificaron dos plantillas activas que se solapaban: una genérica de Doppl
 Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, shunt con microburbujas y cribado de drepanocitosis; se comprueba que TAMMV/TAMX no se intercambian y que el TCD de shunt no atribuye localización anatómica.
 
 **Límites:** TCD es una prueba hemodinámica indirecta, dependiente de operador y ventanas. No sustituye el examen neurológico ni CTA/CTP/DSA cuando la sospecha clínica lo requiere. Los criterios y umbrales deben corresponder a la indicación, edad, equipo y método.
+
+
+## Tanda 108 — Angio-TC de pelvis e ilíacas: alcance anatómico y terminología vascular
+
+**Plantilla:** `2c4c884b-8d07-4f34-9935-7fa7b198eb9a` (permanece activa con nombre y contenido corregidos).
+
+**Hallazgo de auditoría:** el título previo «TAC de Pelvis - Angio-TAC Ilíacas / Runoff» sugería que una adquisición cuyo rango descrito terminaba en muslos proximales equivalía a un runoff de miembros inferiores. Además, el texto contenía afirmaciones normales precargadas y permitía consignar Rutherford, que es una clasificación clínica y no debe asignarse por CTA aislada.
+
+**Corrección:** se renombra como «Angio-TC de Pelvis e Ilíacas (Evaluación Vascular Dirigida)»; se delimita la cobertura realmente adquirida, se exige describir segmentos no incluidos y limitaciones, se eliminan normalidades no verificadas y se prohíbe asignar Rutherford por imagen. Se distingue explícitamente del protocolo aortoilíaco/femoropoplíteo y del CTA abdomen/pelvis con runoff completo.
+
+**Fuentes externas contrastadas:**
+
+1. **ACR Appropriateness Criteria — Lower Extremity Arterial Claudication-Imaging Assessment for Revascularization (2022 update).** Distingue CTA de abdomen/pelvis con runoff bilateral de CTA de extremidad inferior y describe la necesidad de cobertura anatómica apropiada para valorar el territorio arterial y planificar revascularización. https://acsearch.acr.org/docs/69411/Narrative/ ; https://acsearch.acr.org/list/TopicNarrativePdf?topicId=70
+2. **2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease.** Recomienda imagen anatómica (dúplex, CTA, MRA o angiografía) cuando se planifica revascularización o cuando pruebas fisiológicas son inconcluyentes; no recomienda CTA/MRA/angiografía solo para cartografía anatómica si no se contempla revascularización. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251
+
+**Prueba de no regresión:** comprueba nombre, alcance anatómico, ausencia de normalidad precargada y que el protocolo femoropoplíteo siga siendo independiente.
+
+**Límite:** la indicación y cobertura final dependen de la pregunta clínica, la técnica y el protocolo institucional; la plantilla no prescribe adquisición universal ni tratamiento.
