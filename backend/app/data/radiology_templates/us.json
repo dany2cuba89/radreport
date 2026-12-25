@@ -1623,14 +1623,14 @@
     "id": "e2d330c4-2919-43f0-a576-03de3da4e291",
     "body_part": "PENE",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Pene (Doppler Cavernoso, Prostaglandina, Índice Rigidez, Fotopletismografía)",
+    "description": "Eco-Doppler dúplex dinámico peneano tras inyección intracavernosa para evaluación hemodinámica de disfunción eréctil y/o anatomía vascular/placas en Peyronie cuando está indicado. La respuesta farmacológica, rigidez y tiempo de medición son esenciales; no diagnosticar disfunción veno-oclusiva con respuesta insuficiente.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de cuerpos cavernosos, esponjoso y túnica albugínea en reposo; Doppler color/espectral basal y tras vasodilatador intracavernoso [fármaco/dosis/tiempos según protocolo]; mediciones seriadas PSV/EDV/RI bilateral; respuesta clínica y grado de rigidez. Fotopletismografía solo si se realizó como prueba separada.",
+        "placeholder": "Indicación [disfunción eréctil vasculogénica sospechada / evaluación hemodinámica preintervención en Peyronie]. Evaluación basal de cuerpos cavernosos, esponjoso, túnica albugínea y arterias cavernosas. Registrar fármaco/dosis intracavernosa, sitio, hora, redosificación si hubo, tiempos seriados, estimulación audiovisual si utilizada, FC/PA y efectos adversos. Doppler color/espectral bilateral en sitio anatómico reproducible, ángulo de insonación ≤60°, PSV/EDV/RI basal y postinyección. Registrar rigidez/erección (EHS o escala local), dolor y curvatura si evaluada. Fotopletismografía no es parte del Doppler dúplex y solo consignar si fue prueba independiente.",
         "order": 0
       },
       {
@@ -1638,7 +1638,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpos cavernosos y albugínea: placa/fibrosis/calcificación, localización y tamaño; curvatura si evaluada. Arterias cavernosas: PSV/EDV/RI en cada tiempo y lado; respuesta tras estímulo; persistencia de flujo diastólico y patrón de drenaje venoso solo si el protocolo permite valorarlo. Registrar respuesta insuficiente o limitaciones.",
+        "placeholder": "Túnica/albugínea y cuerpos cavernosos: placa [localización, calcificación, extensión]; el tamaño ecográfico de placa no predice por sí solo curvatura. Curvatura/ángulo solo si se indujo erección y se midió objetivamente [ ]. Arterias cavernosas derecha/izquierda: PSV, EDV y RI por tiempo [ ], fármaco/dosis y minuto [ ]; rigidez lograda [ ]. Respuesta insuficiente, ansiedad, dolor, dosis baja o detumescencia precoz [ ]. No inferir fuga venosa si no se alcanzó relajación/rigidez suficiente y flujo sistólico adecuado; describir limitaciones.",
         "order": 1
       },
       {
@@ -1646,7 +1646,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Eco-Doppler peneano: [respuesta arterial adecuada / posible insuficiencia arterial / posible disfunción veno-oclusiva / placa compatible con Peyronie / estudio no concluyente].",
+        "placeholder": "Eco-Doppler dinámico peneano: respuesta arterial [adecuada/reducida/no concluyente] y parámetros por lado/tiempo [ ]; posible alteración veno-oclusiva solo si persiste EDV con rigidez adecuada y estímulo farmacológico suficiente [ ]; placa/calcificación [ ]; curvatura [si medida]. No diagnosticar con un único valor ni sin respuesta farmacológica suficiente.",
         "order": 2
       },
       {
@@ -1654,32 +1654,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Interpretar velocidades según protocolo validado local y respuesta farmacológica; valores aislados no determinan etiología ni tratamiento. Correlacionar con evaluación urológica.",
+        "placeholder": "Interpretar PSV/EDV/RI con protocolo validado y respuesta clínica. Umbrales publicados varían; valores típicos (PSV >30 cm/s, EDV <3 cm/s, RI >0,8) son orientativos y no universales. Ansiedad, dosis insuficiente y tiempo de medición pueden producir falsos positivos. Correlacionar con evaluación urológica; no indicar terapia invasiva por Doppler aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía de cuerpos cavernosos, esponjoso y túnica albugínea en reposo; Doppler color/espectral basal y tras vasodilatador intracavernoso [fármaco/dosis/tiempos según protocolo]; mediciones seriadas PSV/EDV/RI bilateral; respuesta clínica y grado de rigidez. Fotopletismografía solo si se realizó como prueba separada."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Cuerpos cavernosos y albugínea: placa/fibrosis/calcificación, localización y tamaño; curvatura si evaluada. Arterias cavernosas: PSV/EDV/RI en cada tiempo y lado; respuesta tras estímulo; persistencia de flujo diastólico y patrón de drenaje venoso solo si el protocolo permite valorarlo. Registrar respuesta insuficiente o limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Eco-Doppler peneano: [respuesta arterial adecuada / posible insuficiencia arterial / posible disfunción veno-oclusiva / placa compatible con Peyronie / estudio no concluyente]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Interpretar velocidades según protocolo validado local y respuesta farmacológica; valores aislados no determinan etiología ni tratamiento. Correlacionar con evaluación urológica."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Renal y Vesical (± Evaluación Prostática Transabdominal cuando Solicitada)",
@@ -1694,7 +1677,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía renal y vesical con sonda convexa y lineal según habitus/objetivo, en decúbito supino y lateral; ambos riñones en longitudinal y transversal con longitud bipolar, parénquima, espesor, seno renal y sistema colector; vejiga distendida en dos planos, pared, contenido y residuo postmiccional si solicitado/medido. Si se solicita evaluación prostática transabdominal: obtener ventana vesical adecuada, medir próstata en tres ejes y estimar volumen; registrar limitaciones y si la próstata no se visualiza. No asumir evaluación prostática si no se adquirió.",
+        "placeholder": "Ecografía renal y vesical con sonda convexa y lineal según habitus/objetivo; decúbito supino y lateral/prono si mejora ventana. Ambos riñones en longitudinal y transversal, longitud bipolar, parénquima/cortical, seno y sistema colector. Vejiga distendida en dos planos; volumen pre/postmiccional solo si solicitado/medido. Ureteral jets con Doppler si pregunta por obstrucción. Si se solicita próstata transabdominal, ventana vesical y tres ejes/volumen; documentar si no visible. No asumir evaluación prostática si no adquirida.",
         "order": 0
       },
       {
@@ -1702,7 +1685,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones derecho e izquierdo [longitud, grosor parenquimatoso, diferenciación corticomedular, contorno y ecogenicidad]; sistema pielocalicial [dilatación/grado/medida]; cálculos [localización/tamaño/sombra]; lesiones quísticas o sólidas [localización/dimensiones/características]. Quiste simple: anecoico, pared fina, refuerzo posterior y sin septos/componente sólido; no asignar Bosniak por ecografía. Vejiga [distensión/volumen, pared, contenido, divertículos]; residuo postmiccional [ ] mL solo si medido; jets ureterales solo si evaluados. Próstata [solo si solicitada y visualizada: tres diámetros, volumen estimado, protrusión intravesical]; la evaluación transabdominal es una estimación y no equivale a estudio transrectal. Limitaciones [ ].",
+        "placeholder": "Riñones D/I: longitud bipolar, contorno, ecogenicidad comparada con hígado/bazo, diferenciación corticomedular y espesor parenquimatoso [ ]. Sistema colector: pelvis AP [mm], cálices/uréter visible, grado de dilatación [ ]; litiasis [localización/tamaño/sombra]; lesión quística/sólida [ ]. Quiste simple: anecoico, pared fina, refuerzo posterior y sin septos/componente sólido; no asignar Bosniak por US convencional. Vejiga: volumen/distensión, pared, contenido, lesión/divertículo [ ]; jets ureterales [si evaluados]; residuo postmiccional [mL y método] solo si medido. Próstata [si solicitada y visible: 3 ejes, volumen, protrusión intravesical]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -1710,7 +1693,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía renal y vesical: [sin alteraciones significativas / hidronefrosis y grado / litiasis / lesión focal descrita / quiste simple con criterios ecográficos], indicando lado y medidas. Si se realizó evaluación prostática transabdominal, añadir volumen estimado y hallazgos; no asignar categoría Bosniak mediante ecografía convencional ni PI-RADS por ecografía.",
+        "placeholder": "Ecografía renal/vesical: [hallazgo y lado], hidronefrosis [grado/medida], litiasis [ ], lesión [ ], vejiga/residuo [si medido], próstata [si incluida]. No asignar Bosniak por ecografía convencional ni PI-RADS por medición transabdominal.",
         "order": 2
       },
       {
@@ -1725,7 +1708,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía MSK Rodilla (Cuádriceps, Rotuliano, Colaterales, Cruzados, Meniscos, Quiste Baker, Bursas)",
@@ -1733,14 +1716,14 @@
     "id": "00793d08-412b-4528-be20-1e672a85e2b8",
     "body_part": "RODILLA",
     "version": "1.0",
-    "description": "Evaluación musculoesquelética de rodilla: tendones, ligamentos accesibles, recesos, bursas y estructuras periarticulares. No es un protocolo neuromuscular del nervio fibular común en la cabeza/cuello del peroné; ante sospecha de neuropatía focal, utilizar el estudio dedicado.",
+    "description": "Ecografía musculoesquelética de rodilla por regiones anterior, medial, lateral y posterior: tendones, bursas, recesos, ligamentos colaterales, porciones periféricas meniscales y quiste poplíteo. El nervio fibular común puede localizarse en fosa poplítea/cuello del peroné; no sustituye un estudio neuromuscular dedicado si la pregunta es neuropatía.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de rodilla [derecha/izquierda]; transductor lineal; evaluación anterior, medial, lateral y posterior; maniobras dinámicas [ ]; comparación contralateral [si realizada].",
+        "placeholder": "Ecografía de rodilla [derecha/izquierda], transductor lineal alta frecuencia; evaluación según pregunta de las cuatro regiones: anterior (rodilla flexionada ~30°), medial, lateral y posterior. Maniobras dinámicas/estrés en valgo o varo si indicadas; comparación contralateral [ ]. Registrar ventana, dolor y limitaciones.",
         "order": 0
       },
       {
@@ -1748,7 +1731,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendón cuadricipital y rotuliano; retináculos; ligamentos colaterales en segmentos accesibles; receso suprapatelar/derrame; bursas; tendones periarticulares; quiste de Baker y fosa poplítea. Meniscos solo en porciones periféricas visibles; LCA/LCP no se valoran de forma fiable mediante ecografía convencional. Cartílago y superficies óseas solo en ventanas accesibles.",
+        "placeholder": "Anterior: tendón cuadricipital/rotuliano, retináculos, receso suprapatelar/derrame, bursas prepatelar e infrapatelares, cartílago troclear en ventana accesible [ ]. Medial: ligamento colateral medial, pata de ganso/bursa, retináculo y menisco anterior/cuerpo solo en porción periférica [ ]. Lateral: poplíteo, bíceps femoral, ligamento colateral fibular, banda iliotibial, retináculo y menisco periférico [ ]; nervio fibular común en fosa poplítea/cuello peroneal si visualizado [ ]. Posterior: semimembranoso, gastrocnemios, tendones/bursas y quiste poplíteo; confirmar cuello del quiste entre semimembranoso y gastrocnemio medial [ ]. LCA/LCP no evaluables de forma fiable en su trayecto intraarticular; cartílago/superficies solo en ventanas accesibles.",
         "order": 1
       },
       {
@@ -1756,7 +1739,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de rodilla: [tendinopatía / lesión colateral superficial / derrame / bursitis / quiste de Baker / hallazgo periarticular]. No diagnosticar rotura meniscal o cruzada profunda por hallazgo ecográfico aislado.",
+        "placeholder": "Ecografía de rodilla [lado]: hallazgo [tendinopatía/rotura/bursitis/derrame/lesión colateral/quiste poplíteo/otro], región y extensión [ ]; menisco solo periférico [ ]; nervio fibular común [si evaluado]; limitaciones [ ].",
         "order": 2
       },
       {
@@ -1771,25 +1754,8 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía de rodilla [derecha/izquierda]; transductor lineal; evaluación anterior, medial, lateral y posterior; maniobras dinámicas [ ]; comparación contralateral [si realizada]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Tendón cuadricipital y rotuliano; retináculos; ligamentos colaterales en segmentos accesibles; receso suprapatelar/derrame; bursas; tendones periarticulares; quiste de Baker y fosa poplítea. Meniscos solo en porciones periféricas visibles; LCA/LCP no se valoran de forma fiable mediante ecografía convencional. Cartílago y superficies óseas solo en ventanas accesibles."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía de rodilla: [tendinopatía / lesión colateral superficial / derrame / bursitis / quiste de Baker / hallazgo periarticular]. No diagnosticar rotura meniscal o cruzada profunda por hallazgo ecográfico aislado."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "RM si se sospecha lesión meniscal, cruzados, cartílago o lesión intraarticular profunda. Correlacionar con examen físico."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía de Glándulas Suprarrenales",
@@ -1797,14 +1763,14 @@
     "id": "353d9b48-7efc-4ec7-adcc-8b256e2e11c3",
     "body_part": "SUPRARRENALES",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía de Glándulas Suprarrenales",
+    "description": "Ecografía suprarrenal, especialmente útil como estudio inicial en lactantes/niños con sospecha de lesión o hemorragia. En adultos la visualización es limitada (sobre todo izquierda) y una ecografía negativa no excluye masa suprarrenal.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía suprarrenal [derecha/izquierda], indicación [pediátrica/masa conocida/otra]; ventanas [ ]; transductor [ ]; evaluación de ambas glándulas y estructuras adyacentes; limitaciones por gas/habitus.",
+        "placeholder": "Indicación [pediátrica/neonatal / masa conocida / dolor / hallazgo incidental / otra]; edad [ ]; clínica/laboratorio [ ]; cirugía/trauma [ ]. Transductor convexo y lineal según tamaño; ventanas subcostal/intercostal/prono/decúbito; identificar polo superior renal y relaciones con hígado/bazo, riñón, páncreas y grandes vasos. Evaluar ambas regiones suprarrenales; B-mode y Doppler color/power. Documentar si glándula no se visualiza y limitaciones por gas/habitus.",
         "order": 0
       },
       {
@@ -1812,7 +1778,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Glándula suprarrenal visualizada [sí/no]; localización, dimensiones y morfología; lesión [tres dimensiones, ecogenicidad, homogeneidad, calcificación, vascularidad]; relación con riñón, hígado, bazo, páncreas y vasos. Si no se identifica, no afirmar normalidad.",
+        "placeholder": "Suprarrenal derecha/izquierda [visualizada/no visualizada], localización y dimensiones [ ]; morfología [ ], lesión [3 ejes, ecogenicidad, homogeneidad, componente sólido/quístico, calcificación, vascularidad], relación con vasos/riñón/hígado/bazo/páncreas [ ]. Hemorragia sospechada: ecogenicidad/heterogeneidad, evolución/quistificación y ausencia de flujo interno [ ]. Lesión sólida pediátrica [vascularidad/invasión/relación]; no estadificar neuroblastoma por US. Documentar lado no visualizado.",
         "order": 1
       },
       {
@@ -1820,7 +1786,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía suprarrenal: [lesión identificada / glándula visualizada sin lesión focal / no visualizada / estudio limitado].",
+        "placeholder": "Ecografía suprarrenal: [lesión identificada/hemorragia probable/glándula visualizada sin lesión/no visualizada/limitada], lado y dimensiones [ ]. En adulto, estudio negativo no excluye lesión; en pediatría, hallazgos se interpretan según edad/contexto.",
         "order": 2
       },
       {
@@ -1828,32 +1794,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En adultos, la ecografía tiene sensibilidad limitada para caracterizar suprarrenales; TC/RM según hallazgo e indicación. No usar una ecografía negativa para excluir masa suprarrenal.",
+        "placeholder": "Pediatría: US puede ser inicial para masa/hemorragia; completar caracterización/estadificación con RM/TC según diagnóstico. Adultos: TC/RM según características e indicación; no usar US negativa para excluir masa ni para caracterización hormonal. Correlacionar con evaluación endocrina/laboratorio.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Ecografía suprarrenal [derecha/izquierda], indicación [pediátrica/masa conocida/otra]; ventanas [ ]; transductor [ ]; evaluación de ambas glándulas y estructuras adyacentes; limitaciones por gas/habitus."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Glándula suprarrenal visualizada [sí/no]; localización, dimensiones y morfología; lesión [tres dimensiones, ecogenicidad, homogeneidad, calcificación, vascularidad]; relación con riñón, hígado, bazo, páncreas y vasos. Si no se identifica, no afirmar normalidad."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía suprarrenal: [lesión identificada / glándula visualizada sin lesión focal / no visualizada / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "En adultos, la ecografía tiene sensibilidad limitada para caracterizar suprarrenales; TC/RM según hallazgo e indicación. No usar una ecografía negativa para excluir masa suprarrenal."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía de Tiroides (Nódulos / Bocio / Tiroiditis)",
@@ -1868,7 +1817,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía tiroidea con transductor lineal de alta frecuencia. Documentar ambos lóbulos e istmo en planos longitudinal y transversal, dimensiones de cada lóbulo en tres ejes y espesor del istmo; posición y limitaciones [ ]. Doppler color/power si aporta a la pregunta clínica. Revisión breve de compartimentos laterales; si se solicita estadificación o mapeo ganglionar completo, utilizar el protocolo cervical dedicado.",
+        "placeholder": "Ecografía tiroidea con transductor lineal alta frecuencia; ambos lóbulos e istmo en planos longitudinal/transversal; dimensiones 3 ejes, volumen si se calcula, posición y extensión retroesternal si visible. Doppler color/power si pregunta por tiroiditis/vascularidad. Revisión cervical breve; mapeo ganglionar completo solo con plantilla dedicada. Documentar cirugía previa, radioyodo y limitaciones.",
         "order": 0
       },
       {
@@ -1876,7 +1825,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tiroides: volumen/dimensiones de lóbulos e istmo, localización, ecotextura, vascularidad si evaluada, lesiones difusas y cambios postquirúrgicos [ ]. Para cada nódulo: localización, tres dimensiones, composición, ecogenicidad, forma, márgenes, focos ecogénicos/calcificaciones y extensión extratiroidea; calcular ACR TI-RADS solo si se dispone de los cinco dominios B-mode. Ganglios visibles sospechosos [solo si evaluados], sin sustituir mapeo por niveles. Documentar áreas no visualizadas y limitaciones.",
+        "placeholder": "Tiroides: dimensiones/volumen, ecotextura difusa, vascularidad [si evaluada], cambios postquirúrgicos [ ]. Cada nódulo: lóbulo/tercio, tres dimensiones, composición, ecogenicidad, forma (más alto que ancho), márgenes, focos ecogénicos y extensión extratiroidea. Asignar puntos/categoría ACR TI-RADS solo con los cinco dominios B-mode completos; identificar nódulos de mayor categoría y medidas. Ganglios visibles sospechosos [si evaluados], con nivel y morfología; no sustituye mapeo completo.",
         "order": 1
       },
       {
@@ -1884,7 +1833,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo tiroideo principal [ ]; nódulo(s) con categoría ACR TI-RADS [ ] y puntuación [ ] si aplicable; bocio/tiroiditis/cambios postquirúrgicos [ ]; ganglios sospechosos incidentales [solo si demostrados]. No aplicar TI-RADS a ganglios.",
+        "placeholder": "Hallazgo tiroideo principal [ ]; nódulo(s) [localización, dimensiones, puntuación/categoría TR1–TR5] si criterios completos; bocio/tiroiditis/cambios postquirúrgicos [ ]; ganglios sospechosos [si demostrados]. No aplicar TI-RADS a ganglios ni a patrón difuso sin nódulo.",
         "order": 2
       },
       {
@@ -1892,14 +1841,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Aplicar recomendaciones ACR TI-RADS o sistema local adoptado solo a nódulos tiroideos y según categoría/tamaño/contexto. Si se requiere estadificación ganglionar cervical completa, realizar estudio dedicado. No generar PAAF ni seguimiento automático fuera de los criterios aplicables.",
+        "placeholder": "Aplicar recomendaciones ACR TI-RADS al nódulo tiroideo y según categoría/tamaño, sistema vigente y contexto clínico; no convertir un hallazgo aislado en PAAF/seguimiento automático. Si se requiere estadificación ganglionar cervical completa, realizar estudio dedicado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "defaults": {}
   },
   {
