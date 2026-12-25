@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 126 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
+Última actualización: Tanda 127 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 419 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 419 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 127: revisión de las diez plantillas MG. Se confirma separación entre tamizaje, diagnóstico, tomosíntesis, CEM, galactografía, biopsia core, BAV, vistas complementarias, postratamiento y mamografía con implantes. No se detecta agrupación de procedimientos distintos; se añade regresión para proteger alcances. Cotejo con ACR BI-RADS v2025 y Practice Parameter CEM. Sin cambios en contenido ni conteo.
+
 
 - Tanda 126: revisión de ocho protocolos de TC torácica. Se corrige contaminación entre nódulo incidental y cribado: la plantilla de nódulos usa Fleischner solo en población elegible, no Lung-RADS; la de cribado conserva Lung-RADS v2026. La TC convencional de tórax deja de ofrecer HRCT/espiración/prono como variantes; esos protocolos usan la plantilla HRCT dedicada. Fuentes Fleischner 2017, ACR Lung-RADS v2026 y ACR. Prueba de no regresión; sin cambio en conteo.
 
