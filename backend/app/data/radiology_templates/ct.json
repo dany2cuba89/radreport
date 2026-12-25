@@ -2821,7 +2821,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Radiografías son iniciales cuando trauma y criterios clínicos lo indican. CT sin contraste caracteriza fractura conocida (p. ej., meseta tibial) y planificación ósea; MRI sin contraste es preferible para fractura oculta e injury interna, y puede complementar fractura de meseta cuando se sospecha lesión ósea o de tejidos blandos adicional. No inferir estabilidad ligamentaria por CT.",
+        "placeholder": "Radiografías son iniciales cuando trauma y criterios clínicos lo indican. CT sin contraste caracteriza fractura conocida (p. ej., meseta tibial) y planificación ósea; MRI sin contraste es preferible para fractura oculta e lesión interna, y puede complementar fractura de meseta cuando se sospecha lesión ósea o de tejidos blandos adicional. No inferir estabilidad ligamentaria por CT.",
         "order": 3
       }
     ],
