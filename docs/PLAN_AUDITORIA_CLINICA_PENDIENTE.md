@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 135 (auditoría de nueve protocolos MRA/MRV por territorio).
+Última actualización: Tanda 136 (auditoría de nueve protocolos MRA/MRV por territorio).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **419**, todas activas.
-- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 75; NM 40; PT 2; US 106.
+- Plantillas oficiales distribuidas: **420**, todas activas.
+- Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 76; NM 40; PT 2; US 106.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **419**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **419**.
+- UUID únicos: **420**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **420**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 419 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 419 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 420 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 136: se separa RM rectal de estadificación basal de RM de restadificación post-neoadyuvante. Se actualizan criterios ESGAR 2026: DWI obligatoria en restadificación, respuesta global completa/near-complete/residuo menor/mayor, ycMRF/ycEMVI, no detallar ycT en near-complete, no declarar cCR/pCR por RM aislada y repetir solo según MDT. +1 plantilla MR.
+
 
 - Tanda 135: se separan cuatro protocolos de RM abdominal que mezclaban árbol biliar, hígado, páncreas y suprarrenales. MRCP queda centrada en vías biliares; RM pancreática en quistes/IPMN/ducto pancreático; RM hepática multifásica con LI-RADS solo en población elegible; RM renal en masas/quistes, sin caracterización suprarrenal. Se limpian defaults heredados y se agregan pruebas de regresión. Fuentes ACR LI-RADS CT/MRI v2018 y Bosniak v2019. Sin cambio en conteo.
 
@@ -137,9 +140,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 419 definiciones, 419 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 420 definiciones, 420 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 419 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 420 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
