@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 412
-    assert len(ids) == len(set(ids)) == 412
+    assert len(records) == 413
+    assert len(ids) == len(set(ids)) == 413
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 412
+    assert len(records) == 413
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -498,7 +498,7 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
-        "cr": (111, 111),
+        "cr": (112, 112),
         "ct": (63, 63),
         "dx": (5, 5),
         "mg": (10, 10),
@@ -516,6 +516,28 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    single = by_id["3948e695-fc22-4144-966f-b59887220691"]
+    biphasic = by_id["eeed4092-ac2f-4927-b951-33daf66dbb1b"]
+
+    assert "contraste único" in single["name"].lower()
+    assert "bifásico" in biphasic["name"].lower()
+    single_technique = single["sections"][0]["placeholder"].lower()
+    biphasic_technique = biphasic["sections"][0]["placeholder"].lower()
+    assert "motilidad" in single_technique and "hidrosoluble" in single_technique
+    assert "no administrar agente efervescente" in single_technique
+    assert "agente efervescente" in biphasic_technique
+    assert "bario de alta densidad" in biphasic_technique
+    assert "sospecha de acalasia" in biphasic_technique
+    assert "contraste hidrosoluble" in biphasic_technique
+    assert "recubrimiento insuficiente" in biphasic["sections"][1]["placeholder"].lower()
+    for item in (single, biphasic):
+        assert item["defaults"] == {}
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
 
 
 def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiographs():
