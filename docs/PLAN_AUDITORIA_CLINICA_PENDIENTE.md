@@ -6,14 +6,13 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 
 ## Estado global verificado desde los ocho JSON
 
-- Definiciones hardcoded: **567**.
-- Activas: **410**.
-- Inactivas/históricas: **157**.
-- UUID únicos: **567**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **567**.
+- Plantillas oficiales distribuidas: **410**, todas activas.
+- Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
+- UUID únicos: **410**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **410**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 410 plantillas activas sigue en curso y no se considera completada por el mero hecho de que cada UUID tenga una entrada documental.
+El catálogo distribuido contiene únicamente las 410 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 410 plantillas sigue en curso.
 
 ## Corregido / revisado
 
@@ -30,7 +29,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Tanda 107: se separa el Doppler transcraneal hemodinámico general de vasoespasmo post-HSA, prueba de shunt derecha-izquierda con microburbujas y cribado de drepanocitosis pediátrica; fuentes AHA/ASA, ASH y sociedad de neurosonología. Se reutiliza la plantilla de shunt ya existente, sin duplicar UUID.
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
-- UUID históricos conservados; cuatro secciones estables por plantilla.
+- Las plantillas oficiales retiradas se eliminaron de los JSON (preproducción); el historial de decisiones permanece únicamente en la documentación de auditoría. Cuatro secciones estables por plantilla.
 - Tandas 1–107 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 106: se inactiva la plantilla genérica CT pelvis para estadificación oncológica/ginecológica/urológica y se limita la plantilla restante a fase postcontraste única y cobertura declarada, con cotejo ACR.
 - Tanda 105: se inactiva la esplenoportografía diagnóstica histórica por punción esplénica y se crea una plantilla de portografía transesplénica contemporánea para acceso/intervención portal, con guía externa y campos de hemostasia/cierre.
@@ -68,18 +67,17 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ## Estado técnico y pendientes de integración
 
-- CI del HEAD anterior falló exclusivamente porque el workflow conservaba el contador obsoleto 562/407/155; la compilación Python pasó, pero la validación JSON detuvo las pruebas backend. El frontend build terminó correctamente.
-- El workflow se corrigió a 567/410/157. La nueva ejecución debe completarse sobre el HEAD actual antes de declarar CI aprobado.
-- Catálogo actual: 567 definiciones (410 activas, 157 inactivas), ocho modalidades, UUID únicos y cuatro secciones válidas.
-- Pendiente: ejecutar y verificar la suite backend completa y la validación de la migración Alembic en CI; no confundir este trabajo con una solicitud de migrar o cambiar el esquema.
-- Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
+- El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
+- Catálogo actual: 410 definiciones, 410 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
+- Pendiente: prueba de integración de carga y selección de las 410 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
 ## Reglas para mantener el inventario
 
 1. Cada UUID debe cotejarse en los ocho JSON antes de crear una plantilla.
-2. Los UUID históricos no se reciclan ni se borran; los paraguas sustituidos permanecen inactivos.
+2. En preproducción, las plantillas oficiales retiradas se eliminan del catálogo distribuido; no mantenerlas como inactivas. Las decisiones y UUID retirados se conservan solo en la auditoría documental.
 3. La revisión se registra por UUID y con fuentes externas pertinentes; no se cuentan menciones genéricas como revisión individual.
 4. Recalcular totales y UUID revisados desde los archivos, no a partir de cifras copiadas de una tanda anterior.
 5. No declarar tests, build, migración o deploy como ejecutados si no se han corrido y verificado.
