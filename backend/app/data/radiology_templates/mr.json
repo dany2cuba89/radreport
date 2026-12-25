@@ -2645,32 +2645,15 @@
     "modality": "MR",
     "body_part": "VASCULAR RENAL",
     "version": "1.0",
-    "description": "Evaluación de arterias renales para sospecha de estenosis, displasia fibromuscular, aneurisma o planificación vascular; no incluye arterias mesentéricas.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-RM abdominal con secuencias 3D angiográficas (con o sin gadolinio según indicación y función renal), cobertura de aorta abdominal y arterias renales principales/accesorias. Documentar técnica, fases, contraste, calidad y limitaciones."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Número, origen, trayecto y calibre de arterias renales principales y accesorias; estenosis con localización y estimación porcentual si es fiable; aneurisma, disección, displasia fibromuscular, trombosis y variantes. Riñones: tamaño, perfusión/asimetría y hallazgos incidentales. No incluir criterios mesentéricos."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "[Sin alteración significativa / estenosis de arteria renal ... / aneurisma / variante anatómica], con grado y limitaciones. No inferir gradiente hemodinámico directo de una imagen estática."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con presión arterial, función renal y Doppler. Confirmación invasiva solo cuando esté clínicamente indicada."
-      }
-    },
+    "description": "Angio-RM dirigida de arterias renales principales y accesorias ante sospecha de enfermedad renovascular o para caracterización anatómica preintervencionista. No sustituye Doppler como alternativa inicial ni mide directamente gradientes hemodinámicos; no incluye el territorio mesentérico.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-RM abdominal con secuencias 3D angiográficas (con o sin gadolinio según indicación y función renal), cobertura de aorta abdominal y arterias renales principales/accesorias. Documentar técnica, fases, contraste, calidad y limitaciones.",
+        "placeholder": "Indicación (hipertensión renovascular sospechada/conocida, displasia fibromuscular, aneurisma o planificación), función renal y estudios previos. Angio-RM de aorta y arterias renales con técnica CE-MRA o no contrastada validada según función renal, contraindicación y protocolo local. Documentar cobertura de orígenes/ostia y ramas, temporización, calidad, artefactos y limitaciones; no asumir fases no adquiridas.",
         "order": 0
       },
       {
@@ -2678,7 +2661,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Número, origen, trayecto y calibre de arterias renales principales y accesorias; estenosis con localización y estimación porcentual si es fiable; aneurisma, disección, displasia fibromuscular, trombosis y variantes. Riñones: tamaño, perfusión/asimetría y hallazgos incidentales. No incluir criterios mesentéricos.",
+        "placeholder": "Por cada arteria renal: origen, número, trayecto, calibre y ramas visibles; arterias accesorias; estenosis/oclusión con segmento, longitud y estimación solo si la resolución permite, aneurisma, disección, displasia fibromuscular y trombo. Describir riñones, tamaño y asimetría si están incluidos. Señalar artefactos de flujo/turbulencia y no inferir gradiente ni repercusión funcional solo por imagen estática.",
         "order": 1
       },
       {
@@ -2686,7 +2669,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin alteración significativa / estenosis de arteria renal ... / aneurisma / variante anatómica], con grado y limitaciones. No inferir gradiente hemodinámico directo de una imagen estática.",
+        "placeholder": "Hallazgos [sin lesión significativa / estenosis / oclusión / aneurisma / displasia fibromuscular], vaso y segmento, extensión y limitaciones. No convertir la estimación morfológica en gradiente hemodinámico ni atribuir causalidad de hipertensión sin contexto clínico.",
         "order": 2
       },
       {
@@ -2694,7 +2677,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con presión arterial, función renal y Doppler. Confirmación invasiva solo cuando esté clínicamente indicada.",
+        "placeholder": "Correlacionar con presión arterial, función renal y Doppler. La elección entre Doppler, CTA, MRA y angiografía invasiva depende de función renal, pregunta clínica y necesidad terapéutica; no recomendar angiografía/intervención automáticamente.",
         "order": 3
       }
     ],
@@ -2710,32 +2693,15 @@
     "modality": "MR",
     "body_part": "VASCULAR MESENTÉRICA",
     "version": "1.0",
-    "description": "Evaluación de tronco celíaco y arterias mesentéricas en sospecha de enfermedad vascular mesentérica; independiente de la angiografía renal.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-RM abdominal con cobertura del tronco celíaco, arteria mesentérica superior e inferior cuando técnicamente posible; adquisición arterial y venosa según indicación, con o sin contraste conforme a protocolo local. Registrar fase, calidad y limitaciones respiratorias/movimiento."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Origen, trayecto, calibre y permeabilidad de tronco celíaco, mesentérica superior e inferior; estenosis, oclusión, aneurisma, disección y circulación colateral. Describir variantes anatómicas y venas mesentéricas/porta solo si incluidas en cobertura. No incluir arterias renales como objeto principal."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "[Sin alteración significativa / estenosis u oclusión de ... / aneurisma / hallazgos indeterminados], especificando vaso, segmento y limitaciones."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con síntomas, laboratorio y CTA/Doppler cuando proceda. No recomendar revascularización automáticamente."
-      }
-    },
+    "description": "Angio-RM del tronco celíaco y arterias mesentéricas para evaluación anatómica, principalmente en sospecha de isquemia mesentérica crónica u otra enfermedad vascular mesentérica seleccionada. No es el estudio inicial preferente ante sospecha de isquemia mesentérica aguda ni incluye arterias renales.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-RM abdominal con cobertura del tronco celíaco, arteria mesentérica superior e inferior cuando técnicamente posible; adquisición arterial y venosa según indicación, con o sin contraste conforme a protocolo local. Registrar fase, calidad y limitaciones respiratorias/movimiento.",
+        "placeholder": "Indicación y temporalidad (sospecha crónica/otra indicación vascular); documentar síntomas y estudios previos. Angio-RM abdominal con cobertura del tronco celíaco, arteria mesentérica superior y, si es técnicamente posible, inferior; adquisición arterial y fases adicionales solo según pregunta. Registrar técnica CE-MRA/no contrastada validada, contraste, temporización, calidad respiratoria y artefactos. En sospecha aguda, no retrasar CTA/valoración urgente para realizar MRA.",
         "order": 0
       },
       {
@@ -2743,7 +2709,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Origen, trayecto, calibre y permeabilidad de tronco celíaco, mesentérica superior e inferior; estenosis, oclusión, aneurisma, disección y circulación colateral. Describir variantes anatómicas y venas mesentéricas/porta solo si incluidas en cobertura. No incluir arterias renales como objeto principal.",
+        "placeholder": "Describir origen, trayecto, calibre y permeabilidad del tronco celíaco, AMS y AMI cuando esté incluida; estenosis/oclusión, longitud y localización, aneurisma, disección, variantes y circulación colateral. Describir venas mesentéricas/porta solo si la fase y cobertura permiten evaluarlas. Señalar limitaciones para ramas distales, artefactos de flujo y movimiento; no extrapolar a vasos no cubiertos.",
         "order": 1
       },
       {
@@ -2751,7 +2717,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin alteración significativa / estenosis u oclusión de ... / aneurisma / hallazgos indeterminados], especificando vaso, segmento y limitaciones.",
+        "placeholder": "Hallazgos [sin estenosis significativa / estenosis / oclusión / aneurisma / indeterminado] por vaso y segmento, extensión y limitaciones. No diagnosticar isquemia intestinal ni graduar su gravedad exclusivamente por el grado de estenosis vascular.",
         "order": 2
       },
       {
@@ -2759,7 +2725,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas, laboratorio y CTA/Doppler cuando proceda. No recomendar revascularización automáticamente.",
+        "placeholder": "En sospecha de isquemia mesentérica aguda, la CTA con contraste suele ser el estudio inicial y la MRA no debe retrasar atención urgente. En sospecha crónica, correlacionar con clínica y CTA/Doppler; la decisión de revascularización corresponde al equipo vascular.",
         "order": 3
       }
     ],
@@ -2775,32 +2741,15 @@
     "modality": "MR",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Evaluación intraarticular de labrum, cartílago y estructuras articulares mediante distensión con contraste intraarticular diluido; distinta de RM nativa.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Tras procedimiento de artrografía bajo guía de imagen, adquisición de RM con contraste intraarticular diluido. Secuencias T1 FS en planos axial oblicuo, coronal y sagital, y secuencias sensibles a líquido según protocolo. Documentar abordaje, volumen/tipo de contraste y complicaciones si conocidas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Distribución intraarticular del contraste y distensión capsular; labrum por cuadrantes y presencia de rotura/desinserción; cartílago acetabular y femoral; cuerpos libres, ligamento redondo, cápsula y recesos. Hallazgos óseos y periarticulares incluidos en cobertura. Describir extravasación o limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "[Labrum y cartílago sin lesión / lesión labral ... / defecto condral ... / cuerpo libre ...], con lateralidad y localización. Precisar limitaciones por distribución del contraste."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con clínica y radiografías. La indicación de artroscopia corresponde a valoración clínica multidisciplinaria."
-      }
-    },
+    "description": "Artro-RM directa de cadera mediante inyección intraarticular de contraste diluido y posterior RM, para preguntas intraarticulares seleccionadas (p. ej. labrum/cartílago). Es un procedimiento distinto de la RM nativa sin artrografía y no es estudio inicial universal del dolor crónico de cadera.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tras procedimiento de artrografía bajo guía de imagen, adquisición de RM con contraste intraarticular diluido. Secuencias T1 FS en planos axial oblicuo, coronal y sagital, y secuencias sensibles a líquido según protocolo. Documentar abordaje, volumen/tipo de contraste y complicaciones si conocidas.",
+        "placeholder": "Documentar lateralidad, indicación y radiografías previas. Tras artrografía intraarticular bajo guía de imagen, adquirir RM con contraste intraarticular diluido según protocolo; secuencias T1 FS multiplanares/oblicuas y secuencias sensibles a líquido según pregunta. Registrar abordaje, confirmación de posición intraarticular, volumen/tipo de mezcla, tolerancia, complicaciones y calidad. Distinguir contraste intraarticular de gadolinio IV; no asumir administración IV.",
         "order": 0
       },
       {
@@ -2808,7 +2757,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución intraarticular del contraste y distensión capsular; labrum por cuadrantes y presencia de rotura/desinserción; cartílago acetabular y femoral; cuerpos libres, ligamento redondo, cápsula y recesos. Hallazgos óseos y periarticulares incluidos en cobertura. Describir extravasación o limitaciones.",
+        "placeholder": "Describir distribución del contraste intraarticular, distensión capsular y extravasación; labrum por localización (reloj/cuadrantes), morfología y extensión de rotura, unión condrolabral y cartílago acetabular/femoral. Evaluar cuerpos libres, ligamento redondo, cápsula y estructuras óseas/periarticulares incluidas. Señalar limitaciones por distribución no adecuada del contraste o artefactos.",
         "order": 1
       },
       {
@@ -2816,7 +2765,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Labrum y cartílago sin lesión / lesión labral ... / defecto condral ... / cuerpo libre ...], con lateralidad y localización. Precisar limitaciones por distribución del contraste.",
+        "placeholder": "Hallazgos [sin lesión labral/condral / lesión labral / defecto condral / cuerpo libre], con lado, localización y extensión. Indicar si la distensión/distribución del contraste limita la evaluación. No inferir correlación sintomática ni indicar cirugía solo por imagen.",
         "order": 2
       },
       {
@@ -2824,7 +2773,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con clínica y radiografías. La indicación de artroscopia corresponde a valoración clínica multidisciplinaria.",
+        "placeholder": "Correlacionar con clínica y radiografías. La elección entre RM nativa de alta resolución y artro-RM depende de la pregunta, equipo y protocolo; artro-RM no es necesaria para todo dolor de cadera. La decisión terapéutica corresponde a valoración clínica multidisciplinaria.",
         "order": 3
       }
     ],
@@ -2835,37 +2784,20 @@
     "content_source": "clinical_split_v1"
   },
   {
-    "name": "Venografía-RM del Sistema Venoso Central e Iliocavo",
+    "name": "Venografía-RM del Sistema Venoso Central Torácico",
     "modality": "MR",
     "id": "f1a0c002-0001-4000-8000-000000000007",
-    "body_part": "VASCULAR VENOSA CENTRAL",
+    "body_part": "VASCULAR VENOSA CENTRAL TORÁCICA",
     "version": "1.0",
-    "description": "Evaluación dirigida de venas braquiocefálicas, vena cava superior, vena cava inferior y ejes ilíacos para sospecha de trombosis, estenosis, obstrucción, compresión extrínseca, anomalías o planificación. Seleccionar y documentar el territorio realmente cubierto; no sustituye protocolos específicos de venas pulmonares o sistema portal.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM/venografía del territorio solicitado [torácico central / abdominal-pélvico / combinado]. Secuencias anatómicas T1/T2 y angiográficas 3D con contraste o técnica no contrastada validada según pregunta y contraindicación. Registrar cobertura exacta, sincronización respiratoria/ECG si usada, acceso y lado de inyección, dosis/tipo de gadolinio, temporización, sustracción, reconstrucciones MIP/VR y cortes fuente. Si se evalúa SVC, considerar artefacto por mezcla de contraste y flujo; fases tardías o técnica adaptada según protocolo local. Documentar dispositivos, catéteres, filtros, stents y cirugías previas."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir por segmentos incluidos: yugulares internas, subclavias, braquiocefálicas, SVC, ácigos/hemiácigos, IVC supra/infrarrenal, venas renales, ilíacas comunes/externas/internas y femorales proximales si cubiertas. Permeabilidad, calibre, defecto de llenado, longitud/extensión de trombo, estenosis, compresión, relación con masas, colaterales y variantes anatómicas. En dispositivos, posición y permeabilidad del segmento evaluable. Señalar limitaciones por flujo lento, mezcla, movimiento, artefacto metálico o cobertura incompleta; no inferir permeabilidad fuera del campo."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos [sin obstrucción significativa / trombosis / estenosis / compresión / anomalía] en [segmento], con extensión [ ]. Colaterales [ ]. Precisar si la evaluación fue completa o limitada. No atribuir etiología tumoral/inflamatoria sin signos directos."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con clínica, Doppler/TC y antecedentes de catéter, dispositivo, neoplasia o tromboembolismo. Si se requiere planificación endovascular, comunicar extensión, longitud, puntos de entrada/salida y colaterales; la elección de tratamiento corresponde al equipo clínico/intervencionista."
-      }
-    },
+    "description": "Venografía-RM dirigida a venas braquiocefálicas, vena cava superior y sistema ácigos cuando se sospecha trombosis, estenosis u obstrucción central torácica (incluido síndrome de vena cava superior), o para planificación. No incluye protocolo iliocavo ni sistema portal.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y territorio exacto [torácico central / abdominal-pélvico / combinado], síntomas y lado. Antecedentes de trombosis, neoplasia, catéter, marcapasos, filtro, stent o cirugía [ ]. Cobertura anatómica [ ]. Técnica [CE-MRV / no contrastada], secuencias, contraste y dosis, acceso/lado de inyección, temporización, respiración/ECG, sustracción y reconstrucciones. Calidad y limitaciones [ ].",
+        "placeholder": "Indicación y territorio torácico central, síntomas y lateralidad; antecedentes de catéter, marcapasos, filtro, stent, neoplasia o cirugía. Cobertura de venas subclavias/braquiocefálicas, SVC y ácigos según pregunta. Técnica CE-MRV/MRA o no contrastada validada; documentar acceso y lado de inyección, temporización, respiración/ECG, sustracción, reconstrucciones y calidad. Considerar artefacto por mezcla de contraste en SVC.",
         "order": 0
       },
       {
@@ -2873,7 +2805,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir segmentos efectivamente incluidos: yugulares internas, subclavias, braquiocefálicas, SVC, ácigos/hemiácigos, IVC supra/infrarrenal, renales, ilíacas y femorales proximales. Por segmento: calibre, permeabilidad, trombo/defecto, estenosis, longitud, extensión, compresión extrínseca, colaterales, dispositivos y variantes. Flujo lento/mezcla/artefactos [ ].",
+        "placeholder": "Describir segmentos efectivamente incluidos: subclavias, braquiocefálicas, SVC, ácigos/hemiácigos y yugulares solo si cubiertas. Permeabilidad, calibre, defecto de llenado, longitud/extensión de trombo, estenosis, compresión extrínseca, relación con masas, colaterales y variantes. En dispositivos, posición y permeabilidad del segmento evaluable. Señalar flujo lento, mezcla, movimiento, artefacto metálico y cobertura incompleta; no extrapolar a IVC/ejes ilíacos.",
         "order": 1
       },
       {
@@ -2881,7 +2813,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [sin obstrucción / trombosis / estenosis / compresión / anomalía] en [segmento], extensión [ ], colaterales [ ]. Indicar limitación y no extrapolar a territorios no incluidos.",
+        "placeholder": "Hallazgos [sin obstrucción significativa / trombosis / estenosis / compresión] en [vena/segmento], extensión [ ], colaterales [ ]. Indicar limitaciones y territorio realmente evaluado. No inferir etiología tumoral/inflamatoria sin signos directos.",
         "order": 2
       },
       {
@@ -2889,7 +2821,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con clínica y Doppler/TC según territorio. Si planificación endovascular, describir anatomía y extensión con precisión; no indicar anticoagulación o intervención automáticamente desde el informe.",
+        "placeholder": "Correlacionar con clínica y Doppler/TC según territorio. En sospecha de síndrome de SVC, integrar evaluación de causa y extensión; comunicar hallazgos obstructivos relevantes oportunamente. No indicar anticoagulación o intervención automáticamente desde el informe.",
         "order": 3
       }
     ],
@@ -2905,32 +2837,15 @@
     "id": "f1a0c002-0001-4000-8000-000000000008",
     "body_part": "VASCULAR PORTAL-HEPÁTICA",
     "version": "1.0",
-    "description": "Evaluación por RM del sistema portal, esplénico, mesentérico y venas hepáticas para caracterizar trombosis, extensión, transformación cavernomatosa, permeabilidad y posibles causas tumorales o complicaciones portales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM hepática dirigida con secuencias T1 en fase/fuera de fase, T2, difusión/ADC y adquisiciones dinámicas 3D T1 antes y después de gadolinio con fases arterial, portal y tardía según protocolo. Incluir venas porta, ramas intrahepáticas, esplénica, mesentérica superior y venas hepáticas/IVC según pregunta. Registrar contraste, temporización, calidad, artefactos por flujo lento y estudios comparativos. Doppler US suele ser primera evaluación; la RM caracteriza extensión, cronicidad, trombo tumoral y hallazgos hepáticos asociados cuando está indicada."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir vena porta principal y ramas derecha/izquierda: calibre, permeabilidad, defecto de llenado, grado de oclusión y extensión. Evaluar vena esplénica, mesentérica superior/inferior si visible, confluencia esplenomesentérica y colaterales/cavernomatosis. Caracterizar trombo [blando/no realzante / sospechoso de tumoral con realce, expansión vascular o continuidad con masa], sin asignar etiología si no hay signos suficientes. Venas hepáticas y IVC: permeabilidad, estenosis/trombosis y signos de Budd-Chiari. Describir cirrosis, masas hepáticas, ascitis, esplenomegalia, varices y signos de hipertensión portal; evaluar signos de isquemia intestinal solo si el campo y secuencias lo permiten."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Sistema portal [permeable / trombosis parcial / completa / transformación cavernomatosa] en [segmento], con extensión a [ ]. Trombo [sin rasgos / con rasgos sospechosos] de componente tumoral. Venas hepáticas [permeables/alteradas]. Hallazgos asociados de hipertensión portal [ ]. Precisar limitaciones; no confundir artefacto de flujo lento con trombosis."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con Doppler, función hepática, cirrosis/neoplasia y evolución. Ante sospecha de isquemia intestinal o complicación aguda, recomendar valoración clínica urgente y técnica apropiada (habitualmente TC contrastada según contexto); no establecer tratamiento ni indicación de TIPS por imagen aislada."
-      }
-    },
+    "description": "RM dirigida del sistema venoso portal, esplénico/mesentérico y venas hepáticas para caracterizar trombosis, extensión, cronicidad, cavernomatosis, trombo tumoral y obstrucción del drenaje hepático (Budd-Chiari). Mantener como protocolo hepatovascular; no fusionar con MRV iliocava.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [trombosis portal / extensión mesentérica / trombo tumoral / hipertensión portal / Budd-Chiari / planificación], hepatopatía o neoplasia conocida. Doppler previo [fecha/hallazgos]. RM hepática con secuencias T1 en/fuera de fase, T2, DWI/ADC y fases dinámicas pre/posgadolinio [arterial/portal/tardía]. Contraste, temporización, calidad y limitaciones [ ].",
+        "placeholder": "Indicación (trombosis portal/esplácnica/mesentérica, trombo tumoral, hipertensión portal, Budd-Chiari o planificación), hepatopatía/neoplasia y Doppler previo. RM hepática con T1 en/fuera de fase, T2, DWI/ADC y fases dinámicas pre/poscontraste cuando estén indicadas. Incluir porta/ramas, esplénica, mesentérica y venas hepáticas/IVC según pregunta. Registrar temporización, contraste, calidad y artefactos por flujo lento. Doppler suele ser primera evaluación; RM/TC caracterizan extensión y complicaciones.",
         "order": 0
       },
       {
@@ -2938,7 +2853,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vena porta principal y ramas derecha/izquierda: calibre, permeabilidad, defecto, grado de oclusión, longitud/extensión [ ]. Vena esplénica, mesentérica superior/inferior y confluencia [ ]. Colaterales/cavernomatosis [ ]. Trombo: señal, realce, expansión vascular, continuidad con masa [ ]. Venas hepáticas/IVC [ ]. Hígado/cirrosis/masa, bazo, ascitis, varices y otros signos de hipertensión portal [ ].",
+        "placeholder": "Vena porta principal y ramas: calibre, permeabilidad, defecto, grado/extensión y cronicidad cuando pueda establecerse. Vena esplénica, mesentérica superior/inferior y confluencia; colaterales/cavernomatosis. Trombo: señal, realce, expansión vascular y continuidad con masa; no clasificar como tumoral sin signos. Venas hepáticas/IVC: permeabilidad, estenosis/trombosis, colaterales y signos de Budd-Chiari. Hígado, cirrosis, masas, bazo, ascitis y varices. No evaluar isquemia intestinal fuera de cobertura/secuencias.",
         "order": 1
       },
       {
@@ -2946,7 +2861,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sistema portal [permeable / trombosis parcial / completa / cavernomatosis] en [ ], extensión [ ]. Trombo [sin rasgos / sospechoso] de componente tumoral. Venas hepáticas [ ]. Signos asociados [ ]. Distinguir flujo lento/artefacto de trombosis y consignar limitaciones.",
+        "placeholder": "Sistema portal [permeable / trombosis parcial/completa / cavernomatosis], segmento y extensión [ ]; trombo [sin rasgos / sospechoso] de componente tumoral; venas hepáticas/IVC [ ]; signos de hipertensión portal/Budd-Chiari [ ]. Diferenciar flujo lento/artefacto de trombosis y consignar limitaciones.",
         "order": 2
       },
       {
@@ -2954,7 +2869,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con Doppler, función hepática y contexto de cirrosis/neoplasia. Si sospecha de isquemia intestinal o complicación aguda, recomendar valoración urgente y modalidad apropiada. No indicar anticoagulación, TIPS ni intervención automáticamente.",
+        "placeholder": "Correlacionar con Doppler, función hepática, cirrosis/neoplasia y evolución. Ante sospecha de Budd-Chiari, Doppler suele ser inicial y TC/RM contrastada confirma extensión y anatomía. Ante sospecha de isquemia intestinal aguda, recomendar evaluación urgente con modalidad apropiada; no indicar anticoagulación, TIPS o intervención automáticamente.",
         "order": 3
       }
     ],
@@ -4540,6 +4455,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar oportunamente hallazgos agudos y complicaciones relevantes al equipo tratante. Correlacionar con ECG, biomarcadores y angiografía coronaria. La RM no debe retrasar evaluación/reperfusión urgente ni sustituye la coronariografía cuando está indicada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0002-4000-8000-000000000004",
+    "name": "Venografía-RM del Sistema Venoso Iliocavo",
+    "modality": "MR",
+    "body_part": "VASCULAR VENOSA ABDOMINO-PÉLVICA",
+    "version": "1.0",
+    "description": "Venografía-RM dedicada de vena cava inferior y venas ilíacas para sospecha de obstrucción, trombosis, estenosis no trombótica, cambios postrombóticos o compresión extrínseca (p. ej. lesión ilíaca no trombótica). Es independiente de la venografía central torácica y del sistema portal/hepático.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación, síntomas, lateralidad, antecedente de TVP/catéter/cirugía y sospecha de obstrucción iliocava. Cobertura desde IVC (nivel supra/infrarrenal según pregunta) hasta venas ilíacas comunes, externas e internas; incluir venas femorales proximales o miembros inferiores solo si solicitados. MRV 3D CE o técnica no contrastada validada; documentar contraste, temporización, respiración, sustracción, reconstrucciones, calidad y artefactos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "IVC: calibre, permeabilidad, trombo/defecto, estenosis, membrana o compresión; nivel y extensión. Venas ilíacas comunes/externas/internas por lado: trayecto, calibre, compresión extrínseca (incluida relación arterial), estenosis, trombo agudo/crónico, recanalización, sinequias y colaterales pélvicas/paravertebrales. Describir variantes anatómicas, masas y dispositivos si incluidos. Distinguir compresión anatómica de lesión hemodinámicamente significativa; señalar cobertura/flujo y artefactos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sistema iliocavo [permeable / trombosis / estenosis / obstrucción / compresión], lado y segmento, longitud/extensión [ ]; cambios postrombóticos y colaterales [ ]. Precisar limitaciones y si se incluyen venas femorales. No asignar relevancia clínica a una compresión anatómica aislada sin correlación.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, Doppler y antecedentes trombóticos. Si se considera intervención, la anatomía debe integrarse con evaluación vascular y, cuando proceda, venografía/IVUS intraprocedimiento; no recomendar stent, anticoagulación ni intervención automáticamente.",
         "order": 3
       }
     ],
