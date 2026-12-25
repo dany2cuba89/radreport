@@ -314,14 +314,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Placa oclusal/guarda con odontología; artrocentesis o artroscopia si bloqueo doloroso refractario; control clínico y con RMN a 3-6 meses tras terapia; fisioterapia mandibular y evitar sobrecarga.",
+        "placeholder": "Correlacionar hallazgos de disco, cóndilo y tejidos retrodiscales con síntomas, exploración y evaluación odontológica/maxilofacial. La elección de férula, fisioterapia, artrocentesis o cirugía depende de evaluación clínica; no indicar tratamiento ni RM de control con intervalo fijo desde la imagen.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -444,14 +444,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Tratamiento conservador con fisioterapia; cirugía artroscópica si pinzamiento con lesión labral; RMN de control en osteonecrosis de cadera de bajo grado; evitar artro-RMN si artritis séptica activa.",
+        "placeholder": "Correlacionar lesión labral, morfología femoroacetabular, cartílago y médula ósea con síntomas y exploración. No prescribir fisioterapia, artroscopia ni control de RM con intervalo fijo; si existe sospecha de infección articular, comunicar el hallazgo urgente y correlacionar con evaluación clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1159,14 +1159,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Repetir RMN a 6-12 meses o ante brote para evaluar actividad (criterios NEDA); protocolo medular si nueva mielopatía; derivar a neurología para tratamiento modificador de enfermedad.",
+        "placeholder": "Comparar con estudios previos usando protocolo y técnica comparables; documentar actividad nueva o realce cuando se evalúe. El intervalo de RM de seguimiento y la decisión de tratamiento modificador corresponden al equipo de neurología según curso clínico, terapia y guías vigentes; no fijar 6–12 meses de forma automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1224,14 +1224,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Discusión en comité neurooncológico; biopsia dirigida al componente de mayor rCBV; RMN postratamiento a 6-8 semanas con el mismo protocolo (RANO) para distinguir radionecrosis de progresión.",
+        "placeholder": "Correlacionar con histología, tratamiento, estado molecular y estudios previos. La selección de sitio de biopsia, comité neurooncológico y momento de RM de seguimiento dependen del caso y del protocolo terapéutico; no inferir biopsia del mayor rCBV ni imponer un control universal a 6–8 semanas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1354,14 +1354,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Completar estudio vascular si ictus; control posantibiótico o posquirúrgico con RMN contrastada en 4-8 semanas; punción lumbar si sospecha meníngea; biopsia si lesión accesible.",
+        "placeholder": "Sugerir evaluación adicional solo si los hallazgos y la pregunta clínica la justifican (p. ej., estudio vascular ante sospecha de lesión vascular, LCR ante sospecha meníngea tras valorar contraindicaciones). No indicar punción lumbar, biopsia ni RM de control a 4–8 semanas automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1419,14 +1419,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Biopsia o resección de la lesión dominante tras evaluación neuroquirúrgica; seguimiento con RMN contrastada según diagnóstico (4-8 semanas en absceso/inflamación); valorar cuerpo entero si metástasis cerebrales.",
+        "placeholder": "Correlacionar con clínica, antecedentes oncológicos/infecciosos y otros estudios. Biopsia, resección, estudio corporal o RM de control se consideran según diagnóstico diferencial y valoración especializada; no recomendar resección ni intervalos fijos desde la plantilla.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1744,14 +1744,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Descompresión urgente si compresión medular con déficit agudo; LCR y bandas oligoclonales si sospecha inflamatoria; RMN de neuroeje complementaria; control postratamiento de la señal medular.",
+        "placeholder": "Ante compresión medular significativa o hallazgos que puedan requerir actuación urgente, comunicar directamente al equipo clínico y documentar la comunicación. Estudios de neuroeje, LCR y seguimiento se seleccionan según sospecha etiológica; no indicar descompresión ni punción lumbar automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -2004,14 +2004,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Tratamiento conservador con fisioterapia y analgesia (ACR); infiltración epidural/radicular si dolor radicular persistente >6 semanas; cirugía descompresiva en cauda equina o déficit progresivo; RMN de control si recaída.",
+        "placeholder": "Correlacionar nivel y grado de estenosis con síntomas y exploración; los hallazgos degenerativos aislados no determinan tratamiento. Ante compresión de cauda equina o lesión aguda relevante, comunicar urgentemente. Infiltración, cirugía, fisioterapia y repetición de RM dependen del contexto clínico; no fijar umbrales temporales automáticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -3304,14 +3304,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con PSA, tacto rectal y biopsias previas; biopsia dirigida por fusión transrectal o transperineal; seguimiento con PSA y RMN a 6 meses en vigilancia activa; segunda opinión si la calidad de la difusión es limitada.",
+        "placeholder": "Correlacionar PI-RADS, PSA/densidad de PSA, tacto rectal, antecedentes y biopsias previas. La biopsia dirigida/sistemática y el seguimiento por PSA o RM dependen de riesgo individual y protocolos de vigilancia; no indicar biopsia ni RM a 6 meses de forma automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -3564,14 +3564,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Manejo conservador y fisioterapia en lesiones parciales; reconstrucción del LCA en inestabilidad sintomática del paciente activo; reparación meniscal si rotura en zona vascular; control con RMN si dolor persistente a los 3-6 meses.",
+        "placeholder": "Correlacionar lesiones meniscales, ligamentarias y osteocondrales con síntomas, edad, mecanismo y estabilidad clínica. No prescribir fisioterapia, reconstrucción de LCA, reparación meniscal ni RM de control a 3–6 meses automáticamente; el manejo corresponde al equipo tratante.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
