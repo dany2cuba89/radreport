@@ -1118,3 +1118,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - **Nervio cutáneo femoral lateral:** trayecto/variantes respecto a EIAS y ligamento inguinal, carácter puramente sensitivo y limitaciones de la ecografía; no visualización/CSA normal no excluye meralgia.
 - Se mantienen cinco protocolos anatómicos diferenciados; no se fusionan en una plantilla genérica de neurosonografía ni se crean variantes por umbral/medición.
 - Fuentes: AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; ACOEM Ankle and Foot Disorders (2026); Sonographic Anatomy of Morton Neuroma (2023); Ultrasound in Radial Neuropathies (2019); LFCN Ultrasound Review (2021).
+
+
+### Tanda 239 — shunt TCD, implantes mamarios y partes blandas (2026-12-25)
+- Segunda pasada acumulada: **424/430 filas de auditoría**; pendientes **6/430**. US: **100/106 filas revisadas**, **6 pendientes**. Catálogo activo: **429 plantillas**.
+- **Shunt derecha-izquierda por TCD:** se documentan vaso/profundidad, contraste, reposo/Valsalva, calidad de opacificación y escala validada. TCD detecta shunt funcional, pero no localiza PFO ni distingue por sí solo origen intracardíaco/intrapulmonar; no recomendar cierre por TCD aislado.
+- **Implantes mamarios:** se corrige la recomendación de vigilancia: en silicona asintomática, US o MRI sin contraste a 5–6 años y luego cada 2–3 años según FDA/ACR; en salinos asintomáticos no se recomienda imagen rutinaria. Se incorpora alerta por seroma tardío, masa o adenopatía ante posible BIA-ALCL y se diferencia de cribado de cáncer mamario.
+- **Colección/absceso:** se diferencia celulitis/flegmón de colección organizada, con evaluación de vascularidad central/periférica y extensión; mapear estructuras nobles y excluir pseudoaneurisma antes de cualquier drenaje. US no establece etiología infecciosa por sí sola.
+- **Hematoma:** se describe fase/arquitectura sin datar por ecogenicidad aislada; flujo interno obliga a considerar pseudoaneurisma/lesión vascular o masa. Correlacionar con mecanismo, fecha y anticoagulación.
+- **Cuerpo extraño:** se documentan material sospechado, artefacto, profundidad, orientación, marca cutánea y relación con estructuras; una ecografía negativa no excluye objetos pequeños/profundos/no conspicuos.
+- Se mantienen separados shunt TCD, MES TCD y vasoespasmo; implantes y cribado mamario; absceso, hematoma y cuerpo extraño. No se crean registros adicionales.
+- Fuentes: AIUM TCD Practice Parameter; ACR Breast Implant Evaluation 2025; FDA Breast Implant Labeling/Complications; AIUM MSK Ultrasound Practice Parameter; reviews of soft-tissue infection ultrasound.
