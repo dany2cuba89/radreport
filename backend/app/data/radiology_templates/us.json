@@ -235,14 +235,14 @@
     "id": "3ba683fb-3c1d-4f14-b453-2d8e95d2fb03",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Evaluación ecográfica musculoesquelética de cadera adulta: recesos, tendones, bursas y maniobras dinámicas. No incluye protocolo de displasia del desarrollo de la cadera infantil (Graf).",
+    "description": "Estudio musculoesquelético de cadera adulta: receso anterior, iliopsoas, recto femoral, glúteos, bursa trocantérica e inserciones isquiotibiales. No es un protocolo de nervio ciático; ante sospecha de neuropatía ciática se utiliza el estudio neuromuscular dedicado, con las limitaciones de visualización del segmento intrapélvico.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia y convexa según profundidad. Evaluación anterior (receso, iliopsoas, recto femoral), lateral (glúteos y bursa trocantérica), posterior (isquiotibiales y región glútea) y dinámica según síntomas. Registrar limitaciones y comparación contralateral cuando sea útil.",
+        "placeholder": "Sonda lineal de alta frecuencia y convexa según profundidad. Evaluación anterior (receso, iliopsoas, recto femoral), lateral (glúteos y bursa trocantérica), posterior (isquiotibiales y región glútea) y dinámica según síntomas. Registrar limitaciones y comparación contralateral cuando sea útil. La evaluación del nervio ciático no forma parte del protocolo MSK y requiere estudio neuromuscular dirigido.",
         "order": 0
       },
       {
@@ -250,7 +250,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Receso anterior: derrame/sinovitis y medición si se realiza. Iliopsoas y recto femoral: tendones, bursas y signos de rotura/tendinopatía. Región lateral: glúteo medio/menor, bursa trocantérica y snapping dinámico si explorado. Región posterior: tendones isquiotibiales y bursas. Describir localización, tamaño, vascularidad y limitaciones.",
+        "placeholder": "Receso anterior: derrame/sinovitis y medición si se realiza. Iliopsoas y recto femoral: tendones, bursas y signos de rotura/tendinopatía. Región lateral: glúteo medio/menor, bursa trocantérica y snapping dinámico si explorado. Región posterior: tendones isquiotibiales y bursas. Describir localización, tamaño, vascularidad y limitaciones. Nervio ciático no evaluado sistemáticamente en este protocolo.",
         "order": 1
       },
       {
