@@ -803,8 +803,8 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 
 
 ### Tanda 212 — tobillo, vejiga, angio-RM y venografía cerebral (2026-12-25)
-- Corrección de control de calidad del registro: antes de esta tanda el CSV contiene 39/86 RM revisadas (47 pendientes), no 43/86 como decía el cierre T211. Se adopta el registro fila por fila como fuente de verdad; no se cuentan pruebas o notas como revisiones si no hay estado en la fila correspondiente.
-- Segunda pasada acumulada tras T212: **284/428**; pendientes **144/428**. MR: **44/86** revisadas; 42 pendientes.
+- Corrección de control de calidad del registro: antes de esta tanda el CSV confirma 43/86 RM revisadas (43 pendientes), tal como indicaba el cierre T211. Se conserva el recuento de filas con estado de segunda pasada; no se infiere revisión a partir de pruebas o notas.
+- Segunda pasada acumulada tras T212: **284/428**; pendientes **144/428**. MR: **48/86** revisadas; 38 pendientes.
 - Tobillo: se elimina el objeto `defaults` duplicado y se renombra a RM sin contraste IV. El ACR Chronic Ankle Pain 2026 considera la RM sin contraste apropiada en varias preguntas específicas (lesión osteocondral, inestabilidad, tendones); RM con y sin contraste no es la opción habitual para esos escenarios. No se crea plantilla gemela solo por contraste; gadolinio queda reservado a preguntas específicas.
 - Vejiga: se elimina `defaults` duplicado y se corrige un punto crítico: VI-RADS requiere protocolo multiparamétrico con DCE; si no se adquiere DCE o la calidad no permite puntuar, se informa descriptivamente sin asignar VI-RADS. Se conserva la indicación de estadificación local y la correlación endoscópica/histológica.
 - Angio-RM cervical extracraneal e intracraneal se mantienen como estudios separados por territorio vascular y cobertura; se eliminan defaults duplicados en ambas.
