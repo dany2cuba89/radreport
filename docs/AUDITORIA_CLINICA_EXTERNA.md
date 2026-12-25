@@ -3310,6 +3310,24 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 141 — Terapias radionúclidas y radioembolización
+
+**Resultado:** revisión de la separación entre diagnóstico, administración terapéutica, planificación y verificación postratamiento:
+
+- Rastreo corporal diagnóstico con radioyodo (¹²³I / baja actividad de ¹³¹I) y administración terapéutica de ¹³¹I permanecen como informes distintos. El rastreo posterapéutico se documenta por separado; la indicación y actividad de radioyodo no se prescriben automáticamente desde la plantilla.
+- PRRT con ¹⁷⁷Lu-DOTATATE se mantiene separada del PET SSTR diagnóstico. Se refuerza el registro de análogos de somatostatina (formulación y última dosis), aminoácidos nefroprotectores, premedicación, parámetros de laboratorio y radioprotección/prevención de contaminación por fluidos y excretas.
+- Terapia con ²²³Ra se mantiene como procedimiento terapéutico específico para la indicación aprobada, con ciclo, actividad, hemograma y eventos adversos; el informe no se presenta como evaluación de respuesta.
+- Radioembolización ⁹⁰Y conserva tres fases independientes: mapeo pretratamiento con ⁹⁹ᵐTc-MAA, administración de microesferas y verificación/dosimetría postratamiento. La MAA no se presenta como predicción exacta de la distribución final; la dosimetría absoluta requiere adquisición y calibración cuantitativa validadas.
+
+**Fuentes externas contrastadas:**
+1. SNMMI — *Guideline for Therapy of Thyroid Disease with ¹³¹I (Sodium Iodide) 3.0*: evaluación, administración, radioprotección y documentación de terapia con radioyodo. https://snmmi.org/Web/Clinical-Practice/Procedure-Standards/Standards/SNMMI%20guideline%20for%20Therapy-of-Thyroid-Disease-with-131I--Sodium-Iodide--3-0.aspx
+2. ATA 2025 — *Management Guidelines for Adult Patients with Differentiated Thyroid Cancer*: selección individualizada de RAI; rastreo diagnóstico con ¹²³I o baja actividad de ¹³¹I puede considerarse antes de terapia y no equivale a administración terapéutica. https://journals.sagepub.com/doi/10.1177/10507256251363120
+3. NANETS/SNMMI — *Procedure Standard for Somatostatin Receptor–Based PRRT with ¹⁷⁷Lu-DOTATATE*: selección multidisciplinaria, intervalo respecto a análogos de somatostatina, aminoácidos, radioprotección, monitorización renal/hematológica y seguimiento. https://pmc.ncbi.nlm.nih.gov/articles/PMC12079155/
+4. ACR–ACNM–ARS–SNMMI — *Practice Parameter for the Performance of Therapy With Radium-223 Dichloride* (actualización 2025): indicaciones, evaluación, administración, manejo del radiofármaco y seguridad. https://pubmed.ncbi.nlm.nih.gov/40851434/
+5. AAPM — *Medical Physics Practice Guideline 14.a: Yttrium-90 Microsphere Radioembolization*: diferencias entre MAA pretratamiento y distribución real de ⁹⁰Y; requisitos de cuantificación postratamiento. https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/
+
+**Resultado de contenido:** se añade trazabilidad de análogos de somatostatina y medidas de radioprotección al informe PRRT. Las demás separaciones y guardarraíles revisados se mantienen. Esta revisión documental no sustituye la validación prospectiva ni la aprobación institucional.
+
 ## Tanda 140 — PET/CT FDG, SSTR y separación de modalidad (PT/NM)
 
 **Resultado:** se revisó el límite entre PET y medicina nuclear convencional. Se detectaron dos duplicados por indicación: PET/CT FDG oncológico y PET/CT FDG de infección/inflamación estaban presentes tanto en el archivo NM como en PT. Se conserva una sola definición canónica de cada uno en PT y se retiran las copias NM. La plantilla PET de receptores de somatostatina (68Ga/64Cu-DOTATATE) se reclasifica de NM a PT, ya que es PET/CT y no gammagrafía SPECT. Se mantienen separados los protocolos diagnósticos, terapéuticos y de planificación/postratamiento de radioembolización; no se fusionan procedimientos distintos.
