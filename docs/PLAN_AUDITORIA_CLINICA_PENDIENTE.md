@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 151 (RM cardíaca para sospecha de sarcoidosis).
+Última actualización: Tanda 152 (reconciliación y auditoría de ocho UUID sin cobertura documental).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -17,10 +17,11 @@ El catálogo distribuido contiene únicamente las 425 plantillas activas. Las 15
 
 ## Corregido / revisado
 
+- Tanda 152: reconciliación automática del inventario contra la auditoría documental; se detectan y revisan individualmente ocho UUID que faltaban (7 MR cardíacas de Tandas 148–151 y 1 NM de leucocitos marcados). Se corrige ARVC para criterios Padua/nomogramas y exclusión de LGE de unión septal; se matiza T2* por campo 1,5/3 T según SCMR 2025; se ajustan ventanas HMPAO abdominales según EANM. Cobertura documental: 425/425; pendientes de revisión individual por UUID: 0. Sin cambio de conteo.
 - Tanda 151: se añade RM cardíaca específica para sospecha de sarcoidosis, con función VI/VD, adelgazamiento septal/aneurismas, patrón y distribución de LGE, mapping/edema si adquirido y guardarraíles: LGE no patognomónico, sin umbral universal, CMR normal no excluye con probabilidad clínica moderada/alta y FDG-PET complementaria para actividad. Cotejo AHA 2024, SCMR 2022, ACC 2024 y Delphi 2025. MR 83; total 425.
-- Tanda 150: se incorporan plantillas separadas para cuantificación de hierro miocárdico (T2* multi-eco GRE, ROI septal, campo/TE/ajuste, sin extrapolar umbrales de 1,5 T a 3 T) y sospecha de amiloidosis (PSIR/LGE, nulling, T1 nativo, ECV con hematocrito, probabilidad por imagen y límite AL vs ATTR). Cotejo SCMR 2022/2025, consenso SCMR/EACVI mapping y consenso multimodal ASNC/AHA/SCMR/SNMMI. MR 83; total 425.
-- Tanda 149: se añaden plantillas separadas para circulación Fontan y tetralogía de Fallot reparada, sin eliminar la plantilla congénita general. Fontan documenta vía cavopulmonar, fenestración, colaterales, flujo por vasos y límites de inferencia de presión; Fallot reparada cuantifica VD, insuficiencia pulmonar, tracto de salida, ramas pulmonares y lesiones residuales. Fuente: guía SCMR de reporte de cardiopatía congénita 2024 y plantillas SCMR de lesiones congénitas. MR 83; total 425.
-- Tanda 148: se separan dos fenotipos que no deben quedar absorbidos por la plantilla genérica: MCH (espesor máximo por segmento, SAM/LVOT, aparato papilar, aneurisma apical, LGE) y miocardiopatía arritmogénica (volúmenes/FE VD, anomalías regionales y afectación VI; grasa aislada no diagnóstica). Se refuerza cardiopatía congénita con parámetros de contraste de fase, VENC, corrección de fondo/aliasing, flujos y límites de Qp/Qs. Fuentes: SCMR 2022/2024, ESC 2023 y SCMR FLIICR 2026. Dos nuevas plantillas activas; MR 78, total 425.
+- Tanda 150: se incorporan plantillas separadas para cuantificación de hierro miocárdico (T2* multi-eco GRE, ROI septal, campo/TE/ajuste, sin extrapolar umbrales de 1,5 T a 3 T) y sospecha de amiloidosis (PSIR/LGE, nulling, T1 nativo, ECV con hematocrito, probabilidad por imagen y límite AL vs ATTR). Cotejo SCMR 2022/2025, consenso SCMR/EACVI mapping y consenso multimodal ASNC/AHA/SCMR/SNMMI. MR 82; total 424.
+- Tanda 149: se añaden plantillas separadas para circulación Fontan y tetralogía de Fallot reparada, sin eliminar la plantilla congénita general. Fontan documenta vía cavopulmonar, fenestración, colaterales, flujo por vasos y límites de inferencia de presión; Fallot reparada cuantifica VD, insuficiencia pulmonar, tracto de salida, ramas pulmonares y lesiones residuales. Fuente: guía SCMR de reporte de cardiopatía congénita 2024 y plantillas SCMR de lesiones congénitas. MR 80; total 422.
+- Tanda 148: se separan dos fenotipos que no deben quedar absorbidos por la plantilla genérica: MCH (espesor máximo por segmento, SAM/LVOT, aparato papilar, aneurisma apical, LGE) y miocardiopatía arritmogénica (volúmenes/FE VD, anomalías regionales y afectación VI; grasa aislada no diagnóstica). Se refuerza cardiopatía congénita con parámetros de contraste de fase, VENC, corrección de fondo/aliasing, flujos y límites de Qp/Qs. Fuentes: SCMR 2022/2024, ESC 2023 y SCMR FLIICR 2026. Dos nuevas plantillas activas; MR 78, total 420.
 - Tanda 147: revisión externa de RM cardíaca de cardiopatía isquémica/viabilidad y perfusión de estrés frente a SCMR 2022, protocolos SCMR 2020, parámetro ACR y plantilla SCMR Stress Perfusion 2025. Se refuerza LGE por segmentos AHA y transmuralidad, cronología del evento/revascularización y reserva contráctil solo si adquirida; para estrés se documentan hemodinámica/ECG durante todas las fases, fármaco/respuesta/reversión, persistencia y extensión del defecto por 17 segmentos, comparación con reposo/LGE solo si adquiridos y diferenciación de artefactos. Prueba de regresión ampliada. Sin cambio de conteo.
 - Tanda 146: revisión externa de RM cardíaca de miocarditis frente a ACC 2024, SCMR y criterios Lake Louise revisados. Se exige documentar hematocrito/tiempo/método si se calcula ECV; referencias locales validadas por campo/equipo/secuencia y control de calidad de mapas; se explicitan pericarditis/derrame y disfunción ventricular como criterios de apoyo; un solo dominio T1 o T2 se describe con menor especificidad, sin afirmar que cumple el criterio combinado. Prueba de regresión añadida. Sin cambio de conteo.
 - Tanda 145: auditoría semántica externa de las tres plantillas de RM prostática. Se confirma separación de mpMRI diagnóstica PI-RADS v2.1, mapeo prebiopsia y vigilancia activa PRECISE v2. Se refuerza el informe diagnóstico con sector, serie/imagen, tamaño y extensión extracapsular; la vigilancia activa ahora exige PI-QUAL ≥4 para PRECISE 1–5 (si insuficiente, X), comparación basal + RM inmediatamente previa, medición en T2, mapa visual si disponible y puntuación global máxima por lesión. Pruebas de regresión ampliadas. Sin cambio de conteo.
@@ -162,9 +163,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 422 definiciones, 425 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 425 definiciones activas, 0 inactivas, ocho modalidades, 425 UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 420 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 425 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
