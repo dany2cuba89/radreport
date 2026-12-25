@@ -1,7 +1,8 @@
 # Inventario de auditoría clínica del catálogo RadReport
 
 Rama de continuación: `feat/hardcoded-radiology-catalog`  
-PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98`).
+PR #2: https://github.com/dany2cuba89/radreport/pull/2 (fusionado en `main`; merge `7e827754d2ad5752c25a6f3ceed674f8b003ff98`).  
+PR de seguimiento #3: https://github.com/dany2cuba89/radreport/pull/3 (abierto como borrador; no fusionar hasta resolver CI).
 Última actualización: Tanda 182 (2026-12-25). Segunda pasada semántica: **135/425**; pendientes: **290/425**. CR: **90/117** completadas; **27/117** pendientes. La continuación se mantiene en la rama auxiliar original; la rama `-followup` solo conserva el respaldo documental y no es línea activa.
 
 ## Estado global verificado desde los ocho JSON
