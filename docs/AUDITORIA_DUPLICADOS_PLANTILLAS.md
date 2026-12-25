@@ -153,3 +153,10 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TC de órbitas sin contraste vs con contraste:** no duplicadas. Trauma/cuerpo extraño/fractura se optimiza sin contraste; infección/absceso/masa requiere realce postcontraste o MRI según escenario.
 - **TC de hombro vs TC de codo:** no duplicadas por anatomía, referencias óseas, patrones de fractura y cobertura diferentes. No convertirlas en una plantilla genérica de extremidad.
 - **TC de hombro/codo vs MRI/US:** no duplicadas; modalidades complementarias con diferente rendimiento para hueso frente a tendones/ligamentos.
+
+## Triage de duplicados — Tanda 200
+
+- **TC de muñeca vs TC de mano:** no duplicadas. Muñeca aborda radio/ulna distal, carpo, alineación radiocarpiana/DRUJ y TFCC (este último no se evalúa directamente por TC simple); mano aborda metacarpianos, falanges y articulaciones digitales/CMC. La cobertura puede solaparse, pero las preguntas anatómicas y patrones son distintos.
+- **TC de cadera vs TC de pelvis:** no duplicadas. La primera es focal y lateralizada; la segunda debe cubrir anillo pélvico/sacro y ambas caderas según indicación.
+- **TC de rodilla vs TC de tobillo:** no duplicadas; anatomía, cobertura, patrones de fractura y referencias articulares diferentes.
+- **TC de extremidad vs MRI/US:** modalidades complementarias, no duplicadas; CT caracteriza cortical/hueso y geometría articular; MRI/US evalúan médula ósea y tejidos blandos según la estructura.
