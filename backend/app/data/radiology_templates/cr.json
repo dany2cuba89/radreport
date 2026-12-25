@@ -3905,15 +3905,32 @@
     "id": "05ba1048-5658-45e2-8b16-df131477edbd",
     "body_part": "SENOS PARANASALES",
     "version": "1.0",
-    "description": "Radiografía simple de senos paranasales de utilidad muy limitada; no indicada para diagnosticar rinosinusitis aguda no complicada ni como estudio rutinario de rinosinusitis crónica. Mantener solo para indicaciones excepcionales justificadas.",
-    "defaults": {},
+    "description": "Radiografía simple de senos paranasales de utilidad diagnóstica limitada. No indicada para rinosinusitis aguda no complicada ni como estudio rutinario de enfermedad crónica; conservar solo para indicaciones excepcionales justificadas y sin sustituir TC/RM cuando estén indicadas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía de senos paranasales [Waters/Caldwell/lateral] únicamente ante indicación excepcional documentada; registrar pregunta clínica, posición [erecta/sentada], proyecciones realmente obtenidas, centrado, calidad y limitaciones. No solicitar como imagen inicial de rinosinusitis aguda no complicada ni como estudio rutinario de enfermedad crónica."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir por separado senos maxilares, frontales, etmoidales y esfenoidales solo cuando sean visibles: opacificación, nivel hidroaéreo, engrosamiento mucoso y alteración ósea si evaluable. Documentar superposición, senos no incluidos y calidad. Estos signos no distinguen de forma fiable etiología viral de bacteriana ni establecen por sí solos sinusitis clínica."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Hallazgos radiográficos sinonasales [ ], en las estructuras realmente evaluables. Estudio [limitado/no concluyente] si cobertura o superposición impiden valoración. No diagnosticar rinosinusitis bacteriana ni graduar su severidad únicamente por radiografía simple."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "En rinosinusitis aguda no complicada no se recomienda imagen. Ante complicación orbitaria/intracraneal, masa o diagnóstico alternativo, seleccionar TC maxilofacial/senos o RM según la pregunta clínica; para enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada. La radiografía simple no debe retrasar la evaluación."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de senos paranasales [Waters/Caldwell/lateral] solo ante indicación excepcional documentada y según disponibilidad; registrar motivo, posición erecta [sí/no], calidad, superposición y vistas realmente obtenidas. No solicitar como imagen inicial de rinosinusitis aguda no complicada ni como estudio rutinario de enfermedad crónica.",
+        "placeholder": "Radiografía de senos paranasales [Waters/Caldwell/lateral] únicamente ante indicación excepcional documentada; registrar pregunta clínica, posición [erecta/sentada], proyecciones realmente obtenidas, centrado, calidad y limitaciones. No solicitar como imagen inicial de rinosinusitis aguda no complicada ni como estudio rutinario de enfermedad crónica.",
         "order": 0
       },
       {
@@ -3921,7 +3938,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Senos maxilares, frontales, etmoidales y esfenoidales según visualización; niveles hidroaéreos, opacificación o engrosamiento mucoso si visibles. Documentar senos no valorables y limitaciones. Los hallazgos radiográficos no distinguen de forma fiable etiología viral/bacteriana ni sustituyen evaluación clínica/endoscópica.",
+        "placeholder": "Describir por separado senos maxilares, frontales, etmoidales y esfenoidales solo cuando sean visibles: opacificación, nivel hidroaéreo, engrosamiento mucoso y alteración ósea si evaluable. Documentar superposición, senos no incluidos y calidad. Estos signos no distinguen de forma fiable etiología viral de bacteriana ni establecen por sí solos sinusitis clínica.",
         "order": 1
       },
       {
@@ -3929,7 +3946,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos radiográficos sinonasales [ ], con limitación inherente de sensibilidad/especificidad. No concluir rinosinusitis bacteriana ni severidad clínica a partir de radiografía simple.",
+        "placeholder": "Hallazgos radiográficos sinonasales [ ], en las estructuras realmente evaluables. Estudio [limitado/no concluyente] si cobertura o superposición impiden valoración. No diagnosticar rinosinusitis bacteriana ni graduar su severidad únicamente por radiografía simple.",
         "order": 2
       },
       {
@@ -3937,14 +3954,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Para enfermedad crónica, complicaciones, sospecha de masa o planificación quirúrgica, TC de senos/maxilofacial sin contraste según escenario; para rinosinusitis aguda no complicada no se recomienda imagen rutinaria. No usar radiografía simple para guiar antibióticos.",
+        "placeholder": "En rinosinusitis aguda no complicada no se recomienda imagen. Ante complicación orbitaria/intracraneal, masa o diagnóstico alternativo, seleccionar TC maxilofacial/senos o RM según la pregunta clínica; para enfermedad crónica candidata a cirugía, TC sin contraste suele ser apropiada. La radiografía simple no debe retrasar la evaluación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -3953,23 +3970,23 @@
     "id": "4bfd7516-2234-44c0-b59b-5cf63b2eb780",
     "body_part": "TIBIA/PERONÉ",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Pierna / Tibia-Peroné (AP y Lateral)",
+    "description": "Radiografía AP y lateral de tibia-peroné para evaluar ambos huesos en toda su longitud; la cobertura de rodilla y tobillo debe incluirse o completarse con imágenes articulares dedicadas. Considerar lesión proximal de peroné/Maisonneuve ante lesión de sindesmosis o mortaja.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de pierna [derecha/izquierda] AP y lateral; incluir rodilla y tobillo en el campo o documentar si se obtuvieron vistas articulares adicionales."
+        "text": "Radiografía de pierna [derecha/izquierda] AP y lateral, mostrando tibia y peroné en toda su longitud. Incluir articulaciones de rodilla y tobillo en el campo; si no caben, adquirir imágenes adicionales que incluyan cada articulación y solapen el tercio medio. Indicar mecanismo, dolor proximal/distal, inmovilización y limitaciones; documentar proyecciones reales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tibia y peroné por segmentos: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones de rodilla y tobillo, mortaja y sindesmosis solo si están incluidas y son evaluables."
+        "text": "Describir corticales y trabeculación de tibia y peroné por segmentos, alineación, fractura (nivel, trazo, desplazamiento, angulación, acortamiento/conminución), lesiones focales, reacción perióstica y partes blandas. Evaluar articulaciones adyacentes solo si están incluidas; si existe lesión distal/sindesmótica, revisar peroné proximal para patrón de Maisonneuve."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Pierna: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
+        "text": "Hallazgos de tibia-peroné [lado]: [sin lesión ósea aguda visible / fractura ... / lesión focal / estudio limitado]. Indicar extensión, desplazamiento y si la alineación/articulaciones adyacentes son evaluables; no declarar normales articulaciones fuera del campo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Completar imágenes específicas de rodilla/tobillo si dolor o lesión articular. TC si fractura compleja o extensión articular no definida."
+        "text": "Completar radiografías específicas de rodilla o tobillo si no quedaron adecuadamente incluidas o existe dolor focal. Ante ensanchamiento de mortaja/lesión sindesmótica, obtener evaluación de toda la pierna para descartar fractura proximal de peroné (Maisonneuve). TC si fractura compleja o extensión articular no definida; RM según sospecha de lesión oculta o de partes blandas."
       }
     },
     "sections": [
@@ -3978,7 +3995,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de pierna [derecha/izquierda] AP y lateral; incluir rodilla y tobillo en el campo o documentar si se obtuvieron vistas articulares adicionales.",
+        "placeholder": "Radiografía de pierna [derecha/izquierda] AP y lateral, mostrando tibia y peroné en toda su longitud. Incluir articulaciones de rodilla y tobillo en el campo; si no caben, adquirir imágenes adicionales que incluyan cada articulación y solapen el tercio medio. Indicar mecanismo, dolor proximal/distal, inmovilización y limitaciones; documentar proyecciones reales.",
         "order": 0
       },
       {
@@ -3986,7 +4003,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tibia y peroné por segmentos: corticales, alineación, fractura, lesión focal, reacción perióstica y partes blandas. Articulaciones de rodilla y tobillo, mortaja y sindesmosis solo si están incluidas y son evaluables.",
+        "placeholder": "Describir corticales y trabeculación de tibia y peroné por segmentos, alineación, fractura (nivel, trazo, desplazamiento, angulación, acortamiento/conminución), lesiones focales, reacción perióstica y partes blandas. Evaluar articulaciones adyacentes solo si están incluidas; si existe lesión distal/sindesmótica, revisar peroné proximal para patrón de Maisonneuve.",
         "order": 1
       },
       {
@@ -3994,7 +4011,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Pierna: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
+        "placeholder": "Hallazgos de tibia-peroné [lado]: [sin lesión ósea aguda visible / fractura ... / lesión focal / estudio limitado]. Indicar extensión, desplazamiento y si la alineación/articulaciones adyacentes son evaluables; no declarar normales articulaciones fuera del campo.",
         "order": 2
       },
       {
@@ -4002,14 +4019,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Completar imágenes específicas de rodilla/tobillo si dolor o lesión articular. TC si fractura compleja o extensión articular no definida.",
+        "placeholder": "Completar radiografías específicas de rodilla o tobillo si no quedaron adecuadamente incluidas o existe dolor focal. Ante ensanchamiento de mortaja/lesión sindesmótica, obtener evaluación de toda la pierna para descartar fractura proximal de peroné (Maisonneuve). TC si fractura compleja o extensión articular no definida; RM según sospecha de lesión oculta o de partes blandas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "template_data"
   },
   {
@@ -4018,23 +4035,23 @@
     "id": "5ca1e76b-86a2-40a0-b1b8-ab856a4dd474",
     "body_part": "TOBILLO",
     "version": "1.0",
-    "description": "Serie radiográfica de tobillo con proyecciones AP, mortaja y lateral; evaluar estabilidad y alineación solo en vistas técnicamente adecuadas.",
+    "description": "Serie radiográfica de tobillo AP, mortaja y lateral; la indicación de radiografías en trauma se apoya en criterios clínicos validados (p. ej., reglas de Ottawa). Evaluar congruencia de la mortaja y alineación solo en proyecciones técnicamente adecuadas; la radiografía no demuestra integridad ligamentaria.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Lado [derecho/izquierdo]; proyecciones AP, mortaja y lateral [realmente obtenidas]; rotación para mortaja [ ]; carga [sí/no]; marcador; inclusión de tibia/peroné distal y articulación tibiotalar; limitaciones por dolor o inmovilización."
+        "text": "Lado [derecho/izquierdo]; proyecciones AP, mortaja y lateral realmente obtenidas; rotación para mortaja [ ]; carga [sí/no/no tolerada]; marcador y colimación. Registrar mecanismo, dolor y si se cumplen criterios clínicos de Ottawa cuando aplicables; no usar esas reglas fuera de su población/escenario validado. Incluir tobillo y tibia/peroné distal; documentar limitaciones por dolor, férula o inmovilización."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Mortaja tibiotalar [congruencia/ensanchamiento]; espacio medial y sindesmosis [solo si medibles]; maléolos y pilón tibial [cortical/fractura/desplazamiento]; astrágalo y domo [ ]; articulación subtalar [si visible]; alineación, derrame/edema de partes blandas y cuerpos extraños [ ]. No declarar estabilidad ligamentaria solo por radiografía simple."
+        "text": "Describir congruencia de la mortaja tibiotalar, espacio medial y sindesmosis solo si medibles en proyección adecuada; maléolos, pilón tibial, astrágalo/domo, calcáneo y articulación subtalar si visibles. Registrar fractura, desplazamiento, fragmentos, alineación, derrame y edema de partes blandas. Si lesión sindesmótica o mortaja ensanchada, considerar extensión proximal de peroné. No inferir estabilidad ligamentaria solo por radiografía."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos del tobillo [lado], con tipo/localización/desplazamiento de fractura si existe. Alineación de mortaja [ ] en proyecciones disponibles."
+        "text": "Hallazgos del tobillo [lado]: [sin lesión ósea aguda visible / fractura ... / alteración de alineación / estudio limitado]. Describir congruencia de mortaja en las vistas disponibles y cualquier signo de lesión sindesmótica; no declarar integridad ligamentaria."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si sospecha de fractura oculta, lesión osteocondral o lesión sindesmótica persiste, considerar TC/RM o evaluación adicional según mecanismo y clínica. No concluir integridad ligamentaria por radiografía."
+        "text": "Si radiografías negativas o equívocas y persiste dolor/sospecha de fractura oculta, lesión osteocondral o sindesmótica, considerar RM o TC sin contraste según pregunta. Si existe alineación anormal sugestiva de lesión sindesmótica, valorar vistas de estrés cuando proceda, imagen avanzada y radiografía de pierna completa para descartar Maisonneuve. No forzar carga si no es segura/tolerable."
       }
     },
     "sections": [
@@ -4043,7 +4060,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado [derecho/izquierdo]; proyecciones AP, mortaja y lateral [realmente obtenidas]; rotación para mortaja [ ]; carga [sí/no]; marcador; inclusión de tibia/peroné distal y articulación tibiotalar; limitaciones por dolor o inmovilización.",
+        "placeholder": "Lado [derecho/izquierdo]; proyecciones AP, mortaja y lateral realmente obtenidas; rotación para mortaja [ ]; carga [sí/no/no tolerada]; marcador y colimación. Registrar mecanismo, dolor y si se cumplen criterios clínicos de Ottawa cuando aplicables; no usar esas reglas fuera de su población/escenario validado. Incluir tobillo y tibia/peroné distal; documentar limitaciones por dolor, férula o inmovilización.",
         "order": 0
       },
       {
@@ -4051,7 +4068,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Mortaja tibiotalar [congruencia/ensanchamiento]; espacio medial y sindesmosis [solo si medibles]; maléolos y pilón tibial [cortical/fractura/desplazamiento]; astrágalo y domo [ ]; articulación subtalar [si visible]; alineación, derrame/edema de partes blandas y cuerpos extraños [ ]. No declarar estabilidad ligamentaria solo por radiografía simple.",
+        "placeholder": "Describir congruencia de la mortaja tibiotalar, espacio medial y sindesmosis solo si medibles en proyección adecuada; maléolos, pilón tibial, astrágalo/domo, calcáneo y articulación subtalar si visibles. Registrar fractura, desplazamiento, fragmentos, alineación, derrame y edema de partes blandas. Si lesión sindesmótica o mortaja ensanchada, considerar extensión proximal de peroné. No inferir estabilidad ligamentaria solo por radiografía.",
         "order": 1
       },
       {
@@ -4059,7 +4076,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos del tobillo [lado], con tipo/localización/desplazamiento de fractura si existe. Alineación de mortaja [ ] en proyecciones disponibles.",
+        "placeholder": "Hallazgos del tobillo [lado]: [sin lesión ósea aguda visible / fractura ... / alteración de alineación / estudio limitado]. Describir congruencia de mortaja en las vistas disponibles y cualquier signo de lesión sindesmótica; no declarar integridad ligamentaria.",
         "order": 2
       },
       {
@@ -4067,7 +4084,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si sospecha de fractura oculta, lesión osteocondral o lesión sindesmótica persiste, considerar TC/RM o evaluación adicional según mecanismo y clínica. No concluir integridad ligamentaria por radiografía.",
+        "placeholder": "Si radiografías negativas o equívocas y persiste dolor/sospecha de fractura oculta, lesión osteocondral o sindesmótica, considerar RM o TC sin contraste según pregunta. Si existe alineación anormal sugestiva de lesión sindesmótica, valorar vistas de estrés cuando proceda, imagen avanzada y radiografía de pierna completa para descartar Maisonneuve. No forzar carga si no es segura/tolerable.",
         "order": 3
       }
     ],
@@ -4083,23 +4100,23 @@
     "id": "ae073379-7025-4faa-8b12-c95ff93033bc",
     "body_part": "TRACTO URINARIO",
     "version": "1.0",
-    "description": "Radiografía simple AP de abdomen centrada en el tracto urinario; sensibilidad limitada para cálculos radiolúcidos y por superposición.",
+    "description": "Radiografía AP simple de abdomen centrada en riñones, trayectos ureterales y vejiga. Su sensibilidad depende de composición del cálculo y superposición; es útil sobre todo para documentar/seguir cálculos previamente identificados como radiopacos, no para excluir litiasis.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía AP de abdomen [supino/de pie si realizada], centrada en riñones, trayectos ureterales y vejiga; preparación [ ]; marcador; campo anatómico [ ]; calidad y limitaciones por gas, contenido fecal, obesidad o material externo. Proyecciones adicionales [solo si adquiridas]."
+        "text": "Radiografía AP de abdomen KUB [supino; otra posición solo si realmente adquirida], centrada para incluir ambos riñones, trayectos ureterales y vejiga. Registrar indicación [seguimiento de cálculo conocido / otra], lateralidad, estudio basal y modalidad en que se identificó; marcador, campo, preparación, calidad y limitaciones por gas, contenido fecal, obesidad o material externo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Sombras renales y regiones pieloureterales [visibilidad]; calcificaciones radiopacas proyectadas sobre riñones, trayecto ureteral y vejiga [localización, número, tamaño]; calcificaciones extraurinarias/flebolitos [ ]; patrón de gas y carga fecal que limita [ ]; estructuras óseas [ ]; comparación con estudio previo [ ]. No identificar uréteres como normales si no son visibles."
+        "text": "Describir sombras renales y regiones pieloureterales solo si visibles; calcificaciones radiopacas proyectadas sobre riñones, trayecto ureteral y vejiga [localización, lateralidad, número y tamaño aproximado], cambio frente a estudio comparable, y posibles flebolitos/calcificaciones vasculares. Registrar superposición fecal/ósea y patrón de gas. No asumir visualización directa de todo el uréter."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Calcificación radiopaca compatible con cálculo [sitio y tamaño] / no se identifica cálculo radiopaco en el campo evaluado / estudio limitado [ ]. La ausencia de cálculo visible no excluye litiasis."
+        "text": "Calcificación radiopaca compatible con cálculo [sitio/tamaño] / no se identifica cálculo radiopaco en el campo evaluado / estudio limitado [ ]. La ausencia de cálculo visible no excluye litiasis, especialmente cálculos radiolúcidos o pequeños."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si la sospecha clínica persiste o se requiere localizar/medir litiasis con precisión, considerar ecografía o TC sin contraste según escenario; no utilizar KUB aislada para excluir cálculo radiolúcido."
+        "text": "En cólico renal agudo, seleccionar imagen según escenario: TC abdominopélvica sin contraste suele ser apropiada en adultos no embarazados; ecografía es preferible como primera evaluación en embarazo y puede ser inicial en otros escenarios seleccionados. KUB puede ayudar a seguimiento si el cálculo basal era radiopaco y visible; no usarla aislada para descartar litiasis ni para evaluar complicaciones."
       }
     },
     "sections": [
@@ -4108,7 +4125,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía AP de abdomen [supino/de pie si realizada], centrada en riñones, trayectos ureterales y vejiga; preparación [ ]; marcador; campo anatómico [ ]; calidad y limitaciones por gas, contenido fecal, obesidad o material externo. Proyecciones adicionales [solo si adquiridas].",
+        "placeholder": "Radiografía AP de abdomen KUB [supino; otra posición solo si realmente adquirida], centrada para incluir ambos riñones, trayectos ureterales y vejiga. Registrar indicación [seguimiento de cálculo conocido / otra], lateralidad, estudio basal y modalidad en que se identificó; marcador, campo, preparación, calidad y limitaciones por gas, contenido fecal, obesidad o material externo.",
         "order": 0
       },
       {
@@ -4116,7 +4133,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Sombras renales y regiones pieloureterales [visibilidad]; calcificaciones radiopacas proyectadas sobre riñones, trayecto ureteral y vejiga [localización, número, tamaño]; calcificaciones extraurinarias/flebolitos [ ]; patrón de gas y carga fecal que limita [ ]; estructuras óseas [ ]; comparación con estudio previo [ ]. No identificar uréteres como normales si no son visibles.",
+        "placeholder": "Describir sombras renales y regiones pieloureterales solo si visibles; calcificaciones radiopacas proyectadas sobre riñones, trayecto ureteral y vejiga [localización, lateralidad, número y tamaño aproximado], cambio frente a estudio comparable, y posibles flebolitos/calcificaciones vasculares. Registrar superposición fecal/ósea y patrón de gas. No asumir visualización directa de todo el uréter.",
         "order": 1
       },
       {
@@ -4124,7 +4141,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Calcificación radiopaca compatible con cálculo [sitio y tamaño] / no se identifica cálculo radiopaco en el campo evaluado / estudio limitado [ ]. La ausencia de cálculo visible no excluye litiasis.",
+        "placeholder": "Calcificación radiopaca compatible con cálculo [sitio/tamaño] / no se identifica cálculo radiopaco en el campo evaluado / estudio limitado [ ]. La ausencia de cálculo visible no excluye litiasis, especialmente cálculos radiolúcidos o pequeños.",
         "order": 2
       },
       {
@@ -4132,7 +4149,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la sospecha clínica persiste o se requiere localizar/medir litiasis con precisión, considerar ecografía o TC sin contraste según escenario; no utilizar KUB aislada para excluir cálculo radiolúcido.",
+        "placeholder": "En cólico renal agudo, seleccionar imagen según escenario: TC abdominopélvica sin contraste suele ser apropiada en adultos no embarazados; ecografía es preferible como primera evaluación en embarazo y puede ser inicial en otros escenarios seleccionados. KUB puede ayudar a seguimiento si el cálculo basal era radiopaco y visible; no usarla aislada para descartar litiasis ni para evaluar complicaciones.",
         "order": 3
       }
     ],
@@ -4148,23 +4165,23 @@
     "id": "9e0714ba-02d0-41e6-a860-31f881e089d9",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Radiografía de tórax en proyección anteroposterior portátil (paciente en cama)",
+    "description": "Radiografía frontal AP portátil de tórax para pacientes que no pueden realizar la proyección PA/lateral convencional. Debe documentar posición, calidad técnica y dispositivos; la magnificación AP y la posición supina limitan la valoración cardiomediastínica, pulmonar y pleural.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de tórax AP portátil [supina/semierecta/erecta]. Registrar rotación, grado de inspiración, penetración/exposición, colimación y dispositivos visibles; comparación con estudios previos. No se dispone de proyección lateral en este protocolo."
+        "text": "Radiografía frontal de tórax AP portátil [supina/semierecta/erecta], realizada por imposibilidad/limitación para estudio convencional [ ]. Registrar posición real, rotación, inspiración, penetración/exposición, distancia si disponible, colimación, artefactos y dispositivos. Incluir ápices y senos costofrénicos cuando sea posible; comparación con previos. No asumir proyección lateral."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Calidad: rotación [ ], inspiración [ ], penetración [ ], limitaciones [ ]. Silueta cardiomediastínica [ ]; recordar magnificación habitual en AP y no aplicar automáticamente umbral cardiotorácico de PA. Campos pulmonares por zonas [ ]; atelectasia, opacidad, edema, nódulo o consolidación [ ]; pleura y senos costofrénicos [ ]; neumotórax [ ]. Tubos, catéteres y dispositivos: trayecto y extremo [ ]."
+        "text": "Valorar calidad (rotación, volumen inspiratorio, penetración y limitaciones). Describir silueta cardiomediastínica considerando magnificación AP y posición; campos pulmonares por zonas, atelectasia/opacidades/edema/consolidación; pleura y neumotórax con cautela en supino; senos costofrénicos y derrame, recordando que pequeños derrames/neumotórax pueden ser difíciles de detectar. Tubos/catéteres/dispositivos: trayecto, extremo y complicaciones visibles, sin inferir posición óptima si la referencia anatómica no se ve."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tórax AP portátil: [hallazgos cardiopulmonares agudos / hallazgos específicos / estudio limitado por ...]. Posición de dispositivos [ ]."
+        "text": "Tórax AP portátil: [hallazgos agudos / hallazgos específicos / sin alteración aguda identificable / estudio limitado]. Explicitar limitación técnica que afecte la sensibilidad; posición de tubos y catéteres [ ]. No aplicar umbral cardiotorácico de PA ni excluir neumotórax/derrame pequeño en una imagen supina limitada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica y estudios previos. PA/lateral si el estado del paciente lo permite y la pregunta persiste. No asumir normalidad ni atribuir ensanchamiento cardiomediastínico exclusivamente a proyección sin considerar rotación, inspiración y comparación."
+        "text": "Correlacionar con clínica, posición del paciente y estudios previos. PA/lateral cuando el estado lo permita y la pregunta persista. Si se requiere excluir complicación pleural o caracterizar hallazgo no resuelto por radiografía limitada, considerar ecografía o TC según escenario. Comunicar inmediatamente malposición relevante de dispositivos o hallazgos agudos críticos."
       }
     },
     "sections": [
@@ -4173,7 +4190,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax AP portátil [supina/semierecta/erecta]. Registrar rotación, grado de inspiración, penetración/exposición, colimación y dispositivos visibles; comparación con estudios previos. No se dispone de proyección lateral en este protocolo.",
+        "placeholder": "Radiografía frontal de tórax AP portátil [supina/semierecta/erecta], realizada por imposibilidad/limitación para estudio convencional [ ]. Registrar posición real, rotación, inspiración, penetración/exposición, distancia si disponible, colimación, artefactos y dispositivos. Incluir ápices y senos costofrénicos cuando sea posible; comparación con previos. No asumir proyección lateral.",
         "order": 0
       },
       {
@@ -4181,7 +4198,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad: rotación [ ], inspiración [ ], penetración [ ], limitaciones [ ]. Silueta cardiomediastínica [ ]; recordar magnificación habitual en AP y no aplicar automáticamente umbral cardiotorácico de PA. Campos pulmonares por zonas [ ]; atelectasia, opacidad, edema, nódulo o consolidación [ ]; pleura y senos costofrénicos [ ]; neumotórax [ ]. Tubos, catéteres y dispositivos: trayecto y extremo [ ].",
+        "placeholder": "Valorar calidad (rotación, volumen inspiratorio, penetración y limitaciones). Describir silueta cardiomediastínica considerando magnificación AP y posición; campos pulmonares por zonas, atelectasia/opacidades/edema/consolidación; pleura y neumotórax con cautela en supino; senos costofrénicos y derrame, recordando que pequeños derrames/neumotórax pueden ser difíciles de detectar. Tubos/catéteres/dispositivos: trayecto, extremo y complicaciones visibles, sin inferir posición óptima si la referencia anatómica no se ve.",
         "order": 1
       },
       {
@@ -4189,7 +4206,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tórax AP portátil: [hallazgos cardiopulmonares agudos / hallazgos específicos / estudio limitado por ...]. Posición de dispositivos [ ].",
+        "placeholder": "Tórax AP portátil: [hallazgos agudos / hallazgos específicos / sin alteración aguda identificable / estudio limitado]. Explicitar limitación técnica que afecte la sensibilidad; posición de tubos y catéteres [ ]. No aplicar umbral cardiotorácico de PA ni excluir neumotórax/derrame pequeño en una imagen supina limitada.",
         "order": 2
       },
       {
@@ -4197,14 +4214,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y estudios previos. PA/lateral si el estado del paciente lo permite y la pregunta persiste. No asumir normalidad ni atribuir ensanchamiento cardiomediastínico exclusivamente a proyección sin considerar rotación, inspiración y comparación.",
+        "placeholder": "Correlacionar con clínica, posición del paciente y estudios previos. PA/lateral cuando el estado lo permita y la pregunta persista. Si se requiere excluir complicación pleural o caracterizar hallazgo no resuelto por radiografía limitada, considerar ecografía o TC según escenario. Comunicar inmediatamente malposición relevante de dispositivos o hallazgos agudos críticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "curated_clinical_audit"
   },
   {
