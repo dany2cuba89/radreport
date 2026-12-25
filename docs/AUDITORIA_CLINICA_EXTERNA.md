@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 89):** el inventario contiene 533 UUID; los 528 UUID previos tenían revisión individual documentada y los cinco UUID nuevos se revisan en Tanda 89. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 90):** el inventario contiene 539 UUID; los 528 UUID iniciales, cinco UUID de Tanda 89 y seis UUID de Tanda 90 tienen revisión individual documentada. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2443,3 +2443,41 @@ La revisión crítica posterior al inventario 528 detectó que la Tanda 88 habí
 ### Estado de la tanda
 
 Cinco UUID nuevos activos; un UUID paraguas pasa a inactivo; una plantilla focal se refina. La separación responde a diferencias en la pregunta clínica, adquisición dinámica y criterios de documentación. Las referencias respaldan los elementos técnicos descritos, pero no constituyen certificación institucional ni validación prospectiva.
+
+## Tanda 90 — separación anatómica y procedimental en CR, MR y US
+
+La revisión semántica encontró agrupaciones activas que no se justificaban por compartir modalidad: mano y muñeca en una misma plantilla, vertebroplastia y cifoplastia, colocación y recambio de nefrostomía, artro-RM directa dentro de RM convencional de hombro, mano y muñeca en RM, y tobillo y pie en ecografía MSK.
+
+### Cambios en CR
+
+- Se desactiva `ebc8d17c-04a9-430c-ae41-4d97805a32ae` — «Radiografía de Mano y Muñeca»: ya existían plantillas activas separadas para mano y muñeca, por lo que el registro combinado era redundante y podía producir un informe de dos regiones cuando solo se adquirió una.
+- `14bfec3a-c0c6-4265-b878-571b09ca8784` queda como **Vertebroplastia Percutánea**, sin balón.
+- Se crea `f4b5c6d7-e8f9-4012-ab34-567890abcdef` — **Cifoplastia con Balón Percutánea**, con documentación de balón, expansión/cavidad y cementación.
+- `e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f` queda como **Colocación de Nefrostomía Percutánea**.
+- Se crea `a5c7e9f1-2345-4b67-8c90-d1e2f3a4b5c6` — **Recambio de Catéter de Nefrostomía Percutánea**, con registro del catéter previo, intercambio sobre guía y posición final.
+
+### Cambios en MR
+
+- `ce49695b-391b-4e0d-89d6-5700d0d99170` queda como **RM de Hombro sin Contraste Intravenoso**; se retira la artrografía directa de la técnica de RM convencional.
+- Se crea `b6d8f0a2-3456-4c78-9d01-e2f3a4b5c6d7` — **Artro-RM Directa de Hombro**, con punción intraarticular, distensión, contraste intraarticular y evaluación labrocapsular diferenciados del gadolinio IV.
+- `9e3b1235-d09d-46e4-9794-30543d9a45e7` queda como **RM de Muñeca** y excluye metacarpianos/falanges.
+- Se crea `c7e9f1a3-4567-4d89-a012-f3a4b5c6d7e8` — **RM de Mano**, centrada en metacarpianos, falanges, articulaciones y tendones digitales.
+- Se retiraron de estas plantillas recomendaciones automáticas de cirugía, inmovilización y controles con intervalos fijos; el informe describe hallazgos y limitaciones, no decide tratamiento.
+
+### Cambios en US
+
+- `a8ecebd3-e1d0-41c1-b4d9-d6fb16dd96a9` queda como **Ecografía MSK de Muñeca**, sin barrido rutinario de articulaciones MCP/IP ni tendones digitales.
+- Se crea `d8f0a2b4-5678-4e90-b123-a4b5c6d7e8f9` — **Ecografía MSK de Mano**, con evaluación de tendones digitales, poleas, placas volares y articulaciones MCP/IP.
+- `6f47d85b-f825-4fe5-b6be-f4a497e4c19a` queda como **Ecografía MSK de Tobillo**, sin incluir fascia plantar ni antepié.
+- Se crea `e9f1a3c5-6789-4f01-c234-b5c6d7e8f901` — **Ecografía MSK de Pie**, centrada en fascia plantar, antepié, articulaciones y tendones distales.
+
+### Fuentes externas contrastadas
+
+1. **ACR Appropriateness Criteria — Chronic Shoulder Pain / labral pathology.** Distingue MRI convencional sin contraste IV y artro-RM directa como procedimientos alternativos según la pregunta clínica; la artro-RM aporta distensión intraarticular y mayor sensibilidad en escenarios seleccionados de patología labral. https://acsearch.acr.org/docs/3101482/narrative/
+2. **ACR–SPR–SSR Practice Parameter for MRI of the Shoulder.** Distingue RM sin contraste, RM con contraste IV y artrografía directa con contraste intraarticular; cada técnica debe quedar identificada en el informe. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=45&ReleaseId=2
+3. **RadiologyInfo/ACR-RSNA — Vertebroplasty & Kyphoplasty (revisado 2026).** La vertebroplastia introduce cemento directamente; la cifoplastia incorpora balón para crear una cavidad antes de cementar. La diferencia técnica justifica plantillas de procedimiento separadas. https://www.radiologyinfo.org/en/info/vertebro
+4. **CIRSE Standards of Practice on Nephrostomy and Ureteric Stent Placement and Exchange (2025).** Referencia de práctica para colocación y recambio de nefrostomía; ambos procedimientos requieren documentar el contexto y los pasos técnicos correspondientes. https://link.springer.com/article/10.1007/s00270-025-04328-9
+5. **AIUM Practice Parameter for the Performance of the Musculoskeletal Ultrasound Examination.** Sustenta exploraciones dirigidas por región anatómica, técnica de alta resolución, evaluación de tendones/estructuras y documentación de las estructuras efectivamente examinadas. https://onlinelibrary.wiley.com/doi/10.1002/jum.16228
+6. **ACR–SPR–SSR Practice Parameter for Radiography of the Extremities.** Referencia para vistas y cobertura anatómica de radiografías de mano y muñeca como regiones diferenciadas. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=12
+
+**Límites:** las referencias sustentan diferencias técnicas y de alcance; no certifican la ejecución local ni convierten parámetros de un fabricante o institución en estándares universales.
