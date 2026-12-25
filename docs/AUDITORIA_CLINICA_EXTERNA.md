@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (25-12-2026, tras Tanda 88):** los 528 UUID del catálogo tienen revisión individual documentada; no quedan UUID pendientes de cotejo individual. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 89):** el inventario contiene 533 UUID; los 528 UUID previos tenían revisión individual documentada y los cinco UUID nuevos se revisan en Tanda 89. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2434,6 +2434,7 @@ La revisión crítica posterior al inventario 528 detectó que la Tanda 88 habí
 2. **ACR Appropriateness Criteria — Soft Tissue Masses (2022).** La ecografía o radiografía son apropiadas como imagen inicial de una masa superficial; la masa profunda requiere un enfoque distinto y la RM suele ser apropiada tras estudios iniciales no diagnósticos. https://acsearch.acr.org/docs/69434/Narrative/
 3. **AIUM Practice Parameter for the Performance of an Ultrasound Examination of the Abdomen and/or Retroperitoneum (revisión 2026).** Para sospecha de hernia de pared abdominal exige documentar defecto, contenido y relación anatómica; Valsalva y cambios de posición pueden ayudar a demostrar hernia y reducibilidad. https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jum.70430
 4. **Wagner et al., Ultrasound of Soft Tissue Masses and Fluid Collections (2019).** Revisión de masas y colecciones superficiales, con énfasis en los diagnósticos diferenciales y el riesgo de confundir hematoma con tumor. https://pubmed.ncbi.nlm.nih.gov/30928084/
+5. **Society of Radiologists in Ultrasound Consensus Conference Statement — Ultrasonography of Superficial Soft-Tissue Masses (2022).** Describe hallazgos y diferenciales de gangliones, incluyendo morfología quística, vascularidad Doppler, posible cuello de comunicación y lesiones que pueden simular una masa. https://x-ray.ca/wp-content/uploads/2026/02/Soft-Tissue-Masses-Best-Practice.pdf
 
 ### Corrección de integridad de datos en CR
 
