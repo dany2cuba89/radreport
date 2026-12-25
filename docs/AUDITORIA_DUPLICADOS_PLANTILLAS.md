@@ -169,3 +169,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **CTA aorta torácica traumática vs CTA de síndrome aórtico agudo/aneurisma nativo:** no duplicadas. El trauma busca lesión intimal, pseudoaneurisma/transección y hematoma periaórtico en contexto de mecanismo traumático; cobertura y clasificación específica.
 - **TC abdomen/pelvis trauma vs TC abdomen/pelvis rutinaria o litiasis:** no duplicadas. Trauma exige valoración de lesión visceral/vascular/mesentérica y fases dirigidas según sospecha; la fase simple de litiasis no excluye lesión traumática.
 - **CTA trauma aórtico torácico vs TC abdomen/pelvis trauma:** estudios complementarios si mecanismo/sospecha y cobertura lo requieren; ninguno permite inferir normalidad del territorio no adquirido.
+
+
+## Triage de duplicados — Tanda 202
+
+- **Galactografía vs mamografía diagnóstica/US/MRI:** no son duplicados; la ductografía es procedimiento intraductal selectivo y no evaluación mamaria inicial. Mantenerla solo si se usa en el centro y no recomendarla de rutina.
+- **DBT vs mamografía bilateral de cribado:** hay solapamiento funcional, pero DBT es una técnica de adquisición que puede utilizarse en cribado o diagnóstico; la plantilla de cribado define población asintomática y flujo BI-RADS 0, mientras DBT documenta modalidad/proyecciones. Mantener ambas solo si la app distingue la orden/flujo; si DBT se usa exclusivamente como técnica añadida a mamografía, valorar posteriormente si fusionar DBT con mamografía de cribado/diagnóstica sin perder selección de técnica.
+- **CNB estereotáxica vs VAB estereotáxica:** no duplicadas; difieren en dispositivo y volumen/tipo de muestreo. Se explicitó CNB no VAB.
+- **Mamografía postratamiento vs mamografía de cribado:** no duplicadas por indicación y contexto oncológico; puede compartir técnica, pero requiere comparación con basal y cambios terapéuticos.
+- **Defaults heredados:** retirados de las cinco plantillas T202 porque contenían afirmaciones normales prellenadas o recomendaciones no universales; placeholders quedan como guía editable.
