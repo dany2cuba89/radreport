@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 553 UUID; 553 UUID tienen revisión individual documentada, incluidas las ocho nuevas plantillas de extremidades de Tanda 99. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 554 UUID; 554 UUID tienen revisión individual documentada, incluidas las nuevas plantillas específicas de Tandas 98–100. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2723,3 +2723,25 @@ Las plantillas aclaran que la TC no es el estudio inicial universal del trauma: 
 ### Pruebas añadidas
 
 Se protege el retiro del UUID paraguas, la presencia de los ocho protocolos anatómicos, el uso de contraste no rutinario y la separación de los contenidos por región. 
+
+
+## Tanda 100 — separación de angio-TC aórtica nativa y vigilancia post-EVAR
+
+La plantilla de aorta abdominal agrupaba enfermedad nativa (aneurisma/síndrome aórtico) con vigilancia de endoprótesis. Se separa el seguimiento post-EVAR porque su objetivo y adquisición pueden requerir fases sin contraste, arterial y tardía, y porque la lectura debe centrarse en dispositivo, saco y endofuga.
+
+### Plantillas resultantes
+
+- `dd8a2d08-82af-41cc-9a20-1613700bea82` — Angio-TC de aorta abdominal nativa: aneurisma, disección y planificación; no contiene evaluación sistemática post-EVAR.
+- `f1a0c003-0001-4000-8000-000000000013` — Angio-TC post-EVAR: posición/sellado, componentes, permeabilidad de ramas y miembros, diámetro/volumen del saco, endofugas por fase y comparación temporal.
+
+### Fuentes externas cotejadas
+
+1. **ACR Appropriateness Criteria — Abdominal Aortic Aneurysm or Dissection: Interventional Planning and Follow-up (revised 2026).** Distingue vigilancia de aneurisma/dissección sin reparación de seguimiento tras EVAR/reparación abierta. La CTA abdomen-pelvis es apropiada tras EVAR; el protocolo puede ser contrastado o multipásico según escenario. https://acsearch.acr.org/docs/70548/narrative/
+2. **ACR Appropriateness Criteria — Abdominal Aortic Aneurysm or Dissection: Interventional Planning and Follow-up, Update 2025 (JACR 2026).** Describe CTA multipásica en vigilancia post-EVAR, detección de endofugas, migración/kinking y evaluación del saco; los tiempos de vigilancia no deben convertirse en órdenes automáticas dentro del informe. https://www.jacr.org/article/S1546-1440%2826%2900077-3/pdf
+3. **ACR Appropriateness Criteria — Suspected Acute Aortic Syndrome.** Respalda CTA de tórax o tórax-abdomen-pelvis según extensión clínica sospechada; no asumir que una CTA abdominal aislada excluye extensión torácica. https://acsearch.acr.org/docs/69402/narrative/
+
+### Pruebas añadidas
+
+Se verifica la separación de los UUID, la ausencia de lenguaje post-EVAR en la plantilla nativa, los campos de dispositivo/saco/endofuga en la plantilla nueva y la ausencia de intervalos de seguimiento automáticos.
+
+**Límites:** las fases y la periodicidad se adaptan al protocolo vascular, hallazgos previos, función renal y contexto clínico. La plantilla no sustituye la decisión del equipo vascular ni establece por sí sola el calendario de seguimiento.
