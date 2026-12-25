@@ -1955,23 +1955,23 @@
     "id": "11296449-734d-4be5-b33a-fa5492fa8fba",
     "body_part": "DISCO INTERVERTEBRAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Discoografía / Discografía",
+    "description": "Discografía provocativa lumbar guiada por imagen para evaluación invasiva y selectiva de sospecha de dolor discogénico cuando el resultado pueda modificar decisiones terapéuticas; no es estudio de cribado ni establece causalidad por sí sola.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Discografía provocativa bajo guía fluoroscópica/TC en niveles [ ]; abordaje [ ]; aguja [ ]; contraste intradiscal [ ]; presión de apertura y presión de provocación [si medidas]; volumen y velocidad de inyección [ ]; discos control [ ]; analgesia/sedación [ ]."
+        "text": "Discografía provocativa lumbar [niveles]; indicación y decisión que podría cambiar [ ]; guía [fluoroscopia/TC]; abordaje y técnica de aguja [ ]; contraste intradiscal [ ]; registrar presión de apertura, presión máxima/gradiente, velocidad de inyección y volumen por nivel [ ]; discos control [ ]; escala de dolor basal y durante provocación [ ]; analgesia/sedación [ ]. Documentar asepsia, consentimiento y complicaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Morfología discal en cada nivel: patrón de distribución del contraste, fisura anular, extravasación y grado de degeneración; presión/volumen a la reproducción del dolor si medidos; intensidad, localización y concordancia del dolor con síntoma habitual; respuesta en discos control; complicaciones."
+        "text": "Por nivel: morfología y patrón de distribución del contraste; fisuras anulares/extravasación y clasificación de Dallas modificada solo si se dispone de TC posdiscografía; presión, gradiente, velocidad y volumen al reproducir dolor; intensidad y localización del dolor, concordancia con el dolor habitual y respuesta en discos control. Indicar niveles no evaluables y complicaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Discografía: [concordante/no concordante/indeterminada] en nivel(es) [ ]; morfología [ ]; presión/volumen documentados [ ]. No inferir causalidad solo por degeneración morfológica ni por dolor inespecífico."
+        "text": "Resultado por nivel [concordante/no concordante/indeterminado], con criterios de provocación y controles [ ]; morfología [ ]; parámetros de presión/volumen [ ]. La morfología degenerativa o la reproducción aislada de dolor no demuestran causalidad ni establecen por sí solas indicación quirúrgica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Procedimiento invasivo reservado a pacientes seleccionados cuando el resultado vaya a cambiar una decisión terapéutica; discutir falsos positivos, riesgo de discitis y alternativas. No recomendar fusión ni cirugía automáticamente."
+        "text": "Prueba invasiva no rutinaria, reservada a pacientes cuidadosamente seleccionados cuando el resultado pueda modificar una decisión terapéutica tras evaluación no invasiva y tratamiento conservador. Documentar discusión de falsos positivos, discitis y otros riesgos; no prescribir fusión/intervención automáticamente. Seguir protocolo institucional de prevención de infección y manejo de antitrombóticos."
       }
     },
     "sections": [
@@ -1980,7 +1980,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Discografía provocativa bajo guía fluoroscópica/TC en niveles [ ]; abordaje [ ]; aguja [ ]; contraste intradiscal [ ]; presión de apertura y presión de provocación [si medidas]; volumen y velocidad de inyección [ ]; discos control [ ]; analgesia/sedación [ ].",
+        "placeholder": "Discografía provocativa lumbar [niveles]; indicación y decisión que podría cambiar [ ]; guía [fluoroscopia/TC]; abordaje y técnica de aguja [ ]; contraste intradiscal [ ]; registrar presión de apertura, presión máxima/gradiente, velocidad de inyección y volumen por nivel [ ]; discos control [ ]; escala de dolor basal y durante provocación [ ]; analgesia/sedación [ ]. Documentar asepsia, consentimiento y complicaciones.",
         "order": 0
       },
       {
@@ -1988,7 +1988,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Morfología discal en cada nivel: patrón de distribución del contraste, fisura anular, extravasación y grado de degeneración; presión/volumen a la reproducción del dolor si medidos; intensidad, localización y concordancia del dolor con síntoma habitual; respuesta en discos control; complicaciones.",
+        "placeholder": "Por nivel: morfología y patrón de distribución del contraste; fisuras anulares/extravasación y clasificación de Dallas modificada solo si se dispone de TC posdiscografía; presión, gradiente, velocidad y volumen al reproducir dolor; intensidad y localización del dolor, concordancia con el dolor habitual y respuesta en discos control. Indicar niveles no evaluables y complicaciones.",
         "order": 1
       },
       {
@@ -1996,7 +1996,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Discografía: [concordante/no concordante/indeterminada] en nivel(es) [ ]; morfología [ ]; presión/volumen documentados [ ]. No inferir causalidad solo por degeneración morfológica ni por dolor inespecífico.",
+        "placeholder": "Resultado por nivel [concordante/no concordante/indeterminado], con criterios de provocación y controles [ ]; morfología [ ]; parámetros de presión/volumen [ ]. La morfología degenerativa o la reproducción aislada de dolor no demuestran causalidad ni establecen por sí solas indicación quirúrgica.",
         "order": 2
       },
       {
@@ -2004,7 +2004,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Procedimiento invasivo reservado a pacientes seleccionados cuando el resultado vaya a cambiar una decisión terapéutica; discutir falsos positivos, riesgo de discitis y alternativas. No recomendar fusión ni cirugía automáticamente.",
+        "placeholder": "Prueba invasiva no rutinaria, reservada a pacientes cuidadosamente seleccionados cuando el resultado pueda modificar una decisión terapéutica tras evaluación no invasiva y tratamiento conservador. Documentar discusión de falsos positivos, discitis y otros riesgos; no prescribir fusión/intervención automáticamente. Seguir protocolo institucional de prevención de infección y manejo de antitrombóticos.",
         "order": 3
       }
     ],
@@ -2020,23 +2020,23 @@
     "id": "51aab183-e30f-4e92-aedc-76bbac45ab32",
     "body_part": "ESCÁPULA",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Escápula",
+    "description": "Radiografía de escápula para evaluación ósea dirigida; la TC caracteriza mejor fracturas complejas, desplazadas o con afectación glenoidea.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de escápula [derecha/izquierda] en AP y lateral/Y escapular; proyecciones realmente obtenidas [ ]; marcador y lateralidad."
+        "text": "Radiografía de escápula [derecha/izquierda]; proyecciones realmente obtenidas [AP/oblicua lateral/Y escapular/axilar si tolerada]; marcador y lateralidad. En trauma, documentar mecanismo y si forma parte de una serie de hombro/trauma; indicar limitaciones por dolor, superposición o movilidad."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Espina, cuerpo, acromion, coracoides y glenoides según visualización; corticales, alineación, fractura, lesión focal y partes blandas. Articulación glenohumeral solo si está incluida y se puede valorar."
+        "text": "Cuerpo, espina, acromion, coracoides, cuello y glenoides; corticales, alineación, desplazamiento, angulación y extensión intraarticular si visibles; articulación glenohumeral solo si está incluida y evaluable. Buscar lesiones óseas asociadas y describir partes blandas solo en lo visible."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Escápula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado]."
+        "text": "Escápula [sin lesión ósea visible / fractura en... con desplazamiento... / extensión glenoidea / lesión focal / estudio limitado]. Señalar si la evaluación de glenoides o patrón de fractura es incompleta."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC si fractura compleja, afectación glenoidea o planificación. No excluir lesión articular si la proyección no incluye la glenohumeral."
+        "text": "TC sin contraste si fractura sospechada/confirmada requiere caracterización, existe patrón complejo, desplazamiento o afectación glenoidea para planificación; una radiografía negativa o limitada no excluye fractura escapular oculta cuando persiste alta sospecha clínica. RM si la pregunta principal es lesión ligamentaria/tendinosa."
       }
     },
     "sections": [
@@ -2045,7 +2045,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de escápula [derecha/izquierda] en AP y lateral/Y escapular; proyecciones realmente obtenidas [ ]; marcador y lateralidad.",
+        "placeholder": "Radiografía de escápula [derecha/izquierda]; proyecciones realmente obtenidas [AP/oblicua lateral/Y escapular/axilar si tolerada]; marcador y lateralidad. En trauma, documentar mecanismo y si forma parte de una serie de hombro/trauma; indicar limitaciones por dolor, superposición o movilidad.",
         "order": 0
       },
       {
@@ -2053,7 +2053,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Espina, cuerpo, acromion, coracoides y glenoides según visualización; corticales, alineación, fractura, lesión focal y partes blandas. Articulación glenohumeral solo si está incluida y se puede valorar.",
+        "placeholder": "Cuerpo, espina, acromion, coracoides, cuello y glenoides; corticales, alineación, desplazamiento, angulación y extensión intraarticular si visibles; articulación glenohumeral solo si está incluida y evaluable. Buscar lesiones óseas asociadas y describir partes blandas solo en lo visible.",
         "order": 1
       },
       {
@@ -2061,7 +2061,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Escápula: [sin lesión ósea aguda visible / fractura en... / lesión focal / estudio limitado].",
+        "placeholder": "Escápula [sin lesión ósea visible / fractura en... con desplazamiento... / extensión glenoidea / lesión focal / estudio limitado]. Señalar si la evaluación de glenoides o patrón de fractura es incompleta.",
         "order": 2
       },
       {
@@ -2069,7 +2069,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC si fractura compleja, afectación glenoidea o planificación. No excluir lesión articular si la proyección no incluye la glenohumeral.",
+        "placeholder": "TC sin contraste si fractura sospechada/confirmada requiere caracterización, existe patrón complejo, desplazamiento o afectación glenoidea para planificación; una radiografía negativa o limitada no excluye fractura escapular oculta cuando persiste alta sospecha clínica. RM si la pregunta principal es lesión ligamentaria/tendinosa.",
         "order": 3
       }
     ],
@@ -2085,15 +2085,32 @@
     "id": "fffd6534-e808-4224-97a6-2cbfa3e0bfc5",
     "body_part": "ESTERNÓN",
     "version": "1.0",
-    "description": "Radiografía dirigida de articulaciones esternoclaviculares, con PA y oblicuas anteriores; vista Serendipity solo en escenarios seleccionados. La TC es preferible para caracterizar una luxación traumática sospechada.",
-    "defaults": {},
+    "description": "Radiografía focal esternoclavicular para indicaciones seleccionadas; no es el estudio inicial rutinario de una luxación aguda sospechada, para la que la TC caracteriza mejor la articulación y el mediastino.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Estudio dirigido de articulaciones esternoclaviculares [derecha/izquierda/bilateral] solo para indicación seleccionada [artropatía/lesión ósea/follow-up]; proyecciones realmente obtenidas [PA/oblicuas/Serendipity si solicitada]. Documentar trauma y sospecha de luxación. La radiografía focal no es prueba inicial rutinaria para descartar luxación aguda."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Congruencia y simetría esternoclavicular, extremos mediales claviculares y manubrio, cambios degenerativos/erosivos, fractura o asimetría visible; describir desplazamiento solo si inequívoco. Señalar superposición y limitación para definir relación posterior con mediastino."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Articulaciones esternoclaviculares [hallazgos degenerativos / lesión ósea visible / alineación no concluyente / estudio limitado]. Si hay sospecha clínica de luxación, especialmente posterior, indicar que la radiografía no la excluye."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Ante sospecha de luxación aguda o lesión posterior, TC como modalidad de elección para confirmar y definir desplazamiento; añadir contraste IV/angio-TC si la evaluación clínica plantea lesión vascular o mediastínica. No retrasar valoración urgente por vistas radiográficas adicionales."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de articulaciones esternoclaviculares en PA y oblicuas anteriores bilaterales [RAO/LAO]; vista Serendipity [solo si solicitada y realizada para sospecha de desplazamiento anterior/posterior]. Posición [erecta/prona/supina]; lado sintomático [ ]; vistas realmente obtenidas [ ].",
+        "placeholder": "Estudio dirigido de articulaciones esternoclaviculares [derecha/izquierda/bilateral] solo para indicación seleccionada [artropatía/lesión ósea/follow-up]; proyecciones realmente obtenidas [PA/oblicuas/Serendipity si solicitada]. Documentar trauma y sospecha de luxación. La radiografía focal no es prueba inicial rutinaria para descartar luxación aguda.",
         "order": 0
       },
       {
@@ -2101,7 +2118,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulaciones esternoclaviculares derecha e izquierda: congruencia y simetría; anchura del espacio articular; desplazamiento anterior/posterior; ensanchamiento, estrechamiento, erosiones, esclerosis, osteofitos o fractura; extremos mediales claviculares y manubrio. Limitaciones por superposición.",
+        "placeholder": "Congruencia y simetría esternoclavicular, extremos mediales claviculares y manubrio, cambios degenerativos/erosivos, fractura o asimetría visible; describir desplazamiento solo si inequívoco. Señalar superposición y limitación para definir relación posterior con mediastino.",
         "order": 1
       },
       {
@@ -2109,7 +2126,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulaciones esternoclaviculares: [alineación conservada / artrosis / subluxación-luxación sospechada / fractura / lesión ósea / estudio limitado].",
+        "placeholder": "Articulaciones esternoclaviculares [hallazgos degenerativos / lesión ósea visible / alineación no concluyente / estudio limitado]. Si hay sospecha clínica de luxación, especialmente posterior, indicar que la radiografía no la excluye.",
         "order": 2
       },
       {
@@ -2117,7 +2134,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante sospecha de luxación esternoclavicular, especialmente posterior, recomendar TC para definir desplazamiento y relación con estructuras mediastínicas; la proyección Serendipity no excluye lesión vascular/mediastínica. Correlación clínica.",
+        "placeholder": "Ante sospecha de luxación aguda o lesión posterior, TC como modalidad de elección para confirmar y definir desplazamiento; añadir contraste IV/angio-TC si la evaluación clínica plantea lesión vascular o mediastínica. No retrasar valoración urgente por vistas radiográficas adicionales.",
         "order": 3
       }
     ],
@@ -2133,23 +2150,23 @@
     "id": "8072a324-1d28-4e55-a099-a5f87b2fbfaf",
     "body_part": "ESTERNÓN",
     "version": "1.0",
-    "description": "Estudio del esternón",
+    "description": "Radiografía lateral/oblicua del esternón para evaluación ósea seleccionada; la TC es más sensible para fractura y lesiones retroesternales/intratorácicas asociadas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de esternón en lateral y oblicua [proyecciones obtenidas]; marcador del sitio de dolor/trauma [ ]; limitaciones por superposición [ ]."
+        "text": "Radiografía de esternón [lateral/oblicua] con proyecciones realmente adquiridas; marcador del sitio de dolor/trauma [ ]; posición, calidad y limitaciones por superposición [ ]. Indicar si el estudio forma parte de evaluación de trauma torácico."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Manubrio, cuerpo y apófisis xifoides; corticales, alineación y continuidad; fractura/diástasis/lesión focal; articulaciones esternocostales y esternoclaviculares solo si visibles. Partes blandas retroesternales si valorables."
+        "text": "Manubrio, cuerpo y apófisis xifoides; corticales, alineación, escalón, fractura/diástasis y lesión focal. Describir hematoma o ensanchamiento retroesternal solo si evaluable; no inferir ausencia de lesión mediastínica por radiografía simple."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Esternón: [sin lesión ósea aguda visible / fractura en nivel... / lesión focal / estudio limitado]."
+        "text": "Esternón [sin fractura visible / fractura en... / desplazamiento... / estudio limitado]. Explicitar que una radiografía negativa no excluye fractura oculta ni lesión intratorácica asociada si la sospecha persiste."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC si sospecha clínica persiste, trauma significativo o lesión retroesternal/mediastínica; correlación clínica."
+        "text": "TC de tórax según mecanismo, gravedad, sospecha persistente o necesidad de valorar desplazamiento, hematoma retroesternal y lesiones asociadas; seleccionar contraste según pregunta clínica. En trauma significativo, integrar con protocolo de trauma torácico, no limitar la evaluación al esternón."
       }
     },
     "sections": [
@@ -2158,7 +2175,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de esternón en lateral y oblicua [proyecciones obtenidas]; marcador del sitio de dolor/trauma [ ]; limitaciones por superposición [ ].",
+        "placeholder": "Radiografía de esternón [lateral/oblicua] con proyecciones realmente adquiridas; marcador del sitio de dolor/trauma [ ]; posición, calidad y limitaciones por superposición [ ]. Indicar si el estudio forma parte de evaluación de trauma torácico.",
         "order": 0
       },
       {
@@ -2166,7 +2183,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Manubrio, cuerpo y apófisis xifoides; corticales, alineación y continuidad; fractura/diástasis/lesión focal; articulaciones esternocostales y esternoclaviculares solo si visibles. Partes blandas retroesternales si valorables.",
+        "placeholder": "Manubrio, cuerpo y apófisis xifoides; corticales, alineación, escalón, fractura/diástasis y lesión focal. Describir hematoma o ensanchamiento retroesternal solo si evaluable; no inferir ausencia de lesión mediastínica por radiografía simple.",
         "order": 1
       },
       {
@@ -2174,7 +2191,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esternón: [sin lesión ósea aguda visible / fractura en nivel... / lesión focal / estudio limitado].",
+        "placeholder": "Esternón [sin fractura visible / fractura en... / desplazamiento... / estudio limitado]. Explicitar que una radiografía negativa no excluye fractura oculta ni lesión intratorácica asociada si la sospecha persiste.",
         "order": 2
       },
       {
@@ -2182,7 +2199,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC si sospecha clínica persiste, trauma significativo o lesión retroesternal/mediastínica; correlación clínica.",
+        "placeholder": "TC de tórax según mecanismo, gravedad, sospecha persistente o necesidad de valorar desplazamiento, hematoma retroesternal y lesiones asociadas; seleccionar contraste según pregunta clínica. En trauma significativo, integrar con protocolo de trauma torácico, no limitar la evaluación al esternón.",
         "order": 3
       }
     ],
@@ -2198,23 +2215,23 @@
     "id": "d24cb619-87f6-4480-993a-ef5ad16509f8",
     "body_part": "ESTÓMAGO/DUODENO",
     "version": "1.0",
-    "description": "Examen fluoroscópico contrastado del esófago distal cuando indicado, estómago y duodeno; protocolo simple o doble contraste según pregunta clínica.",
+    "description": "Examen fluoroscópico del estómago y duodeno, con evaluación del esófago distal solo cuando se incluya; protocolo simple o doble contraste y selección del medio según sospecha de fuga y riesgo de aspiración.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación clínica [ ]; contraste [bario/hidrosoluble] y protocolo [simple/doble contraste]; agente efervescente/hipotónico [si utilizado]; posición y maniobras de compresión/rotación [ ]; proyecciones y registro fluoroscópico [ ]."
+        "text": "Tránsito gastroduodenal fluoroscópico; indicación [ ]; protocolo [simple/doble contraste]; agente [bario/hidrosoluble] y motivo de elección [ ]; valorar riesgo de aspiración/deglución [ ]; agente efervescente/hipotónico [si utilizado]; posiciones, rotación/compresión y secuencia de imágenes [ ]. Si sospecha de fuga/perforación, iniciar con contraste hidrosoluble según contexto; si riesgo de aspiración, preferir agente no iónico isoosmolar o de baja osmolaridad."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Esófago distal/unión gastroesofágica solo si evaluados [ ]; estómago: posición, distensión, contorno, pliegues, mucosa, compresibilidad y vaciamiento; píloro y bulbo; duodeno y ángulo duodenoyeyunal; defectos de repleción, úlcera, estenosis, hernia, divertículo o extravasación [ ]. Describir segmentos no visualizados y calidad de distensión/recubrimiento."
+        "text": "Describir por separado esófago distal/unión gastroesofágica solo si evaluados; estómago (posición, distensión, contorno, pliegues, recubrimiento mucoso, compresibilidad y vaciamiento); píloro, bulbo, segunda porción duodenal y ángulo duodenoyeyunal si incluidos. Identificar úlcera, estenosis, defecto de repleción, hernia, divertículo, obstrucción o extravasación. Documentar calidad de recubrimiento/distensión y segmentos no visualizados."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tránsito gastroduodenal: [sin alteraciones significativas / úlcera / estenosis / defecto de repleción / hernia hiatal / alteración del vaciamiento / estudio limitado]."
+        "text": "Tránsito gastroduodenal [sin alteración fluoroscópica significativa / úlcera / estenosis / defecto de repleción / hernia hiatal / obstrucción / fuga / limitado], con localización y grado. No atribuir histología ni diagnosticar enfermedad mucosa microscópica por fluoroscopia aislada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Endoscopia/TC/RM u otra evaluación según hallazgo y pregunta clínica. No diagnosticar gastritis histológica ni enfermedad mucosa microscópica por fluoroscopia aislada."
+        "text": "Endoscopia, TC, RM u otra evaluación según hallazgo y pregunta clínica. Si se investiga fuga y el estudio hidrosoluble es negativo o inconcluso pese a sospecha persistente, considerar bario adicional según protocolo y riesgo. Correlacionar hallazgos dudosos antes de finalizar; no inferir normalidad en segmentos no evaluados."
       }
     },
     "sections": [
@@ -2223,7 +2240,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación clínica [ ]; contraste [bario/hidrosoluble] y protocolo [simple/doble contraste]; agente efervescente/hipotónico [si utilizado]; posición y maniobras de compresión/rotación [ ]; proyecciones y registro fluoroscópico [ ].",
+        "placeholder": "Tránsito gastroduodenal fluoroscópico; indicación [ ]; protocolo [simple/doble contraste]; agente [bario/hidrosoluble] y motivo de elección [ ]; valorar riesgo de aspiración/deglución [ ]; agente efervescente/hipotónico [si utilizado]; posiciones, rotación/compresión y secuencia de imágenes [ ]. Si sospecha de fuga/perforación, iniciar con contraste hidrosoluble según contexto; si riesgo de aspiración, preferir agente no iónico isoosmolar o de baja osmolaridad.",
         "order": 0
       },
       {
@@ -2231,7 +2248,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Esófago distal/unión gastroesofágica solo si evaluados [ ]; estómago: posición, distensión, contorno, pliegues, mucosa, compresibilidad y vaciamiento; píloro y bulbo; duodeno y ángulo duodenoyeyunal; defectos de repleción, úlcera, estenosis, hernia, divertículo o extravasación [ ]. Describir segmentos no visualizados y calidad de distensión/recubrimiento.",
+        "placeholder": "Describir por separado esófago distal/unión gastroesofágica solo si evaluados; estómago (posición, distensión, contorno, pliegues, recubrimiento mucoso, compresibilidad y vaciamiento); píloro, bulbo, segunda porción duodenal y ángulo duodenoyeyunal si incluidos. Identificar úlcera, estenosis, defecto de repleción, hernia, divertículo, obstrucción o extravasación. Documentar calidad de recubrimiento/distensión y segmentos no visualizados.",
         "order": 1
       },
       {
@@ -2239,7 +2256,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tránsito gastroduodenal: [sin alteraciones significativas / úlcera / estenosis / defecto de repleción / hernia hiatal / alteración del vaciamiento / estudio limitado].",
+        "placeholder": "Tránsito gastroduodenal [sin alteración fluoroscópica significativa / úlcera / estenosis / defecto de repleción / hernia hiatal / obstrucción / fuga / limitado], con localización y grado. No atribuir histología ni diagnosticar enfermedad mucosa microscópica por fluoroscopia aislada.",
         "order": 2
       },
       {
@@ -2247,7 +2264,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Endoscopia/TC/RM u otra evaluación según hallazgo y pregunta clínica. No diagnosticar gastritis histológica ni enfermedad mucosa microscópica por fluoroscopia aislada.",
+        "placeholder": "Endoscopia, TC, RM u otra evaluación según hallazgo y pregunta clínica. Si se investiga fuga y el estudio hidrosoluble es negativo o inconcluso pese a sospecha persistente, considerar bario adicional según protocolo y riesgo. Correlacionar hallazgos dudosos antes de finalizar; no inferir normalidad en segmentos no evaluados.",
         "order": 3
       }
     ],
