@@ -923,7 +923,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración IV de Tc-99m HMPAO o ECD según protocolo validado. Registrar radiofármaco, actividad, intervalo inyección-adquisición, condiciones basales o de activación, medicación relevante, estado clínico y cooperación. Adquisición SPECT de todo el encéfalo; SPECT/CT solo si se realizó.",
+        "placeholder": "SPECT de perfusión cerebral con 99mTc-HMPAO o 99mTc-ECD. Registrar indicación/pregunta clínica, síntomas y lateralidad, antecedentes neurológicos/psiquiátricos, EEG, CT/RM previas, medicación y hora de última dosis, estado basal y capacidad de cooperación. Documentar trazador, actividad, preparación/QC y hora de administración; HMPAO/ECD no son intercambiables en sus ventanas de adquisición: imágenes ≥90 min tras HMPAO y ≥45 min tras ECD. Para perfusión basal, mantener condiciones reproducibles durante inyección y captación: ambiente silencioso y tenue, posición cómoda, ojos abiertos/cerrados según protocolo constante, evitar hablar/leer/moverse desde antes hasta 5 min tras inyección; registrar cafeína, alcohol, tabaco y fármacos que alteren perfusión, sin imponer suspensiones no individualizadas. En epilepsia ictal, registrar EEG continuo y tiempo de inyección respecto al inicio de crisis (idealmente ≤30 s); interictal en basal neurológico y, si posible, ≥24 h desde última crisis. Si se evalúa reserva cerebrovascular, documentar protocolo basal/acetazolamida o CO₂, contraindicaciones y tiempos; no asumirlo en estudio basal. Registrar equipo, colimador, cobertura de cerebro completo incluido cerebelo, adquisición/reconstrucción y corrección de atenuación; SPECT/CT solo si realizado.",
         "order": 0
       },
       {
@@ -931,7 +931,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir distribución regional de captación cortical y subcortical, simetría, gradientes, defectos focales/difusos y calidad técnica. Si se utiliza análisis semicuantitativo, indicar software, base normativa, correcciones y limitaciones. No inferir perfusión de una región no incluida ni traducir patrones aislados a diagnóstico etiológico definitivo.",
+        "placeholder": "Calidad, movimiento, artefactos, cobertura de cerebro completo y adecuación de condiciones de inyección/captación. Describir distribución cortical y subcortical regional, simetría, gradientes y defectos focales/difusos; correlacionar con territorio vascular, topografía clínica y CT/RM/EEG disponibles. En epilepsia, indicar si ictal o interictal, estado/actividad EEG y concordancia topográfica; no atribuir patrón ictal si la inyección fue tardía o hubo crisis durante captación. En reserva cerebrovascular, comparar estudios basal y postestímulo con protocolo y tiempos; describir respuesta regional y posibles steal phenomena solo si técnicamente evaluables. Si análisis semicuantitativo, especificar software, base normativa, normalización y limitaciones; no extrapolar regiones fuera del campo.",
         "order": 1
       },
       {
@@ -939,7 +939,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón de perfusión [sin alteraciones significativas / hipoperfusión regional en ... / alteración difusa / indeterminado], con limitaciones. Interpretar en contexto clínico y de otras modalidades; no equiparar a estudio de transportador dopaminérgico ni a PET amiloide.",
+        "placeholder": "Patrón de perfusión [sin alteraciones significativas / hipoperfusión regional en ... / alteración difusa / indeterminado], con distribución y lateralidad. Precisar si el examen es basal, ictal/interictal o de reserva cerebrovascular y si la adquisición permite responder la pregunta clínica. El patrón funcional no establece por sí solo etiología neurodegenerativa, diagnóstico de epilepsia ni muerte encefálica; correlacionar con clínica, EEG y neuroimagen anatómica.",
         "order": 2
       },
       {
@@ -947,14 +947,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "placeholder": "Correlacionar con indicación, estado clínico durante inyección, EEG y neuroimagen. Si el objetivo fue localización de foco epiléptico, integrar con video-EEG y RM en comité de epilepsia; no recomendar cirugía por SPECT aislado. En reserva cerebrovascular, correlacionar con anatomía vascular y evaluación especializada. No generar tratamiento ni intervalos de seguimiento automáticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -971,7 +971,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración IV de I-123 ioflupano según ficha técnica y protocolo local. Registrar actividad, hora de administración/adquisición, medicación que pueda interferir, preparación tiroidea y control de movimiento. SPECT cerebral con colimador y ventana energética apropiados; CT de atenuación si se realizó. Registrar reconstrucción y software de cuantificación.",
+        "placeholder": "SPECT cerebral con ¹²³I-ioflupano ([¹²³I]FP-CIT) para evaluar integridad dopaminérgica presináptica nigroestriatal. Registrar indicación clínica, síntomas motores, lateralidad, duración, antecedentes de traumatismo/ictus/tumor/epilepsia, consumo de sustancias, medicación actual y última dosis, estudios CT/RM previos y capacidad para permanecer inmóvil. Revisar fármacos con afinidad por DAT que pueden interferir (p. ej., bupropión, anfetaminas, metilfenidato, modafinilo, cocaína, fentermina; ISRS/IRSN pueden modificar señal); documentar exposición y decisión clínica individual, sin suspender medicación automáticamente. Registrar bloqueo tiroideo según ficha técnica/protocolo, actividad y hora de inyección, hidratación y tolerancia. Adquirir habitualmente a 3–6 h postinyección, con hora estandarizada local; el paciente debe orinar antes, permanecer supino con cabeza estabilizada y estriado/lóbulos occipitales incluidos. Documentar cámara, colimador apropiado para ¹²³I, ventana 159 keV, matriz ≥128×128, cobertura 360°, reconstrucción, correcciones, control de movimiento y SPECT/CT si realizado para atenuación/localización.",
         "order": 0
       },
       {
@@ -979,7 +979,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Valorar captación estriatal bilateral, caudado y putamen, morfología, intensidad y simetría. Describir patrón de reducción (posterior putaminal, asimétrico, difuso) y artefactos de movimiento. Cuantificación (SBR, asimetría u otros) solo con software/base normativa identificados; no aplicar puntos de corte universales no validados localmente.",
+        "placeholder": "Revisar proyecciones crudas/sinograma y calidad de reconstrucción; describir movimiento, artefactos, orientación y cobertura. Valorar captación estriatal bilateral, caudado y putamen, intensidad, forma (comma/period), simetría y gradiente anteroposterior; identificar reducción putaminal posterior, asimetría o pérdida más extensa. Informar si hay correlato estructural que afecte volumen/posición del estriado. Si se cuantifica, especificar software, base normativa, edad/sexo si incorporados, región de referencia, SBR de caudado/putamen, asimetría y putamen/caudado; los valores dependen de cámara, reconstrucción, ROI y base de datos. No aplicar puntos de corte universales ni interpretar SBR como medida directa de número neuronal.",
         "order": 1
       },
       {
@@ -987,7 +987,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Captación estriatal conservada / reducción presináptica dopaminérgica], especificando distribución y asimetría. Un estudio anormal apoya déficit nigroestriatal presináptico, pero no distingue por sí solo las distintas enfermedades neurodegenerativas parkinsonianas ni sustituye la valoración clínica.",
+        "placeholder": "[Captación estriatal conservada / déficit dopaminérgico presináptico], con distribución [simétrica/asimétrica] y predominio [putaminal posterior/difuso/otro]. Un patrón anormal apoya pérdida de terminales dopaminérgicas presinápticas, pero no distingue por sí solo enfermedad de Parkinson de PSP, atrofia multisistémica, degeneración corticobasal o demencia con cuerpos de Lewy. Indicar limitaciones por fármacos interferentes, movimiento, atrofia o cuantificación no validada.",
         "order": 2
       },
       {
@@ -995,14 +995,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "placeholder": "Correlacionar con examen neurológico y pregunta clínica; integrar con RM/CT para descartar causas estructurales y con medicación potencialmente interferente. Un DaT-SPECT anormal no identifica etiología específica ni sustituye criterios clínicos. No recomendar tratamiento, retirada farmacológica ni repetición seriada automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1019,7 +1019,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar indicación y datos bioquímicos pertinentes (calcio/PTH), radiofármaco y actividad, técnica de una o dos fases o doble trazador, tiempos de adquisición, proyecciones y si se realizó SPECT/CT. Documentar cirugía cervical previa y estudios anatómicos disponibles. No imponer un protocolo único cuando existen variantes aceptadas.",
+        "placeholder": "Gammagrafía de localización paratiroidea, preferentemente con 99mTc-sestamibi, en paciente con hiperparatiroidismo bioquímicamente establecido y pregunta preoperatoria o enfermedad persistente/recurrente. Registrar calcio (preferiblemente ionizado), PTH, función renal, antecedentes de cirugía cervical, síndromes hereditarios, malignidad, nódulos/alteraciones tiroideas, contraste reciente y ecografía/TC/RM previas. Documentar actividad, vía, trazador, técnica (una fase/dos fases o doble trazador), horarios y proyecciones. En protocolo sestamibi bifásico, registrar imágenes tempranas (aprox. 10–30 min) y tardías (90–180 min); incluir cuello y mediastino hasta base cardíaca/mediastino inferior para ectopia. Añadir SPECT o SPECT/CT según protocolo, idealmente temprano y con campo concordante; documentar pinhole/oblicuas y adquisición tardía. En doble trazador, registrar trazador tiroideo (pertecnetato o ¹²³I), secuencia, ventanas, registro/normalización y método de sustracción. Actividad y protocolo según edad, peso, equipo y normativa ALARA; no fijar dosis universales.",
         "order": 0
       },
       {
@@ -1027,7 +1027,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir focos de captación persistente o discordante respecto al tejido tiroideo, localización anatómica (incluidos sitios ectópicos), relación con tiroides y hallazgos SPECT/CT. Considerar lavado rápido, enfermedad multiglandular, nódulos tiroideos y limitaciones; un estudio negativo o equívoco no excluye hiperplasia o adenoma.",
+        "placeholder": "Describir distribución del sestamibi en fase temprana y lavado/retención en fase tardía, focos persistentes o discordantes respecto al tejido tiroideo, tamaño/localización y relación anatómica. Informar hallazgos SPECT/CT con localización por lado, polo superior/inferior, relación con tiroides, tráquea, esófago y vasos; explorar ectopia desde región cervical hasta mediastino incluido. En doble trazador, describir defecto de sustracción y calidad del registro. Considerar lavado rápido de adenoma/hiperplasia, retención tiroidea por nódulos, enfermedad multiglandular y captación no paratiroidea; correlacionar con ecografía y otras imágenes. Un estudio negativo/equívoco no excluye hiperplasia o adenoma.",
         "order": 1
       },
       {
@@ -1035,7 +1035,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Foco(s) sugestivo(s) de tejido paratiroideo hiperfuncionante en ... / sin foco localizador / estudio equívoco], con localización y limitaciones. No diagnosticar hiperparatiroidismo solo por imagen: correlacionar con confirmación bioquímica.",
+        "placeholder": "[Foco(s) localizador(es) sugestivo(s) de tejido paratiroideo hiperfuncionante en ... / sin foco localizador / estudio equívoco], especificando lateralidad, nivel y localización ectópica cuando sea posible. Indicar si la localización se apoya en SPECT/CT o solo planar y las limitaciones por enfermedad multiglandular, lavado rápido o patología tiroidea. La gammagrafía localiza tejido en el contexto de hiperparatiroidismo bioquímico; no diagnostica hiperparatiroidismo ni determina por sí sola histología.",
         "order": 2
       },
       {
@@ -1043,14 +1043,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con indicación clínica y estudios pertinentes. No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos.",
+        "placeholder": "Correlacionar con calcio/PTH, ecografía cervical y antecedentes quirúrgicos. Si persiste sospecha clínica con estudio negativo/equívoco, considerar otra modalidad de localización (ecografía experta, 4D-CT o RM) según contexto y disponibilidad; no convertir imagen negativa en exclusión bioquímica ni imponer cirugía o seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
