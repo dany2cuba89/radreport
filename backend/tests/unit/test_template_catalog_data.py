@@ -4045,3 +4045,34 @@ def test_tanda_240_hernia_split_and_final_us_templates_are_complete():
     assert "no incluir evaluación completa del tobillo" in foot_text
     assert "tammv" in tcd_text and "tamx" in tcd_text and "no usar psv" in tcd_text
     assert "crl 45–84 mm" in nt_text and "tres mediciones" in nt_text
+
+
+
+def test_tanda_238_hernia_ganglion_hand_foot_and_sickle_tcd_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d4a7c9f1-5e63-4124-bda5-8f9012345678",
+        "e5b8d0a2-6f74-4235-ceb6-90123456789a",
+        "d8f0a2b4-5678-4e90-b123-a4b5c6d7e8f9",
+        "e9f1a3c5-6789-4f01-c234-b5c6d7e8f901",
+        "f1a0c006-0001-4000-8000-000000000007",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    hernia, ganglion, hand, foot, sickle = [by_id[i] for i in ids]
+    hernia_text = " ".join(section["placeholder"] for section in hernia["sections"]).lower()
+    ganglion_text = " ".join(section["placeholder"] for section in ganglion["sections"]).lower()
+    hand_text = " ".join(section["placeholder"] for section in hand["sections"]).lower()
+    foot_text = " ".join(section["placeholder"] for section in foot["sections"]).lower()
+    sickle_text = " ".join(section["placeholder"] for section in sickle["sections"]).lower()
+    assert "vasos epigástricos inferiores" in hernia_text and "de pie" in hernia_text
+    assert "comunicación no demostrada" in ganglion_text
+    assert "poleas a1–a5" in hand_text and "bandas sagitales" in hand_text
+    assert "maniobra de mulder" in foot_text and "bursitis" in foot_text
+    assert "170–199" in sickle_text and "tamx ≥185" in sickle_text and "no usar psv" in sickle_text
