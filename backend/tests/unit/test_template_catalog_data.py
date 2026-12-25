@@ -772,6 +772,8 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     congenital = by_id["f1a0c002-0001-4000-8000-000000000005"]
     hcm = by_id["f1a0c002-0004-4000-8000-000000000001"]
     arvc = by_id["f1a0c002-0004-4000-8000-000000000002"]
+    fontan = by_id["f1a0c002-0004-4000-8000-000000000003"]
+    tof = by_id["f1a0c002-0004-4000-8000-000000000004"]
 
     assert "viabilidad" in ischemic["name"].lower()
     assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
@@ -801,6 +803,16 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "menor especificidad" in myocarditis_impression
     assert "no establece etiología genética" in cardiomyopathy["sections"][2]["placeholder"].lower()
     assert "no calcular qp/qs" in congenital["sections"][1]["placeholder"].lower()
+    assert "circulación fontan" in fontan["name"].lower()
+    fontan_text = " ".join(s["placeholder"] for s in fontan["sections"]).lower()
+    assert "conducto fontan" in fontan_text and "fenestración" in fontan_text
+    assert "colaterales venovenosas/aortopulmonares" in fontan_text
+    assert "no mide directamente presión fontan" in fontan["sections"][3]["placeholder"].lower()
+    assert "tetralogía de fallot reparada" in tof["name"].lower()
+    tof_text = " ".join(s["placeholder"] for s in tof["sections"]).lower()
+    assert "fracción regurgitante" in tof_text
+    assert "aneurisma/disquinesia del parche" in tof_text
+    assert "reemplazo valvular" in tof["sections"][2]["placeholder"].lower()
     assert "miocardiopatía hipertrófica" in hcm["name"].lower()
     hcm_text = " ".join(s["placeholder"] for s in hcm["sections"]).lower()
     assert "espesor máximo telediastólico por segmento" in hcm_text
