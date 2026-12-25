@@ -282,6 +282,38 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
 
+def test_tanda_98_separates_maxillofacial_and_orbital_ct_protocols():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    maxillofacial_noncontrast = by_id["39006ba9-430a-4231-bf07-73255a8b3ab9"]
+    orbital_noncontrast = by_id["f1a0c003-0001-4000-8000-000000000003"]
+    maxillofacial_contrast = by_id["a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1"]
+    orbital_contrast = by_id["f1a0c003-0001-4000-8000-000000000004"]
+
+    assert maxillofacial_noncontrast["name"] == "TC Maxilofacial sin Contraste (Trauma / Fractura)"
+    assert orbital_noncontrast["name"] == "TC de Órbitas sin Contraste (Trauma / Cuerpo Extraño)"
+    assert maxillofacial_contrast["name"] == "TC Maxilofacial con Contraste IV (Infección / Masa)"
+    assert orbital_contrast["name"] == "TC de Órbitas con Contraste IV (Celulitis / Absceso / Masa)"
+
+    face_text = " ".join(section["placeholder"] for section in maxillofacial_noncontrast["sections"]).lower()
+    orbit_text = " ".join(section["placeholder"] for section in orbital_noncontrast["sections"]).lower()
+    orbit_contrast_text = " ".join(section["placeholder"] for section in orbital_contrast["sections"]).lower()
+    assert "sin contraste iv" in maxillofacial_noncontrast["sections"][0]["placeholder"].lower()
+    assert "sin contraste iv" in orbital_noncontrast["sections"][0]["placeholder"].lower()
+    assert "cuerpo extraño radiopaco" in orbit_text
+    assert "no excluir lesión" in orbit_text
+    assert "absceso" in orbit_contrast_text and "contraste" in orbit_contrast_text
+    assert "maxilar" in face_text and "mandíbula" in face_text
+    assert "campo orbitario" in orbital_contrast["description"].lower()
+    assert all(item["is_active"] for item in (
+        maxillofacial_noncontrast, orbital_noncontrast, maxillofacial_contrast, orbital_contrast
+    ))
+    assert all(
+        not (section["default_text"] or "").strip()
+        for item in (maxillofacial_noncontrast, orbital_noncontrast, maxillofacial_contrast, orbital_contrast)
+        for section in item["sections"]
+    )
+
+
 def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     ids = [
