@@ -3637,3 +3637,34 @@ def test_tanda_231_vasospasm_carotid_peripheral_arterial_and_scrotal_templates_a
     assert "no compresible >1,40" in lower_text
     assert "hiperemia reactiva" in upper_text
     assert "reflujo >2 s" in scrotal_text and "lambert" in scrotal_text
+
+
+
+def test_tanda_232_venous_reflux_upper_limb_biliary_and_transvaginal_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "2f998190-8e21-402e-a71d-d4120b7d3403",
+        "00375965-157a-4ffb-a546-b9316f947640",
+        "8f6409d9-4998-4ffc-b395-36458bb727af",
+        "f1a0c001-0001-4000-8000-000000000001",
+        "f1a0c001-0001-4000-8000-000000000002",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    reflux, upper_venous, biliary, gyne, early = [by_id[i] for i in ids]
+    reflux_text = " ".join(section["placeholder"] for section in reflux["sections"]).lower()
+    upper_text = " ".join(section["placeholder"] for section in upper_venous["sections"]).lower()
+    biliary_text = " ".join(section["placeholder"] for section in biliary["sections"]).lower()
+    gyne_text = " ".join(section["placeholder"] for section in gyne["sections"]).lower()
+    early_text = " ".join(section["placeholder"] for section in early["sections"]).lower()
+    assert ">500 ms" in reflux_text and ">1 s" in reflux_text
+    assert "braquiocefálica" in upper_text and "no excluir obstrucción central" in upper_text
+    assert "ayuno ideal ≥4 h" in biliary_text and "no aplicar 6 mm" in biliary_text
+    assert "o-rads us" in gyne_text and "figo" in gyne_text
+    assert "crl ≥7 mm" in early_text and "≥11 días" in early_text and "β-hcg discriminatoria" in early_text
