@@ -464,19 +464,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de antebrazo en proyecciones AP y lateral, incluyendo articulaciones de codo y muñeca."
+        "text": "Radiografías AP y lateral del antebrazo [derecho/izquierdo], centradas en el segmento sintomático; incluir articulaciones de codo y muñeca cuando la solicitud o el mecanismo lo requieran. Si existe dolor en muñeca/DRUJ o sospecha de lesión de Essex-Lopresti, obtener imágenes dirigidas de muñeca y documentar la indicación."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Radio y ulna/cúbito con corticales íntegras y alineación anatómica conservada. Espacios articulares radiocapitelar, radiocubital proximal/distal y radiocarpiano conservados. Partes blandas sin tumefacción ni cuerpos extraños radiopacos."
+        "text": "Radio y ulna/cúbito: corticales, alineación, angulación, acortamiento, desplazamiento y consolidación [ ]. Partes blandas [ ]. Articulación radiocapitelar, radiocubital proximal y distal y muñeca: describir solo si están incluidas y adecuadamente posicionadas; congruencia/alineación [ ]. No declarar espacios articulares normales si no se muestran en la adquisición."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Antebrazo: [Normal / Fractura de radio / Fractura de cúbito / Fractura-luxación / Lesión lítica / Artrosis]."
+        "text": "Antebrazo [derecho/izquierdo]: [sin lesión ósea aguda / fractura: hueso, nivel y patrón / deformidad / lesión focal]. Alineación de articulaciones adyacentes [conservada/alterada] si evaluables."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Inmovilización y traumatología si fractura. TAC si fractura articular compleja; RMN si sospecha de lesión ligamentosa u oculta."
+        "text": "Si persiste sospecha de fractura oculta con radiografías iniciales negativas, considerar repetición o TC/RM según región y pregunta clínica. Si se sospecha lesión de Essex-Lopresti, evaluar específicamente muñeca y articulación radiocubital distal."
       }
     },
     "sections": [
@@ -485,7 +485,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de antebrazo en proyecciones AP y lateral, incluyendo articulaciones de codo y muñeca.",
+        "placeholder": "Radiografías AP y lateral del antebrazo [derecho/izquierdo], centradas en el segmento sintomático; incluir articulaciones de codo y muñeca cuando la solicitud o el mecanismo lo requieran. Si existe dolor en muñeca/DRUJ o sospecha de lesión de Essex-Lopresti, obtener imágenes dirigidas de muñeca y documentar la indicación.",
         "order": 0
       },
       {
@@ -493,7 +493,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Radio y ulna/cúbito con corticales íntegras y alineación anatómica conservada. Espacios articulares radiocapitelar, radiocubital proximal/distal y radiocarpiano conservados. Partes blandas sin tumefacción ni cuerpos extraños radiopacos.",
+        "placeholder": "Radio y ulna/cúbito: corticales, alineación, angulación, acortamiento, desplazamiento y consolidación [ ]. Partes blandas [ ]. Articulación radiocapitelar, radiocubital proximal y distal y muñeca: describir solo si están incluidas y adecuadamente posicionadas; congruencia/alineación [ ]. No declarar espacios articulares normales si no se muestran en la adquisición.",
         "order": 1
       },
       {
@@ -501,7 +501,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Antebrazo: [Normal / Fractura de radio / Fractura de cúbito / Fractura-luxación / Lesión lítica / Artrosis].",
+        "placeholder": "Antebrazo [derecho/izquierdo]: [sin lesión ósea aguda / fractura: hueso, nivel y patrón / deformidad / lesión focal]. Alineación de articulaciones adyacentes [conservada/alterada] si evaluables.",
         "order": 2
       },
       {
@@ -509,15 +509,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización y traumatología si fractura. TAC si fractura articular compleja; RMN si sospecha de lesión ligamentosa u oculta.",
+        "placeholder": "Si persiste sospecha de fractura oculta con radiografías iniciales negativas, considerar repetición o TC/RM según región y pregunta clínica. Si se sospecha lesión de Essex-Lopresti, evaluar específicamente muñeca y articulación radiocubital distal.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Artrografía / Discografía / Fistulografía / Sialografía / Broncografía (retirada: protocolo agrupador)",
@@ -659,19 +659,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de ATM en boca abierta y cerrada, proyecciones [transcraneal / panorámica / Towne]."
+        "text": "Documentar lado y protocolo realmente realizado: proyecciones transcraneales oblicuas en boca cerrada y abierta u otra técnica validada disponible. Registrar grado de apertura y limitaciones de posicionamiento. No combinar como equivalentes panorámica, Towne y proyecciones transcraneales; especificar cada una."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cóndilos mandibulares simétricos, con excursión simétrica en apertura y cierre. Espacios articulares conservados. Sin erosiones, osteofitos ni anquilosis. Sin luxación ni subluxación."
+        "text": "Cóndilo mandibular y fosa articular [morfología ósea, cortical, esclerosis, osteofitos, erosión o deformidad] por lado. Posición del cóndilo en boca cerrada [ ]; traslación en apertura [normal/limitada/excesiva] según la proyección y el protocolo. Asimetría, subluxación/luxación visible [ ]. Las radiografías simples no caracterizan posición/disco articular ni excluyen alteración interna."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "ATM: [Normal / Disfunción temporomandibular / Artrosis / Luxación / Subluxación / Fractura]."
+        "text": "ATM [derecha/izquierda/bilateral]: [sin alteración ósea grosera / cambios degenerativos visibles / traslación limitada o excesiva / subluxación-luxación]. Limitaciones del método [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "RMN de ATM si sospecha de trastorno del disco. TAC si fractura o valoración ósea detallada. Manejo odontológico/maxilofacial."
+        "text": "Panorámica puede servir como evaluación ósea inicial limitada; CBCT/TC es preferible para detalle óseo o trauma y RM para disco, derrame y tejidos blandos. No diagnosticar desplazamiento discal ni disfunción temporomandibular únicamente con radiografía simple."
       }
     },
     "sections": [
@@ -680,7 +680,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de ATM en boca abierta y cerrada, proyecciones [transcraneal / panorámica / Towne].",
+        "placeholder": "Documentar lado y protocolo realmente realizado: proyecciones transcraneales oblicuas en boca cerrada y abierta u otra técnica validada disponible. Registrar grado de apertura y limitaciones de posicionamiento. No combinar como equivalentes panorámica, Towne y proyecciones transcraneales; especificar cada una.",
         "order": 0
       },
       {
@@ -688,7 +688,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cóndilos mandibulares simétricos, con excursión simétrica en apertura y cierre. Espacios articulares conservados. Sin erosiones, osteofitos ni anquilosis. Sin luxación ni subluxación.",
+        "placeholder": "Cóndilo mandibular y fosa articular [morfología ósea, cortical, esclerosis, osteofitos, erosión o deformidad] por lado. Posición del cóndilo en boca cerrada [ ]; traslación en apertura [normal/limitada/excesiva] según la proyección y el protocolo. Asimetría, subluxación/luxación visible [ ]. Las radiografías simples no caracterizan posición/disco articular ni excluyen alteración interna.",
         "order": 1
       },
       {
@@ -696,7 +696,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "ATM: [Normal / Disfunción temporomandibular / Artrosis / Luxación / Subluxación / Fractura].",
+        "placeholder": "ATM [derecha/izquierda/bilateral]: [sin alteración ósea grosera / cambios degenerativos visibles / traslación limitada o excesiva / subluxación-luxación]. Limitaciones del método [ ].",
         "order": 2
       },
       {
@@ -704,15 +704,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN de ATM si sospecha de trastorno del disco. TAC si fractura o valoración ósea detallada. Manejo odontológico/maxilofacial.",
+        "placeholder": "Panorámica puede servir como evaluación ósea inicial limitada; CBCT/TC es preferible para detalle óseo o trauma y RM para disco, derrame y tejidos blandos. No diagnosticar desplazamiento discal ni disfunción temporomandibular únicamente con radiografía simple.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Esplenoportografía (± Prueba Hemodinámica)",
@@ -780,28 +780,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Radiografía de Cadera (AP y Rana/Lauenstein)",
+    "name": "Radiografía de Cadera (AP y Lateral Dirigida)",
     "modality": "CR",
     "id": "6d0e31f3-fb2c-4efe-ae68-12391af43b8b",
     "body_part": "CADERA",
     "version": "1.0",
-    "description": "Estudio de cadera bilateral",
+    "description": "Radiografía de cadera con proyecciones seleccionadas según indicación. En trauma/sospecha de fractura, preferir lateral cross-table; evitar frog-leg si puede desplazar una fractura.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Lado [derecho/izquierdo]. AP de pelvis y/o AP de cadera con rotación interna aproximada de 15° si es seguro. Proyección lateral según indicación: cross-table lateral en trauma o sospecha de fractura; rana/Lauenstein solo cuando no se sospecha fractura ni luxación y el posicionamiento es seguro. Registrar proyecciones efectivamente adquiridas."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Relación cefaloacetabular normal bilateralmente. Espacio articular de cadera preservado. Contornos femoral y acetabular regulares. Sin signos de artrosis, necrosis avascular ni displasia."
+        "text": "Cadera [derecha/izquierda]: continuidad cortical de cabeza, cuello y región trocantérica [ ]; alineación y congruencia femoroacetabular [ ]; espacio articular [ ]; acetábulo [ ]; osteofitos, esclerosis, quistes, deformidad o colapso subcondral [ ]. Partes blandas y estructuras pélvicas visibles [ ]. No describir ambas caderas como normales si solo se adquirió una."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Caderas: [Normales / Fractura de cadera / Luxación / Coxartrosis / Necrosis avascular / Displasia]."
+        "text": "Cadera [derecha/izquierda]: [sin hallazgo óseo agudo / fractura: localización y desplazamiento / luxación / artrosis / deformidad / lesión focal]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica de dolor de cadera."
+        "text": "Si persiste sospecha clínica de fractura con radiografías negativas o indeterminadas, considerar TC sin contraste o RM según contexto. No utilizar proyección en rana cuando se sospecha fractura proximal o luxación."
       }
     },
     "sections": [
@@ -810,7 +810,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Lado [derecho/izquierdo]. AP de pelvis y/o AP de cadera con rotación interna aproximada de 15° si es seguro. Proyección lateral según indicación: cross-table lateral en trauma o sospecha de fractura; rana/Lauenstein solo cuando no se sospecha fractura ni luxación y el posicionamiento es seguro. Registrar proyecciones efectivamente adquiridas.",
         "order": 0
       },
       {
@@ -818,7 +818,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Relación cefaloacetabular normal bilateralmente. Espacio articular de cadera preservado. Contornos femoral y acetabular regulares. Sin signos de artrosis, necrosis avascular ni displasia.",
+        "placeholder": "Cadera [derecha/izquierda]: continuidad cortical de cabeza, cuello y región trocantérica [ ]; alineación y congruencia femoroacetabular [ ]; espacio articular [ ]; acetábulo [ ]; osteofitos, esclerosis, quistes, deformidad o colapso subcondral [ ]. Partes blandas y estructuras pélvicas visibles [ ]. No describir ambas caderas como normales si solo se adquirió una.",
         "order": 1
       },
       {
@@ -826,7 +826,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Caderas: [Normales / Fractura de cadera / Luxación / Coxartrosis / Necrosis avascular / Displasia].",
+        "placeholder": "Cadera [derecha/izquierda]: [sin hallazgo óseo agudo / fractura: localización y desplazamiento / luxación / artrosis / deformidad / lesión focal].",
         "order": 2
       },
       {
@@ -834,39 +834,39 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica de dolor de cadera.",
+        "placeholder": "Si persiste sospecha clínica de fractura con radiografías negativas o indeterminadas, considerar TC sin contraste o RM según contexto. No utilizar proyección en rana cuando se sospecha fractura proximal o luxación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Radiografía de Calcáneo (Axilar)",
+    "name": "Radiografía de Calcáneo (Lateral y Axial Harris)",
     "modality": "CR",
     "id": "4f2be252-9874-4db8-b383-bd3453e5ee6e",
     "body_part": "CALCÁNEO",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Calcáneo (Axilar)",
+    "description": "Evaluación radiográfica del calcáneo con proyección lateral y axial; la medición angular requiere proyección técnicamente adecuada.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de calcáneo en proyección axial [Harris/Isherwood] y lateral si se dispone."
+        "text": "Radiografías lateral y axial del calcáneo [derecho/izquierdo]; documentar si alguna proyección no pudo obtenerse. En la lateral, valorar articulación subtalar y perfil calcáneo; en axial Harris, tuberosidad, sustentaculum tali y alineación. Medir ángulos de Böhler/Gissane solo si los reparos se visualizan correctamente."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Calcáneo con cortical íntegra y ángulo de Bohler conservado (20-40°). Tuberosidad calcánea y sustentaculum tali sin alteraciones. Sin líneas de fractura ni lesiones líticas."
+        "text": "Calcáneo [derecho/izquierdo]: corticales, cuerpo, tuberosidad, sustentaculum tali y faceta posterior [ ]. Fractura [sitio, desplazamiento, conminución y extensión intraarticular]. Articulación subtalar [congruencia/ensanchamiento/depresión]. Ángulos de Böhler [ ]° y Gissane [ ]° solo si medidos y técnicamente válidos. Partes blandas [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Calcáneo: [Normal / Fractura de calcáneo / Fractura por avulsión / Espolón calcáneo / Lesión lítica]."
+        "text": "Calcáneo [derecho/izquierdo]: [sin lesión ósea aguda / fractura: patrón y compromiso subtalar / deformidad / entesopatía / lesión focal]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC de calcáneo si fractura o conminución intraarticular. Inmovilización y traumatología."
+        "text": "TC sin contraste para caracterizar fractura intraarticular, conminución y planificación. Correlacionar con mecanismo y examen clínico; no inferir ausencia de fractura compleja desde una única proyección."
       }
     },
     "sections": [
@@ -875,7 +875,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de calcáneo en proyección axial [Harris/Isherwood] y lateral si se dispone.",
+        "placeholder": "Radiografías lateral y axial del calcáneo [derecho/izquierdo]; documentar si alguna proyección no pudo obtenerse. En la lateral, valorar articulación subtalar y perfil calcáneo; en axial Harris, tuberosidad, sustentaculum tali y alineación. Medir ángulos de Böhler/Gissane solo si los reparos se visualizan correctamente.",
         "order": 0
       },
       {
@@ -883,7 +883,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calcáneo con cortical íntegra y ángulo de Bohler conservado (20-40°). Tuberosidad calcánea y sustentaculum tali sin alteraciones. Sin líneas de fractura ni lesiones líticas.",
+        "placeholder": "Calcáneo [derecho/izquierdo]: corticales, cuerpo, tuberosidad, sustentaculum tali y faceta posterior [ ]. Fractura [sitio, desplazamiento, conminución y extensión intraarticular]. Articulación subtalar [congruencia/ensanchamiento/depresión]. Ángulos de Böhler [ ]° y Gissane [ ]° solo si medidos y técnicamente válidos. Partes blandas [ ].",
         "order": 1
       },
       {
@@ -891,7 +891,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Calcáneo: [Normal / Fractura de calcáneo / Fractura por avulsión / Espolón calcáneo / Lesión lítica].",
+        "placeholder": "Calcáneo [derecho/izquierdo]: [sin lesión ósea aguda / fractura: patrón y compromiso subtalar / deformidad / entesopatía / lesión focal].",
         "order": 2
       },
       {
@@ -899,15 +899,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC de calcáneo si fractura o conminución intraarticular. Inmovilización y traumatología.",
+        "placeholder": "TC sin contraste para caracterizar fractura intraarticular, conminución y planificación. Correlacionar con mecanismo y examen clínico; no inferir ausencia de fractura compleja desde una única proyección.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Cistouretrografía Miccional (VCUG)",
@@ -1049,19 +1049,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de codo en proyecciones AP, lateral y oblicuas."
+        "text": "Radiografías de codo [derecho/izquierdo] AP, lateral y oblicuas según tolerancia. Documentar inmovilización/limitación de movimiento y si la lateral es verdadera. En pediatría, considerar edad y centros de osificación."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Alineación de la articulación humeroulnar, humerorradial y radiocubital proximal conservada. Sin derrame articular (almohadilla grasa negativa), sin fracturas ni luxación. Epicóndilos y olécranon sin alteraciones."
+        "text": "Alineación humeroulnar y radiocapitelar [ ]; línea radiocapitelar y línea humeral anterior en lateral [ ]. Corticales de húmero distal, cabeza/cuello radial, coronoides y olécranon [ ]. Almohadilla grasa anterior [normal/elevada] y posterior [visible/no visible]; derrame [ ]. Partes blandas [ ]. Si hay derrame sin fractura visible, considerar lesión oculta."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Codo: [Normal / Fractura de cabeza de radio / Fractura de olécranon / Luxación / Derrame articular / Artrosis]."
+        "text": "Codo [derecho/izquierdo]: [sin fractura ni derrame / fractura: hueso y desplazamiento / derrame sin fractura visible, posible lesión oculta / luxación o malalineación]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Férula y traumatología si fractura/luxación. RMN si sospecha de lesión osteocondral o ligamentosa."
+        "text": "Si existe derrame traumático o sospecha persistente con radiografías negativas, considerar seguimiento radiográfico o TC según edad y pregunta clínica. Correlacionar con examen neurovascular."
       }
     },
     "sections": [
@@ -1070,7 +1070,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de codo en proyecciones AP, lateral y oblicuas.",
+        "placeholder": "Radiografías de codo [derecho/izquierdo] AP, lateral y oblicuas según tolerancia. Documentar inmovilización/limitación de movimiento y si la lateral es verdadera. En pediatría, considerar edad y centros de osificación.",
         "order": 0
       },
       {
@@ -1078,7 +1078,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alineación de la articulación humeroulnar, humerorradial y radiocubital proximal conservada. Sin derrame articular (almohadilla grasa negativa), sin fracturas ni luxación. Epicóndilos y olécranon sin alteraciones.",
+        "placeholder": "Alineación humeroulnar y radiocapitelar [ ]; línea radiocapitelar y línea humeral anterior en lateral [ ]. Corticales de húmero distal, cabeza/cuello radial, coronoides y olécranon [ ]. Almohadilla grasa anterior [normal/elevada] y posterior [visible/no visible]; derrame [ ]. Partes blandas [ ]. Si hay derrame sin fractura visible, considerar lesión oculta.",
         "order": 1
       },
       {
@@ -1086,7 +1086,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Codo: [Normal / Fractura de cabeza de radio / Fractura de olécranon / Luxación / Derrame articular / Artrosis].",
+        "placeholder": "Codo [derecho/izquierdo]: [sin fractura ni derrame / fractura: hueso y desplazamiento / derrame sin fractura visible, posible lesión oculta / luxación o malalineación].",
         "order": 2
       },
       {
@@ -1094,15 +1094,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Férula y traumatología si fractura/luxación. RMN si sospecha de lesión osteocondral o ligamentosa.",
+        "placeholder": "Si existe derrame traumático o sospecha persistente con radiografías negativas, considerar seguimiento radiográfico o TC según edad y pregunta clínica. Correlacionar con examen neurovascular.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Enema Opaco (Colon por Enema)",
@@ -2739,19 +2739,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de dedo(s) afectado(s) en proyecciones AP, lateral y oblicua."
+        "text": "Radiografías del dedo [pulgar/índice/medio/anular/meñique], mano [derecha/izquierda], proyecciones AP, lateral y oblicua centradas en el dedo. Si se estudian varios dedos, identificarlos individualmente; incluir articulación metacarpofalángica e interfalángicas pertinentes."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Falanges y articulaciones interfalángicas/metacarpofalángica evaluadas con corticales íntegras y alineación conservada. Sin fracturas, luxaciones, erosiones ni tumefacción significativa de partes blandas."
+        "text": "Dedo [ ] de mano [derecha/izquierda]: falange distal, media y proximal según anatomía [cortical/alineación]. Articulaciones interfalángicas y metacarpofalángica incluida [congruencia/espacio]. Fractura [localización, desplazamiento, angulación, extensión articular]; luxación/subluxación [ ]; partes blandas/cuerpo extraño [ ]. No extrapolar a dedos no incluidos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Dedo(s): [Normal / Fractura / Luxación / Artrosis / Lesión lítica / Artritis]."
+        "text": "Dedo [ ] [derecho/izquierdo]: [sin lesión ósea aguda / fractura / luxación / artrosis / lesión focal]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Férula/traumatología si fractura. RMN si sospecha de lesión tendinosa o de placa volar."
+        "text": "Correlacionar con sitio exacto de dolor y examen. Si persiste sospecha de fractura oculta o lesión tendinosa/placa volar, considerar control o imagen avanzada según hallazgo clínico."
       }
     },
     "sections": [
@@ -2760,7 +2760,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de dedo(s) afectado(s) en proyecciones AP, lateral y oblicua.",
+        "placeholder": "Radiografías del dedo [pulgar/índice/medio/anular/meñique], mano [derecha/izquierda], proyecciones AP, lateral y oblicua centradas en el dedo. Si se estudian varios dedos, identificarlos individualmente; incluir articulación metacarpofalángica e interfalángicas pertinentes.",
         "order": 0
       },
       {
@@ -2768,7 +2768,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Falanges y articulaciones interfalángicas/metacarpofalángica evaluadas con corticales íntegras y alineación conservada. Sin fracturas, luxaciones, erosiones ni tumefacción significativa de partes blandas.",
+        "placeholder": "Dedo [ ] de mano [derecha/izquierda]: falange distal, media y proximal según anatomía [cortical/alineación]. Articulaciones interfalángicas y metacarpofalángica incluida [congruencia/espacio]. Fractura [localización, desplazamiento, angulación, extensión articular]; luxación/subluxación [ ]; partes blandas/cuerpo extraño [ ]. No extrapolar a dedos no incluidos.",
         "order": 1
       },
       {
@@ -2776,7 +2776,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Dedo(s): [Normal / Fractura / Luxación / Artrosis / Lesión lítica / Artritis].",
+        "placeholder": "Dedo [ ] [derecho/izquierdo]: [sin lesión ósea aguda / fractura / luxación / artrosis / lesión focal].",
         "order": 2
       },
       {
@@ -2784,15 +2784,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Férula/traumatología si fractura. RMN si sospecha de lesión tendinosa o de placa volar.",
+        "placeholder": "Correlacionar con sitio exacto de dolor y examen. Si persiste sospecha de fractura oculta o lesión tendinosa/placa volar, considerar control o imagen avanzada según hallazgo clínico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Densitometría Ósea (DEXA - Columna / Cadera / Cuerpo Total)",
@@ -6379,19 +6379,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de sacro y cóccix en proyecciones AP y lateral."
+        "text": "Radiografías AP del sacro y cóccix con angulación adecuada y lateral centrada; indicar si se obtuvo vista dinámica sentada/de pie por coccigodinia y si hubo limitación por dolor o superposición intestinal."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Sacro y cóccix con alineación y corticales conservadas. Sin líneas de fractura, luxación sacroilíaca ni lesiones líticas. Forámenes sacros simétricos. Partes blandas presacras sin tumefacción."
+        "text": "Sacro y cóccix: alineación, corticales, segmentos, variantes, fractura o desplazamiento [ ]. Articulación sacrococcígea e intercoccígeas [ ]. Forámenes sacros visibles [ ]. Articulaciones sacroilíacas solo si están incluidas y evaluables; no inferir luxación sacroilíaca a partir de una serie focal sacrococcígea. Partes blandas presacras [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Sacro/cóccix: [Normal / Fractura sacra / Fractura de cóccix / Sacroileítis / Lesión lítica]."
+        "text": "Sacro/cóccix: [sin lesión ósea aguda / fractura / desplazamiento o subluxación sacrococcígea / variante / lesión focal]. Limitaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "RMN pélvica si sospecha de sacroileítis, fractura oculta o lesión medular. Manejo analgésico y trauma si fractura."
+        "text": "Si la sospecha clínica de fractura oculta persiste, considerar TC/RM según mecanismo y síntomas. Las vistas dinámicas del cóccix se reservan para coccigodinia seleccionada y deben identificarse expresamente."
       }
     },
     "sections": [
@@ -6400,7 +6400,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de sacro y cóccix en proyecciones AP y lateral.",
+        "placeholder": "Radiografías AP del sacro y cóccix con angulación adecuada y lateral centrada; indicar si se obtuvo vista dinámica sentada/de pie por coccigodinia y si hubo limitación por dolor o superposición intestinal.",
         "order": 0
       },
       {
@@ -6408,7 +6408,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Sacro y cóccix con alineación y corticales conservadas. Sin líneas de fractura, luxación sacroilíaca ni lesiones líticas. Forámenes sacros simétricos. Partes blandas presacras sin tumefacción.",
+        "placeholder": "Sacro y cóccix: alineación, corticales, segmentos, variantes, fractura o desplazamiento [ ]. Articulación sacrococcígea e intercoccígeas [ ]. Forámenes sacros visibles [ ]. Articulaciones sacroilíacas solo si están incluidas y evaluables; no inferir luxación sacroilíaca a partir de una serie focal sacrococcígea. Partes blandas presacras [ ].",
         "order": 1
       },
       {
@@ -6416,7 +6416,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sacro/cóccix: [Normal / Fractura sacra / Fractura de cóccix / Sacroileítis / Lesión lítica].",
+        "placeholder": "Sacro/cóccix: [sin lesión ósea aguda / fractura / desplazamiento o subluxación sacrococcígea / variante / lesión focal]. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -6424,15 +6424,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN pélvica si sospecha de sacroileítis, fractura oculta o lesión medular. Manejo analgésico y trauma si fractura.",
+        "placeholder": "Si la sospecha clínica de fractura oculta persiste, considerar TC/RM según mecanismo y síntomas. Las vistas dinámicas del cóccix se reservan para coccigodinia seleccionada y deben identificarse expresamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "template_data"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Senos Paranasales (Waters y Lateral)",
@@ -6964,19 +6964,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de tórax AP portátil [supina/semierecta/erecta]. Registrar rotación, grado de inspiración, penetración/exposición, colimación y dispositivos visibles; comparación con estudios previos. No se dispone de proyección lateral en este protocolo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Estudio en AP portátil. Silueta cardíaca ensanchada por proyección. Campos pulmonares con aeración conservada. Sin derrames pleurales evidentes. Senos costofrénicos libres. No se aprecian infiltrados focales."
+        "text": "Calidad: rotación [ ], inspiración [ ], penetración [ ], limitaciones [ ]. Silueta cardiomediastínica [ ]; recordar magnificación habitual en AP y no aplicar automáticamente umbral cardiotorácico de PA. Campos pulmonares por zonas [ ]; atelectasia, opacidad, edema, nódulo o consolidación [ ]; pleura y senos costofrénicos [ ]; neumotórax [ ]. Tubos, catéteres y dispositivos: trayecto y extremo [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Sin hallazgos agudos / Consolidación / Derrame pleural / Neumotórax / Cardiomegalia / Malposición de dispositivos]."
+        "text": "Tórax AP portátil: [hallazgos cardiopulmonares agudos / hallazgos específicos / estudio limitado por ...]. Posición de dispositivos [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar clínicamente. Considerar PA y lateral si condición del paciente lo permite."
+        "text": "Correlacionar con clínica y estudios previos. PA/lateral si el estado del paciente lo permite y la pregunta persiste. No asumir normalidad ni atribuir ensanchamiento cardiomediastínico exclusivamente a proyección sin considerar rotación, inspiración y comparación."
       }
     },
     "sections": [
@@ -6985,7 +6985,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de tórax AP portátil [supina/semierecta/erecta]. Registrar rotación, grado de inspiración, penetración/exposición, colimación y dispositivos visibles; comparación con estudios previos. No se dispone de proyección lateral en este protocolo.",
         "order": 0
       },
       {
@@ -6993,7 +6993,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio en AP portátil. Silueta cardíaca ensanchada por proyección. Campos pulmonares con aeración conservada. Sin derrames pleurales evidentes. Senos costofrénicos libres. No se aprecian infiltrados focales.",
+        "placeholder": "Calidad: rotación [ ], inspiración [ ], penetración [ ], limitaciones [ ]. Silueta cardiomediastínica [ ]; recordar magnificación habitual en AP y no aplicar automáticamente umbral cardiotorácico de PA. Campos pulmonares por zonas [ ]; atelectasia, opacidad, edema, nódulo o consolidación [ ]; pleura y senos costofrénicos [ ]; neumotórax [ ]. Tubos, catéteres y dispositivos: trayecto y extremo [ ].",
         "order": 1
       },
       {
@@ -7001,7 +7001,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Sin hallazgos agudos / Consolidación / Derrame pleural / Neumotórax / Cardiomegalia / Malposición de dispositivos].",
+        "placeholder": "Tórax AP portátil: [hallazgos cardiopulmonares agudos / hallazgos específicos / estudio limitado por ...]. Posición de dispositivos [ ].",
         "order": 2
       },
       {
@@ -7009,15 +7009,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar clínicamente. Considerar PA y lateral si condición del paciente lo permite.",
+        "placeholder": "Correlacionar con clínica y estudios previos. PA/lateral si el estado del paciente lo permite y la pregunta persiste. No asumir normalidad ni atribuir ensanchamiento cardiomediastínico exclusivamente a proyección sin considerar rotación, inspiración y comparación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Tórax (Lordótica)",
@@ -7098,7 +7098,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Pulmones y pleura por campos; opacidad, consolidación, nódulos, patrón intersticial, atelectasia, derrame o neumotórax; hilios y mediastino; silueta cardiaca. Índice cardiotorácico solo en PA bien inspirada y sin rotación. Diafragmas: posición y contorno; no describir movilidad con radiografía estática."
+        "text": "Calidad técnica: inspiración [ ], rotación [ ], penetración [ ]. Pulmones y pleura por campos: opacidades/consolidación/nódulos/atelectasia/intersticio [ ]; derrame/neumotórax [ ]. Hilios y mediastino [ ]. Silueta cardiaca y relación cardiotorácica solo si la PA está bien inspirada y sin rotación [ ]. Diafragmas: altura y contorno [ ]; no describir movilidad en una radiografía estática. Huesos y partes blandas visibles [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -7123,7 +7123,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Pulmones y pleura por campos; opacidad, consolidación, nódulos, patrón intersticial, atelectasia, derrame o neumotórax; hilios y mediastino; silueta cardiaca. Índice cardiotorácico solo en PA bien inspirada y sin rotación. Diafragmas: posición y contorno; no describir movilidad con radiografía estática.",
+        "placeholder": "Calidad técnica: inspiración [ ], rotación [ ], penetración [ ]. Pulmones y pleura por campos: opacidades/consolidación/nódulos/atelectasia/intersticio [ ]; derrame/neumotórax [ ]. Hilios y mediastino [ ]. Silueta cardiaca y relación cardiotorácica solo si la PA está bien inspirada y sin rotación [ ]. Diafragmas: altura y contorno [ ]; no describir movilidad en una radiografía estática. Huesos y partes blandas visibles [ ].",
         "order": 1
       },
       {
@@ -7146,8 +7146,8 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Radiografía de Tórax AP Portátil",
