@@ -3217,7 +3217,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [basal posprocedimiento / control programado / sospecha de disfunción / recurrencia de ascitis o sangrado / otra]. Fecha del procedimiento, tipo de stent y estudios Doppler previos disponibles [ ]. Documentar síntomas/indicación clínica y tiempo desde creación/revisión. Modo B, color y Doppler espectral con ajustes adecuados. Identificar vena porta principal de entrada, ramas derecha e izquierda, extremo portal del stent, segmento medio, extremo hepático, vena hepática de salida y cava inferior. Obtener espectros y velocidades con corrección angular ≤60° y paralela al flujo en cada segmento intrastent y vasos de entrada/salida; registrar posición, respiración, ángulo, calidad y limitaciones. Comparar con basal y estudios previos utilizando sitios de muestra equivalentes. Evaluar también parénquima hepático, ascitis, trombosis portal y colaterales relevantes.",
+        "placeholder": "Indicación [basal posprocedimiento / control / sospecha de disfunción / recurrencia de ascitis o sangrado]. Fecha/tipo de TIPS y estudios previos [ ]. Registrar síntomas, tiempo desde creación/revisión, posición del paciente y condiciones respiratorias. Modo B, color y espectral. Identificar porta principal, ramas derecha/izquierda, extremo portal, segmento medio y extremo hepático del stent, vena hepática de salida y VCI. Obtener PSV y dirección de flujo en los mismos sitios anatómicos en cada control, con ángulo ≤60° paralelo al flujo; registrar ajustes, posición, respiración, calidad y limitaciones. Comparar con estudio basal y previos en puntos equivalentes. Evaluar parénquima, ascitis, trombosis portal y colaterales.",
         "order": 0
       },
       {
@@ -3225,7 +3225,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "TIPS: visualización [completa/parcial/no valorable], permeabilidad [ ]; defectos de llenado, aliasing, turbulencia o cambios focales [ ]. Flujo y PSV en extremo portal [ ], segmento medio [ ], extremo hepático [ ]; gradientes de velocidad entre segmentos [solo si calculados y comparables]. Vena porta aferente: permeabilidad, dirección y velocidad [ ]; ramas derecha/izquierda: dirección de flujo [ ]. Vena hepática de salida y cava: permeabilidad y espectro [ ]. Trombosis portal asociada, extensión a ramas/vena esplénica/mesentérica [ ]; colaterales [ ]; ascitis [ ]; parénquima hepático [ ]. Comparación con estudio basal/anterior: cambios de velocidad, dirección o morfología [ ]. Documentar limitaciones técnicas y segmentos no interrogables.",
+        "placeholder": "TIPS: visualización [completa/parcial/no valorable], permeabilidad [ ]; defecto de flujo, aliasing, turbulencia o cambio focal [ ]. PSV en extremo portal [ ], medio [ ], extremo hepático [ ]; gradientes entre segmentos solo si calculados con técnica comparable [ ]. Vena porta aferente: permeabilidad, dirección y velocidad [ ]; ramas intrahepáticas: dirección de flujo [ ]. Vena hepática de salida/VCI [ ]. Trombosis portal y extensión [ ]; colaterales [ ]; ascitis [ ]; parénquima [ ]. Comparación con basal y controles previos en mismos puntos [ ]. Limitaciones/segmentos no interrogables [ ]. No asignar disfunción por una velocidad aislada sin correlación morfológica, temporal y clínica.",
         "order": 1
       },
       {
@@ -3233,7 +3233,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TIPS [permeable sin cambio Doppler significativo / hallazgos sospechosos de disfunción / oclusión probable / no concluyente]. Describir localización de alteración y correlación con cambio de velocidad, turbulencia, dirección de flujo portal y comparación temporal. Flujo portal aferente [ ]. Trombosis portal asociada [ ]. No diagnosticar gradiente portosistémico ni presión portal invasiva mediante Doppler; un estudio sin alteraciones no excluye disfunción si persiste sospecha clínica.",
+        "placeholder": "TIPS [permeable sin cambio Doppler significativo / hallazgos sospechosos de disfunción / oclusión probable / no concluyente]. Localización y signos que sustentan la sospecha [ ], cambios respecto a basal [ ], flujo portal aferente [ ], trombosis asociada [ ]. No estimar gradiente portosistémico invasivo ni presión portal a partir de Doppler; un Doppler sin alteraciones no excluye disfunción si persiste sospecha clínica.",
         "order": 2
       },
       {
@@ -3241,14 +3241,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante Doppler sospechoso de disfunción, o recurrencia/persistencia de complicaciones de hipertensión portal (sangrado variceal, ascitis), comunicar al equipo de hepatología/radiología intervencionista y considerar venografía/angiografía con medición del gradiente portosistémico según criterio especializado. No indicar revisión del TIPS por una sola velocidad aislada. El calendario de vigilancia debe seguir el protocolo del equipo tratante; EASL 2025 recomienda Doppler a las 4–6 semanas y luego cada 6 meses o ante sospecha clínica, con individualización según indicación y evolución.",
+        "placeholder": "Ante hallazgos sospechosos o recurrencia/persistencia de sangrado variceal, ascitis u otras complicaciones de hipertensión portal, comunicar al equipo de hepatología/intervencionismo y considerar venografía/angiografía con medición invasiva del gradiente según criterio especializado. EASL 2025 recomienda Doppler a las 4–6 semanas y luego cada 6 meses o ante sospecha clínica; individualizar con indicación y evolución. No indicar revisión por una velocidad aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler de Vigilancia Post-EVAR (Endoprótesis Aórtica Abdominal)",
@@ -3263,7 +3263,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y fecha/tipo de EVAR [ ]; fecha y modalidad del estudio basal/postoperatorio [ ]; comparar con la misma modalidad y método de medición cuando sea posible. Sonda convexa de baja frecuencia; barrido longitudinal y transversal del saco excluido, cuello proximal, zonas de sellado visibles, cuerpo del injerto y ramas ilíacas hasta sus segmentos distales accesibles. Modo B, Doppler color y espectral con ajustes para flujo lento; documentar flujo dentro/fuera del injerto y del saco. Si está disponible y clínicamente indicado, ecografía con contraste (CEUS) para búsqueda/caracterización de endofuga. Registrar calidad técnica, gas, profundidad, calcificación, segmentos y anastomosis no visualizados. La angio-TC postoperatoria temprana (habitualmente dentro de 30 días) evalúa endofuga, solapamiento y longitud de sellado; este dúplex no reemplaza esa evaluación anatómica.",
+        "placeholder": "Indicación, fecha/tipo de EVAR y anatomía del dispositivo [ ]; fecha/modalidad de imagen basal y controles [ ]. Comparar con método equivalente. Sonda convexa; barrido longitudinal/transversal del saco, cuello, zonas de sellado visibles, cuerpo y ramas ilíacas accesibles. Modo B, color/espectral con ajustes para flujo lento; documentar si CEUS se realizó y fases. Medir saco en plano perpendicular al eje aórtico, registrar orientación, convención de bordes (p. ej. externo-externo), diámetro AP/transversal y reproducibilidad. Registrar calidad, gas, profundidad, calcificación y segmentos no valorados. La CTA temprana (dentro de 30 días) evalúa endofuga, solapamiento y longitud de sellado; el dúplex no sustituye esta evaluación anatómica.",
         "order": 0
       },
       {
@@ -3271,7 +3271,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Saco aneurismático excluido: diámetro máximo [ ] × [ ] cm, plano/nivel y método de medición [ ]; comparación con basal [fecha, modalidad, diámetro] y cambio [crecimiento/estable/disminución, mm]. Endofuga: [no identificada / sospechosa / identificada / indeterminada]; localización y patrón de flujo [ ]; momento de llenado si CEUS [ ]; origen probable solo si puede sustentarse: tipo I (sellado proximal/distal), tipo II (ramas colaterales), tipo III (unión/componentes o defecto del injerto), otro/no clasificable [ ]. No asignar tipo definitivo si la ecografía no permite demostrar origen. Injerto principal: posición y segmentos visibles [ ]; ramas derecha/izquierda: permeabilidad [ ], flujo/espectros y velocidades medidas [ ], estenosis/trombosis/kinking sospechado [ ]. Zonas de sellado y solapamiento: evaluables [sí/no]; longitud anatómica [no valorable por ecografía si corresponde]. Colecciones, pseudoaneurisma, fístula o signos indirectos de infección [ ]. Limitaciones [ ].",
+        "placeholder": "Saco excluido: diámetro máximo [ ] × [ ] cm, plano perpendicular al eje, nivel y convención de bordes [ ]; modalidad/método de medición [ ]; comparación con menor diámetro/estudio equivalente [fecha, modalidad, diámetro] y cambio [mm]. Endofuga [no identificada/sospechosa/demostrada/indeterminada], localización y patrón; llenado en CEUS si se realizó [ ]; tipo I (sellado), II (colateral), III (componente/defecto) solo si el origen se demuestra [ ]. Injerto: posición y segmentos visibles [ ]; ramas ilíacas [permeabilidad, flujo, PSV si medido, estenosis/trombosis/kinking]. Sellado/solapamiento [no evaluable por ecografía si corresponde]. Colecciones, pseudoaneurisma, fístula o signos indirectos de infección [ ]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -3279,7 +3279,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Control ecográfico de EVAR [sin endofuga identificable / endofuga sospechosa o demostrada / estudio no concluyente]. Saco aneurismático [disminuye / estable / aumenta] respecto a [estudio comparable], diámetro máximo actual [ ] cm y variación [ ] mm. Ramas del injerto [permeables / con alteración sospechosa / no evaluables]. Hallazgos que requieren caracterización adicional [ ]. La ausencia de endofuga en dúplex no excluye endofuga; la ecografía no valora de forma fiable el solapamiento, longitud de sellado ni toda la geometría del dispositivo.",
+        "placeholder": "Control ecográfico de EVAR [sin endofuga identificable / sospechosa o demostrada / no concluyente]. Saco [disminuye/estable/aumenta] con diámetro actual [ ] y variación [ ] mm, comparado con [modalidad/método/fecha equivalentes]. Ramas [permeables/alteración sospechosa/no evaluables]. Hallazgos que requieren caracterización adicional [ ]. La ausencia de endofuga en dúplex no la excluye; la ecografía no valora con fiabilidad solapamiento, longitud de sellado ni geometría completa del dispositivo.",
         "order": 2
       },
       {
@@ -3287,14 +3287,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se sospecha endofuga, hay crecimiento del saco, alteración de rama, estudio limitado o discordancia clínica, recomendar valoración por cirugía vascular y angio-TC multifásica según función renal/contexto; si la angio-TC está contraindicada, considerar CEUS cuando esté disponible. Endofuga tipo I/III sospechada, deterioro de sellado o crecimiento significativo del saco requieren comunicación prioritaria al equipo vascular. Tipo II con saco estable/en reducción no implica intervención automática: seguimiento y decisión dependen de evolución, guía y equipo tratante. No asignar calendario de vigilancia ni indicar reintervención automáticamente. Esta plantilla se limita a EVAR infrarrenal estándar; EVAR fenestrado/ramificado, chimeneas y dispositivos complejos requieren protocolo individualizado con evaluación de ramas viscerales/renales.",
+        "placeholder": "Si se sospecha endofuga, hay crecimiento del saco, alteración de rama, estudio limitado o discordancia clínica, recomendar valoración vascular y CTA multifásica según función renal/contexto; CEUS puede complementar si CTA contraindicada y está disponible. Endofuga tipo I/III, pérdida de sellado o crecimiento significativo (p. ej. >10 mm respecto al menor diámetro en mediciones comparables) requieren comunicación prioritaria. Seguimiento post-EVAR debe estratificarse con imagen CTA inicial (habitualmente dentro de 30 días) y riesgo/dispositivo según ESVS 2024/SVS; no fijar calendario ni indicar reintervención automáticamente. Esta plantilla es para EVAR infrarrenal estándar; fenestrado/ramificado/chimenea exige protocolo individualizado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "id": "a64f17c2-8b39-4d51-a2e7-8c6f5b4d3e21",
@@ -3309,7 +3309,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [evaluación de maduración / dificultad de canulación / disfunción / bajo flujo / edema / sospecha de isquemia distal asociada al acceso / postintervención]. Confirmar lado, configuración y fecha de creación/revisión. Modo B, color y espectral. Seguir arteria de inflow proximal, anastomosis, segmento arterializado de vena de salida y trayecto accesible hasta drenaje central; valorar venas centrales cuando esté indicado. Medir diámetro interno y profundidad desde piel por segmentos potenciales de punción, longitud utilizable, flujo volumétrico con método/sitio documentados y velocidades en zonas sospechosas. Si hay síntomas de isquemia distal, evaluar circulación arterial distal y perfusión digital; documentar hallazgos basales y con compresión manual breve del acceso solo si está indicada, es segura y se realiza conforme al protocolo específico. La evaluación dirigida puede requerir presiones digitales/índice dedo-brazo y pletismografía con y sin compresión. Registrar calidad y segmentos no visualizados.",
+        "placeholder": "Indicación [maduración / dificultad de canulación / disfunción / bajo flujo / edema / sospecha de isquemia distal / postintervención]. Lado, configuración, fecha de creación/revisión [ ]. Modo B/color/espectral. Seguir inflow, anastomosis, vena arterializada y drenaje accesible; evaluar venas centrales si indicado. Medir diámetro interno perpendicular al eje y profundidad desde piel en segmentos de punción; longitud recta utilizable, tortuosidad, ramas accesorias y flujo volumétrico en segmento recto con sitio/método y mediciones repetidas documentadas. Registrar PSV/relaciones en lesiones sospechosas. Si síntomas de isquemia distal, estudiar arterias distales/perfusión digital; compresión manual solo si indicada y segura, documentando antes/después; presión digital/índice dedo-brazo o pletismografía si disponibles. Limitaciones [ ].",
         "order": 0
       },
       {
@@ -3317,7 +3317,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteria de inflow [permeabilidad, calibre, onda y PSV]; anastomosis [morfología, permeabilidad, PSV y relación si se calcula]; vena de salida arterializada por segmentos [diámetro, profundidad, longitud recta utilizable, tortuosidad, ramas accesorias, trombo, estenosis y velocidades]; flujo volumétrico [mL/min, sitio y método]; drenaje venoso proximal/central [si evaluado]; aneurisma/pseudoaneurisma, hematoma, colección o signos de infección [ ]; perfusión distal, dirección de flujo en arteria distal a la anastomosis (antegrado/bidireccional/retrógrado), ondas y signos de isquemia [ ]; cambios hemodinámicos con compresión del acceso si se realizó [ ]; presión digital/índice dedo-brazo y pletismografía con/sin compresión si disponibles [ ]; comparación con estudios previos [ ].",
+        "placeholder": "Arteria inflow [permeabilidad, calibre, onda, PSV]; anastomosis [morfología, PSV y relación si válida]; vena arterializada por segmentos [diámetro, profundidad, longitud utilizable, tortuosidad, ramas, trombo/estenosis y velocidades]; flujo volumétrico [mL/min, sitio, método y repetibilidad]; drenaje central [si evaluado]; aneurisma/pseudoaneurisma/hematoma/colección/infección [ ]; perfusión distal y dirección de flujo distal [antegrado/bidireccional/retrógrado], onda y signos de isquemia [ ]; respuesta a compresión [si realizada]; presión digital/índice dedo-brazo/pletismografía [si disponibles]; comparación [ ].",
         "order": 1
       },
       {
@@ -3325,7 +3325,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "FAV nativa [permeable / trombosada / con hallazgos de estenosis o disfunción / estudio limitado]. Describir localización y repercusión de cada lesión, cambios de flujo y complicaciones. El flujo retrógrado distal aislado puede ser habitual y no diagnostica isquemia clínica; integrar síntomas, perfusión digital y respuesta a compresión si se evaluó. Para maduración, informar diámetro, profundidad y longitud utilizable por segmentos; no declarar maduración/aptitud de canulación por un único parámetro ni aplicar regla universal. La evaluación anatómica no sustituye la valoración clínica ni el desempeño durante diálisis.",
+        "placeholder": "FAV [permeable / trombosada / con lesión sospechosa / estudio limitado]. Localización y repercusión [ ]. Para maduración, informar diámetro, profundidad, longitud utilizable y flujo volumétrico con método; no declarar maduración/aptitud por un parámetro o regla universal. Flujo retrógrado distal aislado no diagnostica isquemia; integrar síntomas, perfusión digital y respuesta a compresión. No extrapolar un umbral aislado de PSV/flujo.",
         "order": 2
       },
       {
@@ -3333,14 +3333,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen físico, maduración, facilidad de canulación, presiones, flujo de bomba, Kt/V y otros indicadores de diálisis. Según KDOQI, la vigilancia ecográfica rutinaria adicional al seguimiento clínico no tiene beneficio demostrado para mejorar permeabilidad y no debe motivar intervención preventiva aislada. Si existe sospecha de isquemia distal asociada al acceso, completar protocolo dedicado de perfusión de mano y evaluación hemodinámica con/sin compresión; la inversión de flujo distal aislada no justifica intervención. Si existen indicadores clínicos persistentes y lesión concordante, valoración oportuna por equipo de acceso vascular. No indicar angioplastia/revisión por estenosis aislada sin disfunción clínica.",
+        "placeholder": "Correlacionar con examen físico, maduración, canulación, presiones, flujo de bomba y adecuación de diálisis. KDOQI 2019 prioriza monitorización clínica; no recomienda imagen/medición de flujo rutinaria adicional ni angioplastia preemptiva de estenosis sin indicadores clínicos. Si hay signos persistentes de disfunción y lesión concordante, valoración por equipo de acceso. Ante sospecha de isquemia distal, completar protocolo dedicado de perfusión digital/hemodinámica. No intervenir por estenosis anatómica aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "id": "b75a28d3-9c40-4e62-b3f8-9d7e6c5b4a32",
@@ -3355,7 +3355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [disfunción / bajo flujo / presiones anormales / dificultad de canulación / edema / sospecha de trombosis / isquemia distal asociada al acceso / postintervención]. Identificar lado, configuración recta o en asa, material si se conoce, localización de anastomosis arterial y venosa, fecha de creación/revisión y segmentos de punción. Modo B, color y espectral desde arteria de inflow hasta anastomosis arterial, cuerpo protésico completo, anastomosis venosa y vena de outflow; explorar venas centrales cuando proceda. Si hay síntomas de isquemia distal, añadir evaluación arterial distal y perfusión digital; registrar mediciones basales y con compresión manual breve del injerto solo si está indicada y es segura. Medir flujo volumétrico con sitio/método, velocidades y relación en lesiones sospechosas; documentar limitaciones.",
+        "placeholder": "Indicación [disfunción / bajo flujo / presiones anormales / dificultad de canulación / edema / trombosis / isquemia distal / postintervención]. Identificar lado, configuración recta/en asa, material, anastomosis arterial y venosa, fecha de creación/revisión y zonas de punción. Modo B/color/espectral desde inflow, anastomosis arterial, cuerpo protésico completo, anastomosis venosa y outflow; venas centrales si procede. Medir diámetro del injerto y vena de salida, velocidades/relaciones en lesiones y flujo volumétrico con sitio/método si indicado. Si isquemia distal, evaluar arteria distal y perfusión digital; compresión manual breve solo si indicada y segura. Registrar limitaciones.",
         "order": 0
       },
       {
@@ -3363,7 +3363,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Arteria de inflow proximal [ ]; anastomosis arterial [ ]; cuerpo del injerto por segmentos [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/aneurisma, seroma/infección]; anastomosis venosa [ ]; vena de outflow y drenaje central [si evaluado]; PSV y relación de velocidades en lesión y segmentos de referencia [ ]; flujo volumétrico [mL/min, método/sitio]; circulación distal, dirección de flujo distal a la anastomosis, ondas y signos de isquemia [ ]; cambios con compresión del acceso [si realizada]; presión digital/índice dedo-brazo y pletismografía con/sin compresión [si disponibles]; comparación temporal [ ]. Distinguir lesión de anastomosis venosa, arterial o intraprotésica.",
+        "placeholder": "Arteria inflow [ ]; anastomosis arterial [ ]; cuerpo protésico por segmentos [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/aneurisma, seroma/infección]; anastomosis venosa [ ]; vena outflow/drenaje central [ ]; PSV y relación de velocidades en lesión y referencia [ ]; flujo volumétrico [si medido, método/sitio]; circulación distal/perfusión y respuesta a compresión [si evaluadas]; presión digital/índice dedo-brazo/pletismografía [si disponibles]; comparación [ ]. Distinguir lesión arterial, intraprotésica, anastomótica venosa o de outflow.",
         "order": 1
       },
       {
@@ -3371,7 +3371,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "AVG [permeable / trombosis parcial o completa / disfunción con lesión localizada / estudio limitado]. Precisar si la alteración está en anastomosis arterial, cuerpo protésico, anastomosis venosa o outflow. Describir repercusión y complicaciones. El flujo retrógrado distal aislado no confirma isquemia clínica; correlacionar con síntomas, perfusión digital y respuesta a compresión. No trasladar criterios hemodinámicos ni distribución típica de estenosis de FAV nativa; no aplicar umbrales universales de PSV o flujo.",
+        "placeholder": "AVG [permeable / trombosis parcial o completa / disfunción con lesión localizada / estudio limitado]. Precisar localización (anastomosis arterial, cuerpo protésico, anastomosis venosa u outflow), repercusión y complicaciones. El flujo retrógrado distal aislado no confirma isquemia clínica. No trasladar criterios hemodinámicos de FAV nativa ni aplicar umbrales universales de PSV/flujo.",
         "order": 2
       },
       {
@@ -3379,14 +3379,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con examen físico y parámetros de diálisis (presión venosa, flujo alcanzable, recirculación, sangrado prolongado, adecuación). KDOQI desaconseja vigilancia rutinaria adicional e intervención preemptiva de estenosis sin indicadores clínicos; la ecografía es complementaria y debe responder a sospecha o disfunción. Si se sospecha isquemia distal asociada al acceso, completar protocolo dedicado de perfusión digital y respuesta hemodinámica a compresión; no inferir síndrome clínico por flujo retrógrado aislado. Si existe disfunción clínica persistente con lesión concordante, valoración por equipo de acceso vascular. No indicar intervención por hallazgo anatómico aislado.",
+        "placeholder": "Correlacionar con examen físico y parámetros de diálisis (presión venosa, flujo alcanzable, recirculación, sangrado prolongado, adecuación). KDOQI 2019 no sugiere vigilancia rutinaria adicional por imagen/flujo/ presión en AVG ni angioplastia preemptiva de estenosis sin indicadores clínicos. La ecografía debe responder a sospecha o disfunción; intervenir solo si indicadores clínicos persistentes concuerdan con lesión. Si se sospecha isquemia distal, completar protocolo de perfusión digital y respuesta a compresión. No indicar intervención por hallazgo anatómico aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "id": "c86b39e4-ad51-4f73-c4a9-0e8f7d6c5b43",
@@ -3401,7 +3401,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [basal posoperatorio / vigilancia / nuevos síntomas / cambio de ABI / sospecha de estenosis o fallo]. Registrar fecha, territorio y configuración del bypass, conducto autólogo (safena u otro), in situ/revertido/no invertido, inflow y outflow, intervenciones previas y estudios comparativos. Dúplex desde arteria de inflow proximal, anastomosis proximal, conducto completo (proximal, medio, distal), anastomosis distal y arteria de outflow. Medir PSV y espectros en segmentos comparables y lesiones; documentar ángulo, ABI por lado si se realiza, presión braquial/tobillo y método; consignar segmentos no visualizados.",
+        "placeholder": "Indicación [basal posoperatorio / vigilancia / nuevos síntomas / caída de ABI / sospecha de estenosis o fallo]. Fecha, configuración, conducto venoso autólogo, inflow/outflow, intervenciones previas y estudios comparativos [ ]. Dúplex desde inflow proximal, anastomosis proximal, conducto completo (proximal/medio/distal), anastomosis distal y outflow. Medir PSV/espectro en segmentos comparables y lesiones, diámetro del conducto cuando útil, relación de velocidades y onda distal. Registrar ángulo, ABI por lado si se realiza, presión braquial/tobillo, método y fecha; segmentos no visualizados.",
         "order": 0
       },
       {
@@ -3409,7 +3409,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Inflow [onda/PSV]; anastomosis proximal [ ]; injerto venoso [trayecto, permeabilidad, diámetro, flujo/espectro por segmentos, PSV y relación de velocidades en lesión]; anastomosis distal [ ]; outflow [ ]; lesión focal [localización, longitud, PSV, relación, onda distal]; bajo flujo o trombosis [ ]; ABI actual [ ] vs basal [ ], fecha/método; perfusión distal [ ]; comparación con dúplex previos [ ]. Documentar conducto alternativo y limitaciones.",
+        "placeholder": "Inflow [onda/PSV]; anastomosis proximal [ ]; injerto venoso [trayecto, permeabilidad, diámetro, flujo/espectro por segmentos, PSV y relación en lesión]; anastomosis distal [ ]; outflow [ ]; lesión [localización, longitud, PSV, relación y onda distal]; bajo flujo/trombosis [ ]; ABI actual [ ] vs basal [ ] (fecha/método); perfusión distal [ ]; comparación con previos [ ]. Documentar limitaciones.",
         "order": 1
       },
       {
@@ -3425,14 +3425,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Para bypass venoso infrainguinal, la guía ACC/AHA 2024 considera razonable ABI y dúplex a 1–3 meses, 6 y 12 meses y luego anual si no hay síntomas nuevos; individualizar con equipo vascular. Nuevos síntomas, caída de ABI o hallazgos preocupantes requieren valoración vascular. No recomendar intervención automática ni extrapolar este calendario al bypass protésico.",
+        "placeholder": "Para bypass infrainguinal autógeno, ACC/AHA 2024 considera razonable ABI y dúplex a 1–3 meses, 6 y 12 meses y luego anual si no hay síntomas; individualizar con equipo vascular. Ante nuevos síntomas, caída de ABI o hallazgo preocupante, valoración vascular. La efectividad de vigilancia rutinaria con ABI/dúplex para bypass protésico es incierta; no extrapolar calendario ni criterios de este protocolo. No recomendar intervención automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "id": "d97c40f5-be62-4085-d8b1-1f9a0e8d7c65",
