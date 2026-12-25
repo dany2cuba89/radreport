@@ -3978,3 +3978,34 @@ def test_tanda_237_sural_saphenous_sis_hycosy_and_microembolic_templates_are_com
     assert "no evalúa permeabilidad tubárica" in sis_text and "día 10" in sis_text
     assert "ausencia de spill aislada no confirma obstrucción" in hycosy_text
     assert "al menos 30 min" in mes_text and "<300 ms" in mes_text and "chirp/moan" in mes_text
+
+
+
+def test_tanda_239_tcd_shunt_implants_soft_tissue_collection_hematoma_and_foreign_body_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6",
+        "e8f90123-4567-4c89-9d01-f2a3b4c5d6e7",
+        "a1d4f6c8-2b30-4e91-8a72-5c6d7e8f9012",
+        "b2e5a7d9-3c41-4f02-9b83-6d7e8f901234",
+        "c3f6b8e0-4d52-4013-ac94-7e8f90123456",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    shunt, implant, abscess, hematoma, foreign_body = [by_id[i] for i in ids]
+    shunt_text = " ".join(section["placeholder"] for section in shunt["sections"]).lower()
+    implant_text = " ".join(section["placeholder"] for section in implant["sections"]).lower()
+    abscess_text = " ".join(section["placeholder"] for section in abscess["sections"]).lower()
+    hematoma_text = " ".join(section["placeholder"] for section in hematoma["sections"]).lower()
+    foreign_text = " ".join(section["placeholder"] for section in foreign_body["sections"]).lower()
+    assert "no diagnosticar pfo anatómico" in shunt_text and "valsalva" in shunt_text
+    assert "5–6 años" in implant_text and "bia-alcl" in implant_text
+    assert "flegmón" in abscess_text and "pseudoaneurisma" in abscess_text
+    assert "ecogenicidad aislada" in hematoma_text and "pseudoaneurisma" in hematoma_text
+    assert "reverberación" in foreign_text and "estructuras nobles" in foreign_text
