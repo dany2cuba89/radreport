@@ -516,6 +516,29 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    portable = by_id["9e0714ba-02d0-41e6-a860-31f881e089d9"]
+    standard = by_id["2b560cb1-85b7-4580-b894-191384164a6b"]
+    lordotic = by_id["ea6ea632-1406-486a-ae9d-b292b58cc07c"]
+    decubitus = by_id["ec099914-9c89-447a-bb51-4f499929b29c"]
+    expiration = by_id["bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710"]
+    telecardiogram = by_id["df77c044-5298-45ed-9732-81caec94c448"]
+
+    assert "no se dispone de proyección lateral" in portable["sections"][0]["placeholder"].lower()
+    assert "pa erecta y lateral" in standard["sections"][0]["placeholder"].lower()
+    assert "lordótica" in lordotic["sections"][0]["placeholder"].lower()
+    decubitus_text = decubitus["sections"][0]["placeholder"].lower()
+    assert "lado sospechoso en posición dependiente" in decubitus_text
+    assert "lado sospechoso hacia arriba" in decubitus_text
+    expiration_text = " ".join(s["placeholder"] for s in expiration["sections"]).lower()
+    assert "atrapamiento aéreo" in expiration_text
+    assert "utilidad limitada" in expiration_text and "no excluye por sí solo aspiración" in expiration_text
+    assert "no incluye una proyección lateral" in telecardiogram["description"].lower()
+    assert "no incluir ni asumir proyección lateral" in telecardiogram["sections"][0]["placeholder"].lower()
+
+
 def test_tanda_115_abdominal_radiography_projection_protocols_remain_distinct():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     supine = by_id["f8887bce-2bc5-4740-8de2-f27a5fe3f3c1"]
