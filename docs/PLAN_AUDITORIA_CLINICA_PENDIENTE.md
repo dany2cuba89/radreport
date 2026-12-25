@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 141 (revisión de terapias radionúclidas y radioembolización).
+Última actualización: Tanda 142 (cardiología nuclear: perfusión, MUGA, ATTR y viabilidad).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -139,6 +139,7 @@ El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 15
 - Tanda 97: se limitan las conclusiones de TC convencional de cráneo a su fase real y se eliminan afirmaciones no sustentadas en TC de columna y RM prostática.
 - Tanda 97 (metadatos heredados): se sincronizaron campos JSON `defaults` en CR/DX, pero la inspección del flujo real confirmó que no forman parte de `TemplateResponse` ni del editor de informes. El editor usa `sections[].default_text` para contenido inicial (vacío en el catálogo) y `sections[].placeholder` como guía visible. Se retiraron las pruebas que confundían el metadato legado con el contenido efectivo del informe; no se atribuye a este ajuste un cambio funcional de los informes.
 
+- Tanda 142: se refuerza la jerarquía TTE/CMR/MUGA para vigilancia cardio-oncológica; se añaden regresiones para perfusión 1/2 días, MUGA, ATTR con SPECT/cribado monoclonal y viabilidad perfusión/FDG.
 - Tanda 141: revisión de terapias con ¹³¹I, ¹⁷⁷Lu-DOTATATE, ²²³Ra y radioembolización ⁹⁰Y; se mantienen separados rastreo diagnóstico, terapia, mapeo MAA, administración y verificación postratamiento. Se refuerza PRRT con última dosis de análogos de somatostatina y radioprotección de fluidos/excretas.
 
 ## Revisión crítica posterior al inventario
