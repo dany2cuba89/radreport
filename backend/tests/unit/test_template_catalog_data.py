@@ -531,6 +531,25 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ischemic = by_id["f1a0c002-0001-4000-8000-000000000001"]
+    stress = by_id["f1a0c002-0001-4000-8000-000000000002"]
+    myocarditis = by_id["f1a0c002-0001-4000-8000-000000000003"]
+    cardiomyopathy = by_id["f1a0c002-0001-4000-8000-000000000004"]
+    congenital = by_id["f1a0c002-0001-4000-8000-000000000005"]
+
+    assert "viabilidad" in ischemic["name"].lower()
+    assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
+    assert "perfusión miocárdica de estrés" in stress["name"].lower()
+    assert "perfusión de primer paso durante estrés" in stress["sections"][0]["placeholder"].lower()
+    assert "criterios revisados" in myocarditis["sections"][2]["placeholder"].lower()
+    assert "al menos un marcador t1-based y uno t2-based" in myocarditis["defaults"]["Técnica"]["text"].lower()
+    assert "no establece etiología genética" in cardiomyopathy["sections"][2]["placeholder"].lower()
+    assert "no calcular qp/qs" in congenital["sections"][1]["placeholder"].lower()
+
+
 def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
     postoperative = by_id["a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6"]
