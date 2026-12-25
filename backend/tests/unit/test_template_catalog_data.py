@@ -770,6 +770,8 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     myocarditis = by_id["f1a0c002-0001-4000-8000-000000000003"]
     cardiomyopathy = by_id["f1a0c002-0001-4000-8000-000000000004"]
     congenital = by_id["f1a0c002-0001-4000-8000-000000000005"]
+    hcm = by_id["f1a0c002-0004-4000-8000-000000000001"]
+    arvc = by_id["f1a0c002-0004-4000-8000-000000000002"]
 
     assert "viabilidad" in ischemic["name"].lower()
     assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
@@ -799,6 +801,21 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "menor especificidad" in myocarditis_impression
     assert "no establece etiología genética" in cardiomyopathy["sections"][2]["placeholder"].lower()
     assert "no calcular qp/qs" in congenital["sections"][1]["placeholder"].lower()
+    assert "miocardiopatía hipertrófica" in hcm["name"].lower()
+    hcm_text = " ".join(s["placeholder"] for s in hcm["sections"]).lower()
+    assert "espesor máximo telediastólico por segmento" in hcm_text
+    assert "sam/contacto septal/lvot" in hcm_text
+    assert "aneurisma apical" in hcm_text and "no atribuir etiología" in hcm_text
+    assert "miocardiopatía arritmogénica" in arvc["name"].lower()
+    arvc_text = " ".join(s["placeholder"] for s in arvc["sections"]).lower()
+    assert "acinesia/discinesia/abombamiento" in arvc_text
+    assert "tracto de entrada, cuerpo, infundíbulo, ápex" in arvc_text
+    assert "grasa miocárdica" in arvc_text and "no es criterio aislado" in arvc_text
+    assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
+    congenital_flow = congenital["sections"][0]["placeholder"].lower()
+    assert "venc" in congenital_flow and "corrección de fondo" in congenital_flow
+    assert "flujo neto/anterógrado/retrógrado" in congenital_flow
+    assert "shunts múltiples" in congenital_flow
 
 
 def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated():
