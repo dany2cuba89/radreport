@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 138 (consolidación de ecografía renal/vesical y medición prostática opcional).
+Última actualización: Tanda 139 (diferenciación de TC craneal sin contraste, postcontraste y doble fase).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 420 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 421 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 139: se diferencian explícitamente TC craneal sin contraste, postcontraste IV de fase única y adquisición simple+postcontraste. Se renombra la plantilla postcontraste para evitar que se interprete como doble fase. Las dos variantes contrastadas quedan limitadas a indicaciones seleccionadas; no se presentan como estudio rutinario inicial de trauma/ictus. Cotejo con ACR–ASNR–SPR CT Head Practice Parameter y ACR Appropriateness Criteria. Sin cambio de conteo.
+
 
 - Tanda 138: se consolida la duplicidad de ecografía renal y vesical con/sin medición prostática transabdominal. Una sola plantilla cubre el tracto urinario; la próstata se añade solo si se solicita y se visualiza. Se mantiene separado el estudio prostático transrectal dedicado y la biopsia. Cotejo con AIUM 2026 abdomen/retroperitoneo y AIUM 2025 prostate parameter. -1 plantilla US.
 
