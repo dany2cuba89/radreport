@@ -2521,3 +2521,32 @@ def test_tanda_194_pelvic_skullbase_sinus_urographic_and_chestwall_ct_are_distin
     assert "no indicar imagen para rinosinusitis aguda no complicada" in sinus
     assert "estratificada por riesgo" in uro and "cistoscopia" in uro
     assert "reconstrucción 3d solo si aporta" in chestwall
+
+def test_tanda_195_trauma_screening_incidental_nodule_hrct_and_routine_chest_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "67323a6b-6fc2-483b-8174-d6966cff554d",
+        "09ec57ae-3d1c-4035-b992-0630996ca8f1",
+        "3828ab9d-5ef6-4bc7-b133-d49928c88fbc",
+        "007085d3-2add-451e-b107-53f2939a2814",
+        "8427e723-1925-4a85-aad6-5ed42a56ad34",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    screening = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    incidental = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    hrct = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    routine = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no concluir ausencia de lesión vascular" in trauma
+    assert "lung-rads v2026" in screening and "cribado" in screening
+    assert "fleischner 2017" in incidental and "no asignar lung-rads" in incidental
+    assert "atrapamiento aéreo" in hrct and "series no adquiridas" in hrct
+    assert "no es estudio de cribado de baja dosis" in routine and "hrct" in routine
