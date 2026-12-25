@@ -139,19 +139,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía simple de abdomen en decúbito supino AP; campo anatómico [ ]; indicación [ ]; calidad/exposición y limitaciones [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes."
+        "text": "Distribución del gas intestinal y calibre de asas; carga fecal; sombras de partes blandas/órganos; calcificaciones radiopacas y estructuras óseas. Buscar signos indirectos de obstrucción. La vista supina aislada no excluye neumoperitoneo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]"
+        "text": "Abdomen supino: [patrón no obstructivo / dilatación de intestino delgado/grueso / carga fecal / calcificación / hallazgo no específico]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha."
+        "text": "Si sospecha de obstrucción, perforación o patología aguda, completar con proyecciones apropiadas o TC según escenario clínico."
       }
     },
     "sections": [
@@ -160,7 +160,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía simple de abdomen en decúbito supino AP; campo anatómico [ ]; indicación [ ]; calidad/exposición y limitaciones [ ].",
         "order": 0
       },
       {
@@ -168,7 +168,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes.",
+        "placeholder": "Distribución del gas intestinal y calibre de asas; carga fecal; sombras de partes blandas/órganos; calcificaciones radiopacas y estructuras óseas. Buscar signos indirectos de obstrucción. La vista supina aislada no excluye neumoperitoneo.",
         "order": 1
       },
       {
@@ -176,7 +176,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]",
+        "placeholder": "Abdomen supino: [patrón no obstructivo / dilatación de intestino delgado/grueso / carga fecal / calcificación / hallazgo no específico].",
         "order": 2
       },
       {
@@ -184,7 +184,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha.",
+        "placeholder": "Si sospecha de obstrucción, perforación o patología aguda, completar con proyecciones apropiadas o TC según escenario clínico.",
         "order": 3
       }
     ],
@@ -204,19 +204,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de abdomen en bipedestación [o sentado si no puede]; incluir hemidiafragmas cuando se investiga aire libre; haz horizontal; indicación [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes."
+        "text": "Niveles hidroaéreos y distribución; dilatación de asas; aire libre subdiafragmático si incluido; patrón de gas y hallazgos asociados. Registrar si no fue posible la posición erecta o no se incluyeron hemidiafragmas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]"
+        "text": "Abdomen erecto: [sin niveles patológicos visibles / niveles hidroaéreos múltiples / aire libre subdiafragmático / dilatación / limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha."
+        "text": "Correlacionar con vista supina; TC si sospecha de obstrucción, perforación o causa no aclarada."
       }
     },
     "sections": [
@@ -225,7 +225,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de abdomen en bipedestación [o sentado si no puede]; incluir hemidiafragmas cuando se investiga aire libre; haz horizontal; indicación [ ].",
         "order": 0
       },
       {
@@ -233,7 +233,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes.",
+        "placeholder": "Niveles hidroaéreos y distribución; dilatación de asas; aire libre subdiafragmático si incluido; patrón de gas y hallazgos asociados. Registrar si no fue posible la posición erecta o no se incluyeron hemidiafragmas.",
         "order": 1
       },
       {
@@ -241,7 +241,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]",
+        "placeholder": "Abdomen erecto: [sin niveles patológicos visibles / niveles hidroaéreos múltiples / aire libre subdiafragmático / dilatación / limitado].",
         "order": 2
       },
       {
@@ -249,7 +249,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha.",
+        "placeholder": "Correlacionar con vista supina; TC si sospecha de obstrucción, perforación o causa no aclarada.",
         "order": 3
       }
     ],
@@ -269,19 +269,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Serie abdominal: proyecciones [supino + erecto / supino + decúbito lateral izquierdo con haz horizontal]; incluir diafragmas si se busca neumoperitoneo; indicación [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes."
+        "text": "Integrar patrón de gas, calibre y distribución de asas en supino con niveles hidroaéreos y aire libre en la proyección con haz horizontal. Carga fecal, calcificaciones y partes blandas; señalar limitaciones y segmentos no evaluables."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]"
+        "text": "Serie abdominal: [patrón no obstructivo / sospecha de obstrucción / neumoperitoneo / hallazgo específico / no concluyente]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha."
+        "text": "TC según sospecha clínica y hallazgos. No interpretar una serie normal como exclusión de obstrucción temprana o perforación pequeña."
       }
     },
     "sections": [
@@ -290,7 +290,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Serie abdominal: proyecciones [supino + erecto / supino + decúbito lateral izquierdo con haz horizontal]; incluir diafragmas si se busca neumoperitoneo; indicación [ ].",
         "order": 0
       },
       {
@@ -298,7 +298,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes.",
+        "placeholder": "Integrar patrón de gas, calibre y distribución de asas en supino con niveles hidroaéreos y aire libre en la proyección con haz horizontal. Carga fecal, calcificaciones y partes blandas; señalar limitaciones y segmentos no evaluables.",
         "order": 1
       },
       {
@@ -306,7 +306,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]",
+        "placeholder": "Serie abdominal: [patrón no obstructivo / sospecha de obstrucción / neumoperitoneo / hallazgo específico / no concluyente].",
         "order": 2
       },
       {
@@ -314,7 +314,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha.",
+        "placeholder": "TC según sospecha clínica y hallazgos. No interpretar una serie normal como exclusión de obstrucción temprana o perforación pequeña.",
         "order": 3
       }
     ],
@@ -334,19 +334,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Serie abdominal pediátrica para sospecha de obstrucción [ ]; proyecciones adaptadas [supino/erecto/decúbito lateral con haz horizontal]; incluir diafragmas cuando se busque aire libre; edad y contexto clínico [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes."
+        "text": "Distribución de gas desde estómago hasta recto; calibre de asas por segmentos; niveles hidroaéreos; patrón de gas distal; neumatosis, gas portal, neumoperitoneo o masa si visibles. Considerar edad y estado posnatal; documentar proyecciones y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]"
+        "text": "Abdomen pediátrico: [sin patrón obstructivo evidente / dilatación de intestino delgado / dilatación colónica / patrón distal paucigásico / neumatosis / aire libre / limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha."
+        "text": "Ecografía o estudio contrastado/TC según sospecha y protocolo pediátrico; comunicar de inmediato hallazgos de perforación, isquemia o enterocolitis necrosante."
       }
     },
     "sections": [
@@ -355,7 +355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Serie abdominal pediátrica para sospecha de obstrucción [ ]; proyecciones adaptadas [supino/erecto/decúbito lateral con haz horizontal]; incluir diafragmas cuando se busque aire libre; edad y contexto clínico [ ].",
         "order": 0
       },
       {
@@ -363,7 +363,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes.",
+        "placeholder": "Distribución de gas desde estómago hasta recto; calibre de asas por segmentos; niveles hidroaéreos; patrón de gas distal; neumatosis, gas portal, neumoperitoneo o masa si visibles. Considerar edad y estado posnatal; documentar proyecciones y limitaciones.",
         "order": 1
       },
       {
@@ -371,7 +371,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]",
+        "placeholder": "Abdomen pediátrico: [sin patrón obstructivo evidente / dilatación de intestino delgado / dilatación colónica / patrón distal paucigásico / neumatosis / aire libre / limitado].",
         "order": 2
       },
       {
@@ -379,7 +379,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha.",
+        "placeholder": "Ecografía o estudio contrastado/TC según sospecha y protocolo pediátrico; comunicar de inmediato hallazgos de perforación, isquemia o enterocolitis necrosante.",
         "order": 3
       }
     ],
@@ -399,19 +399,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía KUB en decúbito supino AP; incluir siluetas renales, trayecto ureteral y vejiga cuando sea posible; preparación [ ]; indicación [litiasis conocida/seguimiento/otra]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes."
+        "text": "Calcificaciones radiopacas proyectadas sobre riñones, trayectos ureterales y vejiga: número, tamaño y localización; comparación con estudio previo; superposición fecal/ósea y limitaciones. La radiografía no detecta cálculos radiolúcidos ni excluye litiasis."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]"
+        "text": "KUB: [cálculo radiopaco identificado en... / sin cálculo radiopaco visible / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha."
+        "text": "Ecografía o TC sin contraste según sospecha y escenario clínico; correlacionar con síntomas y estudios previos."
       }
     },
     "sections": [
@@ -420,7 +420,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía KUB en decúbito supino AP; incluir siluetas renales, trayecto ureteral y vejiga cuando sea posible; preparación [ ]; indicación [litiasis conocida/seguimiento/otra].",
         "order": 0
       },
       {
@@ -428,7 +428,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel hidroaéreo gástrico visible. Marco colónico distribuido. Sin neumoperitoneo. Sin niveles hidroaéreos patológicos. Psoas/riñones: contornos normales. Sin calcificaciones biliares/urinarias evidentes.",
+        "placeholder": "Calcificaciones radiopacas proyectadas sobre riñones, trayectos ureterales y vejiga: número, tamaño y localización; comparación con estudio previo; superposición fecal/ósea y limitaciones. La radiografía no detecta cálculos radiolúcidos ni excluye litiasis.",
         "order": 1
       },
       {
@@ -436,7 +436,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Abdomen simple: [Normal / Íleo / Obstrucción / Neumoperitoneo / Calcificaciones / Litiasis]",
+        "placeholder": "KUB: [cálculo radiopaco identificado en... / sin cálculo radiopaco visible / estudio limitado].",
         "order": 2
       },
       {
@@ -444,7 +444,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC abdomen / Ecografía / Serie GI alta/baja según sospecha.",
+        "placeholder": "Ecografía o TC sin contraste según sospecha y escenario clínico; correlacionar con síntomas y estudios previos.",
         "order": 3
       }
     ],
@@ -2475,23 +2475,23 @@
     "id": "a8d26dd9-61cb-4d75-8252-dca508094df5",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Plantilla estándar para Telerradiografía Cefalométrica (Ortodoncia / Cirugía Ortognática)",
+    "description": "Telerradiografía cefalométrica para análisis dentoesquelético y planificación ortodóncica/ortognática.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Telerradiografía cefalométrica [lateral/PA] en cefalostato; posición natural de cabeza [ ]; dientes en oclusión céntrica [sí/no]; labios en reposo [sí/no]; magnificación/calibración [ ]; análisis solicitado [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Foramen magnum: amplitud normal. Cóndilos occipitales: simétricos. Atlas (C1): arcos íntegros. Espacio atlanto-axial: <3mm (adulto) / <5mm (niño). Sin basilar invagination / asimilación occipital / os odontoideum."
+        "text": "Relación maxilomandibular y base craneal; maxila [SNA si medido]; mandíbula [SNB si medido]; discrepancia sagital [ANB/Wits si medidos]; patrón vertical [plano mandibular/ángulos si medidos]; relación incisiva [inclinación/protrusión si medida]; tejidos blandos [perfil nasolabial/labial si evaluado]. Identificar puntos anatómicos no definibles, asimetría/proyección y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Unión cráneo-encefálica: [Normal / Chiari / Basilar invagination / Os odontoideum / Inestabilidad C1-C2]"
+        "text": "Cefalometría: [patrón esquelético clase I/II/III / componente vertical / relación dentoalveolar / perfil de tejidos blandos], según mediciones realmente efectuadas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "RMN craneocervical gold standard. TAC 3D anomalía ósea. Neurocirugía compresión bulbar."
+        "text": "Interpretar con evaluación clínica y ortodóncica/maxilofacial. No inferir crecimiento futuro ni indicar tratamiento a partir de una radiografía aislada; evitar mediciones no solicitadas/no trazadas."
       }
     },
     "sections": [
@@ -2500,7 +2500,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Telerradiografía cefalométrica [lateral/PA] en cefalostato; posición natural de cabeza [ ]; dientes en oclusión céntrica [sí/no]; labios en reposo [sí/no]; magnificación/calibración [ ]; análisis solicitado [ ].",
         "order": 0
       },
       {
@@ -2508,7 +2508,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Foramen magnum: amplitud normal. Cóndilos occipitales: simétricos. Atlas (C1): arcos íntegros. Espacio atlanto-axial: <3mm (adulto) / <5mm (niño). Sin basilar invagination / asimilación occipital / os odontoideum.",
+        "placeholder": "Relación maxilomandibular y base craneal; maxila [SNA si medido]; mandíbula [SNB si medido]; discrepancia sagital [ANB/Wits si medidos]; patrón vertical [plano mandibular/ángulos si medidos]; relación incisiva [inclinación/protrusión si medida]; tejidos blandos [perfil nasolabial/labial si evaluado]. Identificar puntos anatómicos no definibles, asimetría/proyección y limitaciones.",
         "order": 1
       },
       {
@@ -2516,7 +2516,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Unión cráneo-encefálica: [Normal / Chiari / Basilar invagination / Os odontoideum / Inestabilidad C1-C2]",
+        "placeholder": "Cefalometría: [patrón esquelético clase I/II/III / componente vertical / relación dentoalveolar / perfil de tejidos blandos], según mediciones realmente efectuadas.",
         "order": 2
       },
       {
@@ -2524,7 +2524,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN craneocervical gold standard. TAC 3D anomalía ósea. Neurocirugía compresión bulbar.",
+        "placeholder": "Interpretar con evaluación clínica y ortodóncica/maxilofacial. No inferir crecimiento futuro ni indicar tratamiento a partir de una radiografía aislada; evitar mediciones no solicitadas/no trazadas.",
         "order": 3
       }
     ],
@@ -2540,23 +2540,23 @@
     "id": "64e71b27-0f8a-4c4b-bf8b-396440500975",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Plantilla estándar para Telerradiografía de Cráneo (Cefalometría)",
+    "description": "Telerradiografía lateral de cráneo para evaluación cefalométrica dentofacial.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Telerradiografía lateral de cráneo en cefalostato; posición natural de cabeza [ ]; oclusión [ ]; labios [reposo/sonrisa]; escala/calibración [ ]; análisis cefalométrico [método]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Foramen magnum: amplitud normal. Cóndilos occipitales: simétricos. Atlas (C1): arcos íntegros. Espacio atlanto-axial: <3mm (adulto) / <5mm (niño). Sin basilar invagination / asimilación occipital / os odontoideum."
+        "text": "Base craneal y puntos cefalométricos visibles; maxila y mandíbula en relación sagital/vertical; incisivos superiores e inferiores; plano oclusal; tejidos blandos faciales si incluidos. Registrar medidas/ángulos solo si se trazaron; anotar superposición, rotación, asimetría y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Unión cráneo-encefálica: [Normal / Chiari / Basilar invagination / Os odontoideum / Inestabilidad C1-C2]"
+        "text": "Cefalometría lateral: [relación maxilomandibular / patrón vertical / relación dentoalveolar / tejidos blandos], de acuerdo con el análisis realizado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "RMN craneocervical gold standard. TAC 3D anomalía ósea. Neurocirugía compresión bulbar."
+        "text": "Correlacionar con examen clínico y plan ortodóncico. La cefalometría es una herramienta selectiva, no un examen de cribado universal ni sustituto de imágenes específicas para patología."
       }
     },
     "sections": [
@@ -2565,7 +2565,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Telerradiografía lateral de cráneo en cefalostato; posición natural de cabeza [ ]; oclusión [ ]; labios [reposo/sonrisa]; escala/calibración [ ]; análisis cefalométrico [método].",
         "order": 0
       },
       {
@@ -2573,7 +2573,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Foramen magnum: amplitud normal. Cóndilos occipitales: simétricos. Atlas (C1): arcos íntegros. Espacio atlanto-axial: <3mm (adulto) / <5mm (niño). Sin basilar invagination / asimilación occipital / os odontoideum.",
+        "placeholder": "Base craneal y puntos cefalométricos visibles; maxila y mandíbula en relación sagital/vertical; incisivos superiores e inferiores; plano oclusal; tejidos blandos faciales si incluidos. Registrar medidas/ángulos solo si se trazaron; anotar superposición, rotación, asimetría y limitaciones.",
         "order": 1
       },
       {
@@ -2581,7 +2581,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Unión cráneo-encefálica: [Normal / Chiari / Basilar invagination / Os odontoideum / Inestabilidad C1-C2]",
+        "placeholder": "Cefalometría lateral: [relación maxilomandibular / patrón vertical / relación dentoalveolar / tejidos blandos], de acuerdo con el análisis realizado.",
         "order": 2
       },
       {
@@ -2589,7 +2589,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN craneocervical gold standard. TAC 3D anomalía ósea. Neurocirugía compresión bulbar.",
+        "placeholder": "Correlacionar con examen clínico y plan ortodóncico. La cefalometría es una herramienta selectiva, no un examen de cribado universal ni sustituto de imágenes específicas para patología.",
         "order": 3
       }
     ],
@@ -2605,23 +2605,23 @@
     "id": "c7bd9950-bda5-427f-ad91-cef39ef77c74",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Proyección específica unión cráneo-cervical",
+    "description": "Radiografías dirigidas de la unión craneocervical; evaluación ósea/alineación, sin sustituir TC o RM.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografías dirigidas de unión craneocervical [AP/lateral/transoral u oblicuas según indicación]; posición y cooperación [ ]; vistas obtenidas [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Foramen magnum: amplitud normal. Cóndilos occipitales: simétricos. Atlas (C1): arcos íntegros. Espacio atlanto-axial: <3mm (adulto) / <5mm (niño). Sin basilar invagination / asimilación occipital / os odontoideum."
+        "text": "Occipital y foramen magno visibles; cóndilos occipitales; masas laterales de C1; odontoides y cuerpo de C2; alineación atlanto-occipital y atlantoaxial; intervalo atlantodental y líneas de referencia solo si medibles en proyección adecuada; fractura, asimilación, os odontoideum o anomalía ósea [ ]. Señalar limitación por superposición/posicionamiento."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Unión cráneo-encefálica: [Normal / Chiari / Basilar invagination / Os odontoideum / Inestabilidad C1-C2]"
+        "text": "Unión craneocervical: [alineación conservada / anomalía ósea / sospecha de inestabilidad / estudio limitado]. No diagnosticar malformación de Chiari ni compresión neural mediante radiografía simple."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "RMN craneocervical gold standard. TAC 3D anomalía ósea. Neurocirugía compresión bulbar."
+        "text": "TC para detalle óseo/trauma y RM para médula, fosa posterior, ligamentos y anomalías neurales según indicación."
       }
     },
     "sections": [
@@ -2630,7 +2630,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías dirigidas de unión craneocervical [AP/lateral/transoral u oblicuas según indicación]; posición y cooperación [ ]; vistas obtenidas [ ].",
         "order": 0
       },
       {
@@ -2638,7 +2638,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Foramen magnum: amplitud normal. Cóndilos occipitales: simétricos. Atlas (C1): arcos íntegros. Espacio atlanto-axial: <3mm (adulto) / <5mm (niño). Sin basilar invagination / asimilación occipital / os odontoideum.",
+        "placeholder": "Occipital y foramen magno visibles; cóndilos occipitales; masas laterales de C1; odontoides y cuerpo de C2; alineación atlanto-occipital y atlantoaxial; intervalo atlantodental y líneas de referencia solo si medibles en proyección adecuada; fractura, asimilación, os odontoideum o anomalía ósea [ ]. Señalar limitación por superposición/posicionamiento.",
         "order": 1
       },
       {
@@ -2646,7 +2646,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Unión cráneo-encefálica: [Normal / Chiari / Basilar invagination / Os odontoideum / Inestabilidad C1-C2]",
+        "placeholder": "Unión craneocervical: [alineación conservada / anomalía ósea / sospecha de inestabilidad / estudio limitado]. No diagnosticar malformación de Chiari ni compresión neural mediante radiografía simple.",
         "order": 2
       },
       {
@@ -2654,7 +2654,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "RMN craneocervical gold standard. TAC 3D anomalía ósea. Neurocirugía compresión bulbar.",
+        "placeholder": "TC para detalle óseo/trauma y RM para médula, fosa posterior, ligamentos y anomalías neurales según indicación.",
         "order": 3
       }
     ],
@@ -2990,28 +2990,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Densitometría Ósea Ultrasónica (Calcáneo / Tibia)",
+    "name": "Densitometría Ósea Ultrasónica Cuantitativa de Calcáneo",
     "modality": "CR",
     "id": "f5833a4e-0039-466f-b9e6-8ca63e95fd91",
-    "body_part": "DENSITOMETRÍA",
+    "body_part": "CALCÁNEO",
     "version": "1.0",
-    "description": "Plantilla estándar para Densitometría Ósea Ultrasónica (Calcáneo / Tibia)",
+    "description": "Evaluación cuantitativa por ultrasonido del calcáneo mediante parámetros propios del dispositivo; no es DXA.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Equipo/fabricante/modelo/software [ ]; sitio [calcáneo derecho/izquierdo]; técnica de acoplamiento/posicionamiento [ ]; control de calidad [ ]; parámetros informados por el dispositivo [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Región(es) medida(s): [Columna lumbar L1-L4 / Cadera total / Cuello femoral / Radio distal / Cuerpo total]. BMD: [X] g/cm². T-score: [X] DE. Z-score: [Y] DE. Clasificación OMS: [Normal (T ≥ -1) / Osteopenia (-2.5 < T < -1) / Osteoporosis (T ≤ -2.5) / Osteoporosis establecida (T ≤ -2.5 + fractura)]. FRAX (si > 40 años): Riesgo 10 años fractura mayor [X]%, cadera [Y]%. Cambio vs estudio previo: [estable / pérdida significativa (> LSC) / ganancia]."
+        "text": "Velocidad del sonido (SOS) [ ]; atenuación ultrasónica de banda ancha (BUA) [ ]; índice de rigidez/índice cuantitativo [ ]; valores absolutos y referencias específicas del equipo [ ]; calidad de medición y limitaciones [ ]. No introducir BMD DXA ni aplicar T-score/criterios OMS salvo equivalencia diagnóstica validada para el dispositivo y sitio."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "DEXA: [Normal / Osteopenia / Osteoporosis] - T-score [X]"
+        "text": "Ultrasonido cuantitativo de calcáneo: [resultado según referencia específica del dispositivo / probabilidad de fractura estimada si el equipo la valida]. No etiquetar osteoporosis por T-score QUS ni equiparar resultado con DXA central."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Suplementación Ca/Vit D. Bifosfonatos / Denosumab / Teriparatida / Romosozumab si osteoporosis. Control 1-2 años."
+        "text": "Si se requiere diagnóstico densitométrico o decisión terapéutica, considerar DXA central de columna/cadera. QUS de calcáneo no sustituye DXA ni debe utilizarse para monitorizar respuesta al tratamiento."
       }
     },
     "sections": [
@@ -3020,7 +3020,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Equipo/fabricante/modelo/software [ ]; sitio [calcáneo derecho/izquierdo]; técnica de acoplamiento/posicionamiento [ ]; control de calidad [ ]; parámetros informados por el dispositivo [ ].",
         "order": 0
       },
       {
@@ -3028,7 +3028,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Región(es) medida(s): [Columna lumbar L1-L4 / Cadera total / Cuello femoral / Radio distal / Cuerpo total]. BMD: [X] g/cm². T-score: [X] DE. Z-score: [Y] DE. Clasificación OMS: [Normal (T ≥ -1) / Osteopenia (-2.5 < T < -1) / Osteoporosis (T ≤ -2.5) / Osteoporosis establecida (T ≤ -2.5 + fractura)]. FRAX (si > 40 años): Riesgo 10 años fractura mayor [X]%, cadera [Y]%. Cambio vs estudio previo: [estable / pérdida significativa (> LSC) / ganancia].",
+        "placeholder": "Velocidad del sonido (SOS) [ ]; atenuación ultrasónica de banda ancha (BUA) [ ]; índice de rigidez/índice cuantitativo [ ]; valores absolutos y referencias específicas del equipo [ ]; calidad de medición y limitaciones [ ]. No introducir BMD DXA ni aplicar T-score/criterios OMS salvo equivalencia diagnóstica validada para el dispositivo y sitio.",
         "order": 1
       },
       {
@@ -3036,7 +3036,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "DEXA: [Normal / Osteopenia / Osteoporosis] - T-score [X]",
+        "placeholder": "Ultrasonido cuantitativo de calcáneo: [resultado según referencia específica del dispositivo / probabilidad de fractura estimada si el equipo la valida]. No etiquetar osteoporosis por T-score QUS ni equiparar resultado con DXA central.",
         "order": 2
       },
       {
@@ -3044,7 +3044,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Suplementación Ca/Vit D. Bifosfonatos / Denosumab / Teriparatida / Romosozumab si osteoporosis. Control 1-2 años.",
+        "placeholder": "Si se requiere diagnóstico densitométrico o decisión terapéutica, considerar DXA central de columna/cadera. QUS de calcáneo no sustituye DXA ni debe utilizarse para monitorizar respuesta al tratamiento.",
         "order": 3
       }
     ],
@@ -3190,23 +3190,23 @@
     "id": "fffd6534-e808-4224-97a6-2cbfa3e0bfc5",
     "body_part": "ESTERNÓN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Articulación Esternoclavicular",
+    "description": "Radiografía dirigida de articulaciones esternoclaviculares, con proyecciones PA y oblicuas.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de articulaciones esternoclaviculares en PA y oblicuas anteriores bilaterales [RAO/LAO]; posición [erecta/prona]; lado sintomático [ ]; vistas realmente obtenidas [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Esternón con continuidad cortical conservada. Sin fracturas ni lesiones focales. Articulaciones esternoclaviculares y esternocostales regulares."
+        "text": "Articulaciones esternoclaviculares derecha e izquierda: congruencia y simetría; anchura del espacio articular; desplazamiento anterior/posterior; ensanchamiento, estrechamiento, erosiones, esclerosis, osteofitos o fractura; extremos mediales claviculares y manubrio. Limitaciones por superposición."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Articulación esternoclavicular: [Normal / Luxación / Artrosis / Fractura / Lesión lítica]."
+        "text": "Articulaciones esternoclaviculares: [alineación conservada / artrosis / subluxación-luxación sospechada / fractura / lesión ósea / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente."
+        "text": "TC si trauma, sospecha de desplazamiento posterior o anatomía ósea no concluyente; correlación clínica. No inferir estabilidad posterior si la proyección no la demuestra."
       }
     },
     "sections": [
@@ -3215,7 +3215,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de articulaciones esternoclaviculares en PA y oblicuas anteriores bilaterales [RAO/LAO]; posición [erecta/prona]; lado sintomático [ ]; vistas realmente obtenidas [ ].",
         "order": 0
       },
       {
@@ -3223,7 +3223,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Esternón con continuidad cortical conservada. Sin fracturas ni lesiones focales. Articulaciones esternoclaviculares y esternocostales regulares.",
+        "placeholder": "Articulaciones esternoclaviculares derecha e izquierda: congruencia y simetría; anchura del espacio articular; desplazamiento anterior/posterior; ensanchamiento, estrechamiento, erosiones, esclerosis, osteofitos o fractura; extremos mediales claviculares y manubrio. Limitaciones por superposición.",
         "order": 1
       },
       {
@@ -3231,7 +3231,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Articulación esternoclavicular: [Normal / Luxación / Artrosis / Fractura / Lesión lítica].",
+        "placeholder": "Articulaciones esternoclaviculares: [alineación conservada / artrosis / subluxación-luxación sospechada / fractura / lesión ósea / estudio limitado].",
         "order": 2
       },
       {
@@ -3239,7 +3239,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "TC si trauma, sospecha de desplazamiento posterior o anatomía ósea no concluyente; correlación clínica. No inferir estabilidad posterior si la proyección no la demuestra.",
         "order": 3
       }
     ],
@@ -3259,19 +3259,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de esternón en lateral y oblicua [proyecciones obtenidas]; marcador del sitio de dolor/trauma [ ]; limitaciones por superposición [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Esternón con continuidad cortical conservada. Sin fracturas ni lesiones focales. Articulaciones esternoclaviculares y esternocostales regulares."
+        "text": "Manubrio, cuerpo y apófisis xifoides; corticales, alineación y continuidad; fractura/diástasis/lesión focal; articulaciones esternocostales y esternoclaviculares solo si visibles. Partes blandas retroesternales si valorables."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Esternón: [Normal / Fractura / Luxación esternoclavicular / Artrosis / Lesión lítica]."
+        "text": "Esternón: [sin lesión ósea aguda visible / fractura en nivel... / lesión focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente."
+        "text": "TC si sospecha clínica persiste, trauma significativo o lesión retroesternal/mediastínica; correlación clínica."
       }
     },
     "sections": [
@@ -3280,7 +3280,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de esternón en lateral y oblicua [proyecciones obtenidas]; marcador del sitio de dolor/trauma [ ]; limitaciones por superposición [ ].",
         "order": 0
       },
       {
@@ -3288,7 +3288,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Esternón con continuidad cortical conservada. Sin fracturas ni lesiones focales. Articulaciones esternoclaviculares y esternocostales regulares.",
+        "placeholder": "Manubrio, cuerpo y apófisis xifoides; corticales, alineación y continuidad; fractura/diástasis/lesión focal; articulaciones esternocostales y esternoclaviculares solo si visibles. Partes blandas retroesternales si valorables.",
         "order": 1
       },
       {
@@ -3296,7 +3296,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esternón: [Normal / Fractura / Luxación esternoclavicular / Artrosis / Lesión lítica].",
+        "placeholder": "Esternón: [sin lesión ósea aguda visible / fractura en nivel... / lesión focal / estudio limitado].",
         "order": 2
       },
       {
@@ -3304,7 +3304,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica. Estudio complementario (TAC/RMN/ecografía) si hallazgo anormal o sospecha persistente.",
+        "placeholder": "TC si sospecha clínica persiste, trauma significativo o lesión retroesternal/mediastínica; correlación clínica.",
         "order": 3
       }
     ],
@@ -3320,7 +3320,7 @@
     "id": "4f9eb2dc-1e8c-4943-8514-695f4b0f9e6a",
     "body_part": "ESTERNÓN",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Esternón (Lateral y Oblicua)",
+    "description": "Plantilla estándar para Radiografía de Esternón (Lateral y Oblicua) Retirada del selector en Tanda 76: duplicado de radiografía de esternón lateral/oblicua con el mismo contenido. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3373,7 +3373,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -7224,19 +7224,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de tórax en proyección AP lordótica/apical [posición y angulación]; indicación [opacidad apical/lesión de vértice/otra]; calidad y limitaciones [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame]."
+        "text": "Vértices pulmonares y regiones apicales bilaterales; opacidad, nódulo, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparación con estudios previos. No utilizar esta vista aislada para valoración global cardiopulmonar."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]"
+        "text": "Proyección lordótica: [vértices sin opacidad focal / hallazgo apical derecho/izquierdo / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo."
+        "text": "TC de tórax si opacidad apical persiste o se requiere caracterización; integrar con radiografía estándar PA/lateral cuando sea posible."
       }
     },
     "sections": [
@@ -7245,7 +7245,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de tórax en proyección AP lordótica/apical [posición y angulación]; indicación [opacidad apical/lesión de vértice/otra]; calidad y limitaciones [ ].",
         "order": 0
       },
       {
@@ -7253,7 +7253,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame].",
+        "placeholder": "Vértices pulmonares y regiones apicales bilaterales; opacidad, nódulo, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparación con estudios previos. No utilizar esta vista aislada para valoración global cardiopulmonar.",
         "order": 1
       },
       {
@@ -7261,7 +7261,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]",
+        "placeholder": "Proyección lordótica: [vértices sin opacidad focal / hallazgo apical derecho/izquierdo / estudio limitado].",
         "order": 2
       },
       {
@@ -7269,7 +7269,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo.",
+        "placeholder": "TC de tórax si opacidad apical persiste o se requiere caracterización; integrar con radiografía estándar PA/lateral cuando sea posible.",
         "order": 3
       }
     ],
@@ -7289,19 +7289,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; indicación [derrame pleural móvil/neumotórax/otra]; tiempo en posición y limitaciones [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame]."
+        "text": "Pleura dependiente/no dependiente; líquido pleural y movilidad/capa [ ]; aire pleural si visible [ ]; pulmón adyacente y atelectasia [ ]; comparación con posición erecta/supina. Registrar lado y posición exacta."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]"
+        "text": "Decúbito lateral: [derrame libre/móvil / derrame loculado o no móvil / neumotórax / sin hallazgo demostrado / limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo."
+        "text": "Ecografía pleural o TC si cuantificación, loculación o complicación no queda definida. No inferir ausencia de derrame pequeño por una sola vista limitada."
       }
     },
     "sections": [
@@ -7310,7 +7310,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; indicación [derrame pleural móvil/neumotórax/otra]; tiempo en posición y limitaciones [ ].",
         "order": 0
       },
       {
@@ -7318,7 +7318,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame].",
+        "placeholder": "Pleura dependiente/no dependiente; líquido pleural y movilidad/capa [ ]; aire pleural si visible [ ]; pulmón adyacente y atelectasia [ ]; comparación con posición erecta/supina. Registrar lado y posición exacta.",
         "order": 1
       },
       {
@@ -7326,7 +7326,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]",
+        "placeholder": "Decúbito lateral: [derrame libre/móvil / derrame loculado o no móvil / neumotórax / sin hallazgo demostrado / limitado].",
         "order": 2
       },
       {
@@ -7334,7 +7334,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo.",
+        "placeholder": "Ecografía pleural o TC si cuantificación, loculación o complicación no queda definida. No inferir ausencia de derrame pequeño por una sola vista limitada.",
         "order": 3
       }
     ],
@@ -7484,19 +7484,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografías de tórax en inspiración y espiración [PA/AP]; grado de esfuerzo/cooperación [ ]; indicación [neumotórax/atrapamiento aéreo/otra]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame]."
+        "text": "Comparación de volumen pulmonar entre inspiración y espiración; neumotórax visible o cambios de tamaño [ ]; atrapamiento aéreo/asimetría de vaciamiento [ ]; desplazamiento mediastínico si presente; limitaciones técnicas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]"
+        "text": "Estudio inspiratorio/espiratorio: [sin neumotórax visible / neumotórax / atrapamiento aéreo o vaciamiento asimétrico / no concluyente]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo."
+        "text": "Ecografía o TC si persiste sospecha de neumotórax o enfermedad obstructiva y la radiografía no es concluyente."
       }
     },
     "sections": [
@@ -7505,7 +7505,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografías de tórax en inspiración y espiración [PA/AP]; grado de esfuerzo/cooperación [ ]; indicación [neumotórax/atrapamiento aéreo/otra].",
         "order": 0
       },
       {
@@ -7513,7 +7513,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame].",
+        "placeholder": "Comparación de volumen pulmonar entre inspiración y espiración; neumotórax visible o cambios de tamaño [ ]; atrapamiento aéreo/asimetría de vaciamiento [ ]; desplazamiento mediastínico si presente; limitaciones técnicas.",
         "order": 1
       },
       {
@@ -7521,7 +7521,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]",
+        "placeholder": "Estudio inspiratorio/espiratorio: [sin neumotórax visible / neumotórax / atrapamiento aéreo o vaciamiento asimétrico / no concluyente].",
         "order": 2
       },
       {
@@ -7529,7 +7529,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo.",
+        "placeholder": "Ecografía o TC si persiste sospecha de neumotórax o enfermedad obstructiva y la radiografía no es concluyente.",
         "order": 3
       }
     ],
@@ -7540,7 +7540,7 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Telecardiograma / Perfilograma Torácico",
+    "name": "Telecardiograma / Radiografía de Tórax a Distancia Foco-Receptor",
     "modality": "CR",
     "id": "df77c044-5298-45ed-9732-81caec94c448",
     "body_part": "TÓRAX",
@@ -7549,19 +7549,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía PA erecta a distancia foco-receptor larga [distancia si conocida]; inspiración [adecuada/subóptima]; lateral [sí/no]; indicación [ ]; rotación y magnificación [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame]."
+        "text": "Silueta cardiomediastínica y relación cardiotorácica solo en PA adecuada; tamaño y contorno cardíaco; vascularidad pulmonar; campos pulmonares, pleura y diafragmas; perfil lateral si adquirido. No calcular índice cardiotorácico en AP portátil ni con rotación/inspiración insuficiente."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]"
+        "text": "Telecardiograma: [silueta cardiaca dentro de límites / cardiomegalia radiográfica / congestión vascular / otro hallazgo]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo."
+        "text": "Ecocardiografía para cuantificación de función/tamaño de cavidades cuando clínicamente indicada. Correlacionar con proyección, inspiración y estudios previos."
       }
     },
     "sections": [
@@ -7570,7 +7570,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía PA erecta a distancia foco-receptor larga [distancia si conocida]; inspiración [adecuada/subóptima]; lateral [sí/no]; indicación [ ]; rotación y magnificación [ ].",
         "order": 0
       },
       {
@@ -7578,7 +7578,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silueta cardíaca: [normal / cardiomegalia ICT>0.5]. Campos pulmonares: [aerados / infiltrados / consolidaciones / nódulos / derrame]. Mediastino: [normal / ensanchado]. Diafragma: [normal / elevado]. Huesos: [normales / fracturas costales/vertebrales]. Senos costofrénicos: [libres / derrame].",
+        "placeholder": "Silueta cardiomediastínica y relación cardiotorácica solo en PA adecuada; tamaño y contorno cardíaco; vascularidad pulmonar; campos pulmonares, pleura y diafragmas; perfil lateral si adquirido. No calcular índice cardiotorácico en AP portátil ni con rotación/inspiración insuficiente.",
         "order": 1
       },
       {
@@ -7586,7 +7586,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía tórax: [Normal / Cardiomegalia / Neumonía / Derrame / Neumotórax / Fracturas / Nódulo / Mediastino ensanchado]",
+        "placeholder": "Telecardiograma: [silueta cardiaca dentro de límites / cardiomegalia radiográfica / congestión vascular / otro hallazgo].",
         "order": 2
       },
       {
@@ -7594,7 +7594,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TAC tórax / Ecocardiograma / Toracocentesis / Biopsia TAC-guiada según hallazgo.",
+        "placeholder": "Ecocardiografía para cuantificación de función/tamaño de cavidades cuando clínicamente indicada. Correlacionar con proyección, inspiración y estudios previos.",
         "order": 3
       }
     ],
@@ -7935,7 +7935,7 @@
     "id": "613c9789-d86f-4089-98b4-c171d9e1ad69",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Angiografía carotídea (extracraneal/intracraneal)",
+    "description": "Angiografía carotídea (extracraneal/intracraneal) Retirada del selector en Tanda 76: angiografía carotídea genérica duplicada por protocolo selectivo de carótidas con alcance anatómico definido. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -7988,7 +7988,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -8000,7 +8000,7 @@
     "id": "c6b003ea-74b6-478a-8719-cdb4214c5123",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Arteriografía selectiva de miembro",
+    "description": "Arteriografía selectiva de miembro Retirada del selector en Tanda 76: plantilla paraguas de arteriografía de miembro superior/inferior sustituida por protocolos vasculares específicos de cada territorio. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8053,7 +8053,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
