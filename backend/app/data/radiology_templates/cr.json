@@ -70,7 +70,7 @@
     "id": "a4f2514d-2c9f-4b4c-acb7-c61dd72cb897",
     "body_part": "ABDOMEN",
     "version": "1.0",
-    "description": "Abdomen simple en bipedestación y decúbito supino",
+    "description": "Abdomen simple en bipedestación y decúbito supino Retirada del selector en Tanda 81: duplicado de la serie abdominal supino/erecto o decúbito ya cubierta por protocolo dedicado. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -123,7 +123,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -2219,19 +2219,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de cráneo [AP/lateral/otras] para indicación ósea específica [lesión focal/forma craneal/otra]; proyecciones obtenidas [ ]; limitaciones [ ]. No utilizar como estudio de elección para traumatismo craneoencefálico agudo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cráneo sin fracturas visibles. Senos paranasales aerados. Impresión vascular normal."
+        "text": "Bóveda, base y calota según proyección; corticales, suturas, lesiones líticas/escleróticas, deformidad o alteración de mineralización. Senos paranasales solo si incluidos y evaluables. No informar «impresión vascular normal» como descriptor rutinario ni excluir lesión intracraneal."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Cráneo: [Normal / Fractura / Lesión lítica / Hipertensión intracraneal / Calcificaciones patológicas]."
+        "text": "Radiografía de cráneo: [sin lesión ósea visible / hallazgo focal / alteración de sutura o forma / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar clínicamente."
+        "text": "Para trauma craneal, CT según criterios clínicos; para patología intracraneal, RM/CT. La radiografía simple no excluye hemorragia ni lesión cerebral."
       }
     },
     "sections": [
@@ -2240,7 +2240,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de cráneo [AP/lateral/otras] para indicación ósea específica [lesión focal/forma craneal/otra]; proyecciones obtenidas [ ]; limitaciones [ ]. No utilizar como estudio de elección para traumatismo craneoencefálico agudo.",
         "order": 0
       },
       {
@@ -2248,7 +2248,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cráneo sin fracturas visibles. Senos paranasales aerados. Impresión vascular normal.",
+        "placeholder": "Bóveda, base y calota según proyección; corticales, suturas, lesiones líticas/escleróticas, deformidad o alteración de mineralización. Senos paranasales solo si incluidos y evaluables. No informar «impresión vascular normal» como descriptor rutinario ni excluir lesión intracraneal.",
         "order": 1
       },
       {
@@ -2256,7 +2256,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cráneo: [Normal / Fractura / Lesión lítica / Hipertensión intracraneal / Calcificaciones patológicas].",
+        "placeholder": "Radiografía de cráneo: [sin lesión ósea visible / hallazgo focal / alteración de sutura o forma / estudio limitado].",
         "order": 2
       },
       {
@@ -2264,7 +2264,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar clínicamente.",
+        "placeholder": "Para trauma craneal, CT según criterios clínicos; para patología intracraneal, RM/CT. La radiografía simple no excluye hemorragia ni lesión cerebral.",
         "order": 3
       }
     ],
@@ -3064,19 +3064,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Punción percutánea del disco intervertebral bajo fluoroscopia e instalación de contraste yodado en [nivel], proyecciones AP y lateral."
+        "text": "Discografía provocativa bajo guía fluoroscópica/TC en niveles [ ]; abordaje [ ]; aguja [ ]; contraste intradiscal [ ]; presión de apertura y presión de provocación [si medidas]; volumen y velocidad de inyección [ ]; discos control [ ]; analgesia/sedación [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución del contraste intradiscal [normal / fisura radial / extrusión / fuga epidural]. Reproducción del dolor concordante con el síntoma habitual durante la inyección. Sin complicaciones inmediatas."
+        "text": "Morfología discal en cada nivel: patrón de distribución del contraste, fisura anular, extravasación y grado de degeneración; presión/volumen a la reproducción del dolor si medidos; intensidad, localización y concordancia del dolor con síntoma habitual; respuesta en discos control; complicaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Discografía [nivel]: [Disco normal / Fisura discal / Hernia discal con fuga / Dolor discogénico concordante]."
+        "text": "Discografía: [concordante/no concordante/indeterminada] en nivel(es) [ ]; morfología [ ]; presión/volumen documentados [ ]. No inferir causalidad solo por degeneración morfológica ni por dolor inespecífico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica y RMN. Valorar tratamiento intervencionista o cirugía según hallazgos y concordancia clínica."
+        "text": "Procedimiento invasivo reservado a pacientes seleccionados cuando el resultado vaya a cambiar una decisión terapéutica; discutir falsos positivos, riesgo de discitis y alternativas. No recomendar fusión ni cirugía automáticamente."
       }
     },
     "sections": [
@@ -3085,7 +3085,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Punción percutánea del disco intervertebral bajo fluoroscopia e instalación de contraste yodado en [nivel], proyecciones AP y lateral.",
+        "placeholder": "Discografía provocativa bajo guía fluoroscópica/TC en niveles [ ]; abordaje [ ]; aguja [ ]; contraste intradiscal [ ]; presión de apertura y presión de provocación [si medidas]; volumen y velocidad de inyección [ ]; discos control [ ]; analgesia/sedación [ ].",
         "order": 0
       },
       {
@@ -3093,7 +3093,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución del contraste intradiscal [normal / fisura radial / extrusión / fuga epidural]. Reproducción del dolor concordante con el síntoma habitual durante la inyección. Sin complicaciones inmediatas.",
+        "placeholder": "Morfología discal en cada nivel: patrón de distribución del contraste, fisura anular, extravasación y grado de degeneración; presión/volumen a la reproducción del dolor si medidos; intensidad, localización y concordancia del dolor con síntoma habitual; respuesta en discos control; complicaciones.",
         "order": 1
       },
       {
@@ -3101,7 +3101,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Discografía [nivel]: [Disco normal / Fisura discal / Hernia discal con fuga / Dolor discogénico concordante].",
+        "placeholder": "Discografía: [concordante/no concordante/indeterminada] en nivel(es) [ ]; morfología [ ]; presión/volumen documentados [ ]. No inferir causalidad solo por degeneración morfológica ni por dolor inespecífico.",
         "order": 2
       },
       {
@@ -3109,7 +3109,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación clínica y RMN. Valorar tratamiento intervencionista o cirugía según hallazgos y concordancia clínica.",
+        "placeholder": "Procedimiento invasivo reservado a pacientes seleccionados cuando el resultado vaya a cambiar una decisión terapéutica; discutir falsos positivos, riesgo de discitis y alternativas. No recomendar fusión ni cirugía automáticamente.",
         "order": 3
       }
     ],
@@ -3840,7 +3840,7 @@
     "id": "c26861eb-d456-4af9-bef0-05107c8939cd",
     "body_part": "EXTREMIDADES",
     "version": "1.0",
-    "description": "Plantilla genérica para radiografía de extremidad (hombro, codo, muñeca, rodilla, tobillo, pie, mano)",
+    "description": "Plantilla genérica para radiografía de extremidad (hombro, codo, muñeca, rodilla, tobillo, pie, mano) Retirada del selector en Tanda 81: plantilla genérica de extremidad reemplazada por protocolos anatómicos específicos; evitaba distinguir hueso y articulaciones incluidas. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3893,7 +3893,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -7094,19 +7094,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Radiografía de tórax PA erecta y lateral [ ]; inspiración [adecuada/subóptima]; rotación [ ]; distancia foco-receptor [si conocida]; indicación [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tráquea en eje medio. Silueta cardíaca de tamaño y morfología normal (Índice cardiotorácico < 0.5). Campos pulmonares bien aerados, sin infiltrados, consolidaciones ni derrames. Senos costofrénicos libres. Diafragma con morfología y movilidad normal. Pared torácica sin alteraciones óseas."
+        "text": "Pulmones y pleura por campos; opacidad, consolidación, nódulos, patrón intersticial, atelectasia, derrame o neumotórax; hilios y mediastino; silueta cardiaca. Índice cardiotorácico solo en PA bien inspirada y sin rotación. Diafragmas: posición y contorno; no describir movilidad con radiografía estática."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tórax: [Normal / Consolidación / Derrame pleural / Neumotórax / Cardiomegalia / Nódulo pulmonar / Fractura costal]."
+        "text": "Tórax PA/lateral: [sin hallazgos cardiopulmonares agudos / hallazgo específico]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Control evolutivo si indicación clínica."
+        "text": "Correlacionar con clínica y estudios previos. TC/US según hallazgo y pregunta clínica; no inferir movilidad diafragmática a partir de una radiografía estática."
       }
     },
     "sections": [
@@ -7115,7 +7115,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Radiografía de tórax PA erecta y lateral [ ]; inspiración [adecuada/subóptima]; rotación [ ]; distancia foco-receptor [si conocida]; indicación [ ].",
         "order": 0
       },
       {
@@ -7123,7 +7123,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tráquea en eje medio. Silueta cardíaca de tamaño y morfología normal (Índice cardiotorácico < 0.5). Campos pulmonares bien aerados, sin infiltrados, consolidaciones ni derrames. Senos costofrénicos libres. Diafragma con morfología y movilidad normal. Pared torácica sin alteraciones óseas.",
+        "placeholder": "Pulmones y pleura por campos; opacidad, consolidación, nódulos, patrón intersticial, atelectasia, derrame o neumotórax; hilios y mediastino; silueta cardiaca. Índice cardiotorácico solo en PA bien inspirada y sin rotación. Diafragmas: posición y contorno; no describir movilidad con radiografía estática.",
         "order": 1
       },
       {
@@ -7131,7 +7131,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tórax: [Normal / Consolidación / Derrame pleural / Neumotórax / Cardiomegalia / Nódulo pulmonar / Fractura costal].",
+        "placeholder": "Tórax PA/lateral: [sin hallazgos cardiopulmonares agudos / hallazgo específico].",
         "order": 2
       },
       {
@@ -7139,7 +7139,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control evolutivo si indicación clínica.",
+        "placeholder": "Correlacionar con clínica y estudios previos. TC/US según hallazgo y pregunta clínica; no inferir movilidad diafragmática a partir de una radiografía estática.",
         "order": 3
       }
     ],
@@ -8905,28 +8905,28 @@
     "content_source": "template_data"
   },
   {
-    "name": "Angiografía Pulmonar",
+    "name": "Arteriografía Pulmonar Selectiva por Catéter",
     "modality": "CR",
     "id": "028937ff-6ec8-464c-b18f-309450c1673b",
     "body_part": "VASCULAR PULMONAR",
     "version": "1.0",
-    "description": "Plantilla estándar para Angiografía Pulmonar",
+    "description": "Angiografía pulmonar invasiva por catéter, reservada para escenarios seleccionados diagnósticos hemodinámicos o intervencionistas; no es prueba inicial rutinaria para TEP.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Cateterismo de arteria pulmonar o de troncos lobares selectivos con DSA y contraste yodado."
+        "text": "Acceso venoso [ ]; catéter en cavidades derechas [si realizado]; presión pulmonar [sistólica/diastólica/media, mmHg] y presión de enclavamiento [si medidas]; cateterización selectiva [arteria pulmonar derecha/izquierda/ramas]; contraste [ ]; proyecciones [ ]; procedimiento terapéutico concomitante [si realizado]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tronco y ramas pulmonares permeables, sin defectos de repleción, estenosis, aneurismas ni fístulas arteriovenosas. Flujo pulmonar homogéneo bilateral."
+        "text": "Tronco y ramas pulmonares opacificadas; defectos de repleción, estenosis, oclusión, bandas/webs, irregularidad, aneurisma, fístula o malformación; perfusión segmentaria; circulación colateral; fase y ramas no visualizadas. Presiones y gasto cardiaco solo si medidos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Angiografía pulmonar: [Normal / Tromboembolismo pulmonar / Estenosis arterial pulmonar / Fístula AV pulmonar / Aneurisma]."
+        "text": "Arteriografía pulmonar: [sin alteración angiográfica / tromboembolia residual / estenosis u oclusión / hipertensión pulmonar tromboembólica crónica / malformación / otro]. Hallazgos hemodinámicos [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Si TEP: anticoagulación. Valorar TAC helicoidal/RMN para seguimiento. Cardiología/neumología."
+        "text": "Para sospecha inicial de TEP, CTPA o V/Q son las pruebas habituales según contexto. La angiografía por catéter se reserva para evaluación/intervención seleccionada (p. ej. CTEPH o terapia dirigida); no recomendar trombólisis/embolectomía automáticamente."
       }
     },
     "sections": [
@@ -8935,7 +8935,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Cateterismo de arteria pulmonar o de troncos lobares selectivos con DSA y contraste yodado.",
+        "placeholder": "Acceso venoso [ ]; catéter en cavidades derechas [si realizado]; presión pulmonar [sistólica/diastólica/media, mmHg] y presión de enclavamiento [si medidas]; cateterización selectiva [arteria pulmonar derecha/izquierda/ramas]; contraste [ ]; proyecciones [ ]; procedimiento terapéutico concomitante [si realizado].",
         "order": 0
       },
       {
@@ -8943,7 +8943,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tronco y ramas pulmonares permeables, sin defectos de repleción, estenosis, aneurismas ni fístulas arteriovenosas. Flujo pulmonar homogéneo bilateral.",
+        "placeholder": "Tronco y ramas pulmonares opacificadas; defectos de repleción, estenosis, oclusión, bandas/webs, irregularidad, aneurisma, fístula o malformación; perfusión segmentaria; circulación colateral; fase y ramas no visualizadas. Presiones y gasto cardiaco solo si medidos.",
         "order": 1
       },
       {
@@ -8951,7 +8951,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angiografía pulmonar: [Normal / Tromboembolismo pulmonar / Estenosis arterial pulmonar / Fístula AV pulmonar / Aneurisma].",
+        "placeholder": "Arteriografía pulmonar: [sin alteración angiográfica / tromboembolia residual / estenosis u oclusión / hipertensión pulmonar tromboembólica crónica / malformación / otro]. Hallazgos hemodinámicos [ ].",
         "order": 2
       },
       {
@@ -8959,7 +8959,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si TEP: anticoagulación. Valorar TAC helicoidal/RMN para seguimiento. Cardiología/neumología.",
+        "placeholder": "Para sospecha inicial de TEP, CTPA o V/Q son las pruebas habituales según contexto. La angiografía por catéter se reserva para evaluación/intervención seleccionada (p. ej. CTEPH o terapia dirigida); no recomendar trombólisis/embolectomía automáticamente.",
         "order": 3
       }
     ],
@@ -9430,7 +9430,7 @@
     "id": "cbc20bbc-6ee3-4204-a339-b38f649a5e4b",
     "body_part": "ÁRBOL BRONQUIAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Broncografía",
+    "description": "Plantilla estándar para Broncografía Retirada del selector en Tanda 81: broncografía con contraste, técnica histórica no apropiada como protocolo de imagen respiratoria rutinario; evaluación moderna mediante TC de alta resolución/broncoscopia según indicación. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9483,7 +9483,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
