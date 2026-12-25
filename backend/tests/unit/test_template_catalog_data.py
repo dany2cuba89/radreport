@@ -3204,3 +3204,31 @@ def test_tanda_217_mrs_aortic_and_urethral_mr_templates_have_no_hidden_defaults(
     assert "perpendicular al eje central" in aorta_text
     assert "divertículo uretral femenino" in urethra["description"].lower()
     assert "uretra femenina completa" in urethra_text
+
+
+
+def test_tanda_218_shoulder_arthrography_and_hand_foot_mri_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "b6d8f0a2-3456-4c78-9d01-e2f3a4b5c6d7",
+        "c7e9f1a3-4567-4d89-a012-f3a4b5c6d7e8",
+        "f8b0d2e4-6a8c-4e10-9f32-b4c6d8e0f123",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    shoulder, hand, foot = [by_id[i] for i in ids]
+    shoulder_text = " ".join(section["placeholder"] for section in shoulder["sections"]).lower()
+    hand_text = " ".join(section["placeholder"] for section in hand["sections"]).lower()
+    foot_text = " ".join(section["placeholder"] for section in foot["sections"]).lower()
+    assert "no es estudio inicial universal" in shoulder["description"].lower()
+    assert "confirmación intraarticular" in shoulder_text
+    assert "contraste iv no es rutinario" in hand["description"].lower()
+    assert "no informar estructuras carpianas no incluidas" in hand_text
+    assert "mortaja tibiotalar fuera del campo" in foot_text
+    assert "contraste iv no es rutinario" in foot_text
