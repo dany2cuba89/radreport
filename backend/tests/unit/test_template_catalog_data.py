@@ -2224,7 +2224,43 @@ def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
     assert "cavografía durante el procedimiento" in ivc_text
 
 
-def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrails():
+
+def test_tanda_185_pleural_cholecystostomy_kyphoplasty_nephrostomy_exchange_tips_revision():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    pleural = by_id["f1a2b3c4-d5e6-4789-a012-4b5c6d7e8f90"]
+    chole = by_id["a2b3c4d5-e6f7-4890-b123-5c6d7e8f9012"]
+    kypho = by_id["f4b5c6d7-e8f9-4012-ab34-567890abcdef"]
+    neph_exchange = by_id["a5c7e9f1-2345-4b67-8c90-d1e2f3a4b5c6"]
+    tips_revision = by_id["a7c9e1f3-5b6d-4f80-9a12-c3d5e7f90123"]
+    for item in (pleural, chole, kypho, neph_exchange, tips_revision):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+    pleural_text = " ".join(s["placeholder"] for s in pleural["sections"]).lower()
+    assert "ecografía torácica" in pleural_text and "sello de agua" in pleural_text
+    assert "1,5 l" in pleural["sections"][3]["placeholder"].lower()
+    assert "no debe trasladarse" in pleural["sections"][3]["placeholder"].lower()
+    chole_text = " ".join(s["placeholder"] for s in chole["sections"]).lower()
+    assert "transhepática" in chole_text and "transperitoneal" in chole_text
+    assert "colangiografía" in chole["sections"][3]["placeholder"].lower()
+    assert "4–6 semanas" in chole["sections"][3]["placeholder"]
+    kypho_text = " ".join(s["placeholder"] for s in kypho["sections"]).lower()
+    assert "coagulopatía no corregible" in kypho_text and "osteomielitis activa" in kypho_text
+    assert "detenerse ante fuga" in kypho["sections"][3]["placeholder"].lower()
+    neph_text = " ".join(s["placeholder"] for s in neph_exchange["sections"]).lower()
+    assert "pyonefrosis" in neph_text and "mantener acceso" in neph_text
+    assert "6–8 semanas" in neph_exchange["sections"][3]["placeholder"]
+    assert "dentro de 24 h" in neph_exchange["sections"][3]["placeholder"]
+    tips_text = " ".join(s["placeholder"] for s in tips_revision["sections"]).lower()
+    assert "doppler" in tips_text and "manometría" in tips_text
+    assert "menor de 12 mmhg" in tips_text or "ppg <12 mmhg" in tips_text
+    assert "menor de 8 mmhg" in tips_text or "gradientes <8 mmhg" in tips_text
+
+
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
     renal = by_id["f3a4b5c6-d7e8-4901-ab23-4d5e6f708192"]
     mesenteric = by_id["a4b5c6d7-e8f9-4012-bc34-5e6f708192a3"]
@@ -2250,3 +2286,41 @@ def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrail
     assert "intraperitoneal" in cyst_text and "extraperitoneal" in cyst_text
     neph_text = " ".join(s["placeholder"] for s in nephrostomy["sections"]).lower()
     assert "obstrucción infectada" in neph_text and "cáliz objetivo" in neph_text and "no fijar fecha universal" in neph_text
+
+def test_tanda_185_pleural_cholecystostomy_kyphoplasty_nephrostomy_exchange_tips_revision():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    pleural = by_id["f1a2b3c4-d5e6-4789-a012-4b5c6d7e8f90"]
+    chole = by_id["a2b3c4d5-e6f7-4890-b123-5c6d7e8f9012"]
+    kypho = by_id["f4b5c6d7-e8f9-4012-ab34-567890abcdef"]
+    neph_exchange = by_id["a5c7e9f1-2345-4b67-8c90-d1e2f3a4b5c6"]
+    tips_revision = by_id["a7c9e1f3-5b6d-4f80-9a12-c3d5e7f90123"]
+    for item in (pleural, chole, kypho, neph_exchange, tips_revision):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+    pleural_text = " ".join(s["placeholder"] for s in pleural["sections"]).lower()
+    assert "ecografía torácica" in pleural_text and "sello de agua" in pleural_text
+    assert "1,5 l" in pleural["sections"][3]["placeholder"].lower()
+    assert "no debe trasladarse" in pleural["sections"][3]["placeholder"].lower()
+    chole_text = " ".join(s["placeholder"] for s in chole["sections"]).lower()
+    assert "transhepática" in chole_text and "transperitoneal" in chole_text
+    assert "colangiografía" in chole["sections"][3]["placeholder"].lower()
+    assert "4–6 semanas" in chole["sections"][3]["placeholder"]
+    kypho_text = " ".join(s["placeholder"] for s in kypho["sections"]).lower()
+    assert "coagulopatía no corregible" in kypho_text and "osteomielitis activa" in kypho_text
+    assert "detenerse ante fuga" in kypho["sections"][3]["placeholder"].lower()
+    neph_text = " ".join(s["placeholder"] for s in neph_exchange["sections"]).lower()
+    assert "pyonefrosis" in neph_text and "mantener acceso" in neph_text
+    assert "6–8 semanas" in neph_exchange["sections"][3]["placeholder"]
+    assert "dentro de 24 h" in neph_exchange["sections"][3]["placeholder"]
+    tips_text = " ".join(s["placeholder"] for s in tips_revision["sections"]).lower()
+    assert "doppler" in tips_text and "manometría" in tips_text
+    assert "menor de 12 mmhg" in tips_text or "ppg <12 mmhg" in tips_text
+    assert "menor de 8 mmhg" in tips_text or "gradientes <8 mmhg" in tips_text
+
+
+def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrails():
