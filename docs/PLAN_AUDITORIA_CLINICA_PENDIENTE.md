@@ -178,7 +178,7 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ## Pendientes clínicos por UUID
 
-**Ninguno en el inventario individual actual.** Esto no impide que una auditoría posterior encuentre errores nuevos ni sustituye revisión por especialistas responsables.
+**400 UUID permanecen pendientes de segunda pasada semántica**, según el ledger individual. Los pendientes deben revisarse por sus cuatro secciones y fuentes externas; este estado no sustituye validación final ni revisión por especialistas responsables.
 
 ## Estado técnico y pendientes de integración
 
