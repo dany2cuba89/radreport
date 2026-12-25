@@ -2305,3 +2305,31 @@ def test_builtin_catalog_has_unique_normalized_active_template_names():
     names = [normalize_name(item.get("name")) for item in records]
     assert all(names), "Every active built-in template must have a name"
     assert len(names) == len(set(names)), "Active built-in template names must be unique after normalization"
+
+
+def test_tanda_186_myelography_cavernosometry_and_lymphangiography_are_procedure_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ids = ["b8d0f2a4-6c8e-4012-a345-d6e8f0a1b2c3","c9e1f3a5-7d9f-4123-b456-e7f901a2b3c4","f1a0c005-0002-4000-8000-000000000001","f1a0c005-0002-4000-8000-000000000002","f1a0c005-0003-4000-8000-000000000001","f1a0c005-0003-4000-8000-000000000002"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+    thoracic = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    lumbar = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    assert "segmento torácico" in thoracic and "región lumbar" in lumbar
+    assert "no usar gadolinio intratecal de rutina" in thoracic
+    assert "no usar gadolinio intratecal de rutina" in lumbar
+    caverno = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    caverno_graphy = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    assert "infrecuente" in caverno and "prueba infrecuente" in caverno_graphy
+    assert "vena visible aislada no demuestra" in caverno_graphy
+    pedal = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    nodal = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
+    assert "poco utilizada" in pedal and "fugas infrainguinales" in pedal
+    assert "guía ecográfica" in nodal and "sistema linfático central" in nodal
