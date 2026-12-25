@@ -143,6 +143,27 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
     kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
     assert "no excluye litiasis" in kub_text
 
+def test_active_cr_report_defaults_match_their_dedicated_sections():
+    default_labels = {
+        "technique": "Técnica",
+        "findings": "Hallazgos",
+        "impression": "Impresión Diagnóstica",
+        "recommendations": "Recomendaciones",
+    }
+
+    active_cr = [
+        item for modality, item in _catalog_records()
+        if modality == "cr" and item.get("is_active", True)
+    ]
+    assert active_cr
+    for item in active_cr:
+        for section in item["sections"]:
+            label = default_labels[section["id"]]
+            assert item["defaults"][label]["text"] == section["placeholder"], (
+                f"{item['id']}/{label}: active CR default must match its dedicated section"
+            )
+
+
 def test_dental_report_defaults_match_their_dedicated_sections():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "dx"}
     default_labels = {
