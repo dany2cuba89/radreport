@@ -3679,7 +3679,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000013",
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Angio-TC multipásica dedicada a vigilancia de reparación endovascular de aneurisma aórtico abdominal (EVAR), con evaluación de endofuga, saco y dispositivo. No es el protocolo de caracterización de aneurisma nativo.",
+    "description": "Angio-TC multipásica post-EVAR para vigilancia de reparación endovascular de aneurisma aórtico abdominal, con evaluación de endofuga, saco aneurismático y dispositivo. No es el protocolo de caracterización de aneurisma nativo.",
     "defaults": {},
     "sections": [
       {
