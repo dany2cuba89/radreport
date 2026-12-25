@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 411
-    assert len(ids) == len(set(ids)) == 411
+    assert len(records) == 412
+    assert len(ids) == len(set(ids)) == 412
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -50,7 +50,7 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 411
+    assert len(records) == 412
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -498,7 +498,7 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
-        "cr": (110, 110),
+        "cr": (111, 111),
         "ct": (63, 63),
         "dx": (5, 5),
         "mg": (10, 10),
@@ -515,6 +515,24 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+
+
+def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiographs():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    cervical_static = by_id["a33d93bb-071f-4b6d-8eff-664c4a616cee"]
+    cervical_dynamic = by_id["de7e5593-4f8a-44be-bea3-e7235f9ff63d"]
+    lumbar_static = by_id["8abc3ff0-6958-4866-bcde-fccdd2f7c825"]
+    lumbar_dynamic = by_id["d97107fd-91f2-4e13-9d90-ba9108ae9570"]
+
+    assert "flexión-extensión" in cervical_dynamic["name"].lower()
+    assert "flexión-extensión no incluida" in cervical_static["sections"][0]["placeholder"].lower()
+    assert "flexión-extensión no forman parte" in lumbar_static["sections"][0]["placeholder"].lower()
+    assert "flexión-extensión" in lumbar_dynamic["name"].lower()
+    dynamic_text = " ".join(s["placeholder"] for s in lumbar_dynamic["sections"]).lower()
+    assert "no forzar el movimiento" in dynamic_text
+    assert "no aplicar un umbral universal" in dynamic_text
+    assert "no concluyente por excursión limitada" in dynamic_text
 
 
 def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning():
