@@ -659,19 +659,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo. Documentar ayuno (habitualmente 3–4 h si es posible), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón) y su justificación; no es obligatorio ni universal. Adquisición dinámica inmediata: fase de flujo inicial y después imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min solo si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. No usar perclorato antes del trazador."
+        "text": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo pediátrico/adulto. Documentar ayuno (habitualmente 3–4 h si es posible, sin retrasar una evaluación clínicamente necesaria), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo, que puede interferir). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón), momento y justificación; no es obligatorio ni universal y debe seguir protocolo local. Adquisición dinámica inmediata de flujo (si se realiza) seguida de imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. Documentar limitaciones técnicas y fase realmente adquirida."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir la aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o dentro de los primeros 5–10 min), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa pequeña o factores técnicos."
+        "text": "Describir aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o poco después), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador y no debe etiquetarse automáticamente como mucosa ectópica. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa ectópica pequeña/no funcionante o factores técnicos. Precisar si SPECT/CT u otras vistas resolvieron la localización."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor."
+        "text": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica funcionante, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor. No convertir un patrón equívoco o foco tardío aislado en diagnóstico positivo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar vistas adicionales, vaciamiento vesical o SPECT/CT según protocolo."
+        "text": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar micción/vistas adicionales, cambios de posición o SPECT/CT según protocolo. Ante estudio negativo con sospecha clínica persistente, discutir evaluación anatómica u otra estrategia con el equipo tratante; no asumir exclusión del divertículo."
       }
     },
     "sections": [
@@ -680,7 +680,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo. Documentar ayuno (habitualmente 3–4 h si es posible), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón) y su justificación; no es obligatorio ni universal. Adquisición dinámica inmediata: fase de flujo inicial y después imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min solo si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. No usar perclorato antes del trazador.",
+        "placeholder": "99mTc-pertecnetato IV. Registrar actividad administrada, peso/edad, indicación y protocolo pediátrico/adulto. Documentar ayuno (habitualmente 3–4 h si es posible, sin retrasar una evaluación clínicamente necesaria), vaciamiento vesical, medicación/intervenciones GI recientes, estudios con bario y gammagrafías previas con eritrocitos marcados (especialmente marcaje in vivo, que puede interferir). Registrar cualquier pretratamiento farmacológico (p. ej. bloqueador H2/IBP o glucagón), momento y justificación; no es obligatorio ni universal y debe seguir protocolo local. Adquisición dinámica inmediata de flujo (si se realiza) seguida de imágenes abdominales dinámicas durante al menos 30 min (habitualmente 30–60 s/frame); extender hasta 60 min si persiste alta sospecha. Vistas estáticas adicionales, SPECT/SPECT-CT o cambios de posición si la localización es dudosa o la vejiga interfiere. Documentar limitaciones técnicas y fase realmente adquirida.",
         "order": 0
       },
       {
@@ -688,7 +688,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir la aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o dentro de los primeros 5–10 min), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa pequeña o factores técnicos.",
+        "placeholder": "Describir aparición temporal del foco respecto a la captación gástrica fisiológica (habitualmente simultánea o poco después), localización, intensidad, evolución y relación anatómica con intestino/vejiga. Evaluar actividad urinaria, pelvis renal/uréteres, contaminación y artefactos; documentar calidad y cobertura. Un foco intestinal de aparición tardía puede corresponder a secreción fisiológica del trazador y no debe etiquetarse automáticamente como mucosa ectópica. Considerar falsos positivos por actividad urinaria, inflamación, malformaciones/duplicaciones y lesiones vasculares; falsos negativos por sangrado activo concomitante, mucosa ectópica pequeña/no funcionante o factores técnicos. Precisar si SPECT/CT u otras vistas resolvieron la localización.",
         "order": 1
       },
       {
@@ -696,7 +696,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor.",
+        "placeholder": "[Hallazgos compatibles / no compatibles / indeterminados] con mucosa gástrica ectópica funcionante, según patrón temporal y anatómico. El estudio detecta mucosa gástrica ectópica funcionante, no todo divertículo de Meckel: un resultado negativo no excluye divertículo sin mucosa gástrica funcionante. Precisar limitaciones, especialmente en adultos, en quienes el rendimiento puede ser menor. No convertir un patrón equívoco o foco tardío aislado en diagnóstico positivo.",
         "order": 2
       },
       {
@@ -704,14 +704,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar vistas adicionales, vaciamiento vesical o SPECT/CT según protocolo.",
+        "placeholder": "Correlacionar con edad, presentación clínica y estudios anatómicos. Si hay sangrado activo en curso, priorizar estudio específico de sangrado con eritrocitos autólogos marcados; puede realizarse estudio de Meckel posteriormente si persiste sospecha y según intervalo/procedimiento de marcaje previo. Si la vejiga o actividad urinaria limita la evaluación, considerar micción/vistas adicionales, cambios de posición o SPECT/CT según protocolo. Ante estudio negativo con sospecha clínica persistente, discutir evaluación anatómica u otra estrategia con el equipo tratante; no asumir exclusión del divertículo.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:35:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -724,19 +724,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Revisar presentación y actividad del sangrado, estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación que pueda afectar el marcaje. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, calidad/eficiencia del marcaje y cualquier incidencia. El marcaje in vitro suele ofrecer la mayor eficiencia y es el método preferido cuando está disponible. Adquirir imágenes dinámicas iniciales y continuar de forma continua el mayor tiempo práctico; si no se detecta sangrado, realizar al menos 60 min de adquisición inicial. Si persiste sospecha de sangrado intermitente, imágenes adicionales pueden prolongarse hasta 24 h según protocolo y situación clínica. Documentar duración, intervalos sin adquisición, vistas y cobertura completa de abdomen y pelvis."
+        "text": "Revisar presentación y actividad del sangrado (manifiesto vs oculto), estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación/condiciones que puedan afectar el marcaje. Indicación principal: sangrado manifiesto activo o recurrente de intestino medio/inferior; no usar de rutina para sangrado oculto crónico de bajo flujo. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, eficiencia/calidad del marcaje e incidencias. El marcaje in vitro suele ofrecer la mayor eficiencia y es preferido; modificado in vivo es alternativa si no está disponible; el método in vivo no se recomienda de rutina por menor eficiencia y mayor pertecnetato libre, salvo circunstancias justificadas. Documentar factores de posible marcaje deficiente (p. ej. transfusión, anemia, fármacos/interacciones, enfermedad hematológica) y uso reciente de contraste oral. Monitorizar pacientes inestables conforme a protocolo. Adquirir imágenes dinámicas continuas; si no se detecta sangrado, al menos 60 min iniciales. Si persiste sospecha de sangrado intermitente, considerar reimagen tardía hasta 24 h según evolución/protocolo, indicando períodos sin adquisición. Documentar duración, vistas y cobertura completa de abdomen y pelvis."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador."
+        "text": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis; añadir vistas laterales/posteriores/subpúbicas si actividad vesical oculta recto/sigma. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina, vascular/extraintestinal y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador. En imágenes tardías tras intervalo sin adquisición, no atribuir el primer foco observado automáticamente como origen: exigir demostración dinámica de extravasación para localizarlo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Evidencia de sangrado activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observó actividad en imágenes tardías sin documentar extravasación dinámica, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición."
+        "text": "[Evidencia de sangrado gastrointestinal activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio dinámico de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observa actividad intestinal al inicio de una reimagen tardía tras intervalo sin adquisición, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición ni sangrado por debajo del umbral de detección."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante. La gammagrafía localiza funcionalmente y no proporciona por sí sola una anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, tasa/patrón, disponibilidad y contexto. Si se planifican imágenes tardías, indicar claramente el intervalo y sus limitaciones."
+        "text": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante, gastroenterología y/o radiología intervencionista conforme al circuito local. La gammagrafía localiza funcionalmente y no proporciona por sí sola anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, patrón/tasa, posibilidad de intervención y contexto. La reimagen tardía es opcional y tiene limitaciones de localización; indicar intervalo y si hubo períodos sin adquisición. Si el estudio es negativo y persiste sangrado clínicamente significativo, recomendar reevaluación coordinada según situación clínica, no repetir automáticamente."
       }
     },
     "sections": [
@@ -745,7 +745,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Revisar presentación y actividad del sangrado, estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación que pueda afectar el marcaje. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, calidad/eficiencia del marcaje y cualquier incidencia. El marcaje in vitro suele ofrecer la mayor eficiencia y es el método preferido cuando está disponible. Adquirir imágenes dinámicas iniciales y continuar de forma continua el mayor tiempo práctico; si no se detecta sangrado, realizar al menos 60 min de adquisición inicial. Si persiste sospecha de sangrado intermitente, imágenes adicionales pueden prolongarse hasta 24 h según protocolo y situación clínica. Documentar duración, intervalos sin adquisición, vistas y cobertura completa de abdomen y pelvis.",
+        "placeholder": "Revisar presentación y actividad del sangrado (manifiesto vs oculto), estabilidad hemodinámica, hemoglobina/hematocrito, transfusiones, cirugías, estudios endoscópicos/angiográficos y medicación/condiciones que puedan afectar el marcaje. Indicación principal: sangrado manifiesto activo o recurrente de intestino medio/inferior; no usar de rutina para sangrado oculto crónico de bajo flujo. No requiere ayuno por sí mismo; indicar micción antes de iniciar. Marcar eritrocitos autólogos con 99mTc por método [in vitro / modificado in vivo / in vivo], registrando actividad, método, eficiencia/calidad del marcaje e incidencias. El marcaje in vitro suele ofrecer la mayor eficiencia y es preferido; modificado in vivo es alternativa si no está disponible; el método in vivo no se recomienda de rutina por menor eficiencia y mayor pertecnetato libre, salvo circunstancias justificadas. Documentar factores de posible marcaje deficiente (p. ej. transfusión, anemia, fármacos/interacciones, enfermedad hematológica) y uso reciente de contraste oral. Monitorizar pacientes inestables conforme a protocolo. Adquirir imágenes dinámicas continuas; si no se detecta sangrado, al menos 60 min iniciales. Si persiste sospecha de sangrado intermitente, considerar reimagen tardía hasta 24 h según evolución/protocolo, indicando períodos sin adquisición. Documentar duración, vistas y cobertura completa de abdomen y pelvis.",
         "order": 0
       },
       {
@@ -753,7 +753,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador.",
+        "placeholder": "Identificar el primer sitio de aparición de actividad extravascular fuera del pool vascular esperado; describir intensidad, incremento en imágenes consecutivas y desplazamiento en patrón compatible con anatomía intestinal. Para diagnosticar sangrado activo deben cumplirse conjuntamente los tres criterios: actividad extravascular nueva, aumento de intensidad y movimiento compatible con intestino. Localizar el sitio inicial, no el segmento donde la actividad termina acumulándose. Describir extensión y patrón de progresión; considerar intestino delgado (trayecto central/curvilíneo) frente a colon (trayecto más periférico/lineal) solo si el patrón lo permite. Evaluar todo abdomen y pelvis; añadir vistas laterales/posteriores/subpúbicas si actividad vesical oculta recto/sigma. Distinguir pool vascular, actividad renal/urinaria, vejiga, actividad peneana/uterina, vascular/extraintestinal y contaminación. Si hay actividad gástrica, considerar pertecnetato libre y revisar cuello/glándulas salivales/tiroides; documentar posible marcaje deficiente o disociación del trazador. En imágenes tardías tras intervalo sin adquisición, no atribuir el primer foco observado automáticamente como origen: exigir demostración dinámica de extravasación para localizarlo.",
         "order": 1
       },
       {
@@ -761,7 +761,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Evidencia de sangrado activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observó actividad en imágenes tardías sin documentar extravasación dinámica, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición.",
+        "placeholder": "[Evidencia de sangrado gastrointestinal activo en ... / no se demuestra sangrado durante el período observado / estudio indeterminado]. Precisar primer sitio dinámico de extravasación, momento de aparición, patrón de progresión, duración y cobertura. Si solo se observa actividad intestinal al inicio de una reimagen tardía tras intervalo sin adquisición, no atribuir automáticamente ese punto como origen. Un estudio negativo no excluye sangrado intermitente fuera del período de adquisición ni sangrado por debajo del umbral de detección.",
         "order": 2
       },
       {
@@ -769,14 +769,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante. La gammagrafía localiza funcionalmente y no proporciona por sí sola una anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, tasa/patrón, disponibilidad y contexto. Si se planifican imágenes tardías, indicar claramente el intervalo y sus limitaciones.",
+        "placeholder": "Correlacionar con estado hemodinámico, evolución clínica, endoscopia y estudios anatómicos. Comunicar oportunamente sangrado activo localizado al equipo tratante, gastroenterología y/o radiología intervencionista conforme al circuito local. La gammagrafía localiza funcionalmente y no proporciona por sí sola anatomía vascular detallada ni obliga a angiografía/cirugía; decidir según estabilidad, patrón/tasa, posibilidad de intervención y contexto. La reimagen tardía es opcional y tiene limitaciones de localización; indicar intervalo y si hubo períodos sin adquisición. Si el estudio es negativo y persiste sangrado clínicamente significativo, recomendar reevaluación coordinada según situación clínica, no repetir automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T02:35:00",
     "content_source": "clinical_split_v1"
   },
   {
@@ -2042,7 +2042,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y factores que alteran motilidad [ ]; ayuno y duración [ ]; glucemia preprueba [ ]; medicamentos relevantes y suspensión según protocolo [ ]; composición exacta de comida sólida y radiotrazador [ ]; preparación/ingesta completa, porcentaje ingerido y tiempo [ ]; posición [ ]; adquisiciones realmente realizadas y tiempos (protocolo adulto estandarizado habitualmente 0, 1, 2 y 4 h; registrar cualquier variante) [ ]; vómitos, interrupciones y limitaciones [ ].",
+        "placeholder": "Indicación y factores que alteran motilidad [ ]; ayuno (habitualmente 4–6 h o según protocolo validado) [ ]; glucemia preprueba [ ]; medicamentos que afectan vaciamiento (opioides, procinéticos, anticolinérgicos, cannabinoides y agonistas GLP-1, entre otros), última dosis y manejo conforme a protocolo/prescriptor [ ]; no indicar suspensión universal ni abrupta. Documentar comida sólida estandarizada exacta, composición, radiotrazador/actividad y referencias validadas [ ]; preparación, porcentaje ingerido y tiempo [ ]; vómitos [ ]; posición [ ]; adquisiciones realmente realizadas y tiempos (idealmente 0, 1, 2 y 4 h; registrar variante) [ ]; motivo de terminación anticipada, interrupciones y limitaciones [ ].",
         "order": 0
       },
       {
@@ -2050,7 +2050,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Retención gástrica (%) en cada tiempo medido [ ]; método de ROI/corrección y curva tiempo-actividad [ ]; vaciamiento a 1, 2 y 4 h cuando adquirido; calidad de imágenes y movimiento [ ]; porcentaje/composición ingerida [ ]; glucemia, medicación, vómitos o interrupciones relevantes [ ]. Comparar exclusivamente con referencias validadas para la comida y protocolo empleados; no extrapolar si comida incompleta o no estandarizada.",
+        "placeholder": "Retención gástrica (%) en cada tiempo realmente medido [ ]; método de ROI/corrección y curva tiempo-actividad [ ]; medición directa a 4 h cuando se realizó; no extrapolar matemáticamente el valor de 4 h desde puntos anteriores. Calidad de imágenes/movimiento [ ]; porcentaje/composición ingerida [ ]; glucemia, medicación, vómitos o interrupciones relevantes [ ]. Comparar exclusivamente con referencias validadas para la comida y protocolo empleados; no extrapolar umbrales a comida incompleta, alternativa o no estandarizada. Documentar retención esofágica, hernia hiatal u otros factores anatómicos que alteren ROI si presentes.",
         "order": 1
       },
       {
@@ -2058,7 +2058,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vaciamiento de comida sólida [dentro de límites / retrasado / acelerado / indeterminado] según el protocolo y los valores de referencia aplicables. Informar retención a 4 h si se adquirió; describir limitaciones si falta el punto temporal requerido o la ingesta fue incompleta.",
+        "placeholder": "Vaciamiento de comida sólida [dentro de límites / retrasado / acelerado / indeterminado] según el protocolo y los valores de referencia validados para la comida empleada. Informar retención a 4 h si se adquirió directamente. Un estudio de 2 h o menos no equivale a un protocolo completo de 4 h para evaluar retraso; si falta la medición directa a 4 h, describirlo como limitado/incompleto y no extrapolar el resultado. Si la ingesta fue incompleta, hubo vómitos o se usó comida no estandarizada sin referencias validadas, evitar clasificación categórica.",
         "order": 2
       },
       {
@@ -2066,14 +2066,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas, glucemia, medicamentos y condiciones de preparación. Si se utilizó comida alternativa o protocolo no estandarizado, aplicar solo referencias validadas localmente y explicitar limitaciones. No emitir recomendaciones terapéuticas automáticas.",
+        "placeholder": "Correlacionar con síntomas, glucemia, medicamentos y condiciones de preparación. La hiperglucemia y fármacos que alteran la motilidad (incluidos opioides, procinéticos y agonistas GLP-1) pueden confundir el resultado; la revisión/suspensión temporal debe individualizarse con el prescriptor y protocolo local, sin recomendaciones automáticas de suspensión. Si se utilizó comida alternativa o protocolo no estandarizado, aplicar solo referencias validadas localmente y explicitar limitaciones. No emitir recomendaciones terapéuticas automáticas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-25T00:00:00",
-    "updated_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T02:35:00",
     "content_source": "clinical_split_v2"
   },
   {
