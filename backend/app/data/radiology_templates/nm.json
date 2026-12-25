@@ -1453,19 +1453,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Confirmar indicación oncológica y ausencia de contraindicaciones según ficha técnica vigente. Registrar ciclo [n/6], peso, actividad prescrita y administrada, lote, fecha, vía IV, hemograma reciente, consentimiento, estado clínico y tratamiento concomitante relevante."
+        "text": "Indicación: cáncer de próstata resistente a la castración, sintomático, con metástasis óseas y sin metástasis viscerales conocidas. Registrar ciclo [1–6], peso, actividad prescrita 55 kBq/kg, fecha/hora, lote, actividad calibrada y vía IV. Hemograma basal y antes de cada dosis: primera administración ANC ≥1,5 ×10⁹/L, plaquetas ≥100 ×10⁹/L y Hb ≥10 g/dL; posteriores ANC ≥1,0 ×10⁹/L y plaquetas ≥50 ×10⁹/L. Documentar reserva medular, tratamientos previos, estado clínico y medicación. No usar con abiraterona más prednisona/prednisolona por aumento de fracturas/mortalidad."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Actividad administrada y residual, permeabilidad de vía, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma y fecha, síntomas, eventos adversos y medicación concomitante. Imágenes posteriores solo si se realizaron por indicación específica."
+        "text": "Actividad neta administrada y residual, calibración, acceso IV, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma/fecha, síntomas, eventos adversos y soporte hematológico. No describir imágenes no realizadas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Administración de 223Ra [completada / diferida / no administrada], ciclo [n/6], para indicación documentada. Este informe no constituye evaluación de respuesta radiológica."
+        "text": "Administración de ²²³Ra [completada / diferida / suspendida], ciclo [n/6], actividad [ ] kBq (55 kBq/kg prescritos), [sin/con] incidencias. Este informe documenta terapia, no respuesta tumoral."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Control de hemograma antes de cada ciclo y seguimiento clínico. Registrar toxicidad hematológica y coordinación con oncología/urología; cumplir ficha técnica y recomendaciones locales de radioprotección."
+        "text": "Obtener hemograma antes de cada dosis. Si ANC/plaquetas no recuperan umbrales de ficha en 6–8 semanas pese a soporte, no continuar y reevaluar con oncología. Vigilar mielosupresión. No combinar con abiraterona más prednisona/prednisolona; seguir ficha y radioprotección local."
       }
     },
     "sections": [
@@ -1474,7 +1474,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Confirmar indicación oncológica y ausencia de contraindicaciones según ficha técnica vigente. Registrar ciclo [n/6], peso, actividad prescrita y administrada, lote, fecha, vía IV, hemograma reciente, consentimiento, estado clínico y tratamiento concomitante relevante.",
+        "placeholder": "Indicación: cáncer de próstata resistente a la castración, sintomático, con metástasis óseas y sin metástasis viscerales conocidas. Registrar ciclo [1–6], peso, actividad prescrita 55 kBq/kg, fecha/hora, lote, actividad calibrada y vía IV. Hemograma basal y antes de cada dosis: primera administración ANC ≥1,5 ×10⁹/L, plaquetas ≥100 ×10⁹/L y Hb ≥10 g/dL; posteriores ANC ≥1,0 ×10⁹/L y plaquetas ≥50 ×10⁹/L. Documentar reserva medular, tratamientos previos, estado clínico y medicación. No usar con abiraterona más prednisona/prednisolona por aumento de fracturas/mortalidad.",
         "order": 0
       },
       {
@@ -1482,7 +1482,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Actividad administrada y residual, permeabilidad de vía, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma y fecha, síntomas, eventos adversos y medicación concomitante. Imágenes posteriores solo si se realizaron por indicación específica.",
+        "placeholder": "Actividad neta administrada y residual, calibración, acceso IV, incidencias/extravasación, tolerancia y estado al alta. Registrar hemograma/fecha, síntomas, eventos adversos y soporte hematológico. No describir imágenes no realizadas.",
         "order": 1
       },
       {
@@ -1490,7 +1490,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Administración de 223Ra [completada / diferida / no administrada], ciclo [n/6], para indicación documentada. Este informe no constituye evaluación de respuesta radiológica.",
+        "placeholder": "Administración de ²²³Ra [completada / diferida / suspendida], ciclo [n/6], actividad [ ] kBq (55 kBq/kg prescritos), [sin/con] incidencias. Este informe documenta terapia, no respuesta tumoral.",
         "order": 2
       },
       {
@@ -1498,7 +1498,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control de hemograma antes de cada ciclo y seguimiento clínico. Registrar toxicidad hematológica y coordinación con oncología/urología; cumplir ficha técnica y recomendaciones locales de radioprotección.",
+        "placeholder": "Obtener hemograma antes de cada dosis. Si ANC/plaquetas no recuperan umbrales de ficha en 6–8 semanas pese a soporte, no continuar y reevaluar con oncología. Vigilar mielosupresión. No combinar con abiraterona más prednisona/prednisolona; seguir ficha y radioprotección local.",
         "order": 3
       }
     ],
@@ -1518,19 +1518,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Tras planificación angiográfica y colocación de catéter en posición prevista para tratamiento, administrar 99mTc-MAA por vía intraarterial. Documentar posición, ramas embolizadas, actividad, adquisición planar y SPECT/CT, cobertura, método de cálculo de shunt pulmonar y estudios anatómicos revisados."
+        "text": "Mapeo pre-radioembolización: indicación, anatomía, angiografía, posición exacta del microcatéter prevista para terapia, ramas embolizadas/protegidas y cambios de flujo. Administrar ⁹⁹ᵐTc-MAA en esa posición; registrar actividad, volumen, lote, hora, infusión y residuo. Adquirir planar de abdomen incluyendo hígado/pulmones y SPECT/CT con cobertura para shunt y distribución extrahepática. Documentar reconstrucción, ROIs, segmentación y fórmula de shunt pulmonar. Simulación representativa solo si posición y condiciones se aproximan a la infusión terapéutica."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución intrahepática de MAA por territorios, actividad pulmonar y cálculo de fracción de shunt [método]. Captación extrahepática [localización]. Volúmenes y segmentación [ ], regiones de interés y limitaciones técnicas. Señalar si la posición del catéter difiere de la prevista."
+        "text": "Distribución intrahepática por territorio/tumor, actividad pulmonar, captación gastrointestinal/extrahepática y posible pertecnetato libre. Informar shunt pulmonar, método, ROIs, corrección, volúmenes y dosis estimada por modelo. Registrar variantes arteriales, reflujo, estasis, posición de catéter y diferencias del plan."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mapeo [apto / no apto / requiere modificación] para planificación, con shunt pulmonar estimado [ ] y distribución [ ]. La distribución de MAA es una aproximación pretratamiento y no predice de forma exacta la distribución final de microesferas."
+        "text": "Mapeo ⁹⁹ᵐTc-MAA [adecuado / no adecuado / requiere corrección], shunt [ ] y distribución [ ]. La biodistribución MAA no predice exactamente las microesferas ⁹⁰Y; integrar anatomía, producto, catéter y modelo."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Integrar con angiografía, anatomía, producto de microesferas y modelo dosimétrico validado. Documentar cambios de catéter/flujo y reevaluar seguridad antes de autorizar tratamiento."
+        "text": "Revisar plan dosimétrico específico para resina/vidrio y reproducibilidad de catéter/flujo. Ante shunt o captación gastrointestinal relevante, reevaluar actividad, protección o elegibilidad. No extrapolar dosimetría entre productos. Considerar verificación postratamiento cuantitativa."
       }
     },
     "sections": [
@@ -1539,7 +1539,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tras planificación angiográfica y colocación de catéter en posición prevista para tratamiento, administrar 99mTc-MAA por vía intraarterial. Documentar posición, ramas embolizadas, actividad, adquisición planar y SPECT/CT, cobertura, método de cálculo de shunt pulmonar y estudios anatómicos revisados.",
+        "placeholder": "Mapeo pre-radioembolización: indicación, anatomía, angiografía, posición exacta del microcatéter prevista para terapia, ramas embolizadas/protegidas y cambios de flujo. Administrar ⁹⁹ᵐTc-MAA en esa posición; registrar actividad, volumen, lote, hora, infusión y residuo. Adquirir planar de abdomen incluyendo hígado/pulmones y SPECT/CT con cobertura para shunt y distribución extrahepática. Documentar reconstrucción, ROIs, segmentación y fórmula de shunt pulmonar. Simulación representativa solo si posición y condiciones se aproximan a la infusión terapéutica.",
         "order": 0
       },
       {
@@ -1547,7 +1547,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución intrahepática de MAA por territorios, actividad pulmonar y cálculo de fracción de shunt [método]. Captación extrahepática [localización]. Volúmenes y segmentación [ ], regiones de interés y limitaciones técnicas. Señalar si la posición del catéter difiere de la prevista.",
+        "placeholder": "Distribución intrahepática por territorio/tumor, actividad pulmonar, captación gastrointestinal/extrahepática y posible pertecnetato libre. Informar shunt pulmonar, método, ROIs, corrección, volúmenes y dosis estimada por modelo. Registrar variantes arteriales, reflujo, estasis, posición de catéter y diferencias del plan.",
         "order": 1
       },
       {
@@ -1555,7 +1555,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mapeo [apto / no apto / requiere modificación] para planificación, con shunt pulmonar estimado [ ] y distribución [ ]. La distribución de MAA es una aproximación pretratamiento y no predice de forma exacta la distribución final de microesferas.",
+        "placeholder": "Mapeo ⁹⁹ᵐTc-MAA [adecuado / no adecuado / requiere corrección], shunt [ ] y distribución [ ]. La biodistribución MAA no predice exactamente las microesferas ⁹⁰Y; integrar anatomía, producto, catéter y modelo.",
         "order": 2
       },
       {
@@ -1563,7 +1563,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con angiografía, anatomía, producto de microesferas y modelo dosimétrico validado. Documentar cambios de catéter/flujo y reevaluar seguridad antes de autorizar tratamiento.",
+        "placeholder": "Revisar plan dosimétrico específico para resina/vidrio y reproducibilidad de catéter/flujo. Ante shunt o captación gastrointestinal relevante, reevaluar actividad, protección o elegibilidad. No extrapolar dosimetría entre productos. Considerar verificación postratamiento cuantitativa.",
         "order": 3
       }
     ],
@@ -1583,19 +1583,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Documentar indicación, producto [resina / vidrio], actividad prescrita, actividad medida y administrada, calibración/fecha de referencia, lote, dosis residual, posición del catéter, arterias tratadas, ramas protegidas/embolizadas, volumen y velocidad de infusión, angiografía de control y dosimetría prescrita."
+        "text": "Radioembolización hepática: indicación, producto [resina/vidrio], territorio, plan dosimétrico, actividad prescrita, calibración, actividad neta prevista, lote, volumen y residuo. Registrar angiografía, posición/punta del microcatéter, ramas tratadas/protegidas, flujo, protocolo de infusión y cambios anatómicos desde el mapeo MAA. Dosimetría específica del producto/modelo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Procedimiento guiado por imagen: posición del microcatéter [ ], territorios tratados [ ], administración [completa / parcial], actividad residual y estimación de actividad realmente administrada. Registrar reflujo, estasis, vasoespasmo, embolización no objetivo, extravasación u otras incidencias; estado al finalizar."
+        "text": "Actividad neta realmente administrada (medir vial, tubos y catéter antes/después), tiempo/velocidad de infusión, posición del catéter, territorios, reflujo, estasis, vasoespasmo, interrupción, embolización no objetivo o extravasación. Registrar angiografía final, estado clínico y complicaciones; no inferir dosis a partir de actividad prescrita."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Radioembolización [completada / parcial / suspendida] en [territorio], con actividad administrada [ ] y [sin / con] incidencias. La evaluación de distribución y dosis absorbida final requiere estudio postratamiento cuando esté indicado."
+        "text": "Radioembolización ⁹⁰Y [completada/parcial/suspendida] en [territorio], producto [ ], actividad neta [ ], [sin/con] incidencias. MAA simula, pero no garantiza biodistribución idéntica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Vigilancia clínica y seguimiento por equipo multidisciplinario. Realizar verificación postratamiento según protocolo local; documentar eventos adversos y plan de seguimiento hepático."
+        "text": "Verificación postratamiento con ⁹⁰Y PET/CT preferente cuando disponible o SPECT/CT con correcciones apropiadas. Revisar actividad extrahepática, cobertura tumoral, parénquima sano y pulmón. Dosimetría postratamiento solo con imágenes cuantitativas y método validado; planar o SPECT no cuantitativa no permite dosis absoluta. Coordinar seguimiento multidisciplinario."
       }
     },
     "sections": [
@@ -1604,7 +1604,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Documentar indicación, producto [resina / vidrio], actividad prescrita, actividad medida y administrada, calibración/fecha de referencia, lote, dosis residual, posición del catéter, arterias tratadas, ramas protegidas/embolizadas, volumen y velocidad de infusión, angiografía de control y dosimetría prescrita.",
+        "placeholder": "Radioembolización hepática: indicación, producto [resina/vidrio], territorio, plan dosimétrico, actividad prescrita, calibración, actividad neta prevista, lote, volumen y residuo. Registrar angiografía, posición/punta del microcatéter, ramas tratadas/protegidas, flujo, protocolo de infusión y cambios anatómicos desde el mapeo MAA. Dosimetría específica del producto/modelo.",
         "order": 0
       },
       {
@@ -1612,7 +1612,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento guiado por imagen: posición del microcatéter [ ], territorios tratados [ ], administración [completa / parcial], actividad residual y estimación de actividad realmente administrada. Registrar reflujo, estasis, vasoespasmo, embolización no objetivo, extravasación u otras incidencias; estado al finalizar.",
+        "placeholder": "Actividad neta realmente administrada (medir vial, tubos y catéter antes/después), tiempo/velocidad de infusión, posición del catéter, territorios, reflujo, estasis, vasoespasmo, interrupción, embolización no objetivo o extravasación. Registrar angiografía final, estado clínico y complicaciones; no inferir dosis a partir de actividad prescrita.",
         "order": 1
       },
       {
@@ -1620,7 +1620,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radioembolización [completada / parcial / suspendida] en [territorio], con actividad administrada [ ] y [sin / con] incidencias. La evaluación de distribución y dosis absorbida final requiere estudio postratamiento cuando esté indicado.",
+        "placeholder": "Radioembolización ⁹⁰Y [completada/parcial/suspendida] en [territorio], producto [ ], actividad neta [ ], [sin/con] incidencias. MAA simula, pero no garantiza biodistribución idéntica.",
         "order": 2
       },
       {
@@ -1628,7 +1628,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia clínica y seguimiento por equipo multidisciplinario. Realizar verificación postratamiento según protocolo local; documentar eventos adversos y plan de seguimiento hepático.",
+        "placeholder": "Verificación postratamiento con ⁹⁰Y PET/CT preferente cuando disponible o SPECT/CT con correcciones apropiadas. Revisar actividad extrahepática, cobertura tumoral, parénquima sano y pulmón. Dosimetría postratamiento solo con imágenes cuantitativas y método validado; planar o SPECT no cuantitativa no permite dosis absoluta. Coordinar seguimiento multidisciplinario.",
         "order": 3
       }
     ],
@@ -1648,19 +1648,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Imagen postadministración con [90Y PET/CT / 90Y bremsstrahlung SPECT/CT / modalidad disponible]. Documentar tiempo postratamiento, cobertura, adquisición, corrección de atenuación/dispersión, reconstrucción, calibración cuantitativa y método de dosimetría. Identificar producto y actividad administrada."
+        "text": "Imagen post-radioembolización [⁹⁰Y PET/CT / bremsstrahlung SPECT/CT / otra validada]. Registrar producto, actividad neta, fecha/hora, intervalo postinfusión, cobertura (hígado y pulmones si shunt; abdomen para extrahepática), adquisición, reconstrucción, correcciones, calibración y modelo. Diferenciar verificación cualitativa de dosimetría cuantitativa."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución de microesferas en territorios hepáticos, cobertura tumoral y parénquima no tumoral; actividad fuera del objetivo [localización]. Dosimetría absorbida [método/modelo], volúmenes, incertidumbre y parámetros de reconstrucción. Diferenciar evaluación cualitativa de cuantificación validada; imágenes planares o SPECT no cuantitativa no deben reportarse como dosimetría absoluta."
+        "text": "Distribución por tumor, hígado no tumoral, pulmón y estructuras extrahepáticas. Comparar con mapa MAA sin asumir concordancia. Si cuantitativa, informar VOI, actividad, volúmenes, dosis media/voxel, incertidumbre, calibración y método; separar tumor, hígado sano y pulmón. Sin corrección cuantitativa validada, informar solo cualitativamente y no dosis absoluta."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Distribución postratamiento [concordante / discordante] con el plan, con [hallazgos extrahepáticos / sin actividad extraobjetivo visible]. Dosis estimada a tumor y tejido sano [ ], con limitaciones del método."
+        "text": "Distribución [concordante/discordante] con plan, cobertura [ ], actividad extraobjetivo [ ], dosis [solo si cuantificación validada]. Diferencias MAA-microesferas pueden deberse a catéter, hemodinámica, anatomía y producto."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar de forma prioritaria actividad extrahepática o distribución no prevista. Correlacionar con evolución clínica, función hepática y seguimiento anatómico/metabólico; indicar incertidumbre de dosimetría."
+        "text": "Comunicar actividad extrahepática/distribución imprevista. Correlacionar dosimetría con respuesta/toxicidad; no calcular dosis desde imágenes no cuantitativas. Integrar función hepática, clínica e imagen de seguimiento."
       }
     },
     "sections": [
@@ -1669,7 +1669,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Imagen postadministración con [90Y PET/CT / 90Y bremsstrahlung SPECT/CT / modalidad disponible]. Documentar tiempo postratamiento, cobertura, adquisición, corrección de atenuación/dispersión, reconstrucción, calibración cuantitativa y método de dosimetría. Identificar producto y actividad administrada.",
+        "placeholder": "Imagen post-radioembolización [⁹⁰Y PET/CT / bremsstrahlung SPECT/CT / otra validada]. Registrar producto, actividad neta, fecha/hora, intervalo postinfusión, cobertura (hígado y pulmones si shunt; abdomen para extrahepática), adquisición, reconstrucción, correcciones, calibración y modelo. Diferenciar verificación cualitativa de dosimetría cuantitativa.",
         "order": 0
       },
       {
@@ -1677,7 +1677,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución de microesferas en territorios hepáticos, cobertura tumoral y parénquima no tumoral; actividad fuera del objetivo [localización]. Dosimetría absorbida [método/modelo], volúmenes, incertidumbre y parámetros de reconstrucción. Diferenciar evaluación cualitativa de cuantificación validada; imágenes planares o SPECT no cuantitativa no deben reportarse como dosimetría absoluta.",
+        "placeholder": "Distribución por tumor, hígado no tumoral, pulmón y estructuras extrahepáticas. Comparar con mapa MAA sin asumir concordancia. Si cuantitativa, informar VOI, actividad, volúmenes, dosis media/voxel, incertidumbre, calibración y método; separar tumor, hígado sano y pulmón. Sin corrección cuantitativa validada, informar solo cualitativamente y no dosis absoluta.",
         "order": 1
       },
       {
@@ -1685,7 +1685,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución postratamiento [concordante / discordante] con el plan, con [hallazgos extrahepáticos / sin actividad extraobjetivo visible]. Dosis estimada a tumor y tejido sano [ ], con limitaciones del método.",
+        "placeholder": "Distribución [concordante/discordante] con plan, cobertura [ ], actividad extraobjetivo [ ], dosis [solo si cuantificación validada]. Diferencias MAA-microesferas pueden deberse a catéter, hemodinámica, anatomía y producto.",
         "order": 2
       },
       {
@@ -1693,7 +1693,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar de forma prioritaria actividad extrahepática o distribución no prevista. Correlacionar con evolución clínica, función hepática y seguimiento anatómico/metabólico; indicar incertidumbre de dosimetría.",
+        "placeholder": "Comunicar actividad extrahepática/distribución imprevista. Correlacionar dosimetría con respuesta/toxicidad; no calcular dosis desde imágenes no cuantitativas. Integrar función hepática, clínica e imagen de seguimiento.",
         "order": 3
       }
     ],
@@ -1843,19 +1843,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Documentar tumor, localización exacta y procedimiento quirúrgico previsto; radiotrazador y preparación según indicación/protocolo local, actividad, volumen, hora, número, sitio, profundidad y vía de cada depósito [intradérmico/peritumoral/periareolar/subcutáneo u otra]. Registrar posición del paciente, imágenes dinámicas inmediatas sobre el territorio de drenaje, proyecciones planares tardías y SPECT/TC cuando ayude a localizar drenaje profundo, ectópico o no concluyente. Documentar tiempo entre inyección e imagen, marcación cutánea/fiduciales, contaminación o dificultades técnicas y comunicación al cirujano. No imponer una única técnica de inyección, actividad o ventana temporal a todos los tumores."
+        "text": "Indicación, tumor primario, localización/cicatriz y cirugía prevista. Registrar trazador, actividad, volumen, hora, número, sitio, profundidad y vía de cada depósito (intradérmica/peritumoral/periareolar/subcutánea u otra) según tumor. Posición del paciente, imágenes dinámicas inmediatas y planares tardías de cuencas potenciales; SPECT/CT si drenaje profundo/ectópico/no concluyente. Documentar tiempos, marcación cutánea/fiduciales, contaminación y comunicación quirúrgica. No universalizar técnica/dosis."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir sitio de inyección, trayectos linfáticos y secuencia temporal de drenaje. Identificar todos los ganglios centinela de primer escalón y su número por cuenca, localización anatómica precisa, lateralidad, profundidad/distancia a referencias cutáneas, tiempo de visualización y si son ectópicos o en tránsito. Describir ganglios de segundo/tercer escalón por separado, cuencas no visualizadas, drenaje bilateral/contralateral, reflujo o interrupción del trayecto, contaminación y limitaciones. La captación identifica drenaje funcional, no benignidad ni malignidad."
+        "text": "Sitio de inyección, trayectos y secuencia de drenaje. Ganglios centinela de primer escalón por número, cuenca, lateralidad, localización y profundidad; diferenciar ganglios en tránsito y de segundo escalón. Informar drenaje bilateral/contralateral, cuencas no visualizadas, ectópicos, reflujo, interrupción, contaminación y limitaciones. Captación indica drenaje, no histología."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Mapeo [completo / parcial / no concluyente / sin ganglio centinela visualizado], con [n] ganglio(s) centinela en [cuenca/localización/lateralidad], drenaje [habitual / atípico / múltiple]. Diferenciar ausencia de visualización de ausencia anatómica de drenaje. La gammagrafía no establece estado histopatológico ni sustituye biopsia del ganglio."
+        "text": "Mapeo [completo/parcial/no concluyente/sin ganglio visualizado], [n] ganglios centinela en [localización/cuenca/lateralidad], drenaje [habitual/atípico/múltiple]. No visualización no demuestra ausencia anatómica de drenaje; gammagrafía no establece metástasis."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Comunicar oportunamente al equipo quirúrgico el número y localización de cada ganglio centinela, cuencas atípicas y marcación cutánea, con imágenes etiquetadas cuando sea posible. Si el mapeo es parcial o no visualiza ganglio, discutir medidas adicionales según tumor, técnica y protocolo institucional; no interpretar como ausencia de metástasis."
+        "text": "Comunicar al cirujano número/localización, cuencas atípicas y marcación, con imágenes etiquetadas. Si parcial/negativo, discutir medidas adicionales según tumor/protocolo. Correlacionar con histopatología."
       }
     },
     "sections": [
@@ -1864,7 +1864,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tumor/indicación [ ], localización del primario o cicatriz, cirugía prevista. Radiotrazador [según tumor y protocolo], actividad, volumen, hora, número de depósitos, sitio anatómico, profundidad y vía [intradérmica/peritumoral/periareolar/subcutánea/otra]. Posición del paciente [ ]. Adquisición dinámica inmediata del territorio de drenaje, proyecciones planares tardías y SPECT/TC [si realizado/indicado]. Registrar tiempos, marcación cutánea/fiduciales, contaminación, incidencias y comunicación con cirugía. No asumir un esquema universal de actividad, inyección o adquisición.",
+        "placeholder": "Indicación, tumor primario, localización/cicatriz y cirugía prevista. Registrar trazador, actividad, volumen, hora, número, sitio, profundidad y vía de cada depósito (intradérmica/peritumoral/periareolar/subcutánea u otra) según tumor. Posición del paciente, imágenes dinámicas inmediatas y planares tardías de cuencas potenciales; SPECT/CT si drenaje profundo/ectópico/no concluyente. Documentar tiempos, marcación cutánea/fiduciales, contaminación y comunicación quirúrgica. No universalizar técnica/dosis.",
         "order": 0
       },
       {
@@ -1872,7 +1872,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Sitio de inyección y calidad [ ]. Trayectos linfáticos [ ]. Ganglios centinela de primer escalón: número por cuenca [ ], localización anatómica precisa, lateralidad, profundidad/distancia a referencias cutáneas, tiempo de visualización y carácter ectópico/en tránsito [ ]. Ganglios de segundo/tercer escalón [ ] descritos por separado. Drenaje bilateral/contralateral o cuencas no visualizadas [ ]. Reflujo, interrupción, contaminación o limitaciones [ ].",
+        "placeholder": "Sitio de inyección, trayectos y secuencia de drenaje. Ganglios centinela de primer escalón por número, cuenca, lateralidad, localización y profundidad; diferenciar ganglios en tránsito y de segundo escalón. Informar drenaje bilateral/contralateral, cuencas no visualizadas, ectópicos, reflujo, interrupción, contaminación y limitaciones. Captación indica drenaje, no histología.",
         "order": 1
       },
       {
@@ -1880,7 +1880,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Mapeo [completo / parcial / no concluyente / sin ganglio centinela visualizado]. Se identifican [n] ganglios centinela en [cuencas/localizaciones], con drenaje [habitual/atípico/múltiple]. La no visualización no demuestra ausencia anatómica de drenaje. La captación gammagráfica no determina metástasis ni estado histopatológico.",
+        "placeholder": "Mapeo [completo/parcial/no concluyente/sin ganglio visualizado], [n] ganglios centinela en [localización/cuenca/lateralidad], drenaje [habitual/atípico/múltiple]. No visualización no demuestra ausencia anatómica de drenaje; gammagrafía no establece metástasis.",
         "order": 2
       },
       {
@@ -1888,7 +1888,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar directamente al equipo quirúrgico número y localización de ganglios centinela, drenaje ectópico/múltiple y sitios de marcación; adjuntar imágenes etiquetadas. Si el mapeo es parcial o negativo, discutir medidas adicionales según tumor, técnica y protocolo institucional. El resultado no sustituye evaluación histológica.",
+        "placeholder": "Comunicar al cirujano número/localización, cuencas atípicas y marcación, con imágenes etiquetadas. Si parcial/negativo, discutir medidas adicionales según tumor/protocolo. Correlacionar con histopatología.",
         "order": 3
       }
     ],
@@ -1908,19 +1908,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Documentar motivo, extremidad/lateralidad, edema y antecedentes de cirugía, radioterapia, infección, trauma o enfermedad venosa. Registrar radiotrazador, tamaño de partícula cuando se conozca, actividad, volumen, sitio, número, profundidad y vía de depósitos (habitualmente interdigitales subcutáneos/intradérmicos), y si se estudiaron ambos lados en condiciones comparables. Adquirir imágenes dinámicas/tempranas y estáticas tardías desde el sitio de inyección hasta cuencas proximales y abdomen/hígado según protocolo; documentar ejercicio/estimulación muscular, tiempos exactos y eventual SPECT/TC para territorios profundos/centrales o hallazgos dudosos. La evaluación del sistema profundo requiere protocolo específico y no debe suponerse a partir de inyecciones superficiales. Registrar incidencias que alteren migración, incluida posible inyección intravascular."
+        "text": "Indicación, extremidad/lateralidad, edema y antecedentes de cirugía, radioterapia, infección, trauma, neoplasia o enfermedad venosa. Registrar trazador (p. ej. ⁹⁹ᵐTc-nanocoloide), actividad, volumen, sitios/número/profundidad/vía de depósitos y tamaño de partícula si conocido. Comparación bilateral en condiciones equivalentes. Imágenes dinámicas/tempranas y tardías desde depósitos a cuencas proximales y abdomen/hígado; tiempos, posición, ejercicio, SPECT/CT si pregunta profunda/central. Registrar inyección intravascular/extravasación."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Comparar lados y describir visualización, número/calibre y continuidad de vasos linfáticos, progresión proximal, tiempo de aparición ganglionar y distribución por cuencas (poplítea, inguinal, ilíaca, axilar u otras según extremidad), colaterales, ganglios en tránsito, reflujo dérmico/dermal backflow, retención en depósitos y actividad extra-linfática. Describir captación hepática/vascular tardía si observada y su contexto. Si se cuantifica, consignar método (p. ej., aclaramiento del depósito, captación ganglionar o índice de transporte), corrección por decaimiento, tiempos y referencia local validada; los tiempos y umbrales dependen de trazador, tamaño de partícula, inyección y ejercicio."
+        "text": "Comparar lados; vasos linfáticos, continuidad y progresión, tiempo de tránsito, ganglios por cuencas, colaterales, ganglios en tránsito, reflujo dérmico, retención en depósitos y actividad extra-linfática. Si cuantifica aclaramiento/índice, consignar método, tiempos, corrección y referencia local validada; considerar trazador, partícula, profundidad y ejercicio."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Patrón [sin alteración significativa / retraso de transporte / reducción o ausencia de visualización de vías / colaterales / reflujo dérmico / alteración mixta], predominio [derecho/izquierdo/bilateral], con comparación entre lados y limitaciones. Los hallazgos demuestran alteración funcional del transporte, pero no distinguen por sí solos etiología primaria de secundaria ni sustituyen evaluación clínica."
+        "text": "Patrón [normal/retraso/reducción o ausencia de vías/colaterales/reflujo dérmico/mixto] en [lado], [simétrico/asimétrico]. Compatible con alteración funcional del transporte. No distingue por sí solo linfedema primario/secundario ni establece etiología o nivel anatómico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con exploración, evolución, mediciones de volumen, antecedentes y evaluación venosa. Si se requiere planificación quirúrgica o evaluación de territorios profundos/centrales, considerar técnica complementaria (SPECT/TC u otra modalidad linfática) según pregunta clínica. No inferir causa, nivel anatómico exacto de obstrucción ni indicación quirúrgica a partir de un único signo o punto de corte no validado."
+        "text": "Correlacionar con exploración, volumen, evolución, antecedentes y evaluación venosa. Considerar en sospecha de linfedema primario/secundario o edema no aclarado; para planificación quirúrgica/territorios profundos, técnica complementaria. No indicar cirugía por un signo aislado."
       }
     },
     "sections": [
@@ -1929,7 +1929,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, extremidad/lateralidad, edema y antecedentes (cirugía, radioterapia, infección, trauma, enfermedad venosa). Trazador [99mTc-nanocoloide u otro], tamaño de partícula si conocido, actividad, volumen, sitios/número/profundidad/vía de depósitos [interdigital subcutánea/intradérmica u otros]. Estudio [unilateral/bilateral] con condiciones comparables. Imágenes dinámicas/tempranas y estáticas tardías desde depósitos hasta cuencas proximales y abdomen/hígado; registrar tiempos exactos, ejercicio/estimulación muscular, SPECT/TC [si indicado], y si se exploró sistema profundo mediante protocolo específico. Documentar sospecha de inyección intravascular, extravasación u otras incidencias.",
+        "placeholder": "Indicación, extremidad/lateralidad, edema y antecedentes de cirugía, radioterapia, infección, trauma, neoplasia o enfermedad venosa. Registrar trazador (p. ej. ⁹⁹ᵐTc-nanocoloide), actividad, volumen, sitios/número/profundidad/vía de depósitos y tamaño de partícula si conocido. Comparación bilateral en condiciones equivalentes. Imágenes dinámicas/tempranas y tardías desde depósitos a cuencas proximales y abdomen/hígado; tiempos, posición, ejercicio, SPECT/CT si pregunta profunda/central. Registrar inyección intravascular/extravasación.",
         "order": 0
       },
       {
@@ -1937,7 +1937,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparación derecha/izquierda. Vasos linfáticos: visualización, número/calibre, continuidad y progresión proximal [ ]. Tiempo de tránsito y momento de visualización de ganglios [ ], por cuencas [poplítea/inguinal/ilíaca/axilar/otras]. Colaterales/ganglios en tránsito [ ], reflujo dérmico [ ], retención en depósitos [ ], actividad extra-linfática [ ], actividad hepática/vascular tardía [ ]. Cuantificación [método, valor, corrección por decaimiento y referencia local] si realizada. Señalar influencia de tamaño de partícula, profundidad de inyección, ejercicio y tiempos.",
+        "placeholder": "Comparar lados; vasos linfáticos, continuidad y progresión, tiempo de tránsito, ganglios por cuencas, colaterales, ganglios en tránsito, reflujo dérmico, retención en depósitos y actividad extra-linfática. Si cuantifica aclaramiento/índice, consignar método, tiempos, corrección y referencia local validada; considerar trazador, partícula, profundidad y ejercicio.",
         "order": 1
       },
       {
@@ -1945,7 +1945,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón [sin alteración significativa / retraso de transporte / reducción o ausencia de vías / colaterales / reflujo dérmico / mixto] en [extremidad/lado], [asimétrico/simétrico]. Interpretar en conjunto y con el protocolo y trazador empleados; no atribuir etiología primaria o secundaria ni nivel anatómico exacto de obstrucción solo por la imagen.",
+        "placeholder": "Patrón [normal/retraso/reducción o ausencia de vías/colaterales/reflujo dérmico/mixto] en [lado], [simétrico/asimétrico]. Compatible con alteración funcional del transporte. No distingue por sí solo linfedema primario/secundario ni establece etiología o nivel anatómico.",
         "order": 2
       },
       {
@@ -1953,7 +1953,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, exploración, volumen de extremidades, antecedentes y evaluación venosa. Para planificación quirúrgica o sospecha de afectación profunda/central, considerar SPECT/TC u otra técnica linfática complementaria según pregunta clínica. No extrapolar umbrales de tránsito/cuantificación entre trazadores o protocolos ni indicar cirugía a partir de un hallazgo aislado.",
+        "placeholder": "Correlacionar con exploración, volumen, evolución, antecedentes y evaluación venosa. Considerar en sospecha de linfedema primario/secundario o edema no aclarado; para planificación quirúrgica/territorios profundos, técnica complementaria. No indicar cirugía por un signo aislado.",
         "order": 3
       }
     ],
@@ -1973,19 +1973,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio multifásico focal: flujo durante inyección, pool precoz y fase ósea tardía; documentar tiempos y región."
+        "text": "Indicación y región. Administrar bolo IV ⁹⁹ᵐTc-MDP/HDP/difosfonato; registrar actividad, hora y calidad de inyección. Fase 1 flujo: cámara posicionada antes de inyección, dinámica (1–3 s/cuadro, 30–60 cuadros). Fase 2 pool inmediato 3–5 min y dentro de 10 min. Fase 3 ósea tardía habitualmente 2–4 h; vistas/SPECT-CT según región. Documentar trauma, cirugía, prótesis, infección y limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir cada fase por separado, su concordancia, localización y correlato SPECT/TC."
+        "text": "Describir por separado perfusión/flujo, hiperemia en pool y captación osteoblástica tardía; localización, extensión, intensidad y comparación contralateral. Concordancia/discordancia y correlato SPECT/CT (hueso, partes blandas, interfaz protésica). Identificar fractura, remodelación, prótesis y cambios posquirúrgicos."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Patrón trifásico y grado de inespecificidad; no atribuir infección automáticamente."
+        "text": "Patrón [hiperémico y osteoblástico concordante/hiperemia sin aumento tardío/aumento tardío aislado/normal/indeterminado]. Puede apoyar proceso activo, pero es inespecífico; no diagnosticar por sí solo osteomielitis, infección protésica ni aflojamiento séptico."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación clínica y microbiológica; técnica específica para infección protésica cuando esté indicada."
+        "text": "Integrar clínica, marcadores inflamatorios, microbiología e imagen anatómica. Ante infección protésica/osteomielitis posquirúrgica, considerar leucocitos marcados ± médula ósea u otra técnica. Advertir limitaciones por cirugía/fractura reciente, prótesis o inflamación no infecciosa."
       }
     },
     "sections": [
@@ -1994,7 +1994,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y región [ ]. Administrar bolo IV de [99mTc-MDP / 99mTc-HDP / difosfonato], registrar actividad, sitio y calidad de inyección. Fase 1: imágenes dinámicas de flujo durante la inyección, con región y duración [ ]. Fase 2: imágenes estáticas de pool inmediatamente después, dentro de los primeros 10 min. Fase 3: imágenes tardías óseas habitualmente a las 2–4 h; fase adicional tardía [si realizada]. Vistas y SPECT/TC [ ]. Registrar cirugía, prótesis, trauma reciente, antibióticos y limitaciones.",
+        "placeholder": "Indicación y región. Administrar bolo IV ⁹⁹ᵐTc-MDP/HDP/difosfonato; registrar actividad, hora y calidad de inyección. Fase 1 flujo: cámara posicionada antes de inyección, dinámica (1–3 s/cuadro, 30–60 cuadros). Fase 2 pool inmediato 3–5 min y dentro de 10 min. Fase 3 ósea tardía habitualmente 2–4 h; vistas/SPECT-CT según región. Documentar trauma, cirugía, prótesis, infección y limitaciones.",
         "order": 0
       },
       {
@@ -2002,7 +2002,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase de flujo: [aumento / simetría / disminución] de perfusión en [ ]. Pool: [hiperemia / ausencia de hiperemia] en [hueso/tejidos blandos]. Fase ósea tardía: captación [focal/difusa] en [estructura]. Comparación contralateral [ ]. SPECT/TC localiza el hallazgo en [componente óseo / partes blandas / interfaz protésica]. Documentar si las fases son concordantes o discordantes y la calidad de cada una.",
+        "placeholder": "Describir por separado perfusión/flujo, hiperemia en pool y captación osteoblástica tardía; localización, extensión, intensidad y comparación contralateral. Concordancia/discordancia y correlato SPECT/CT (hueso, partes blandas, interfaz protésica). Identificar fractura, remodelación, prótesis y cambios posquirúrgicos.",
         "order": 1
       },
       {
@@ -2010,7 +2010,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón [hiperémico y osteoblástico concordante / solo aumento tardío / solo hiperemia / sin alteraciones / indeterminado] en [ ]. Hallazgos compatibles con proceso activo, pero no específicos de infección. No diagnosticar osteomielitis, infección protésica o aflojamiento séptico exclusivamente por captación trifásica.",
+        "placeholder": "Patrón [hiperémico y osteoblástico concordante/hiperemia sin aumento tardío/aumento tardío aislado/normal/indeterminado]. Puede apoyar proceso activo, pero es inespecífico; no diagnosticar por sí solo osteomielitis, infección protésica ni aflojamiento séptico.",
         "order": 2
       },
       {
@@ -2018,7 +2018,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con examen clínico, marcadores inflamatorios, microbiología y modalidad anatómica. Si la pregunta es infección protésica, considerar técnicas específicas (p. ej. leucocitos marcados ± médula ósea) según contexto y protocolo. Comunicar limitaciones por cirugía reciente, fractura, prótesis o inflamación no infecciosa.",
+        "placeholder": "Integrar clínica, marcadores inflamatorios, microbiología e imagen anatómica. Ante infección protésica/osteomielitis posquirúrgica, considerar leucocitos marcados ± médula ósea u otra técnica. Advertir limitaciones por cirugía/fractura reciente, prótesis o inflamación no infecciosa.",
         "order": 3
       }
     ],
@@ -2083,14 +2083,31 @@
     "body_part": "ESTÓMAGO",
     "version": "1.0",
     "description": "Evaluación del vaciamiento gástrico de una comida líquida definida (nutritiva o no nutritiva). No equivale al estudio estándar de comida sólida; la interpretación requiere referencias específicas del líquido y del protocolo.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación; distinguir líquido nutritivo de agua/no nutritiva. Registrar composición/calorías, volumen, temperatura, trazador/actividad, vía oral o sonda (posición confirmada), ayuno, medicación, glucemia, inicio de adquisición durante ingesta, posición/proyección (LAO/anterior en líquido aislado), dinámica 30–60 min y tiempos tardíos si protocolo específico. Registrar vómitos, intolerancia y porcentaje ingerido."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distribución inicial, curva tiempo-actividad, ROI, corrección por decaimiento, porcentaje vaciado/retención y T½ si calculado. Indicar método, tiempos y referencias específicas para composición, volumen, vía y protocolo. No aplicar puntos de corte de comida sólida al líquido."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Vaciamiento líquido [normal/retrasado/acelerado/indeterminado] según referencia validada para líquido y método. Identificar líquido nutritivo o agua; si no hay referencia aplicable, informar cuantitativos sin clasificar normalidad."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "El vaciamiento líquido aislado tiene indicaciones específicas y no sustituye automáticamente el estudio sólido, estándar para síntomas habituales. Puede complementar estudio sólido normal o ser útil si no tolera sólidos/usa sonda. No extrapolar resultados líquidos a sólidos."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y pregunta fisiológica [ ]; tipo de líquido [nutritivo/no nutritivo/agua/fórmula/otro], composición, volumen y temperatura [ ]; radiotrazador y actividad [ ]; vía de administración [oral/sonda y localización confirmada/otra]; preparación y ayuno [ ]; posición [ ]; adquisición dinámica y tardía, duración y proyecciones [ ]; glucemia/medicación cuando pertinente [ ]; limitaciones [ ].",
+        "placeholder": "Indicación; distinguir líquido nutritivo de agua/no nutritiva. Registrar composición/calorías, volumen, temperatura, trazador/actividad, vía oral o sonda (posición confirmada), ayuno, medicación, glucemia, inicio de adquisición durante ingesta, posición/proyección (LAO/anterior en líquido aislado), dinámica 30–60 min y tiempos tardíos si protocolo específico. Registrar vómitos, intolerancia y porcentaje ingerido.",
         "order": 0
       },
       {
@@ -2098,7 +2115,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución inicial y vaciamiento del líquido [ ]; curva tiempo-actividad, ROI y corrección [ ]; porcentaje vaciado/retención y tiempo medio si calculados [ ]; reflujo/aspiración solo si el protocolo incluyó evaluación específica [ ]; incidencias, vómitos y limitaciones [ ]. Usar exclusivamente valores de referencia validados para el líquido, volumen, vía y protocolo empleados; no aplicar umbrales de comida sólida.",
+        "placeholder": "Distribución inicial, curva tiempo-actividad, ROI, corrección por decaimiento, porcentaje vaciado/retención y T½ si calculado. Indicar método, tiempos y referencias específicas para composición, volumen, vía y protocolo. No aplicar puntos de corte de comida sólida al líquido.",
         "order": 1
       },
       {
@@ -2106,7 +2123,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vaciamiento de fase líquida [dentro de límites / retrasado / acelerado / indeterminado] según referencias del protocolo específico. Identificar el líquido y método; si no existe referencia validada para esa preparación, describir datos cuantitativos sin asignar normalidad.",
+        "placeholder": "Vaciamiento líquido [normal/retrasado/acelerado/indeterminado] según referencia validada para líquido y método. Identificar líquido nutritivo o agua; si no hay referencia aplicable, informar cuantitativos sin clasificar normalidad.",
         "order": 2
       },
       {
@@ -2114,7 +2131,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "El vaciamiento líquido puede ser complementario o responder a una pregunta distinta; su utilidad depende del contexto. Correlacionar con síntomas y estudio sólido cuando esté indicado. No extrapolar resultados de líquidos a sólidos ni emitir recomendaciones terapéuticas automáticas.",
+        "placeholder": "El vaciamiento líquido aislado tiene indicaciones específicas y no sustituye automáticamente el estudio sólido, estándar para síntomas habituales. Puede complementar estudio sólido normal o ser útil si no tolera sólidos/usa sonda. No extrapolar resultados líquidos a sólidos.",
         "order": 3
       }
     ],
@@ -2131,14 +2148,31 @@
     "body_part": "ESTÓMAGO",
     "version": "1.0",
     "description": "Estudio combinado específico que cuantifica fases sólida y líquida en una misma sesión o protocolo secuencial. Se reserva para solicitudes que requieran ambas fases; no sustituye las plantillas de fase única.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación y pregunta clínica. Registrar componentes sólido/líquido, composición, volumen, trazadores/actividad: simultáneo habitual ⁹⁹ᵐTc-coloide de azufre para sólido y ¹¹¹In-DTPA para líquido ingeridos juntos; si alternativa secuencial con ⁹⁹ᵐTc, documentar orden y separación. Registrar ayuno, glucemia, medicación, porcentaje ingerido, tiempos, posición y proyecciones anterior/posterior. Documentar ventanas energéticas y corrección de contaminación cruzada/downscatter."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Fase sólida: curva/retención y método; fase líquida: curva/retención y método. Informar ROI, media geométrica si corresponde, corrección por decaimiento/contaminación cruzada, calidad y limitaciones por separado. Referencias validadas específicas para cada fase y comida; no intercambiar umbrales."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Fase sólida [interpretación con referencia propia]; fase líquida [interpretación con referencia propia]. Conclusión integrada solo si ambas fases adecuadas y existen referencias aplicables; si una fase está limitada, informar por separado."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "El estudio dual debe responder a pregunta concreta; no sustituye el protocolo sólido estándar cuando solo se evalúa gastroparesia habitual. Si no hay separación espectral/corrección validada, considerar estudio separado o secuencial y explicitar limitaciones."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación para estudio dual [ ]; componentes de comida sólida y líquida, volúmenes y radiotrazadores [ ]; esquema simultáneo o secuencial [ ]; radionúclidos, ventanas energéticas y corrección de contaminación cruzada [ ]; preparación/ayuno, glucemia, medicación [ ]; porcentaje ingerido y tiempos [ ]; posición y adquisiciones [ ]; incidencias/limitaciones [ ]. En protocolo simultáneo, documentar la separación de señales y el método validado por el servicio.",
+        "placeholder": "Indicación y pregunta clínica. Registrar componentes sólido/líquido, composición, volumen, trazadores/actividad: simultáneo habitual ⁹⁹ᵐTc-coloide de azufre para sólido y ¹¹¹In-DTPA para líquido ingeridos juntos; si alternativa secuencial con ⁹⁹ᵐTc, documentar orden y separación. Registrar ayuno, glucemia, medicación, porcentaje ingerido, tiempos, posición y proyecciones anterior/posterior. Documentar ventanas energéticas y corrección de contaminación cruzada/downscatter.",
         "order": 0
       },
       {
@@ -2146,7 +2180,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase sólida: retención/curva por tiempos [ ]; fase líquida: retención/curva por tiempos [ ]; método de cuantificación y correcciones [ ]; calidad y limitaciones específicas de cada fase [ ]. Aplicar a cada componente solo sus referencias validadas; no intercambiar umbrales ni curvas entre fases.",
+        "placeholder": "Fase sólida: curva/retención y método; fase líquida: curva/retención y método. Informar ROI, media geométrica si corresponde, corrección por decaimiento/contaminación cruzada, calidad y limitaciones por separado. Referencias validadas específicas para cada fase y comida; no intercambiar umbrales.",
         "order": 1
       },
       {
@@ -2154,7 +2188,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Fase sólida [interpretación según referencia propia]; fase líquida [interpretación según referencia propia]. Conclusión integrada solo si ambas fases fueron técnicamente adecuadas y existen valores de referencia aplicables; si una fase es limitada, declararlo por separado.",
+        "placeholder": "Fase sólida [interpretación con referencia propia]; fase líquida [interpretación con referencia propia]. Conclusión integrada solo si ambas fases adecuadas y existen referencias aplicables; si una fase está limitada, informar por separado.",
         "order": 2
       },
       {
@@ -2162,7 +2196,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar cada componente con la pregunta clínica. El protocolo dual no debe seleccionarse si solo se solicitó fase sólida o líquida; no emitir recomendaciones terapéuticas automáticas.",
+        "placeholder": "El estudio dual debe responder a pregunta concreta; no sustituye el protocolo sólido estándar cuando solo se evalúa gastroparesia habitual. Si no hay separación espectral/corrección validada, considerar estudio separado o secuencial y explicitar limitaciones.",
         "order": 3
       }
     ],
