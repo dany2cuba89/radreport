@@ -2966,3 +2966,27 @@ def test_tanda_209_splits_mri_breast_and_wrist_compound_templates():
     assert "no declarar respuesta patológica completa" in response_text
     assert "no se utiliza para seguimiento de hallazgos birads 3 de mamografía/ecografía" in followup["description"].lower()
     assert "no usar rm para diferir biopsia indicada" in followup_text
+
+
+def test_tanda_210_pancreas_pelvis_and_prostate_workflows_are_distinct_and_safe():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    pancreas = by_id["657d1962-d0af-4d71-8eab-a8f96bfd49a9"]
+    biliary_mrcp = by_id["c907427e-eb5f-49a6-af4a-13470ca39e1b"]
+    assert "no es una MRCP biliar primaria" in pancreas["description"]
+    assert "no clasificar quistes pancreáticos desde una MRCP no dedicada" in biliary_mrcp["sections"][2]["placeholder"].lower()
+
+    pelvic = by_id["6830aa74-b57d-4c58-a4a5-61936531dfb2"]
+    assert pelvic["defaults"] == {}
+    assert all(not (section["default_text"] or "").strip() for section in pelvic["sections"])
+
+    mapping = by_id["91b5fb30-208d-430c-88ca-8ba82807d71c"]
+    diagnostic = by_id["c98e4348-63e0-4360-b932-505b838aa283"]
+    surveillance = by_id["3f084798-38a3-44a8-8009-1abb77f4136b"]
+    assert "no es el procedimiento de biopsia" in mapping["description"]
+    assert "no es el informe de vigilancia activa" in diagnostic["description"]
+    assert "no es el informe diagnóstico inicial" in surveillance["description"]
+    active_text = " ".join(section["placeholder"] for section in surveillance["sections"]).lower()
+    assert "pi-qual v2 2 o 3" in active_text
+    assert "pi-qual ≥4" not in active_text
+    assert "pi-qual v2 1" in active_text and "precise x" in active_text
+    assert all(item["defaults"] == {} for item in (pancreas, pelvic, mapping, diagnostic, surveillance))
