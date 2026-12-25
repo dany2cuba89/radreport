@@ -3080,3 +3080,41 @@ def test_tanda_213_runoff_orbits_adrenal_cisternography_and_breast_localization_
     assert "no confundir con dsm/ctm para fugas espinales" in cisternography["sections"][3]["placeholder"].lower()
     assert "no es factible" in localization["description"].lower()
     assert "no realizar biopsia" in localization["sections"][0]["placeholder"].lower()
+
+
+def test_tanda_214_cardiac_mri_splits_acute_mi_and_cleans_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    reviewed_ids = [
+        "f1a0c002-0001-4000-8000-000000000001",
+        "f1a0c002-0001-4000-8000-000000000002",
+        "f1a0c002-0001-4000-8000-000000000003",
+        "f1a0c002-0001-4000-8000-000000000004",
+        "f1a0c002-0001-4000-8000-000000000005",
+        "f1a0c002-0001-4000-8000-000000000006",
+    ]
+    for template_id in reviewed_ids:
+        item = by_id[template_id]
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    chronic = by_id[reviewed_ids[0]]
+    acute = by_id[reviewed_ids[5]]
+    assert "crónica" in chronic["name"].lower()
+    assert "infarto agudo" in acute["name"].lower()
+    assert "no es el protocolo de caracterización de infarto agudo" in chronic["description"].lower()
+    assert "no debe retrasar" in acute["sections"][3]["placeholder"].lower()
+    assert "mvo" in acute["sections"][1]["placeholder"].lower()
+
+    stress = by_id[reviewed_ids[1]]
+    assert "estrés farmacológico" in stress["description"].lower()
+    myocarditis = by_id[reviewed_ids[2]]
+    myocarditis_text = " ".join(section["placeholder"] for section in myocarditis["sections"]).lower()
+    assert "≥1 marcador t1-based y ≥1 t2-based" in myocarditis_text
+    assert "no cumple el criterio combinado" in myocarditis_text
+
+    congenital = by_id[reviewed_ids[4]]
+    assert "fontan" in congenital["description"].lower()
+    assert "fallot" in congenital["description"].lower()
+    assert "no calcularlo si hay shunts múltiples" in congenital["sections"][1]["placeholder"].lower()
