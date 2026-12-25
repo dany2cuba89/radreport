@@ -1983,3 +1983,39 @@ def test_tanda_176_pelvis_foot_knee_patella_and_sacrum_coccyx():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_177_sinuses_tibia_ankle_kub_and_portable_chest():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    sinuses = by_id["05ba1048-5658-45e2-8b16-df131477edbd"]
+    tibia = by_id["4bfd7516-2234-44c0-b59b-5cf63b2eb780"]
+    ankle = by_id["5ca1e76b-86a2-40a0-b1b8-ab856a4dd474"]
+    kub = by_id["ae073379-7025-4faa-8b12-c95ff93033bc"]
+    chest = by_id["9e0714ba-02d0-41e6-a860-31f881e089d9"]
+
+    sinuses_text = " ".join(s["placeholder"] for s in sinuses["sections"]).lower()
+    assert "no se recomienda imagen" in sinuses["sections"][3]["placeholder"].lower()
+    assert "no distinguen de forma fiable" in sinuses_text
+    tibia_text = " ".join(s["placeholder"] for s in tibia["sections"]).lower()
+    assert "toda su longitud" in tibia["sections"][0]["placeholder"].lower()
+    assert "maisonneuve" in tibia_text and "articulaciones fuera del campo" in tibia["sections"][2]["placeholder"].lower()
+    ankle_text = " ".join(s["placeholder"] for s in ankle["sections"]).lower()
+    assert "ottawa" in ankle["sections"][0]["placeholder"].lower()
+    assert "no inferir estabilidad ligamentaria" in ankle["sections"][1]["placeholder"].lower()
+    assert "maisonneuve" in ankle["sections"][3]["placeholder"].lower()
+    kub_text = " ".join(s["placeholder"] for s in kub["sections"]).lower()
+    assert "no excluye litiasis" in kub_text and "radiopaco" in kub_text
+    assert "tc abdominopélvica sin contraste" in kub["sections"][3]["placeholder"].lower()
+    chest_text = " ".join(s["placeholder"] for s in chest["sections"]).lower()
+    assert "magnificación ap" in chest_text
+    assert "neumotórax/derrame pequeño" in chest["sections"][2]["placeholder"].lower()
+    assert "trayecto, extremo" in chest["sections"][1]["placeholder"].lower()
+    for item in (sinuses, tibia, ankle, kub, chest):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
