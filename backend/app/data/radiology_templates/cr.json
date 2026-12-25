@@ -4230,23 +4230,23 @@
     "id": "2b560cb1-85b7-4580-b894-191384164a6b",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Estudio radiográfico estándar de tórax en proyección posteroanterior y lateral",
+    "description": "Radiografía de tórax PA erecta y lateral para evaluación cardiopulmonar; valorar calidad técnica y anatomía en ambas proyecciones. La estimación de tamaño cardíaco requiere PA adecuada, inspiración suficiente y ausencia de rotación.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de tórax PA erecta y lateral [ ]; inspiración [adecuada/subóptima]; rotación [ ]; distancia foco-receptor [si conocida]; indicación [ ]."
+        "text": "Radiografía de tórax PA erecta y lateral [ ]; registrar indicación, posición, inspiración, rotación, penetración/exposición, colimación y limitaciones. Incluir ambos ápices y senos costofrénicos; escápulas fuera de campos pulmonares en PA cuando sea posible. Documentar si alguna proyección no se obtuvo."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Calidad técnica: inspiración [ ], rotación [ ], penetración [ ]. Pulmones y pleura por campos: opacidades/consolidación/nódulos/atelectasia/intersticio [ ]; derrame/neumotórax [ ]. Hilios y mediastino [ ]. Silueta cardiaca y relación cardiotorácica solo si la PA está bien inspirada y sin rotación [ ]. Diafragmas: altura y contorno [ ]; no describir movilidad en una radiografía estática. Huesos y partes blandas visibles [ ]."
+        "text": "Calidad: inspiración [ ], rotación [ ], penetración [ ]. Pulmones por campos y pleura: opacidades, consolidación, nódulos, atelectasia, patrón intersticial, derrame y neumotórax [ ]. Hilios/mediastino [ ]. Silueta cardíaca y relación cardiotorácica solo en PA erecta bien inspirada y sin rotación; no medir en AP ni extrapolar a proyección técnica deficiente. Diafragmas y senos costofrénicos [ ]; huesos/partes blandas visibles [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tórax PA/lateral: [sin hallazgos cardiopulmonares agudos / hallazgo específico]."
+        "text": "Tórax PA/lateral: [sin hallazgos cardiopulmonares agudos / hallazgo específico]. Describir distribución y localización; indicar limitaciones técnicas relevantes. Tamaño cardíaco [normal/aumentado/no valorable] solo si la PA es técnicamente adecuada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica y estudios previos. TC/US según hallazgo y pregunta clínica; no inferir movilidad diafragmática a partir de una radiografía estática."
+        "text": "Correlacionar con clínica y estudios previos. TC, ecografía o estudio adicional según hallazgo y pregunta clínica. Una radiografía normal no excluye todas las causas de síntomas persistentes; no inferir movilidad diafragmática a partir de imágenes estáticas."
       }
     },
     "sections": [
@@ -4255,7 +4255,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax PA erecta y lateral [ ]; inspiración [adecuada/subóptima]; rotación [ ]; distancia foco-receptor [si conocida]; indicación [ ].",
+        "placeholder": "Radiografía de tórax PA erecta y lateral [ ]; registrar indicación, posición, inspiración, rotación, penetración/exposición, colimación y limitaciones. Incluir ambos ápices y senos costofrénicos; escápulas fuera de campos pulmonares en PA cuando sea posible. Documentar si alguna proyección no se obtuvo.",
         "order": 0
       },
       {
@@ -4263,7 +4263,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Calidad técnica: inspiración [ ], rotación [ ], penetración [ ]. Pulmones y pleura por campos: opacidades/consolidación/nódulos/atelectasia/intersticio [ ]; derrame/neumotórax [ ]. Hilios y mediastino [ ]. Silueta cardiaca y relación cardiotorácica solo si la PA está bien inspirada y sin rotación [ ]. Diafragmas: altura y contorno [ ]; no describir movilidad en una radiografía estática. Huesos y partes blandas visibles [ ].",
+        "placeholder": "Calidad: inspiración [ ], rotación [ ], penetración [ ]. Pulmones por campos y pleura: opacidades, consolidación, nódulos, atelectasia, patrón intersticial, derrame y neumotórax [ ]. Hilios/mediastino [ ]. Silueta cardíaca y relación cardiotorácica solo en PA erecta bien inspirada y sin rotación; no medir en AP ni extrapolar a proyección técnica deficiente. Diafragmas y senos costofrénicos [ ]; huesos/partes blandas visibles [ ].",
         "order": 1
       },
       {
@@ -4271,7 +4271,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tórax PA/lateral: [sin hallazgos cardiopulmonares agudos / hallazgo específico].",
+        "placeholder": "Tórax PA/lateral: [sin hallazgos cardiopulmonares agudos / hallazgo específico]. Describir distribución y localización; indicar limitaciones técnicas relevantes. Tamaño cardíaco [normal/aumentado/no valorable] solo si la PA es técnicamente adecuada.",
         "order": 2
       },
       {
@@ -4279,14 +4279,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y estudios previos. TC/US según hallazgo y pregunta clínica; no inferir movilidad diafragmática a partir de una radiografía estática.",
+        "placeholder": "Correlacionar con clínica y estudios previos. TC, ecografía o estudio adicional según hallazgo y pregunta clínica. Una radiografía normal no excluye todas las causas de síntomas persistentes; no inferir movilidad diafragmática a partir de imágenes estáticas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "curated_clinical_audit"
   },
   {
@@ -4295,23 +4295,23 @@
     "id": "ea6ea632-1406-486a-ae9d-b292b58cc07c",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Plantilla estándar para Radiografía de Tórax Apical (Lordótica)",
+    "description": "Proyección AP lordótica/apical complementaria para separar clavículas y primeras costillas de los vértices pulmonares cuando una opacidad apical queda superpuesta en la radiografía estándar. No sustituye la evaluación global PA/lateral ni caracteriza por sí sola una lesión.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Radiografía de tórax en proyección AP lordótica/apical [posición y angulación]; indicación [opacidad apical/lesión de vértice/otra]; calidad y limitaciones [ ]."
+        "text": "Proyección AP lordótica/apical [posición/angulación realmente utilizada]; indicación [opacidad apical / lesión del vértice / otra]. Registrar lateralidad, centrado, inclusión de ambos vértices, rotación, exposición y limitaciones. Identificar si se utilizó inclinación del paciente o angulación del haz."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Vértices pulmonares y regiones apicales bilaterales; opacidad, nódulo, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparación con estudios previos. No utilizar esta vista aislada para valoración global cardiopulmonar."
+        "text": "Vértices pulmonares y regiones subclaviculares bilaterales: opacidad, nódulo, cavitación, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparar lados y estudios previos. Verificar desplazamiento de clavículas por encima de los ápices. No utilizar esta proyección aislada para valorar bases, silueta cardíaca o mediastino global."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Proyección lordótica: [vértices sin opacidad focal / hallazgo apical derecho/izquierdo / estudio limitado]."
+        "text": "Proyección lordótica: [sin opacidad apical focal / hallazgo apical derecho-izquierdo / estudio limitado]. Describir localización y persistencia de la opacidad, sin atribuir etiología por esta vista aislada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "TC de tórax si opacidad apical persiste o se requiere caracterización; integrar con radiografía estándar PA/lateral cuando sea posible."
+        "text": "Integrar con radiografía PA/lateral. TC de tórax si opacidad apical persiste, es sospechosa o requiere caracterización; no repetir vistas especiales como sustituto de evaluación seccional cuando esté indicada."
       }
     },
     "sections": [
@@ -4320,7 +4320,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax en proyección AP lordótica/apical [posición y angulación]; indicación [opacidad apical/lesión de vértice/otra]; calidad y limitaciones [ ].",
+        "placeholder": "Proyección AP lordótica/apical [posición/angulación realmente utilizada]; indicación [opacidad apical / lesión del vértice / otra]. Registrar lateralidad, centrado, inclusión de ambos vértices, rotación, exposición y limitaciones. Identificar si se utilizó inclinación del paciente o angulación del haz.",
         "order": 0
       },
       {
@@ -4328,7 +4328,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Vértices pulmonares y regiones apicales bilaterales; opacidad, nódulo, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparación con estudios previos. No utilizar esta vista aislada para valoración global cardiopulmonar.",
+        "placeholder": "Vértices pulmonares y regiones subclaviculares bilaterales: opacidad, nódulo, cavitación, fibrosis, engrosamiento pleural o lesión ósea apical [ ]; comparar lados y estudios previos. Verificar desplazamiento de clavículas por encima de los ápices. No utilizar esta proyección aislada para valorar bases, silueta cardíaca o mediastino global.",
         "order": 1
       },
       {
@@ -4336,7 +4336,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Proyección lordótica: [vértices sin opacidad focal / hallazgo apical derecho/izquierdo / estudio limitado].",
+        "placeholder": "Proyección lordótica: [sin opacidad apical focal / hallazgo apical derecho-izquierdo / estudio limitado]. Describir localización y persistencia de la opacidad, sin atribuir etiología por esta vista aislada.",
         "order": 2
       },
       {
@@ -4344,14 +4344,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "TC de tórax si opacidad apical persiste o se requiere caracterización; integrar con radiografía estándar PA/lateral cuando sea posible.",
+        "placeholder": "Integrar con radiografía PA/lateral. TC de tórax si opacidad apical persiste, es sospechosa o requiere caracterización; no repetir vistas especiales como sustituto de evaluación seccional cuando esté indicada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -4360,15 +4360,32 @@
     "id": "ec099914-9c89-447a-bb51-4f499929b29c",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Proyección de tórax en decúbito lateral para demostrar movilidad del líquido pleural o, con el lado sospechoso hacia arriba, buscar neumotórax cuando la proyección erecta no sea posible.",
-    "defaults": {},
+    "description": "Proyección de tórax en decúbito lateral con haz horizontal para demostrar movilidad del líquido pleural o, con el lado sospechoso hacia arriba, buscar aire pleural cuando la proyección erecta no sea posible. La posición y lateralidad deben quedar explícitas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir lado dependiente/no dependiente, capa de líquido y desplazamiento con gravedad, loculación aparente, aire pleural/línea pleural si visible, pulmón adyacente y atelectasia. Confirmar marcador y orientación. La ausencia de capa no excluye derrame pequeño o loculado; la radiografía en decúbito tiene sensibilidad limitada para pequeñas cantidades de aire."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Decúbito lateral [lado dependiente]: [líquido libre móvil / sin movilidad demostrada / sospecha de loculación / neumotórax visible / no demostrado / limitado]. Interpretar estrictamente según lado abajo/arriba y la pregunta clínica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Ecografía pleural suele ser preferible para detectar, cuantificar y caracterizar derrame, y para guiar procedimientos. Considerar TC si sospecha de loculación, complicación o diagnóstico alternativo. Una vista negativa no excluye derrame pequeño/loculado ni neumotórax pequeño."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal. Indicación [derrame pleural móvil / neumotórax / otra]. Para valorar derrame libre, colocar el lado sospechoso en posición dependiente; para buscar neumotórax, colocar el lado sospechoso hacia arriba. Registrar lado, tiempo en posición y limitaciones.",
+        "placeholder": "Radiografía de tórax en decúbito lateral [derecho/izquierdo], haz horizontal; rotular lado dependiente. Indicación [derrame pleural libre/movilidad / sospecha de neumotórax / otra]. Para derrame, colocar el lado sospechoso abajo; para neumotórax, colocar el lado sospechoso arriba. Registrar tiempo en posición, cooperación, cobertura del hemitórax y limitaciones.",
         "order": 0
       },
       {
@@ -4376,7 +4393,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Pleura dependiente/no dependiente; líquido pleural y movilidad/capa [ ]; aire pleural si visible [ ]; pulmón adyacente y atelectasia [ ]; comparación con posición erecta/supina. Interpretar según qué lado quedó dependiente y la pregunta clínica. Registrar lado y posición exacta.",
+        "placeholder": "Describir lado dependiente/no dependiente, capa de líquido y desplazamiento con gravedad, loculación aparente, aire pleural/línea pleural si visible, pulmón adyacente y atelectasia. Confirmar marcador y orientación. La ausencia de capa no excluye derrame pequeño o loculado; la radiografía en decúbito tiene sensibilidad limitada para pequeñas cantidades de aire.",
         "order": 1
       },
       {
@@ -4384,7 +4401,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Decúbito lateral: [derrame libre/móvil / derrame loculado o no móvil / neumotórax / sin hallazgo demostrado / limitado].",
+        "placeholder": "Decúbito lateral [lado dependiente]: [líquido libre móvil / sin movilidad demostrada / sospecha de loculación / neumotórax visible / no demostrado / limitado]. Interpretar estrictamente según lado abajo/arriba y la pregunta clínica.",
         "order": 2
       },
       {
@@ -4392,14 +4409,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ecografía pleural o TC si cuantificación, loculación o complicación no queda definida. No inferir ausencia de derrame pequeño ni excluir neumotórax con una sola vista limitada.",
+        "placeholder": "Ecografía pleural suele ser preferible para detectar, cuantificar y caracterizar derrame, y para guiar procedimientos. Considerar TC si sospecha de loculación, complicación o diagnóstico alternativo. Una vista negativa no excluye derrame pequeño/loculado ni neumotórax pequeño.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -4408,15 +4425,32 @@
     "id": "bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Proyecciones inspiratoria y espiratoria para evaluar atrapamiento aéreo/asimetría de vaciamiento, especialmente ante sospecha de obstrucción endobronquial o cuerpo extraño radiolúcido; no es una vista de rutina ni aumenta de forma fiable la detección de neumotórax.",
-    "defaults": {},
+    "description": "Proyecciones torácicas inspiratoria y espiratoria para evaluar atrapamiento aéreo/asimetría de vaciamiento, especialmente ante sospecha seleccionada de obstrucción endobronquial o cuerpo extraño radiolúcido. No es una vista rutinaria ni excluye aspiración cuando es normal.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografías de tórax en inspiración y espiración [PA/AP según capacidad y protocolo], indicación [sospecha de cuerpo extraño / atrapamiento aéreo / otra pregunta]. Registrar edad/cooperación, posición, simetría del esfuerzo, calidad y limitaciones; identificar si ambas fases son técnicamente comparables. No solicitar espiración rutinaria para excluir neumotórax."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Estudio inspiratorio/espiratorio: [atrapamiento aéreo unilateral/asimétrico / sin asimetría demostrable / otro hallazgo / no concluyente]. Indicar lado, hallazgos indirectos y limitaciones de cooperación/técnica; no descartar cuerpo extraño por radiografía normal."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con historia de atragantamiento y exploración. Si persiste sospecha clínica, evaluación especializada; TC de baja dosis puede considerarse en casos seleccionados con radiografía normal/equívoca tras valoración clínica, pero no debe retrasar broncoscopia cuando la sospecha sea alta. No indicar TC/broncoscopia automáticamente por el resultado radiográfico."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografías de tórax en inspiración y espiración [PA/AP según capacidad y protocolo], solicitadas para [atrapamiento aéreo / sospecha de cuerpo extraño / otra pregunta específica]. Registrar cooperación, simetría del esfuerzo, posición, calidad y limitaciones. No solicitar ni interpretar la espiración como método rutinario para excluir neumotórax.",
+        "placeholder": "Radiografías de tórax en inspiración y espiración [PA/AP según capacidad y protocolo], indicación [sospecha de cuerpo extraño / atrapamiento aéreo / otra pregunta]. Registrar edad/cooperación, posición, simetría del esfuerzo, calidad y limitaciones; identificar si ambas fases son técnicamente comparables. No solicitar espiración rutinaria para excluir neumotórax.",
         "order": 0
       },
       {
@@ -4424,7 +4458,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparar volumen y lucidez pulmonar entre inspiración y espiración; identificar hiperinsuflación/asimetría de vaciamiento, desplazamiento mediastínico, atelectasia u otros signos indirectos de obstrucción. Describir neumotórax solo si es visible, recordando que la vista espiratoria tiene utilidad limitada para detectarlo. Un estudio normal no excluye por sí solo aspiración de cuerpo extraño.",
+        "placeholder": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración.",
         "order": 1
       },
       {
@@ -4432,7 +4466,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio inspiratorio/espiratorio: [asimetría compatible con atrapamiento aéreo / sin asimetría demostrable / otro hallazgo / no concluyente]. Indicar limitaciones y no descartar cuerpo extraño si persiste sospecha clínica.",
+        "placeholder": "Estudio inspiratorio/espiratorio: [atrapamiento aéreo unilateral/asimétrico / sin asimetría demostrable / otro hallazgo / no concluyente]. Indicar lado, hallazgos indirectos y limitaciones de cooperación/técnica; no descartar cuerpo extraño por radiografía normal.",
         "order": 2
       },
       {
@@ -4440,14 +4474,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con historia y exploración clínica. Si persiste sospecha de cuerpo extraño, continuar evaluación según protocolo pediátrico/respiratorio aunque la radiografía sea normal. No indicar TC ni broncoscopia automáticamente.",
+        "placeholder": "Correlacionar con historia de atragantamiento y exploración. Si persiste sospecha clínica, evaluación especializada; TC de baja dosis puede considerarse en casos seleccionados con radiografía normal/equívoca tras valoración clínica, pero no debe retrasar broncoscopia cuando la sospecha sea alta. No indicar TC/broncoscopia automáticamente por el resultado radiográfico.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -4456,15 +4490,32 @@
     "id": "df77c044-5298-45ed-9732-81caec94c448",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Proyección PA erecta con distancia foco-receptor larga para valorar la silueta cardiomediastínica y el tórax; no incluye una proyección lateral, que se solicita e informa por separado.",
-    "defaults": {},
+    "description": "Proyección PA erecta de tórax a distancia foco-receptor larga para valoración de silueta cardiomediastínica y pulmones. No incluye lateral. La medición cardiotorácica solo es válida con técnica PA adecuada, inspiración suficiente y sin rotación.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Radiografía de tórax PA erecta con distancia foco-receptor larga según protocolo validado del equipo (habitualmente alrededor de 180 cm/72 pulgadas). Registrar posición, inspiración, rotación, centrado, exposición, colimación y limitaciones; comparación con previos. No incluir ni asumir proyección lateral."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Silueta cardíaca y relación cardiotorácica solo si PA erecta, inspiración suficiente y ausencia de rotación; describir tamaño/contorno y mediastino. Valorar vascularidad pulmonar, campos pulmonares, pleura, diafragmas y estructuras óseas visibles. No calcular índice cardiotorácico en AP portátil ni con técnica deficiente; no inferir función cardíaca."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Telecardiograma PA: [silueta cardíaca dentro de límites / aumento de silueta / hallazgo cardiopulmonar específico / estudio limitado], considerando técnica, inspiración y rotación. Si la calidad no permite medición, declarar no valorable."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con proyección y estudios previos. Ecocardiografía u otra evaluación funcional cuando esté clínicamente indicada; la radiografía no cuantifica función ni cavidades con precisión. Solicitar lateral como estudio separado si aporta a la pregunta clínica."
+      }
+    },
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Radiografía de tórax PA erecta con distancia foco-receptor larga según protocolo del equipo. Registrar inspiración, rotación, centrado, calidad y limitaciones; comparación con estudios previos. No incluir ni asumir proyección lateral en esta plantilla.",
+        "placeholder": "Radiografía de tórax PA erecta con distancia foco-receptor larga según protocolo validado del equipo (habitualmente alrededor de 180 cm/72 pulgadas). Registrar posición, inspiración, rotación, centrado, exposición, colimación y limitaciones; comparación con previos. No incluir ni asumir proyección lateral.",
         "order": 0
       },
       {
@@ -4472,7 +4523,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Silueta cardiomediastínica y relación cardiotorácica solo si la PA es técnicamente adecuada, bien inspirada y sin rotación; tamaño y contorno cardíaco; vascularidad pulmonar; campos pulmonares, pleura y diafragmas. No calcular índice cardiotorácico en AP portátil ni con rotación/inspiración insuficiente.",
+        "placeholder": "Silueta cardíaca y relación cardiotorácica solo si PA erecta, inspiración suficiente y ausencia de rotación; describir tamaño/contorno y mediastino. Valorar vascularidad pulmonar, campos pulmonares, pleura, diafragmas y estructuras óseas visibles. No calcular índice cardiotorácico en AP portátil ni con técnica deficiente; no inferir función cardíaca.",
         "order": 1
       },
       {
@@ -4480,7 +4531,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Telecardiograma PA: [silueta cardiaca dentro de límites / aumento de la silueta cardiaca / congestión vascular / otro hallazgo], considerando calidad y proyección.",
+        "placeholder": "Telecardiograma PA: [silueta cardíaca dentro de límites / aumento de silueta / hallazgo cardiopulmonar específico / estudio limitado], considerando técnica, inspiración y rotación. Si la calidad no permite medición, declarar no valorable.",
         "order": 2
       },
       {
@@ -4488,14 +4539,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con proyección, inspiración y estudios previos. La ecocardiografía cuantifica función y cavidades cuando está clínicamente indicada; no inferir función cardíaca a partir del telecardiograma. Solicitar lateral como estudio complementario separado si aporta a la pregunta clínica.",
+        "placeholder": "Correlacionar con proyección y estudios previos. Ecocardiografía u otra evaluación funcional cuando esté clínicamente indicada; la radiografía no cuantifica función ni cavidades con precisión. Solicitar lateral como estudio separado si aporta a la pregunta clínica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "export_fallback"
   },
   {
