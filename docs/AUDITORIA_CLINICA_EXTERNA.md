@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global reconciliado tras Tanda 155:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 14/425 han completado segunda pasada semántica (PT 3, DX 5, NM 6), 411/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
+**Estado global reconciliado tras Tanda 156:** el catálogo contiene 425 UUID únicos y activos; los 425 aparecen en la auditoría histórica, pero esa presencia solo prueba trazabilidad documental de la primera pasada por tandas, no conformidad clínica ni validación de todas las secciones. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 152 se cubrieron los ocho UUID sin entrada histórica. Desde Tanda 153 se utiliza `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` como ledger operativo por UUID: 17/425 han completado segunda pasada semántica (PT 3, DX 5, NM 9), 408/425 siguen pendientes de esa segunda pasada y 0/425 han completado validación final/aprobación para liberación. Las menciones de UUID retirados quedan como trazabilidad, no como plantillas disponibles. La validación final requiere revisión independiente y pruebas; no se presume por citas ni por una tanda previa. El inventario y los estados se mantienen en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y el CSV.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -3310,6 +3310,23 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
+
+## Tanda 156 — Segunda pasada semántica de gammagrafía pulmonar (NM, 3 plantillas)
+
+**Alcance:** revisión de las cuatro secciones de V/Q planar/SPECT, V/Q SPECT/CT y perfusión-only urgente. Se mantienen separadas porque la presencia/ausencia de ventilación, la adquisición planar frente a tomográfica y los criterios de interpretación no son intercambiables.
+
+| UUID | Plantilla | Resultado de la segunda pasada |
+|---|---|---|
+| `e5a34f2d-ff6b-441f-a165-5b4c4fef095c` | Gammagrafía pulmonar V/Q (planar y/o SPECT) | Se aclara preferencia por Technegas cuando está disponible, especialmente en EPOC; se incorporan documentación de embarazo/lactancia y estrategias de reducción de dosis. Se separan los criterios EANM tricotómicos para SPECT de los criterios probabilísticos PIOPED II/PISA-PED para planar. Un único mismatch subsegmentario se describe, pero no cumple por sí solo criterio diagnóstico EANM. |
+| `a5fe6c5c-422e-4c69-a00d-bd5f7042fb3d` | Gammagrafía pulmonar V/Q SPECT/CT | Se mantiene separada de planar y de CTPA; se añade el límite explícito de un único defecto mismatch subsegmentario y las consideraciones de embarazo/lactancia/TC de baja dosis. |
+| `276a9c64-f2cc-4843-b186-462a3dd806d4` | Perfusión pulmonar urgente (Q-only) | Se delimita como estrategia selectiva cuando se prioriza reducción de dosis (p. ej. embarazo/pediatría) o se omite ventilación por riesgo infeccioso. Se exige radiografía correlativa y criterio PISAPED/PIOPED II modificado validado; no se aplican criterios V/Q ni mismatch si no hay ventilación. |
+
+**Fuentes externas contrastadas:**
+1. SNMMI/EANM/ACNM/ANZSNM — *2026 Procedure Standard/Procedure Guideline for Ventilation–Perfusion Pulmonary Scintigraphy* (Roach et al.; DOI 10.2967/jnumed.126.273689): indicaciones V/Q, ventilación-only y perfusión-only; preferencia por V/Q combinado para TEP, Technegas, protocolos SPECT/SPECT-CT, criterios EANM, embarazo, lactancia y reducción de dosis. https://snmmi.org/Web/Clinical-Practice/Procedure-Standards/Standards/SNMMI%20EANM%20ACNM%20ANZSNM%20Guideline%20for%20Ventilation-Perfusion%20Pulmonary%20Scintigraphy y https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2026/Ventilation-Perfusion%20PS%20Summary-JNM%20Web%20Version.pdf
+2. EANM — *Guideline for Ventilation/Perfusion SPECT for Diagnosis of Pulmonary Embolism and Beyond* (2019): mismatch de al menos un segmento o dos subsegmentos con distribución vascular; un único mismatch subsegmentario no cumple criterio diagnóstico; diferencias entre SPECT y planar. https://pmc.ncbi.nlm.nih.gov/articles/PMC6813289/
+3. ACR–ACNM–SNMMI–SPR–STR — *Practice Parameter for the Performance of Pulmonary Scintigraphy*: radiografía reciente para correlación; criterios modificados PIOPED II para V/Q y PISA-PED para perfusión-only; clasificación tricotómica en V/Q SPECT. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=20&ReleaseId=2
+
+**Pruebas:** se añade `test_tanda_156_pulmonary_scintigraphy_respects_2026_vq_standards`. Las tres plantillas quedan `REVISADA_Y_CORREGIDA_T156`; siguen `PENDIENTE_VALIDACION_FINAL` y `NO_APROBADA_PARA_LIBERACION`. NM 9/37 con segunda pasada; total acumulado 17/425. Sin cambios de inventario.
 
 ## Tanda 155 — Segunda pasada semántica de cardiología nuclear (NM, 6 plantillas)
 
