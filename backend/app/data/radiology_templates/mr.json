@@ -1996,7 +1996,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Volumen prostático [mL], zona transicional con BPH [grado], lóbulo medio [sí/no]; zona periférica: hipointensidad T2 [difusa/focal], DWI con restricción [sí/no, ADC valor] en [sector]; lesión índice [mm] PI-RADS [3/4/5]; cápsula [abollada/íntegra] e invasión periprostática [sí/no]; vesículas seminales [simétricas con líquido T2/hipointensas]. Conductos deferentes y ganglios [mm], huesos pélvicos [normal/lesiones]. Bolsa retropúbica, recto con contenido [...] y pared rectal [mm]. Vejiga y uretra prostática [...].",
+        "placeholder": "Volumen prostático [mL], calidad/artefactos (PI-QUAL si se utiliza), hemorragia postbiopsia si presente. Zona transicional [BPH/nódulos], zona periférica [hallazgos]. Hasta cuatro lesiones PI-RADS 3–5 en orden de sospecha; para cada una: sector PI-RADS v2.1 y nivel (base/medio/ápice), lado/zona, tamaño máximo en mm y plano/secuencia de medición, serie/imagen, T2, DWI/ADC y DCE cuando adquirida; identificar lesión índice. Describir margen/cápsula, extensión extracapsular (ausente/indeterminada/definida), haces neurovasculares y distancia si relevante, vesículas seminales, ganglios y huesos incluidos. Registrar hallazgos extraprostaticos y limitaciones; no inventar blancos ni afirmar que se realizó biopsia.",
         "order": 1
       },
       {
@@ -2036,7 +2036,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, MRI basal y MRI previa con fechas, calidad (PI-QUAL si se usa), protocolo T2/DWI/ADC ± DCE validado. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
+        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, fecha e identificación de RM basal (primera RM asociada al diagnóstico histológico) y RM inmediatamente previa, calidad con PI-QUAL v2 si se usa, protocolo T2/DWI/ADC ± DCE validado. Para aplicar PRECISE v2 se requiere calidad diagnóstica mínima (PI-QUAL ≥4); si la calidad no permite evaluación fiable, asignar PRECISE X y explicar la limitación, sin forzar puntuación 1–5. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
         "order": 0
       },
       {
@@ -2044,7 +2044,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparar con MRI basal y MRI inmediatamente previa (fechas explícitas): volumen prostático, calidad, lesión índice estable, sector PI-RADS, tamaño y conspicuidad, T2/DWI/ADC ± DCE, nuevas lesiones, EPE/vesículas seminales, ganglios y huesos incluidos. Describir cambio por lesión y si visible/no visible; PI-RADS para lesión actual y PRECISE v2 longitudinal. No inferir progresión histológica solo por MRI.",
+        "placeholder": "Comparar el estudio actual tanto con la RM basal como con la inmediatamente previa (fechas explícitas); la basal es la primera RM asociada al diagnóstico histológico. Registrar calidad PI-QUAL, volumen prostático, estadio T radiológico y hasta cuatro lesiones más sospechosas. Para cada lesión PI-RADS/Likert ≥3: sector, tamaño en T2 (al menos dos diámetros cuando sea posible), secuencia/serie/imagen y cambios de tamaño/conspicuidad; usar otras secuencias para ayudar a identificarla y aportar mapa/imagen/contorno si disponible. Describir lesiones nuevas/desaparecidas, cambio PI-RADS/Likert, EPE/vesículas seminales, ganglios y huesos incluidos. Asignar PRECISE v2 por lesión y puntuación global igual a la máxima de cualquier lesión; 3-V visible estable y 3-NonV no visible estable. No inferir progresión histológica solo por MRI.",
         "order": 1
       },
       {
@@ -2052,7 +2052,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vigilancia activa: PI-RADS de lesión(es) actual(es) [ ]; PRECISE v2 [1 resolución / 2 reducción / 3-V estable visible / 3-NonV estable no visible / 4 progresión radiológica / 5 progresión de estadio ≥T3a / X no puntuable por calidad], comparado con MRI basal [fecha] y previa [fecha]. Indicar EPE, invasión de vesículas seminales, ganglios/metástasis si demostrados. No declarar progresión histológica ni respuesta patológica.",
+        "placeholder": "Vigilancia activa: PI-RADS/Likert de lesión(es) actual(es) [ ]; PRECISE v2 por lesión [ ] y global [máximo], comparado explícitamente con RM basal [fecha] y RM inmediatamente previa [fecha]. PRECISE 1 [resolución], 2 [reducción], 3-V [visible estable], 3-NonV [no visible estable], 4 [aumento significativo de tamaño/conspicuidad o nueva lesión focal] o 5 [progresión radiológica a ≥T3a]; X [calidad insuficiente/no puntuable]. Indicar estadio T, EPE, invasión de vesículas seminales, ganglios/metástasis si demostrados y limitaciones. No declarar progresión histológica ni respuesta patológica.",
         "order": 2
       },
       {
