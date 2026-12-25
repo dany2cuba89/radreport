@@ -462,3 +462,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Vías biliares/vesícula vs abdomen superior/completo:** mantener protocolo focal de vesícula y colédoco con ayuno y Murphy, aunque comparta órganos; los otros son surveys más amplios.
 - **TVUS ginecológica vs TVUS embarazo temprano:** mantener separadas por pregunta, criterios diagnósticos y léxico. O-RADS no se aplica a embarazo ectópico ni pérdida gestacional.
 - No se justifican splits ni fusiones adicionales.
+
+
+## Triage de agrupaciones y duplicados — Tanda 233
+
+- **Doppler renal vs ecografía renal/vesical:** mantener separados. El primero requiere ayuno, insonación de arterias renales/accesorias, ratio renal-aórtico y ondas intrarrenales; el segundo estudia parénquima, sistema colector y vejiga.
+- **Doppler mesentérico vs portal/hepático:** mantener separados por circulación arterial esplácnica y criterios respiratorios/postprandiales frente a flujo venoso portal/hepático.
+- **Ecografía neonatal de columna vs RM de columna:** mantener US como estudio de ventana acústica en lactantes pequeños y RM para caracterización/edad mayor; no duplicar una plantilla por edad, usar ventana y limitaciones.
+- **Apendicitis vs invaginación pediátrica:** mantener separadas por anatomía/criterios y urgencia; apéndice base-punta/compresión frente a invaginación ileocólica/enteroentérica, perfusión y punto guía.
+- **Invaginación diagnóstica vs reducción neumática/hidrostática:** mantener separadas. La ecografía diagnostica y caracteriza; la reducción es procedimiento terapéutico con consentimiento, contraindicaciones, presión/medio, fluoroscopia/US, éxito/complicaciones y verificación posterior.
+- No se justifican splits ni fusiones adicionales.
