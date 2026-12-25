@@ -3481,3 +3481,34 @@ def test_tanda_226_obstetric_dating_anatomy_growth_twins_and_3d_templates_are_co
     assert "no redatar por biometría tardía aislada" in third_text
     assert "no basarse solo en número de masas placentarias" in twins_text
     assert "no sustituye la evaluación 2d" in three_d_text
+
+
+
+def test_tanda_227_pancreas_parathyroid_soft_tissue_neck_and_pelvis_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "2900f70a-489d-42ee-b933-aa7fa0b2f45c",
+        "16f968de-bd6c-406f-bbdf-763b91136571",
+        "27450fa5-f446-486f-bda2-d98c8141d96b",
+        "d73d55b1-bad1-4723-8999-5876b372e71f",
+        "e723ff39-e244-4b19-923b-99636dc22ed3",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    pancreas, parathyroid, superficial, neck, pelvis = [by_id[i] for i in ids]
+    pancreas_text = " ".join(section["placeholder"] for section in pancreas["sections"]).lower()
+    parathyroid_text = " ".join(section["placeholder"] for section in parathyroid["sections"]).lower()
+    superficial_text = " ".join(section["placeholder"] for section in superficial["sections"]).lower()
+    neck_text = " ".join(section["placeholder"] for section in neck["sections"]).lower()
+    pelvis_text = " ".join(section["placeholder"] for section in pelvis["sections"]).lower()
+    assert "proceso unciforme" in pancreas_text and "no declarar páncreas normal" in pancreas_text
+    assert "no confirmar adenoma" in parathyroid_text and "diagnóstico de hiperparatiroidismo es bioquímico" in parathyroid_text
+    assert "no asumir lipoma ni benignidad" in superficial_text
+    assert "niveles i-vi" in neck_text and "no debe retrasar el estudio seccional" in neck_text
+    assert "no asumir vejiga anecoica normal ni ovarios normales" in pelvis_text
