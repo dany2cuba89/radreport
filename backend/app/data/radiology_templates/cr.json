@@ -7870,7 +7870,7 @@
     "id": "61e51638-b257-455e-8424-a521504e0296",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "DSA diagnóstica del eje arterial aortoilíaco y de miembros inferiores; describir por separado los segmentos efectivamente cateterizados y opacificados.",
+    "description": "Plantilla paraguas histórica retirada en Tanda 104. Su ámbito mezclaba angiografía aortoilíaca, femoropoplítea y runoff distal; se conserva solo para informes históricos. Usar el protocolo aortoilíaco o el de miembro inferior según el territorio realmente estudiado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -7923,7 +7923,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
@@ -11482,6 +11482,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Correlacionar con indicación, cirugía previa y estudios de imagen. La técnica puede utilizarse como guía para intervenciones linfáticas seleccionadas; no indicar embolización automáticamente ni extrapolar el resultado a territorios no opacificados.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Arteriografía Aortoilíaca Diagnóstica (Inflow / Estenosis / Gradiente)",
+    "modality": "CR",
+    "id": "f1a0c005-0004-4000-8000-000000000001",
+    "body_part": "AORTA ABDOMINAL / ARTERIAS ILÍACAS",
+    "version": "1.0",
+    "description": "DSA diagnóstica selectiva del segmento aortoilíaco para caracterizar enfermedad de inflow, estenosis u oclusión ilíaca y gradiente translesional cuando se mida. No incluye automáticamente angiografía femoropoplítea ni runoff infrapoplíteo; no es imagen inicial universal de PAD.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteriografía aortoilíaca por catéter con sustracción digital. Registrar indicación y estudios no invasivos previos, acceso arterial [sitio/lado], catéter y posición, proyecciones (incluidas oblicuas si realizadas), contraste/volumen, cobertura realmente adquirida, presión proximal/distal y gradiente translesional solo si medidos, dosis y limitaciones. Documentar si se extendió a miembros inferiores; no asumir runoff distal.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Aorta abdominal distal y bifurcación: calibre, placa, aneurisma, disección, trombo y lesiones focales según campo. Ilíacas comunes, internas y externas por lado: origen, longitud y severidad estimada de estenosis, oclusión, calcificación, colaterales, reconstitución y flujo. Describir relación con ramas y zonas de aterrizaje si se planifica intervención. Gradiente translesional solo si fue medido, con método y condiciones; no inferir significación hemodinámica por porcentaje angiográfico aislado. Femorales/runoff solo si se adquirieron y deben describirse como extensión adicional.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Enfermedad aortoilíaca [lado/segmento], con estenosis u oclusión, extensión y colaterales. Gradiente [valor/unidades/condiciones] únicamente si medido. Aclarar si la evaluación se limitó a inflow aortoilíaco o si incluyó territorios distales; no afirmar permeabilidad femoropoplítea o infrapoplítea fuera de cobertura.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La angiografía invasiva se reserva para escenarios en que la anatomía detallada pueda cambiar la estrategia de revascularización o resolver incertidumbre tras imagen no invasiva; no usar como cribado inicial rutinario. Documentar las intervenciones realizadas, si las hubo. La decisión de revascularizar corresponde al equipo vascular según síntomas, hemodinámica, riesgo y anatomía completa.",
         "order": 3
       }
     ],
