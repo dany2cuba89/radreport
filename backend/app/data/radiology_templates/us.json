@@ -3490,7 +3490,7 @@
     "updated_at": "2026-12-24T00:00:00"
   },
   {
-    "name": "Doppler Transcraneal (Circulación Intracraneal)",
+    "name": "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)",
     "modality": "US",
     "id": "ec84a895-f0d1-4ceb-bb37-3718b4faa763",
     "body_part": "VASCULAR",
