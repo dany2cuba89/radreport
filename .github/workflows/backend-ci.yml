@@ -81,7 +81,7 @@ jobs:
           assert len(ids) == len(set(ids)), "Duplicate built-in template UUIDs"
           active = sum(bool(item.get("is_active", True)) for item in records)
           inactive = len(records) - active
-          assert (len(records), active, inactive) == (420, 420, 0), (
+          assert (len(records), active, inactive) == (421, 421, 0), (
               f"Catalog count changed: total={len(records)}, active={active}, inactive={inactive}"
           )
           print(f"Validated {len(records)} active templates; 8 modalities; unique UUIDs and valid sections.")
