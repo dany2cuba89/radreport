@@ -6151,14 +6151,14 @@
     "id": "d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6",
     "body_part": "CIRCULACIÓN INTRACRANEAL",
     "version": "1.0",
-    "description": "TCD con contraste agitado para detectar paso de señales microembólicas compatible con shunt derecha-izquierda.",
+    "description": "Estudio contrastado transcraneal para detectar y graduar funcionalmente un shunt derecha-izquierda mediante microburbujas, en reposo y con maniobra provocadora. No localiza anatómicamente el defecto ni diagnostica por sí solo PFO.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; contraste agitado [preparación/volumen]; vía [ ]; inyecciones [número]; maniobra de Valsalva [adecuada/no adecuada] y tiempo; reposo/Valsalva; monitorización [segundos/minutos].",
+        "placeholder": "Indicación [ictus criptogénico / sospecha de shunt / otra]. Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; contraste agitado [preparación/protocolo]; vía y sitio de inyección [ ]; inyecciones en reposo y durante Valsalva [número]; duración del registro tras cada bolo [ ]; calidad/eficacia de Valsalva [adecuada/no adecuada] y tiempo; repeticiones [ ]; documentar limitaciones técnicas.",
         "order": 0
       },
       {
@@ -6166,7 +6166,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Señales de alta intensidad (HITS) tras inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia; patrón en cortina [sí/no]; reproducibilidad; calidad de Valsalva y limitaciones. Aplicar escala de cuantificación validada localmente si se utiliza. TCD detecta shunt, pero no localiza por sí solo origen intracardíaco vs intrapulmonar.",
+        "placeholder": "Señales de alta intensidad (HITS) tras inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia/patrón temporal; patrón en cortina [sí/no]; reproducibilidad y grado según escala validada [nombre/versión]. Documentar calidad de opacificación de circulación venosa y eficacia de maniobra. Si no aparecen señales, aclarar si la prueba fue técnicamente adecuada. TCD detecta shunt, pero no localiza por sí solo origen intracardíaco vs intrapulmonar.",
         "order": 1
       },
       {
@@ -6174,7 +6174,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Prueba de shunt derecha-izquierda: [negativa / positiva de bajo grado / moderada / alta carga], según escala y protocolo [ ]; condiciones de provocación [ ].",
+        "placeholder": "Prueba de shunt derecha-izquierda: [negativa / positiva de bajo grado / moderada / alta carga / no concluyente], según escala y protocolo [ ]; condiciones de provocación [reposo/Valsalva]. No diagnosticar PFO anatómico ni atribuir origen intracardíaco/intrapulmonar por TCD aislado.",
         "order": 2
       },
       {
@@ -6182,7 +6182,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con ecocardiografía con burbujas/TEE si se requiere localización anatómica o evaluación de PFO. No diagnosticar PFO anatómico ni recomendar cierre solo por TCD positivo.",
+        "placeholder": "Correlacionar con ecocardiografía contrastada/TEE si se requiere localización anatómica o evaluación de PFO. Un resultado negativo solo es interpretable si inyección, ventana y maniobra fueron adecuados; no recomendar cierre solo por TCD positivo.",
         "order": 3
       }
     ],
@@ -6596,54 +6596,6 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
-  },
-  {
-    "name": "Doppler Transcraneal con Contraste para Shunt Derecha-Izquierda (Prueba de Microburbujas)",
-    "modality": "US",
-    "id": "f1a0c006-0001-4000-8000-000000000006",
-    "body_part": "CIRCULACIÓN INTRACRANEAL",
-    "version": "1.0",
-    "description": "Estudio contrastado transcraneal para detectar y graduar shunt derecha-izquierda mediante microburbujas en circulación cerebral, en reposo y con maniobra provocadora. No localiza anatómicamente el defecto ni sustituye ecocardiografía transesofágica cuando se requiere definir PFO.",
-    "defaults": {},
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Indicación [ictus criptogénico / sospecha de shunt / otra]. Doppler continuo de arteria cerebral media [lado/bilateral] con profundidad y ventana documentadas. Contraste de microburbujas [tipo/protocolo local], vía y sitio de inyección, número de bolos, adquisición en reposo y con Valsalva u otra maniobra; documentar calidad/eficacia de la maniobra y duración del registro tras cada inyección. Registrar si se realizaron repeticiones y motivo; no asumir que una maniobra fue eficaz solo por haberse solicitado.",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Reposo: señales HITS/microburbujas [número, tiempo de aparición, patrón]. Maniobra provocadora: calidad y respuesta; señales detectadas [número, latencia, patrón tipo shower/curtain si aplica]. Clasificación del shunt [sistema de gradación y versión utilizados], lado/vaso monitorizado, ventana y limitaciones. Si no aparecen señales, indicar si la opacificación y la maniobra fueron técnicamente adecuadas. TCD detecta shunt derecha-izquierda funcional, pero no identifica por sí solo su localización anatómica.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Prueba de TCD con microburbujas: [negativa / positiva para shunt derecha-izquierda / no concluyente], grado según [sistema] y condiciones [reposo/Valsalva]. No atribuir automáticamente el shunt a PFO ni diferenciar origen intracardíaco de intrapulmonar por TCD aislado.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Correlacionar con ecocardiografía contrastada y, cuando proceda, ecocardiografía transesofágica para localización anatómica. Interpretar resultado según calidad de la inyección, ventana y maniobra; no indicar cierre de PFO ni intervención a partir del TCD aislado.",
-        "order": 3
-      }
-    ],
-    "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-25T00:00:00",
-    "updated_at": "2026-12-25T00:00:00",
-    "content_source": "content_v2"
   },
   {
     "name": "Doppler Transcraneal de Cribado en Drepanocitosis Pediátrica (Riesgo de Ictus)",
