@@ -66,3 +66,9 @@ El análisis de los ocho JSON encontró seis grupos de defaults MR idénticos qu
 Se sincronizaron los cuatro defaults de esos 16 registros con sus propios placeholders. Se mantienen las 16 plantillas separadas. No se interpreta la similitud de defaults como identidad de procedimiento.
 
 Además, el escaneo global detectó 82 plantillas con defaults no sincronizados con sus secciones: MG 10, MR 54, NM 15, PT 1 y US 2. Tras esta corrección MR, quedan 66 desajustes por revisar. Estos no se deben corregir masivamente sin cotejar primero la semántica de cada plantilla.
+
+
+
+## Triage de duplicados — Tanda 189
+
+Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin contraste para litiasis; (2) CT abdominal de fase única para indicaciones no traumáticas seleccionadas; (3) CT hepática multifásica; (4) CT pancreática multifásica; (5) CT renal multifásica. Cambian la pregunta clínica, las fases de adquisición, los órganos/estructuras prioritarios y los criterios de interpretación. Mantenerlos separados; no convertir la fase única en un protocolo multifásico genérico.
