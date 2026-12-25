@@ -2019,3 +2019,31 @@ def test_tanda_177_sinuses_tibia_ankle_kub_and_portable_chest():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_178_chest_pa_lateral_special_views_and_telecardiogram():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    standard = by_id["2b560cb1-85b7-4580-b894-191384164a6b"]
+    apical = by_id["ea6ea632-1406-486a-ae9d-b292b58cc07c"]
+    decubitus = by_id["ec099914-9c89-447a-bb51-4f499929b29c"]
+    expiratory = by_id["bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710"]
+    tele = by_id["df77c044-5298-45ed-9732-81caec94c448"]
+
+    assert "solo en pa erecta" in standard["sections"][1]["placeholder"].lower()
+    assert "por encima de los ápices" in apical["sections"][1]["placeholder"].lower()
+    assert "no valorar bases" in apical["sections"][1]["placeholder"].lower()
+    assert "lado sospechoso abajo" in decubitus["sections"][0]["placeholder"].lower()
+    assert "lado sospechoso arriba" in decubitus["sections"][0]["placeholder"].lower()
+    assert "no excluye aspiración" in expiratory["sections"][1]["placeholder"].lower()
+    assert "no solicitar espiración rutinaria" in expiratory["sections"][0]["placeholder"].lower()
+    assert "180 cm/72 pulgadas" in tele["sections"][0]["placeholder"]
+    assert "no inferir función cardíaca" in tele["sections"][1]["placeholder"].lower()
+    for item in (standard, apical, decubitus, expiratory, tele):
+        assert item["is_active"]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
