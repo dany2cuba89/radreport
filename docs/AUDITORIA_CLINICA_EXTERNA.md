@@ -328,6 +328,18 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** no mezclar criterios IAC/SRU antiguos con los modificados 2023; no aplicar umbrales de otro laboratorio sin validación; IMT aislado no gradúa estenosis.
 
+## Tanda 135 — RM abdominal: MRCP, hígado, páncreas y riñón (MR)
+
+**Resultado:** se corrigió el solapamiento entre cuatro protocolos. La MRCP (`c907427e-eb5f-49a6-af4a-13470ca39e1b`) queda centrada en el árbol biliar; se elimina el protocolo hepático gadoxetato multifásico de rutina, LI-RADS y el seguimiento de IPMN. La RM pancreática (`657d1962-d0af-4d71-8eab-a8f96bfd49a9`) queda para masas/quistes/IPMN y ducto pancreático; coledocolitiasis y fuga biliar dejan de ser su pregunta primaria. La RM hepática multifásica (`5f57416d-2c33-475f-a855-a62a735ced24`) queda para lesiones hepáticas y LI-RADS CT/MRI v2018 solo en población de riesgo elegible y con fases adecuadas; MRCP se añade únicamente si existe pregunta biliar adicional. La RM renal (`17d55fff-a8a9-451e-bfc4-781fe0308f97`) queda para masas sólidas/quísticas y Bosniak v2019; se elimina la caracterización suprarrenal, que tiene plantilla específica (`f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819`). Se limpiaron defaults genéricos heredados y se añadieron pruebas de regresión.
+
+**Fuentes externas contrastadas:**
+1. ACR — *LI-RADS CT/MRI v2018 Core*: algoritmo diagnóstico solo en población de riesgo (cirrosis elegible, hepatitis B crónica o HCC actual/previo) y en estudios multifásicos técnicamente adecuados; el protocolo de MR puede usar contraste extracelular o hepatobiliar. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS
+2. Bosniak et al. — *Bosniak Classification of Cystic Renal Masses, Version 2019*: incorpora RM; la clasificación requiere caracterización completa y evaluación de realce, y no debe aplicarse a lesiones no completamente caracterizadas o de etiología infecciosa/vascular. https://pmc.ncbi.nlm.nih.gov/articles/PMC6677285/
+3. European Association of Urology — *Renal Cell Carcinoma Guidelines, Diagnostic Evaluation*: Bosniak v2019 se aplica a masas quísticas renales y la imagen debe identificar la versión utilizada. https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/diagnostic-evaluation
+4. ACR — *LI-RADS*: identifica CT/MRI v2018 como release vigente del algoritmo de diagnóstico HCC; no se aplica a población sin factores de riesgo. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/LI-RADS
+
+**Límite:** LI-RADS no debe asignarse fuera de la población elegible ni con fases insuficientes; Bosniak no se asigna a una masa incompletamente caracterizada; MRCP no sustituye protocolos pancreáticos o hepáticos dedicados.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
