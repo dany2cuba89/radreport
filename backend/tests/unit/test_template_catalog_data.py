@@ -53,8 +53,8 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 407
-    assert len(inactive) == 154
+    assert len(active) == 406
+    assert len(inactive) == 155
     assert len(active) + len(inactive) == len(records)
 
 
@@ -229,6 +229,23 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_106_retires_generic_pelvic_oncology_ct_and_clarifies_single_phase_protocol():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    retired = by_id["1b7134cb-e4b6-4a2e-8a6d-52a27be5beb0"]
+    single_phase = by_id["2b51055a-5838-486c-9e23-359e9ae2beec"]
+
+    assert retired["is_active"] is False
+    assert "plantilla histórica inactiva" in retired["description"].lower()
+    assert "estadificación abdominopélvica" in retired["description"].lower()
+    assert single_phase["is_active"] is True
+    technique = single_phase["sections"][0]["placeholder"].lower()
+    findings = single_phase["sections"][1]["placeholder"].lower()
+    assert "única fase postcontraste" in technique
+    assert "no asumir fase sin contraste" in technique
+    assert "no extrapolar hallazgos al abdomen no incluido" in findings
+    assert "no neumoperitoneo" not in findings
+
 
 def test_tanda_105_retires_legacy_splenoportography_and_adds_transsplenic_portography():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
