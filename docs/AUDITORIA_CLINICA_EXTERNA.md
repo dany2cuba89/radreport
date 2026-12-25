@@ -2791,6 +2791,8 @@ Se verifica que los dos procedimientos individuales no mezclen campos manométri
 
 **Límites:** las pruebas son invasivas y de uso especializado; los parámetros dependen del protocolo validado local. La revisión no recomienda su uso rutinario ni determina elegibilidad para intervención.
 
+**Matiz de vigencia clínica:** la guía EAU consultada califica cavernosometría/cavernosografía de infusión dinámica como pruebas infrecuentes y señala que el concepto de disfunción eréctil venogénica está cuestionado. La guía AUA de 2018 también las describe como raramente realizadas y establece que la cirugía venosa no está recomendada. Por tanto, las plantillas se mantienen para documentar procedimientos selectivos efectivamente realizados, no como sugerencia de solicitar la prueba ni como ruta estándar de diagnóstico/tratamiento.
+
 
 ## Tanda 103 — separación de linfangiografía transpedal e intranodal
 
