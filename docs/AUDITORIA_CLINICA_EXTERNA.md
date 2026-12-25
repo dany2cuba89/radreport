@@ -82,6 +82,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** se verificó identidad, alcance y separación de las cinco plantillas; esta tanda no constituye validación prospectiva ni aprobación institucional.
 
+## Tanda 116 — Radiografía de tórax y proyecciones complementarias (CR)
+
+**Resultado:** se revisaron seis plantillas: AP portátil, PA/lateral estándar, lordótica apical, decúbito lateral, inspiración/espiración y telecardiograma. Se corrigieron tres alcances: (1) el decúbito lateral ahora distingue lado dependiente para derrame libre y lado sospechoso hacia arriba para neumotórax; (2) la vista espiratoria se orienta a atrapamiento aéreo/obstrucción endobronquial, se explicita su utilidad limitada para neumotórax y se evita que un estudio normal excluya aspiración; (3) el telecardiograma queda definido como PA erecta de distancia foco-receptor larga, sin incluir una lateral que corresponde a otra proyección. AP portátil, PA/lateral y lordótica mantienen sus funciones específicas. Prueba de no regresión añadida.
+
+**Fuentes externas contrastadas:**
+1. ACR–SPR–STR — *Practice Parameter for the Performance of Chest Radiography* (revisado 2023): PA y lateral como estudio estándar; decúbito para neumotórax/derrame móvil; lordótica apical para localizar anomalías; vistas espiratorias para atrapamiento aéreo, con utilidad limitada para neumotórax; diferencia entre AP portátil y PA erecta. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=129&ReleaseId=2
+2. European Respiratory Society — *Imaging of pleural disease* (2023): sensibilidad de la radiografía para neumotórax según posición y ausencia de beneficio de rutina de las vistas espiratorias para aumentar sensibilidad. https://publications.ersnet.org/lookup/doi/10.1183/20734735.0172-2023
+3. Organización Panamericana de la Salud — material docente de radiología: telecardiograma como proyección PA de tórax a distancia foco-receptor larga para reducir magnificación cardíaca. https://www.paho.org/sites/default/files/CursoNacionaldeRayosX.pdf
+
+**Límite:** revisión de alcance/proyección y guardarraíles; no reemplaza la validación clínica por el equipo tratante ni aprobación institucional.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
