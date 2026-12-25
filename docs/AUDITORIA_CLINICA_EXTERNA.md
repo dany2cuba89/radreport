@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 420 UUID únicos y activos; los 420 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 420 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción y Tanda 140:** el catálogo oficial distribuido contiene 418 UUID únicos y activos; los 418 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. En Tanda 140 se retiraron dos duplicados FDG-PET/CT que estaban clasificados en NM y ya tenían definición canónica en PT; la plantilla SSTR-DOTATATE PET se reclasificó de NM a PT. Las menciones de los UUID retirados quedan como trazabilidad de decisiones, no como plantillas disponibles. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 418 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -3309,6 +3309,22 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
+
+## Tanda 140 — PET/CT FDG, SSTR y separación de modalidad (PT/NM)
+
+**Resultado:** se revisó el límite entre PET y medicina nuclear convencional. Se detectaron dos duplicados por indicación: PET/CT FDG oncológico y PET/CT FDG de infección/inflamación estaban presentes tanto en el archivo NM como en PT. Se conserva una sola definición canónica de cada uno en PT y se retiran las copias NM. La plantilla PET de receptores de somatostatina (68Ga/64Cu-DOTATATE) se reclasifica de NM a PT, ya que es PET/CT y no gammagrafía SPECT. Se mantienen separados los protocolos diagnósticos, terapéuticos y de planificación/postratamiento de radioembolización; no se fusionan procedimientos distintos.
+
+La plantilla PT de FDG para infección/inflamación se amplía para registrar intervalo inyección-adquisición (mínimo habitual ≥60 min; considerar ~90 min o imágenes tardías en indicaciones seleccionadas como vasculitis, sarcoidosis cardíaca o endocarditis, según protocolo), y se conserva la preparación específica para inflamación cardíaca y el registro de tratamientos/condiciones que alteran captación. Se añade cautela de interpretación en infección de injerto vascular en periodo posoperatorio temprano.
+
+**Fuentes externas contrastadas:**
+1. ACR–ACNM–SNMMI — *Practice Parameter for the Performance of Gallium-68 and Copper-64 Dotatate PET/CT Imaging for Neuroendocrine Tumors*: identifica SSTR-DOTATATE como PET híbrido y describe sus indicaciones; diferencia esta modalidad de gammagrafía planar/SPECT. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=18
+2. EANM/SNMMI — *Guideline/Procedure Standard for [18F]FDG Hybrid PET Use in Infection and Inflammation in Adults, v2.0*: preparación, intervalo de captación, cobertura, tratamiento concomitante, vacunación, cirugía/procedimientos recientes, interpretación visual y limitaciones del SUV. https://link.springer.com/article/10.1007/s00259-024-06915-3
+3. EANM/SNMMI — *FDG PET/CT: Guidelines for Tumour Imaging*: guía para indicación, adquisición, interpretación e informe oncológico. https://snmmi.org/Web/Web/Clinical-Practice/Procedure-Standards/Standards/EANM%20SNMMI%20FDG-PET-CT-guidelines-for-tumour-imaging.aspx
+4. AAPM — *Medical Physics Practice Guideline 14.a: Yttrium-90 microsphere radioembolization*: la MAA pretratamiento no predice perfectamente la distribución final; la dosimetría postratamiento requiere PET o SPECT cuantitativa validada y no debe presentarse una imagen no cuantitativa como dosimetría absoluta. https://pmc.ncbi.nlm.nih.gov/articles/PMC10860558/
+
+**Conteo tras reclasificación/consolidación:** CR 117; CT 64; DX 5; MG 10; MR 76; NM 37; PT 3; US 106. Total: 418. UUID únicos: 418; inactivos: 0.
+
+**Límite:** esta tanda resuelve duplicación y clasificación de modalidad de los protocolos PET indicados y revisa guardarraíles concretos; no certifica la totalidad de los protocolos PET/NM ni sustituye validación prospectiva o aprobación institucional.
 
 ## Tanda 139 — TC de cráneo: sin contraste, postcontraste y simple más postcontraste (CT)
 
