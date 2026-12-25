@@ -862,11 +862,11 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria febril es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje."
+        "text": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria febril; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA."
+        "text": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA."
       }
     },
     "sections": [
@@ -891,7 +891,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria febril es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje.",
+        "placeholder": "[Distribución cortical conservada / defecto(s) cortical(es) / asimetría funcional / alteración morfológica] en [ ]. Función diferencial derecha [ ]% e izquierda [ ]% si calculable y método válido. En contexto de infección aguda o reciente, describir hallazgos compatibles con afectación cortical sin etiquetarlos como cicatrices permanentes. Para evaluación de secuela, un defecto persistente en estudio realizado al menos 6 meses después de la última infección urinaria es sospechoso de cicatriz; correlacionar con morfología y evolución. Si el intervalo es menor/desconocido o la morfología no es concluyente, expresar limitación. DMSA evalúa corteza y no demuestra por sí solo reflujo vesicoureteral ni obstrucción/drenaje.",
         "order": 2
       },
       {
@@ -899,7 +899,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria febril; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA.",
+        "placeholder": "Correlacionar con clínica, urocultivo, fecha del episodio, ecografía, función renal y antecedentes de reflujo/cirugía. No utilizar DMSA como estudio inicial rutinario de toda infección urinaria no complicada; la indicación aguda debe individualizarse. Si la pregunta es cicatriz residual, realizar/interpretar el estudio al menos 6 meses después de la última infección urinaria; la necesidad de seguimiento depende del contexto. Para reflujo vesicoureteral o drenaje/obstrucción se requieren estudios específicos (p. ej., cistouretrografía miccional o renograma dinámico), no extrapolar esas conclusiones desde DMSA.",
         "order": 3
       }
     ],
