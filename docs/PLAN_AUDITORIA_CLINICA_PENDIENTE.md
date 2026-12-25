@@ -872,3 +872,13 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Las cinco entradas quedan con cuatro secciones editables, defaults vacíos y default_text vacío. Validación final pendiente; no se aprueba ninguna para liberación.
 - Fuentes: ACR–ASNR–SPR Practice Parameter for CNS MR Spectroscopy (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=56&ReleaseId=2); ACR Thoracic Aortic Aneurysm or Dissection—Treatment Planning and Follow-Up, 2024 (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=237); EAU Urethral Strictures—Diagnostic Evaluation (https://uroweb.org/guidelines/urethral-strictures/chapter/diagnostic-evaluation); AUA Urethral Stricture Disease Guideline Amendment 2023 (https://www.auajournals.org/doi/full/10.1097/JU.0000000000003482).
 - No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+
+### Tanda 218 — artro-RM de hombro y RM de mano/pie (2026-12-25)
+- Segunda pasada acumulada: **314/430**; pendientes **116/430**. MR: **78/88** revisadas; **10 pendientes**.
+- Artro-RM directa de hombro: se retiran defaults duplicados y se precisa que es un procedimiento intraarticular para preguntas seleccionadas (labrum/inestabilidad), no una RM inicial universal ni contraste IV. Se documentan punción, confirmación, distensión, extravasación y limitaciones. La RM nativa sigue siendo alternativa apropiada en escenarios seleccionados.
+- RM de mano: se retiran defaults; cobertura por dedo/región y estructuras realmente incluidas. Contraste IV no rutinario; se reserva para masa, infección o sinovitis/inflamación específica. Radiografías suelen preceder a RM en dolor crónico.
+- RM de pie: se retiran defaults; cobertura adaptada a antepié/mediopié y exclusión explícita de estructuras de tobillo fuera del campo. Contraste IV no rutinario; radiografías suelen ser la evaluación inicial del dolor crónico.
+- No se crean plantillas adicionales: la artro-RM directa ya es distinta de RM nativa, y mano/pie ya son regiones separadas; las variaciones de contraste o FOV no justifican duplicados.
+- Las tres entradas mantienen cuatro secciones editables, defaults vacíos y default_text vacío. Validación final pendiente; no se aprueba ninguna para liberación.
+- Fuentes: ACR Chronic Shoulder Pain 2022 (https://acsearch.acr.org/docs/3101482/narrative/); ACR Chronic Hand and Wrist Pain 2023 (https://acsearch.acr.org/docs/69427/Narrative/); ACR Chronic Foot Pain 2025 (https://acsearch.acr.org/docs/69424/Narrative/).
