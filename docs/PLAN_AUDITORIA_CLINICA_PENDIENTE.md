@@ -68,14 +68,13 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 
 ## Estado técnico y pendientes de integración
 
-- **CI #31 aprobado** únicamente para el commit `3870dd5825ee5f8e8f8976a3bb707583087f113e`; no valida los cambios posteriores.
-- Las ejecuciones #32 y #33 fueron canceladas en el job backend; no se consideran validación completa.
-- Los cambios de las Tandas 97–106 están pendientes de una ejecución completa de CI sobre el HEAD actual.
-- Catálogo en la rama actual: 562 definiciones (407 activas, 155 inactivas), ocho modalidades, UUID únicos y secciones válidas.
-- Python compileall: correcto; los controles adicionales del workflow no forman parte del alcance de la auditoría de plantillas.
+- CI del HEAD anterior falló exclusivamente porque el workflow conservaba el contador obsoleto 562/407/155; la compilación Python pasó, pero la validación JSON detuvo las pruebas backend. El frontend build terminó correctamente.
+- El workflow se corrigió a 567/410/157. La nueva ejecución debe completarse sobre el HEAD actual antes de declarar CI aprobado.
+- Catálogo actual: 567 definiciones (410 activas, 157 inactivas), ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Pendiente: ejecutar y verificar la suite backend completa y la validación de la migración Alembic en CI; no confundir este trabajo con una solicitud de migrar o cambiar el esquema.
 - Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
-- No se ha ejecutado merge ni despliegue.
+- No se ha realizado merge ni despliegue.
 
 ## Reglas para mantener el inventario
 
