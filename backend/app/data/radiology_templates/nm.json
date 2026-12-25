@@ -1955,7 +1955,7 @@
     "modality": "NM",
     "body_part": "ESTÓMAGO",
     "version": "1.0",
-    "description": "Estudio funcional con comida sólida o fase líquida; documentar la comida exacta y usar exclusivamente sus valores de referencia. En adultos, protocolo sólido estandarizado con medición directa a 4 h cuando se aplica.",
+    "description": "Plantilla paraguas histórica retirada: mezclaba vaciamiento de comida sólida estandarizada, fase líquida y estudios duales, que requieren comidas, adquisiciones y referencias distintas. Se conserva para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2008,7 +2008,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
@@ -3652,5 +3652,149 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c00a-0001-4000-8000-000000000001",
+    "name": "Gammagrafía de Vaciamiento Gástrico — Comida Sólida Estandarizada (Adulto)",
+    "modality": "NM",
+    "body_part": "ESTÓMAGO",
+    "version": "1.0",
+    "description": "Cuantificación del vaciamiento de una comida sólida radiomarcada con protocolo estandarizado en adultos. No utilizar esta plantilla para estudios solo líquidos ni aplicar sus referencias a comidas alternativas.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y factores que alteran motilidad [ ]; ayuno y duración [ ]; glucemia preprueba [ ]; medicamentos relevantes y suspensión según protocolo [ ]; composición exacta de comida sólida y radiotrazador [ ]; preparación/ingesta completa, porcentaje ingerido y tiempo [ ]; posición [ ]; adquisiciones realmente realizadas y tiempos (protocolo adulto estandarizado habitualmente 0, 1, 2 y 4 h; registrar cualquier variante) [ ]; vómitos, interrupciones y limitaciones [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Retención gástrica (%) en cada tiempo medido [ ]; método de ROI/corrección y curva tiempo-actividad [ ]; vaciamiento a 1, 2 y 4 h cuando adquirido; calidad de imágenes y movimiento [ ]; porcentaje/composición ingerida [ ]; glucemia, medicación, vómitos o interrupciones relevantes [ ]. Comparar exclusivamente con referencias validadas para la comida y protocolo empleados; no extrapolar si comida incompleta o no estandarizada.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vaciamiento de comida sólida [dentro de límites / retrasado / acelerado / indeterminado] según el protocolo y los valores de referencia aplicables. Informar retención a 4 h si se adquirió; describir limitaciones si falta el punto temporal requerido o la ingesta fue incompleta.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con síntomas, glucemia, medicamentos y condiciones de preparación. Si se utilizó comida alternativa o protocolo no estandarizado, aplicar solo referencias validadas localmente y explicitar limitaciones. No emitir recomendaciones terapéuticas automáticas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "id": "f1a0c00a-0001-4000-8000-000000000002",
+    "name": "Gammagrafía de Vaciamiento Gástrico — Fase Líquida",
+    "modality": "NM",
+    "body_part": "ESTÓMAGO",
+    "version": "1.0",
+    "description": "Evaluación del vaciamiento gástrico de una comida líquida definida (nutritiva o no nutritiva). No equivale al estudio estándar de comida sólida; la interpretación requiere referencias específicas del líquido y del protocolo.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y pregunta fisiológica [ ]; tipo de líquido [nutritivo/no nutritivo/agua/fórmula/otro], composición, volumen y temperatura [ ]; radiotrazador y actividad [ ]; vía de administración [oral/sonda y localización confirmada/otra]; preparación y ayuno [ ]; posición [ ]; adquisición dinámica y tardía, duración y proyecciones [ ]; glucemia/medicación cuando pertinente [ ]; limitaciones [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distribución inicial y vaciamiento del líquido [ ]; curva tiempo-actividad, ROI y corrección [ ]; porcentaje vaciado/retención y tiempo medio si calculados [ ]; reflujo/aspiración solo si el protocolo incluyó evaluación específica [ ]; incidencias, vómitos y limitaciones [ ]. Usar exclusivamente valores de referencia validados para el líquido, volumen, vía y protocolo empleados; no aplicar umbrales de comida sólida.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vaciamiento de fase líquida [dentro de límites / retrasado / acelerado / indeterminado] según referencias del protocolo específico. Identificar el líquido y método; si no existe referencia validada para esa preparación, describir datos cuantitativos sin asignar normalidad.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "El vaciamiento líquido puede ser complementario o responder a una pregunta distinta; su utilidad depende del contexto. Correlacionar con síntomas y estudio sólido cuando esté indicado. No extrapolar resultados de líquidos a sólidos ni emitir recomendaciones terapéuticas automáticas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
+  },
+  {
+    "id": "f1a0c00a-0001-4000-8000-000000000003",
+    "name": "Gammagrafía de Vaciamiento Gástrico Dual — Fases Sólida y Líquida",
+    "modality": "NM",
+    "body_part": "ESTÓMAGO",
+    "version": "1.0",
+    "description": "Estudio combinado específico que cuantifica fases sólida y líquida en una misma sesión o protocolo secuencial. Se reserva para solicitudes que requieran ambas fases; no sustituye las plantillas de fase única.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación para estudio dual [ ]; componentes de comida sólida y líquida, volúmenes y radiotrazadores [ ]; esquema simultáneo o secuencial [ ]; radionúclidos, ventanas energéticas y corrección de contaminación cruzada [ ]; preparación/ayuno, glucemia, medicación [ ]; porcentaje ingerido y tiempos [ ]; posición y adquisiciones [ ]; incidencias/limitaciones [ ]. En protocolo simultáneo, documentar la separación de señales y el método validado por el servicio.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fase sólida: retención/curva por tiempos [ ]; fase líquida: retención/curva por tiempos [ ]; método de cuantificación y correcciones [ ]; calidad y limitaciones específicas de cada fase [ ]. Aplicar a cada componente solo sus referencias validadas; no intercambiar umbrales ni curvas entre fases.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fase sólida [interpretación según referencia propia]; fase líquida [interpretación según referencia propia]. Conclusión integrada solo si ambas fases fueron técnicamente adecuadas y existen valores de referencia aplicables; si una fase es limitada, declararlo por separado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar cada componente con la pregunta clínica. El protocolo dual no debe seleccionarse si solo se solicitó fase sólida o líquida; no emitir recomendaciones terapéuticas automáticas.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "clinical_split_v2"
   }
 ]
