@@ -1541,7 +1541,7 @@
     "id": "3828ab9d-5ef6-4bc7-b133-d49928c88fbc",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "Caracterización y seguimiento de nódulos incidentales en adultos; no es una plantilla de cribado Lung-RADS.",
+    "description": "TC de tórax para nódulos pulmonares incidentales en adultos elegibles según Fleischner; no se aplica a cribado Lung-RADS, cáncer conocido, inmunosupresión ni menores de 35 años.",
     "defaults": {},
     "sections": [
       {
@@ -1549,7 +1549,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de tórax de baja dosis no contrastado para pesquisa y caracterización de nódulo pulmonar, cortes finos de 0,625-1 mm, reconstrucciones en ventana pulmonar, MIP y 3D; análisis volumétrico (volumen en mm3, doble diámetro, tiempo de duplicación) y comparación con estudios previos. Se registra la dosis y la técnica.",
+        "placeholder": "TC de tórax sin contraste para caracterización/seguimiento de nódulo incidental; reconstrucciones contiguas finas (≤1,5 mm) y multiplanares, con MIP/volumetría si disponibles y validadas. Registrar dosis, calidad, comparación con estudios previos, edad, antecedente de cáncer, inmunosupresión y si el hallazgo proviene de cribado o fue incidental. No aplicar esta plantilla a LDCT de cribado.",
         "order": 0
       },
       {
@@ -1557,7 +1557,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulos pulmonares: [nódulo sólido de ... mm en lóbulo ... con morfología ... y volumen ... mm3 / nódulo en vidrio deslustrado de ... mm / lesión cavitada con pared ... / calcificación central benigna]. Se compara con TAC previo: [sin crecimiento / crecimiento del ...% con tiempo de duplicación ... días]. [Broncograma, lobulación, espiculación, derrame pleural, adenopatías]. No nuevos nódulos en otros lóbulos. Enfisema [centrilobulillar o paraseptal] y bullas en lóbulos superiores. Resto del parénquima y mediastino sin hallazgos agudos.",
+        "placeholder": "Por nódulo: lóbulo/segmento, tipo [sólido/vidrio deslustrado/parte sólida], diámetro medio (promedio de ejes largo y corto, redondeado al mm), componente sólido, morfología/márgenes, número y crecimiento frente a previos. Describir quistes atípicos, hallazgos infecciosos/inflamatorios y hallazgos incidentales relevantes. Documentar si no hay estudios previos o si la comparación es limitada; no afirmar ausencia de nuevos nódulos si la cobertura no es completa.",
         "order": 1
       },
       {
@@ -1565,7 +1565,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Nódulo pulmonar sólido ... mm con características benignas, indeterminadas o sospechosas y clasificación Lung-RADS ...; sin crecimiento en el control / crecimiento significativo con tiempo de duplicación ... días]. [Probabilidad de malignidad según Brock o Mayo]",
+        "placeholder": "Nódulo(s) pulmonar(es) incidental(es): [tipo, número, localización, tamaño medio y rasgos]. Aplicar recomendaciones Fleischner Society 2017 solo si el paciente es elegible (≥35 años, sin cáncer primario conocido, sin inmunosupresión y fuera de programa de cribado). No asignar categoría Lung-RADS a un nódulo incidental; no informar Brock/Mayo si el modelo no se calculó explícitamente.",
         "order": 2
       },
       {
@@ -1573,7 +1573,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Individualizar seguimiento conforme a Fleischner según tamaño, atenuación, número y riesgo cuando el paciente sea elegible. En cáncer conocido, inmunosupresión, edad <35 años o cribado, utilizar la guía/decisión clínica correspondiente, no Fleischner. Lung-RADS se reserva a CT de cribado; no usarlo para nódulos incidentales.",
         "order": 3
       }
     ],
@@ -1637,7 +1637,7 @@
     "id": "8427e723-1925-4a85-aad6-5ed42a56ad34",
     "body_part": "TÓRAX",
     "version": "1.0",
-    "description": "TC de tórax sin contraste para evaluación general; HRCT de alta resolución y protocolos de nódulo/tamizaje tienen plantillas independientes.",
+    "description": "TC de tórax convencional sin contraste; HRCT intersticial/de pequeña vía aérea, espiración/prono dirigidos, cribado de baja dosis y seguimiento de nódulos tienen protocolos separados.",
     "defaults": {},
     "sections": [
       {
@@ -1645,7 +1645,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TC de tórax sin contraste; protocolo [convencional/alta resolución/espiración/prono]; cobertura [ ]; espesor/reconstrucciones [ ]; ventanas [ ]; contraste IV [no]; indicación [ ]; calidad/artefactos [ ].",
+        "placeholder": "TC convencional de tórax sin contraste IV; cobertura [ ]; espesor/reconstrucciones [ ]; ventanas pulmonar y mediastínica [ ]; indicación [ ]; calidad/artefactos [ ]. No seleccionar HRCT, espiración o prono en esta plantilla: utilizar la plantilla HRCT dedicada cuando se realicen esas series.",
         "order": 0
       },
       {
