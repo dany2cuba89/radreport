@@ -2340,12 +2340,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Hombro (Simple / Contraste / Artro-RMN)",
+    "name": "RM de Hombro sin Contraste Intravenoso",
     "modality": "MR",
     "id": "ce49695b-391b-4e0d-89d6-5700d0d99170",
     "body_part": "HOMBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Hombro (Simple / Contraste / Artro-RMN)",
+    "description": "RM convencional de hombro para evaluación de manguito rotador, tendones, hueso y estructuras intraarticulares; la artro-RM directa es un procedimiento separado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2370,7 +2370,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de hombro con bobina dedicada: planos oblicuo coronal (paralelo al supraespinoso), oblicuo sagital (paralelo a la glenoides) y axial en T1, T2/DP FS y STIR; secuencia ABER si inestabilidad; T1 con contraste y supresión grasa intravenoso si sospecha de sinovitis o tumor; artro-RMN directa con gadolinio intraarticular y distensión en T1 FS para labrum y manguito.",
+        "placeholder": "RM de hombro [derecho/izquierdo] con bobina dedicada; planos oblicuo coronal, oblicuo sagital y axial con T1, T2/DP FS y STIR según protocolo. Registrar si se administró contraste intravenoso y la indicación; no describir distensión intraarticular ni artrografía si no se realizó.",
         "order": 0
       },
       {
@@ -2378,7 +2378,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Manguito rotador: supraespinoso con desgarro [parcial articular/bursal/intratendinoso/completo] de [mm] y retracción [Patte grado]; infraespinoso, subescapular y redondo con rotura/atrofia [Goutallier] y retracción [mm]. Labrum glenoideo [SLAP/Bankart/lesión de Hill-Sachs] [sí/no]; cápsula inferior/ligamento glenohumeral inferior [íntegro/rotura]. Cartílago glenohumeral [grado], sinovitis [sí/no], cuerpos libres [n]; tendón de la porción larga del bíceps [tenosinovitis/rotura/subluxación] [...]. Bolsa subacromial-subdeltoidea con líquido [sí/no]; acromion [tipo Bigliani] y osteofitos; quiste paralabral [mm]; atrofia muscular/edema [...].",
+        "placeholder": "Manguito rotador: supraespinoso [ ], infraespinoso [ ], subescapular [ ], redondo menor [ ]; tipo/extensión/retracción de rotura [ ]; trofismo y reemplazo graso [ ]. Labrum [solo si valorable en el estudio]; cartílago, hueso, articulación AC, bíceps largo, bursa y músculos [ ]. Derrame/sinovitis [ ]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -2386,7 +2386,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rotura del manguito [tendón, tipo, mm, retracción y Goutallier] [derecho/izquierdo]; lesión labral [SLAP/Bankart]; tendinopatía de bíceps; sinovitis/derrame [leve]; artrosis glenohumeral [grado Samilson].",
+        "placeholder": "Hallazgos de RM convencional del hombro [ ]. Precisar limitaciones para labrum y estructuras intraarticulares si no hubo distensión artrográfica.",
         "order": 2
       },
       {
@@ -2394,14 +2394,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Reparación artroscópica si rotura completa sintomática del manguito; SLAP en paciente joven activo; artro-RMN si labrum no valorable en RMN simple; rehabilitación y reevaluación a 6-12 semanas.",
+        "placeholder": "Correlacionar con clínica y radiografías. Si la pregunta clínica específica sobre labrum/estabilidad permanece no resuelta, considerar artro-RM solo cuando esté indicada; no recomendar cirugía, rehabilitación ni seguimiento fijo desde la plantilla.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -2795,12 +2795,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RMN de Muñeca / Mano (Simple / Contraste)",
+    "name": "RM de Muñeca (Simple / Contraste IV según indicación)",
     "modality": "MR",
     "id": "9e3b1235-d09d-46e4-9794-30543d9a45e7",
     "body_part": "MUÑECA/MANO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Muñeca / Mano (Simple / Contraste)",
+    "description": "RM dedicada de muñeca y carpo; excluye mano/metacarpianos y falanges, que tienen protocolo independiente.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -2825,7 +2825,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de muñeca/mano con bobina dedicada de alta resolución: planos axial, coronal y sagital en T1, T2/DP FS y STIR; coronal T1 FS con contraste si sinovitis o tumor; secuencias de TFCC (coronal de 1-2 mm), ligamentos intrínsecos (axial/coronal), fibrocartílago triangular y tendones flexores/extensores; cobertura de carpo, metacarpo y falanges; opcional artro-RMN para ligamentos.",
+        "placeholder": "RM de muñeca [derecha/izquierda] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de radio/ulna distales y carpo; contraste IV solo si la pregunta clínica lo requiere. Artro-RM directa únicamente si se solicita y se realiza como procedimiento separado.",
         "order": 0
       },
       {
@@ -2833,7 +2833,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Carpo con alineación [normal/DISI/VISI/subluxación] y arcos de Gilula [conservados/alterados]; TFCC [íntegro/desgarro periférico/central, grado Palmer], ligamento escafolunar y lunotriquetral [íntegros/rotura] [sí/no]. Escafoides y otros huesos con fractura [sí/no], necrosis avascular [Kienböck sí/no], edema en STIR [localización]. Sinovitis [realce, sí/no], derrame articular [mm], gangliones [mm] y quistes subcondrales [sí/no]; tendones flexores/extensores [tenosinovitis/rotura] [sí/no]; nervio mediano [túnel carpiano, sí/no]; artrosis carpiana [grado]; lesión de partes blandas [mm].",
+        "placeholder": "Alineación carpiana y arcos de Gilula [ ]; TFCC [ ]; ligamentos escafolunar y lunotriquetral [ ]; huesos del carpo, escafoides y semilunar [fractura/edema/osteonecrosis]; articulaciones y sinovial [ ]; tendones flexores/extensores [ ]; túnel carpiano y canal de Guyon [solo si evaluados]; gangliones/masas [ ]; limitaciones [ ]. No describir metacarpianos ni falanges fuera del campo.",
         "order": 1
       },
       {
@@ -2841,7 +2841,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión de TFCC [Palmer tipo] y/o ligamento escafolunar [rotura]; sinovitis carpal [activa] y/o ganglión [mm]; fractura/osteonecrosis [hueso]; túnel del carpo [neuropatía mediana] [sí/no]; artrosis [grado].",
+        "placeholder": "Hallazgos de muñeca [ ], con localización y estructuras afectadas. Lesión ligamentaria [ ] y TFCC [ ] si demostrados; cambios óseos/articulares [ ].",
         "order": 2
       },
       {
@@ -2849,14 +2849,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Inmovilización/férula y control ortopédico si lesión ligamentosa aguda; artroscopia con reparación de TFCC si inestabilidad; RMN de control a 6-8 semanas; EMG si neuropatía compresiva.",
+        "placeholder": "Correlacionar con clínica y radiografías. La necesidad de estudio adicional o valoración especializada depende de los hallazgos y la pregunta clínica; no indicar férula, cirugía ni controles fijos automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -5992,5 +5992,135 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v2"
+  },
+  {
+    "name": "Artro-RM Directa de Hombro",
+    "modality": "MR",
+    "id": "b6d8f0a2-3456-4c78-9d01-e2f3a4b5c6d7",
+    "body_part": "HOMBRO",
+    "version": "1.0",
+    "description": "Artrografía directa de hombro con distensión intraarticular mediante contraste diluido para evaluación dirigida de labrum, cápsula y estructuras intraarticulares.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "RMN de hombro con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; artro-RMN o contraste si indicado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Tendones del manguito rotador (supraespinoso, infraespinoso, subescapular) íntegros, sin rotura ni tendinosis significativa. Tendón largo del bíceps y labrum glenoideo conservados. Bursa subacromial-subdeltoidea sin derrame. Cartílago articular normal. Sin lesión ósea."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "RMN hombro: [Normal / Rotura del manguito rotador / Tendinosis / Lesión labral (SLAP/Bankart) / Bursitis / Capsulitis adhesiva]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía artroscópica si rotura completa o inestabilidad."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Artro-RM directa de hombro [derecho/izquierdo]. Registrar guía para punción [fluoroscopia/US], abordaje, posición de aguja, confirmación intraarticular, contraste utilizado y volumen administrado según protocolo local, tolerancia y eventual extravasación. RM inmediata con bobina dedicada, planos axial/coronal oblicuo/sagital oblicuo y secuencias T1 FS multiplanares; secuencias adicionales según pregunta clínica. No confundir con contraste intravenoso.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distensión articular [adecuada/limitada]; labrum superior/anterior/posterior/inferior [ ], lesión SLAP [ ], Bankart/variantes [ ], cápsula y ligamentos glenohumerales [ ], cartílago [ ], manguito rotador [ ], bíceps intraarticular [ ], cuerpos libres [ ], extravasación [ ], estructuras óseas y lesiones de Hill-Sachs/defecto glenoideo [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Artro-RM directa de hombro [lado]: [sin lesión labrocapsular demostrable / lesión labral descrita / lesión capsuloligamentaria / hallazgo osteocondral], con distensión [adecuada/limitada] y limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con mecanismo de inestabilidad y exploración clínica. La elección de tratamiento corresponde al equipo tratante; no recomendar reparación artroscópica automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "RM de Mano (Simple / Contraste IV según indicación)",
+    "modality": "MR",
+    "id": "c7e9f1a3-4567-4d89-a012-f3a4b5c6d7e8",
+    "body_part": "MUÑECA/MANO",
+    "version": "1.0",
+    "description": "RM dedicada de mano, metacarpianos, falanges, articulaciones y tendones; diferenciada de RM de muñeca y carpo.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "RMN de muñeca/mano con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; contraste si indicado."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Huesos del carpo, metacarpianos y falanges sin fractura ni lesión lítica. Ligamentos intrínsecos/extrínsecos del carpo íntegros. Tendones flexores/extensores sin tenosinovitis. Nervio mediano/cubital sin engrosamiento. Sin gangliones ni derrame articular."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "RMN muñeca/mano: [Normal / Fractura oculta / Rotura de ligamento / Tenosinovitis / Ganglión / Artritis / Necrosis avascular]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Cirugía de mano/reumatología según hallazgo. RMN de control; fisioterapia."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "RM de mano [derecha/izquierda] con bobina dedicada de alta resolución; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de metacarpianos, falanges, articulaciones MCP/IP, placas volares, poleas y tendones; contraste IV solo si la pregunta clínica lo requiere. Registrar región y dedos incluidos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Metacarpianos y falanges [alineación, fractura, edema, lesión focal]; articulaciones MCP/IP [cartílago, derrame, sinovitis, erosiones]; tendones flexores/extensores [continuidad, tenosinovitis, rotura]; poleas y placas volares [ ]; ligamentos colaterales [ ]; masas/quistes [localización, tamaño y relación]; tejidos blandos [ ]; limitaciones [ ]. No informar estructuras carpianas no incluidas.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos de mano [ ], con dedo, lado, nivel anatómico y estructura afectados. Lesión tendinosa/ligamentaria/ósea/articular [ ] según lo demostrado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con exploración y radiografías. No indicar reparación, inmovilización ni seguimiento fijo automáticamente; sugerir evaluación adicional solo si la pregunta clínica no queda resuelta.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "content_v2"
   }
 ]
