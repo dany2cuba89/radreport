@@ -286,6 +286,9 @@ def test_tanda_99_replaces_generic_extremity_ct_with_anatomy_specific_templates(
         item = by_id[template_id]
         assert item["is_active"] is True
         assert item["name"] == name
+        assert item["body_part"] in {
+            "HOMBRO", "CODO", "MUÑECA", "MANO", "CADERA", "RODILLA", "TOBILLO", "PIE"
+        }
         assert len(item["sections"]) == 4
         assert all(not (section["default_text"] or "").strip() for section in item["sections"])
         text = " ".join(section["placeholder"] for section in item["sections"]).lower()
