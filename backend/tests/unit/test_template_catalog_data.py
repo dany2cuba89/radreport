@@ -495,3 +495,27 @@ def test_tanda_97_nonangiographic_ct_and_prostate_mri_do_not_assert_unseen_findi
     assert "ganglios pélvicos" in prostate
     assert "no afirmar ausencia de adenopatías" in prostate
 
+def test_tanda_107_separates_general_tcd_from_aneurysmal_sah_vasospasm_monitoring():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
+    general = by_id["ec84a895-f0d1-4ceb-bb37-3718b4faa763"]
+    sah = by_id["d890fa99-e3ab-431c-ae38-e4cd8566b349"]
+
+    assert general["name"] == "Doppler Transcraneal (Circulación Intracraneal)"
+    assert sah["name"] == "Doppler Transcraneal para Vigilancia de Vasoespasmo (HSA Aneurismática)"
+    assert "anemia falciforme" in general["description"].lower()
+    assert "vasoespasmo" not in general["description"].lower()
+    assert "hemorragia subaracnoidea aneurismática" in sah["description"].lower()
+
+    general_text = " ".join(section["placeholder"] for section in general["sections"]).lower()
+    sah_text = " ".join(section["placeholder"] for section in sah["sections"]).lower()
+    assert "no intercambiar umbrales entre técnicas" in general_text
+    assert "relación de lindegaard" in sah_text
+    assert "no excluir isquemia cerebral tardía" in sah_text
+    assert "ventanas no diagnósticas" in sah_text
+    assert "cta/ctp" in sah["sections"][3]["placeholder"].lower()
+    assert all(
+        not (section["default_text"] or "").strip()
+        for item in (general, sah)
+        for section in item["sections"]
+    )
+
