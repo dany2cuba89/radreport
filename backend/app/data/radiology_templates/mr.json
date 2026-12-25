@@ -3083,15 +3083,15 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM cardíaca sincronizada con ECG: cine bSSFP, T1 mapping nativo, T2 mapping o secuencia sensible a edema, LGE; ECV/T1 postcontraste si disponibles. Registrar tiempo desde inicio de síntomas, ritmo, campo, secuencias, valores y referencias locales, contraste, artefactos y secuencias no adquiridas. Aplicar criterios Lake Louise revisados solo si hay al menos un marcador T1-based y uno T2-based interpretables."
+        "text": "RM cardíaca sincronizada con ECG: cine bSSFP, T1 mapping nativo, T2 mapping o secuencia sensible a edema, LGE; ECV/T1 postcontraste si disponibles. Registrar tiempo desde inicio de síntomas, ritmo, campo, secuencias, valores y referencias locales, contraste, artefactos y secuencias no adquiridas. Aplicar criterios Lake Louise revisados solo si hay al menos un marcador T1-based y uno T2-based interpretables. Si se calcula ECV, registrar hematocrito (preferentemente inmediatamente antes o dentro de las 24 h), momento de adquisición postcontraste y método. Los valores T1/T2/ECV deben interpretarse frente a rangos locales validados para campo magnético, equipo y secuencia; revisar mapas y controles de calidad antes de usarlos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Volúmenes y función VI/VD, motilidad. Marcadores T2: T2 mapping elevado o señal T2/STIR compatible con edema. Marcadores T1: T1 nativo/ECV elevado y/o LGE no isquémico. Describir patrón y distribución (subepicárdico, mesomiocárdico, parcheado), segmentos AHA, extensión y pericardio. Distinguir lesión isquémica, sarcoidosis y otras miocardiopatías según patrón. No aplicar umbrales universales sin referencia específica de equipo/campo."
+        "text": "Volúmenes y función VI/VD, motilidad. Marcadores T2: T2 mapping elevado o señal T2/STIR compatible con edema. Marcadores T1: T1 nativo/ECV elevado y/o LGE no isquémico. Describir patrón y distribución (subepicárdico, mesomiocárdico, parcheado), segmentos AHA, extensión y pericardio. Distinguir lesión isquémica, sarcoidosis y otras miocardiopatías según patrón. No aplicar umbrales universales sin referencia específica de equipo/campo. Describir derrame/pericarditis y disfunción sistólica regional o global como hallazgos de apoyo, sin sustituir los dominios principales."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos [compatibles / parcialmente compatibles / no concluyentes] con inflamación miocárdica. Dominios T1 [ ], T2 [ ]; criterios revisados [cumplidos/no cumplidos/no evaluables]. La ausencia de criterios no excluye miocarditis, especialmente según momento clínico y calidad."
+        "text": "Hallazgos [compatibles / parcialmente compatibles / no concluyentes] con inflamación miocárdica. Dominios T1 [ ], T2 [ ]; criterios revisados [cumplidos/no cumplidos/no evaluables]. La ausencia de criterios no excluye miocarditis, especialmente según momento clínico y calidad. Un único dominio T1 o T2 puede apoyar inflamación en el contexto clínico apropiado, pero tiene menor especificidad y no equivale a cumplir el criterio principal combinado."
       },
       "Recomendaciones": {
         "required": false,
@@ -3104,7 +3104,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Síntomas y fecha de inicio [ ], troponina/ECG [ ], ritmo [ ], campo [ ]. Cine, T1 mapping [valores], T2 mapping [valores], STIR/T2 [ ], LGE [ ], ECV [ ], contraste [ ]. Referencias locales y artefactos [ ].",
+        "placeholder": "Síntomas y fecha de inicio [ ], troponina/ECG [ ], ritmo [ ], campo [ ]. Cine, T1 mapping [valores], T2 mapping [valores], STIR/T2 [ ], LGE [ ], ECV [ ], contraste [ ]. Referencias locales y artefactos [ ]. Si se calcula ECV, registrar hematocrito (preferentemente inmediatamente antes o dentro de las 24 h), momento de adquisición postcontraste y método. Los valores T1/T2/ECV deben interpretarse frente a rangos locales validados para campo magnético, equipo y secuencia; revisar mapas y controles de calidad antes de usarlos.",
         "order": 0
       },
       {
@@ -3112,7 +3112,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "FEVI/FEVD, volúmenes y motilidad [ ]. T2-based [valor/distribución]. T1-based [T1/ECV/LGE, patrón y segmentos]. Pericardio/derrame [ ]. Diagnósticos diferenciales [ ].",
+        "placeholder": "FEVI/FEVD, volúmenes y motilidad [ ]. T2-based [valor/distribución]. T1-based [T1/ECV/LGE, patrón y segmentos]. Pericardio/derrame [ ]. Diagnósticos diferenciales [ ]. Describir derrame/pericarditis y disfunción sistólica regional o global como hallazgos de apoyo, sin sustituir los dominios principales.",
         "order": 1
       },
       {
@@ -3120,7 +3120,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Dominios T1 [ ], T2 [ ]; criterios Lake Louise revisados [ ], patrón y extensión [ ], limitaciones [ ].",
+        "placeholder": "Dominios T1 [ ], T2 [ ]; criterios Lake Louise revisados [ ], patrón y extensión [ ], limitaciones [ ]. Un único dominio T1 o T2 puede apoyar inflamación en el contexto clínico apropiado, pero tiene menor especificidad y no equivale a cumplir el criterio principal combinado.",
         "order": 2
       },
       {
