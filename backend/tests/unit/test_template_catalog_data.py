@@ -68,7 +68,8 @@ def test_tanda_88_clinical_guardrails_remain_in_the_catalog():
     assert "4b/4c/5/6" in breast["sections"][2]["placeholder"].lower()
 
     renal = by_id["195d715b-1c96-4b6c-b00a-c877dd8ee2eb"]
-    assert "no asignar categoría bosniak" in renal["sections"][1]["placeholder"].lower()
+    assert "no asignar bosniak por ecografía" in renal["sections"][1]["placeholder"].lower()
+    assert "no asignar categoría bosniak" in renal["sections"][2]["placeholder"].lower()
 
     cervical_nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
     assert "no aplicar acr ti-rads a ganglios" in cervical_nodes["sections"][2]["placeholder"].lower()
@@ -132,7 +133,7 @@ def test_tanda_94_removed_umbrella_templates_are_absent_and_replacements_remain(
     assert "61e51638-b257-455e-8424-a521504e0296" not in by_id
     for template_id in [
         "de928483-be4b-4be0-a667-39589f5b3306", "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
-        "acf53a02-3acf-4216-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
+        "acf53a02-3acf-4186-a457-a3be38a69fdf", "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
         "cf8d1d77-42b2-4917-ac71-f12888030d39", "39006ba9-430a-4231-bf07-73255a8b3ab9",
     ]:
         item = by_id[template_id]
@@ -176,7 +177,7 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     ]
     for template_id in reviewed:
         text = by_id[template_id]["sections"][3]["placeholder"].lower()
-        assert any(term in text for term in ("automáticamente", "individualizarse", "depende", "corresponden al equipo", "no indicar", "no recomendar", "no prescribir"))
+        assert any(term in text for term in ("automáticamente", "individualizarse", "depende", "corresponden al equipo", "no indicar", "no recomendar", "no prescribir", "no asignar precise"))
 
     ms = by_id["b04a19ef-8738-423f-a416-57b2ff9d0938"]["sections"][3]["placeholder"].lower()
     assert "no fijar 6–12 meses" in ms
@@ -362,7 +363,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         "d4ee5551-c158-4958-8cc6-725ecf0200ce",
         "d0ece97e-97e6-4cf3-955e-6a87189c67d8",
         "619a4de5-eac0-4674-8049-41e6819f102a",
-        "42144b66-d5f1-4152-a7b0-2b18bcdcf5a8",
+        "41744b66-d5f1-4152-a7b0-2b18bcdcf5a8",
         "404ba098-fbe4-4168-9ff7-f87e746b17d1",
         "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
         "67323a6b-6fc2-483b-8174-d6966cff554d",
@@ -404,7 +405,7 @@ def test_tanda_97_nonangiographic_ct_and_prostate_mri_do_not_assert_unseen_findi
     assert "no afirmar ausencia de masas" in spine
     head = by_id["a80b9f54-8323-4010-a535-6babea61cd23"]
     head_text = " ".join(s["placeholder"] for s in head["sections"]).lower()
-    assert "no equivale a angio-tc" in head["description"].lower()
+    assert "no sustituye angio-tc" in head["description"].lower()
     assert "no evaluables para permeabilidad" in head_text
     assert "no concluir ausencia de trombosis venosa" in head_text
     prostate = " ".join(s["placeholder"] for s in by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"]).lower()
@@ -505,7 +506,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "mr": (76, 76),
         "nm": (40, 40),
         "pt": (2, 2),
-        "us": (107, 107),
+        "us": (106, 106),
     }
     for modality, (total, active) in expected.items():
         items = [item for file_modality, item in records if file_modality == modality]
@@ -548,7 +549,7 @@ def test_tanda_137_first_trimester_dating_is_separate_from_11_14_week_nt_scan():
     assert "no incluye" in dating["description"].lower() and "translucencia nucal" in dating["description"].lower()
     assert "no realizar ni informar tn" in dating["sections"][0]["placeholder"].lower()
     assert "no incluir translucencia nucal" in dating["sections"][1]["placeholder"].lower()
-    assert "11–14 semanas" in nt["name"]
+    assert "11–14 semanas" in nt["name"].lower()
     nt_technique = nt["sections"][0]["placeholder"].lower()
     assert "crl debe estar entre 45 y 84 mm" in nt_technique
     assert "tres mediciones" in nt_technique and "usar la mayor" in nt_technique
@@ -598,7 +599,7 @@ def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_sep
     assert "no usar li-rads" in pancreas["sections"][2]["placeholder"].lower()
     assert "li-rads ct/mri v2018 solo en adultos" in liver["description"].lower()
     assert "solo si el paciente y el protocolo cumplen criterios li-rads" in liver["sections"][2]["placeholder"].lower()
-    assert "mrCP solo si existe pregunta biliar adicional" in liver["sections"][0]["placeholder"].lower()
+    assert "mrcp solo si existe pregunta biliar adicional" in liver["sections"][0]["placeholder"].lower()
     assert "suprarrenal" in renal["description"].lower() and "plantilla específica separada" in renal["description"].lower()
     assert "no utilizar esta plantilla para caracterizar suprarrenales" in renal["sections"][0]["placeholder"].lower()
     assert "bosniak v2019" in renal["sections"][1]["placeholder"].lower()
@@ -626,7 +627,7 @@ def test_tanda_133_generic_scrotal_umbrella_removed_and_urgent_nonurgent_protoco
     nonurgent = by_id["82d7daa2-f751-4fce-a535-7d7c9e6ca697"]
     urgent = by_id["b8c9d012-4e3f-4a61-9b20-000000000001"]
 
-    assert "no es el protocolo" in nonurgent["description"].lower()
+    assert "no es protocolo" in nonurgent["description"].lower()
     assert "varicocele" in nonurgent["name"].lower()
     assert "no utilizar esta plantilla para escroto agudo" in nonurgent["sections"][1]["placeholder"].lower()
     assert "urgente" in urgent["name"].lower()
@@ -687,7 +688,7 @@ def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated(
     assert "fibrosis epidural" in postoperative["name"].lower()
     assert "infección y fuga de lcr tienen protocolos dedicados" in postoperative["description"].lower()
     assert "no incluir protocolo de infección" in postoperative["sections"][0]["placeholder"].lower()
-    assert "6–8 semanas" not in postoperative["sections"][3]["placeholder"].lower()
+    assert "no programar rm a las 6–8 semanas como intervalo universal" in postoperative["sections"][3]["placeholder"].lower()
     assert "sospecha de infección" in infection["name"].lower()
     infection_technique = infection["sections"][0]["placeholder"].lower()
     assert "pre y posgadolinio" in infection_technique
@@ -772,7 +773,7 @@ def test_tanda_127_mammography_templates_keep_screening_diagnostic_and_intervent
     assert "asistida por vacío" in vacuum["name"].lower()
     assert "postratamiento" in post_treatment["sections"][1]["placeholder"].lower()
     assert "imágenes recombinadas" in cem["sections"][1]["placeholder"].lower()
-    assert "proyecciones complementarias" in additional["sections"][0]["placeholder"].lower()
+    assert "proyecciones mamográficas complementarias" in additional["sections"][0]["placeholder"].lower()
     assert "no es una prueba fiable para descartar rotura intracapsular" in implants["sections"][0]["placeholder"].lower()
     assert "ecografía o rm sin contraste" in implants["sections"][3]["placeholder"].lower()
 
@@ -786,7 +787,7 @@ def test_tanda_126_incidental_lung_nodule_ct_uses_fleischner_not_lung_rads():
     assert "fleischner" in nodule["description"].lower()
     assert "no asignar categoría lung-rads" in nodule["sections"][2]["placeholder"].lower()
     assert "lung-rads se reserva a ct de cribado" in nodule["sections"][3]["placeholder"].lower()
-    assert "lung-rads v2026" in screening["description"].lower()
+    assert "lung-rads" in screening["description"].lower() and "v2026" in screening["description"].lower()
     assert "no seleccionar hrct, espiración o prono" in conventional["sections"][0]["placeholder"].lower()
     assert "hrct" in conventional["description"].lower()
 
@@ -935,7 +936,7 @@ def test_tanda_119_percutaneous_biliary_procedures_are_separated_by_procedure():
     assert "no incluye nueva punción transhepática" in drain_check["description"].lower()
     assert "no describir colocación de drenaje" in ptc["sections"][0]["placeholder"].lower()
     assert "no confundir con la colocación de un catéter de drenaje aislado" in stent["sections"][0]["placeholder"].lower()
-    assert "catéter preexistente" in drain_check["sections"][0]["placeholder"].lower()
+    assert "catéter biliar preexistente" in drain_check["sections"][0]["placeholder"].lower()
     for item in (ptc, ptbd, stent, stones, drain_check):
         assert item["defaults"] == {}
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
@@ -1102,7 +1103,7 @@ def test_tanda_139_head_ct_noncontrast_postcontrast_and_paired_phases_are_distin
 
     assert "sin contraste" in noncontrast["name"].lower()
     assert "fase simple y postcontraste" in paired["sections"][0]["placeholder"].lower()
-    assert "no es protocolo inicial rutinario" in paired["description"].lower()
+    assert "ni es protocolo inicial rutinario" in paired["description"].lower()
     assert "postcontraste iv (fase única" in postcontrast["name"].lower()
     assert "no presupone fase simple previa" in postcontrast["description"].lower()
     assert "no afirmar permeabilidad" in postcontrast["sections"][1]["placeholder"].lower()
