@@ -3447,7 +3447,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [basal posoperatorio / nuevos síntomas / sospecha de disfunción / control solicitado]. Registrar fecha, territorio, configuración, material protésico si se conoce, inflow/outflow, anastomosis, intervenciones previas y estudios comparativos. Explorar arteria de inflow, anastomosis proximal, cuerpo protésico completo, anastomosis distal y arteria de outflow. Obtener Doppler color/espectral y velocidades en segmentos comparables y zonas anormales; documentar ABI y método si se realiza, síntomas y pulsos disponibles. Registrar limitaciones.",
+        "placeholder": "Indicación [basal posoperatorio / nuevos síntomas / sospecha de disfunción / caída de ABI]. Fecha, territorio, configuración, material protésico, inflow/outflow, anastomosis, intervenciones previas y estudios comparativos [ ]. Dúplex desde inflow proximal, anastomosis proximal, cuerpo protésico completo, anastomosis distal y outflow. Medir PSV y espectros en segmentos comparables y lesiones, con ángulo y sitio de muestra documentados; ABI y método si se realiza. Evaluar permeabilidad, calibre, trombo, estenosis, pseudoaneurisma y colecciones. Registrar síntomas, pulsos, segmentos no visualizados y limitaciones.",
         "order": 0
       },
       {
@@ -3455,7 +3455,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Inflow [ ]; anastomosis proximal [ ]; cuerpo protésico [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/colección]; anastomosis distal [ ]; outflow [ ]; velocidades y espectros por segmentos, PSV/relación solo con método validado [ ]; flujo bajo o trombosis [ ]; ABI [ ] y comparación con basal [ ]; perfusión distal [ ]; cambios temporales y limitaciones [ ].",
+        "placeholder": "Inflow [onda/PSV]; anastomosis proximal [ ]; cuerpo protésico [permeabilidad, calibre, trombo, estenosis, pseudoaneurisma/colección]; anastomosis distal [ ]; outflow [ ]; PSV/relación y espectros por segmentos [ ]; flujo bajo/trombosis [ ]; ABI actual [ ] y comparación basal [fecha/método]; perfusión distal [ ]; cambios temporales y limitaciones [ ]. Localización y extensión de cada lesión [ ].",
         "order": 1
       },
       {
@@ -3463,7 +3463,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Bypass protésico [permeable / con estenosis sospechosa / bajo flujo / trombosis / no concluyente]. Precisar localización, extensión, repercusión distal y comparación con línea basal. No asumir que los criterios o rendimiento de vigilancia de bypass venoso son equivalentes para material protésico; no asignar fallo ni intervención por una velocidad aislada.",
+        "placeholder": "Bypass protésico [permeable / con estenosis sospechosa / bajo flujo / trombosis / no concluyente]. Precisar localización, extensión, repercusión distal y comparación con línea basal. No asumir que criterios o rendimiento de vigilancia de bypass venoso son equivalentes para material protésico; no declarar fallo ni indicar intervención por velocidad aislada.",
         "order": 2
       },
       {
@@ -3471,14 +3471,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "El seguimiento clínico y ABI forman parte de la evaluación posoperatoria. En bypass infrainguinal protésico, la guía ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria con ABI+DUS en ausencia de síntomas; la decisión de DUS/intervalo debe individualizarse. Ante nuevos síntomas, cambios de pulsos o ABI, realizar evaluación y valoración vascular. No prescribir calendario ni intervención automática.",
+        "placeholder": "Seguimiento clínico y ABI según equipo vascular. En bypass infrainguinal protésico, ACC/AHA 2024 considera incierta la efectividad de vigilancia rutinaria con ABI+DUS en ausencia de síntomas; individualizar necesidad/intervalo. Ante nuevos síntomas, cambios de pulsos o ABI, realizar evaluación y valoración vascular. No extrapolar calendario del bypass venoso autólogo ni prescribir intervención automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "id": "e18d51a6-3b74-4c90-9d62-7f1a5b3c8e20",
@@ -3493,7 +3493,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [planificación de bypass / CLTI / enfermedad arterial periférica]; lado y segmento arterial previsto [ ]; cirugía venosa previa, trombosis o ablación previa [ ]. Dúplex bilateral en decúbito supino y/o posición dependiente según segmento, con compresión seriada, modo B y Doppler color/espectral. Mapear safena mayor desde unión safenofemoral hasta tobillo, safena menor desde unión safenopoplítea hasta tobillo y otros conductos alternativos si se solicitan. Usar torniquete/maniobras para distensión si forman parte del protocolo. Registrar diámetro interno por segmentos, longitud continua disponible, profundidad, trayecto, ramas, tortuosidad, duplicación, variantes, trombo, cambios posflebíticos y segmentos no visualizados. Identificar método de medición y posición.",
+        "placeholder": "Indicación [planificación de bypass por CLTI/isquemia crónica amenazante / otra estrategia de revascularización]. Lado y territorio arterial previsto [ ]; antecedentes de trombosis, ablación, cirugía o cosecha venosa [ ]. Dúplex bilateral en posición documentada; evaluar safena mayor desde unión safenofemoral a tobillo y safena menor desde unión safenopoplítea a tobillo; incluir venas alternativas (cefálica/basílica u otras) si se solicitan. Modo B/color; compresión seriada para permeabilidad. Medir diámetro interno por segmentos con presión mínima, longitud continua disponible, profundidad, trayecto, ramas, duplicación, tortuosidad, variantes, trombo y cambios posflebíticos. Documentar posición y método de medición, torniquete si usado y segmentos no valorables.",
         "order": 0
       },
       {
@@ -3501,7 +3501,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Safena mayor derecha/izquierda: permeabilidad y compresibilidad por segmentos [ingle, muslo proximal/medio/distal, rodilla, pierna proximal/media/distal]; diámetro interno en cada nivel [mm], profundidad [mm], longitud continua utilizable [cm], ramas/duplicación/tortuosidad [ ], trombo o cambios posflebíticos [ ]. Safena menor derecha/izquierda: unión, trayecto, permeabilidad, diámetros por niveles, profundidad, longitud y variantes [ ]. Venas alternativas evaluadas [ ]. Segmentos ausentes, previamente cosechados, ablacionados, trombosados o no aptos anatómicamente [ ]. Marcar/adjuntar mapa esquemático y lado de cada segmento. No clasificar aptitud con umbral universal: el diámetro de 3 mm utilizado en estudios no es un criterio único ni sustituye valoración quirúrgica.",
+        "placeholder": "Safena mayor derecha/izquierda: permeabilidad por segmentos [ ], diámetro interno en cada nivel [mm], profundidad [mm], longitud continua utilizable [cm], ramas/duplicación/tortuosidad [ ], trombo/cambios posflebíticos [ ]. Safena menor derecha/izquierda [mismos campos]. Venas alternativas evaluadas [ ]. Segmentos ausentes, previamente cosechados, ablacionados, trombosados o no aptos anatómicamente [ ]. Marcar/adjuntar mapa esquemático por lado y segmento. No clasificar aptitud por umbral universal: el diámetro de 3 mm empleado en algunos estudios no sustituye valoración individual del conducto.",
         "order": 1
       },
       {
@@ -3517,14 +3517,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "La guía ACC/AHA 2024 recomienda mapeo ecográfico de safena mayor en pacientes con isquemia crónica amenazante de extremidad candidatos a bypass quirúrgico o estrategia de revascularización. La selección final del conducto y estrategia corresponde al equipo vascular, integrando longitud, calidad, diámetro, anatomía, sitio de bypass y alternativas. Considerar mapeo de safena menor o venas de miembro superior si safena mayor no es adecuada y el equipo lo solicita. No recomendar bypass ni afirmar aptitud por un solo diámetro.",
+        "placeholder": "En CLTI con candidatura a bypass quirúrgico, ACC/AHA 2024 recomienda mapeo ecográfico de safena mayor. La selección final del conducto corresponde al equipo vascular e integra continuidad, longitud, calibre, calidad, trombosis previa, sitio de bypass y alternativas. Si la safena mayor no es adecuada, considerar safena menor o venas de miembro superior cuando el equipo lo solicite. No recomendar bypass ni declarar aptitud por un solo diámetro.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler de Mapeo Venoso Preoperatorio para Acceso de Hemodiálisis (FAV/AVG)",
@@ -3539,7 +3539,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y plan quirúrgico previsto [FAV radiocefálica / braquiocefálica / braquiobasílica / AVG / otro]. Lado dominante [ ]; brazo preferido/contraindicaciones [ ]; antecedentes de PICC/CVC, marcapasos/electrodos, venopunciones repetidas, trombosis, cirugía, acceso previo o extracción de vena [ ]. Evaluar primero el brazo no dominante salvo contraindicación, y ambos brazos cuando se solicite o sea necesario para comparar alternativas. Modo B, Doppler color y espectral con transductor lineal de alta frecuencia; paciente en posición cómoda y ambiente templado. Mapear venas cefálica y basílica desde muñeca/antebrazo hasta brazo proximal, venas mediana cubital y perforante del codo, venas braquiales pareadas y axilar; documentar drenaje proximal accesible. Evaluar permeabilidad y compresibilidad donde sea anatómicamente posible. Medir diámetro interno en plano transversal con presión mínima, profundidad desde piel y longitud continua utilizable; documentar posición y método. Aplicar torniquete o manguito para valorar distensibilidad y repetir medidas tras dilatación si forma parte del protocolo. Añadir evaluación arterial dirigida de radial, cubital y braquial (permeabilidad, diámetro, calcificación y onda Doppler) según protocolo local/solicitud; no equivale a un estudio arterial completo. Registrar segmentos no visualizados y limitaciones.",
+        "placeholder": "Indicación y plan previsto [FAV radiocefálica / braquiocefálica / braquiobasílica / AVG / otra]. Riesgo de fallo/antecedentes [ ]; lado dominante, brazo preferido/contraindicaciones [ ]; PICC/CVC, marcapasos, venopunciones, trombosis, cirugía o accesos previos [ ]. KDOQI sugiere mapeo selectivo, especialmente en pacientes de alto riesgo; documentar motivo. Evaluar ambos brazos según solicitud/plan. Sonda lineal, Modo B/color/espectral; posición cómoda y ambiente templado. Mapear cefálica/basílica, mediana cubital/perforante, braquiales y axilar; evaluar compresibilidad donde posible y drenaje proximal accesible. Medir diámetro interno transversal con presión mínima, profundidad y longitud continua; documentar torniquete/distensión y método. Evaluación arterial dirigida de radial/cubital/braquial según protocolo. Si sospecha de obstrucción central, registrar límites del dúplex y considerar venografía según contexto.",
         "order": 0
       },
       {
@@ -3547,7 +3547,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado derecho/izquierdo y dominancia [ ]. Sistema venoso profundo: yugular interna, subclavia, axilar y braquiales [permeabilidad, compresibilidad donde posible, espectro/fasicidad; segmentos no evaluables]. Sistema superficial: cefálica [muñeca, antebrazo distal/medio/proximal, fosa antecubital, brazo distal/medio/proximal], basílica [antebrazo, fosa antecubital, brazo distal/medio/proximal], mediana cubital/perforante y otras venas [ ]; para cada segmento: diámetro interno sin y/o con torniquete [mm], profundidad [mm], permeabilidad/compresibilidad, distensibilidad, longitud continua [cm], trayecto/rectitud, ramas, duplicación, tortuosidad, pared engrosada/esclerosis, estenosis, trombo/cambios postrombóticos y drenaje hacia sistema profundo. Señalar sitios de bifurcación, confluencias y segmentos potenciales para anastomosis o transposición; medir longitud útil y profundidad de los tramos. Arterias radial, cubital y braquial si evaluadas: diámetro, permeabilidad, calcificación, onda y estenosis significativa [ ]. Antecedentes/dispositivos y cicatrices que condicionen el brazo [ ]. Venas centrales: flujo/espectro y signos indirectos [ ]; indicar expresamente si braquiocefálicas/VCI superior no son valorables. Mapa esquemático por lado y segmentos [adjunto/no disponible].",
+        "placeholder": "Lado/dominancia [ ]. Sistema venoso profundo [yugular/subclavia/axilar/braquiales]: permeabilidad, compresibilidad cuando posible, fasicidad y segmentos no evaluables. Sistema superficial: cefálica, basílica, mediana cubital/perforante y alternativas por segmentos; diámetro interno con/sin torniquete [mm], profundidad [mm], longitud continua [cm], distensibilidad, compresibilidad, trayecto/rectitud, ramas, duplicación, tortuosidad, pared, trombo/cambios postrombóticos y drenaje. Arterias radial/cubital/braquial si evaluadas: diámetro, permeabilidad, calcificación y onda [ ]. Antecedentes/dispositivos/cicatrices [ ]. Venas centrales y signos indirectos [ ]; indicar explícitamente segmentos centrales no valorables. Mapa esquemático por lado [ ].",
         "order": 1
       },
       {
@@ -3555,7 +3555,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Alternativas venosas por lado: [cefálica/basílica/mediana cubital/braquial/axilar], continuidad y permeabilidad [ ], longitud utilizable [ ] cm, rango de diámetros internos [ ] mm (con/sin torniquete), profundidad [ ] mm y distensibilidad [ ]. Segmentos con trombosis, estenosis, esclerosis, ramas o trayecto desfavorable [ ]. Drenaje central [sin signos indirectos / sospechoso / no evaluable]. Evaluación arterial dirigida [hallazgos/limitaciones]. Resumen de opciones anatómicas para discusión con cirugía vascular [ ]. No declarar idoneidad definitiva ni excluir una configuración por un único diámetro; integrar calidad, distensibilidad, longitud, profundidad, inflow, outflow, comorbilidades y preferencias del equipo.",
+        "placeholder": "Alternativas por lado [cefálica/basílica/mediana cubital/braquial/axilar], continuidad/permeabilidad [ ], longitud [ ] cm, rango de diámetros [ ] mm (con/sin torniquete), profundidad [ ] mm y distensibilidad [ ]. Segmentos con trombosis, estenosis, esclerosis, ramas o trayecto desfavorable [ ]. Drenaje central [sin signos indirectos/sospechoso/no evaluable]. Evaluación arterial dirigida [ ]. Resumen anatómico para discusión con equipo de acceso [ ]. No declarar idoneidad definitiva ni excluir configuración por un único diámetro.",
         "order": 2
       },
       {
@@ -3570,7 +3570,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Arterial de Mano por Sospecha de Isquemia Distal Asociada a Acceso de Hemodiálisis (DASS/DHIS)",
@@ -3585,7 +3585,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, síntomas (dolor en reposo, frialdad, parestesias, déficit motor, lesión trófica/necrosis), relación temporal con hemodiálisis y gravedad clínica. Tipo de acceso [FAV nativa/AVG], localización, configuración y fecha de creación/revisión. Registrar examen físico/pulsos y temperatura/color de mano si disponibles, presión arterial sistémica y factores de enfermedad arterial fija. Modo B, color y Doppler espectral desde arteria proximal de inflow (subclavia/axilar/braquial según alcance), arteria de alimentación, anastomosis y arterias radial/cubital distales hasta muñeca/arco palmar cuando sea accesible; seguir arteria distal a anastomosis y documentar dirección de flujo. Evaluar el acceso y su flujo volumétrico si no existe estudio reciente o es necesario para la pregunta clínica. Obtener ondas/velocidades y perfusión digital basal; añadir presión sistólica digital, índice dedo-brazo y pletismografía/PVR si están disponibles. Repetir mediciones con compresión manual breve y controlada del acceso (preferentemente distal a anastomosis según configuración) solo si es clínicamente segura, tolerada y autorizada por el protocolo local; documentar técnica y grado de compresión. Registrar segmentos no visualizados, calcificación y limitaciones. No retrasar valoración urgente ante isquemia amenazante de la extremidad.",
+        "placeholder": "Indicación, lado y síntomas (dolor en reposo, frialdad, parestesias, déficit motor, lesión trófica/necrosis), relación temporal con diálisis [ ]. Registrar hora/fecha de última sesión, ultrafiltración si conocida, PA sistémica, examen/pulsos y temperatura/color. Tipo de acceso [FAV/AVG], configuración y fecha de creación/revisión. Evaluar inflow proximal, arteria alimentadora, anastomosis, arterias radial/cubital distales, arco palmar/digitales cuando accesibles y flujo volumétrico del acceso si necesario. Obtener perfusión digital basal: presión sistólica, índice dedo-brazo y PVR/pletismografía si disponibles. Repetir con compresión manual breve y controlada del acceso solo si segura/indicada, documentando sitio y grado. Registrar enfermedad arterial fija/calcificación, segmentos no visualizados y limitaciones. No retrasar valoración urgente ante isquemia amenazante.",
         "order": 0
       },
       {
@@ -3593,7 +3593,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Acceso y configuración [ ]; flujo volumétrico y método/sitio [ ]; arteria de inflow [permeabilidad, estenosis, PSV/relación, onda]; anastomosis [ ]; arterias braquial, radial y cubital [calibre, placa/calcificación, estenosis/oclusión, velocidades y ondas]; arteria distal a anastomosis [dirección antegrada/bidireccional/retrógrada, patrón espectral]; arco palmar y arterias digitales si evaluados [ ]; perfusión digital basal [presión sistólica, índice dedo-brazo, PVR/pletismografía, onda]; con compresión del acceso [cambio de dirección/velocidad, amplitud de onda, presión digital/índice y PVR]; respuesta sintomática durante maniobra [ ]; diferencias entre basal y compresión [ ]; lesiones arteriales fijas/proximales, colaterales y limitaciones [ ]. Aclarar si la compresión fue incompleta/no realizada y por qué.",
+        "placeholder": "Acceso/configuración [ ]; flujo volumétrico y método/sitio [ ]; inflow [permeabilidad, estenosis, PSV/onda]; anastomosis [ ]; arterias braquial/radial/cubital [calibre, placa/calcificación, estenosis/oclusión, velocidades/ondas]; arteria distal [dirección antegrada/bidireccional/retrógrada]; arco palmar/digitales [ ]; perfusión digital basal [presión sistólica, índice dedo-brazo, PVR/onda]; con compresión [cambio de flujo, presión digital/índice, PVR]; respuesta sintomática [ ]; enfermedad arterial fija/colaterales [ ]; limitaciones [ ]. Aclarar si compresión no se realizó y motivo.",
         "order": 1
       },
       {
@@ -3601,7 +3601,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos que pueden contribuir a hipoperfusión distal: [estenosis/oclusión de inflow, enfermedad arterial distal, alto flujo del acceso, colaterales insuficientes u otra]. Perfusión digital basal [ ]; cambio con compresión del acceso [mejora/no mejora/no evaluable], con parámetros [ ]. Dirección de flujo distal [ ]. Hallazgos compatibles/no concluyentes para componente hemodinámico relacionado con acceso; correlacionar con síntomas y examen clínico. El flujo retrógrado o bidireccional distal aislado es frecuente y no establece por sí mismo DASS/DHIS ni indica intervención. Limitaciones [ ].",
+        "placeholder": "Hallazgos potencialmente contribuyentes a hipoperfusión distal [estenosis/oclusión de inflow, enfermedad distal, alto flujo de acceso, colaterales insuficientes u otra]. Perfusión digital basal [ ]; cambio con compresión [mejora/no mejora/no evaluable] con parámetros [ ]. Dirección de flujo distal [ ]. Hallazgos [compatibles/sugestivos/no concluyentes] para componente hemodinámico asociado al acceso. Flujo retrógrado/bidireccional aislado no establece DASS/DHIS ni indica intervención; correlacionar con síntomas, perfusión digital y enfermedad arterial fija.",
         "order": 2
       },
       {
@@ -3609,14 +3609,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación urgente con clínica y equipo de acceso vascular/cirugía vascular según gravedad. En dolor de reposo progresivo, déficit motor/sensitivo, ulceración o necrosis, comunicación clínica urgente; no demorar por completar pruebas. Considerar evaluación fisiológica digital (presión/índice dedo-brazo, pletismografía) y estudio anatómico adicional de inflow/outflow cuando la causa no quede definida o cambie la planificación. La mejoría con compresión apoya un componente hemodinámico del acceso, pero no sustituye integración clínica ni excluye enfermedad arterial fija. No indicar ligadura, banding, DRIL, RUDI o PAI desde el informe ecográfico; la estrategia requiere valoración multidisciplinaria.",
+        "placeholder": "Correlacionar con clínica y equipo de acceso/cirugía vascular según gravedad. Dolor de reposo progresivo, déficit motor/sensitivo, ulceración o necrosis requieren comunicación urgente. Si diagnóstico dudoso, considerar presión/índice dedo-brazo y PVR/pletismografía basal y con compresión; mejoría apoya componente de acceso, pero no excluye enfermedad arterial fija. No indicar ligadura, banding, DRIL, RUDI o PAI desde el informe; estrategia multidisciplinaria.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Arterial Dinámico de Salida Torácica (TOS Arterial)",
@@ -3631,7 +3631,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado sintomático, síntomas (claudicación, frialdad, palidez/cianosis, dolor, parestesias), desencadenantes y duración [ ]. Antecedentes de trauma/fractura clavicular, cirugía o anomalía ósea [ ]. Registrar pulsos, color/temperatura y presión bilateral si disponibles. Modo B, color y Doppler espectral de subclavia en segmento accesible y axilar; ampliar a braquial y vasos distales según indicación. Obtener registro basal bilateral en posición neutra, hombros relajados y brazo aducido. Repetir gradualmente en posiciones provocadoras protocolizadas por el laboratorio (p. ej., abducción/rotación externa a 90°, hiperabducción y/o maniobras costoclaviculares/Adson modificadas), consignando ángulo, posición exacta, duración, lado y síntomas reproducidos. En cada posición registrar permeabilidad, morfología de onda, PSV/EDV si medibles, turbulencia, reducción/abolición de señal y recuperación al volver a neutro. Comparar lado contralateral si factible. No forzar posiciones dolorosas ni prolongar maniobras; detener si aparecen síntomas intensos o signos de isquemia. Registrar limitaciones y segmentos no visualizados.",
+        "placeholder": "Indicación, lado, síntomas y desencadenantes [ ]; antecedentes de trauma/fractura clavicular, cirugía o anomalía ósea [ ]. Registrar pulsos, color/temperatura y presión bilateral si disponibles. Modo B/color/espectral de subclavia accesible y axilar; ampliar a braquial/distales según indicación. Obtener registro basal bilateral en neutro, hombros relajados y brazo aducido. Repetir gradualmente maniobras provocadoras protocolizadas por el laboratorio (p. ej., abducción/rotación externa a 90°, hiperabducción y/o costoclavicular), consignando ángulo, posición, duración, lado y síntomas reproducidos. En cada posición registrar morfología de onda, PSV/EDV si medibles, turbulencia, reducción/abolición de señal y recuperación al volver a neutro. Comparar contralateral si factible. No forzar ni prolongar maniobras; detener ante síntomas intensos/isquemia.",
         "order": 0
       },
       {
@@ -3639,7 +3639,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado y posición (neutra y cada maniobra): arteria subclavia/axilar [visualización, calibre, permeabilidad, diámetro si medido, PSV/EDV, morfología de onda, turbulencia, estenosis focal o pérdida de señal]; cambios hemodinámicos reproducibles y tiempo de recuperación al retornar a neutro [ ]; síntomas concurrentes [sí/no, descripción]. Arteria braquial y vasos distales si evaluados [ondas/flujo/embolias/oclusión]. Buscar lesión estructural: aneurisma, dilatación posestenótica, trombo mural, estenosis fija, oclusión, irregularidad intimal y signos de embolización distal [ ]. Anomalías óseas/tejidos visibles solo si se identifican ecográficamente [ ]. Documentar respuesta contralateral y calidad técnica [ ].",
+        "placeholder": "Por lado y posición: arteria subclavia/axilar [visualización, calibre, permeabilidad, PSV/EDV, onda, turbulencia, estenosis fija o pérdida posicional de señal]; cambio hemodinámico reproducible y recuperación al neutro [ ]; síntomas concurrentes [ ]. Braquial/vasos distales [ondas/flujo/oclusión/embolias]. Lesión estructural [aneurisma, dilatación posestenótica, trombo mural, estenosis fija, oclusión, irregularidad intimal, embolización distal]. Anomalías óseas/tejidos solo si visibles [ ]. Respuesta contralateral y calidad [ ].",
         "order": 1
       },
       {
@@ -3647,7 +3647,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos dinámicos [ausentes / reducción de flujo / cambio de onda / oclusión posicional] en [lado, vaso y posición], con [reproducción/no reproducción] de síntomas. Lesión arterial fija o complicación estructural [ ]. Hallazgos [compatibles / sugestivos / no concluyentes] en contexto clínico; la compresión posicional aislada no confirma TOS arterial. Limitaciones [ ].",
+        "placeholder": "Hallazgos dinámicos [ausentes/reducción de flujo/cambio de onda/oclusión posicional] en [lado, vaso y posición], con [reproducción/no reproducción] de síntomas. Lesión arterial fija o complicación estructural [ ]. Hallazgos [compatibles/sugestivos/no concluyentes] en contexto clínico. La compresión posicional aislada, especialmente sin síntomas ni lesión arterial, no confirma TOS arterial.",
         "order": 2
       },
       {
@@ -3655,14 +3655,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con clínica, exploración vascular y anomalías anatómicas. La compresión o alteración espectral provocada puede observarse en sujetos asintomáticos; no diagnosticar TOS ni indicar intervención por cambio Doppler posicional aislado. Si hay sospecha significativa, aneurisma, trombo, embolización o isquemia, recomendar valoración vascular e imagen anatómica complementaria (CTA/MRA con posiciones apropiadas según protocolo). La isquemia aguda de mano requiere valoración urgente. Este protocolo no evalúa robo subclavio (lesión proximal y flujo vertebral) ni DASS/DHIS (acceso de hemodiálisis y perfusión digital).",
+        "placeholder": "Integrar con clínica, exploración y anomalías anatómicas. La compresión posicional puede aparecer en personas asintomáticas; no diagnosticar TOS ni indicar intervención por cambio Doppler aislado. Ante sospecha significativa, aneurisma, trombo, embolización o isquemia, valorar con cirugía vascular e imagen anatómica CTA/MRA en neutro y posición provocadora según protocolo. Isquemia aguda requiere valoración urgente. No confundir con robo subclavio ni DASS/DHIS.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Venoso Dinámico de Salida Torácica (TOS Venoso)",
