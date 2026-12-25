@@ -1109,3 +1109,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se mantienen cinco protocolos anatómicos diferenciados; no se fusionan en una plantilla genérica de neurosonografía ni se crean variantes por umbral/medición.
 - Fuentes: AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; ACOEM Ankle and Foot Disorders (2026); Sonographic Anatomy of Morton Neuroma (2023); Ultrasound in Radial Neuropathies (2019); LFCN Ultrasound Review (2021).
 
+
+
+### Tanda 239 — nervios sural/safeno, SIS, HyCoSy y MES TCD (2026-12-25)
+- Segunda pasada acumulada: **419/430 filas de auditoría**; pendientes **11/430**. US: **95/106 filas revisadas**, **11 pendientes**. Catálogo activo: **429 plantillas**.
+- **Nervio sural:** se precisa rastreo desde región retromaleolar lateral hacia pantorrilla, relación con safena menor/Aquiles y variantes; la no visualización por pequeño calibre no excluye lesión. No usar CSA aislada.
+- **Nervio safeno/rama infrapatelar:** se documentan canal aductor, rama infrapatelar y relaciones posquirúrgicas; se diferencia del nervio para vasto medial y se exige concordancia sensitiva.
+- **SIS:** actualizada a AIUM 2025: fase folicular, excluir embarazo, ecografía basal, asepsia/purgado del catéter, salina estéril y evaluación de cavidad; medir capas endometriales por separado y revisar segmento inferior/canal tras desinflar balón. No inferir permeabilidad tubárica.
+- **HyCoSy:** actualizada a AIUM 2025: medio apropiado, visualización en tiempo real desde porción intersticial hasta fimbria, documentar derrame y lateralización. Derrame pélvico demuestra al menos una trompa permeable, pero no siempre identifica cuál; espasmo/reflujo/limitación no equivalen a obstrucción definitiva.
+- **MES TCD:** se establece duración objetivo mínima de 30 min cuando factible, vaso/profundidad, calidad y duración real; criterios HITS (<300 ms, ≥3 dB, unidireccionalidad y sonido característico) y confirmación visual/auditiva manual incluso con software automático. Se separa de test de shunt con contraste y de vasoespasmo.
+- Se mantienen SIS y HyCoSy separadas por objetivo (cavidad vs permeabilidad tubárica); sural y safeno por territorio neural; MES por pregunta de embolización. No se crean nuevos registros.
+- Fuentes: AIUM Practice Parameter Sonohysterography/HyCoSy 2025; AIUM Practice Parameter TCD; AIUM/ACR/SPR/SSR/SRU MSK Ultrasound Practice Parameter (2023); Neuromuscular Ultrasound in Clinical Practice; reviews of sural/saphenous nerve sonography.
