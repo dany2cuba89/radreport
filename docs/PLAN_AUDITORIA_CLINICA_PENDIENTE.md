@@ -567,3 +567,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - TC cráneo sin contraste: ACR Head Trauma. Interpretación según riesgo/criterios clínicos; no es cribado universal de trauma leve de bajo riesgo y no sustituye CTA/CTV cuando se sospecha lesión vascular.
 - Fuentes: ACR Acute Spinal Trauma (https://acsearch.acr.org/docs/69359/Narrative/); ACR Cervical Pain or Cervical Radiculopathy (https://acsearch.acr.org/docs/69426/Narrative/); AAPM TG291 Principles and Applications of Multienergy CT (https://aapm.onlinelibrary.wiley.com/doi/10.1002/mp.14157); AHA/ASA 2026 Early Management of Acute Ischemic Stroke (https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000513); AHA Automated Brain Perfusion Imaging Pearls and Pitfalls (https://www.ahajournals.org/doi/pdf/10.1161/strokeaha.121.035049); ACR Head Trauma (https://acsearch.acr.org/docs/69481/Narrative/).
 - Se añadieron pruebas T191. Validación independiente final y aprobación institucional permanecen en **0/425**; CI no ejecutado.
+
+
+
+### Actualización tras Tanda 192 (2026-12-25)
+- Segunda pasada semántica: **182/425**; pendientes: **243/425**.
+- CT **20/64** completadas; CR 117/117, DX 5/5, NM 37/37 y PT 3/3 completas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- TC cráneo simple + postcontraste: reforzada como protocolo excepcional con justificación explícita; ACR no respalda TC craneal sin y con contraste como estudio inicial rutinario; RM suele ser preferible para caracterización intracraneal. No sustituye CTA/CTV.
+- TC cráneo postcontraste aislada: fase y retardo adaptados a indicación; no asumir TC simple previa ni añadirla rutinariamente; no sustituye CTV/MRV para trombosis venosa.
+- TC maxilofacial sin contraste: se mantiene como protocolo de trauma/fractura. ACR considera apropiada TC sin contraste; contraste no mejora detección de lesión ósea.
+- TC maxilofacial con contraste: protocolo distinto para infección/masa; se detallan espacios profundos, absceso, extensión y relaciones con vía aérea/órbita.
+- TC cuello con contraste: se explicita fase venosa/tejidos blandos, cobertura y evaluación ganglionar/abscesos; no confundir con CTA ni inferir permeabilidad vascular.
+- Fuentes: ACR Altered Mental Status (https://acsearch.acr.org/docs/3177908/Narrative/); ACR Imaging of Facial Trauma (https://acsearch.acr.org/docs/3179912/Narrative/); ACR CT Extracranial Head and Neck Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169&ReleaseId=2); ACR Neck Mass/Adenopathy (https://acsearch.acr.org/docs/69504/Narrative/).
+- Pruebas T192 añadidas. Validación independiente final y aprobación institucional permanecen en **0/425**; CI no ejecutado.
