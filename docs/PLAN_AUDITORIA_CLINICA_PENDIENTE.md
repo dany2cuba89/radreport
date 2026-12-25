@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 144 (PET oncológico, infección/inflamación y SSTR).
+Última actualización: Tanda 145 (RM prostática: PI-RADS v2.1 y PRECISE v2).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -17,6 +17,7 @@ El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 15
 
 ## Corregido / revisado
 
+- Tanda 145: auditoría semántica externa de las tres plantillas de RM prostática. Se confirma separación de mpMRI diagnóstica PI-RADS v2.1, mapeo prebiopsia y vigilancia activa PRECISE v2. Se refuerza el informe diagnóstico con sector, serie/imagen, tamaño y extensión extracapsular; la vigilancia activa ahora exige PI-QUAL ≥4 para PRECISE 1–5 (si insuficiente, X), comparación basal + RM inmediatamente previa, medición en T2, mapa visual si disponible y puntuación global máxima por lesión. Pruebas de regresión ampliadas. Sin cambio de conteo.
 - Tanda 144: revisión semántica de las tres plantillas PET/PT contra EANM/SNMMI v3.0 para FDG tumoral, EANM/SNMMI v2.0 para infección/inflamación y ACR–ACNM–SNMMI para DOTATATE. Se confirman separadas las indicaciones oncológica e infeccioso-inflamatoria y SSTR como PET, no NM/SPECT. Se añade cautela explícita: SUV de 68Ga-DOTATATE y 64Cu-DOTATATE no son directamente intercambiables; la comparación seriada exige documentar trazador, intervalo, equipo/reconstrucción y método. Prueba de regresión añadida; sin cambio de conteo.
 - Tanda 143: revisión de cinco usos de Doppler transcraneal que no deben compartir una plantilla indiferenciada: estudio hemodinámico general, vigilancia de vasoespasmo post-HSA, monitorización de señales microembólicas, prueba de shunt derecha-izquierda con microburbujas y cribado pediátrico de ictus en drepanocitosis. Se comprueba que el TCD de shunt no diagnostica/localiza por sí solo PFO, que la ausencia de MES solo se limita al vaso/ventana/tiempo monitorizados, que el vasoespasmo no equivale a DCI y que TAMMV no se intercambia con TAMX ni con PSV entre técnicas de cribado falciforme. Cotejo AHA/ASA 2023, ASH 2020, ACR Practice Parameter TCD y estándares de neurosonología. Prueba de regresión ampliada; sin cambio de conteo.
 - Tanda 140 (comprobación histórica completada): se recuperaron las tres definiciones NM inmediatamente anteriores a la reclasificación. Las dos entradas FDG (oncológica e infección/inflamación) eran duplicaciones de modalidad, no dos indicaciones que debieran fusionarse: ambas siguen como plantillas PT distintas, con cuatro secciones propias y contenido clínico específico. La entrada SSTR-DOTATATE se conserva en PT; su definición anterior coincide en contenido con la canónica al excluir los metadatos de modalidad/territorio. La viabilidad miocárdica perfusión/18F-FDG permanece en NM y separada de ambos PET FDG. Se añadió regresión para proteger estas tres fronteras clínicas y las cuatro secciones. Totales verificados desde los ocho JSON: NM 37, PT 3, 418 activas.
