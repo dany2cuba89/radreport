@@ -2618,12 +2618,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Aorta Torácica (Disección / Aneurisma / Trauma)",
+    "name": "Angio-TC de Aorta Torácica Nativa (Aneurisma / Síndrome Aórtico Agudo)",
     "modality": "CT",
     "id": "98e0af4b-721c-4a43-8275-c1b054547599",
     "body_part": "VASCULAR AÓRTICA",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Aorta Torácica (Disección / Aneurisma / Trauma)",
+    "description": "Angio-TC de aorta torácica nativa para aneurisma, disección y síndrome aórtico agudo; el trauma torácico con sospecha de lesión aórtica tiene plantilla específica.",
     "defaults": {},
     "sections": [
       {
@@ -2631,7 +2631,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de aorta torácica para sospecha de síndrome aórtico agudo, aneurisma, planificación/seguimiento o trauma. Registrar cobertura según indicación (aorta torácica aislada o extensión a abdomen/pelvis), fase(s), sincronización ECG cuando sea necesaria para raíz/aorta ascendente, contraste, reconstrucciones doble oblicuas/centerline y 3D, dosis y limitaciones. La fase sin contraste puede ser útil ante sospecha de hematoma intramural o hemorragia; documentar si se realizó.",
+        "placeholder": "Angio-TC de aorta torácica nativa. Registrar cobertura, fase(s), sincronización ECG cuando sea necesaria para raíz/aorta ascendente, contraste, reconstrucciones doble oblicuas/centerline y 3D, dosis y limitaciones. Ante sospecha de síndrome aórtico agudo, ampliar a abdomen/pelvis si la pregunta clínica requiere evaluar extensión distal; documentar si se adquirió fase sin contraste para hematoma intramural.",
         "order": 0
       },
       {
@@ -2639,7 +2639,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Medir raíz, aorta ascendente, cayado y descendente en planos ortogonales al eje central y en niveles anatómicos reproducibles; describir extensión, morfología y signos de aneurisma, disección (puertas de entrada/salida, luz verdadera/falsa, ramas afectadas), hematoma intramural, úlcera penetrante o lesión traumática. Evaluar derrame pericárdico/pleural, malperfusión y ramas supraaórticas cuando estén incluidas. No aplicar límites únicos de normalidad (<40/<35 mm) sin contexto de segmento, sexo, edad y constitución.",
+        "placeholder": "Medir raíz, aorta ascendente, cayado y descendente en planos ortogonales al eje central y en niveles anatómicos reproducibles; describir extensión, morfología y signos de aneurisma, disección (puertas de entrada/salida, luz verdadera/falsa, ramas afectadas), hematoma intramural, úlcera penetrante y malperfusión. Evaluar derrame pericárdico/pleural y ramas supraaórticas cuando estén incluidas. No aplicar límites únicos de normalidad sin contexto de segmento, sexo, edad y constitución.",
         "order": 1
       },
       {
@@ -3712,6 +3712,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comparar con estudios previos técnicamente comparables y con el protocolo de vigilancia vascular. No imponer intervalos de seguimiento automáticos: frecuencia y modalidad dependen de hallazgos, riesgo de complicación, función renal y equipo tratante. Si se sospecha endofuga no caracterizada, recomendar fase o modalidad complementaria solo cuando esté justificado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Angio-TC de Aorta Torácica en Trauma (Lesión Aórtica Cerrada)",
+    "modality": "CT",
+    "id": "f1a0c003-0001-4000-8000-000000000014",
+    "body_part": "VASCULAR AÓRTICA / TÓRAX",
+    "version": "1.0",
+    "description": "Angio-TC arterial de tórax para sospecha de lesión traumática de aorta u otros grandes vasos tras trauma torácico de energía significativa. No es la plantilla de aneurisma o síndrome aórtico espontáneo.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angio-TC de tórax con contraste IV en fase arterial, sincronización del bolo y reconstrucciones multiplanares/doble oblicuas y 3D. Registrar cobertura, calidad de opacificación, sincronización ECG si se utilizó, artefactos por movimiento/respiración, dosis y limitaciones. Extender a abdomen/pelvis o realizar protocolo de trauma corporal según mecanismo, estabilidad y sospecha clínica; no asumir evaluación de toda la aorta si el campo fue torácico.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Aorta torácica por segmentos: raíz/ascendente, cayado, istmo y descendente. Buscar lesión intimal/flap, irregularidad de pared, hematoma intramural/periaórtico, pseudoaneurisma, extravasación activa, transección, trombo y estrechamiento/oclusión. Describir localización, extensión, relación con subclavia izquierda y ramas, diámetro y hematoma mediastínico. Evaluar vasos supraaórticos, arterias pulmonares, corazón/pericardio, pleura, pulmón, pared torácica y columna según cobertura. Indicar segmentos limitados por artefacto; no concluir ausencia de lesión fuera del campo o en segmentos no diagnósticos.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Lesión traumática aórtica [no identificada en segmentos evaluables / lesión intimal / pseudoaneurisma / transección / extravasación], con localización y extensión. Clasificación de gravedad [solo si se aplica un sistema validado y los hallazgos permiten asignarla]. Lesiones torácicas asociadas [ ]. Calidad/limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar de inmediato lesión aórtica significativa, extravasación o hematoma mediastínico relevante según circuito de trauma. Si existe sospecha de extensión abdominal o lesión de otros vasos no cubierta, completar el protocolo apropiado según estabilidad y contexto. No emitir conducta quirúrgica/endovascular automática.",
         "order": 3
       }
     ],
