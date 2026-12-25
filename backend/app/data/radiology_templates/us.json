@@ -2051,7 +2051,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y pregunta hemodinámica [ ]. Sonda de baja frecuencia; documentar ventanas acústicas utilizadas (transtemporal/suboccipital y otras solo si seguras), vasos y lados insonados, profundidad, dirección, método de registro y limitaciones. Registrar velocidad sistólica/diastólica/media e índice de pulsatilidad cuando se midan, posición y condiciones hemodinámicas relevantes. No incluir contraste con microburbujas ni maniobras provocadoras salvo que se realice protocolo específico de shunt.",
+        "placeholder": "Indicación y pregunta hemodinámica [ ]. Registrar edad, estado de alerta/quietud, temperatura, ventilación/PaCO₂ si disponible, PA/FC, hemoglobina/anemia, shunts y cardiopatía [ ]. Sonda de baja frecuencia; ventanas transtemporal derecha/izquierda y suboccipital; transorbital solo si está indicada, operador entrenado y potencia ocular reducida. Documentar vasos/segmentos, profundidad, dirección, ángulo si aplicable, escala y método. Registrar PSV/EDV/velocidad media e índice de pulsatilidad (PI) cuando medidos. No incluir contraste con microburbujas ni protocolos de vasoespasmo/drepanocitosis/embolia/shunt.",
         "order": 0
       },
       {
@@ -2059,7 +2059,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por arteria, lado y profundidad: señal/ventana, dirección, velocidades medidas, morfología espectral, índice de pulsatilidad y asimetría. Documentar ventanas no utilizables, segmentos no insonados y ausencia de señal sin equipararla automáticamente a oclusión. Describir patrones hemodinámicos y limitaciones; no inferir estenosis anatómica a partir de una velocidad aislada ni aplicar criterios de vasoespasmo, drepanocitosis o shunt si no se realizó el protocolo específico.",
+        "placeholder": "Por arteria, lado, ventana y profundidad: ACM, ACA, ACP, sifón/terminación carotídea, vertebrales y basilar [solo vasos insonados]; dirección, PSV/EDV/media, PI, morfología espectral y asimetría [ ]. Documentar ventana no utilizable, vaso/segmento no insonado y ausencia de señal sin equipararla automáticamente a oclusión. Velocidades/PI dependen de edad, CO₂, anemia, ventilación, temperatura y estado hemodinámico; no inferir estenosis anatómica por velocidad aislada.",
         "order": 1
       },
       {
@@ -2067,7 +2067,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Doppler transcraneal: [patrón hemodinámico sin alteración significativa / asimetría / aumento o disminución de velocidades / resistencia elevada / no concluyente]. Limitar la interpretación a los vasos y ventanas efectivamente estudiados; especificar el criterio del laboratorio y las limitaciones.",
+        "placeholder": "Doppler transcraneal: patrón hemodinámico en vasos/ventanas estudiados [ ], velocidades medias/PI [ ], asimetrías [ ], limitaciones [ ]. Interpretación ajustada a edad/estado fisiológico y referencias del laboratorio; no etiquetar vasoespasmo ni criterios de drepanocitosis sin protocolo específico.",
         "order": 2
       },
       {
@@ -2082,7 +2082,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler de Vena Cava Inferior (Permeabilidad y Obstrucción)",
@@ -2097,7 +2097,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda convexa de baja frecuencia, abordaje subcostal y transabdominal en decúbito supino y posiciones alternativas según ventana. Modo B, Doppler color y espectral de la VCI desde el segmento intrahepático hasta la confluencia ilíaca, incluyendo segmentos renal y suprarrenal cuando sean visibles; evaluar venas hepáticas, renales e ilíacas si la pregunta clínica requiere definir extensión. Documentar permeabilidad, material intraluminal, calibre, continuidad, flujo, colaterales y segmentos no visualizados. Maniobras respiratorias solo como dato descriptivo, sin inferir presión o congestión de forma aislada.",
+        "placeholder": "Sonda convexa de baja frecuencia, abordaje subcostal/transabdominal en decúbito supino y posiciones alternativas según ventana. Modo B, color y espectral; evaluar VCI desde segmento intrahepático hasta confluencia ilíaca, segmentos suprahepático/suprarrenal/renal/infrarrenal si visibles. Evaluar tributarias (venas hepáticas, renales, ilíacas) según pregunta. Documentar calibre, continuidad, permeabilidad, material intraluminal, flujo y colaterales. En sospecha de obstrucción central, registrar ondas espectrales de ambas femorales comunes/ilíacas externas para fasicidad comparativa. Respiración como dato descriptivo, no para estimar presión AD.",
         "order": 0
       },
       {
@@ -2105,7 +2105,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VCI: segmentos evaluados [intrahepático / suprahepático / suprarrenal / renal / infrarrenal / confluencia ilíaca], calibre y morfología [ ]; permeabilidad [conservada / parcial / oclusión]; material intraluminal [ausente / presente / indeterminado], localización y longitud [ ]; extensión a venas renales/hepáticas/ilíacas [ ]; flujo color y espectral [ ], dirección y variación respiratoria descriptiva [ ]; colaterales [ ]; compresión extrínseca o masa [ ]; segmentos no valorables y causa [ ].",
+        "placeholder": "VCI: segmentos visualizados [ ], calibre y morfología [ ]; permeabilidad [ ], material intraluminal [localización/longitud], extensión a venas renales/hepáticas/ilíacas [ ]; flujo color/espectral [ ], dirección y fasicidad respiratoria [ ]; colaterales [ ]; compresión extrínseca/masa [ ]. Femorales comunes/ilíacas externas: fasicidad y simetría [si evaluadas]. Segmentos no valorables y causa [ ]. Un patrón monopásico puede indicar obstrucción proximal o compresión, no localiza por sí solo la causa.",
         "order": 1
       },
       {
@@ -2113,7 +2113,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "VCI [permeable / con trombosis parcial / oclusión / estenosis u obstrucción extrínseca], con localización y extensión [ ]. Compromiso de tributarias [ ]. Limitaciones [ ]. No inferir presión auricular derecha ni congestión venosa sistémica a partir del diámetro o colapso aislados.",
+        "placeholder": "VCI [permeable / trombosis parcial / oclusión / estenosis u obstrucción extrínseca], localización y extensión [ ]; tributarias [ ]; signos indirectos de obstrucción proximal [ ]; limitaciones [ ]. No inferir presión auricular derecha ni congestión sistémica por diámetro/colapso.",
         "order": 2
       },
       {
@@ -2128,7 +2128,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Venoso de Miembros Inferiores para TVP (Permeabilidad)",
@@ -2143,7 +2143,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, síntomas, fecha de inicio y extensión [completo / limitado / seguimiento]. Modo B con compresión transversal seriada donde sea anatómicamente posible, Doppler color y espectral. Evaluar como mínimo vena femoral común, unión safenofemoral, femoral proximal/media/distal, poplítea, tibiales posteriores y peroneas según protocolo; ampliar a gastrocnemias/soleas, venas superficiales sintomáticas, ilíacas o cava según sospecha. En estudio unilateral registrar Doppler espectral de ambas femorales comunes para comparar fasicidad; asimetría o trombo proximal motiva valorar territorio ilíaco. Documentar segmentos no evaluables y contraindicación a compresión.",
+        "placeholder": "Indicación, lado, síntomas/fecha de inicio, riesgo y alcance [unilateral/bilateral, completo/proximal/limitado/seguimiento]. Compresión transversal seriada cada ≤2 cm donde anatómicamente posible, B-mode, color y espectral. Evaluar vena femoral común y confluencia safenofemoral, femoral (no denominar «superficial»), femoral profunda en confluencia, poplítea y venas tibiales posteriores/peroneas en extensión visible; gastrocnemias/soleas y venas superficiales según síntomas. Todos los estudios incluyen ondas espectrales de ambas femorales comunes o ilíacas externas; poplítea del lado sintomático. Registrar postura, segmentos no evaluables y motivo.",
         "order": 0
       },
       {
@@ -2151,7 +2151,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por segmento: compresibilidad, material intraluminal, calibre, flujo color, espontaneidad/fasicidad y aumento distal. Si TVP: vena, nivel, extensión, oclusividad, relación con unión profunda, características ecográficas y comparación con estudios previos; no datar de forma categórica por ecogenicidad aislada. Si trombosis venosa superficial: nombre de vena, tributarias, longitud y distancia del extremo del trombo a unión safenofemoral/safenopoplítea u otra unión profunda relevante. Describir venas musculares cuando examinadas, colaterales y signos indirectos de obstrucción proximal.",
+        "placeholder": "Por segmento: compresibilidad, material intraluminal, calibre, flujo color, espontaneidad/fasicidad y respuesta a aumento distal si realizado. TVP: vena, nivel, extensión, oclusividad, morfología y comparación; usar término «cambios postrombóticos crónicos» cuando corresponda, no datar por ecogenicidad aislada. Trombosis superficial: vena, longitud y distancia del extremo a unión profunda. Venas musculares si examinadas. Patrón femoral bilateral y signos indirectos de obstrucción proximal. Documentar segmentos no visualizados.",
         "order": 1
       },
       {
@@ -2159,7 +2159,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TVP [presente/ausente/no concluyente] en [lado y segmentos], extensión y oclusividad [ ]; trombosis venosa superficial [vena, longitud, distancia a unión profunda] [ ]; patrón espectral proximal [ ]; limitaciones [ ]. No inferir antigüedad exacta del trombo por ecogenicidad aislada. No informar reflujo crónico ni CEAP en este protocolo.",
+        "placeholder": "TVP [presente/ausente/no concluyente] en [lado/segmentos], extensión/oclusión [ ]; trombosis superficial [vena/longitud/distancia a unión]; cambios postrombóticos crónicos [ ]; patrón proximal [ ]; limitaciones [ ]. Si solo se exploró territorio femoropoplíteo, especificar que no excluye TVP distal de pantorrilla no evaluada. No informar reflujo crónico ni CEAP.",
         "order": 2
       },
       {
@@ -2167,14 +2167,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si el estudio es limitado y persiste sospecha clínica, recomendar reevaluación/otra modalidad según algoritmo institucional y probabilidad clínica. Si hay sospecha de extensión ilíaca/cava, trombo proximal o patrón espectral indirecto, consignarlo para evaluación adicional. Comunicar con prontitud hallazgos agudos relevantes conforme al protocolo local.",
+        "placeholder": "Si estudio limitado o persiste sospecha, repetir/añadir imagen según algoritmo y probabilidad clínica; estudios proximales limitados suelen requerir control en el intervalo indicado por protocolo. Si sospecha de extensión ilíaca/cava o patrón femoral bilateral anormal, valorar territorio proximal con imagen apropiada. Comunicar hallazgos agudos relevantes conforme al circuito institucional.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Eco-Doppler Portal y Hepático (Hipertensión Portal y TIPS)",
@@ -2189,7 +2189,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [hipertensión portal / trombosis portal / hepatopatía crónica / sospecha de Budd-Chiari / evaluación vascular hepática / otra]. Documentar ayuno si posible, posición, respiración, calidad y limitaciones. Modo B, color y espectral. Evaluar parénquima hepático adyacente; vena porta extrahepática y ramas intrahepáticas derecha/izquierda; vena esplénica y vena mesentérica superior cuando visibles; venas hepáticas derecha, media e izquierda; vena cava inferior; arteria hepática si indicada; colaterales y shunts portosistémicos espontáneos cuando presentes. Registrar sitio de muestra, ángulo y dirección de flujo; espectros de porta principal y ramas, venas esplénica/mesentérica cuando accesibles, venas hepáticas y cava.",
+        "placeholder": "Indicación [hipertensión portal / trombosis portal / hepatopatía / sospecha de Budd-Chiari / evaluación vascular / otra]. Ayuno si posible; posición, respiración, ECG si necesario, calidad/limitaciones. B-mode, color y espectral con ángulo corregido. Evaluar porta principal y ramas derecha/izquierda; vena esplénica y VMS cuando visibles; venas hepáticas derecha/media/izquierda; VCI; arteria hepática si indicada; colaterales/shunts espontáneos. Registrar sitio de muestra, ángulo, dirección, velocidad y patrón espectral por vaso. Vigilancia TIPS requiere plantilla específica.",
         "order": 0
       },
       {
@@ -2197,7 +2197,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Hígado: morfología/ecotextura y signos de hepatopatía [ ]; ascitis [ ]; bazo [dimensiones]. Porta extrahepática: calibre, permeabilidad, dirección, velocidad y sitio de muestra [ ]; ramas derecha/izquierda: permeabilidad y dirección [ ]. Vena esplénica [ ]; vena mesentérica superior [ ]. Venas hepáticas derecha/media/izquierda: permeabilidad y patrón espectral [ ]. Cava inferior: permeabilidad y espectro [ ]. Colaterales/shunts espontáneos: localización y dirección [ ]. Trombosis: extensión, grado de oclusión y cavernomatosis [ ]. Arteria hepática si evaluada [ ]. No estimar gradiente portosistémico invasivo mediante Doppler.",
+        "placeholder": "Hígado [morfología/ecotextura], bazo [dimensiones], ascitis [ ]. Porta principal: calibre, permeabilidad, dirección, velocidad media/PSV, sitio y ángulo [ ]; ramas derecha/izquierda [ ]. Vena esplénica [ ]; VMS [ ]. Venas hepáticas D/M/I: permeabilidad y patrón espectral [ ]; VCI [ ]. Colaterales/shunts espontáneos [localización/dirección]; trombosis [extensión/oclusión/cavernomatosis]. Arteria hepática [si evaluada]. Documentar flujo lento/no detectable y ajustes Doppler para diferenciar bajo flujo de trombosis; no estimar gradiente portosistémico invasivo.",
         "order": 1
       },
       {
@@ -2205,7 +2205,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sistema hepatoportal [permeable / con trombosis parcial o completa en ... / con alteración de dirección o patrón de flujo]. Hallazgos que apoyan hipertensión portal [ ]; colaterales [ ]; ascitis/esplenomegalia [ ]. Venas hepáticas/cava [ ]. Integrar hallazgos con clínica y contexto hepático; la velocidad portal aislada no cuantifica de forma directa la presión portal ni establece por sí sola la gravedad.",
+        "placeholder": "Sistema hepatoportal [permeable / trombosis / flujo lento / inversión / colaterales], con hallazgos por vaso [ ]; signos de hipertensión portal [ ]; venas hepáticas/VCI [ ]; limitaciones [ ]. Velocidad portal aislada no cuantifica presión portal ni establece gravedad. TIPS no evaluado con esta plantilla.",
         "order": 2
       },
       {
@@ -2220,7 +2220,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía de Aorta Abdominal (Cribado y Vigilancia de Aneurisma)",
@@ -2235,7 +2235,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda convexa 2-5 MHz, decúbito supino y abordajes alternativos según ventana. Barrido longitudinal y transversal de aorta abdominal desde el hiato diafragmático hasta la bifurcación; intentar documentar segmentos proximal, medio y distal. Medir diámetro máximo anteroposterior y transversal con convención externa-externa, perpendicular al eje del vaso, indicando nivel anatómico; si el contorno es oval/asimétrico, registrar ambos ejes. Evaluar extensión longitudinal, morfología, pared/ateroma y arterias ilíacas comunes cuando sean visibles. Registrar calidad y segmentos no visualizados.",
+        "placeholder": "Sonda convexa 2–5 MHz, decúbito supino y abordajes alternativos según ventana. Barrido longitudinal y transversal desde hiato diafragmático hasta bifurcación; documentar segmentos proximal/medio/distal y ambas ilíacas comunes si visibles. Medir diámetro máximo AP y transversal externo-externo, perpendicular al eje del vaso; registrar nivel anatómico, convención y plano. Si contorno oval/asimétrico, ambos ejes. Registrar extensión, morfología, pared/ateroma, trombo mural, calidad y segmentos no visualizados. No usar esta plantilla para vigilancia post-EVAR.",
         "order": 0
       },
       {
@@ -2243,7 +2243,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta suprarrenal [ ] cm; yuxtarrenal [ ] cm si evaluable; infrarrenal proximal [ ], medio [ ] y distal [ ] cm; diámetro máximo externo-externo [ ] × [ ] cm en nivel [ ]; longitud/extensión [ ]; morfología [fusiforme / sacular / ectasia sin criterios de aneurisma]; pared/ateroma/calcificación [ ]; trombo mural [ ]; relación con ramas renales y bifurcación [ ]; arterias ilíacas comunes [ ] cm; flujo y limitaciones [ ]. Buscar signos indirectos de complicación solo si son visibles; la ecografía no excluye rotura.",
+        "placeholder": "Aorta suprarrenal [ ] cm; yuxtarrenal [ ]; infrarrenal proximal [ ], medio [ ], distal [ ] cm; diámetro máximo externo-externo [ ] × [ ] cm en nivel [ ], plano perpendicular [ ]; longitud/extensión [ ]; morfología [fusiforme/sacular/ectasia]; pared/ateroma/calcificación [ ]; trombo mural [ ]; ramas renales y bifurcación [ ]; ilíacas comunes D/I [ ] cm; flujo y limitaciones [ ]. No declarar ausencia de AAA si segmentos no visualizados.",
         "order": 1
       },
       {
@@ -2251,7 +2251,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta abdominal [sin aneurisma, diámetro máximo <3,0 cm / dilatación subaneurismática, 2,5–2,9 cm / aneurisma ≥3,0 cm], diámetro máximo [ ] cm, nivel [ ], morfología [ ] y extensión [ ]. Trombo mural [ ]. Ilíacas [ ]. Comparación con estudio previo [fecha y cambio medible / no disponible]. Limitaciones [ ]. No clasificar como «ectasia 3–4 cm»: ≥3,0 cm cumple criterio ecográfico de AAA.",
+        "placeholder": "Aorta abdominal [sin AAA (<3,0 cm) / dilatación subaneurismática (2,5–2,9 cm) / AAA (≥3,0 cm)], diámetro máximo [ ] cm, nivel y convención [ ], morfología/extensión [ ], trombo mural [ ], ilíacas [ ], comparación [ ]. No clasificar ≥3 cm como simple ectasia; especificar limitaciones.",
         "order": 2
       },
       {
@@ -2259,14 +2259,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Para vigilancia de AAA conocido, consignar recomendación individualizada según diámetro, sexo, crecimiento, síntomas y guía/protocolo local; como referencia ACC/AHA 2022: 3,0–3,9 cm cada 3 años; varones 4,0–4,9 cm y mujeres 4,0–4,4 cm anual; varones ≥5,0 cm y mujeres ≥4,5 cm cada 6 meses. Si ecografía no define adecuadamente la anatomía o hay sospecha de complicación/síntomas atribuibles, recomendar valoración urgente y TC/angio-TC según contexto. No aplicar intervalos automáticamente ni usar ecografía para descartar rotura.",
+        "placeholder": "Para AAA conocido, intervalos de referencia ACC/AHA 2022: 3,0–3,9 cm cada 3 años; varones 4,0–4,9 cm/mujeres 4,0–4,4 cm anual; varones ≥5,0 cm/mujeres ≥4,5 cm cada 6 meses. Individualizar por crecimiento, sexo, síntomas y guía local; no aplicar automáticamente. Si síntomas atribuibles o sospecha de complicación, ecografía no excluye rotura: valoración urgente y TC/angio-TC; si US no define anatomía, TC/MRA según contexto.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Doppler Transcraneal para Vigilancia de Vasoespasmo Cerebral (HSA)",
