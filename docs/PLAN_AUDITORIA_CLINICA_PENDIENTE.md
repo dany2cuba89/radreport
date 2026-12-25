@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 139 (diferenciación de TC craneal sin contraste, postcontraste y doble fase).
+Última actualización: Tanda 141 (revisión de terapias radionúclidas y radioembolización).
 
 ## Estado global verificado desde los ocho JSON
 
