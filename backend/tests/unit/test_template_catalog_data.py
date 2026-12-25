@@ -3606,3 +3606,34 @@ def test_tanda_230_tcd_ivc_dvt_portal_and_aortic_doppler_templates_are_complete(
     assert "compresión transversal seriada cada ≤2 cm" in dvt_text
     assert "no estimar gradiente portosistémico invasivo" in portal_text
     assert "externo-externo" in aorta_text and "≥3,0 cm" in aorta_text
+
+
+
+def test_tanda_231_vasospasm_carotid_peripheral_arterial_and_scrotal_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d890fa99-e3ab-431c-ae38-e4cd8566b349",
+        "9d0ac14e-7ceb-450c-8d09-120976e097f0",
+        "f8bbe9ba-d552-450f-9a75-6af4fc2bdc99",
+        "3019a003-6583-41cf-bf65-4e3e8bf189de",
+        "82d7daa2-f751-4fce-a535-7d7c9e6ca697",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    vasospasm, carotid, lower, upper, scrotal = [by_id[i] for i in ids]
+    vasospasm_text = " ".join(section["placeholder"] for section in vasospasm["sections"]).lower()
+    carotid_text = " ".join(section["placeholder"] for section in carotid["sections"]).lower()
+    lower_text = " ".join(section["placeholder"] for section in lower["sections"]).lower()
+    upper_text = " ".join(section["placeholder"] for section in upper["sections"]).lower()
+    scrotal_text = " ".join(section["placeholder"] for section in scrotal["sections"]).lower()
+    assert "índice de lindegaard" in vasospasm_text
+    assert "iac 2021" in carotid_text and "near-occlusion" in carotid_text
+    assert "no compresible >1,40" in lower_text
+    assert "hiperemia reactiva" in upper_text
+    assert "reflujo >2 s" in scrotal_text and "lambert" in scrotal_text
