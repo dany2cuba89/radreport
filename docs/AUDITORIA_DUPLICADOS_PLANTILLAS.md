@@ -107,3 +107,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TC peñascos vs TC cráneo:** no duplicadas; FOV pequeño, alta resolución y planos orientados a anatomía del oído; TC cráneo no sustituye el estudio otológico dedicado.
 - **TC mediastino vs TC tórax convencional:** pueden compartir adquisición, pero la plantilla mediastinal enfoca compartimentos, composición y relaciones de masa; no se justifica duplicar protocolo si una TC tórax adecuada ya responde la pregunta.
 - **TC pelvis con contraste vs TC abdomen-pelvis con contraste:** no duplicadas si la cobertura y la pregunta clínica son diferentes; nunca extrapolar hallazgos a abdomen no incluido. Fase única no implica CTA, CTV ni excretora.
+
+## Triage de duplicados — Tanda 194
+
+- **TC pelvis sin contraste vs TC pelvis contrastada / abdomen-pelvis:** no son duplicados cuando la indicación, la cobertura y la capacidad de caracterización difieren. La simple es limitada para masa, infección, perfusión y lumen vascular; no debe declarar normales órganos no caracterizables.
+- **TC ósea de base de cráneo/silla vs RM selar:** no duplicadas ni intercambiables. CT aporta detalle cortical/remodelación/destrucción ósea; RM caracteriza hipófisis, microadenoma y extensión de partes blandas.
+- **TC senos paranasales sin contraste vs TC maxilofacial contrastada:** se solapan anatómicamente, pero la primera es un mapa óseo/anatómico para enfermedad crónica y cirugía; la segunda responde a masa/infección/complicación de partes blandas. No usar TC simple como evaluación de extensión orbitaria/intracraneal.
+- **Uro-TC vs TC renal multifásica vs TC simple de litiasis:** no duplicadas. Uro-TC evalúa parénquima y urotelio con fase excretora/opacificación documentada; CT renal caracteriza masa; CT simple detecta litiasis y signos de obstrucción. La elección depende de indicación y riesgo.
+- **TC pared torácica/malla vs TC tórax de trauma vs TC tórax para masa:** no fusionar como un único protocolo universal. La pared puede requerir foco regional y evaluación de material; trauma mayor y sospecha vascular exigen protocolo torácico/angiográfico específico; masa/infección puede requerir contraste.
