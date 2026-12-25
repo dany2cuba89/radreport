@@ -2859,3 +2859,25 @@ La plantilla activa «Esplenoportografía (± Prueba Hemodinámica)» mezclaba u
 Se protege la inactivación del procedimiento histórico, la identificación del acceso transesplénico guiado por ecografía, la documentación del cierre del trayecto y la separación entre presión portal directa y gradiente hepático venoso. La plantilla no presupone trombectomía, trombólisis, angioplastia, stent ni embolización si no se realizaron.
 
 **Límites:** el acceso transesplénico es invasivo y se reserva a escenarios intervencionistas seleccionados. No equivale a un estudio de cribado ni establece por sí solo indicación de TIPS, anticoagulación o tratamiento de hipertensión portal.
+
+
+## Tanda 106 — retiro de CT pélvica genérica para estadificación oncológica y delimitación de fase única
+
+Se identificó una plantilla activa «TAC de Pelvis con Contraste (Oncológico / Ginecológico / Urológico)» que agrupaba preguntas clínicas diferentes y podía sugerir que una adquisición limitada a pelvis era suficiente para estadificación. Se conserva su UUID histórico, pero se inactiva. La plantilla de CT pélvica de fase única queda delimitada a una adquisición postcontraste seleccionada, sin opciones incompatibles de fase simple ni extrapolación al abdomen fuera de cobertura.
+
+### Plantillas resultantes
+
+- `1b7134cb-e4b6-4a2e-8a6d-52a27be5beb0` — CT pélvica «oncológica/ginecológica/urológica» histórica; inactiva para nuevos estudios.
+- `2b51055a-5838-486c-9e23-359e9ae2beec` — **TC de pelvis con contraste IV (fase única)**: fase postcontraste seleccionada según la pregunta clínica, con cobertura declarada y sin asumir fases sin contraste, nefrográficas o excretoras.
+
+### Fuentes externas cotejadas
+
+1. **ACR Appropriateness Criteria — Acute Nonlocalized Abdominal Pain.** Describe que la TC habitual para dolor abdominal no localizado se realiza como TC de abdomen y pelvis con contraste IV en una fase postcontraste; las imágenes precontraste no son necesarias de rutina en ese escenario. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=125
+2. **ACR Appropriateness Criteria — Pretreatment Staging of Urothelial Cancer (revised 2024).** Para estadificación de cáncer vesical músculo-invasivo, CT abdomen-pelvis con contraste IV es apropiada; CT pelvis aislada con contraste no es equivalente ni debe sustituir la cobertura abdominopélvica. https://acsearch.acr.org/docs/69370/Narrative/
+3. **ACR Appropriateness Criteria — Acute Pelvic Pain in the Reproductive Age Group.** En escenarios no ginecológicos seleccionados, CT abdomen-pelvis puede ser apropiada, mientras CT pelvis aislada no se considera equivalente; la selección depende de embarazo y sospecha clínica. https://acsearch.acr.org/docs/69503/Narrative/
+
+### Pruebas añadidas
+
+Se protege la inactivación de la plantilla paraguas, la coherencia entre nombre y fase postcontraste única, la ausencia de opciones de fase simple en esta plantilla y la prohibición de declarar normalidad abdominal fuera del campo.
+
+**Límites:** esta plantilla no es protocolo universal de estadificación oncológica, uro-TC ni caracterización de masa anexial. La cobertura y fase dependen de la pregunta clínica y de los protocolos dedicados disponibles.
