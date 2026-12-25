@@ -5625,5 +5625,135 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Histerosonografía con Infusión Salina (SIS)",
+    "modality": "US",
+    "id": "ad7b4fc5-8e96-42a3-bd54-6f0a1c2e3b45",
+    "body_part": "ÚTERO",
+    "version": "1.0",
+    "description": "Ecografía transvaginal con instilación transcervical de solución salina para evaluar cavidad endometrial.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía transvaginal basal previa; fase del ciclo [ ]; preparación/consentimiento [ ]; catéter transcervical [ ]; solución salina estéril instilada lentamente bajo guía ecográfica en tiempo real. Tolerancia y limitaciones [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Cavidad endometrial distendida; endometrio y paredes; pólipo [localización/tamaño/base]; mioma submucoso [FIGO si evaluable]; sinequias [ ]; anomalía mülleriana [ ]; líquido intracavitario; canal cervical. Anexos/ovarios solo en la medida evaluada. Documentar cavidad no distendida o estudio limitado."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Histerosonografía: [cavidad sin lesión focal / pólipo / mioma submucoso / sinequias / anomalía / estudio no diagnóstico]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con ecografía transvaginal basal e indicación clínica. Histeroscopia/biopsia según hallazgo y criterio ginecológico. No inferir permeabilidad tubárica si no se realizó protocolo HyCoSy."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía transvaginal basal previa; fase del ciclo [ ]; preparación/consentimiento [ ]; catéter transcervical [ ]; solución salina estéril instilada lentamente bajo guía ecográfica en tiempo real. Tolerancia y limitaciones [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavidad endometrial distendida; endometrio y paredes; pólipo [localización/tamaño/base]; mioma submucoso [FIGO si evaluable]; sinequias [ ]; anomalía mülleriana [ ]; líquido intracavitario; canal cervical. Anexos/ovarios solo en la medida evaluada. Documentar cavidad no distendida o estudio limitado.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Histerosonografía: [cavidad sin lesión focal / pólipo / mioma submucoso / sinequias / anomalía / estudio no diagnóstico].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecografía transvaginal basal e indicación clínica. Histeroscopia/biopsia según hallazgo y criterio ginecológico. No inferir permeabilidad tubárica si no se realizó protocolo HyCoSy.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Histerosalpingo-Contrast-Sonografía (HyCoSy)",
+    "modality": "US",
+    "id": "be8c5d06-9fa7-43b4-ce65-7a1b2d3e4f56",
+    "body_part": "ÚTERO Y TROMPAS DE FALOPIO",
+    "version": "1.0",
+    "description": "Evaluación ecográfica dinámica de permeabilidad tubárica mediante instilación transcervical de medio de contraste ecográfico.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía transvaginal basal; fase del ciclo [ ]; catéter transcervical con balón [ ]; medio [salina-aire/espuma/microburbujas]; instilación gradual bajo observación transvaginal en tiempo real. Registrar tolerancia y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Útero/cavidad [ ]; trompa derecha: visualización, paso del contraste a lo largo del trayecto y derrame peritoneal [ ]; trompa izquierda [ ]; espasmo, reflujo, obstrucción aparente o limitación técnica [ ]. No interpretar ausencia de visualización aislada como obstrucción definitiva sin valorar calidad y técnica."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "HyCoSy: [permeabilidad bilateral / permeabilidad unilateral / sospecha de obstrucción derecha o izquierda / no concluyente]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con historia clínica y otros estudios de infertilidad. HSG fluoroscópica o evaluación adicional si resultado no concluyente. No confundir HyCoSy con SIS simple, cuyo objetivo primario es la cavidad endometrial."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía transvaginal basal; fase del ciclo [ ]; catéter transcervical con balón [ ]; medio [salina-aire/espuma/microburbujas]; instilación gradual bajo observación transvaginal en tiempo real. Registrar tolerancia y limitaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Útero/cavidad [ ]; trompa derecha: visualización, paso del contraste a lo largo del trayecto y derrame peritoneal [ ]; trompa izquierda [ ]; espasmo, reflujo, obstrucción aparente o limitación técnica [ ]. No interpretar ausencia de visualización aislada como obstrucción definitiva sin valorar calidad y técnica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "HyCoSy: [permeabilidad bilateral / permeabilidad unilateral / sospecha de obstrucción derecha o izquierda / no concluyente].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con historia clínica y otros estudios de infertilidad. HSG fluoroscópica o evaluación adicional si resultado no concluyente. No confundir HyCoSy con SIS simple, cuyo objetivo primario es la cavidad endometrial.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   }
 ]
