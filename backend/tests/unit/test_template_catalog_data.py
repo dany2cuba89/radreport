@@ -2492,3 +2492,32 @@ def test_tanda_193_specialized_joint_enterography_temporal_mediastinal_and_pelvi
     assert "sin contraste iv" in temporal and "mastoiditis coalescente complicada" in temporal
     assert "no es rutinaria" in mediastinum and "mri torácica" in mediastinum
     assert "una única fase" in pelvis and "no extrapolar hallazgos al abdomen" in pelvis
+
+def test_tanda_194_pelvic_skullbase_sinus_urographic_and_chestwall_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "404ba098-fbe4-4168-9ff7-f87e746b17d1",
+        "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
+        "137ea584-7ecd-43e8-90b0-93cd2ffcc539",
+        "658b78f9-395a-4595-a163-0a7a557fa2bd",
+        "cae16721-e990-4cd9-9c44-996634bbf8aa",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    skullbase = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    sinus = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    uro = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    chestwall = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no extender conclusiones fuera del campo adquirido" in pelvis
+    assert "no diagnosticar ni excluir microadenoma" in skullbase
+    assert "no indicar imagen para rinosinusitis aguda no complicada" in sinus
+    assert "estratificada por riesgo" in uro and "cistoscopia" in uro
+    assert "reconstrucción 3d solo si aporta" in chestwall
