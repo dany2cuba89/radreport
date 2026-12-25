@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 134 (auditoría de nueve protocolos MRA/MRV por territorio).
+Última actualización: Tanda 135 (auditoría de nueve protocolos MRA/MRV por territorio).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 419 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 419 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 135: se separan cuatro protocolos de RM abdominal que mezclaban árbol biliar, hígado, páncreas y suprarrenales. MRCP queda centrada en vías biliares; RM pancreática en quistes/IPMN/ducto pancreático; RM hepática multifásica con LI-RADS solo en población elegible; RM renal en masas/quistes, sin caracterización suprarrenal. Se limpian defaults heredados y se agregan pruebas de regresión. Fuentes ACR LI-RADS CT/MRI v2018 y Bosniak v2019. Sin cambio en conteo.
+
 
 - Tanda 134: se consolida la duplicidad entre «Troncos Supraaórticos» y «Carotídeo/Vertebral» en una única plantilla de troncos supraaórticos, conservando el contenido más completo y los criterios IAC 2023 como opción solo si el laboratorio los adopta; en otro caso se usan criterios locales escritos y validados. Se elimina la plantilla duplicada. -1 plantilla US.
 
