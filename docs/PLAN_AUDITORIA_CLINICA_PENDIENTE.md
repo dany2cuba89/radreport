@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 117 (separación de radiografía lumbar estática y dinámica de flexión-extensión).
+Última actualización: Tanda 118 (separación de radiografía lumbar estática y dinámica de flexión-extensión).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **412**, todas activas.
-- Distribución actualizada: CR 111; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
+- Plantillas oficiales distribuidas: **413**, todas activas.
+- Distribución actualizada: CR 112; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **412**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **412**.
+- UUID únicos: **413**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **413**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 412 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 412 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 413 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 413 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 118: se desagrupa el esofagograma de contraste único del esofagograma bifásico (fase de contraste único + doble contraste). Se separan indicaciones, agentes, secuencia técnica, evaluación de motilidad y calidad de recubrimiento mucoso; se añaden precauciones ante sospecha de fuga/posoperatorio, acalasia y riesgo de aspiración. Cotejo con ACR Practice Parameter for Esophagrams and Upper GI Examinations y ACR Appropriateness Criteria Dysphagia. +1 plantilla CR.
+
 
 - Tanda 117: revisión de siete plantillas CR de columna (columna total/escoliosis, cervical estática, cervical dinámica, torácica, lumbar estática, lumbosacra y unión craneocervical); se separa la radiografía lumbar estática AP/lateral de las proyecciones dinámicas de flexión-extensión, creando una plantilla específica de evaluación dinámica. Se retira flexión-extensión de la plantilla lumbar estática y se evita duplicar esta proyección en la cervical estándar, que ya cuenta con plantilla dinámica propia. Cotejo con ACR Appropriateness Criteria y referencias de ACR/NASS; prueba de no regresión. +1 plantilla CR.
 
@@ -83,9 +86,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 412 definiciones, 412 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 413 definiciones, 413 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 412 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 413 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
