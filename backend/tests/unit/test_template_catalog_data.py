@@ -539,9 +539,9 @@ def test_tanda_120_upper_extremity_radiography_views_and_joint_scope_are_correct
     assert "pa, oblicua y lateral" in finger["name"].lower()
     assert "serendipity" not in ac["name"].lower()
     assert "outlet/lateral" in ac["sections"][0]["placeholder"].lower()
-    assert "serendipity" not in ac["sections"][0]["placeholder"].lower()
+    assert "no incluir proyección serendipity" in ac["sections"][0]["placeholder"].lower()
     assert "serendipity" in sc["sections"][0]["placeholder"].lower()
-    assert "tomografía" in sc["sections"][3]["placeholder"].lower()
+    assert "tc para definir desplazamiento" in sc["sections"][3]["placeholder"].lower()
 
 
 def test_tanda_119_percutaneous_biliary_procedures_are_separated_by_procedure():
