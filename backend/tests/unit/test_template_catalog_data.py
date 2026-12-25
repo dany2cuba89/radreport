@@ -2842,3 +2842,33 @@ def test_tanda_205_csf_dementia_epilepsy_ms_and_tumor_mr_templates_are_safe_and_
     assert "harness-mri" in epilepsy and "no es rutinario" in epilepsy
     assert "mcdonald 2024" in ms and "no declarar cumplidos criterios" in ms
     assert "no asignar grado tumoral" in tumor and "rano 2.0" in tumor
+
+
+def test_tanda_206_routine_contrast_cranial_nerve_elbow_and_postoperative_spine_templates():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "036d461f-e063-4b59-9619-caf09aacc9a3",
+        "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
+        "44c0ec85-c107-45bd-b0b4-030b11fee599",
+        "506e9c61-9356-4a92-8028-69f13c9499b3",
+        "a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    routine = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    contrast = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    nerves = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    elbow = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    postop = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "sin contraste iv" in routine and "no declarar normalidad" in routine
+    assert "no se administró" in contrast and "no están implícitas" in contrast
+    assert "alta resolución" in nerves and "contraste iv" in nerves
+    assert "sin contraste iv de rutina" in elbow and "no indicar reinserción" in elbow
+    assert "fibrosis epidural" in postop and "síntomas nuevos/progresivos" in postop
