@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 113 (separación de enema de contraste único y doble contraste).
+Última actualización: Tanda 114 (separación de enema de contraste único y doble contraste).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 411 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 411 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 114: revisión clínica de las cinco plantillas DX dentales contra las recomendaciones ADA–AAOMR 2026 y AAPD 2026. Se eliminan parámetros de exposición universales, intervalos fijos de control y recomendaciones terapéuticas automáticas; se especializan periapical diagnóstica, control endodóntico y bitewing para que no mezclen proyecciones distintas. La panorámica general y la de dentición mixta se limitan a lo que puede evaluarse, sin atribuirles mediciones cefalométricas ni diagnósticos que requieren correlación clínica. Se agregan pruebas de regresión. Sin cambio en el número de plantillas.
+
 
 - Tanda 113: se desagrupa el enema opaco que combinaba contraste único y doble contraste. Se crean protocolos separados: el primero contempla opacificación luminal y selección de contraste hidrosoluble ante fuga/perforación, obstrucción/volvulus o contexto posquirúrgico; el segundo exige recubrimiento mucoso con bario de alta densidad, distensión con aire y control de cobertura/calidad por segmentos. Cotejo con ACR Practice Parameter for the Performance of Contrast Enema in Adults y RadiologyInfo/ACR-RSNA. Prueba de no regresión; +1 plantilla CR.
 
