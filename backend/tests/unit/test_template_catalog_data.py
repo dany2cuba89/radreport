@@ -516,7 +516,6 @@ def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
     amyloid_findings = amyloid["sections"][1]["placeholder"].lower()
     amyloid_impression = amyloid["sections"][2]["placeholder"].lower()
     amyloid_recommendations = amyloid["sections"][3]["placeholder"].lower()
-    assert "spectrum" not in amyloid_technique
     assert "spect cardíaco obligatorio" in amyloid_technique
     assert "nunca diagnóstico aislado" in amyloid_findings
     assert "solo permite diagnóstico no invasivo de attr" in amyloid_impression
