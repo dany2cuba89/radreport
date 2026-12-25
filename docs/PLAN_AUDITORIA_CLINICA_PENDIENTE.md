@@ -2,36 +2,37 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 80.
+Última actualización: Tanda 81.
 
 ## Estado global
 
 - Definiciones hardcoded: **522**.
-- Activas: **381**.
-- Inactivas/históricas: **141**.
+- Activas: **378**.
+- Inactivas/históricas: **144**.
 - UUID únicos: **522**.
-- UUID del catálogo con revisión individual documentada: **417**.
-- Pendientes de revisión individual: **105**.
+- UUID del catálogo con revisión individual documentada: **424**.
+- Pendientes de revisión individual: **98**.
 
-«Revisado» significa que el UUID aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica ni a validación externa de cada frase.
+«Revisado» significa que el UUID existe en el catálogo y aparece en una revisión individual de `AUDITORIA_CLINICA_EXTERNA.md`; no equivale a certificación clínica.
 
 ## Corregido
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados y cuatro secciones estables por plantilla.
-- Tandas 1–80 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–81 documentadas con fuentes y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 74: paraguas intervencionistas, CPRE/PTC/intraoperatoria y HSG/SIS/HyCoSy separados; TIPS/vertebroplastia corregidos.
 - Tanda 75: duplicados de fluoroscopia gastrointestinal retirados; tránsito oral separado de enteroclisis.
 - Tanda 76: cefalometría/unión craneocervical, QUS/DXA, esternoclavicular/esternón y vistas de tórax/abdomen corregidas.
 - Tanda 77: cavografía superior/inferior y arteriografía renal/mesentérica/celíaca separadas; IVU separada de KUB.
 - Tanda 78: AC/hombro, mano/muñeca, flexión-extensión cervical y DXA/VFA/TBS diferenciadas; duplicados de rodilla/senos retirados.
-- Tanda 79: elastografía hepática sin conversión automática kPa→F-stage; tamaño esplénico sin índice universal.
+- Tanda 79: elastografía hepática sin conversión automática kPa→F-stage y tamaño esplénico sin índice universal.
+- Tanda 80: VCUG, cistografía retrógrada y RUG separadas; fistulografía/sinografía delimitadas; escaneogramas corregidos.
+- Tanda 81: retiradas plantillas genéricas/obsoletas; corregidas arteriografía pulmonar, discografía, cráneo y tórax.
 
 ## Pendientes por UUID
 
-### CR — 43 pendientes
+### CR — 36 pendientes
 - `90d1d854-3649-46aa-93bd-65c92dadcb9e` — Radiografía Simple Abdomen (Erecto / Decúbito / Serie) (inactiva/histórica)
-- `a4f2514d-2c9f-4b4c-acb7-c61dd72cb897` — Radiografía Simple de Abdomen (Erecto y Decúbito)
 - `97e3ed5a-9211-4376-939c-a148512de33c` — Radiografía de Antebrazo (AP y Lateral)
 - `0b55450b-3262-47a9-844c-d45df8ac7a1c` — Artrografía multirregional (retirada del selector; sustituida por protocolos articulares individuales) (inactiva/histórica)
 - `3204ff79-b1ad-4380-b62b-40bf9e1ecfc2` — Radiografía de Articulación Temporomandibular (Boca Abierta/Cerrada)
@@ -40,14 +41,11 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `a83bd84f-ce0e-46e1-86c9-54a17ddbc38c` — Radiografía de Clavícula
 - `deee4639-7a1f-49cc-97fe-f8cf9e3ca139` — Radiografía de Codo (AP, Lateral, Oblicuas)
 - `64c5bc31-85bf-4613-92dd-098635f67fda` — Radiografía Simple Columna (Cervical, Dorsal, Lumbar, Dorsolumbar, Lumbosacra, Total, Odontoides) (inactiva/histórica)
-- `9afcc4d7-bf5c-43de-8301-e0bf47b0444b` — Radiografía de Cráneo (AP y Lateral)
 - `f7143b95-7388-40f5-a94a-cdedcff0f5ab` — Radiografía de Cráneo AP y Lateral (inactiva/histórica)
 - `7ec24268-c987-4f7c-9c5c-a7b559950656` — Radiografía de Cráneo Carrasquilla (Base de Cráneo) (inactiva/histórica)
 - `a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be` — Radiografía de Dedo(s) (AP, Lateral, Oblicua)
-- `11296449-734d-4be5-b33a-fa5492fa8fba` — Discoografía / Discografía
 - `51aab183-e30f-4e92-aedc-76bbac45ab32` — Radiografía de Escápula
 - `b11defb6-6efd-45dc-94b6-7865633c79b3` — Radiografía Simple Extremidad (Hombro, Codo, Muñeca, Mano, Rodilla, Tobillo, Pie, Dedo, Clavícula, Escápula, Mortise, Túnel) (inactiva/histórica)
-- `c26861eb-d456-4af9-bef0-05107c8939cd` — Radiografía de Extremidad (AP y Lateral) - Genérica
 - `bfc2a448-d60b-466f-b526-6bc94946f525` — Radiografía de Fémur (AP y Lateral)
 - `27ad66c1-05cb-4697-98a7-6f28286da1ce` — Sialografía (Glándulas Salivales)
 - `cce02fb9-1044-40f5-97e3-52ecfeb0aa98` — Radiografía de Brazo / Húmero (AP y Lateral)
@@ -61,17 +59,14 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - `cf005ab6-cca7-4b2b-93b3-8f8c61a69c90` — Radiografía Simple Tórax (PA/Lateral / AP Portátil / Lordótica / Telecardiograma Simple/Completo/Perfilograma / Distancia) (inactiva/histórica)
 - `9e0714ba-02d0-41e6-a860-31f881e089d9` — Radiografía de Tórax (AP Portátil)
 - `3dd1a38a-695e-44f4-9411-3378242be041` — Radiografía de Tórax (Lordótica) (inactiva/histórica)
-- `2b560cb1-85b7-4580-b894-191384164a6b` — Radiografía de Tórax (PA y Lateral)
 - `f0bd089b-1b23-4e09-a660-393b309a24ad` — Radiografía de Tórax AP Portátil (inactiva/histórica)
 - `413059e6-64fc-474e-948a-6051043aa99b` — Radiografía de Tórax Lordótica (inactiva/histórica)
 - `464b646c-3c78-4e6e-b326-7776dce38839` — Radiografía de Tórax PA y Lateral (inactiva/histórica)
 - `6b845034-8813-4b43-b643-3e645f3c242a` — Estudios Urológicos Contrastados (IVU, Pielografía Retrógrada/Percutánea, Ureteropielografía, Cistografía, Uretrografía) (inactiva/histórica)
-- `028937ff-6ec8-464c-b18f-309450c1673b` — Angiografía Pulmonar
 - `35c73634-6bdb-4203-b87f-a0635e08601b` — Dacriocistografía
 - `5482689e-ebdf-441b-8e88-ebffda950b3e` — Colangiografía (Endoscópica CPRE / Percutánea / Transoperatoria) (inactiva/histórica)
 - `53dd4f68-a4ed-4098-b66c-a8fe6a86ca66` — Colangiografía (Endoscópica/PerCutánea/Transoperatoria) (inactiva/histórica)
 - `99ca97e4-acaa-4d94-aa58-92d40e6e2c0c` — Colangiografía (Percutánea / Catéter-T / Transoperatoria / Endoscópica-CPRE) (inactiva/histórica)
-- `cbc20bbc-6ee3-4204-a339-b38f649a5e4b` — Broncografía
 - `3afb4410-b56b-46f2-be18-1ef847c58486` — Radiografía de Órbitas
 
 ### CT — 4 pendientes
@@ -157,14 +152,3 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Ejecutar pytest, build y pruebas de integración del selector.
 - Verificar migración Alembic en entorno de prueba.
 - No se ha ejecutado merge ni despliegue.
-
-
-## Estado tras Tanda 80
-
-- Total: **522** definiciones; **381** activas; **141** inactivas.
-- Modalidades: CR 166 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
-- Auditoría individual: **418 UUID** documentados; **104 pendientes**. Inventario por UUID: este archivo.
-- La cifra se calcula por UUID únicos mencionados en la auditoría; los registros inactivos/históricos también requieren revisión cuando están en la lista pendiente.
-
-
-Nota de conteo: se excluyen identificadores con forma de UUID que aparecen solo dentro de URLs de fuentes externas; únicamente cuentan IDs presentes en los ocho JSON.
