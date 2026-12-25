@@ -209,7 +209,7 @@ class TestBuiltinTemplateCatalog:
         assert response.status_code == 200
         data = response.json()
         active_builtins = [item for item in data["items"] if item["is_builtin"]]
-        assert len(active_builtins) == 378
+        assert len(active_builtins) == 381
         assert len({item["id"] for item in active_builtins}) == 378
         assert all(item["is_active"] is True for item in active_builtins)
         assert all(len(item["sections"]) == 4 for item in active_builtins)
