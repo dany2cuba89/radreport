@@ -362,7 +362,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** cribado de aneuploidía requiere algoritmo validado y consejería; la ecografía no diagnostica cromosomopatía. La datación no debe reemplazar FIV ni una ecografía previa fiable.
 
-## Próximas tandas
+## Tanda 138 — Ecografía renal/vesical y medición prostática opcional (US)
+
+**Resultado:** se eliminó `c5f35fbc-1ee4-46df-993e-e437a8662b21`, duplicado funcional de `195d715b-1c96-4b6c-b00a-c877dd8ee2eb`. La plantilla conservada se amplió para incluir medición prostática transabdominal solo cuando esté solicitada y sea técnicamente posible. Se aclara que esta estimación no equivale a ecografía prostática transrectal ni a biopsia; ambas siguen con sus plantillas dedicadas. Se conservan campos de residuo postmiccional solo si se mide y advertencia de no asignar Bosniak por ecografía convencional. Se añadió prueba de regresión. Inventario: 420 plantillas, US 106.
+
+**Fuentes externas contrastadas:**
+1. AIUM — *Practice Parameter for the Performance of an Ultrasound Examination of the Abdomen and/or Retroperitoneum*, revisión 2026: la evaluación completa del tracto urinario incluye imágenes longitudinales y transversales de vejiga distendida; el residuo postmiccional puede cuantificarse y reportarse, y puede intentarse medir próstata cuando corresponda. https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jum.70430
+2. AIUM — *Practice Parameter for the Performance of Ultrasound Evaluation of the Prostate and Surrounding Structures*, revisión 2025: el abordaje transrectal ofrece mejor calidad; el transabdominal puede estimar tamaño en algunos contextos, con limitaciones, y no debe confundirse con el estudio transrectal dedicado. https://www.aium.org/docs/default-source/official-statements-or-practice-parameters/prostate_2025.pdf
+3. ACR — *Appropriateness Criteria: Hydronephrosis on Prior Imaging—Unknown Cause* (2023): el dúplex de riñones y vejiga puede ser apropiado según el contexto clínico, pero la ecografía abdominal genérica no es equivalente al estudio urinario dirigido. https://acsearch.acr.org/docs/ shadow
+
+**Límite:** la estimación prostática transabdominal no sustituye el protocolo transrectal ni permite PI-RADS; el residuo solo se informa si se midió; no convertir un estudio renal/vesical en examen urológico completo si no se adquirieron todas las estructuras.
+
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
 
