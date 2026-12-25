@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 420 UUID únicos y activos; los 420 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 420 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 419 UUID únicos y activos; los 419 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 419 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -316,6 +316,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 3. Royal Children's Hospital — *Clinical Practice Guideline: Acute Scrotal Pain or Swelling*: las investigaciones no deben retrasar la revisión quirúrgica cuando la sospecha de torsión es alta. https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/
 
 **Límite:** la ecografía no excluye torsión parcial/intermitente si la clínica es preocupante; el protocolo urgente no debe retrasar decisión quirúrgica.
+
+## Tanda 134 — Consolidación de duplicidad en Doppler de troncos supraaórticos (US)
+
+**Resultado:** se detectó solapamiento funcional entre `616e8add-6a03-4aa1-a8fe-6f2dece5cbaa` («Eco-Doppler de Troncos Supraaórticos») y `9d0ac14e-7ceb-450c-8d09-120976e097f0` («Eco-Doppler Carotídeo/Vertebral»). Ambas cubrían carótidas, vertebrales y subclavias, con los mismos datos de velocidad, placa y clasificación de estenosis. Se eliminó la plantilla genérica y se amplió la segunda para representar una única evaluación completa de troncos supraaórticos, manteniendo placa, IMT si estandarizada, ICA/CCA, vertebrales y subclavias. Los criterios IAC modificados 2023 quedan condicionados a que el laboratorio los haya adoptado; en caso contrario, debe utilizarse un conjunto local escrito y validado. Se añade prueba de regresión y se actualiza el inventario a 419 plantillas (US 106).
+
+**Fuentes externas contrastadas:**
+1. Intersocietal Accreditation Commission — *Updated Recommendations for Carotid Stenosis Interpretation Criteria* (2023): eleva el umbral primario de PSV para estenosis ≥50% a 180 cm/s y exige integrar placa, ratio ICA/CCA y EDV; permite 125–180 cm/s con ratio ≥2 y placa significativa en casos seleccionados. https://intersocietal.org/document/carotid-stenosis-interpretation-criteria/
+2. IAC — *Standards and Guidelines for Vascular Testing Accreditation* (2024): cada laboratorio debe tener un único conjunto de criterios diagnósticos escritos y validados; contempla criterios para CCA, ECA, vertebral y subclavia. https://intersocietal.org/wp-content/uploads/2024/09/IACVascularTestingStandards2024.pdf
+3. Society of Radiologists in Ultrasound / IAC — *Optimization of Duplex Velocity Criteria for Diagnosis of Internal Carotid Artery Stenosis*: evidencia que el umbral SRU de 125 cm/s puede sobreestimar estenosis ≥50% y respalda criterios modificados. https://pmc.ncbi.nlm.nih.gov/articles/PMC8493430/
+
+**Límite:** no mezclar criterios IAC/SRU antiguos con los modificados 2023; no aplicar umbrales de otro laboratorio sin validación; IMT aislado no gradúa estenosis.
 
 ## Próximas tandas
 
