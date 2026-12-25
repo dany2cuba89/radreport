@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 421 UUID únicos y activos; los 421 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 421 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 420 UUID únicos y activos; los 420 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 420 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -305,6 +305,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 4. ACR — *Appropriateness Criteria: Suspected and Known Renal or Splanchnic Artery Aneurysm*: MRA de abdomen/pelvis es apropiada para caracterizar aneurismas renales y esplácnicos. https://acsearch.acr.org/docs/3197181/Narrative/
 
 **Límite:** no inferir trombosis por asimetría aislada de flujo; no recomendar anticoagulación o intervención por imagen aislada; documentar exactamente el territorio cubierto y no extrapolar a segmentos no adquiridos.
+
+## Tanda 133 — Ecografía escrotal: plantilla genérica frente a protocolos dedicados (US)
+
+**Resultado:** se eliminó `8dc117a3-b85d-4b8e-b666-177ae7d4d125` («Ecografía Escrotal/Testicular: tumor, varicocele, hidrocele, epididimitis, Doppler»), porque agrupaba escenarios ya cubiertos por dos plantillas específicas. Se mantienen: (1) Doppler escrotal no urgente (`82d7daa2-f751-4fce-a535-7d7c9e6ca697`) para varicocele, epidídimo, hidrocele y lesiones; y (2) Doppler urgente (`b8c9d012-4e3f-4a61-9b20-000000000001`) para escroto agudo/torsión, con evaluación bilateral de perfusión y cordón. Se protege la advertencia de que flujo conservado no excluye torsión y que la imagen no debe retrasar valoración quirúrgica. Se añade prueba de regresión y se actualiza inventario: 420 plantillas, US 107.
+
+**Fuentes externas contrastadas:**
+1. ACR–AIUM–SPR–SRU — *Practice Parameter for the Performance of Scrotal Ultrasound Examinations* (2025): evaluación bilateral, epidídimos/cordones, Valsalva y posición erecta para varicocele; Doppler color/power/espectral requerido en dolor escrotal agudo, con comparación bilateral y flujo arterial/venoso. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=99&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Acute Onset of Scrotal Pain* (2024): ecografía escrotal y Doppler dúplex suelen ser apropiados como imagen inicial, pero la sospecha clínica de torsión requiere valoración urgente. https://acsearch.acr.org/docs/69363/Narrative/
+3. Royal Children's Hospital — *Clinical Practice Guideline: Acute Scrotal Pain or Swelling*: las investigaciones no deben retrasar la revisión quirúrgica cuando la sospecha de torsión es alta. https://www.rch.org.au/clinicalguide/guideline_index/Acute_scrotal_pain_or_swelling/
+
+**Límite:** la ecografía no excluye torsión parcial/intermitente si la clínica es preocupante; el protocolo urgente no debe retrasar decisión quirúrgica.
 
 ## Próximas tandas
 
