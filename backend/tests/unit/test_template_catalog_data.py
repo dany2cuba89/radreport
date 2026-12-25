@@ -526,6 +526,21 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_126_incidental_lung_nodule_ct_uses_fleischner_not_lung_rads():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    nodule = by_id["3828ab9d-5ef6-4bc7-b133-d49928c88fbc"]
+    screening = by_id["09ec57ae-3d1c-4035-b992-0630996ca8f1"]
+    conventional = by_id["8427e723-1925-4a85-aad6-5ed42a56ad34"]
+
+    assert "fleischner" in nodule["description"].lower()
+    assert "no asignar categoría lung-rads" in nodule["sections"][2]["placeholder"].lower()
+    assert "lung-rads se reserva a ct de cribado" in nodule["sections"][3]["placeholder"].lower()
+    assert "lung-rads v2026" in screening["description"].lower()
+    assert "no seleccionar hrct, espiración o prono" in conventional["sections"][0]["placeholder"].lower()
+    assert "hrct" in conventional["description"].lower()
+
+
 def test_tanda_125_cranial_ct_protocols_remain_distinct_and_avoid_fixed_cta_parameters():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
     noncontrast = by_id["cf8d1d77-42b2-4917-ac71-f12888030d39"]
