@@ -135,12 +135,12 @@ UUID históricos de otras plantillas.
 - Tanda 83: revisados PET SSTR (68Ga/64Cu-DOTATATE) y 123I-MIBG; sin cambios porque ya cumplen separación y documentación técnica.
 
 
-## Estado tras Tanda 84
+## Estado tras Tanda 84A
 
 - Total: **525** definiciones; **378** activas; **147** inactivas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
-- Auditoría individual: **446 UUID del catálogo** documentados; **79 pendientes**. Inventario exacto: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
-- Tanda 84: plantillas independientes para nefrostomía, drenaje pleural y colecistostomía; drenaje genérico limitado a abscesos/colecciones.
+- Auditoría individual: **446 UUID del catálogo** documentados; **79 pendientes**.
+- Tanda 84A: plantillas independientes para nefrostomía, drenaje pleural y colecistostomía; drenaje genérico limitado a abscesos/colecciones.
 
 
 ## Estado tras Tanda 84
