@@ -139,6 +139,8 @@ El catálogo distribuido contiene únicamente las 418 plantillas activas. Las 15
 - Tanda 97: se limitan las conclusiones de TC convencional de cráneo a su fase real y se eliminan afirmaciones no sustentadas en TC de columna y RM prostática.
 - Tanda 97 (metadatos heredados): se sincronizaron campos JSON `defaults` en CR/DX, pero la inspección del flujo real confirmó que no forman parte de `TemplateResponse` ni del editor de informes. El editor usa `sections[].default_text` para contenido inicial (vacío en el catálogo) y `sections[].placeholder` como guía visible. Se retiraron las pruebas que confundían el metadato legado con el contenido efectivo del informe; no se atribuye a este ajuste un cambio funcional de los informes.
 
+- Tanda 141: revisión de terapias con ¹³¹I, ¹⁷⁷Lu-DOTATATE, ²²³Ra y radioembolización ⁹⁰Y; se mantienen separados rastreo diagnóstico, terapia, mapeo MAA, administración y verificación postratamiento. Se refuerza PRRT con última dosis de análogos de somatostatina y radioprotección de fluidos/excretas.
+
 ## Revisión crítica posterior al inventario
 
 Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no puedan encontrarse errores nuevos: se detectó y separó un paraguas que seguía activo pese a constar revisado. Se mantiene una revisión semántica de plantillas activas, además del control de cobertura por UUID.
