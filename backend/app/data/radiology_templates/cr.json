@@ -5839,31 +5839,14 @@
     "body_part": "VÍAS BILIARES",
     "version": "1.0",
     "description": "Colangiografía transhepática percutánea diagnóstica para delinear la vía biliar cuando MRCP/ERCP no resuelven la pregunta, el acceso endoscópico no es factible o se necesita definición anatómica de una obstrucción alta/fuga. No confundir la opacificación diagnóstica con drenaje biliar terapéutico. No incluye colocación de drenaje, stent ni extracción de cálculos.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación y pregunta [obstrucción alta/fuga/anatomía alterada/otra]; estudios previos (US/TC/MRCP/ERCP) y motivo por el que no bastan [ ]. Evaluar riesgo hemorrágico: hemograma/plaquetas, coagulación, anticoagulantes/antiagregantes y plan de manejo según protocolo; ascitis, infección/colangitis, alergias y función renal [ ]. Consentimiento y profilaxis antibiótica según contexto/protocolo. Punción transhepática del conducto [segmento/lado] bajo guía ecográfica, aguja y acceso [ ]; contraste [tipo/volumen], presión/inyección y proyecciones fluoroscópicas [ ]. Documentar si solo se realizó PTC diagnóstica o si hubo procedimiento terapéutico separado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Describir conductos realmente opacificados por segmento y lado: periféricos, sectoriales, hepáticos derecho/izquierdo, hepático común, colédoco y paso al duodeno si visible. Calibre, nivel/longitud de estenosis u obstrucción, defectos de repleción, cálculos, fuga (sitio y trayecto), comunicación entre sistemas y variantes. Documentar extravasación, opacificación incompleta, segmentos no opacificados, presión de inyección y limitaciones; no inferir permeabilidad de ramas no visualizadas."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "PTC diagnóstica: [nivel/longitud de obstrucción / estenosis / litiasis / fuga demostrada / anatomía alterada / no concluyente], con lado y segmentos evaluados. Precisar paso de contraste al duodeno si se demostró. Diferenciar hallazgo de opacificación de éxito de drenaje; indicar expresamente si no se colocó drenaje ni stent."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con MRCP/TC/ERCP y contexto hepatobiliar. Si se necesita descompresión, drenaje, dilatación, extracción o stent, documentar como intervención separada con dispositivo, posición y resultado; no asumirlo por la colangiografía diagnóstica. Vigilar y comunicar complicaciones relevantes (hemorragia, hemobilia, sepsis/colangitis, fuga biliar)."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y pregunta [obstrucción alta/fuga/anatomía alterada/otra]; estudios previos (US/TC/MRCP/ERCP) y motivo por el que no bastan [ ]. Evaluar riesgo hemorrágico: hemograma/plaquetas, coagulación, anticoagulantes/antiagregantes y plan de manejo según protocolo; ascitis, infección/colangitis, alergias y función renal [ ]. Consentimiento y profilaxis antibiótica según contexto/protocolo. Punción transhepática del conducto [segmento/lado] bajo guía ecográfica, aguja y acceso [ ]; contraste [tipo/volumen], presión/inyección y proyecciones fluoroscópicas [ ]. Documentar si solo se realizó PTC diagnóstica o si hubo procedimiento terapéutico separado.",
+        "placeholder": "Indicación y pregunta [obstrucción alta/fuga/anatomía alterada/otra]; estudios previos (US/TC/MRCP/ERCP) y motivo por el que no bastan [ ]. Evaluar riesgo hemorrágico: hemograma/plaquetas, coagulación, anticoagulantes/antiagregantes y plan de manejo según protocolo; ascitis, infección/colangitis, alergias y función renal [ ]. Consentimiento y profilaxis antibiótica según contexto/protocolo. Punción transhepática del conducto [segmento/lado] bajo guía ecográfica, aguja y acceso [ ]; contraste [tipo/volumen], presión/inyección y proyecciones fluoroscópicas [ ]. Documentar si solo se realizó PTC diagnóstica o si hubo procedimiento terapéutico separado. No describir colocación de drenaje, stent o extracción de cálculos si no se realizaron.",
         "order": 0
       },
       {
