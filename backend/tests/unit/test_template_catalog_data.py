@@ -2217,3 +2217,31 @@ def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
     ivc_text = " ".join(s["placeholder"] for s in ivc["sections"]).lower()
     assert "duplicación/vci izquierda" in ivc_text and "penetración/perforación" in ivc_text
     assert "cavografía durante el procedimiento" in ivc_text
+
+
+def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrails():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    renal = by_id["f3a4b5c6-d7e8-4901-ab23-4d5e6f708192"]
+    mesenteric = by_id["a4b5c6d7-e8f9-4012-bc34-5e6f708192a3"]
+    celiac = by_id["b5c6d7e8-f901-4123-cd45-6f708192a3b4"]
+    cystogram = by_id["d9e8f7a6-b5c4-4321-9876-5a4b3c2d1e0f"]
+    nephrostomy = by_id["e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f"]
+    for item in (renal, mesenteric, celiac, cystogram, nephrostomy):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+    renal_text = " ".join(s["placeholder"] for s in renal["sections"]).lower()
+    assert "no es prueba inicial rutinaria" in renal_text and "gradiente translesional" in renal_text
+    mes_text = " ".join(s["placeholder"] for s in mesenteric["sections"]).lower()
+    assert "cta multifásica" in mes_text and "sangrado intermitente" in mes_text
+    celiac_text = " ".join(s["placeholder"] for s in celiac["sections"]).lower()
+    assert "hepáticas (reemplazadas/accesorias)" in celiac_text and "territorios no opacificados" in celiac_text
+    cyst_text = " ".join(s["placeholder"] for s in cystogram["sections"]).lower()
+    assert "llenado activo" in cyst_text and "≥300 ml" in cyst_text and "contraste excretado iv" in cyst_text
+    assert "intraperitoneal" in cyst_text and "extraperitoneal" in cyst_text
+    neph_text = " ".join(s["placeholder"] for s in nephrostomy["sections"]).lower()
+    assert "obstrucción infectada" in neph_text and "cáliz objetivo" in neph_text and "no fijar fecha universal" in neph_text
