@@ -1645,7 +1645,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, fecha e identificación de RM basal (primera RM asociada al diagnóstico histológico) y RM inmediatamente previa, calidad con PI-QUAL v2 si se usa, protocolo T2/DWI/ADC ± DCE validado. Para aplicar PRECISE v2 se requiere calidad diagnóstica mínima (PI-QUAL v2 2 o 3 (preferiblemente 3)); si la calidad no permite evaluación fiable, asignar PRECISE X y explicar la limitación, sin forzar puntuación 1–5. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
+        "placeholder": "RM prostática de seguimiento en paciente con cáncer localizado confirmado y estrategia de vigilancia activa. Registrar histología/grupo ISUP, fecha de biopsia, PSA/PSAd, tratamiento 5-ARI/TURP desde basal, fecha e identificación de RM basal (primera RM asociada al diagnóstico histológico) y RM inmediatamente previa, calidad con PI-QUAL v2 si se usa, protocolo T2/DWI/ADC ± DCE validado. Para aplicar PRECISE v2 se requiere calidad diagnóstica mínima (PI-QUAL v2 2 o 3 (preferiblemente 3); si la calidad es no diagnóstica (PI-QUAL v2 1), asignar PRECISE X y explicar la limitación, sin forzar puntuación 1–5. No usar como estudio diagnóstico inicial ni como mapeo prebiopsia.",
         "order": 0
       },
       {
