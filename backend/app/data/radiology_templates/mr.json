@@ -3213,11 +3213,11 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RM sincronizada con ECG: cine para anatomía y función biventricular; angiografía RM con contraste o 3D SSFP según indicación; contraste de fase perpendicular al vaso para flujos aórtico/pulmonar y vasos relevantes, con corrección de fondo y control de aliasing. Cuantificar Qp/Qs solo si las medidas son técnicamente válidas y adquiridas en sitios apropiados. Registrar edad/talla/superficie corporal, cirugía/intervenciones, anatomía conocida, ritmo, cobertura y secuencias."
+        "text": "RM sincronizada con ECG: cine para anatomía y función biventricular; angiografía RM con contraste o 3D SSFP según indicación; contraste de fase perpendicular al vaso para flujos aórtico/pulmonar y vasos relevantes, con corrección de fondo y control de aliasing. Cuantificar Qp/Qs solo si las medidas son técnicamente válidas y adquiridas en sitios apropiados. Registrar edad/talla/superficie corporal, cirugía/intervenciones, anatomía conocida, ritmo, cobertura y secuencias. Para contraste de fase: registrar vaso/plano, VENC, frecuencia cardíaca, dirección, aliasing y corrección de fondo; medir perpendicular al flujo y documentar si se repitió por artefacto. Informar flujo neto/anterógrado/retrógrado, volumen por latido y fracción regurgitante cuando aplique. Calcular Qp/Qs solo con mediciones de calidad y vasos apropiados; especificar fórmula/planos y discordancias entre métodos. No presentar Qp/Qs como fiable si hay shunts múltiples, colaterales, regurgitación significativa o errores de adquisición sin advertir limitaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Situs, conexiones AV/VA, retorno venoso y anatomía de grandes vasos, ramas pulmonares, conductos, shunts y reparaciones. Volúmenes indexados y FE VI/VD; dimensiones y función. Flujos: volumen sistólico/flujo neto en aorta y arteria pulmonar, Qp/Qs, regurgitación y distribución diferencial pulmonar si adquiridos. Describir estenosis, dilatación, colaterales, aneurismas y material protésico. Para cada flujo, consignar plano, dirección, valores, corrección y limitaciones; no calcular Qp/Qs con medidas discordantes o artefactadas."
+        "text": "Situs, conexiones AV/VA, retorno venoso y anatomía de grandes vasos, ramas pulmonares, conductos, shunts y reparaciones. Volúmenes indexados y FE VI/VD; dimensiones y función. Flujos: volumen sistólico/flujo neto en aorta y arteria pulmonar, Qp/Qs, regurgitación y distribución diferencial pulmonar si adquiridos. Describir estenosis, dilatación, colaterales, aneurismas y material protésico. Para cada flujo, consignar plano, dirección, valores, corrección y limitaciones; no calcular Qp/Qs con medidas discordantes o artefactadas. Registrar VENC, FC, corrección de fondo/aliasing y flujos netos/anterógrados/retrógrados por vaso; volumen y fracción regurgitante si aplicable. Explicitar método y limitaciones de Qp/Qs."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -3234,7 +3234,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación/diagnóstico conocido [ ]. Edad, talla, peso, SC [ ]. Cirugía/intervenciones y fecha [ ]. Ritmo [ ]. Cine [ ], angiografía [ ], contraste de fase [vasos/planos], corrección de fondo/aliasing [ ], cobertura [ ].",
+        "placeholder": "Indicación/diagnóstico conocido [ ]. Edad, talla, peso, SC [ ]. Cirugía/intervenciones y fecha [ ]. Ritmo [ ]. Cine [ ], angiografía [ ], contraste de fase [vasos/planos], corrección de fondo/aliasing [ ], cobertura [ ]. Para contraste de fase: registrar vaso/plano, VENC, frecuencia cardíaca, dirección, aliasing y corrección de fondo; medir perpendicular al flujo y documentar si se repitió por artefacto. Informar flujo neto/anterógrado/retrógrado, volumen por latido y fracción regurgitante cuando aplique. Calcular Qp/Qs solo con mediciones de calidad y vasos apropiados; especificar fórmula/planos y discordancias entre métodos. No presentar Qp/Qs como fiable si hay shunts múltiples, colaterales, regurgitación significativa o errores de adquisición sin advertir limitaciones.",
         "order": 0
       },
       {
@@ -3242,7 +3242,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ].",
+        "placeholder": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ]. Registrar VENC, FC, corrección de fondo/aliasing y flujos netos/anterógrados/retrógrados por vaso; volumen y fracción regurgitante si aplicable. Explicitar método y limitaciones de Qp/Qs.",
         "order": 1
       },
       {
@@ -4581,5 +4581,135 @@
     "created_at": "2026-12-25T00:00:00",
     "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000001",
+    "name": "RM Cardíaca para Miocardiopatía Hipertrófica (MCH)",
+    "modality": "MR",
+    "body_part": "CARDIO-MIOCARDIOPATÍA HIPERTRÓFICA",
+    "version": "1.0",
+    "description": "Evaluación dedicada de distribución y magnitud de hipertrofia, aparato mitral, obstrucción, aneurisma apical, fibrosis y fenotipo de MCH. No sustituye la evaluación hemodinámica ecocardiográfica ni establece etiología genética.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "ECG-gating; cine bSSFP en 2/3/4 cámaras y stack contiguo de eje corto desde base a ápex. Registrar campo, ritmo, calidad y contraste. Incluir secuencias LGE; T1/T2/ECV y perfusión vasodilatadora solo si adquiridos. Indicación, antecedentes familiares, ECG/eco, presión arterial y posibles condiciones de carga [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Medir espesor máximo en telediástole en cada segmento desde base a ápex, especificando localización y método/plano; describir distribución septal, apical, medio-ventricular o concéntrica y segmentos no hipertróficos. VI/VD: volúmenes indexados, FE y masa. Papilares (hipertrofia/desplazamiento), criptas, SAM, contacto septal, turbulencia/LVOT y regurgitación mitral; anotar que el gradiente por RM puede infraestimar Doppler. Aneurisma apical, trombo y aurícula izquierda. LGE: presencia, patrón, localización y extensión por 17 segmentos; T1/ECV si adquiridos y referencias locales."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Describir fenotipo y distribución de hipertrofia, función biventricular, SAM/LVOT, insuficiencia mitral, aneurisma apical/trombo y fibrosis. Señalar limitaciones. La RM caracteriza fenotipo y tejido; no distingue por sí sola todas las etiologías ni reemplaza integración clínica, familiar, genética y hemodinámica."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con ecocardiografía Doppler para gradiente LVOT y válvula mitral; integrar antecedentes, ECG, historia familiar y genética según equipo especializado. No inferir obstrucción hemodinámica ausente de una adquisición no provocativa."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y sospecha de MCH [ ]. Antecedentes familiares/ECG/eco [ ]. Campo/ritmo [ ], stack cine de eje corto base-ápex [ ], LGE [ ], mapping/ECV [ ], perfusión [si adquirida], contraste/calidad [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Espesor máximo telediastólico por segmento y nivel [ ]; patrón septal/apical/medio-ventricular/concéntrico [ ]. Segmentos no hipertróficos [ ]. VI/VD: VTD/VTS indexados, FE, masa [ ]. Papilares/criptas [ ]; SAM/contacto septal/LVOT [ ]; insuficiencia mitral [ ]; aurícula izquierda [ ]; aneurisma apical/trombo [ ]. LGE por patrón/localización/segmentos y extensión [ ]; T1/ECV con unidades y referencia local [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Fenotipo MCH [ ]; distribución y espesor máximo [ ]; función [ ]; SAM/LVOT y limitaciones de gradiente [ ]; LGE/fibrosis [ ]; aneurisma apical/trombo [ ]. No atribuir etiología ni riesgo arrítmico exclusivamente a RM.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlación Doppler para gradiente y válvula mitral; integrar historia familiar, ECG, genética y valoración especializada. La ausencia de SAM/gradiente en reposo no excluye obstrucción provocable.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000002",
+    "name": "RM Cardíaca para Miocardiopatía Arritmogénica (VD/VI)",
+    "modality": "MR",
+    "body_part": "CARDIO-MIOCARDIOPATÍA ARRITMOGÉNICA",
+    "version": "1.0",
+    "description": "Evaluación dedicada de morfología, función y alteraciones regionales del VD y posible afectación del VI. La interpretación debe integrarse con criterios diagnósticos contemporáneos, ECG, arritmias, historia familiar y genética; no diagnosticar por grasa aislada.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "ECG-gating; cine bSSFP en planos de VD (incluidos ejes cortos y vistas orientadas al VD), 2/3/4 cámaras y stack completo. Registrar campo, ritmo, calidad, antecedentes de arritmia/deporte/familiares. LGE y mapping si técnicamente adecuados; describir artefactos y limitaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "VD: VTD/VTS indexados, FE, dimensiones y masa si medible; describir por separado anomalías regionales de motilidad (acinesia, discinesia o abombamiento sistólico) y su localización (tracto de entrada, cuerpo, infundíbulo, ápex). VI: volúmenes/FE, alteraciones regionales y LGE subepicárdico/midwall u otro patrón. Describir aneurismas, trabeculación, grasa solo si visible con técnica adecuada (hallazgo no específico), trombo y dilatación auricular. LGE del VD solo si evaluable; no convertir ausencia en exclusión."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Informar criterios morfofuncionales observados de forma descriptiva, volúmenes/FE del VD y anomalías regionales; posible afectación biventricular/VI y caracterización tisular. No emitir diagnóstico definitivo por infiltración grasa aislada ni por un hallazgo aislado de motilidad; indicar limitaciones técnicas y necesidad de integración multimodal."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlación con ECG, Holter/monitorización, antecedentes personales/familiares, genética y evaluación por equipo de cardiopatías hereditarias. Aplicar criterios diagnósticos vigentes por especialistas; no inferir diagnóstico o riesgo arrítmico solo por RM."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Sospecha clínica [ ], arritmias/ECG [ ], historia familiar/genética [ ], deporte [ ]. Campo/ritmo [ ], cine orientado al VD y stack [ ], LGE/mapping [si adquiridos], calidad/artefactos [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "VD: VTD/VTS indexados, FE [ ]; anomalías regionales (acinesia/discinesia/abombamiento) y localización [ ]. VI: VTD/VTS indexados, FE, motilidad [ ]. LGE VI: patrón/segmentos/extensión [ ]; LGE VD solo si evaluable [ ]. Aneurismas/trombo [ ]. Grasa miocárdica solo si inequívoca y con cautela; no es criterio aislado.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Hallazgos morfofuncionales del VD [ ]; función VI [ ]; afectación tisular/VI [ ]; limitaciones [ ]. Correlación necesaria con criterios diagnósticos, ECG, arritmias y antecedentes; no diagnosticar por grasa aislada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con ECG/Holter, historia familiar, genética y equipo especializado. La RM no sustituye el conjunto de criterios diagnósticos ni permite por sí sola estratificación arrítmica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
   }
 ]
