@@ -2,20 +2,23 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 116 (separación de enema de contraste único y doble contraste).
+Última actualización: Tanda 117 (separación de enema de contraste único y doble contraste).
 
 ## Estado global verificado desde los ocho JSON
 
-- Plantillas oficiales distribuidas: **411**, todas activas.
-- Distribución actualizada: CR 110; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
+- Plantillas oficiales distribuidas: **412**, todas activas.
+- Distribución actualizada: CR 111; CT 63; DX 5; MG 10; MR 73; NM 40; PT 2; US 108.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
-- UUID únicos: **411**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **411**.
+- UUID únicos: **412**; duplicados: **0**.
+- UUID del catálogo actual con revisión individual documentada: **412**.
 - Pendientes de revisión individual por UUID: **0**.
 
-El catálogo distribuido contiene únicamente las 411 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 411 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 412 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 412 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 117: se separa la radiografía lumbar estática AP/lateral de las proyecciones dinámicas de flexión-extensión, creando una plantilla específica de evaluación dinámica. Se retira flexión-extensión de la plantilla lumbar estática y se evita duplicar esta proyección en la cervical estándar, que ya cuenta con plantilla dinámica propia. Cotejo con ACR Appropriateness Criteria y referencias de ACR/NASS; prueba de no regresión. +1 plantilla CR.
+
 
 - Tanda 116: revisión de seis protocolos CR torácicos (AP portátil, PA/lateral, lordótica apical, decúbito lateral, inspiración/espiración y telecardiograma). Se corrige orientación dependiente/no dependiente en decúbito, se limita la espiración a evaluación de atrapamiento aéreo (utilidad limitada para neumotórax) y se delimita telecardiograma como PA sin lateral. Los otros tres protocolos conservan su alcance diferenciado. Fuentes ACR–SPR–STR 2023; prueba de no regresión.
 
@@ -80,9 +83,9 @@ Las Tandas 89–91 demuestran que «cero UUID pendientes» no significa que no p
 ## Estado técnico y pendientes de integración
 
 - El CI anterior falló por un contador obsoleto; posteriormente se corrigió para validar el catálogo activo-only.
-- Catálogo actual: 411 definiciones, 411 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
+- Catálogo actual: 412 definiciones, 412 activas, 0 inactivas, ocho modalidades, UUID únicos y cuatro secciones válidas.
 - Pendiente: ejecutar y verificar la suite backend completa y el build frontend sobre el HEAD final.
-- Pendiente: prueba de integración de carga y selección de las 411 plantillas oficiales en una instancia de aplicación.
+- Pendiente: prueba de integración de carga y selección de las 412 plantillas oficiales en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha realizado merge ni despliegue.
 
