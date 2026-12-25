@@ -2187,3 +2187,33 @@ def test_tanda_182_vascular_and_ercp_templates_preserve_scope_and_safety():
     assert "no es apropiada como estudio inicial rutinario" in lower_venous and "reflujo" in lower_venous
     ercp = " ".join(s["placeholder"] for s in by_id["7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45"]["sections"]).lower()
     assert "guía" in ercp and "pancreatitis" in ercp and "drenaje final" in ercp
+
+
+def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ptc = by_id["8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56"]
+    ioc = by_id["9c6a3eb4-7f85-4192-bc43-5e8a0b1c4d67"]
+    enteroclysis = by_id["c5d6e7f8-9012-4a34-bc56-d7e8f9012345"]
+    svc = by_id["d1e2f3a4-b5c6-4789-8a01-2b3c4d5e6f70"]
+    ivc = by_id["e2f3a4b5-c6d7-4890-9a12-3c4d5e6f7081"]
+    for item in (ptc, ioc, enteroclysis, svc, ivc):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+    ptc_text = " ".join(s["placeholder"] for s in ptc["sections"]).lower()
+    assert "coagulación" in ptc_text and "no se colocó drenaje" in ptc_text
+    ioc_text = " ".join(s["placeholder"] for s in ioc["sections"]).lower()
+    assert "variantes" in ioc_text and "uso selectivo" in ioc_text and "no está establecido" in ioc_text
+    enteroclysis_text = " ".join(s["placeholder"] for s in enteroclysis["sections"]).lower()
+    assert "distal al píloro" in enteroclysis_text and "uso selectivo" in enteroclysis_text
+    assert "no usar como estudio rutinario" in enteroclysis_text
+    svc_text = " ".join(s["placeholder"] for s in svc["sections"]).lower()
+    assert "ct/ctv o mrv/mra" in svc_text and "venografía por catéter no es estudio inicial rutinario" in svc_text
+    assert "colaterales" in svc_text
+    ivc_text = " ".join(s["placeholder"] for s in ivc["sections"]).lower()
+    assert "duplicación/vci izquierda" in ivc_text and "penetración/perforación" in ivc_text
+    assert "cavografía durante el procedimiento" in ivc_text
