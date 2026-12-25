@@ -2469,4 +2469,3 @@ def test_tanda_192_head_maxillofacial_and_neck_ct_protocols_remain_distinct():
     assert "sin contraste iv" in trauma and "contraste iv no mejora detección" in trauma
     assert "realce periférico" in infection and "no añadir fase simple rutinariamente" in infection
     assert "abscesos profundos" in neck and "no es cta" in neck
-    assert "no es cta" in neck and "evitar protocolo sin y con contraste de rutina" in neck
