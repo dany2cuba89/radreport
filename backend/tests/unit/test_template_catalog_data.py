@@ -1613,3 +1613,24 @@ def test_tanda_162_radioiodine_diagnostic_therapy_and_lutathera_are_distinct():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+
+def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reporting():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    ids = ["f1a0c007-0001-4000-8000-000000000007","f1a0c008-0001-4000-8000-000000000001","f1a0c008-0001-4000-8000-000000000002","f1a0c008-0001-4000-8000-000000000003","f1a0c009-0001-4000-8000-000000000003","f1a0c009-0001-4000-8000-000000000004","f1a0c009-0001-4000-8000-000000000005","f1a0c00a-0001-4000-8000-000000000002","f1a0c00a-0001-4000-8000-000000000003"]
+    for item_id in ids:
+        item = by_id[item_id]
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+    assert "55 kBq/kg" in by_id[ids[0]]["sections"][0]["placeholder"]
+    assert "abiraterona más prednisona/prednisolona" in by_id[ids[0]]["sections"][0]["placeholder"]
+    assert "no predice exactamente" in by_id[ids[1]]["sections"][2]["placeholder"]
+    assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"]
+    assert "no permite dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
+    assert "no establece metástasis" in by_id[ids[4]]["sections"][2]["placeholder"]
+    assert "reflujo dérmico" in by_id[ids[5]]["sections"][1]["placeholder"]
+    assert "1–3 s/cuadro" in by_id[ids[6]]["sections"][0]["placeholder"]
+    assert "No aplicar puntos de corte de comida sólida" in by_id[ids[7]]["sections"][1]["placeholder"]
+    assert "¹¹¹In-DTPA" in by_id[ids[8]]["sections"][0]["placeholder"]
