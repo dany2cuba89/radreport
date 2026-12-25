@@ -580,3 +580,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - TC cuello con contraste: se explicita fase venosa/tejidos blandos, cobertura y evaluación ganglionar/abscesos; no confundir con CTA ni inferir permeabilidad vascular.
 - Fuentes: ACR Altered Mental Status (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=271#page=7); ACR Imaging of Facial Trauma (https://acsearch.acr.org/docs/3179912/Narrative/); ACR CT Extracranial Head and Neck Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169&ReleaseId=2); ACR Neck Mass/Adenopathy (https://acsearch.acr.org/docs/69504/Narrative/).
 - Pruebas T192 añadidas. Validación independiente final y aprobación institucional permanecen en **0/425**; CI no ejecutado.
+
+
+
+### Actualización tras Tanda 193 (2026-12-25)
+- Segunda pasada semántica: **187/425**; pendientes: **238/425**.
+- CT **25/64** completadas; CR 117/117, DX 5/5, NM 37/37 y PT 3/3 completas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- Planificación articular: se eliminó un paquete universal de mediciones; la articulación, método y referencias dependen de la intervención y deben especificarse.
+- Enterografía: se alineó con ACR Crohn Disease/CTE; contraste neutro y distensión adecuada, con volúmenes/tiempos de referencia no impuestos como universales; se separa de TC abdomen-pelvis rutinaria.
+- Peñascos: ACR–ASNR–SPR; reconstrucciones óseas axiales/coronales/oblicuas ≤1 mm; contraste reservado para complicación de mastoiditis, neoplasia o sospecha vascular; eliminado default de ausencia de complicaciones intracraneales.
+- Mediastino: ACR; TC con o sin IV según pregunta; se desaconseja rutina sin y con contraste; MRI para lesiones indeterminadas.
+- Pelvis: fase única seleccionada; se explicita cobertura real y no extrapolar al abdomen; CTA/CTV y protocolos multifásicos son distintos.
+- Fuentes: ACR CTE (https://acsearch.acr.org/docs/69470/Narrative/); ACR CT Extracranial Head and Neck Practice Parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=169&ReleaseId=2); ACR Imaging of Mediastinal Masses (https://acsearch.acr.org/docs/3157912/Narrative/); ACR Practice Parameter CT (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=168); ACR Acute/Chronic Pelvic Pain (https://acsearch.acr.org/docs/3102398/Narrative/).
+- Pruebas T193 añadidas. Validación independiente final y aprobación institucional permanecen en **0/425**; CI no ejecutado.
