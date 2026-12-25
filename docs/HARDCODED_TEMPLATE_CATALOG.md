@@ -119,3 +119,10 @@ UUID históricos de otras plantillas.
 - Total: **522** definiciones; **378** activas; **144** inactivas.
 - Modalidades: CR 166 (99 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (102 activas).
 - Auditoría individual: **424 UUID del catálogo** documentados; **98 pendientes**.
+
+
+## Estado tras Tanda 82
+
+- Total: **522** definiciones; **378** activas; **144** inactivas.
+- Auditoría individual: **440 UUID del catálogo** documentados; **82 pendientes**.
+- Tanda 82: 16 UUID históricos de paraguas CT/MR/NM/PET revisados como inactivos sustituidos.
