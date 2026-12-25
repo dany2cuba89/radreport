@@ -8060,12 +8060,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Cavernosografía y/o Cavernosometría Dinámica",
+    "name": "Estudio DICC Combinado (Cavernosometría + Cavernosografía Dinámica)",
     "modality": "CR",
     "id": "de928483-be4b-4be0-a667-39589f5b3306",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Estudio invasivo de cuerpos cavernosos para evaluación hemodinámica venosa, cavernosográfica o ambas; no es equivalente a ecografía Doppler peneana y los parámetros dependen del protocolo.",
+    "description": "Estudio hemodinámico combinado de cuerpos cavernosos que integra medición de presión/flujo (cavernosometría) y opacificación radiológica para localizar drenaje venoso (cavernosografía). Reservado a casos seleccionados; los dos componentes se documentan por separado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8090,7 +8090,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Procedimiento realizado [cavernosometría dinámica/cavernosografía/ambos]; indicación [ ]; agente vasoactivo y dosis [ ]; sitio/calibre de punción intracavernosa [ ]; solución/contraste y velocidad de infusión [ ]; presión intracavernosa basal y durante infusión [ ]; flujo requerido para mantener presión [ ]; tiempo de respuesta [ ]; DSA/proyecciones si cavernosografía [ ]; complicaciones [ ].",
+        "placeholder": "DICC combinado. Documentar indicación y estudios previos (incluido Doppler dinámico), agente vasoactivo/dosis/vía/tiempo según protocolo local, respuesta de rigidez, acceso intracavernoso, transductor y calibración, solución/contraste y parámetros de infusión, secuencia de medición y adquisición fluoroscópica, proyecciones, dosis y limitaciones. Registrar si ambos componentes se completaron; no fijar dosis, presiones o flujos universales.",
         "order": 0
       },
       {
@@ -8098,7 +8098,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Respuesta eréctil [ ]; presión intracavernosa y curva temporal [ ]; flujo de infusión requerido [ ]; respuesta tras suspensión [ ]; en cavernosografía: opacificación y drenaje venoso [sitio/tiempo]; fuga venosa demostrada [territorio]; extravasación o limitaciones [ ]. PSV/EDV/RI solo si se realizó Doppler separado, con sus mediciones y tiempos; no importar umbrales de Doppler a cavernosometría.",
+        "placeholder": "Cavernosometría: presión intracavernosa basal y seriada, presión de equilibrio, flujo para inducir y mantener rigidez, presión/tiempo de decaimiento tras detener infusión, respuesta clínica y calidad técnica. Cavernosografía: patrón de opacificación y vías de drenaje, sitio(s) de fuga demostrados, tiempo de aparición, extensión y drenaje superficial/profundo/crural/pélvico según visualización. Separar hallazgos funcionales y anatómicos; no inferir fuga venosa solo por un parámetro aislado.",
         "order": 1
       },
       {
@@ -8106,7 +8106,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resultado hemodinámico [ ]; fuga venosa [demostrada/no demostrada/no concluyente] en el territorio estudiado; limitaciones [ ]. No asignar etiología neurogénica o mixta desde este procedimiento aislado.",
+        "placeholder": "DICC: [parámetros funcionales compatibles/no compatibles/no concluyentes con disfunción veno-oclusiva] y cavernosografía [fuga demostrada: localización / sin fuga identificable / estudio limitado]. Indicar explícitamente qué componente se realizó y cuáles no fueron evaluables.",
         "order": 2
       },
       {
@@ -8114,7 +8114,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con historia, exploración y evaluación urológica. No recomendar prótesis, cirugía ni tratamiento farmacológico automáticamente.",
+        "placeholder": "Correlacionar con clínica, respuesta farmacológica y Doppler peneano. DICC es invasivo y de uso selectivo; no convertir hallazgos aislados en indicación automática de ligadura, embolización o revascularización. La conducta depende de evaluación urológica/andrológica y selección del paciente.",
         "order": 3
       }
     ],
@@ -11298,5 +11298,101 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "template_data"
+  },
+  {
+    "name": "Cavernosometría Dinámica (Presión / Flujo Intracavernoso)",
+    "modality": "CR",
+    "id": "f1a0c005-0001-4000-8000-000000000001",
+    "body_part": "PENE / CUERPOS CAVERNOSOS",
+    "version": "1.0",
+    "description": "Prueba funcional invasiva que mide presión intracavernosa y flujo necesario para inducir o mantener rigidez; no incluye venografía salvo que se realice cavernosografía adicional.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavernosometría dinámica. Registrar agente vasoactivo/dosis/vía/tiempo según protocolo local, respuesta de rigidez, sitio y número de cánulas, transductor/calibración, presión arterial sistémica, solución y velocidad de infusión, secuencia y duración de mediciones. No asumir que se realizó cavernosografía.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Presión intracavernosa basal y seriada [ ]; presión de equilibrio [ ]; flujo para inducir rigidez [ ]; flujo para mantenerla [ ]; presión/tiempo de decaimiento tras detener infusión [ ]; respuesta de rigidez [ ]; artefactos, fuga por punción o limitaciones [ ]. Registrar unidades y condiciones exactas; los umbrales dependen del protocolo y no deben copiarse de forma automática.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavernosometría: [parámetros funcionales compatibles/no compatibles/no concluyentes con alteración veno-oclusiva]. No localizar anatómicamente una fuga si no se realizó cavernosografía.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica y Doppler peneano. Prueba invasiva de uso selectivo; no emitir indicación automática de cirugía o embolización. Documentar si se realizó cavernosografía complementaria.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Cavernosografía Dinámica (Venografía de Cuerpos Cavernosos)",
+    "modality": "CR",
+    "id": "f1a0c005-0001-4000-8000-000000000002",
+    "body_part": "PENE / CUERPOS CAVERNOSOS",
+    "version": "1.0",
+    "description": "Estudio radiológico invasivo para opacificar y localizar vías de drenaje venoso/fuga cavernosa; no incluye medición manométrica salvo cavernosometría adicional.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavernosografía dinámica tras inducción farmacológica de rigidez según protocolo local. Registrar agente/dosis/vía/tiempo, sitio de punción, concentración/volumen/velocidad del contraste, presión de inyección si se mide, secuencia/tiempos, proyecciones, equipo, dosis y limitaciones. No asumir que se midieron presiones o flujos intracavernosos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Opacificación de cuerpos cavernosos y vías de drenaje [ ]; trayectos venosos identificados [vena dorsal profunda / crurales / plexo periprostático / pudendas / ilíacas u otras según campo]; sitio, lado, tiempo y extensión de extravasación/fuga [ ]; asimetría, colaterales y limitaciones técnicas [ ]. No inferir disfunción funcional solo por visualización de una vena sin correlación clínica/hemodinámica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cavernosografía: [fuga venosa demostrada en ... / drenaje no patológico identificable / estudio no concluyente], con localización anatómica y limitaciones. No informar parámetros manométricos si no se realizó cavernosometría.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con clínica, Doppler dinámico y, si se realizó, cavernosometría. El procedimiento es invasivo y de uso selectivo; no recomendar tratamiento venoso automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   }
 ]
