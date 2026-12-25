@@ -2224,7 +2224,7 @@ Se revisaron los dos protocolos NM activos pendientes de auditoría individual:
 
 **Resultado:** ambos UUID quedan revisados y se mantienen activos sin cambios; sus protocolos ya separan radiotrazadores, indicaciones y criterios de interpretación.
 
-## Tanda 82 — separación de drenajes percutáneos por órgano y objetivo
+## Tanda 84 — separación de drenajes percutáneos por órgano y objetivo
 
 La plantilla genérica de drenaje mezclaba abscesos/colecciones, drenaje biliar, nefrostomía y toracostomía. Se mantuvieron los UUID históricos y se separaron los procedimientos con acceso, anatomía, dispositivos y cuidados distintos:
 
