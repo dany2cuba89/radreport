@@ -3019,7 +3019,7 @@ def test_tanda_211_removes_hidden_defaults_and_updates_rectal_staging():
 
 
 
-def test_tanda_212_ankle_bladdder_mra_and_mrv_templates_are_safe_and_distinct():
+def test_tanda_212_ankle_bladder_mra_and_mrv_templates_are_safe_and_distinct():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     ids = [
         "e08dc2c9-200d-4794-b859-f09685cc8548",
