@@ -776,6 +776,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     tof = by_id["f1a0c002-0004-4000-8000-000000000004"]
     iron = by_id["f1a0c002-0004-4000-8000-000000000005"]
     amyloidosis = by_id["f1a0c002-0004-4000-8000-000000000006"]
+    sarcoidosis = by_id["f1a0c002-0004-4000-8000-000000000007"]
 
     assert "viabilidad" in ischemic["name"].lower()
     assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
@@ -828,6 +829,13 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "no cuantificar porcentaje de lge" in amyloidosis["sections"][1]["placeholder"].lower()
     assert "no distingue de forma definitiva al de attr" in amyloidosis["sections"][2]["placeholder"].lower()
     assert "cadenas ligeras libres" in amyloidosis["sections"][3]["placeholder"].lower()
+    assert "sarcoidosis cardíaca" in sarcoidosis["name"].lower()
+    sarcoid_text = " ".join(s["placeholder"] for s in sarcoidosis["sections"]).lower()
+    assert "septo basal" in sarcoid_text and "pared libre vd" in sarcoid_text
+    assert "no imponer umbral cuantitativo universal" in sarcoidosis["sections"][1]["placeholder"].lower()
+    assert "lGE es inespecífico".lower() in sarcoidosis["sections"][2]["placeholder"].lower()
+    assert "ausencia de lge no excluye" in sarcoidosis["sections"][2]["placeholder"].lower()
+    assert "fdg-pet cardíaco" in sarcoidosis["sections"][3]["placeholder"].lower()
     assert "miocardiopatía hipertrófica" in hcm["name"].lower()
     hcm_text = " ".join(s["placeholder"] for s in hcm["sections"]).lower()
     assert "espesor máximo telediastólico por segmento" in hcm_text
