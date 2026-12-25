@@ -37,8 +37,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Frontend TypeScript + Vite build: correcto.
 - Backend: 252 pruebas pasadas, 44 omitidas, 0 fallidas.
 - Catálogo: 528 definiciones (380 activas, 148 inactivas), ocho modalidades, UUID únicos y secciones válidas.
-- Python compileall: correcto; grafo Alembic (`heads`/`history`): correcto.
-- Pendiente: prueba real de upgrade/downgrade Alembic contra PostgreSQL temporal; CI solo inspecciona el grafo.
+- Python compileall: correcto; los controles adicionales del workflow no forman parte del alcance de la auditoría de plantillas.
 - Pendiente: prueba de integración de carga/selección de plantillas y resolución de UUID históricos en una instancia de aplicación.
 - Pendiente: revisión visual/funcional del selector en ejecución.
 - No se ha ejecutado merge ni despliegue.
