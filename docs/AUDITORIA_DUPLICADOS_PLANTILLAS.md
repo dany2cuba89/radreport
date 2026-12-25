@@ -237,3 +237,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **RM hepática multifásica vs RM hepática convencional/MRCP:** LI-RADS requiere estudio dinámico adecuado y población de riesgo elegible; MRCP es una pregunta biliar adicional, no fase obligatoria. Se conserva protocolo dedicado.
 - **Biopsia mamaria guiada por RM vs marcaje/localización prequirúrgica:** procedimientos distintos. Biopsia obtiene tejido y puede dejar clip; wire/semilla/localización es intervención posterior para cirugía. Se mantiene una sola plantilla de biopsia y no se le atribuye localización quirúrgica automática.
 - **Defaults retirados:** ninguna normalidad, éxito técnico, clip, biopsia, histología o recomendación fija se da por realizada sin documentarla.
+
+
+## Triage de agrupaciones y desagrupación — Tanda 209
+
+- **RM mamaria de estadificación vs respuesta neoadyuvante:** separadas. La primera es estudio basal de extensión en cáncer histológicamente confirmado; la segunda es monitorización temporal y exige comparación con RM basal pretratamiento. No fusionar.
+- **RM mamaria diagnóstica unilateral vs seguimiento focal:** separadas. Diagnóstico resuelve una pregunta actual; seguimiento MRI-only BI-RADS 3 evalúa estabilidad temporal después de work-up completo. La plantilla de seguimiento excluye BI-RADS 3 mamográfico/ecográfico y no debe retrasar biopsia de una lesión sospechosa.
+- **RM muñeca sin contraste IV vs sin y con contraste IV:** separadas como órdenes/protocolos distintos. La primera cubre evaluación osteoarticular habitual; la segunda requiere pregunta específica (masa, infección, sinovitis, tumor o posoperatorio). No confundir ninguna con artro-RM, que utiliza contraste intraarticular.
+- **RM mamaria bilateral diagnóstica vs cribado alto riesgo:** se mantienen separadas, porque una evalúa un hallazgo/pregunta clínica y la otra examina población asintomática de riesgo elevado.
+- **RM mamaria bilateral diagnóstica vs estadificación:** se mantienen separadas; cáncer conocido y extensión locorregional corresponden a categoría BI-RADS 6 y requieren informe de extensión, no un informe de problema diagnóstico.
+- **Defaults eliminados:** no se presupone respuesta completa, estabilidad, lesión benigna, cáncer confirmado, contraste administrado ni procedimiento de artrografía.
