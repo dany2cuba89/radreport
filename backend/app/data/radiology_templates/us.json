@@ -2353,52 +2353,6 @@
     }
   },
   {
-    "name": "Eco-Doppler de Troncos Supraaórticos (Carótidas y Vertebrales)",
-    "modality": "US",
-    "id": "616e8add-6a03-4aa1-a8fe-6f2dece5cbaa",
-    "body_part": "VASCULAR",
-    "version": "1.0",
-    "description": "Evaluación dúplex extracraneal de carótidas, vertebrales y, cuando esté indicado, subclavias. La clasificación de estenosis debe usar criterios validados por el laboratorio y no umbrales genéricos incrustados en la plantilla.",
-    "sections": [
-      {
-        "id": "technique",
-        "label": "Técnica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Indicación clínica [ ]. Estudio bilateral con modo B, color y Doppler espectral; documentar carótidas comunes, bulbos, carótidas internas y externas, vertebrales y subclavias cuando proceda. Registrar ángulo Doppler, segmentos no visualizados, calidad y limitaciones. Criterios interpretativos [nombre/versión del laboratorio].",
-        "order": 0
-      },
-      {
-        "id": "findings",
-        "label": "Hallazgos",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Por lado y segmento: placa (localización, extensión, superficie y características ecográficas si evaluables); PSV y EDV de ICA y CCA, relación ICA/CCA si forma parte del criterio validado; espectro y aliasing. Describir oclusión, estenosis, stent, vertebral (dirección, patrón y velocidad) y subclavia si evaluadas. No usar grosor íntima-media aislado para graduar estenosis ni incluir rangos normales universales.",
-        "order": 1
-      },
-      {
-        "id": "impression",
-        "label": "Impresión Diagnóstica",
-        "required": true,
-        "default_text": "",
-        "placeholder": "Conclusión por vaso y lado: ausencia/presencia de placa, estenosis u oclusión y categoría según el criterio validado localmente, citando parámetros que sustentan la categoría. Describir vertebrales y subclavias. Si no es posible clasificar, declarar limitación en lugar de forzar un porcentaje.",
-        "order": 2
-      },
-      {
-        "id": "recommendations",
-        "label": "Recomendaciones",
-        "required": false,
-        "default_text": "",
-        "placeholder": "Correlacionar con síntomas y estudios previos. CTA/MRA u otra evaluación si el estudio es no diagnóstico o existe discordancia que pueda cambiar la conducta. No generar intervalos de seguimiento ni indicaciones de intervención automáticos.",
-        "order": 3
-      }
-    ],
-    "is_active": true,
-    "created_by": null,
-    "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
-  },
-  {
     "name": "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)",
     "modality": "US",
     "id": "ec84a895-f0d1-4ceb-bb37-3718b4faa763",
@@ -2693,19 +2647,19 @@
     }
   },
   {
-    "name": "Eco-Doppler Carotídeo / Vertebral (Intima-Media, Placas, Estenosis, Flujo)",
+    "name": "Eco-Doppler de Troncos Supraaórticos (Carótidas, Vertebrales y Subclavias)",
     "modality": "US",
     "id": "9d0ac14e-7ceb-450c-8d09-120976e097f0",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Eco-Doppler Carotídeo / Vertebral (Intima-Media, Placas, Estenosis, Flujo)",
+    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias cuando estén indicadas; clasificar estenosis con criterios IAC modificados 2023 si adoptados por el laboratorio, o con criterios locales escritos y validados.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Eco-Doppler bilateral de carótidas comunes, bulbos, carótidas internas/externas y vertebrales; Doppler color y espectral; ángulo de insonación ≤60°; documentar velocidades ICA PSV/EDV, CCA PSV y ratio ICA/CCA; placa y morfología.",
+        "placeholder": "Eco-Doppler bilateral con modo B, color y espectral de carótidas comunes, bulbos, internas/externas, vertebrales y subclavias cuando proceda. Ángulo de insonación ≤60°; documentar PSV/EDV de ICA y CCA, ratio ICA/CCA, placa/morfología, dirección de flujo vertebral y signos de robo subclavio. Registrar segmentos no visualizados, calidad y limitaciones.",
         "order": 0
       },
       {
@@ -2713,7 +2667,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "IMT solo si medida con técnica estandarizada. Placa: localización, espesor, composición/superficie. ICA: PSV/EDV, ratio ICA/CCA, aliasing, turbulencia y flujo distal; vertebrales: dirección y velocidad; subclavia si evaluada. Clasificar con criterios IAC 2023 y considerar el conjunto de placa, escala de grises y Doppler; registrar limitaciones, stent o endarterectomía.",
+        "placeholder": "Por lado/segmento: placa (localización, espesor, composición/superficie); ICA PSV/EDV, CCA PSV y ratio ICA/CCA; aliasing/turbulencia y flujo distal; vertebrales (dirección, patrón, velocidad); subclavias (velocidad, patrón y gradiente si medido). IMT solo con técnica estandarizada y no para graduar estenosis. Si se utiliza IAC 2023: ≥50% suele requerir PSV ≥180 cm/s o PSV 125–180 con ratio ≥2 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, integrando escala de grises y espectro. Registrar stent/endarterectomía y limitaciones.",
         "order": 1
       },
       {
@@ -2721,7 +2675,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Eco-Doppler carotídeo: [sin estenosis hemodinámicamente significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], lado y segmento. Para 50–69%, considerar PSV 180–230 cm/s o PSV 125–180 con ratio ICA/CCA ≥2,0 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, con correlación morfológica.",
+        "placeholder": "Conclusión por vaso/lado: [sin estenosis hemodinámicamente significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], con categoría según criterios escritos y validados del laboratorio [IAC modificados 2023 si adoptados / criterio local]. Citar parámetros que sustentan la categoría; describir vertebrales y subclavias. Si hay discordancia, declarar limitación en lugar de forzar porcentaje.",
         "order": 2
       },
       {
@@ -2729,7 +2683,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Aplicar criterios validados por laboratorio y técnica; documentar discrepancias entre velocidades, placa y espectro. No usar PSV aislada ni criterios SRU antiguos sin actualización; CTA/MRA si discordancia o planificación.",
+        "placeholder": "Correlacionar con síntomas y estudios previos. CTA/MRA si estudio no diagnóstico o discordancia que pueda cambiar conducta. No usar PSV aislada, IMT aislado ni criterios SRU antiguos sin validación local; no generar intervalos de seguimiento/intervención automáticos.",
         "order": 3
       }
     ],
@@ -2737,24 +2691,7 @@
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Eco-Doppler bilateral de carótidas comunes, bulbos, carótidas internas/externas y vertebrales; Doppler color y espectral; ángulo de insonación ≤60°; documentar velocidades ICA PSV/EDV, CCA PSV y ratio ICA/CCA; placa y morfología."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "IMT solo si medida con técnica estandarizada. Placa: localización, espesor, composición/superficie. ICA: PSV/EDV, ratio ICA/CCA, aliasing, turbulencia y flujo distal; vertebrales: dirección y velocidad; subclavia si evaluada. Clasificar con criterios IAC 2023 y considerar el conjunto de placa, escala de grises y Doppler; registrar limitaciones, stent o endarterectomía."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Eco-Doppler carotídeo: [sin estenosis hemodinámicamente significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], lado y segmento. Para 50–69%, considerar PSV 180–230 cm/s o PSV 125–180 con ratio ICA/CCA ≥2,0 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, con correlación morfológica."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Aplicar criterios validados por laboratorio y técnica; documentar discrepancias entre velocidades, placa y espectro. No usar PSV aislada ni criterios SRU antiguos sin actualización; CTA/MRA si discordancia o planificación."
-      }
-    }
+    "defaults": {}
   },
   {
     "name": "Eco-Doppler Arterial de Miembros Inferiores (Enfermedad Arterial Periférica)",
