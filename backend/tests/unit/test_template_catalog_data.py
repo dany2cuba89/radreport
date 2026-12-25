@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 561
-    assert len(ids) == len(set(ids)) == 561
+    assert len(records) == 563
+    assert len(ids) == len(set(ids)) == 563
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,7 +53,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 406
+    assert len(active) == 408
     assert len(inactive) == 155
     assert len(active) + len(inactive) == len(records)
 
@@ -229,6 +229,23 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_107_separates_transcranial_doppler_indications():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
+    general = by_id["ec84a895-f0d1-4ceb-bb37-3718b4faa763"]
+    vasospasm = by_id["d890fa99-e3ab-431c-ae38-e4cd8566b349"]
+    shunt = by_id["f1a0c006-0001-4000-8000-000000000006"]
+    sickle = by_id["f1a0c006-0001-4000-8000-000000000007"]
+
+    assert general["name"] == "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)"
+    assert "vasoespasmo" in vasospasm["name"].lower() and "hsa" in vasospasm["name"].lower()
+    assert "microburbujas" in shunt["name"].lower()
+    assert "drepanocitosis" in sickle["name"].lower()
+    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
+    assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
+    assert "no identifica por sí solo su localización anatómica" in shunt["sections"][1]["placeholder"].lower()
+    assert all(not (section["default_text"] or "").strip() for item in (general, vasospasm, shunt, sickle) for section in item["sections"])
+
 
 def test_tanda_106_retires_generic_pelvic_oncology_ct_and_clarifies_single_phase_protocol():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
