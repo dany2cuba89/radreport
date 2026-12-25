@@ -1695,3 +1695,28 @@ def test_tanda_166_forearm_tmj_hip_calcaneus_and_vcug_protocol_limits():
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+
+
+def test_tanda_167_clavicle_elbow_contrast_enema_and_scoliosis_limits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    clavicle = by_id["a83bd84f-ce0e-46e1-86c9-54a17ddbc38c"]
+    elbow = by_id["deee4639-7a1f-49cc-97fe-f8cf9e3ca139"]
+    single = by_id["e9a123ef-5120-406b-bb9b-d587d5fb6481"]
+    double = by_id["391952be-6cd5-41cf-ba9a-2328f75770ee"]
+    scoliosis = by_id["50db81bc-5a0b-4bc2-ad0d-0d93ad4cd9f1"]
+    assert "15–30°" in clavicle["sections"][0]["placeholder"]
+    assert "desplazamiento posterior" in clavicle["sections"][2]["placeholder"].lower()
+    assert "10–14 días" in elbow["sections"][3]["placeholder"]
+    assert "línea humeral anterior" in elbow["sections"][1]["placeholder"].lower()
+    assert "15–25% p/v" in single["sections"][0]["placeholder"]
+    assert "obstrucción/volvulus" in single["sections"][0]["placeholder"].lower()
+    assert "80% p/v" in double["sections"][0]["placeholder"]
+    assert "megacolon tóxico" in double["sections"][0]["placeholder"].lower()
+    assert "no es intercambiable" in double["description"].lower()
+    assert "unión craneocervical hasta fémures proximales" in scoliosis["sections"][0]["placeholder"].lower()
+    assert "no más frecuente que cada seis meses" in scoliosis["sections"][3]["placeholder"].lower()
+    for item in (clavicle, elbow, single, double, scoliosis):
+        assert item["is_active"]
+        assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
+        assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
