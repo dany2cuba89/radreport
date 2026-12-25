@@ -138,3 +138,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **TC tórax contrastada vs CTPA:** no duplicadas. La fase venosa no excluye TEP; CTPA temporiza el bolo al árbol pulmonar.
 - **CTA pelvis/ilíacas vs CTA aortoilíaca-femoropoplítea/runoff:** el solapamiento proximal no autoriza conclusiones sobre muslos, vasos tibiales o pedal si no están cubiertos.
 - **CTA mesentérica vs CTA renal:** territorios y pregunta clínica diferentes; no agregar arterias renales como evaluación rutinaria en CTA mesentérica ni inferir normalidad de vasos fuera de cobertura.
+
+## Triage de duplicados — Tanda 198
+
+- **CBCT dentoalveolar implantológico vs endodóntico:** comparten plataforma CBCT, pero pregunta, FOV y resolución pueden diferir; la primera mide reborde y relaciones neurovasculares para sitio implantario, la segunda se centra en pieza/raíces y enfermedad periapical/fractura. Mantenerlos como subindicaciones diferenciables; no imponer medidas implantológicas a endodoncia.
+- **CBCT dento-sinusal vs CT de senos paranasales:** no duplicadas. CBCT dento-sinusal evalúa hueso y relación odontógena en FOV focal; CT maxilofacial/senos evalúa anatomía sinonasal global y planificación ORL, con mejor caracterización que CBCT de extensión extrasinusal/tejidos blandos.
+- **CBCT ATM vs MRI ATM:** no duplicadas. CBCT caracteriza hueso; MRI evalúa disco, derrame, sinovitis y tejidos blandos.
+- **CTA renal vs CTA mesentérica:** no duplicadas. La renal se temporiza para arterias renales y pregunta renovascular; la mesentérica combina fase arterial/portal para vasos y realce intestinal.
+- **CTV intracraneal vs CTA cerebral:** no duplicadas. CTV se temporiza para senos/venas; CTA para arterias. Una fase arterial no sustituye venografía y viceversa.
