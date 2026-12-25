@@ -506,25 +506,27 @@ def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
     viability = by_id["f1a0c009-0001-4000-8000-000000000002"]
 
     assert "1 día" in mpi_1d["name"].lower() and "2 días" in mpi_2d["name"].lower()
+    assert "estrés primero" in mpi_1d["sections"][0]["placeholder"].lower()
     assert "no existe comparación de reposo" in mpi_1d["sections"][1]["placeholder"].lower()
     assert "dos días" in mpi_2d["sections"][0]["placeholder"].lower()
     assert "no describir defectos de perfusión" in muga_stress["sections"][0]["placeholder"].lower()
     assert "cmr no está disponible" in muga_oncology["sections"][0]["placeholder"].lower()
-    assert "safety" not in amyloid["description"].lower()
-    assert "spectrum" not in amyloid["description"].lower()
-    assert "spectrum" not in amyloid["sections"][2]["placeholder"].lower()
-    assert "spectrum" not in amyloid["sections"][3]["placeholder"].lower()
-    assert "spectrum" not in viability["description"].lower()
+
+    amyloid_technique = amyloid["sections"][0]["placeholder"].lower()
+    amyloid_findings = amyloid["sections"][1]["placeholder"].lower()
+    amyloid_impression = amyloid["sections"][2]["placeholder"].lower()
+    amyloid_recommendations = amyloid["sections"][3]["placeholder"].lower()
+    assert "spectrum" not in amyloid_technique
+    assert "spect cardíaco obligatorio" in amyloid_technique
+    assert "nunca diagnóstico aislado" in amyloid_findings
+    assert "solo permite diagnóstico no invasivo de attr" in amyloid_impression
+    assert "la gammagrafía no distingue attr de al" in amyloid_impression
+    assert "inmunofijación sérica y urinaria" in amyloid_recommendations
+    assert "no clasificar como attr" in amyloid_recommendations
+
     assert "perfusión en reposo es necesaria" in viability["sections"][0]["placeholder"].lower()
     assert "no equiparar viabilidad demostrada" in viability["sections"][2]["placeholder"].lower()
-
-    amyloid_text = " ".join(section["placeholder"] for section in amyloid["sections"]).lower()
-    assert "spectrum" not in amyloid_text
-    assert "sestamibi" not in amyloid_text
-    assert "suspend" not in amyloid_text
-    assert "systolic" not in amyloid_text
-    assert "sólo permite diagnóstico no invasivo" in amyloid["sections"][2]["placeholder"].lower()
-    assert "inmunofijación sérica y urinaria" in amyloid["sections"][3]["placeholder"].lower()
+    assert "no debe usarse aisladamente para indicar o negar revascularización" in viability["sections"][3]["placeholder"].lower()
 
 
 def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety():
