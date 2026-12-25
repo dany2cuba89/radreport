@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global (24-12-2026, tras Tanda 91):** el inventario contiene 543 UUID; los 528 UUID iniciales, cinco UUID de Tanda 89, seis UUID de Tanda 90 y cuatro UUID de Tanda 91 tienen revisión individual documentada. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
+**Estado global (24-12-2026, tras Tanda 98):** el inventario contiene 545 UUID; 545 UUID tienen revisión individual documentada, incluidas las dos nuevas plantillas de órbitas de Tanda 98. No quedan UUID pendientes de revisión individual documentada. Esto no equivale a certificación clínica, validación prospectiva ni aprobación institucional. La auditoría sigue siendo documental y no equivale a certificación clínica, validación prospectiva ni aprobación institucional.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -2667,3 +2667,27 @@ La pasada posterior a Tanda 96 identificó tres afirmaciones residuales que pod�
 
 Se añade una prueba que protege los tres UUID contra estas extrapolaciones.
 
+
+
+## Tanda 98 — separación de TC maxilofacial y TC de órbitas
+
+La revisión de identidad del procedimiento detectó que dos plantillas CT mezclaban campos anatómicos y preguntas clínicas que deben seleccionarse de forma independiente: una para trauma óseo y otra para infección/masa. Se separaron los protocolos de macizo facial y órbitas tanto en adquisición sin contraste para trauma como en adquisición contrastada para infección/inflamación o masa.
+
+### Plantillas resultantes
+
+- `39006ba9-430a-4231-bf07-73255a8b3ab9` — TC maxilofacial sin contraste: trauma/fractura; cobertura facial, huesos nasales, maxilares, cigomas y mandíbula, con órbitas descritas solo si están incluidas.
+- `f1a0c003-0001-4000-8000-000000000003` — TC de órbitas sin contraste: trauma orbitario/cuerpo extraño; campo orbitario dedicado y evaluación de paredes, globo, músculos, grasa, hematoma y cuerpos extraños radiopacos.
+- `a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1` — TC maxilofacial con contraste: infección, colección o masa facial/dental; no se usa como protocolo inicial de trauma óseo.
+- `f1a0c003-0001-4000-8000-000000000004` — TC de órbitas con contraste: celulitis, absceso, inflamación o masa orbitaria; extensión extracampo requiere protocolo maxilofacial específico.
+
+### Fuentes externas cotejadas
+
+1. **ACR Appropriateness Criteria — Imaging of Facial Trauma Following Primary Survey.** Recomienda TC maxilofacial sin contraste para lesiones faciales sospechadas y delimita el campo según región y mecanismo. https://acsearch.acr.org/docs/3179912/Narrative/
+2. **ACR Appropriateness Criteria — Vision Loss (New 2025).** Para trauma orbitario, distingue TC de órbitas sin contraste y TC maxilofacial sin contraste según sospecha de lesión limitada a órbita o lesiones faciales adicionales. Para infección/inflamación, respalda TC de órbitas con contraste o TC maxilofacial con contraste según la extensión probable; son alternativas cuyo campo debe cubrir el proceso. https://acsearch.acr.org/docs/3196640/Narrative/
+3. **ACR Appropriateness Criteria — Orbits, Vision and Visual Loss.** La TC orbitaria con contraste es apropiada ante sospecha de celulitis orbitaria; la TC maxilofacial contrastada se elige cuando el foco o la extensión pueden superar el campo orbitario. https://acsearch.acr.org/docs/69486/Narrative/
+
+### Pruebas añadidas
+
+Se protege la separación de los cuatro protocolos, el uso de contraste según indicación, la delimitación del campo y la ausencia de contenido precargado como hallazgo normal.
+
+**Límites:** las fuentes ACR orientan la selección del protocolo por escenario clínico; no constituyen una indicación automática para todos los pacientes. La plantilla debe describir solo lo adquirido y evaluable.
