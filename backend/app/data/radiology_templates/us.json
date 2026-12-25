@@ -4368,14 +4368,14 @@
     "id": "d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6",
     "body_part": "CIRCULACIÓN INTRACRANEAL",
     "version": "1.0",
-    "description": "Estudio contrastado transcraneal para detectar y graduar funcionalmente un shunt derecha-izquierda mediante microburbujas, en reposo y con maniobra provocadora. No localiza anatómicamente el defecto ni diagnostica por sí solo PFO.",
+    "description": "TCD contrastado para detectar y cuantificar shunt derecha-izquierda funcional mediante microburbujas en reposo y durante Valsalva. Detecta paso de microburbujas a circulación arterial cerebral, pero no localiza el defecto ni diagnostica anatómicamente PFO; distinto de monitorización MES espontáneas.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ictus criptogénico / sospecha de shunt / otra]. Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; contraste agitado [preparación/protocolo]; vía y sitio de inyección [ ]; inyecciones en reposo y durante Valsalva [número]; duración del registro tras cada bolo [ ]; calidad/eficacia de Valsalva [adecuada/no adecuada] y tiempo; repeticiones [ ]; documentar limitaciones técnicas.",
+        "placeholder": "Indicación [ictus criptogénico / sospecha de shunt / otra]. Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; medio de contraste agitado autorizado/preparación [ ]; vía y sitio de inyección [ ]; inyecciones en reposo y con Valsalva [número y secuencia]; registro tras cada bolo [duración]; eficacia de Valsalva [adecuada/no] y momento de liberación [ ]; repeticiones [ ]; documentar opacificación venosa, movimiento/artefactos, calidad de ventana y limitaciones. Diferenciar de protocolo MES sin contraste.",
         "order": 0
       },
       {
@@ -4383,7 +4383,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Señales de alta intensidad (HITS) tras inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia/patrón temporal; patrón en cortina [sí/no]; reproducibilidad y grado según escala validada [nombre/versión]. Documentar calidad de opacificación de circulación venosa y eficacia de maniobra. Si no aparecen señales, aclarar si la prueba fue técnicamente adecuada. TCD detecta shunt, pero no localiza por sí solo origen intracardíaco vs intrapulmonar.",
+        "placeholder": "HITS tras cada inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia/patrón temporal; patrón en cortina [sí/no]; reproducibilidad y grado según escala validada [nombre/versión, p. ej. Spencer si utilizada]. Documentar opacificación adecuada, eficacia de Valsalva y número de intentos. Si negativo, aclarar si técnica/maniobra fueron adecuadas. TCD demuestra shunt funcional, pero no diferencia por sí solo origen intracardíaco de intrapulmonar.",
         "order": 1
       },
       {
@@ -4391,7 +4391,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Prueba de shunt derecha-izquierda: [negativa / positiva de bajo grado / moderada / alta carga / no concluyente], según escala y protocolo [ ]; condiciones de provocación [reposo/Valsalva]. No diagnosticar PFO anatómico ni atribuir origen intracardíaco/intrapulmonar por TCD aislado.",
+        "placeholder": "Prueba de shunt derecha-izquierda [negativa / positiva de bajo grado / moderada / alta carga / no concluyente], según escala/protocolo [ ], en [reposo/Valsalva]. Adecuación técnica [ ]. No diagnosticar PFO anatómico ni atribuir origen intracardíaco/intrapulmonar por TCD aislado.",
         "order": 2
       },
       {
@@ -4399,33 +4399,16 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con ecocardiografía contrastada/TEE si se requiere localización anatómica o evaluación de PFO. Un resultado negativo solo es interpretable si inyección, ventana y maniobra fueron adecuados; no recomendar cierre solo por TCD positivo.",
+        "placeholder": "Correlacionar con ecocardiografía contrastada (TTE/TEE) si se requiere localización anatómica o evaluación de PFO y anatomía septal. Un resultado negativo solo es interpretable si ventana, inyección/opacificación y Valsalva fueron adecuados. No recomendar cierre de PFO solo por TCD positivo; decisión requiere evaluación clínica y anatómica multidisciplinaria.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "curated_clinical_audit",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Vaso monitorizado [ACM derecha/izquierda/bilateral]; profundidad [ ]; ventana [ ]; contraste agitado [preparación/volumen]; vía [ ]; inyecciones [número]; maniobra de Valsalva [adecuada/no adecuada] y tiempo; reposo/Valsalva; monitorización [segundos/minutos]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Señales de alta intensidad (HITS) tras inyección: número en reposo [ ]; número tras Valsalva [ ]; latencia; patrón en cortina [sí/no]; reproducibilidad; calidad de Valsalva y limitaciones. Aplicar escala de cuantificación validada localmente si se utiliza. TCD detecta shunt, pero no localiza por sí solo origen intracardíaco vs intrapulmonar."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Prueba de shunt derecha-izquierda: [negativa / positiva de bajo grado / moderada / alta carga], según escala y protocolo [ ]; condiciones de provocación [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con ecocardiografía con burbujas/TEE si se requiere localización anatómica o evaluación de PFO. No diagnosticar PFO anatómico ni recomendar cierre solo por TCD positivo."
-      }
-    }
+    "defaults": {}
   },
   {
     "name": "Ecografía de Implantes Mamarios (Integridad / Complicaciones)",
@@ -4433,14 +4416,14 @@
     "id": "e8f90123-4567-4c89-9d01-f2a3b4c5d6e7",
     "body_part": "MAMA / IMPLANTES",
     "version": "1.0",
-    "description": "Evaluación ecográfica de implantes mamarios por sospecha clínica de complicación; no es cribado universal de implantes asintomáticos.",
+    "description": "Ecografía de implantes mamarios para sospecha de ruptura/complicación, evaluación de adenopatía con silicona o seroma/masa capsular. También puede realizarse como vigilancia de integridad de implantes de silicona según recomendaciones FDA/ACR; no sustituye cribado de cáncer de mama.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tipo de implante [silicona/salino], fecha y lado [ ]; síntomas [dolor/deformidad/aumento de volumen/masa]; motivo [sospecha de ruptura/seroma/complicación/adenopatía]; transductor de alta frecuencia; comparación previa [ ].",
+        "placeholder": "Tipo de implante [silicona/salino], fabricante/superficie [si disponible], fecha, lado y plano [subglandular/subpectoral]; indicación [síntomas/complicación/adenopatía/vigilancia de integridad]; síntomas y duración [ ]; cirugía/revisión previa [ ]; comparación [ ]. Sonda lineal alta frecuencia; evaluar implante completo, cápsula, tejido mamario y regiones axilares según indicación. Para vigilancia de silicona asintomática, registrar años desde colocación y estudio previo; FDA/ACR recomiendan primera US o MRI sin contraste a 5–6 años y luego cada 2–3 años. No sustituye mamografía/cribado de cáncer.",
         "order": 0
       },
       {
@@ -4448,7 +4431,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Implante y cápsula: contorno, pliegues, líquido periprotésico, signos ecográficos de ruptura intracapsular/extracapsular cuando visibles; silicona libre/granulomas; colección; masa capsular; ganglios axilares/silicona. Describir limitaciones por sombra, localización retropectoral y tipo de implante.",
+        "placeholder": "Por lado: tipo/posición del implante, contorno, pliegues radiales [ ], cápsula, líquido periprotésico/seroma [volumen/loculación], signos de ruptura intracapsular (p. ej. signo de escalera) o extracapsular (silicona fuera de cápsula/ruido de nieve) cuando visibles; silicona libre/granulomas y ganglios axilares [ ]. Masa capsular o parenquimatosa [localización/tamaño/vascularidad]. Adenopatías [morfología/corteza/hilio/silicona]. Diferenciar pliegues radiales normales de ruptura. Limitaciones por sombra, localización retropectoral y tipo de implante.",
         "order": 1
       },
       {
@@ -4456,7 +4439,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía de implante: [sin complicación demostrada / sospecha de ruptura / seroma / masa capsular / silicona extracapsular / estudio limitado].",
+        "placeholder": "Implante [sin complicación ecográfica demostrada / signos sospechosos de ruptura intracapsular/extracapsular / seroma / masa capsular / silicona extracapsular o adenopatía / estudio limitado], lado [ ]. Describir hallazgos y limitaciones. Ecografía no excluye todas las rupturas intracapsulares ni diagnostica BIA-ALCL.",
         "order": 2
       },
       {
@@ -4464,32 +4447,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En sospecha de ruptura intracapsular de implante de silicona, MRI sin contraste suele ser la prueba más apropiada; la selección de US/MRI depende de tipo de implante, edad y escenario ACR. Si seroma tardío o masa capsular, evaluación especializada y aspiración/citología según protocolo. No usar US como cribado universal de asintomáticas.",
+        "placeholder": "Sospecha de ruptura de silicona sintomática o ecografía equívoca: MRI sin contraste suele ser apropiada; para vigilancia asintomática de silicona, US o MRI sin contraste a 5–6 años y luego cada 2–3 años (FDA/ACR), según contexto. Implantes salinos asintomáticos no requieren vigilancia por imagen rutinaria; ruptura suele ser clínicamente evidente. Seroma tardío (especialmente >1 año), masa o adenopatía: valorar BIA-ALCL y derivar; aspiración/citología del líquido y evaluación capsular con CD30/ALK según protocolo especializado. No confundir con cribado mamario.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Tipo de implante [silicona/salino], fecha y lado [ ]; síntomas [dolor/deformidad/aumento de volumen/masa]; motivo [sospecha de ruptura/seroma/complicación/adenopatía]; transductor de alta frecuencia; comparación previa [ ]."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Implante y cápsula: contorno, pliegues, líquido periprotésico, signos ecográficos de ruptura intracapsular/extracapsular cuando visibles; silicona libre/granulomas; colección; masa capsular; ganglios axilares/silicona. Describir limitaciones por sombra, localización retropectoral y tipo de implante."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía de implante: [sin complicación demostrada / sospecha de ruptura / seroma / masa capsular / silicona extracapsular / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "En sospecha de ruptura intracapsular de implante de silicona, MRI sin contraste suele ser la prueba más apropiada; la selección de US/MRI depende de tipo de implante, edad y escenario ACR. Si seroma tardío o masa capsular, evaluación especializada y aspiración/citología según protocolo. No usar US como cribado universal de asintomáticas."
-      }
-    },
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {},
     "content_source": "curated_clinical_audit"
   },
   {
@@ -4498,7 +4464,7 @@
     "id": "a1d4f6c8-2b30-4e91-8a72-5c6d7e8f9012",
     "body_part": "PARTES BLANDAS",
     "version": "1.0",
-    "description": "Evaluación dirigida de colección superficial o profunda y su extensión; no equivale a una ecografía genérica de masa.",
+    "description": "Ecografía focal de tejidos blandos para diferenciar celulitis/flegmón de colección organizada y documentar absceso probable, extensión y relaciones anatómicas. No determina agente infeccioso ni sustituye valoración clínica.",
     "sections": [
       {
         "id": "technique",
@@ -4513,7 +4479,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Colección en [sitio/plano], dimensiones [ ] x [ ] x [ ] mm, forma y límites [ ], contenido [anecoico/ecos internos/detritos], tabiques [ ], pared [ ], compresibilidad [ ], extensión/tractos [ ], hiperemia periférica [ ] y vascularidad interna [ ]. Tejido celular subcutáneo/músculo adyacente [ ]. Relación con vasos, nervios, articulación o prótesis [ ]. Limitaciones [ ].",
+        "placeholder": "Piel/tejido celular subcutáneo [engrosamiento, edema/cobblestoning, hiperemia]; flegmón [área mal delimitada/heterogénea e hiperémica]; colección focal [sitio/plano, tres dimensiones, forma/límites, contenido/detritos, tabiques, pared, refuerzo posterior, compresibilidad y movimiento interno]; Doppler [ausencia de flujo central/pared hiperémica]; gas [ ]; tractos/fístulas [ ]; extensión a fascia/músculo/espacio profundo [ ]; relación con vasos/nervios/tendones/articulación/prótesis [ ]. Si componente vascular, descartar pseudoaneurisma. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -4521,7 +4487,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colección en [región/lado] con características ecográficas [ ], compatible con [colección/absceso en contexto clínico] / indeterminada. Extensión y estructuras vecinas [ ]. La ecografía no determina por sí sola el agente ni confirma etiología infecciosa.",
+        "placeholder": "Hallazgos [celulitis/flegmón sin colección organizada / colección compatible con absceso en contexto clínico / indeterminados] en [región/lado], dimensiones y plano [ ], extensión [ ], estructuras vecinas [ ]. Ecografía no confirma por sí sola etiología infecciosa; considerar diferencial con hematoma, ganglio, quiste o lesión vascular.",
         "order": 2
       },
       {
@@ -4529,14 +4495,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración, datos clínicos y laboratorio. Si se plantea drenaje, la selección de acceso y la seguridad deben valorarse por el equipo tratante; no emitir indicación terapéutica automática.",
+        "placeholder": "Correlacionar con exploración, laboratorio y evolución. Si se plantea drenaje, documentar ventana segura y relación con vasos/nervios/tendones; decisión corresponde al equipo tratante. Si sospecha de infección necrotizante, extensión profunda o gas, no retrasar valoración urgente/imagen adicional por una ecografía superficial. No indicar drenaje/antibiótico automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía de Hematoma de Partes Blandas",
@@ -4559,7 +4526,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Alteración/colección en [plano], dimensiones [ ] x [ ] x [ ] mm, ecogenicidad y arquitectura interna [ ], niveles líquido-líquido [ ], márgenes [ ], compresibilidad [ ], relación con fascia/músculo/tendón y estructuras neurovasculares [ ]. Señal Doppler interna/periférica [ ]. Comparación con estudio previo [ ] y limitaciones [ ]. Si hay componente sólido o vascularidad interna, describirlo sin asumir que corresponde a hematoma organizado.",
+        "placeholder": "Colección en [plano], dimensiones [ ] x [ ] x [ ] mm, ecogenicidad/arquitectura interna según fase [ ], niveles líquido-líquido [ ], márgenes [ ], compresibilidad [ ], relación con fascia/músculo/tendón/estructuras neurovasculares [ ]. Doppler interno [ausente/presente] y periférico [ ]; si hay flujo interno, evaluar pseudoaneurisma/lesión vascular o masa sólida antes de atribuir a hematoma. Evolución temporal y comparación [ ]. Cambios de organización, licuefacción o retracción [ ]. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -4567,7 +4534,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos compatibles con [hematoma en evolución / colección hemática probable / lesión indeterminada] en [región/lado], con extensión [ ]. Señalar rasgos atípicos o limitaciones que impiden caracterización concluyente.",
+        "placeholder": "Hallazgos [compatibles con hematoma en evolución / colección hemática probable / indeterminada] en [región/lado], extensión [ ]. Fase temporal estimada solo en términos descriptivos [ ], sin datar por ecogenicidad aislada. Rasgos atípicos/flujo interno [ ] que requieren descartar lesión vascular o masa.",
         "order": 2
       },
       {
@@ -4575,14 +4542,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con mecanismo y evolución temporal. Si la lesión aumenta, persiste o presenta componente sólido/vascular o discordancia clínica, considerar caracterización adicional y valoración especializada; no asignar intervalo universal.",
+        "placeholder": "Correlacionar con mecanismo, fecha, anticoagulación y evolución. Si aumenta, persiste, presenta flujo interno/componente sólido o discordancia clínica, considerar evaluación vascular/MRI/TC y valoración especializada. Ante sospecha de pseudoaneurisma, realizar Doppler espectral dirigido y no comprimir ni puncionar hasta excluirlo. No asignar intervalo universal.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía para Detección y Localización de Cuerpo Extraño",
@@ -4597,7 +4565,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía del punto de entrada/dolor en [región/lado] con transductor lineal de alta frecuencia, abundante gel y mínima presión; usar menor frecuencia si el objeto es profundo. Barrido en planos longitudinal y transversal, Doppler para estructuras vasculares y evaluación de tejidos circundantes. Registrar orientación del objeto y referencias cutáneas.",
+        "placeholder": "Punto de entrada/dolor [región/lado], mecanismo/material sospechado [madera/metal/vidrio/plástico/espina/otro], fecha [ ], intento de extracción [ ]. Transductor lineal de alta frecuencia, abundante gel/standoff y mínima presión; menor frecuencia si profundo. Barrido en planos longitudinal y transversal, siguiendo el trayecto de entrada. Doppler para vasos y evaluación de tejidos circundantes; marcar piel sobre objeto y documentar orientación/posición del miembro.",
         "order": 0
       },
       {
@@ -4605,7 +4573,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cuerpo extraño [identificado/no identificado] en [plano], a [ ] mm de la superficie cutánea, dimensiones [ ] mm, orientación [ ], ecogenicidad [ ], sombra acústica posterior/artefacto en cola de cometa [ ], reacción inflamatoria/tejido de granulación/colección adyacente [ ], relación con tendones, nervios, vasos, articulación y hueso [ ]. Número de fragmentos [ ] y limitaciones [ ].",
+        "placeholder": "Cuerpo extraño [identificado/no identificado] en [plano], profundidad desde piel [ ] mm, dimensiones [ ] mm, orientación/eje [ ], ecogenicidad [ ], sombra acústica posterior/reverberación/cola de cometa [ ], halo inflamatorio/granulación/colección [ ], hiperemia [ ]. Número de fragmentos [ ]. Relación/distancia a tendón, nervio, vaso, articulación y hueso [ ]. Marcas cutáneas de localización [ ]. Limitaciones por profundidad, gas, material o tamaño [ ].",
         "order": 1
       },
       {
@@ -4613,7 +4581,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo [compatible con cuerpo extraño / no se identifica cuerpo extraño ecográficamente] en [región/lado], con localización y relación anatómica descritas. La ausencia de visualización no excluye materiales pequeños, profundos o no detectables por ecografía.",
+        "placeholder": "Cuerpo extraño [identificado/no identificado ecográficamente] en [región/lado], profundidad [ ], dimensiones/orientación [ ], relación con estructuras nobles [ ], reacción local/colección [ ]. La no visualización no excluye materiales pequeños, profundos o con baja conspicuidad acústica.",
         "order": 2
       },
       {
@@ -4621,14 +4589,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si se requiere extracción, integrar localización y proximidad a estructuras nobles con evaluación clínica y planificación del procedimiento. No recomendar extracción automática ni asumir que todos los materiales son ecográficamente visibles.",
+        "placeholder": "Si se requiere extracción, integrar localización cutánea/profundidad/orientación y proximidad a estructuras nobles con planificación clínica. Considerar radiografía para material radiopaco y otras modalidades si persiste sospecha con US negativa. No recomendar extracción automática ni asumir que todos los materiales son ecográficamente visibles.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Dinámica de Hernia de Pared Abdominal o Región Inguinal",
