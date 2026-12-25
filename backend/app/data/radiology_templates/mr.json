@@ -485,32 +485,15 @@
     "id": "036d461f-e063-4b59-9619-caf09aacc9a3",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN Cerebral Simple (Rutina: T1, T2, FLAIR, DWI, GRE)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN cerebral sin contraste: localizadores sagitales, T1 sagital (5 mm), T2 axial, FLAIR axial, DWI/ADC axial (b 0-1000) y GRE o SWI axial; opción de T1 coronal; cobertura de cráneo a foramen magno en bobina de cráneo. Sin administración de gadolinio."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Parénquima sin restricción en difusión [no/sí, focos], lesiones T2/FLAIR de sustancia blanca profunda/periventricular [n] y localización [...], sin lesión expansiva [confirmado/no valorable] ni edema vasogénico. Ausencia de microhemorragias o hemosiderina en GRE/SWI [no/sí]. Ventrículos [simétricos, mm] sin hidrocefalia; cisternas basales y surcos [normales/amplios]. Fosa posterior, cerebelo, tronco y unión craneocervical [...]. Senos venosos con vacío de flujo [normal]; mastoides y senos [...]. Hipófisis y quiasma [...]. Línea media centrada [...]; artefactos por movimiento [...]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN cerebral sin contraste sin lesión aguda ni signo de sangrado [confirmado/no valorable]; leucoaraiosis Fazekas [grado] y atrofia cortical [leve/moderada] acorde a edad; sin lesión ocupante [confirmado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Repetir con contraste si nueva focalidad o sospecha de lesión captante; control con RMN en 6-12 meses si síntomas progresivos; correlación clínica neurológica."
-      }
-    },
+    "description": "RM cerebral estructural de rutina sin contraste IV para evaluación general del encéfalo. La selección de secuencias y cobertura debe responder a la indicación; no sustituye protocolos dedicados de epilepsia, desmielinización, tumor, pares craneales, órbitas, angiografía o venografía.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN cerebral sin contraste: localizadores sagitales, T1 sagital (5 mm), T2 axial, FLAIR axial, DWI/ADC axial (b 0-1000) y GRE o SWI axial; opción de T1 coronal; cobertura de cráneo a foramen magno en bobina de cráneo. Sin administración de gadolinio.",
+        "placeholder": "RM cerebral sin contraste IV con bobina de cráneo y cobertura definida por la indicación. Protocolo habitual: T1 (preferiblemente 3D isotrópico cuando disponible), T2, FLAIR, DWI/ADC y GRE o SWI; planos axial y sagital con reformateos según necesidad. Registrar campo, secuencias, cobertura, calidad y artefactos. No imponer grosor, b-value ni secuencias opcionales como universales. No se administra gadolinio en el protocolo rutinario; si la pregunta requiere caracterización de lesión, infección, inflamación o neoplasia, seleccionar estudio con contraste apropiado.",
         "order": 0
       },
       {
@@ -518,7 +501,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima sin restricción en difusión [no/sí, focos], lesiones T2/FLAIR de sustancia blanca profunda/periventricular [n] y localización [...], sin lesión expansiva [confirmado/no valorable] ni edema vasogénico. Ausencia de microhemorragias o hemosiderina en GRE/SWI [no/sí]. Ventrículos [simétricos, mm] sin hidrocefalia; cisternas basales y surcos [normales/amplios]. Fosa posterior, cerebelo, tronco y unión craneocervical [...]. Senos venosos con vacío de flujo [normal]; mastoides y senos [...]. Hipófisis y quiasma [...]. Línea media centrada [...]; artefactos por movimiento [...].",
+        "placeholder": "Describir simetría y señal del parénquima supra e infratentorial; lesiones focales T1/T2/FLAIR con localización y dimensiones; difusión/ADC y susceptibilidad solo según secuencias adquiridas. Valorar efecto de masa, edema, línea media, sistema ventricular, cisternas y espacios extraaxiales. Describir silla turca, órbitas, senos paranasales, mastoides, calota y unión craneocervical solo si incluidos y evaluables. Cuantificar atrofia o carga de sustancia blanca solo si es pertinente y con escala explícita. No declarar normalidad de estructuras no cubiertas ni ausencia de realce en un estudio sin contraste.",
         "order": 1
       },
       {
@@ -526,7 +509,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN cerebral sin contraste sin lesión aguda ni signo de sangrado [confirmado/no valorable]; leucoaraiosis Fazekas [grado] y atrofia cortical [leve/moderada] acorde a edad; sin lesión ocupante [confirmado].",
+        "placeholder": "Responder a la indicación clínica con los hallazgos relevantes [ ]; localización, extensión y complicaciones [ ]; diagnóstico diferencial si procede [ ]; limitaciones técnicas [ ]. Diferenciar hallazgos agudos de crónicos cuando sea posible. No usar una frase genérica de «RM normal» si existen hallazgos o limitaciones.",
         "order": 2
       },
       {
@@ -534,7 +517,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Repetir con contraste si nueva focalidad o sospecha de lesión captante; control con RMN en 6-12 meses si síntomas progresivos; correlación clínica neurológica.",
+        "placeholder": "Recomendar contraste, secuencias dedicadas o imagen vascular únicamente si un hallazgo o la pregunta clínica lo justifican. No imponer controles de 6–12 meses ni repetir por síntomas inespecíficos sin correlación clínica. Ante déficit neurológico agudo, seguir la vía clínica urgente correspondiente; la RM no debe retrasar tratamiento tiempo-dependiente.",
         "order": 3
       }
     ],
@@ -550,7 +533,7 @@
     "id": "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "RM cerebral general pre y postcontraste cuando esté indicada para caracterización de lesión del parénquima, infección o neoplasia. No sustituye protocolos dedicados de epilepsia, esclerosis múltiple, tumor con perfusión/espectroscopia, pares craneales/meninges, órbitas, angiografía o venografía.",
+    "description": "RM cerebral general sin y con contraste IV para caracterización de lesión parenquimatosa, inflamatoria, infecciosa o neoplásica cuando el contraste esté clínicamente indicado. No sustituye protocolos especializados de epilepsia, esclerosis múltiple, tumor avanzado, pares craneales/meninges, órbitas, angiografía o venografía.",
     "defaults": {},
     "sections": [
       {
@@ -558,7 +541,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cerebral con protocolo adaptado a la indicación: T1 sagital o 3D, T2, FLAIR, DWI/ADC y secuencia de susceptibilidad (GRE/SWI) según pregunta clínica. Contraste IV solo cuando esté indicado; registrar agente, dosis administrada, vía, incidencias y secuencias postcontraste realmente adquiridas (T1 3D o planos ortogonales). Documentar cobertura, calidad y limitaciones. Perfusión, espectroscopia, angio-RM, venografía, cine de LCR y secuencias de alta resolución de pares craneales requieren indicación/protocolo específico; no asumir que se realizaron.",
+        "placeholder": "RM cerebral con protocolo anatómico adaptado a la pregunta: T1 (preferiblemente 3D isotrópico), T2, FLAIR, DWI/ADC y GRE/SWI según indicación; T1 postcontraste 3D o planos dirigidos con supresión grasa cuando proceda. Registrar si se administró contraste, agente, dosis, vía, incidencias y secuencias postcontraste realmente adquiridas. El estudio puede realizarse sin contraste si existe contraindicación o si la pregunta no lo requiere; no describirlo como «con y sin» si no se administró. Perfusión, espectroscopia, angio-RM, venografía, cine de LCR y alta resolución de pares craneales son adquisiciones específicas y no están implícitas.",
         "order": 0
       },
       {
@@ -566,7 +549,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima supratentorial, ganglios basales, tronco y cerebelo: señal y morfología [ ]; lesión focal [localización, dimensiones, señal T1/T2/FLAIR, difusión/ADC, susceptibilidad, patrón de realce y edema]; efecto de masa, desplazamiento y sistema ventricular [ ]; espacios extraaxiales [ ]; hueso/calota y estructuras extracraneales solo si evaluables. Meninges, pares craneales, hipófisis, órbitas y senos venosos se describen solo si fueron incluidos y evaluados; no afirmar permeabilidad vascular ni normalidad de estructuras no cubiertas.",
+        "placeholder": "Describir parénquima supra e infratentorial, ganglios basales, tronco y cerebelo: señal y morfología [ ]; lesión focal [localización, dimensiones, señal T1/T2/FLAIR, difusión/ADC, susceptibilidad, patrón y extensión del realce si hubo contraste, edema]; efecto de masa, desplazamiento y sistema ventricular [ ]; espacios extraaxiales [ ]. Meninges, pares craneales, hipófisis, órbitas, senos venosos y estructuras extracraneales solo si fueron incluidos y evaluados. Distinguir ausencia de realce de ausencia de lesión; registrar artefactos y limitaciones.",
         "order": 1
       },
       {
@@ -574,7 +557,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Responder a la indicación: [hallazgo principal, localización y patrón]; diagnóstico diferencial razonado [ ]; efecto de masa/complicaciones [ ]; limitaciones [ ]. No concluir ausencia de realce patológico ni normalidad global si la cobertura o las secuencias fueron incompletas.",
+        "placeholder": "Responder a la indicación: [hallazgo principal, localización, dimensiones y patrón]; comportamiento en difusión y realce [si evaluables]; efecto de masa/complicaciones [ ]; diagnóstico diferencial razonado [ ]; limitaciones [ ]. No concluir etiología histológica ni normalidad global si las secuencias/cobertura no lo permiten.",
         "order": 2
       },
       {
@@ -582,7 +565,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Sugerir estudio complementario solo si la pregunta clínica no queda resuelta y el hallazgo lo justifica. La selección de perfusión, espectroscopia, estudio vascular, secuencias dedicadas de pares craneales o evaluación meníngea requiere protocolo específico. No indicar punción lumbar, biopsia, tratamiento ni intervalos de control automáticamente.",
+        "placeholder": "Sugerir estudio complementario solo si la pregunta clínica no queda resuelta y el hallazgo lo justifica. Perfusión, espectroscopia, estudio vascular, protocolo de pares craneales, órbitas o evaluación meníngea requieren indicación y adquisición específica. No indicar punción lumbar, biopsia, tratamiento ni intervalos de control automáticamente.",
         "order": 3
       }
     ],
@@ -598,7 +581,7 @@
     "id": "44c0ec85-c107-45bd-b0b4-030b11fee599",
     "body_part": "CEREBRO",
     "version": "1.0",
-    "description": "Protocolo dedicado a neuropatía craneal, lesión de pares craneales, base de cráneo o enfermedad meníngea. Añade secuencias de alta resolución y cobertura dirigida al trayecto anatómico de interés; no equivale a RM cerebral general ni a angiografía/venografía.",
+    "description": "RM de encéfalo y trayectos de pares craneales para neuropatía craneal, lesión de nervio, base de cráneo o enfermedad meníngea. Requiere cobertura dirigida y secuencias de alta resolución; la extensión depende del nervio y segmento sospechoso. No equivale a RM cerebral rutinaria ni a angiografía/venografía.",
     "defaults": {},
     "sections": [
       {
@@ -606,7 +589,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cerebral antes y después de contraste IV, con protocolo base T1, T2, FLAIR, DWI/ADC y susceptibilidad según indicación. Añadir secuencias T2 de alta resolución y pequeño campo de visión orientadas al nervio/segmento clínico (núcleo, cisterna, base de cráneo, foramen, trayecto extracraneal o órgano diana según la pregunta), y T1 postcontraste 3D isotrópico o planos dirigidos con supresión grasa cuando proceda. FLAIR postcontraste puede aportar en sospecha de enfermedad meníngea. Registrar nervio y trayecto cubiertos, contraste administrado, secuencias, cobertura, calidad y limitaciones; no fijar dosis ni tiempos universales.",
+        "placeholder": "RM con y sin contraste IV salvo contraindicación, con T1 precontraste, T2 y T1 postcontraste de alta resolución. Añadir secuencias 3D T2 de pequeño campo de visión y planos ortogonales adaptados al par craneal/segmento clínico; T1 postcontraste 3D con supresión grasa para base de cráneo/trayectos extracraneales y FLAIR postcontraste si se investiga enfermedad meníngea. DWI/ADC para infarto, tumor celular, epidermoid o colesteatoma según el caso. Registrar nervio y segmentos cubiertos, contraste, secuencias, cobertura, calidad y limitaciones; no fijar dosis ni tiempos universales. ACR Cranial Neuropathy (revisión vigente) considera esencial la RM con contraste IV para evaluación de neuropatía craneal, salvo contraindicación.",
         "order": 0
       },
       {
@@ -614,7 +597,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio(s) evaluado(s) [ ]; segmentos realmente cubiertos [ ]; calibre, trayecto, continuidad y señal T2 [ ]; realce [ausente/presente: patrón, extensión y lateralidad]; lesión compresiva, infiltrativa o perineural [localización y dimensiones]; forámenes, cisternas, base de cráneo y seno cavernoso [solo si incluidos]; meninges [realce leptomeníngeo/paquimeníngeo y distribución si evaluable]; parénquima cerebral asociado [ ]; limitaciones y segmentos no evaluados [ ]. No inferir permeabilidad de senos venosos ni de arterias sin secuencias angiográficas/venográficas.",
+        "placeholder": "Nervio(s) evaluado(s) [ ]; segmentos realmente cubiertos (núcleo/fascículo, cisternal, canal/foramen, base de cráneo, extracraneal) [ ]; calibre, trayecto, continuidad y señal T2 [ ]; realce [patrón, extensión y lateralidad]; lesión compresiva, infiltrativa o perineural [localización y dimensiones]; forámenes, cisternas, base de cráneo y seno cavernoso [solo si incluidos]; meninges [realce leptomeníngeo/paquimeníngeo y distribución si evaluable]; parénquima asociado [ ]; limitaciones y segmentos no evaluados [ ]. No inferir permeabilidad arterial o venosa sin secuencias angiográficas/venográficas.",
         "order": 1
       },
       {
@@ -622,7 +605,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos en [nervio/segmento/meninges] [ ]; patrón [inflamatorio/infiltrativo/compresivo/vascular/indeterminado] solo si sustentado; extensión y estructuras comprometidas [ ]; limitaciones [ ]. Indicar si el trayecto completo no fue cubierto.",
+        "placeholder": "Hallazgos en [nervio/segmento/meninges] [ ]; patrón [inflamatorio/infiltrativo/compresivo/vascular/indeterminado] solo si sustentado; extensión y estructuras comprometidas [ ]; correlación anatómica con la neuropatía [ ]; limitaciones [ ]. Indicar expresamente si el trayecto completo no fue cubierto.",
         "order": 2
       },
       {
@@ -630,7 +613,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración neurológica y localización clínica. Completar cobertura o añadir estudio específico solo si el segmento relevante no fue evaluado o la etiología requiere caracterización adicional. No recomendar biopsia, punción lumbar, cirugía ni tratamiento automáticamente.",
+        "placeholder": "Correlacionar con exploración neurológica y localización clínica. Completar cobertura o añadir TC/estudio vascular dedicado solo si el segmento relevante no fue evaluado o la etiología requiere caracterización adicional. No recomendar biopsia, punción lumbar, cirugía ni tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -646,32 +629,15 @@
     "id": "506e9c61-9356-4a92-8028-69f13c9499b3",
     "body_part": "CODO",
     "version": "1.0",
-    "description": "Plantilla estándar para RMN de Codo (Simple / Contraste)",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RMN de codo con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; contraste si indicado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Tendones del bíceps distal, tríceps y epicondíleos de señal y grosor normales. Ligamentos colaterales medial y lateral íntegros. Cartílago articular y sinovial sin alteraciones. Nervio cubital y mediano sin compresión. Sin lesión osteocondral."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "RMN codo: [Normal / Epicondilitis / Rotura tendinosa / Lesión ligamentosa / Neuropatía cubital / Lesión osteocondral / Bursitis]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía si rotura completa o inestabilidad."
-      }
-    },
+    "description": "RM de codo para evaluación dirigida de tendones, ligamentos, cartílago, hueso, articulación y nervios. El protocolo habitual es sin contraste IV; la indicación de artro-RM o contraste IV debe ser específica. La radiografía suele ser el estudio inicial según contexto.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RMN de codo con bobina dedicada: coronal, sagital y axial T1, T2/DP FS y STIR; axiales oblicuos al epicóndilo; secuencias para tendón distal del bíceps (FABS, sagital oblicuo), ligamento colateral ulnar y nervio cubital; T1 con contraste y supresión grasa si sospecha de sinovitis, tenosinovitis o cuerpo extraño.",
+        "placeholder": "RM de codo con bobina dedicada y planos axial, coronal y sagital, T1 y secuencias sensibles a líquido con supresión grasa (T2/PD FS o STIR), orientadas a la anatomía del codo. Cubrir tejidos blandos desde por encima de epicóndilos hasta inserción distal del bíceps en tuberosidad radial. Añadir FABS para tendón distal del bíceps solo si la pregunta lo requiere; secuencias de alta resolución para ligamentos/nervios según sospecha. Sin contraste IV de rutina. Artro-RM intraarticular es un procedimiento diferente y requiere indicación específica; gadolinio IV solo ante sospecha de masa, infección o sinovitis seleccionada.",
         "order": 0
       },
       {
@@ -679,7 +645,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Cóndilo humeral y cabeza radial con cortical y médula [normal/edema]; cuerpo libre intraarticular [sí/no]; derrame [mm]. Tendón distal del bíceps: [íntegro/rotura parcial o total] con retracción [mm]; tendón del tríceps y tendones epitrocleares/extensores comunes [tendinopatía/rotura]; ligamento colateral ulnar [íntegro/lesión, grado] y lateral [sí/no]. Nervio cubital con engrosamiento/señal [sí/no] en túnel cubital y subluxación [sí/no]; nervio radial [normal]. Sinovitis [realce] y osteocondritis del capitelum [sí/no]; artrosis [grado]; bursitis olecraniana [sí/no].",
+        "placeholder": "Huesos y médula [fractura/edema/lesión osteocondral]; alineación y superficies articulares [ ]; derrame/sinovitis [ ]; tendón distal del bíceps [integridad, rotura parcial/completa, retracción y extensión]; tríceps, tendones flexores y extensores comunes [ ]; ligamento colateral ulnar y complejo colateral lateral [integridad y localización de lesión]; nervio cubital en túnel cubital y nervios radial/mediano solo si evaluados [calibre/señal/compresión]; bursas y tejidos blandos [ ]. No afirmar normalidad de estructuras no visualizadas ni usar «realce» si no se administró contraste.",
         "order": 1
       },
       {
@@ -687,7 +653,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Rotura/tendinopatía de [tendón] [grado y retracción]; lesión del ligamento colateral ulnar [grado] / inestabilidad; neuropatía cubital [sí/no]; osteocondritis del capitelum [sí/no]; sin cambios artrósicos significativos [confirmado].",
+        "placeholder": "Hallazgo principal [estructura, localización, extensión y grado si existe sistema validado]; lesión tendinosa/ligamentosa [ ]; lesión osteocondral/ósea [ ]; neuropatía [solo si sustentada]; derrame/sinovitis [ ]; limitaciones [ ]. Evitar listas de diagnósticos mutuamente excluyentes como impresión prellenada.",
         "order": 2
       },
       {
@@ -695,7 +661,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con exploración física y radiografía; reinserción si rotura completa del bíceps distal en paciente activo; EMG si sospecha de neuropatía cubital; control con RMN a 3 meses si tratamiento conservador.",
+        "placeholder": "Correlacionar con mecanismo, exploración física y radiografías. Ecografía puede ser alternativa en tendones/nervios superficiales; TC si la pregunta principal es detalle cortical o fragmento óseo. La decisión terapéutica depende del grado, demanda funcional y valoración clínica; no indicar reinserción quirúrgica, EMG ni RM de control a 3 meses de forma automática.",
         "order": 3
       }
     ],
@@ -711,7 +677,7 @@
     "id": "a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6",
     "body_part": "COLUMNA",
     "version": "1.0",
-    "description": "RM de columna tras cirugía/discectomía/artrodesis para evaluar cambios posoperatorios, fibrosis epidural, hernia discal recurrente y compresión residual; infección y fuga de LCR tienen protocolos dedicados.",
+    "description": "RM del segmento vertebral operado para valorar síntomas nuevos o progresivos, complicaciones y enfermedad residual/recurrente. La comparación con estudios previos y el conocimiento del procedimiento, niveles y fecha son esenciales. El contraste puede ayudar a diferenciar fibrosis epidural de material discal residual/recurrente y a evaluar infección, según la pregunta clínica y el intervalo posoperatorio.",
     "defaults": {},
     "sections": [
       {
@@ -719,7 +685,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM del segmento operado [cervical/torácico/lumbar], con hardware [sí/no]: T1/T2 sagital, STIR, axiales T2/T1 en nivel quirúrgico, T1 pre y posgadolinio con supresión grasa cuando esté indicado; secuencias de reducción de artefacto metálico (MARS/SEMAC/MAVRIC/VAT) según equipo. Comparar con RM basal y estudios previos; registrar procedimiento, fecha, niveles y limitaciones. No incluir protocolo de infección ni mielografía RM para fuga de LCR.",
+        "placeholder": "RM del segmento operado [cervical/torácico/lumbar], con registro de procedimiento, fecha, niveles y material implantado. Secuencias T1/T2 sagitales, STIR o equivalente y axiales dirigidas a niveles de interés; T1 pre y postgadolinio con supresión grasa cuando la pregunta incluya fibrosis vs disco, infección, inflamación o complicación. En sospecha de fibrosis frente a hernia discal, obtener imágenes postcontraste tempranas según protocolo local y evitar basar la distinción en imágenes tardías aisladas. Aplicar técnicas de reducción de artefacto metálico (VAT/SEMAC/MAVRIC u otras disponibles) según equipo. Contraste no obligatorio en todos los controles; la utilidad depende de cirugía, tiempo transcurrido y pregunta clínica.",
         "order": 0
       },
       {
@@ -727,7 +693,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "En [nivel] cambios post-laminectomía/discectomía/artrodesis; material [tornillos/cajas] y artefacto [ ]. Disco: recidiva herniaria [localización/tamaño/migración] versus tejido cicatricial epidural [patrón de realce], estenosis residual [ ], compresión de raíz/saco [ ]. Alineación, canal, forámenes, cono/cauda según segmento. Colección/seudomeningocele si visible [ ], sin atribuir infección ni fuga de LCR solo por presencia de líquido. Documentar limitaciones.",
+        "placeholder": "En [nivel] cambios de [laminectomía/discectomía/fusión/instrumentación] y material [ ]; artefacto y estructuras limitadas [ ]. Disco/material residual o recurrente [continuidad con disco, morfología, señal, realce central/periférico si adquirido]; tejido cicatricial epidural [distribución y patrón de realce]; estenosis central/lateral/recesos/forámenes [ ]; compresión y correlación anatómica con raíces/saco [ ]; alineación y cambios óseos [ ]; colección, edema, destrucción, cambios discales/óseos sospechosos de infección o seudomeningocele [solo si evaluables]. El realce y líquido posoperatorios pueden ser esperables según intervalo; no diagnosticar infección ni fuga de LCR por un hallazgo aislado.",
         "order": 1
       },
       {
@@ -735,7 +701,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Postoperatorio de [procedimiento] en [nivel]: fibrosis epidural [ ], hernia discal recurrente [ ], estenosis/compresión residual [ ], posición del material [ ], limitaciones por artefacto [ ].",
+        "placeholder": "Cambios posoperatorios de [procedimiento/niveles]. Hallazgo relevante: [fibrosis epidural / material discal residual o recurrente / estenosis / complicación / indeterminado], con efecto sobre estructuras neurales [ ]. Si no se administró contraste o el intervalo/artefacto limita la diferenciación, explicitarlo. No atribuir causalidad sintomática a fibrosis incidental sin correlación clínica.",
         "order": 2
       },
       {
@@ -743,7 +709,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas, examen y estudios previos. No imponer RM a las 6–8 semanas como intervalo universal; el momento depende de evolución y pregunta clínica. Si se sospecha infección posoperatoria, usar protocolo dedicado de infección espinal; si se sospecha fuga de LCR, usar protocolo de mielografía RM espinal/estudio dinámico según indicación. No recomendar cirugía o infiltración automáticamente.",
+        "placeholder": "Correlacionar con tipo y fecha de cirugía, síntomas y estudios previos. En pacientes con cirugía lumbar previa y síntomas nuevos/progresivos, ACR considera apropiadas RM sin contraste o sin y con contraste; esta última puede mejorar la distinción fibrosis/disco y valorar infección. La indicación de gadolinio se individualiza, especialmente en cirugía muy reciente o tardía. Si persiste limitación por hardware, considerar TC o mielografía-TC según pregunta y seguridad; no imponer intervalos de control ni intervención.",
         "order": 3
       }
     ],
