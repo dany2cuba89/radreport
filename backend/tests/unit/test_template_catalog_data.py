@@ -2446,3 +2446,27 @@ def test_tanda_191_spine_and_head_ct_protocols_preserve_distinct_scope():
     assert "vnc equivale" in spectral and "mapa aislado" in spectral
     assert "sin retrasar el tratamiento" in perfusion and "curvas truncadas" in perfusion
     assert "tc simple" in head and "angio-tc/venografía-tc" in head
+
+
+def test_tanda_192_head_maxillofacial_and_neck_ct_protocols_remain_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["a80b9f54-8323-4010-a535-6babea61cd23","b74a6a9a-115d-4f28-9f39-d799e1580c8b","39006ba9-430a-4231-bf07-73255a8b3ab9","a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1","619a4de5-eac0-4674-8049-41e6819f102a"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    combined = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    post = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    infection = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    neck = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no realizar ambas fases por rutina" in combined and "rm" in combined
+    assert "no añadir fase simple de rutina" in post and "ctv/mrv" in post
+    assert "sin contraste iv" in trauma and "contraste iv no mejora detección" in trauma
+    assert "realce periférico" in infection and "no añadir fase simple rutinariamente" in infection
+    assert "contraste es importante" not in neck
+    assert "no es cta" in neck and "evitar protocolo sin y con contraste de rutina" in neck
