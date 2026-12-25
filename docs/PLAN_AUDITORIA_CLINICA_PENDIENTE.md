@@ -1,8 +1,8 @@
 # Inventario de auditoría clínica del catálogo RadReport
 
-Rama: `feat/hardcoded-radiology-catalog`  
+Rama de continuación: `feat/hardcoded-radiology-catalog-followup`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 179 (2026-12-25). Segunda pasada semántica: 120/425; pendientes: 305/425. CR: 75/117 completadas; 42/117 pendientes.
+Última actualización: Tanda 180 (2026-12-25). Segunda pasada semántica: 125/425; pendientes: 300/425. CR: 80/117 completadas; 37/117 pendientes. PR #2 fusionado en `main` mediante merge commit `7e827754d2ad5752c25a6f3ceed674f8b003ff98`. El CI del HEAD del PR registró 35 fallos, 299 aprobaciones y 44 pruebas omitidas; la corrección y validación continúan en esta rama auxiliar.
 
 ## Estado global verificado desde los ocho JSON
 
