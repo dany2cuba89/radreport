@@ -2419,7 +2419,7 @@ def test_tanda_190_cardiac_ct_tavi_colonography_and_ct_myelography_are_distinct(
     colon = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
     myelo = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
     assert "cad-rads" in ccta and "score de calcio" in ccta
-    assert "ag atston" in cac and "no excluye placa no calcificada" in cac
+    assert "agatston" in cac and "no excluye placa no calcificada" in cac
     assert "plano anular" in tavi and "diámetros mínimos" in tavi
     assert "c-rads" in colon and "segmentos no evaluables" in colon
     assert "cortes finos" in myelo and "no es una tc simple de columna" in myelo
