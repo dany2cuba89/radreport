@@ -2852,12 +2852,12 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía MSK Tobillo/Pie (Aquiles, Peroneos, Tibial Posterior, Fascitis Plantar, Morton, Articulaciones)",
+    "name": "Ecografía MSK de Tobillo y Pie (Aquiles, Peroneos, Tendón Tibial Posterior, Fascia Plantar y Articulaciones)",
     "modality": "US",
     "id": "6f47d85b-f825-4fe5-b6be-f4a497e4c19a",
     "body_part": "TOBILLO/PIE",
     "version": "1.0",
-    "description": "Estudio musculoesquelético de tendones, fascia, ligamentos y articulaciones del tobillo/pie. La evaluación diagnóstica de neuropatía tibial/túnel tarsiano o neuroma interdigital requiere sus protocolos neuromusculares dedicados; no se clasifica atrapamiento neural dentro de este examen general.",
+    "description": "Estudio musculoesquelético de tendones, fascia, ligamentos y articulaciones del tobillo/pie. No incluye protocolos diagnósticos de nervios periféricos: la neuropatía tibial/túnel tarsiano y la neuropatía interdigital (neuroma de Morton) requieren sus estudios neuromusculares dedicados.",
     "sections": [
       {
         "id": "technique",
