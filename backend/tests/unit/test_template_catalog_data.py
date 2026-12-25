@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 543
-    assert len(ids) == len(set(ids)) == 543
+    assert len(records) == 545
+    assert len(ids) == len(set(ids)) == 545
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,7 +53,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 393
+    assert len(active) == 395
     assert len(inactive) == 150
     assert len(active) + len(inactive) == len(records)
 
