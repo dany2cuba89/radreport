@@ -2,15 +2,15 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 89.
+Última actualización: Tanda 90.
 
 ## Estado global verificado desde los ocho JSON
 
-- Definiciones hardcoded: **533**.
-- Activas: **384**.
-- Inactivas/históricas: **149**.
-- UUID únicos: **533**; duplicados: **0**.
-- UUID del catálogo con revisión individual documentada: **533**.
+- Definiciones hardcoded: **539**.
+- Activas: **389**.
+- Inactivas/históricas: **150**.
+- UUID únicos: **539**; duplicados: **0**.
+- UUID del catálogo con revisión individual documentada: **539**.
 - Pendientes de revisión individual por UUID: **0**.
 
 El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
@@ -19,18 +19,19 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 
 - Arquitectura: catálogo oficial JSON versionado; SQL reservado a plantillas personalizadas.
 - UUID históricos conservados; cuatro secciones estables por plantilla.
-- Tandas 1–89 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
+- Tandas 1–90 documentadas con fuentes, UUID y decisiones en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
 - Tanda 84A: drenaje de absceso/colección separado de nefrostomía, drenaje pleural y colecistostomía.
 - Tanda 84B: ecografía escrotal, peneana, prostática y cervical delimitadas; correcciones de abdomen, riñón/vejiga, rodilla y suprarrenales.
 - Tanda 85: radiografías musculoesqueléticas y tórax portátil delimitados.
 - Tanda 86: TCD, criterios carotídeos, CBD, elastografía tiroidea e implantes mamarios revisados.
 - Tanda 87: radiografía de extremidades, órbitas, sialografía, dacriocistografía y biopsia percutánea; paraguas históricos revisados.
 - Tanda 88: 24 UUID US pendientes cotejados; siete plantillas activas afinadas; 11 UUID históricos/inactivos revisados sin reactivación; seis plantillas activas revisadas sin cambios.
-- Tanda 89: se desactiva el paraguas activo de partes blandas; masa superficial queda como protocolo focal y se crean cinco plantillas independientes (colección/absceso, hematoma, cuerpo extraño, hernia dinámica y ganglión). Se corrigen defaults contaminados en angiografía carotídea.
+- Tanda 89: se desactiva el paraguas activo de partes blandas; masa superficial queda como protocolo focal y se crean cinco plantillas independientes (colección/absceso, hematoma, cuerpo extraño, hernia dinámica y ganglión). Se corrigen defaults heredados en angiografía carotídea.
+- Tanda 90: se separan vertebroplastia/cifoplastia, colocación/recambio de nefrostomía, RM convencional/artro-RM de hombro, RM de muñeca/mano y ecografía MSK de muñeca/mano y tobillo/pie; se desactiva radiografía combinada de mano/muñeca.
 
 ## Revisión crítica posterior al inventario
 
-La Tanda 89 demuestra que «cero UUID pendientes» no significa que no puedan encontrarse errores nuevos: se detectó y separó un paraguas que seguía activo pese a constar revisado. Se mantiene una revisión semántica de plantillas activas, además del control de cobertura por UUID.
+Las Tandas 89–90 demuestran que «cero UUID pendientes» no significa que no puedan encontrarse errores nuevos: se detectó y separó un paraguas que seguía activo pese a constar revisado. Se mantiene una revisión semántica de plantillas activas, además del control de cobertura por UUID.
 
 ## Pendientes clínicos por UUID
 
