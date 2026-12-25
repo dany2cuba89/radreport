@@ -76,3 +76,22 @@ def test_tanda_88_clinical_guardrails_remain_in_the_catalog():
 
     cervical_nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
     assert "nunca a ganglios" in cervical_nodes["sections"][2]["placeholder"].lower()
+
+def test_dxa_templates_follow_iscd_reporting_positions():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+
+    central = by_id["7477c241-938f-4ccc-a60b-dfbd0161036f"]
+    assert central["is_active"] is True
+    assert central["name"] == "Densitometría Ósea Central (DXA - Columna Lumbar / Cadera)"
+    central_text = " ".join(section["placeholder"] for section in central["sections"]).lower()
+    assert "mujeres posmenopáusicas y hombres ≥50 años" in central_text
+    assert "mujeres premenopáusicas y hombres <50 años" in central_text
+    assert "no incorporar vfa, tbs ni cuerpo total si no se realizaron" in central_text
+
+    advanced = by_id["52590944-9bc6-40a6-b499-b77085428f12"]
+    assert advanced["is_active"] is True
+    assert "VFA" in advanced["name"] and "TBS" in advanced["name"]
+    advanced_text = " ".join(section["placeholder"] for section in advanced["sections"]).lower()
+    assert "artefacto estructural o patológico severo" in advanced_text
+    assert "no debe determinar tratamiento por sí solo" in advanced_text
+
