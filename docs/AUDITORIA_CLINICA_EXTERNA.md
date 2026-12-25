@@ -3311,6 +3311,19 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 144 — PET con FDG y SSTR: indicaciones y comparabilidad cuantitativa (PT)
+
+**Resultado:** revisión de las tres plantillas PET activas. Se confirma que FDG-PET/CT oncológico y FDG-PET/CT para infección/inflamación son estudios distintos, con preparación, historia clínica, cobertura, interpretación y conclusiones específicas. La plantilla SSTR-DOTATATE permanece como PET híbrido y no se mezcla con gammagrafía SPECT ni con PRRT terapéutica.
+
+La revisión de SSTR identificó una precisión cuantitativa necesaria: ACR–ACNM–SNMMI advierte que los SUV de ⁶⁸Ga-DOTATATE y ⁶⁴Cu-DOTATATE no son directamente comparables. Se añadió al apartado de Hallazgos que, si se informa SUV, deben documentarse trazador, intervalo inyección-adquisición, equipo/reconstrucción y método; la comparación longitudinal requiere condiciones técnicas comparables. Se conserva la cautela de no trasladar sin aclaración el Krenning validado en gammagrafía SPECT a PET, aunque el concepto pueda adaptarse con método explícito.
+
+**Fuentes externas contrastadas:**
+1. EANM — *[¹⁸F]FDG PET/CT: EANM Procedure Guidelines for Tumour Imaging, Version 3.0* (2025): indicaciones oncológicas, historia y tratamientos concomitantes, estandarización de adquisición/reconstrucción, control de calidad y comparabilidad de cuantificación. https://www.sciencedirect.com/science/article/pii/S3051292125000065
+2. EANM/SNMMI — *Guideline/Procedure Standard for [¹⁸F]FDG Hybrid PET Use in Infection and Inflammation in Adults, v2.0*: preparación, indicaciones, tiempos, cobertura, tratamientos y factores que modifican la interpretación. https://link.springer.com/article/10.1007/s00259-024-06915-3
+3. ACR–ACNM–SNMMI — *Practice Parameter for the Performance of Gallium-68 and Copper-64 DOTATATE PET/CT Imaging for Neuroendocrine Tumors*: indicaciones, adquisición, tiempo de captación, cuantificación y limitaciones de SUV entre trazadores. https://gravitas.acr.org/PPTS/GetDocumentView?docId=18
+
+**Resultado de contenido:** se mantiene la separación por indicación y modalidad; se añade salvaguarda de comparabilidad SUV para SSTR PET y prueba de regresión. Sin cambio de conteo. La selección del radiotrazador y la interpretación final siguen dependiendo de la indicación, disponibilidad y protocolo validado local.
+
 ## Tanda 143 — Doppler transcraneal: separación de indicaciones (US)
 
 **Resultado:** se revisaron cinco protocolos con objetivos fisiológicos y criterios de interpretación distintos. Se mantienen independientes: (1) TCD hemodinámico general; (2) vigilancia seriada de vasoespasmo en hemorragia subaracnoidea aneurismática; (3) monitorización de señales microembólicas (HITS/MES); (4) detección funcional de shunt derecha-izquierda con microburbujas y maniobra provocadora; y (5) cribado pediátrico de riesgo de ictus en enfermedad falciforme.
