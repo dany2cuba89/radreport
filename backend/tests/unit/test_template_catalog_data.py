@@ -529,6 +529,29 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
 
 
 
+
+def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_separated():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    mapping = by_id["91b5fb30-208d-430c-88ca-8ba82807d71c"]
+    diagnostic = by_id["c98e4348-63e0-4360-b932-505b838aa283"]
+    surveillance = by_id["3f084798-38a3-44a8-8009-1abb77f4136b"]
+
+    assert "prebiopsia" in mapping["description"].lower()
+    assert "no es el procedimiento de biopsia" in mapping["description"].lower()
+    assert "no usar esta plantilla para vigilancia activa" in mapping["sections"][3]["placeholder"].lower()
+    assert "detección/localización" in diagnostic["description"].lower()
+    assert "no asignar precise" in diagnostic["sections"][3]["placeholder"].lower()
+    assert "vigilancia activa" in surveillance["description"].lower()
+    surveillance_text = " ".join(s["placeholder"] for s in surveillance["sections"]).lower()
+    assert "mri basal" in surveillance_text and "mri inmediatamente previa" in surveillance_text
+    assert "precise v2" in surveillance_text
+    assert "3-v estable visible" in surveillance_text and "3-nonv estable no visible" in surveillance_text
+    assert "x no puntuable por calidad" in surveillance_text
+    for item in (mapping, diagnostic, surveillance):
+        assert item["defaults"] == {}
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+
 def test_tanda_128_breast_mri_screening_diagnostic_and_staging_are_separated():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
     diagnostic_bilateral = by_id["0f7ff885-7506-4b77-a8ae-0671def71814"]
