@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 110 (separación de RM cerebral general y RM dedicada de pares craneales/meninges).
+Última actualización: Tanda 111 (separación de tiroides, mapeo ganglionar cervical y elastografía).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,8 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El recuento de auditoría se calcula por intersección entre UUID del catálogo y UUID citados en `AUDITORIA_CLINICA_EXTERNA.md`; se excluyen referencias históricas ajenas al catálogo actual. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva.
 
 ## Corregido / revisado
+
+- Tanda 111: se separan ecografía tiroidea B-mode, mapeo ganglionar cervical II-VI y elastografía complementaria. Se evita confundir revisión cervical breve con estadificación nodal y se excluye elastografía del puntaje ACR TI-RADS. Fuentes AIUM 2023, ACR TI-RADS y parámetro AIUM–ACR–SPR–SRU; prueba de no regresión.
 
 - Tanda 110: se delimitan RM cerebral general y RM dedicada de pares craneales/meninges; se eliminan secuencias vasculares avanzadas no garantizadas, campos heredados con recomendaciones/normalidades y parámetros de contraste universales. Fuentes ACR–ASNR–SPR y ACR Cranial Neuropathy; prueba de no regresión.
 
