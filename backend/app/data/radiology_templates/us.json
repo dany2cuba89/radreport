@@ -3495,14 +3495,14 @@
     "id": "ec84a895-f0d1-4ceb-bb37-3718b4faa763",
     "body_part": "VASCULAR",
     "version": "1.0",
-    "description": "Doppler transcraneal espectral para evaluación hemodinámica intracraneal en indicaciones distintas de la vigilancia seriada de vasoespasmo por hemorragia subaracnoidea aneurismática. Puede adaptarse a cribado pediátrico de anemia falciforme, evaluación de estenosis/flujo o detección de shunt con protocolo específico; no sustituye imagen anatómica.",
+    "description": "Evaluación hemodinámica de la circulación arterial intracraneal mediante Doppler transcraneal espectral. No sustituye imagen anatómica y no debe utilizarse como plantilla de vasoespasmo post-HSA, cribado de ictus en drepanocitosis, estudio de shunt derecha-izquierda con microburbujas ni monitorización de señales microembólicas, que tienen protocolos independientes.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y protocolo específico [cribado de anemia falciforme / evaluación hemodinámica de estenosis / detección de shunt derecha-izquierda / otro]. Sonda de baja frecuencia; ventanas acústicas utilizadas (transtemporal, suboccipital; transorbitaria solo si protocolo y seguridad lo permiten), vasos, profundidad, dirección, método y limitaciones. Registrar contraste/microburbujas y maniobras provocadoras si se usaron. La vigilancia seriada de vasoespasmo tras HSA aneurismática debe utilizar la plantilla dedicada.",
+        "placeholder": "Indicación y pregunta hemodinámica [ ]. Sonda de baja frecuencia; documentar ventanas acústicas utilizadas (transtemporal/suboccipital y otras solo si seguras), vasos y lados insonados, profundidad, dirección, método de registro y limitaciones. Registrar velocidad sistólica/diastólica/media e índice de pulsatilidad cuando se midan, posición y condiciones hemodinámicas relevantes. No incluir contraste con microburbujas ni maniobras provocadoras salvo que se realice protocolo específico de shunt.",
         "order": 0
       },
       {
@@ -3510,7 +3510,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por arteria y lado: profundidad, dirección, velocidad media y parámetros espectrales medidos, índice de pulsatilidad si procede, asimetría, patrón y respuesta a maniobras. Documentar ventanas no utilizables y ausencia de señal sin equipararla automáticamente a oclusión. En anemia falciforme pediátrica, aplicar exclusivamente el protocolo validado para edad, equipo (Doppler no imagen vs dúplex imagen), segmento y método; no intercambiar umbrales entre técnicas. Para shunt, registrar protocolo de microburbujas y maniobra.",
+        "placeholder": "Por arteria, lado y profundidad: señal/ventana, dirección, velocidades medidas, morfología espectral, índice de pulsatilidad y asimetría. Documentar ventanas no utilizables, segmentos no insonados y ausencia de señal sin equipararla automáticamente a oclusión. Describir patrones hemodinámicos y limitaciones; no inferir estenosis anatómica a partir de una velocidad aislada ni aplicar criterios de vasoespasmo, drepanocitosis o shunt si no se realizó el protocolo específico.",
         "order": 1
       },
       {
@@ -3518,7 +3518,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Interpretación limitada a la indicación y al protocolo aplicado. No diagnosticar estenosis anatómica u oclusión solo por una velocidad aislada; considerar edad, hematocrito, presión, gasto cardíaco, fiebre, ventanas y método. En cribado de anemia falciforme, informar método y categoría conforme al protocolo pediátrico validado, sin extrapolar criterios de adultos.",
+        "placeholder": "Doppler transcraneal: [patrón hemodinámico sin alteración significativa / asimetría / aumento o disminución de velocidades / resistencia elevada / no concluyente]. Limitar la interpretación a los vasos y ventanas efectivamente estudiados; especificar el criterio del laboratorio y las limitaciones.",
         "order": 2
       },
       {
@@ -3526,7 +3526,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica, hematología y/o imagen anatómica cuando corresponda. Hallazgos relevantes se comunican según protocolo institucional. No utilizar esta plantilla para seguimiento seriado de vasoespasmo por HSA aneurismática; seleccionar el protocolo específico.",
+        "placeholder": "Correlacionar con clínica y estudios anatómicos (angio-TC/angio-RM) cuando la pregunta requiera localizar o caracterizar lesión vascular. Si la indicación es vasoespasmo post-HSA, cribado de ictus en drepanocitosis, shunt derecha-izquierda o monitorización de microémbolos, utilizar el protocolo dedicado correspondiente.",
         "order": 3
       }
     ],
@@ -3766,19 +3766,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Doppler Transcraneal para Vigilancia de Vasoespasmo (HSA Aneurismática)",
+    "name": "Doppler Transcraneal para Vigilancia de Vasoespasmo Cerebral (HSA)",
     "modality": "US",
     "id": "d890fa99-e3ab-431c-ae38-e4cd8566b349",
     "body_part": "VASCULAR CEREBRAL / HSA",
     "version": "1.0",
-    "description": "Monitorización hemodinámica seriada del vasoespasmo y riesgo de isquemia cerebral tardía tras hemorragia subaracnoidea aneurismática. No es una plantilla genérica de cribado de anemia falciforme, shunt ni evaluación de estenosis crónica.",
+    "description": "Protocolo de Doppler transcraneal seriado para vigilancia hemodinámica de vasoespasmo y riesgo de isquemia cerebral tardía en hemorragia subaracnoidea aneurismática. No es un TCD hemodinámico general ni un estudio de shunt con microburbujas.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "HSA aneurismática: día desde el sangrado y estado clínico; examen neurológico y limitaciones; ventanas acústicas (transtemporal/suboccipital), arterias insonadas, lado, profundidad, dirección, PSV/EDV/velocidad media, índice de pulsatilidad y condiciones hemodinámicas relevantes (PA, FC, temperatura, Hto, CO2/sedación si disponibles). Registrar técnica y equipo, estudios previos comparables y limitaciones por ventana. Documentar Doppler dúplex o no imagen; no mezclar criterios.",
+        "placeholder": "Indicación: hemorragia subaracnoidea [fecha de inicio/ictus], grado clínico/radiológico si disponible, día de evolución y motivo de vigilancia. Ventanas acústicas, vasos y lados, profundidad, PSV/EDV/velocidad media, índice de pulsatilidad; obtener velocidad de carótida interna extracraneal ipsilateral para relación de Lindegaard cuando técnicamente posible. Registrar PA, FC, hematocrito, fiebre, sedación y factores de hiperemia/hiperdinamia relevantes. Comparar con TCD previos y condiciones equivalentes.",
         "order": 0
       },
       {
@@ -3786,7 +3786,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar velocidades por arteria, lado y profundidad, con énfasis en ACM y relación de Lindegaard (velocidad media ACM/ACI extracraneal ipsilateral) cuando se mida. Comparar tendencia diaria con estudios previos técnicamente comparables; describir aumento progresivo, asimetría, turbulencia, resistencia y ventanas no diagnósticas. Diferenciar hiperemia de patrón compatible con vasoespasmo mediante contexto y criterios validados por el laboratorio; no usar una velocidad aislada como diagnóstico ni excluir isquemia cerebral tardía por TCD normal.",
+        "placeholder": "Por vaso y lado: velocidades sistólica, diastólica y media, profundidad y morfología espectral. En ACM, consignar relación de Lindegaard (VM ACM/VM ACI extracraneal ipsilateral) si se calculó. Documentar tendencia respecto a estudios previos, asimetría, ventanas ausentes y factores de confusión. No clasificar vasoespasmo por velocidad aislada ni usar umbrales sin contexto clínico/hemodinámico.",
         "order": 1
       },
       {
@@ -3794,7 +3794,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "En contexto de HSA aneurismática: [sin evidencia Doppler de vasoespasmo en territorios evaluables / patrón hemodinámico compatible con vasoespasmo leve-moderado-severo según criterios del laboratorio / estudio limitado]. Indicar arteria/territorio, valores, relación de Lindegaard si disponible y tendencia respecto a previos. TCD evalúa indirectamente hemodinámica y no confirma por sí solo isquemia cerebral tardía ni anatomía vascular.",
+        "placeholder": "Vigilancia Doppler post-HSA: [sin cambios hemodinámicos relevantes / aumento de velocidades y relación compatible con vasoespasmo / patrón no concluyente por hiperemia, ventana o limitación]. Indicar territorio, gravedad según criterios validados del laboratorio, tendencia y limitaciones. No diagnosticar isquemia cerebral tardía solo por Doppler.",
         "order": 2
       },
       {
@@ -3802,7 +3802,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar de forma oportuna cambios significativos o progresión según circuito de neurocríticos. Correlacionar con examen neurológico; CTA/CTP o angiografía según sospecha, discordancia o deterioro clínico. La vigilancia TCD es complementaria y dependiente de operador/ventanas; no sustituye valoración clínica ni debe retrasar evaluación ante deterioro.",
+        "placeholder": "Integrar con exploración neurológica y evolución clínica. Si hay deterioro neurológico, discordancia clínica-Doppler o sospecha de vasoespasmo significativo, valorar CTA/CTP y/o angiografía según equipo neurovascular. No recomendar terapia ni escalada hemodinámica automáticamente.",
         "order": 3
       }
     ],
@@ -6596,5 +6596,101 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Doppler Transcraneal con Contraste para Shunt Derecha-Izquierda (Prueba de Microburbujas)",
+    "modality": "US",
+    "id": "f1a0c006-0001-4000-8000-000000000006",
+    "body_part": "CIRCULACIÓN INTRACRANEAL",
+    "version": "1.0",
+    "description": "Estudio contrastado transcraneal para detectar y graduar shunt derecha-izquierda mediante microburbujas en circulación cerebral, en reposo y con maniobra provocadora. No localiza anatómicamente el defecto ni sustituye ecocardiografía transesofágica cuando se requiere definir PFO.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [ictus criptogénico / sospecha de shunt / otra]. Doppler continuo de arteria cerebral media [lado/bilateral] con profundidad y ventana documentadas. Contraste de microburbujas [tipo/protocolo local], vía y sitio de inyección, número de bolos, adquisición en reposo y con Valsalva u otra maniobra; documentar calidad/eficacia de la maniobra y duración del registro tras cada inyección. Registrar si se realizaron repeticiones y motivo; no asumir que una maniobra fue eficaz solo por haberse solicitado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Reposo: señales HITS/microburbujas [número, tiempo de aparición, patrón]. Maniobra provocadora: calidad y respuesta; señales detectadas [número, latencia, patrón tipo shower/curtain si aplica]. Clasificación del shunt [sistema de gradación y versión utilizados], lado/vaso monitorizado, ventana y limitaciones. Si no aparecen señales, indicar si la opacificación y la maniobra fueron técnicamente adecuadas. TCD detecta shunt derecha-izquierda funcional, pero no identifica por sí solo su localización anatómica.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Prueba de TCD con microburbujas: [negativa / positiva para shunt derecha-izquierda / no concluyente], grado según [sistema] y condiciones [reposo/Valsalva]. No atribuir automáticamente el shunt a PFO ni diferenciar origen intracardíaco de intrapulmonar por TCD aislado.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con ecocardiografía contrastada y, cuando proceda, ecocardiografía transesofágica para localización anatómica. Interpretar resultado según calidad de la inyección, ventana y maniobra; no indicar cierre de PFO ni intervención a partir del TCD aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Doppler Transcraneal de Cribado en Drepanocitosis Pediátrica (Riesgo de Ictus)",
+    "modality": "US",
+    "id": "f1a0c006-0001-4000-8000-000000000007",
+    "body_part": "CIRCULACIÓN INTRACRANEAL",
+    "version": "1.0",
+    "description": "Protocolo de cribado hemodinámico de riesgo de ictus en niños con enfermedad falciforme, especialmente HbSS o HbSβ0, mediante medición validada de velocidad media máxima temporal en ACI distal y ACM proximal. No es un TCD general ni de vasoespasmo.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación y fenotipo [HbSS / HbSβ0 / otro], edad, estado clínico basal, fecha de última transfusión, hemoglobina/hematocrito si disponibles y tratamiento modificador. Identificar técnica [TCD no imagen / TCD con imagen (TCCD)] y equipo/protocolo validado; registrar insonación de ACI distal y ACM proximal bilateral, profundidad, ventana y método de medición TAMMV o TAMX según técnica. Documentar calidad y limitaciones; no intercambiar umbrales entre TCD no imagen y TCCD.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Por lado y segmento (ACM proximal / ACI distal): TAMMV o TAMX según técnica, unidades, calidad de envolvente, profundidad y ventana; registrar valores individuales y comparabilidad con estudios previos. Anotar transfusión reciente, fiebre, anemia aguda, hipoxemia u otros factores que puedan alterar velocidades. No sustituir la velocidad media máxima por PSV ni usar arterias no validadas para estratificación.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cribado TCD en drepanocitosis: [categoría según protocolo validado y técnica utilizada / no concluyente]. Indicar técnica (no imagen o con imagen), vasos y valores que sustentan la categoría. No emitir diagnóstico de infarto ni decisión transfusional desde el informe radiológico.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar resultados anormales o no concluyentes al equipo de hematología/neurología pediátrica según circuito local. Repetición, confirmación y prevención primaria del ictus deben seguir la guía vigente y el programa especializado; no indicar transfusión ni hidroxiurea automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   }
 ]
