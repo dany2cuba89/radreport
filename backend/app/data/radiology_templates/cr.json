@@ -1110,7 +1110,7 @@
     "id": "711aec2d-7c10-4b78-a186-736f61161039",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Estudio contrastado de colon por vía retrógrada",
+    "description": "Estudio contrastado de colon por vía retrógrada Retirada del selector en Tanda 75: duplicado del enema opaco diagnóstico simple/doble contraste. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1163,35 +1163,35 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "export_fallback"
   },
   {
-    "name": "Enema Opaco / Colon por Enema (Simple / Doble Contraste / Transoperatorio)",
+    "name": "Enema Opaco Diagnóstico (Simple o Doble Contraste)",
     "modality": "CR",
     "id": "e9a123ef-5120-406b-bb9b-d587d5fb6481",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Colon contrastado retrógrado",
+    "description": "Estudio fluoroscópico contrastado del colon por vía retrógrada; técnica simple o doble contraste según indicación.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Indicación y cirugía/ostomía previa [ ]; preparación y consentimiento [ ]; contraste [bario/hidrosoluble] y técnica [simple/doble contraste]; vía rectal y dispositivo [ ]; fluoroscopia y proyecciones [ ]; tolerancia y limitaciones [ ]. Si sospecha de perforación o fuga, documentar selección de contraste hidrosoluble según contexto."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Colon (ciego-recto): calibre, haustras, mucosa [normales / alterados]. Reflujo ileocecal: [competente / incontinente]. Sin divertículos, pólipos, estenosis, masas / [diverticulosis / pólipos / estenosis / neoplasia]. Recto: [normal / patología]."
+        "text": "Colon opacificado [segmentos]; calibre, distensibilidad, contorno y haustras; mucosa/defectos de repleción [ ]; estenosis [nivel/longitud]; divertículos [ ]; masa/pólipo [ ]; fuga/extravasación [ ]; reflujo al íleon terminal solo si demostrado. Documentar segmentos no visualizados, preparación y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Enema opaco: [Normal / Diverticulosis / Pólipos / Neoplasia / Colitis]"
+        "text": "Enema opaco: [sin alteraciones significativas / diverticulosis / estenosis / defecto de repleción / colitis / fuga / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Colonoscopía con biopsia/polipectomía. TAC abdomen estadificación si neoplasia."
+        "text": "Correlacionar con endoscopia, TC u otros estudios según hallazgo e indicación. No usar como cribado rutinario de cáncer colorrectal ni inferir histología de defectos de repleción."
       }
     },
     "sections": [
@@ -1200,7 +1200,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Indicación y cirugía/ostomía previa [ ]; preparación y consentimiento [ ]; contraste [bario/hidrosoluble] y técnica [simple/doble contraste]; vía rectal y dispositivo [ ]; fluoroscopia y proyecciones [ ]; tolerancia y limitaciones [ ]. Si sospecha de perforación o fuga, documentar selección de contraste hidrosoluble según contexto.",
         "order": 0
       },
       {
@@ -1208,7 +1208,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Colon (ciego-recto): calibre, haustras, mucosa [normales / alterados]. Reflujo ileocecal: [competente / incontinente]. Sin divertículos, pólipos, estenosis, masas / [diverticulosis / pólipos / estenosis / neoplasia]. Recto: [normal / patología].",
+        "placeholder": "Colon opacificado [segmentos]; calibre, distensibilidad, contorno y haustras; mucosa/defectos de repleción [ ]; estenosis [nivel/longitud]; divertículos [ ]; masa/pólipo [ ]; fuga/extravasación [ ]; reflujo al íleon terminal solo si demostrado. Documentar segmentos no visualizados, preparación y limitaciones.",
         "order": 1
       },
       {
@@ -1216,7 +1216,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enema opaco: [Normal / Diverticulosis / Pólipos / Neoplasia / Colitis]",
+        "placeholder": "Enema opaco: [sin alteraciones significativas / diverticulosis / estenosis / defecto de repleción / colitis / fuga / estudio limitado].",
         "order": 2
       },
       {
@@ -1224,7 +1224,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Colonoscopía con biopsia/polipectomía. TAC abdomen estadificación si neoplasia.",
+        "placeholder": "Correlacionar con endoscopia, TC u otros estudios según hallazgo e indicación. No usar como cribado rutinario de cáncer colorrectal ni inferir histología de defectos de repleción.",
         "order": 3
       }
     ],
@@ -1240,7 +1240,7 @@
     "id": "35b42790-627d-4296-adfb-b51c72a3d891",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Plantilla estándar para Enema Opaco / Colon por Enema (Simple/Doble Contraste)",
+    "description": "Plantilla estándar para Enema Opaco / Colon por Enema (Simple/Doble Contraste) Retirada del selector en Tanda 75: duplicado del enema opaco diagnóstico simple/doble contraste. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -1293,7 +1293,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -3385,7 +3385,7 @@
     "id": "abcf4316-0b8a-4ee9-a6aa-cd61799a7bd0",
     "body_part": "ESTÓMAGO/DUODENO",
     "version": "1.0",
-    "description": "Tránsito gastroduodenal con bario",
+    "description": "Tránsito gastroduodenal con bario Retirada del selector en Tanda 75: duplicado de tránsito gastroduodenal simple/doble contraste. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3438,7 +3438,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -3450,7 +3450,7 @@
     "id": "e4744e28-be82-4529-947f-282f86d3a950",
     "body_part": "ESTÓMAGO/DUODENO",
     "version": "1.0",
-    "description": "Estudio contrastado de estómago y duodeno",
+    "description": "Estudio contrastado de estómago y duodeno Retirada del selector en Tanda 75: duplicado de tránsito gastroduodenal simple/doble contraste. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3503,35 +3503,35 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "export_fallback"
   },
   {
-    "name": "Gastroduodenal (Tránsito Estómago/Duodeno Simple/Doble Contraste)",
+    "name": "Tránsito Gastroduodenal (Estómago y Duodeno)",
     "modality": "CR",
     "id": "d24cb619-87f6-4480-993a-ef5ad16509f8",
     "body_part": "ESTÓMAGO/DUODENO",
     "version": "1.0",
-    "description": "Plantilla estándar para Gastroduodenal (Tránsito Estómago/Duodeno Simple/Doble Contraste)",
+    "description": "Examen fluoroscópico contrastado del esófago distal cuando indicado, estómago y duodeno; protocolo simple o doble contraste según pregunta clínica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Indicación clínica [ ]; contraste [bario/hidrosoluble] y protocolo [simple/doble contraste]; agente efervescente/hipotónico [si utilizado]; posición y maniobras de compresión/rotación [ ]; proyecciones y registro fluoroscópico [ ]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Estómago: morfología, posición, calibre [normales / alterados]. Pliegues: [normales / engrosados / borrados]. Mucosa: [regular / nódulos / úlcera / masa]. Duodeno: recorrido, calibre, pliegues [normales / alterados]. Ángulo Treitz: [normal]. Vaciamiento: [normal / retardado]."
+        "text": "Esófago distal/unión gastroesofágica solo si evaluados [ ]; estómago: posición, distensión, contorno, pliegues, mucosa, compresibilidad y vaciamiento; píloro y bulbo; duodeno y ángulo duodenoyeyunal; defectos de repleción, úlcera, estenosis, hernia, divertículo o extravasación [ ]. Describir segmentos no visualizados y calidad de distensión/recubrimiento."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Gastroduodenal: [Normal / Úlcera péptica / Gastritis / Neoplasia / Obstrucción pilórica / Diverticulosis]"
+        "text": "Tránsito gastroduodenal: [sin alteraciones significativas / úlcera / estenosis / defecto de repleción / hernia hiatal / alteración del vaciamiento / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Endoscopia gástrica/duodenal con biopsia."
+        "text": "Endoscopia/TC/RM u otra evaluación según hallazgo y pregunta clínica. No diagnosticar gastritis histológica ni enfermedad mucosa microscópica por fluoroscopia aislada."
       }
     },
     "sections": [
@@ -3540,7 +3540,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Indicación clínica [ ]; contraste [bario/hidrosoluble] y protocolo [simple/doble contraste]; agente efervescente/hipotónico [si utilizado]; posición y maniobras de compresión/rotación [ ]; proyecciones y registro fluoroscópico [ ].",
         "order": 0
       },
       {
@@ -3548,7 +3548,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Estómago: morfología, posición, calibre [normales / alterados]. Pliegues: [normales / engrosados / borrados]. Mucosa: [regular / nódulos / úlcera / masa]. Duodeno: recorrido, calibre, pliegues [normales / alterados]. Ángulo Treitz: [normal]. Vaciamiento: [normal / retardado].",
+        "placeholder": "Esófago distal/unión gastroesofágica solo si evaluados [ ]; estómago: posición, distensión, contorno, pliegues, mucosa, compresibilidad y vaciamiento; píloro y bulbo; duodeno y ángulo duodenoyeyunal; defectos de repleción, úlcera, estenosis, hernia, divertículo o extravasación [ ]. Describir segmentos no visualizados y calidad de distensión/recubrimiento.",
         "order": 1
       },
       {
@@ -3556,7 +3556,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Gastroduodenal: [Normal / Úlcera péptica / Gastritis / Neoplasia / Obstrucción pilórica / Diverticulosis]",
+        "placeholder": "Tránsito gastroduodenal: [sin alteraciones significativas / úlcera / estenosis / defecto de repleción / hernia hiatal / alteración del vaciamiento / estudio limitado].",
         "order": 2
       },
       {
@@ -3564,7 +3564,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Endoscopia gástrica/duodenal con biopsia.",
+        "placeholder": "Endoscopia/TC/RM u otra evaluación según hallazgo y pregunta clínica. No diagnosticar gastritis histológica ni enfermedad mucosa microscópica por fluoroscopia aislada.",
         "order": 3
       }
     ],
@@ -3575,28 +3575,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Esofagograma (Simple / Doble Contraste / Bajo Pantalla TV)",
+    "name": "Esofagograma (Simple o Doble Contraste)",
     "modality": "CR",
     "id": "3948e695-fc22-4144-966f-b59887220691",
     "body_part": "ESÓFAGO",
     "version": "1.0",
-    "description": "Tránsito esofágico con bario",
+    "description": "Estudio fluoroscópico del esófago para evaluación morfológica y funcional según indicación.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Indicación [disfagia sólida/líquida/odinofagia/reflujo/sospecha de fuga/otra]; contraste [bario/hidrosoluble] y técnica [simple/doble]; posiciones [ ]; degluciones observadas y registro fluoroscópico/vídeo [ ]; tableta/bolo sólido [si indicado y administrado]; maniobras de reflujo [si realizadas]."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Esófago: calibre, recorrido, motilidad [normales / alterados]. Mucosa: [regular / irregular / ulcerada]. Sin estenosis, divertículos, anillo Schatzki, hernia hiatal / [estenosis / divertículo / anillo / hernia hiatal]. Vaciamiento: [completo / retardado]."
+        "text": "Faringe y esófago cervical solo si incluidos; trayecto, calibre, distensibilidad y mucosa esofágica; peristalsis y aclaramiento; unión gastroesofágica y hiato; estenosis, anillos, divertículos, membranas, defectos de repleción, hernia, fuga o aspiración [ ]. Reflujo gastroesofágico solo si observado durante el protocolo; correlacionar con síntomas reportados. Documentar limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Esofagograma: [Normal / Hernia hiatal / Estenosis / Divertículo / Acalasia / Reflujo]"
+        "text": "Esofagograma: [sin alteraciones estructurales/funcionales significativas / trastorno de motilidad sospechado / estenosis / anillo / divertículo / hernia hiatal / fuga / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Manometría / Endoscopia / pHmetría según hallazgo."
+        "text": "Manometría, endoscopia o pH-impedanciometría según pregunta clínica. Si hay aspiración significativa, considerar evaluación de deglución orofaríngea específica; no sustituirla por esofagograma."
       }
     },
     "sections": [
@@ -3605,7 +3605,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Indicación [disfagia sólida/líquida/odinofagia/reflujo/sospecha de fuga/otra]; contraste [bario/hidrosoluble] y técnica [simple/doble]; posiciones [ ]; degluciones observadas y registro fluoroscópico/vídeo [ ]; tableta/bolo sólido [si indicado y administrado]; maniobras de reflujo [si realizadas].",
         "order": 0
       },
       {
@@ -3613,7 +3613,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Esófago: calibre, recorrido, motilidad [normales / alterados]. Mucosa: [regular / irregular / ulcerada]. Sin estenosis, divertículos, anillo Schatzki, hernia hiatal / [estenosis / divertículo / anillo / hernia hiatal]. Vaciamiento: [completo / retardado].",
+        "placeholder": "Faringe y esófago cervical solo si incluidos; trayecto, calibre, distensibilidad y mucosa esofágica; peristalsis y aclaramiento; unión gastroesofágica y hiato; estenosis, anillos, divertículos, membranas, defectos de repleción, hernia, fuga o aspiración [ ]. Reflujo gastroesofágico solo si observado durante el protocolo; correlacionar con síntomas reportados. Documentar limitaciones.",
         "order": 1
       },
       {
@@ -3621,7 +3621,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Esofagograma: [Normal / Hernia hiatal / Estenosis / Divertículo / Acalasia / Reflujo]",
+        "placeholder": "Esofagograma: [sin alteraciones estructurales/funcionales significativas / trastorno de motilidad sospechado / estenosis / anillo / divertículo / hernia hiatal / fuga / estudio limitado].",
         "order": 2
       },
       {
@@ -3629,7 +3629,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Manometría / Endoscopia / pHmetría según hallazgo.",
+        "placeholder": "Manometría, endoscopia o pH-impedanciometría según pregunta clínica. Si hay aspiración significativa, considerar evaluación de deglución orofaríngea específica; no sustituirla por esofagograma.",
         "order": 3
       }
     ],
@@ -3645,7 +3645,7 @@
     "id": "b9f6ef2a-6e3c-4f4f-b04c-d3442b0e59d8",
     "body_part": "ESÓFAGO",
     "version": "1.0",
-    "description": "Plantilla estándar para Esofagograma (Tránsito Esofágico Simple/Doble Contraste)",
+    "description": "Plantilla estándar para Esofagograma (Tránsito Esofágico Simple/Doble Contraste) Retirada del selector en Tanda 75: duplicado de esofagograma simple/doble contraste. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3698,7 +3698,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -3710,7 +3710,7 @@
     "id": "c7f022ec-27e1-45aa-800f-2923e2d57c41",
     "body_part": "ESÓFAGO",
     "version": "1.0",
-    "description": "Estudio contrastado de esófago con bario",
+    "description": "Estudio contrastado de esófago con bario Retirada del selector en Tanda 75: duplicado de esofagograma; sus placeholders asumían reflujo ausente aunque no siempre se realizan maniobras provocativas. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -3763,7 +3763,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -5135,28 +5135,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Tránsito Intestinal / Enteroclisis / Enterograma (Simple / Doble Contraste 6h / Hidrosoluble)",
+    "name": "Tránsito del Intestino Delgado (Small-Bowel Follow-Through)",
     "modality": "CR",
     "id": "6c457c6c-d2ec-44d6-9cbf-a6224573e839",
     "body_part": "INTESTINO",
     "version": "1.0",
-    "description": "Estudio del intestino delgado",
+    "description": "Examen fluoroscópico del intestino delgado tras administración oral de contraste y adquisición seriada durante el tránsito.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Indicación [ ]; contraste oral [bario/hidrosoluble] y volumen administrado [ ]; hora de inicio [ ]; imágenes seriadas según tránsito y condición clínica; posiciones/compresión/fluoroscopia dirigida [ ]. Si se realiza desafío de contraste hidrosoluble por obstrucción, documentar protocolo y tiempos reales, sin asumir un intervalo universal."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Yeyuno/íleon: calibre, pliegues, motilidad [normales / alterados]. Válvula ileocecal: [competente / incontinente]. Tiempo tránsito: [normal / acelerado / retardado]. Sin estenosis, fístulas, masas / [estenosis / fístula / masa / Crohn]."
+        "text": "Progresión del contraste por duodeno, yeyuno e íleon; distribución, calibre, pliegues, distensibilidad, motilidad y tiempo de tránsito [ ]; transición/retardo [ ]; estenosis, dilatación, divertículos, fístulas, defectos de repleción o fuga [ ]; llegada al colon y tiempo [ ]. Documentar segmentos no visualizados y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Tránsito intestinal: [Normal / Enfermedad Crohn / Estenosis / Fístula / Neoplasia]"
+        "text": "Tránsito del intestino delgado: [sin alteraciones significativas / tránsito retardado / obstrucción o retraso de progresión / estenosis / fístula / hallazgo focal / estudio limitado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Entero-RM/TAC para evaluación mural/extramural. Colonoscopía con ileoscopía."
+        "text": "TC/RM enterografía o endoscopia según indicación. La fluoroscopia convencional tiene limitaciones para enfermedad mural/extramural y ha sido sustituida en muchas indicaciones de enfermedad inflamatoria por enterografía seccional."
       }
     },
     "sections": [
@@ -5165,7 +5165,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Indicación [ ]; contraste oral [bario/hidrosoluble] y volumen administrado [ ]; hora de inicio [ ]; imágenes seriadas según tránsito y condición clínica; posiciones/compresión/fluoroscopia dirigida [ ]. Si se realiza desafío de contraste hidrosoluble por obstrucción, documentar protocolo y tiempos reales, sin asumir un intervalo universal.",
         "order": 0
       },
       {
@@ -5173,7 +5173,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Yeyuno/íleon: calibre, pliegues, motilidad [normales / alterados]. Válvula ileocecal: [competente / incontinente]. Tiempo tránsito: [normal / acelerado / retardado]. Sin estenosis, fístulas, masas / [estenosis / fístula / masa / Crohn].",
+        "placeholder": "Progresión del contraste por duodeno, yeyuno e íleon; distribución, calibre, pliegues, distensibilidad, motilidad y tiempo de tránsito [ ]; transición/retardo [ ]; estenosis, dilatación, divertículos, fístulas, defectos de repleción o fuga [ ]; llegada al colon y tiempo [ ]. Documentar segmentos no visualizados y limitaciones.",
         "order": 1
       },
       {
@@ -5181,7 +5181,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tránsito intestinal: [Normal / Enfermedad Crohn / Estenosis / Fístula / Neoplasia]",
+        "placeholder": "Tránsito del intestino delgado: [sin alteraciones significativas / tránsito retardado / obstrucción o retraso de progresión / estenosis / fístula / hallazgo focal / estudio limitado].",
         "order": 2
       },
       {
@@ -5189,7 +5189,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Entero-RM/TAC para evaluación mural/extramural. Colonoscopía con ileoscopía.",
+        "placeholder": "TC/RM enterografía o endoscopia según indicación. La fluoroscopia convencional tiene limitaciones para enfermedad mural/extramural y ha sido sustituida en muchas indicaciones de enfermedad inflamatoria por enterografía seccional.",
         "order": 3
       }
     ],
@@ -5205,7 +5205,7 @@
     "id": "7f6fefef-9425-41ff-990b-8fa6985f8c44",
     "body_part": "INTESTINO DELGADO",
     "version": "1.0",
-    "description": "Estudio del intestino delgado con contraste",
+    "description": "Estudio del intestino delgado con contraste Retirada del selector en Tanda 75: duplicado del tránsito fluoroscópico del intestino delgado. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5258,7 +5258,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -5270,7 +5270,7 @@
     "id": "330cf28c-0590-48de-b3ab-47e34c3705a9",
     "body_part": "INTESTINO DELGADO",
     "version": "1.0",
-    "description": "Plantilla estándar para Tránsito Intestinal / Enteroclisis / Enterograma",
+    "description": "Plantilla estándar para Tránsito Intestinal / Enteroclisis / Enterograma Retirada del selector en Tanda 75: duplicado del tránsito fluoroscópico del intestino delgado. Se conserva el UUID para informes históricos.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5323,7 +5323,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -10325,6 +10325,71 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar hallazgos relevantes al equipo quirúrgico en el acto operatorio. La conducta de exploración, extracción o reparación corresponde al equipo tratante.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Enteroclisis Fluoroscópica del Intestino Delgado",
+    "modality": "CR",
+    "id": "c5d6e7f8-9012-4a34-bc56-d7e8f9012345",
+    "body_part": "INTESTINO",
+    "version": "1.0",
+    "description": "Examen fluoroscópico del intestino delgado con administración de contraste a través de sonda enteral posicionada distal al píloro.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [ ]; preparación [ ]; colocación y posición final de sonda nasoenteral [ ]; contraste [bario/hidrosoluble], método/ritmo de infusión [según protocolo y tolerancia]; fluoroscopia continua/intermitente y proyecciones [ ]; tolerancia/limitaciones [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Distensión y recubrimiento del duodeno, yeyuno e íleon; distribución y calibre de asas; pliegues y patrón mucoso; motilidad; estenosis, transición, divertículos, fístulas, defectos de repleción o fuga [ ]; segmentos no distendidos/no evaluables [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Enteroclisis: [sin alteraciones significativas / estenosis / alteración mucosa / fístula / obstrucción / estudio limitado]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "TC/RM enterografía, endoscopia o evaluación adicional según indicación. La enteroclisis es invasiva y se reserva para escenarios seleccionados; no es intercambiable con el tránsito oral ni con enterografía por TC/RM."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación [ ]; preparación [ ]; colocación y posición final de sonda nasoenteral [ ]; contraste [bario/hidrosoluble], método/ritmo de infusión [según protocolo y tolerancia]; fluoroscopia continua/intermitente y proyecciones [ ]; tolerancia/limitaciones [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Distensión y recubrimiento del duodeno, yeyuno e íleon; distribución y calibre de asas; pliegues y patrón mucoso; motilidad; estenosis, transición, divertículos, fístulas, defectos de repleción o fuga [ ]; segmentos no distendidos/no evaluables [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Enteroclisis: [sin alteraciones significativas / estenosis / alteración mucosa / fístula / obstrucción / estudio limitado].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "TC/RM enterografía, endoscopia o evaluación adicional según indicación. La enteroclisis es invasiva y se reserva para escenarios seleccionados; no es intercambiable con el tránsito oral ni con enterografía por TC/RM.",
         "order": 3
       }
     ],
