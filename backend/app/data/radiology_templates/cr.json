@@ -780,37 +780,20 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Enema Opaco Diagnóstico (Simple o Doble Contraste)",
+    "name": "Enema Opaco de Contraste Único (Bario / Hidrosoluble)",
     "modality": "CR",
     "id": "e9a123ef-5120-406b-bb9b-d587d5fb6481",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Estudio fluoroscópico contrastado del colon por vía retrógrada; técnica simple o doble contraste según indicación.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Indicación y cirugía/ostomía previa [ ]; preparación y consentimiento [ ]; contraste [bario/hidrosoluble] y técnica [simple/doble contraste]; vía rectal y dispositivo [ ]; fluoroscopia y proyecciones [ ]; tolerancia y limitaciones [ ]. Si sospecha de perforación o fuga, documentar selección de contraste hidrosoluble según contexto."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Colon opacificado [segmentos]; calibre, distensibilidad, contorno y haustras; mucosa/defectos de repleción [ ]; estenosis [nivel/longitud]; divertículos [ ]; masa/pólipo [ ]; fuga/extravasación [ ]; reflujo al íleon terminal solo si demostrado. Documentar segmentos no visualizados, preparación y limitaciones."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Enema opaco: [sin alteraciones significativas / diverticulosis / estenosis / defecto de repleción / colitis / fuga / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con endoscopia, TC u otros estudios según hallazgo e indicación. No usar como cribado rutinario de cáncer colorrectal ni inferir histología de defectos de repleción."
-      }
-    },
+    "description": "Enema fluoroscópico de contraste único para opacificación luminal del colon. Usar contraste hidrosoluble cuando el contexto clínico lo requiera, como sospecha de fuga/perforación, obstrucción/volvulus o evaluación posquirúrgica.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y cirugía/ostomía previa [ ]; preparación y consentimiento [ ]; contraste [bario/hidrosoluble] y técnica [simple/doble contraste]; vía rectal y dispositivo [ ]; fluoroscopia y proyecciones [ ]; tolerancia y limitaciones [ ]. Si sospecha de perforación o fuga, documentar selección de contraste hidrosoluble según contexto.",
+        "placeholder": "Indicación y antecedentes clínicos/quirúrgicos [ ]; ostomía o anastomosis [ ]; preparación y limitaciones [ ]. Contraste [bario de baja densidad / hidrosoluble y concentración según protocolo]; vía de administración [rectal / ostomía]; documentar segmentos a opacificar. Registrar fluoroscopia, compresión/rotación, proyecciones y tolerancia. En sospecha de fuga/perforación, obstrucción/volvulus o evaluación posquirúrgica, documentar la elección de contraste hidrosoluble cuando corresponda.",
         "order": 0
       },
       {
@@ -818,7 +801,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Colon opacificado [segmentos]; calibre, distensibilidad, contorno y haustras; mucosa/defectos de repleción [ ]; estenosis [nivel/longitud]; divertículos [ ]; masa/pólipo [ ]; fuga/extravasación [ ]; reflujo al íleon terminal solo si demostrado. Documentar segmentos no visualizados, preparación y limitaciones.",
+        "placeholder": "Colon opacificado [segmentos]; calibre, distensibilidad, contorno y haustras; estenosis [nivel/longitud]; divertículos [ ]; defectos de repleción [ ]; masa [ ]; fístula o fuga/extravasación [solo si demostrada]; anatomía posquirúrgica/ostomía [ ]. Documentar segmentos no visualizados, preparación, superposición y limitaciones. No afirmar evaluación mucosa fina propia del doble contraste.",
         "order": 1
       },
       {
@@ -826,7 +809,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Enema opaco: [sin alteraciones significativas / diverticulosis / estenosis / defecto de repleción / colitis / fuga / estudio limitado].",
+        "placeholder": "Enema de contraste único: [hallazgos luminales / estenosis / obstrucción o volvulus / diverticulosis / fuga demostrada / anatomía posquirúrgica / estudio limitado].",
         "order": 2
       },
       {
@@ -834,7 +817,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con endoscopia, TC u otros estudios según hallazgo e indicación. No usar como cribado rutinario de cáncer colorrectal ni inferir histología de defectos de repleción.",
+        "placeholder": "Correlacionar con endoscopia, TC u otros estudios según indicación y hallazgos. No usar como cribado colorrectal rutinario cuando existen alternativas apropiadas ni inferir histología de defectos de repleción.",
         "order": 3
       }
     ],
@@ -843,6 +826,54 @@
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
     "content_source": "export_fallback"
+  },
+  {
+    "name": "Enema Opaco de Doble Contraste (Bario + Aire)",
+    "modality": "CR",
+    "id": "391952be-6cd5-41cf-ba9a-2328f75770ee",
+    "body_part": "COLON",
+    "version": "1.0",
+    "description": "Enema fluoroscópico con bario de alta densidad y aire para recubrimiento mucoso y distensión colónica. Requiere preparación y criterios de calidad propios; no sustituye el enema de contraste único para escenarios como fuga, obstrucción o evaluación posquirúrgica.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación clínica [ ]; antecedentes quirúrgicos/endoscópicos [ ]; preparación colónica [ ]; tolerancia [ ]. Documentar suspensión baritada de alta densidad según protocolo, insuflación de aire, vía rectal y dispositivo. Registrar calidad de recubrimiento mucoso y distensión, segmentos examinados bajo fluoroscopia, proyecciones/pronación-supinación/decúbitos y limitaciones. No utilizar esta técnica si el contexto contraindica la distensión o el doble contraste; individualizar la selección del estudio.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Describir recubrimiento baritado y distensión por segmentos; mucosa, haustras, pólipos/defectos de repleción, masas, divertículos y estenosis con localización y extensión. Indicar si cada segmento fue adecuadamente visualizado en doble contraste y en distintas posiciones; documentar residuo fecal, recubrimiento insuficiente, segmentos no evaluables y limitaciones. No declarar colon normal si la preparación, cobertura o distensión son inadecuadas.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Enema de doble contraste: [hallazgos mucosos y luminales / defecto de repleción / pólipo sospechoso / diverticulosis / estenosis / estudio limitado]. Precisar calidad diagnóstica y segmentos adecuadamente evaluados.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con endoscopia, TC u otros estudios según hallazgos e indicación. No inferir histología ni emitir recomendaciones de tratamiento o vigilancia automática.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
   },
   {
     "name": "Radiografía de Columna Total (Escaneograma)",
