@@ -6552,7 +6552,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Indicación y contexto [colecistitis aguda grave/alto riesgo quirúrgico/emp em a/otra]; confirmar que se ha valorado colecistectomía como tratamiento de primera línea cuando sea factible y que la colecistostomía está indicada como alternativa o puente. Ecografía y/o TC para planificar vesícula, hígado, colon y órganos interpuestos; documentar coagulopatía, ascitis y anatomía. Seleccionar ruta transhepática o transperitoneal según anatomía y riesgo; la ruta transhepática suele preferirse por estabilidad del catéter, pero ponderar enfermedad hepática y riesgo hemorrágico. Guía [US/fluoroscopia/TC], técnica [Seldinger/trocar], calibre/tipo, fijación, aspiración, muestras y contraste solo si indicado."
+        "text": "Indicación y contexto [colecistitis aguda grave/alto riesgo quirúrgico/empiema/otra]; confirmar que se ha valorado colecistectomía como tratamiento de primera línea cuando sea factible y que la colecistostomía está indicada como alternativa o puente. Ecografía y/o TC para planificar vesícula, hígado, colon y órganos interpuestos; documentar coagulopatía, ascitis y anatomía. Seleccionar ruta transhepática o transperitoneal según anatomía y riesgo; la ruta transhepática suele preferirse por estabilidad del catéter, pero ponderar enfermedad hepática y riesgo hemorrágico. Guía [US/fluoroscopia/TC], técnica [Seldinger/trocar], calibre/tipo, fijación, aspiración, muestras y contraste solo si indicado."
       },
       "Hallazgos": {
         "required": true,
@@ -6573,7 +6573,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y contexto [colecistitis aguda grave/alto riesgo quirúrgico/emp em a/otra]; confirmar que se ha valorado colecistectomía como tratamiento de primera línea cuando sea factible y que la colecistostomía está indicada como alternativa o puente. Ecografía y/o TC para planificar vesícula, hígado, colon y órganos interpuestos; documentar coagulopatía, ascitis y anatomía. Seleccionar ruta transhepática o transperitoneal según anatomía y riesgo; la ruta transhepática suele preferirse por estabilidad del catéter, pero ponderar enfermedad hepática y riesgo hemorrágico. Guía [US/fluoroscopia/TC], técnica [Seldinger/trocar], calibre/tipo, fijación, aspiración, muestras y contraste solo si indicado.",
+        "placeholder": "Indicación y contexto [colecistitis aguda grave/alto riesgo quirúrgico/empiema/otra]; confirmar que se ha valorado colecistectomía como tratamiento de primera línea cuando sea factible y que la colecistostomía está indicada como alternativa o puente. Ecografía y/o TC para planificar vesícula, hígado, colon y órganos interpuestos; documentar coagulopatía, ascitis y anatomía. Seleccionar ruta transhepática o transperitoneal según anatomía y riesgo; la ruta transhepática suele preferirse por estabilidad del catéter, pero ponderar enfermedad hepática y riesgo hemorrágico. Guía [US/fluoroscopia/TC], técnica [Seldinger/trocar], calibre/tipo, fijación, aspiración, muestras y contraste solo si indicado.",
         "order": 0
       },
       {
