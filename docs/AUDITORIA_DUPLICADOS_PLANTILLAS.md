@@ -378,3 +378,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Ecografía de codo y protocolo dedicado de nervio cubital:** mantener el estudio MSK de codo como examen regional que incluye nervio cubital medial y dinámica básica; el protocolo neuromuscular dedicado sigue reservado a neuropatía focal compleja/cuantiﬁcación específica. No excluir el nervio de la evaluación anatómica habitual.
 - **Ecografía MSK cervical vs ecografía de partes blandas del cuello:** mantener separadas: músculos/arquitectura/maniobras musculoesqueléticas frente a masas, ganglios, tiroides y otras estructuras cervicales.
 - No se justifica crear nuevas plantillas ni fusionar estas entradas.
+
+
+## Triage de agrupaciones y duplicados — Tanda 224
+
+- **Neurosonografía neonatal vs ecografía transfontanelar genérica:** conservar como protocolo dedicado por edad, ventanas y métricas de lesión prematura/ventriculomegalia; no fusionar con neurosonografía de lactante mayor u otros estudios craneales dirigidos.
+- **Ecografía salival vs partes blandas/ganglios cervicales:** mantener separadas por glándula/conducto y patología obstructiva/inflamatoria frente a masas y ganglios cervicales.
+- **Hombro MSK vs artro-RM/RM de hombro:** mantener separadas. US valora manguito, bíceps, bursa y dinámica; no caracteriza de forma completa labrum ni patología intraarticular profunda.
+- **Ecografía hepática ± Doppler ± elastografía vs ecografía abdominal completa/superior:** mantener como flujo específico hepático multiparamétrico. Doppler/elastografía son componentes opcionales del mismo estudio, no razones para duplicar plantillas por modalidad añadida.
+- **Ecografía mamaria diagnóstica vs intervencionismo mamario guiado:** mantener separadas; la primera caracteriza y asigna BI-RADS, la segunda documenta consentimiento/procedimiento/dispositivo/muestras/complicaciones.
+- No se identifican divisiones adicionales justificadas.
