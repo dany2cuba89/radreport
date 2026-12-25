@@ -2123,3 +2123,35 @@ def test_tanda_180_carotid_spinal_pulmonary_dacryocystography_and_orbits():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+
+
+
+def test_tanda_181_joint_arthrography_is_selective_and_modality_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    expected = {
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801": "Artrografía de Hombro",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d802": "Artrografía de Cadera",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d803": "Artrografía de Rodilla",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d804": "Artrografía de Tobillo",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805": "Artrografía de Muñeca",
+    }
+    items = [by_id[template_id] for template_id in expected]
+    for template_id, item in zip(expected, items):
+        assert item["name"] == expected[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert [item["defaults"][section["label"]]["text"] for section in item["sections"]] == [section["placeholder"] for section in item["sections"]]
+
+    shoulder = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801"]["sections"]).lower()
+    assert "inestabilidad" in shoulder and "aber" in shoulder and "desgarro parcial" in shoulder
+    hip = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d802"]["sections"]).lower()
+    assert "radiografías" in hip and "artrosis moderada-avanzada" in hip and "cam/pincer" in hip
+    knee = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d803"]["sections"]).lower()
+    assert "posoperatorio" in knee and "menisco" in knee and "no recomendar artro-rm rutinaria" in knee
+    ankle = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d804"]["sections"]).lower()
+    assert "no es rutinaria" in ankle and "rm o tc sin contraste" in ankle
+    wrist = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805"]["sections"]).lower()
+    assert "radiocarpiano" in wrist and "mediocarpiano" in wrist and "1,5 t" in wrist
