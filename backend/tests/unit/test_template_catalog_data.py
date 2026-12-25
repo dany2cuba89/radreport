@@ -1272,6 +1272,18 @@ def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
     assert "organificación" in iodine["description"].lower()
     assert "no se organifica" in pertechnetate["description"].lower()
     assert "no informar organificación" in pertechnetate["sections"][1]["placeholder"].lower()
+    iodine_technique = iodine["sections"][0]["placeholder"].lower()
+    iodine_findings = iodine["sections"][1]["placeholder"].lower()
+    tc_technique = pertechnetate["sections"][0]["placeholder"].lower()
+    tc_findings = pertechnetate["sections"][1]["placeholder"].lower()
+    assert "2–6 h" in iodine_technique and "4–6 h" in iodine_technique and "24 h" in iodine_technique
+    assert "phantom" in iodine_technique and "referencias locales validadas" in iodine_technique
+    assert "no equiparar intensidad visual" in iodine_findings
+    assert "5–30 min" in tc_technique and "15–20 min" in tc_technique
+    assert "no denominarla raiu" in tc_technique
+    assert "no se organifica" in tc_findings and "puede existir discordancia" in tc_findings
+    assert all(set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"} for item in (iodine, pertechnetate))
+    assert all(not (section["default_text"] or "").strip() for item in (iodine, pertechnetate) for section in item["sections"])
 
 
 
