@@ -3040,7 +3040,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñón derecho e izquierdo: localización/rotación [ ], longitud [ ] mm, grosor/ecogenicidad parenquimatosa y diferenciación corticomedular [ ], quistes/displasia/lesiones [ ]. Sistema colector por lado: diámetro AP de pelvis [ ] mm (plano transversal a nivel hiliar), cálices [sin dilatación/centrales/periféricos], uréter [no visible/visible, calibre máximo y segmento], parénquima [normal/anormal], vejiga [normal/anormal]. Clasificación UTD posnatal [P1/P2/P3/no clasificable], basada en el hallazgo de mayor riesgo; indicar cada componente que la determina. Vejiga: distensión/volumen pre y postmiccional [ ], pared, contorno, contenido, ureterocele [ ]. Uretra posterior [ ]. Posición y limitaciones [ ].",
+        "placeholder": "Riñón derecho e izquierdo: localización/rotación [ ], longitud [ ] mm, grosor/ecogenicidad parenquimatosa y diferenciación corticomedular [ ], quistes/displasia/lesiones [ ]. Sistema colector por lado: diámetro AP de pelvis [ ] mm (plano transversal a nivel hiliar), cálices [sin dilatación/centrales/periféricos], uréter [no visible/visible, calibre máximo; ≥4 mm si se mide], parénquima [normal/anormal], vejiga [normal/anormal]. Clasificación UTD posnatal [P1/P2/P3/no clasificable] según rasgo de mayor riesgo: P1 APD 10–<15 mm o dilatación central aislada; P2 APD ≥15 mm, dilatación calicial periférica o uréter ≥4 mm en contexto de APD ≥10 mm/dilatación calicial; P3 alteración parenquimatosa, vesical o uretral con dilatación del tracto. Indicar cada componente que determina la categoría. Vejiga: distensión/volumen pre y postmiccional [ ], pared, contorno, contenido, ureterocele [ ]. Uretra posterior [ ]. Posición y limitaciones [ ].",
         "order": 1
       },
       {
@@ -3048,7 +3048,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Tracto urinario [sin anomalías ecográficas significativas / hallazgo descrito]. Dilatación [lado, APD y patrón calicial], uréter [ ], parénquima [ ], vejiga [ ]. UTD [P1/P2/P3/no clasificable] y rasgo de mayor riesgo [ ]. Comparación con prenatal/previo [ ]. La ecografía no confirma ni excluye por sí sola reflujo vesicoureteral, ni determina función diferencial u obstrucción funcional.",
+        "placeholder": "Tracto urinario [sin anomalías ecográficas significativas / hallazgo descrito]. Dilatación [lado, APD y patrón calicial], uréter [ ], parénquima [ ], vejiga [ ]. UTD [P1/P2/P3/no clasificable] y rasgo de mayor riesgo [ ]; categoría según componente de mayor riesgo, no APD aislado. Comparación con prenatal/previo [ ]. La ecografía no confirma ni excluye por sí sola reflujo vesicoureteral ni determina función diferencial u obstrucción funcional.",
         "order": 2
       },
       {
@@ -3079,7 +3079,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado sintomático y tiempo de evolución [ ]. Sonda lineal de alta frecuencia. Modo B bilateral comparativo, planos longitudinal/transversal; documentar posición, eje, volumen y ecogenicidad. Doppler color/power con PRF/filtro bajos y ganancia optimizada; parámetros comparables en ambos lados. Doppler espectral arterial y venoso por lado cuando sea técnicamente posible. Seguir ambos cordones desde testículo hasta canal inguinal/anillo externo, buscando torsión/espiralización. Registrar limitaciones. No retrasar consulta/intervención si la sospecha clínica es alta.",
+        "placeholder": "Indicación, lado sintomático y tiempo de evolución [ ]. Sonda lineal de alta frecuencia. Modo B bilateral comparativo, planos longitudinal/transversal; documentar posición/eje testicular, lie horizontal/anómalo y volumen. Doppler color/power con PRF/filtro bajos y ganancia optimizada; parámetros comparables en ambos lados. Doppler espectral arterial y venoso por lado cuando técnicamente posible. Seguir ambos cordones desde testículo hasta canal inguinal/anillo externo, buscando torsión/espiralización y signo del remolino. Registrar limitaciones. No retrasar consulta/intervención si la sospecha clínica es alta.",
         "order": 0
       },
       {
@@ -3087,7 +3087,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Testículos derecho e izquierdo: dimensiones/volumen, posición, eje y ecogenicidad [ ]. Perfusión intratesticular comparativa [simétrica/disminuida/aumentada/no demostrable], señal arterial y venosa, espectros si obtenidos [ ]. Cordón espermático de cada lado [normal/engrosado/signo del remolino/posición anómala]; extensión hasta canal inguinal [ ]. Epidídimo [tamaño/ecogenicidad/vascularidad]. Hidrocele, engrosamiento de pared, edema, hematocele, hernia u otros [ ]. Hallazgos secundarios y limitaciones [ ]. El flujo arterial conservado no descarta torsión parcial, intermitente o precoz.",
+        "placeholder": "Testículos derecho e izquierdo: dimensiones/volumen, posición, eje y ecogenicidad [ ]. Perfusión intratesticular comparativa [simétrica/disminuida/aumentada/no demostrable], señal arterial y venosa, espectros si obtenidos [ ]. Cordón espermático de cada lado [normal/engrosado/signo del remolino/posición anómala]; extensión hasta canal inguinal [ ]. Epidídimo [tamaño/ecogenicidad/vascularidad]. Hidrocele, engrosamiento de pared, edema, hematocele, hernia u otros [ ]. Hallazgos secundarios y limitaciones [ ]. El flujo arterial conservado no descarta torsión parcial, intermitente o precoz; en primeras horas el testículo puede parecer normal.",
         "order": 1
       },
       {
@@ -3125,7 +3125,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transabdominal pélvica con vejiga adecuadamente distendida; complementar vía transvaginal solo cuando sea clínicamente apropiado, consentido y factible. Documentar edad/estado puberal, FUM/embarazo si pertinente y limitaciones. Evaluar ambos ovarios y anexos en planos ortogonales; medir tres dimensiones y volumen con fórmula/convención consistente. Doppler color/power con ajustes de bajo flujo y comparación bilateral; espectral arterial y venoso si posible. Buscar pedículo retorcido/signo del remolino y trompa dilatada. Registrar si evaluación incompleta. No retrasar valoración urgente por completar el examen.",
+        "placeholder": "Ecografía transabdominal pélvica con vejiga adecuadamente distendida; complementar vía transvaginal solo cuando clínicamente apropiado, consentido y factible. Documentar edad/estado puberal, FUM/embarazo si pertinente y limitaciones. Evaluar ambos ovarios y anexos en planos ortogonales; medir tres dimensiones y volumen con fórmula/convención consistente. Doppler color/power con PRF y filtro de pared bajos para flujo venoso y arterial; espectral de ambos cuando posible. Comparar perfusión con lado contralateral; buscar pedículo retorcido/signo del remolino y trompa dilatada. Registrar si evaluación incompleta. No retrasar valoración urgente por completar el examen.",
         "order": 0
       },
       {
@@ -3133,7 +3133,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ovario derecho e izquierdo: posición, tres dimensiones/volumen, comparación volumétrica, ecogenicidad/edema estromal, folículos periféricos/centrales y lesión/quiste [ ]. Pedículo vascular [signo del remolino/torsión/no visualizado]; trompa [engrosamiento/dilatación]. Perfusión arterial y venosa por lado [presente/disminuida/no demostrada], con parámetros y limitaciones; la señal conservada no excluye torsión por irrigación dual o torsión parcial/intermitente. Líquido libre/hemoperitoneo, edema adyacente y otros hallazgos [ ]. Documentar dolor focal durante exploración si procede.",
+        "placeholder": "Ovario derecho e izquierdo: posición, tres dimensiones/volumen, comparación volumétrica, ecogenicidad/edema estromal, folículos periféricos/centrales y lesión/quiste [ ]. Pedículo vascular [signo del remolino/torsión/no visualizado]; trompa [engrosamiento/dilatación]. Perfusión arterial y venosa por lado [presente/disminuida/no demostrada], con parámetros y limitaciones; la obstrucción venosa puede preceder a la pérdida arterial y la irrigación dual permite flujo arterial conservado. Líquido libre/hemoperitoneo, edema adyacente y otros hallazgos [ ]. Documentar dolor focal durante exploración si procede.",
         "order": 1
       },
       {
@@ -3141,7 +3141,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Hallazgos sospechosos de torsión anexial/tubárica / hallazgos equívocos que no excluyen torsión / sin signos ecográficos identificados en este examen], indicando lado, aumento de volumen, edema, posición, pedículo/signo del remolino y estado del flujo. No emitir exclusión categórica por flujo Doppler conservado ni por ausencia de un signo aislado.",
+        "placeholder": "[Hallazgos sospechosos de torsión anexial/tubárica / hallazgos equívocos que no excluyen torsión / sin signos ecográficos identificados en este examen], indicando lado, aumento de volumen, edema, posición, pedículo/signo del remolino y estado de flujo arterial/venoso. No emitir exclusión categórica por flujo Doppler conservado ni por ausencia de un signo aislado; la ecografía no predice viabilidad ovárica.",
         "order": 2
       },
       {
@@ -3187,7 +3187,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Injerto [perfundido sin alteración Doppler significativa / hallazgo vascular descrito / limitado]. Arteria(s) [sin signos de estenosis hemodinámicamente significativa / sospecha de estenosis en ...], sustentado por PSV, relación con vaso receptor, aliasing y espectro distal; indicar arterias no valorables. Vena [permeable/alteración]. Perfusión parenquimatosa [ ]. Complicaciones [ ]. No aplicar un umbral aislado de PSV ni RI como diagnóstico universal; no diagnosticar rechazo por RI.",
+        "placeholder": "Injerto [perfundido sin alteración Doppler significativa / hallazgo vascular descrito / limitado]. Arteria(s) [sin signos de estenosis hemodinámicamente significativa / sospecha de estenosis en ...], sustentado por PSV, relación con vaso receptor, aliasing y espectro distal; indicar arterias no valorables. Vena [permeable/alteración]. Perfusión parenquimatosa [ ]. Complicaciones [ ]. RI elevado (>0,80) es inespecífico y depende también de edad/hemodinámica sistémica; no diagnosticar rechazo por RI. No aplicar un umbral aislado de PSV como diagnóstico universal.",
         "order": 2
       },
       {
