@@ -2925,3 +2925,20 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Prueba de no regresión:** comprueba nombre, alcance anatómico, ausencia de normalidad precargada y que el protocolo femoropoplíteo siga siendo independiente.
 
 **Límite:** la indicación y cobertura final dependen de la pregunta clínica, la técnica y el protocolo institucional; la plantilla no prescribe adquisición universal ni tratamiento.
+
+
+## Tanda 109 — Desagregación de vaciamiento gástrico sólido, líquido y dual
+
+**Resultado:** se retira del selector activo la plantilla paraguas `e21a6a10-9c3d-4a5b-8f21-001000000001` y se crean tres plantillas específicas: comida sólida estandarizada en adultos (`f1a0c00a-0001-4000-8000-000000000001`), fase líquida (`f1a0c00a-0001-4000-8000-000000000002`) y estudio dual sólido-líquido (`f1a0c00a-0001-4000-8000-000000000003`). El UUID anterior se conserva inactivo para informes históricos.
+
+**Justificación clínica:** la comida sólida estandarizada, la fase líquida y el estudio dual difieren en composición, fisiología medida, adquisición, trazadores y valores de referencia. La fase líquida puede ser complementaria o realizarse separadamente; el protocolo dual exige separar y cuantificar cada fase. No se deben aplicar valores de referencia de una fase a la otra.
+
+**Fuentes externas contrastadas:**
+
+1. **ACR–ACNM–SNMMI–SPR Practice Parameter for the Performance of Gastrointestinal Tract, Hepatic, and Splenic Scintigraphy.** Describe protocolos separados de fase sólida y líquida, referencias específicas de comida y el protocolo dual con trazadores diferenciados. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=80&ReleaseId=2
+2. **SNMMI Appropriate Use Criteria — Gastrointestinal Transit Scintigraphy.** Identifica la fase sólida como referencia estándar y explica el uso complementario/seleccionado de fase líquida. https://sites.snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Appropriate%20Use%20Criteria/GI_Transit_Booklet.pdf
+3. **Abell et al. Consensus Recommendations for Gastric Emptying Scintigraphy (ANMS/SNM, 2008).** Establece el método estandarizado de comida sólida baja en grasa con imágenes en 0, 1, 2 y 4 horas. https://pubmed.ncbi.nlm.nih.gov/18287197/
+
+**Prueba de no regresión:** verifica que el paraguas quede inactivo, que las tres modalidades de adquisición se seleccionen por separado y que las referencias no se intercambien.
+
+**Límites:** los valores de referencia dependen de comida, edad, trazador, vía y protocolo validado; no se fijan umbrales universales para estudios líquidos o pediátricos.
