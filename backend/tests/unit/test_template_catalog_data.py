@@ -3355,3 +3355,34 @@ def test_tanda_222_fetal_tee_tte_and_exercise_echo_templates_have_complete_edita
     assert "múltiples latidos" in tee3d_text or "multibeat" in tee3d_text
     assert "simpson biplano" in tte_text
     assert "no declarar negativo" in exercise_text
+
+
+
+def test_tanda_223_dobutamine_fetal_rhythm_pediatric_echo_and_msk_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "c92a3070-ee81-486d-a58d-49cdc9bec784",
+        "30cb31e0-b47d-4581-ae3e-57d6c0e6cd4e",
+        "99b4d620-11ba-45f8-94b9-4bd64935b63c",
+        "6020281f-2216-46ed-bded-c7fe7d13e288",
+        "80f19aea-cc0e-4a47-a61d-1aac15272a55",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    dobutamine, fetal_rhythm, pediatric, elbow, neck = [by_id[i] for i in ids]
+    dobutamine_text = " ".join(section["placeholder"] for section in dobutamine["sections"]).lower()
+    fetal_text = " ".join(section["placeholder"] for section in fetal_rhythm["sections"]).lower()
+    pediatric_text = " ".join(section["placeholder"] for section in pediatric["sections"]).lower()
+    elbow_text = " ".join(section["placeholder"] for section in elbow["sections"]).lower()
+    neck_text = " ".join(section["placeholder"] for section in neck["sections"]).lower()
+    assert "dosis bajas" in dobutamine_text and "respuesta bifásica" in dobutamine_text
+    assert "relación a:v" in fetal_text and "hidrops" in fetal_text
+    assert "no mezclar modelos" in pediatric_text
+    assert "nervio cubital" in elbow_text and "flexoextensión" in elbow_text
+    assert "no inferir denervación" in neck_text
