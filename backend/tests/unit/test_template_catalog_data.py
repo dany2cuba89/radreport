@@ -2902,3 +2902,33 @@ def test_tanda_207_myelopathy_whole_neuraxis_and_segmental_spine_templates():
     assert "angio-rm" in cervical and "no rutinario" in cervical
     assert "control de fractura en 6–12 semanas" not in thoracic
     assert "sin signos de alarma" in lumbar and "no recomendar fisioterapia" in lumbar
+
+
+def test_tanda_208_neck_salivary_shoulder_liver_and_mri_breast_biopsy_templates():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "b1b1a340-da92-4ce4-a792-d71325c38e60",
+        "f307d2dc-c636-4620-9d54-646beefe0ff5",
+        "ce49695b-391b-4e0d-89d6-5700d0d99170",
+        "5f57416d-2c33-475f-a855-a62a735ced24",
+        "3dcf55f7-c6ca-4920-9ecc-964cfeb2436b",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    neck = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    salivary = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    shoulder = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    liver = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    breast = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no realizar arm de rutina" in neck
+    assert "sialografía-rm" in salivary and "no sustituye evaluación histológica" in salivary
+    assert "sin gadolinio intravenoso" in shoulder and "artro-rm es un examen separado" in shoulder
+    assert "fase portal venosa" in liver and "no debe confundirse con lavado mayor" in liver
+    assert "si persiste no visible, cancelar/no biopsiar" in breast
+    assert "localización prequirúrgica posterior es un procedimiento separado" in breast
