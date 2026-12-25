@@ -658,3 +658,14 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Hombro y codo: radiografías como evaluación inicial. TC sin contraste para caracterizar fracturas conocidas/seleccionadas o sospecha de fractura oculta; no atribuir evaluación de manguito, labrum o ligamentos a CT.
 - Fuentes: ACR Imaging After Total Hip Arthroplasty (https://acsearch.acr.org/docs/3094200/narrative); ACR Orbits, Vision, and Visual Loss (https://acsearch.acr.org/docs/69486/Narrative); ACR Acute Shoulder Pain revised 2024 (https://acsearch.acr.org/docs/, topic 91; https://acsearch.acr.org/list/TopicNarrativePdf?topicId=91); ACR Acute Elbow and Forearm Pain (https://acsearch.acr.org/docs/3195154/Narrative/).
 - Prueba de regresión T199 añadida. Validación independiente final y aprobación institucional siguen **0/425**; CI aún sin resultado final.
+
+### Actualización tras Tanda 200 (2026-12-25)
+- Segunda pasada semántica: **222/425**; pendientes: **203/425**.
+- CT **60/64** completadas; quedan 4 CT para completar la segunda pasada.
+- Muñeca: radiografía inicial; CT sin contraste caracteriza fracturas intraarticulares/alineación; MRI para fractura oculta y TFCC/ligamentos. No declarar integridad ligamentaria por CT.
+- Mano: radiografía inicial; CT no rutinaria para fracturas agudas simples de metacarpianos/falanges; reservar para fractura compleja o luxofractura carpometacarpiana. MRI/US para tejidos blandos.
+- Cadera: radiografía inicial; ante sospecha persistente con radiografías negativas/equívocas, CT sin contraste o MRI; si persiste sospecha tras CT negativa, MRI. La TC focal de cadera no evalúa pelvis completa.
+- Rodilla: CT para anatomía ósea de fractura de meseta tibial y planificación; MRI para fractura oculta y lesiones meniscales/ligamentarias adicionales. No inferir estabilidad de tejidos blandos por CT.
+- Tobillo: selección inicial por Ottawa Ankle Rules y radiografía según criterios; CT para fractura compleja/osteocondral y alineación; MRI para lesión ligamentaria u osteocondral oculta.
+- Fuentes: ACR Acute Hand and Wrist Trauma (https://acsearch.acr.org/docs/69418/Narrative); ACR Acute Hip Pain revised 2024 (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=189); ACR Acute Trauma to the Knee (https://acsearch.acr.org/docs/69419/narrative/); ACR Acute Trauma to the Ankle (https://acsearch.acr.org/docs/69436/Narrative/).
+- Prueba de regresión T200 añadida. Validación independiente final y aprobación clínica institucional siguen **0/425**. No se atribuye ejecución local ni CI verde sin evidencia.
