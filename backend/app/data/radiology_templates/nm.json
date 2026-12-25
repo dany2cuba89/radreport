@@ -265,23 +265,23 @@
     "id": "6e3a4ca7-5272-4579-8c7d-941e38a576af",
     "body_part": "HEPÁTICO/ESPLÉNICO",
     "version": "1.0",
-    "description": "Caracterización de lesión hepática compatible con hemangioma mediante pool sanguíneo con eritrocitos autólogos marcados con Tc-99m; no es una gammagrafía de coloide hepatoesplénica.",
+    "description": "Pool sanguíneo hepático con eritrocitos autólogos marcados con 99mTc para caracterización funcional de hemangioma; requiere fase dinámica inicial y adquisición tardía de pool, con SPECT/TC cuando aporte localización. No es gammagrafía de coloide hepatoesplénica.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Pool sanguíneo hepático con eritrocitos autólogos marcados con Tc-99m. Documentar método de marcaje, actividad administrada, proyección, fase dinámica inicial si se adquirió, imágenes planares y/o SPECT/TC tardío [30-60 min o más, según protocolo]."
+        "text": "Eritrocitos autólogos marcados con 99mTc; registrar método, actividad, calidad de inyección, fase dinámica inicial y adquisiciones tardías (30–120 min o más según lesión/protocolo), con SPECT/TC si indicado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Lesión focal conocida en [segmento], tamaño [mm]. Fase de flujo [patrón]. En imágenes tardías se observa [llenado progresivo centrípeto / captación persistente / ausencia de patrón característico]. Correlación SPECT/TC con localización anatómica. Otras lesiones [descripción]."
+        "text": "Describir lesión por segmento/tamaño, fase dinámica, llenado tardío progresivo y correlato anatómico SPECT/TC; consignar tiempo y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Hallazgos [típicos / no típicos / indeterminados] para hemangioma hepático en [segmento]. La ausencia de patrón típico no permite caracterizar la lesión por este estudio."
+        "text": "Patrón típico, no típico o indeterminado para hemangioma; ausencia de patrón típico no caracteriza ni excluye por sí sola la lesión."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlacionar con ecografía, TC o RM según el contexto. Evitar recomendar biopsia de forma automática; la decisión depende de la caracterización multimodal y del equipo tratante."
+        "text": "Correlación multimodal; no recomendar biopsia automática ni concluir negatividad si la adquisición tardía fue insuficiente."
       }
     },
     "sections": [
@@ -290,7 +290,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Pool sanguíneo hepático con eritrocitos autólogos marcados con Tc-99m. Documentar método de marcaje, actividad administrada, proyección, fase dinámica inicial si se adquirió, imágenes planares y/o SPECT/TC tardío [30-60 min o más, según protocolo].",
+        "placeholder": "Administrar eritrocitos autólogos marcados con 99mTc IV; documentar método de marcaje (preferentemente in vitro cuando esté disponible y validado), actividad real, hora, sitio y calidad de inyección. Adquirir fase dinámica angiográfica sobre hígado (aprox. 1–2 s/frame durante 60 s) si el protocolo la incluye; después imágenes planares de pool sanguíneo tardías, habitualmente entre 30–120 min, prolongables según llenado y tamaño de lesión (en lesiones grandes puede requerirse adquisición muy tardía, incluso hasta 24 h). Registrar proyecciones, tiempos exactos, posición, equipo y SPECT/TC [región/cobertura] cuando indicado, especialmente para lesiones pequeñas o de localización incierta. No fijar actividad ni tiempos como universales; seguir protocolo validado y adaptar a paciente/equipo.",
         "order": 0
       },
       {
@@ -298,7 +298,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión focal conocida en [segmento], tamaño [mm]. Fase de flujo [patrón]. En imágenes tardías se observa [llenado progresivo centrípeto / captación persistente / ausencia de patrón característico]. Correlación SPECT/TC con localización anatómica. Otras lesiones [descripción].",
+        "placeholder": "Lesión objetivo: segmento/localización anatómica [ ], tamaño en imagen anatómica [ ] mm y correlato ecográfico/TC/RM [ ]. Fase dinámica: vascularidad inicial [baja / aumentada / otra]. Pool tardío: llenado progresivo centrípeto [presente/ausente], grado y concordancia temporal con el pool sanguíneo; documentar tiempo de adquisición y si el llenado es completo o parcial. SPECT/TC: correspondencia exacta de la captación con la lesión y relación con estructuras vecinas [ ]. Otras lesiones [ ]. Señalar lesión no visualizada, pequeño tamaño, tiempo insuficiente o artefactos como limitaciones; no considerar una fase tardía demasiado precoz como prueba concluyente de ausencia de llenado.",
         "order": 1
       },
       {
@@ -306,7 +306,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [típicos / no típicos / indeterminados] para hemangioma hepático en [segmento]. La ausencia de patrón típico no permite caracterizar la lesión por este estudio.",
+        "placeholder": "Patrón [típico / no típico / indeterminado] para hemangioma en [segmento], según la combinación de fase dinámica y llenado tardío progresivo del pool. Correlación anatómica [ ]. Si no se demuestra el patrón característico, el estudio no caracteriza por sí solo la lesión ni excluye hemangioma.",
         "order": 2
       },
       {
@@ -314,14 +314,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con ecografía, TC o RM según el contexto. Evitar recomendar biopsia de forma automática; la decisión depende de la caracterización multimodal y del equipo tratante.",
+        "placeholder": "Correlacionar con ecografía, TC multifásica o RM según contexto y disponibilidad. SPECT/TC puede mejorar la localización de lesiones pequeñas. No recomendar biopsia automáticamente; integrar riesgo, caracterización multimodal y decisión del equipo tratante. Si el tiempo de adquisición tardía fue insuficiente, explicitarlo y no emitir conclusión categórica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -525,23 +525,23 @@
     "id": "2fe70a1d-4f45-421e-9832-1cf7ee297811",
     "body_part": "ÓSEA / CUERPO ENTERO",
     "version": "1.0",
-    "description": "Survey planar de todo el esqueleto para distribución de actividad osteoblástica; SPECT/TC es una adquisición tomográfica complementaria focal, no sinónimo de survey corporal.",
+    "description": "Survey planar de cuerpo entero del esqueleto axial y apendicular para distribución de actividad osteoblástica; vistas focales y SPECT/TC son complementos dirigidos y no sustituyen la cobertura corporal completa.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Survey planar de cuerpo entero con difosfonato Tc-99m; documentar actividad administrada, tiempos, cobertura y adquisiciones complementarias."
+        "text": "Survey planar anterior/posterior de esqueleto axial y apendicular, habitualmente 2–4 h tras difosfonato 99mTc; documentar cobertura, actividad, hidratación, micción y complementos focales/SPECT-CT."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Distribución axial/apendicular y focos por localización, patrón, intensidad, correlato anatómico y limitaciones."
+        "text": "Distribución y focos por localización, patrón, intensidad, correlato, cobertura, calidad y limitaciones."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Patrón de actividad osteoblástica y probabilidad contextual; reconocer sensibilidad limitada para lesiones predominantemente líticas."
+        "text": "Patrón osteoblástico contextual; sensibilidad reducida en enfermedad predominantemente lítica y especificidad limitada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Correlación anatómica/funcional dirigida según indicación; sin controles ni procedimientos automáticos."
+        "text": "Correlación anatómica/funcional dirigida; declarar cobertura incompleta y no recomendar estudios o procedimientos automáticamente."
       }
     },
     "sections": [
@@ -550,7 +550,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación clínica y neoplasia/antecedentes relevantes [ ]. Administrar [99mTc-MDP / 99mTc-HDP / otro difosfonato] IV; registrar actividad real, hora, sitio de inyección y extravasación si existe. Imágenes planares tardías de cuerpo entero anterior/posterior a [ ] h; registrar cobertura, velocidad/conteo, colimador y calidad. Vistas focales adicionales [ ]. SPECT o SPECT/TC [no realizado / región y motivo], con protocolo y cobertura. Hidratación y micción según tolerancia/contraindicaciones. No fijar actividad ni adquisición universal; adaptar a edad, peso, equipo y protocolo.",
+        "placeholder": "Indicación, neoplasia/antecedentes, síntomas, trauma/cirugía y estudios previos [ ]. Administrar [99mTc-MDP / 99mTc-HDP / otro difosfonato] IV; registrar actividad real ajustada a paciente, hora, sitio, extravasación y calidad. Imágenes planares tardías de cuerpo entero anterior/posterior habitualmente a las 2–4 h; documentar cobertura de todo el esqueleto axial y apendicular, velocidad/conteo, colimador, matriz y calidad. Hidratación oral según tolerancia/contraindicaciones y micción inmediatamente antes de adquirir imágenes; registrar limitaciones de movilidad, incontinencia o vaciamiento. Vistas focales adicionales [ ]. SPECT/SPECT-CT [no realizado / región, motivo, cobertura y CT de baja dosis o diagnóstica]. Si actividad vesical oscurece pelvis u otra limitación, considerar imágenes adicionales tardías (p. ej. 6–24 h) según pregunta. En pediatría ajustar actividad por peso y ALARA. No fijar dosis/velocidad universal; adaptar a paciente, cámara y protocolo validado.",
         "order": 0
       },
       {
@@ -558,7 +558,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distribución del trazador y calidad [ ]. Describir captación axial y apendicular, simetría y focos anormales con localización anatómica precisa, número, intensidad relativa, patrón y correlato en vistas/SPECT/TC. Evaluar articulaciones, columna, costillas, pelvis y huesos largos cuando estén incluidos. Actividad renal/vesical y tejidos blandos si relevante; artefactos, contaminación, extravasación o limitaciones. En SPECT/TC describir por separado componente funcional y correlato anatómico. No asumir que toda captación es metastásica.",
+        "placeholder": "Calidad, cobertura completa y distribución del trazador [ ]. Describir captación axial y apendicular, simetría, focos anormales con localización anatómica precisa, número, intensidad relativa, patrón y correlato en vistas focales/SPECT/TC. Evaluar articulaciones, columna, costillas, pelvis y huesos largos solo si incluidos. Actividad renal/vesical, tejidos blandos, contaminación urinaria, extravasación, artefactos y limitaciones [ ]. En SPECT/TC describir por separado hallazgos funcionales y correlato anatómico. Señalar explícitamente si alguna región no quedó incluida o si la actividad vesical/renal limita la pelvis.",
         "order": 1
       },
       {
@@ -566,7 +566,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Patrón [sin hallazgos óseos sospechosos / focal(es) indeterminado(s) / sugestivo(s) de enfermedad osteoblástica / patrón difuso], en [localización]. Hallazgos degenerativos/traumáticos [ ]. Limitaciones: la gammagrafía refleja actividad osteoblástica y puede tener sensibilidad reducida en metástasis predominantemente líticas; integrar con contexto y otras modalidades.",
+        "placeholder": "Patrón [sin hallazgos sospechosos / foco(s) indeterminado(s) / sugestivo(s) de actividad osteoblástica anormal / patrón difuso], en [localización]. Hallazgos degenerativos/traumáticos [ ]. La gammagrafía refleja perfusión y remodelación osteoblástica, con especificidad limitada; la sensibilidad puede ser reducida en enfermedad predominantemente lítica. Integrar con contexto clínico y modalidad anatómica; no asumir etiología metastásica por captación aislada.",
         "order": 2
       },
       {
@@ -574,14 +574,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con indicación, estudios anatómicos previos y evolución. Para foco solitario o equívoco, considerar radiografía, TC, RM o SPECT/TC focal según localización y pregunta. En sospecha de enfermedad predominantemente lítica, elegir modalidad más apropiada (p. ej. TC/RM/FDG-PET según tumor). No recomendar marcadores tumorales inespecíficos, biopsia ni control en intervalo fijo de forma automática.",
+        "placeholder": "Correlacionar con indicación, tumor primario, tratamiento, estudios anatómicos previos y evolución. Para foco solitario/equívoco, elegir radiografía, TC, RM o SPECT/TC focal según región y pregunta. Si se sospecha enfermedad predominantemente lítica, considerar modalidad más sensible al componente lítico según tumor (p. ej., TC/RM/FDG-PET). Si la cobertura fue incompleta, no afirmar ausencia de enfermedad en el esqueleto no explorado; completar solo si responde a la pregunta clínica. No recomendar marcadores, biopsia ni control en intervalo fijo automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -590,23 +590,23 @@
     "id": "1bd4ab07-d5ff-490c-b2d6-1320d90556c8",
     "body_part": "ÓSEA / REGIONAL",
     "version": "1.0",
-    "description": "Estudio planar limitado a una o varias regiones anatómicas seleccionadas; no equivale a survey de cuerpo entero y no permite afirmar ausencia de enfermedad fuera del campo adquirido.",
+    "description": "Adquisición planar limitada a una región anatómica concreta, como estudio inicial focal o vistas adicionales de un survey; no equivale a gammagrafía ósea de cuerpo entero, estudio trifásico ni SPECT/TC.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Adquisición planar limitada a región/es especificadas, con SPECT/TC complementario solo si realizado."
+        "text": "Adquisición planar focal con región y cobertura explícitas; indicar si son vistas adicionales de un survey o estudio regional inicial y documentar SPECT/CT solo si realizado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Describir exclusivamente anatomía incluida, localización y correlato; declarar límites del campo estudiado."
+        "text": "Describir exclusivamente la anatomía incluida, localización, patrón, correlato y límites del campo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Conclusión circunscrita a la región adquirida, con etiología probable o indeterminación."
+        "text": "Conclusión circunscrita a la región adquirida; no extrapolar a esqueleto no explorado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Estudio anatómico dirigido o survey corporal solo cuando responda a la pregunta clínica."
+        "text": "Estudio anatómico dirigido o survey corporal solo si responde a la pregunta clínica."
       }
     },
     "sections": [
@@ -615,7 +615,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y región anatómica [ ]. Trazador [99mTc-MDP / 99mTc-HDP / otro difosfonato], actividad real [ ], hora/sitio de inyección y calidad. Adquisición planar focal [proyecciones], cobertura exacta y tiempo postinyección [ ]. Indicar si se trata de vistas adicionales tras un survey corporal o de estudio regional inicial. SPECT/TC [no realizado / región, motivo y cobertura]. Registrar comparación anatómica disponible y limitaciones.",
+        "placeholder": "Indicación y región anatómica exacta [ ]. Trazador [99mTc-MDP / 99mTc-HDP / otro difosfonato], actividad real, hora/sitio de inyección, extravasación y calidad. Adquisición planar focal [proyecciones], cobertura y tiempo postinyección [ ]; indicar si son vistas complementarias tras survey corporal o estudio regional inicial. Si se requieren varias vistas para cubrir una región extensa, documentar continuidad/solapamiento suficiente. SPECT/SPECT-CT [no realizado / región, motivo y cobertura] como adquisición tomográfica complementaria. Registrar hidratación, micción, comparación anatómica y limitaciones. No describir el protocolo como cuerpo entero si no se adquirió el esqueleto completo.",
         "order": 0
       },
       {
@@ -623,7 +623,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir únicamente estructuras incluidas en el campo: distribución, focos de captación, lateralidad, localización anatómica y relación con articulación, cortical, médula o partes blandas. Caracterizar patrón e intensidad relativa y correlación con radiografía/TC/RM. En SPECT/TC precisar ubicación exacta y correlato estructural. Indicar explícitamente si la evaluación es regional y no se ha explorado el resto del esqueleto.",
+        "placeholder": "Describir exclusivamente estructuras incluidas en el campo: distribución, focos de captación, lateralidad, localización anatómica precisa y relación con articulación, cortical, médula o partes blandas. Caracterizar patrón e intensidad relativa y correlación con radiografía/TC/RM. En SPECT/TC precisar ubicación exacta y correlato estructural. Indicar si la región es parcial, qué anatomía quedó fuera y si la adquisición corresponde a vistas focales añadidas a un survey previo.",
         "order": 1
       },
       {
@@ -631,7 +631,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo regional [sin anomalía significativa / degenerativo / traumático / indeterminado / sospechoso], localizado en [ ]. La captación refleja remodelación/flujo y no es etiológicamente específica. No extender conclusión a regiones no adquiridas.",
+        "placeholder": "Hallazgo regional [sin anomalía significativa / degenerativo / traumático / indeterminado / sospechoso], localizado en [ ]. La captación refleja perfusión/remodelación y no es etiológicamente específica. Conclusión limitada a la anatomía adquirida: un estudio regional aislado no permite afirmar ausencia de enfermedad en el resto del esqueleto.",
         "order": 2
       },
       {
@@ -639,14 +639,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si el hallazgo es indeterminado, recomendar modalidad anatómica dirigida según la pregunta (radiografía, TC o RM). Para sospecha de metástasis multifocal o estadificación, considerar survey corporal u otra modalidad apropiada. No sugerir biopsia, marcadores ni tratamiento de manera automática.",
+        "placeholder": "Si el hallazgo es indeterminado, recomendar modalidad anatómica dirigida según la pregunta (radiografía, TC o RM). Si la pregunta requiere estadificación o distribución multifocal de todo el esqueleto, un estudio regional aislado es insuficiente; considerar survey corporal u otra modalidad apropiada. No sugerir biopsia, marcadores, tratamiento ni control fijo automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
