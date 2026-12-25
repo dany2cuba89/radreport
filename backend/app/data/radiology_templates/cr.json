@@ -269,7 +269,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "AP supina KUB; indicar lado sintomático, antecedente y composición/radiopacidad conocida del cálculo, fecha y modalidad del estudio de referencia. Incluir ambos riñones, trayectos ureterales y vejiga; documentar si cobertura incompleta, preparación, exposición, colimación, superposición fecal y calidad. Si se realiza seguimiento, mantener proyección comparable al estudio basal."
+        "text": "AP supina KUB; indicar lado sintomático, antecedente y composición/radiopacidad conocida del cálculo, fecha y modalidad del estudio de referencia. Incluir ambos riñones, trayectos ureterales y vejiga; documentar si cobertura incompleta, preparación, exposición, colimación, superposición fecal y calidad. Si se realiza seguimiento, mantener proyección comparable al estudio basal. Radiografía KUB en decúbito supino (AP supina) con cobertura renal, ureteral y vesical."
       },
       "Hallazgos": {
         "required": true,
@@ -290,7 +290,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "AP supina KUB; indicar lado sintomático, antecedente y composición/radiopacidad conocida del cálculo, fecha y modalidad del estudio de referencia. Incluir ambos riñones, trayectos ureterales y vejiga; documentar si cobertura incompleta, preparación, exposición, colimación, superposición fecal y calidad. Si se realiza seguimiento, mantener proyección comparable al estudio basal.",
+        "placeholder": "AP supina KUB; indicar lado sintomático, antecedente y composición/radiopacidad conocida del cálculo, fecha y modalidad del estudio de referencia. Incluir ambos riñones, trayectos ureterales y vejiga; documentar si cobertura incompleta, preparación, exposición, colimación, superposición fecal y calidad. Si se realiza seguimiento, mantener proyección comparable al estudio basal. Radiografía KUB en decúbito supino (AP supina) con cobertura renal, ureteral y vesical.",
         "order": 0
       },
       {
@@ -1252,7 +1252,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Estudio dinámico lumbar: [sin cambio significativo demostrado en el rango obtenido / variación de traslación-angulación en nivel... / no concluyente por movilidad limitada]. Distinguir observación radiográfica de diagnóstico clínico de inestabilidad; especificar método de medición y comparador."
+        "text": "Estudio dinámico lumbar: [sin cambio significativo demostrado en el rango obtenido / variación de traslación-angulación en nivel... / no concluyente por movilidad limitada]. Distinguir observación radiográfica de diagnóstico clínico de inestabilidad; especificar método de medición y comparador. Si la excursión es insuficiente o está limitada por dolor/cooperación, informar explícitamente: estudio no concluyente por excursión limitada; no interpretar ausencia de cambio como ausencia de inestabilidad."
       },
       "Recomendaciones": {
         "required": false,
@@ -1281,7 +1281,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio dinámico lumbar: [sin cambio significativo demostrado en el rango obtenido / variación de traslación-angulación en nivel... / no concluyente por movilidad limitada]. Distinguir observación radiográfica de diagnóstico clínico de inestabilidad; especificar método de medición y comparador.",
+        "placeholder": "Estudio dinámico lumbar: [sin cambio significativo demostrado en el rango obtenido / variación de traslación-angulación en nivel... / no concluyente por movilidad limitada]. Distinguir observación radiográfica de diagnóstico clínico de inestabilidad; especificar método de medición y comparador. Si la excursión es insuficiente o está limitada por dolor/cooperación, informar explícitamente: estudio no concluyente por excursión limitada; no interpretar ausencia de cambio como ausencia de inestabilidad.",
         "order": 2
       },
       {
@@ -2281,7 +2281,24 @@
     "body_part": "ESÓFAGO",
     "version": "1.0",
     "description": "Esofagograma fluoroscópico de contraste único para evaluación estructural y funcional del esófago; permite valorar motilidad y se adapta a pacientes que no toleran el protocolo bifásico. La selección del contraste depende de sospecha de fuga y riesgo de aspiración.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [disfagia retroesternal, sospecha de trastorno motor (incluida acalasia), estenosis, anillo, divertículo, fuga posoperatoria u otra]. Contraste [bario de baja densidad / yodado hidrosoluble según sospecha de fuga y riesgo de aspiración]; documentar agente y motivo. Evaluar esófago completo bajo fluoroscopia, unión gastroesofágica, imágenes puntuales y registro dinámico. Para motilidad, degluciones individuales en prono o RAO según condición y riesgo de aspiración; valorar vaciamiento cronometrado solo si indicado. Tableta/bolo sólido solo si seguro y pertinente. Si hay sospecha de fuga/perforación, evitar protocolo bifásico/efervescente y seguir protocolo específico. Ante sospecha de fuga o perforación, no administrar agente efervescente; seleccionar contraste hidrosoluble y protocolo específico."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir distensión de columna y vistas de relieve mucoso; calibre, distensibilidad y contorno; peristalsis, aclaramiento y vaciamiento; unión gastroesofágica/hiato; estenosis, anillos, membranas, divertículos, hernia, defectos de repleción, úlcera o fuga. Reflujo solo si observado durante el examen. Registrar visualización de todo el esófago y unión GE, segmentos no evaluados, calidad técnica, aspiración y limitaciones. Si existe aspiración de volumen importante, considerar terminar el examen y recomendar estudio funcional de deglución."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Esofagograma de contraste único: [sin alteración estructural/motora significativa / estenosis / anillo / divertículo / hernia / trastorno motor / fuga / estudio limitado]. Especificar si el estudio de motilidad y la unión GE fueron evaluables; describir hallazgos por segmento."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con endoscopia o manometría según pregunta clínica. Ante disfagia orofaríngea con sospecha funcional, considerar videofluoroscopia de deglución modificada; el esofagograma no la sustituye. Ante sospecha persistente de fuga con estudio hidrosoluble negativo/inconcluso, valorar bario fino adicional según protocolo y riesgo. No inferir normalidad de segmentos no evaluados ni indicar tratamiento automáticamente."
+      }
+    },
     "sections": [
       {
         "id": "technique",
@@ -2329,7 +2346,24 @@
     "body_part": "ESÓFAGO",
     "version": "1.0",
     "description": "Esofagograma bifásico con fases de contraste único y doble contraste; aporta mayor detalle mucoso y requiere cooperación. No es intercambiable con el protocolo de contraste único ni apropiado ante sospecha de fuga sin protocolo específico.",
-    "defaults": {},
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación [disfagia retroesternal, sospecha de lesión mucosa, anillo, estenosis u otra]. Confirmar cooperación, movilidad y capacidad para seguir instrucciones; evaluar riesgo de aspiración. Registrar fases realizadas: contraste único y doble contraste; bario de alta densidad y agente efervescente solo si indicado y seguro; posiciones/proyecciones, observación fluoroscópica y calidad de distensión. La fase única evalúa columna completa y motilidad; la fase doble optimiza recubrimiento mucoso. No administrar efervescente ante sospecha de fuga/perforación ni en contexto posoperatorio/traumático reciente sin decisión específica del radiólogo."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Describir por separado columna completa y fase de motilidad, distensión y recubrimiento mucoso de cada segmento; irregularidad, erosiones/úlceras, placas, anillos, membranas, estenosis, divertículos, hernia, defectos de repleción y unión GE. Documentar segmentos no recubiertos, espasmo, superposición, aspiración, tolerancia y limitaciones. No declarar mucosa normal donde el recubrimiento o la distensión sean insuficientes."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Esofagograma bifásico: [sin alteración estructural/mucosa significativa / irregularidad o lesión mucosa / anillo / estenosis / divertículo / hernia / trastorno motor observado / estudio limitado]. Indicar calidad de recubrimiento y distensión, y si ambas fases se completaron."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Correlacionar con endoscopia/manometría según hallazgos y pregunta. Si no tolera el doble contraste, documentar fase efectivamente realizada y considerar protocolo de contraste único. Si la pregunta es disfagia orofaríngea funcional, solicitar videofluoroscopia de deglución modificada. No concluir normalidad de mucosa insuficientemente recubierta ni recomendar pruebas/tratamiento automáticamente."
+      }
+    },
     "sections": [
       {
         "id": "technique",
@@ -4399,7 +4433,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración o cuerpo extraño; integrar con clínica y considerar evaluación adicional si persiste sospecha."
+        "text": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración o cuerpo extraño; integrar con clínica y considerar evaluación adicional si persiste sospecha. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración; un estudio normal no descarta cuerpo extraño radiolúcido."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -4424,7 +4458,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración o cuerpo extraño; integrar con clínica y considerar evaluación adicional si persiste sospecha.",
+        "placeholder": "Comparar volumen, lucidez y expansión de ambos pulmones entre inspiración y espiración; buscar hiperinsuflación unilateral, asimetría de vaciamiento, desplazamiento mediastínico, atelectasia y signos indirectos de obstrucción. Describir cuerpo extraño radiopaco si visible. Un objeto radiolúcido puede no verse y un estudio normal no excluye aspiración. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración o cuerpo extraño; integrar con clínica y considerar evaluación adicional si persiste sospecha. La radiografía espiratoria tiene utilidad limitada y no excluye por sí sola aspiración; un estudio normal no descarta cuerpo extraño radiolúcido.",
         "order": 1
       },
       {
@@ -6205,7 +6239,7 @@
       },
       "Recomendaciones": {
         "required": false,
-        "text": "En sospecha de isquemia mesentérica aguda, realizar CTA sin demora; DSA no debe retrasar diagnóstico, cirugía o reperfusión cuando la CTA y el estado clínico ya orientan conducta. Reservar cateterismo para tratamiento endovascular o preguntas seleccionadas. En hemorragia, embolización solo si se demuestra objetivo y el equipo decide tratamiento; una adquisición negativa no descarta sangrado intermitente."
+        "text": "En sospecha de isquemia mesentérica aguda, realizar CTA sin demora; DSA no debe retrasar diagnóstico, cirugía o reperfusión cuando la CTA y el estado clínico ya orientan conducta. Reservar cateterismo para tratamiento endovascular o preguntas seleccionadas. En hemorragia, embolización solo si se demuestra objetivo y el equipo decide tratamiento; una adquisición negativa no descarta sangrado intermitente. Si se sospecha isquemia mesentérica aguda, la prueba inicial es CTA multifásica con fases arterial y venosa portal, sin contraste oral y sin demorarla por pruebas alternativas; la DSA se reserva para tratamiento endovascular o preguntas seleccionadas."
       }
     },
     "sections": [
@@ -6238,7 +6272,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "En sospecha de isquemia mesentérica aguda, realizar CTA sin demora; DSA no debe retrasar diagnóstico, cirugía o reperfusión cuando la CTA y el estado clínico ya orientan conducta. Reservar cateterismo para tratamiento endovascular o preguntas seleccionadas. En hemorragia, embolización solo si se demuestra objetivo y el equipo decide tratamiento; una adquisición negativa no descarta sangrado intermitente.",
+        "placeholder": "En sospecha de isquemia mesentérica aguda, realizar CTA sin demora; DSA no debe retrasar diagnóstico, cirugía o reperfusión cuando la CTA y el estado clínico ya orientan conducta. Reservar cateterismo para tratamiento endovascular o preguntas seleccionadas. En hemorragia, embolización solo si se demuestra objetivo y el equipo decide tratamiento; una adquisición negativa no descarta sangrado intermitente. Si se sospecha isquemia mesentérica aguda, la prueba inicial es CTA multifásica con fases arterial y venosa portal, sin contraste oral y sin demorarla por pruebas alternativas; la DSA se reserva para tratamiento endovascular o preguntas seleccionadas.",
         "order": 3
       }
     ],
