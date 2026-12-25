@@ -3784,3 +3784,18 @@ Se revisaron las cuatro secciones de cinco plantillas CR, conservando la diferen
 5. EAU, Guidelines on Urolithiasis: composición/radiopacidad de cálculos y papel de KUB/US en seguimiento. https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
 
 Se añade regresión T165 para proteger las vistas y límites propios de cada plantilla. Ledger: cinco UUID marcados REVISADA_Y_CORREGIDA_T165. Estado global: **50/425** con segunda pasada semántica completa; **375/425** pendientes. CR **5/117**; NM **37/37**. Validación final independiente y aprobación clínica: **0/425**. La revisión documental no sustituye validación institucional.
+
+
+## Tanda 166 — antebrazo, ATM, cadera, calcáneo y VCUG (2026-12-25)
+
+Se revisaron las cuatro secciones de cinco protocolos CR/fluoroscópicos, conservando su alcance individual.
+
+- **Antebrazo** (97e3ed5a-9211-4376-939c-a148512de33c): se exige incluir codo y muñeca (en la misma o en imágenes dirigidas separadas) para evaluar relaciones radiocapitelar y radiocubital, patrones Monteggia/Galeazzi y posible lesión asociada; se explicitan límites si las articulaciones no se muestran.
+- **ATM** (3204ff79-b1ad-4380-b62b-40bf9e1ecfc2): se mantiene como evaluación ósea/traslación según proyección, no como estudio de disco; se reafirma CBCT/TC para detalle óseo/trauma y RM para disco/derrame/tejidos blandos. No se cambian sus secciones porque ya recogían estas limitaciones; se armonizan defaults.
+- **Cadera** (6d0e31f3-fb2c-4efe-ae68-12391af43b8b): se conserva cross-table lateral en trauma y se añade conducta si persiste sospecha tras imagen negativa, evitando frog-leg cuando se sospecha fractura/luxación.
+- **Calcáneo** (4f2be252-9874-4db8-b383-bd3453e5ee6e): se precisa que ángulos normales no excluyen fractura y cuándo escalar a TC para extensión intraarticular, conminución o discordancia clínico-radiográfica.
+- **VCUG** (ca505a56-2d59-4ce7-94b2-029638d9df97): se amplía técnica para cateterización aséptica, vaciamiento inicial, contraste por gravedad, llenado progresivo, fluoroscopia intermitente de baja dosis, imágenes de llenado, fase miccional con uretra completa y fosas renales/vejiga postmicción; se documentan momento y grado máximo del reflujo, residuo y límites si no se logra micción. Se mantiene explícitamente separado de cistografía retrógrada para fuga vesical.
+
+**Fuentes externas contrastadas:** ACR Acute Elbow and Forearm Pain (https://acsearch.acr.org/docs/3195154/Narrative/); AO Surgery Reference forearm radiographic examination (https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/further-reading/clinical-and-radiographic-examination); AAOMR/AAOP TMJ imaging recommendations (https://pmc.ncbi.nlm.nih.gov/articles/PMC12539345/); ACR Acute Hip Pain 2024 (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=189); Merck Manual and AO calcaneal fracture references (https://www.merckmanuals.com/professional/injuries-poisoning/fractures/calcaneal-fractures; https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/calcaneous/simple-undisplaced-body-fractures/definition); ACR–SPR Practice Parameter for Fluoroscopic and Sonographic VCUG in Children (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=43&ReleaseId=2).
+
+Se añade regresión T166 para cobertura, límites de modalidad y secuencia VCUG. Ledger: cinco UUID marcados T166 (tres corregidos y dos revisados sin cambios clínicos). Estado global: **55/425** con segunda pasada semántica completa; **370/425** pendientes. CR **10/117**; NM **37/37**. Validación final independiente y aprobación clínica: **0/425**. La revisión documental no sustituye validación institucional.
