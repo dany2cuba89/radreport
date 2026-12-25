@@ -14,7 +14,7 @@ class TestStudiesFiltering:
     async def test_list_studies_filter_by_status(self, async_client, especialista_headers, sample_study):
         """Test filtering studies by status."""
         response = await async_client.get(
-            "/api/v1/studies?status=borrador",
+            "/api/v1/studies?status=recibido",
             headers=especialista_headers,
         )
         assert response.status_code == 200
@@ -108,21 +108,15 @@ class TestStudiesPDF:
     @pytest.mark.asyncio
     async def test_generate_pdf_borrador_study_forbidden(self, async_client, especialista_headers, sample_study):
         """Test PDF generation for borrador study is forbidden for download (only firmado/entregado). Preview allowed."""
-        # Preview should work
-        response = await async_client.get(
-            f"/api/v1/studies/{sample_study.id}/pdf",
-            headers=especialista_headers,
-        )
-        assert response.status_code == 200
-        assert response.headers["content-type"] == "application/pdf"
-        
-        # Download should be forbidden
-        response = await async_client.get(
-            f"/api/v1/studies/{sample_study.id}/pdf?download=true",
-            headers=especialista_headers,
-        )
-        assert response.status_code == 403
-        assert "permitida" in response.json()["detail"].lower()
+        # Current policy: reports are available only after specialist approval,
+        # including inline preview and forced download.
+        for suffix in ("", "?download=true"):
+            response = await async_client.get(
+                f"/api/v1/studies/{sample_study.id}/pdf{suffix}",
+                headers=especialista_headers,
+            )
+            assert response.status_code == 403
+            assert "aprobado" in response.json()["detail"].lower()
 
     @pytest.mark.asyncio
     async def test_generate_pdf_unauthorized(self, async_client, sample_study):
