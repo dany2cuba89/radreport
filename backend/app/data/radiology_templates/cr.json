@@ -4680,28 +4680,28 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Drenaje Percutáneo (Absceso / Colección / Biliar / Nefrostomía / Toracostomía / Biliar Interno/Externo)",
+    "name": "Drenaje Percutáneo de Absceso o Colección",
     "modality": "CR",
     "id": "a8c9523a-1dc2-46f5-8786-a520052a4c25",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Drenaje percutáneo guiado por imagen",
+    "description": "Aspiración y/o colocación de catéter para drenaje percutáneo de una colección líquida o absceso guiado por imagen. Excluye drenaje biliar, nefrostomía, colecistostomía y drenaje pleural, que disponen de protocolos propios.",
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Con guía ecográfica o TC según localización y ventana segura, planificar acceso evitando asas, vasos, pleura u órganos no objetivo. Asepsia y anestesia local; punción/aspiración diagnóstica inicial cuando proceda, seguida de guía y catéter por técnica de Seldinger o trocar. Registrar vía, calibre/tipo, posición de la punta y fenestraciones, volumen y aspecto del aspirado, muestras enviadas y si se deja drenaje."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Colección: [localización, tamaño, contenido (líquido/purulento/hemático)]. Ruta: [transhepática / transpleural / transperitoneal / retrógrada]. Catéter: [calibre 8-14Fr, pigtail / recto]. Volumen drenado: [X] ml. Cultivo: [enviado]. Complicaciones: [ninguna / sangrado / fístula / desplazamiento catéter]. Resultado: [exitoso - resolución clínica/imagen / parcial / fallido]."
+        "text": "Colección [órgano/compartimento, lado, dimensiones y volumen estimado], simple/loculada, contenido [seroso/purulento/hemático/otro], tabiques y relación con estructuras vecinas [ ]. Trayecto de acceso [ ]; catéter [calibre, tipo, posición de la punta y fenestraciones]. Aspirado [volumen/aspecto], muestras [cultivo/citología/química]. Fístula o comunicación [si demostrada]. Complicaciones [ ]. Si solo se realizó aspiración sin catéter, indicarlo expresamente."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Drenaje percutáneo: [Exitoso - Catéter X Fr colocado]. Cultivo enviado."
+        "text": "Drenaje/aspiración percutánea de [colección]: [éxito técnico / parcial / no completado], con [catéter calibre y posición / aspiración sin catéter]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Control clínico/imagen 48-72h. Retiro catéter cuando <10-20ml/día. Antibioterapia dirigida."
+        "text": "Registrar débito, permeabilidad y cuidados del catéter según protocolo local; programar control clínico e imagen según evolución y tipo de colección. La retirada depende de resolución clínica/radiológica y evaluación del equipo; no aplicar un umbral universal de débito ni un plazo fijo."
       }
     },
     "sections": [
@@ -4710,7 +4710,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio realizado según protocolo estándar.",
+        "placeholder": "Con guía ecográfica o TC según localización y ventana segura, planificar acceso evitando asas, vasos, pleura u órganos no objetivo. Asepsia y anestesia local; punción/aspiración diagnóstica inicial cuando proceda, seguida de guía y catéter por técnica de Seldinger o trocar. Registrar vía, calibre/tipo, posición de la punta y fenestraciones, volumen y aspecto del aspirado, muestras enviadas y si se deja drenaje.",
         "order": 0
       },
       {
@@ -4718,7 +4718,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Colección: [localización, tamaño, contenido (líquido/purulento/hemático)]. Ruta: [transhepática / transpleural / transperitoneal / retrógrada]. Catéter: [calibre 8-14Fr, pigtail / recto]. Volumen drenado: [X] ml. Cultivo: [enviado]. Complicaciones: [ninguna / sangrado / fístula / desplazamiento catéter]. Resultado: [exitoso - resolución clínica/imagen / parcial / fallido].",
+        "placeholder": "Colección [órgano/compartimento, lado, dimensiones y volumen estimado], simple/loculada, contenido [seroso/purulento/hemático/otro], tabiques y relación con estructuras vecinas [ ]. Trayecto de acceso [ ]; catéter [calibre, tipo, posición de la punta y fenestraciones]. Aspirado [volumen/aspecto], muestras [cultivo/citología/química]. Fístula o comunicación [si demostrada]. Complicaciones [ ]. Si solo se realizó aspiración sin catéter, indicarlo expresamente.",
         "order": 1
       },
       {
@@ -4726,7 +4726,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Drenaje percutáneo: [Exitoso - Catéter X Fr colocado]. Cultivo enviado.",
+        "placeholder": "Drenaje/aspiración percutánea de [colección]: [éxito técnico / parcial / no completado], con [catéter calibre y posición / aspiración sin catéter].",
         "order": 2
       },
       {
@@ -4734,15 +4734,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Control clínico/imagen 48-72h. Retiro catéter cuando <10-20ml/día. Antibioterapia dirigida.",
+        "placeholder": "Registrar débito, permeabilidad y cuidados del catéter según protocolo local; programar control clínico e imagen según evolución y tipo de colección. La retirada depende de resolución clínica/radiológica y evaluación del equipo; no aplicar un umbral universal de débito ni un plazo fijo.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "content_source": "export_fallback"
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
   },
   {
     "name": "Drenaje Percutáneo (Absceso/Colección/Biliar/Nefrostomía/Toracostomía)",
@@ -10770,6 +10770,201 @@
         "required": false,
         "default_text": "",
         "placeholder": "Ante sospecha de lesión vesical, asegurar distensión retrógrada adecuada y correlacionar con trauma/cirugía. No considerar un llenado pasivo con contraste excretado como sustituto de la cistografía retrógrada.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Nefrostomía Percutánea (Colocación o Recambio)",
+    "modality": "CR",
+    "id": "e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f",
+    "body_part": "RIÑÓN Y SISTEMA COLECTOR",
+    "version": "1.0",
+    "description": "Descompresión percutánea del sistema colector renal mediante colocación o recambio de catéter de nefrostomía; diferente de drenaje de absceso y de pielografía diagnóstica aislada.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], acceso [derecho/izquierdo], cáliz objetivo [ ], punción con aguja, aspiración de orina y muestra para cultivo si indicada. Opacificación con contraste/nefroma si realizada; guía y dilatación del trayecto; catéter [tipo/calibre] con extremo y asa en pelvis/cáliz. En recambio, describir catéter previo y técnica sobre guía. Registrar contraste, radiación y complicaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel y causa de obstrucción si demostrados [ ]. Cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; opacificación de pelvis/uréter y paso distal de contraste [solo si estudiado]. Volumen/aspecto de orina aspirada [ ], cultivo [ ]. Extravasación, sangrado, lesión pleural/intestinal u otras complicaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Nefrostomía percutánea [derecha/izquierda]: [colocación/recambio] técnicamente [exitoso/no completado], catéter [calibre] con extremo en [ ]. Descompresión/drenaje inicial [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilar débito urinario, hematuria, fiebre, dolor y permeabilidad; cuidados, lavados y recambios según protocolo institucional y equipo de urología/radiología intervencionista. No fijar una fecha universal de retirada ni inferir resolución de la causa obstructiva."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], acceso [derecho/izquierdo], cáliz objetivo [ ], punción con aguja, aspiración de orina y muestra para cultivo si indicada. Opacificación con contraste/nefroma si realizada; guía y dilatación del trayecto; catéter [tipo/calibre] con extremo y asa en pelvis/cáliz. En recambio, describir catéter previo y técnica sobre guía. Registrar contraste, radiación y complicaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel y causa de obstrucción si demostrados [ ]. Cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; opacificación de pelvis/uréter y paso distal de contraste [solo si estudiado]. Volumen/aspecto de orina aspirada [ ], cultivo [ ]. Extravasación, sangrado, lesión pleural/intestinal u otras complicaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nefrostomía percutánea [derecha/izquierda]: [colocación/recambio] técnicamente [exitoso/no completado], catéter [calibre] con extremo en [ ]. Descompresión/drenaje inicial [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Vigilar débito urinario, hematuria, fiebre, dolor y permeabilidad; cuidados, lavados y recambios según protocolo institucional y equipo de urología/radiología intervencionista. No fijar una fecha universal de retirada ni inferir resolución de la causa obstructiva.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Drenaje Percutáneo del Espacio Pleural (Catéter Torácico)",
+    "modality": "CR",
+    "id": "f1a2b3c4-d5e6-4789-a012-4b5c6d7e8f90",
+    "body_part": "ESPACIO PLEURAL",
+    "version": "1.0",
+    "description": "Colocación percutánea guiada por imagen de catéter pleural para drenaje de derrame, empiema o neumotórax. No sustituye la toracostomía quirúrgica abierta.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Ecografía torácica previa para localizar y caracterizar líquido/loculaciones; para neumotórax, seleccionar guía por imagen apropiada. Acceso [intercostal/lateral], lado [ ], sitio [ ], técnica [Seldinger/trocar], guía [US/TC/fluoroscopia], catéter [tipo/calibre], dirección y posición final [ ]. Conexión a [sello de agua/sistema de drenaje/succión solo si prescrita]. Aspiración inicial [volumen] y muestras [ ]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Espacio pleural [derecho/izquierdo], indicación [derrame/empiema/hemotórax/neumotórax/otro], distribución [libre/loculada], características [ ]. Catéter y extremo [posición, trayecto, fenestraciones]; volumen y aspecto inicial del drenaje [ ]; muestras [ ]. Reexpansión pulmonar y residuo pleural/neumotórax en control si adquirido [ ]. Complicaciones [sangrado, lesión pulmonar, malposición, enfisema subcutáneo, otras]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Catéter pleural percutáneo [derecho/izquierdo] [colocado/no colocado], posición [ ], drenaje inicial [ ], resultado técnico [ ]. Hallazgos de control [solo si imagen postprocedimiento realizada]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Monitorizar estado respiratorio, débito y funcionamiento del sistema; control radiográfico/ecográfico según indicación y protocolo local. El sello de agua, succión, pinzamiento y retirada deben quedar a cargo del equipo tratante; no asumir una pauta universal."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía torácica previa para localizar y caracterizar líquido/loculaciones; para neumotórax, seleccionar guía por imagen apropiada. Acceso [intercostal/lateral], lado [ ], sitio [ ], técnica [Seldinger/trocar], guía [US/TC/fluoroscopia], catéter [tipo/calibre], dirección y posición final [ ]. Conexión a [sello de agua/sistema de drenaje/succión solo si prescrita]. Aspiración inicial [volumen] y muestras [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Espacio pleural [derecho/izquierdo], indicación [derrame/empiema/hemotórax/neumotórax/otro], distribución [libre/loculada], características [ ]. Catéter y extremo [posición, trayecto, fenestraciones]; volumen y aspecto inicial del drenaje [ ]; muestras [ ]. Reexpansión pulmonar y residuo pleural/neumotórax en control si adquirido [ ]. Complicaciones [sangrado, lesión pulmonar, malposición, enfisema subcutáneo, otras].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Catéter pleural percutáneo [derecho/izquierdo] [colocado/no colocado], posición [ ], drenaje inicial [ ], resultado técnico [ ]. Hallazgos de control [solo si imagen postprocedimiento realizada].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Monitorizar estado respiratorio, débito y funcionamiento del sistema; control radiográfico/ecográfico según indicación y protocolo local. El sello de agua, succión, pinzamiento y retirada deben quedar a cargo del equipo tratante; no asumir una pauta universal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Colecistostomía Percutánea (Drenaje de Vesícula Biliar)",
+    "modality": "CR",
+    "id": "a2b3c4d5-e6f7-4890-b123-5c6d7e8f9012",
+    "body_part": "VESÍCULA BILIAR",
+    "version": "1.0",
+    "description": "Drenaje percutáneo de vesícula biliar mediante catéter guiado por imagen, distinto de colangiografía transhepática y drenaje de conductos biliares.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Guía ecográfica y/o fluoroscópica; vesícula y ruta de acceso [transhepática/transperitoneal] identificadas; punción con técnica estéril, aspiración de bilis, muestra para cultivo si indicada y colocación de catéter [tipo/calibre] mediante guía. Documentar posición de punta y fenestraciones, volumen aspirado, contraste y colecistografía si se realizó."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Vesícula [dimensiones, distensión, pared, cálculos/barro], contenido [bilis/pus], ruta de acceso [ ], catéter [posición intraluminal, asa y fenestraciones], volumen/aspecto del aspirado [ ], cultivo [ ]. Opacificación del conducto cístico y vía biliar [solo si colecistografía realizada]; fuga/extravasación [ ]. Complicaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Colecistostomía percutánea [derecha/izquierda según acceso] técnicamente [exitosa/no completada], catéter [calibre] en luz vesicular, drenaje inicial [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Cuidados y débito del catéter según protocolo local y equipo hepatobiliar; plan de control, colecistografía, recambio o retirada individualizado tras evolución clínica. No asumir permeabilidad del cístico ni indicar retirada automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Guía ecográfica y/o fluoroscópica; vesícula y ruta de acceso [transhepática/transperitoneal] identificadas; punción con técnica estéril, aspiración de bilis, muestra para cultivo si indicada y colocación de catéter [tipo/calibre] mediante guía. Documentar posición de punta y fenestraciones, volumen aspirado, contraste y colecistografía si se realizó.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Vesícula [dimensiones, distensión, pared, cálculos/barro], contenido [bilis/pus], ruta de acceso [ ], catéter [posición intraluminal, asa y fenestraciones], volumen/aspecto del aspirado [ ], cultivo [ ]. Opacificación del conducto cístico y vía biliar [solo si colecistografía realizada]; fuga/extravasación [ ]. Complicaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Colecistostomía percutánea [derecha/izquierda según acceso] técnicamente [exitosa/no completada], catéter [calibre] en luz vesicular, drenaje inicial [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Cuidados y débito del catéter según protocolo local y equipo hepatobiliar; plan de control, colecistografía, recambio o retirada individualizado tras evolución clínica. No asumir permeabilidad del cístico ni indicar retirada automáticamente.",
         "order": 3
       }
     ],
