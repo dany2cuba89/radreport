@@ -426,3 +426,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Suprarrenal pediátrica vs masa suprarrenal adulta:** conservar una plantilla con ramas por edad/contexto, sin crear duplicados; la capacidad de US difiere sustancialmente.
 - **Tiroides vs mapeo ganglionar cervical:** mantener separadas; la revisión ganglionar breve del estudio tiroideo no equivale a un mapa cervical completo por niveles.
 - No se identifican splits adicionales ni duplicados.
+
+
+## Triage de agrupaciones y duplicados — Tanda 229
+
+- **Ecografía tiroidea B-mode vs elastografía tiroidea complementaria:** duplicado consolidado. La elastografía es una adquisición opcional del mismo examen y no tiene un lexicón/umbral universal ni modifica ACR TI-RADS. Se integran campos opcionales en la plantilla principal y se elimina la plantilla independiente `9b54072b-0c93-41be-8a81-d78efa33a3b2` del catálogo activo. La fila del registro permanece marcada como consolidada para trazabilidad.
+- **Mapeo ganglionar cervical vs ecografía focal de masa cervical:** se mantienen separadas tras acotar el segundo flujo. El mapeo es un survey oncológico sistemático bilateral por niveles; la masa cervical es un estudio focal del bulto/compartimento y ganglios regionales pertinentes, no un survey completo.
+- **TRUS diagnóstica vs biopsia prostática:** mantener separadas por anatomía/volumen y evaluación diagnóstica frente a procedimiento invasivo, guía de aguja, muestreo, frascos y complicaciones.
+- **Biopsia transrectal vs transperineal guiada por TRUS:** se mantiene una plantilla de procedimiento con campo obligatorio de vía y protocolo de preparación diferenciado; no se duplican registros porque la guía ecográfica, trazabilidad de objetivos/muestras y documentación del procedimiento son comunes. La vía no se oculta ni se asume.
+- **Tobillo MSK vs pie/plantar:** mantener separadas por anatomía, FOV y estructuras objetivo.
