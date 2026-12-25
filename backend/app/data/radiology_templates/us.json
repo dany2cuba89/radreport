@@ -1258,19 +1258,19 @@
     "updated_at": "2026-12-23T00:00:00"
   },
   {
-    "name": "Ecografía Obstétrica - 1er Trimestre (Datación, Evaluación 11–14 semanas y TN)",
+    "name": "Ecografía Obstétrica de Datación del Primer Trimestre (CRL)",
     "modality": "US",
     "id": "5e70af6b-c85b-40b2-9b62-be876608eb45",
     "body_part": "OBSTÉTRICA",
     "version": "1.0",
-    "description": "Ecografía de primer trimestre para localización, viabilidad, datación, número fetal y, entre 11+0 y 14+0 semanas, evaluación anatómica temprana y translucencia nucal cuando corresponda. El cribado de aneuploidía requiere algoritmo validado; la ecografía aislada no establece diagnóstico cromosómico.",
+    "description": "Ecografía de datación/viabilidad del primer trimestre mediante CRL; no incluye el protocolo específico de translucencia nucal y evaluación anatómica de 11–14 semanas.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana e indicación. Documentar FUR, gestación espontánea o reproducción asistida, antecedentes y número de fetos. Confirmar localización y viabilidad; determinar edad gestacional mediante longitud cráneo-rabadilla (LCC/CRL) con plano sagital, feto en posición neutra y calipers en extremos craneal y caudal. Para evaluación 11–14 semanas, registrar CRL y medir TN solo con plano medio-sagital y criterios técnicos adecuados; la ventana habitual para TN corresponde a CRL 45–84 mm. Hueso nasal, ductus venoso y regurgitación tricuspídea se evalúan si forman parte de un protocolo de cribado validado y por operador entrenado, no como obligación universal.",
+        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana e indicación. Documentar FUR, gestación espontánea o reproducción asistida (fecha de transferencia/edad embrionaria), estudios previos y número de fetos. Confirmar localización y viabilidad; medir CRL en plano medio-sagital verdadero, feto en posición neutra y calipers en extremos craneal y caudal; obtener tres mediciones discretas cuando sea posible y utilizar la mejor calidad/media según protocolo. Registrar actividad cardiaca y corionicidad/amnionicidad si múltiple. No realizar ni informar TN/cribado de aneuploidía en esta plantilla.",
         "order": 0
       },
       {
@@ -1278,7 +1278,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Localización gestacional [intrauterina/extrauterina/no determinada], número de sacos/embriones/fetos [ ], actividad cardiaca [ ]. CRL [ ] mm y edad gestacional por CRL [ ] (o referencia de FIV [ ]). En evaluación 11–14 semanas: CRL dentro/fuera del rango validado para TN [ ]; translucencia nucal [ ] mm y percentil [ ] según curva utilizada; hueso nasal [ ], ductus venoso onda a [ ] y válvula tricúspide [ ] solo si examinados. Anatomía visible para esta edad gestacional [ ], placenta/útero/anexos [ ], hallazgos y limitaciones [ ]. En gestación múltiple, corionicidad/amnionicidad [ ] y signos documentados [ ].",
+        "placeholder": "Localización [intrauterina/extrauterina/no determinada], número de sacos/embriones/fetos [ ], actividad cardiaca [ ]. CRL [ ] mm (mediciones [ ] mm; media [ ]) y edad gestacional por CRL [ ]; referencia FIV [ ] si aplica. Saco vitelino, anatomía visible para edad gestacional, placenta/útero/anexos [ ]; corionicidad/amnionicidad [ ] si múltiple. Limitaciones [ ]. No incluir translucencia nucal, hueso nasal ni Doppler de ductus venoso.",
         "order": 1
       },
       {
@@ -1286,7 +1286,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Embarazo [localización], número [ ], viabilidad [si evaluable] y datación [ ] basada en [CRL/FIV/estudio previo]. TN [ ] mm (percentil y curva si disponibles). Hallazgos anatómicos tempranos [ ] y limitaciones [ ]. No diagnosticar aneuploidía ni calcular riesgo individual a partir de TN, hueso nasal o Doppler aislados; consignar riesgo solo si se calculó mediante algoritmo validado con sus variables y laboratorio correspondientes.",
+        "placeholder": "Embarazo [localización], número [ ], viabilidad [si evaluable] y datación [ ] basada en CRL [ ] mm/FIV [ ]. FPP [ ]. No diagnosticar aneuploidía ni calcular riesgo cromosómico a partir de esta ecografía de datación.",
         "order": 2
       },
       {
@@ -1294,14 +1294,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si el estudio corresponde a cribado combinado, integrar únicamente los resultados del algoritmo validado y el laboratorio correspondiente; ofrecer consejería/estudio confirmatorio según protocolo y preferencias clínicas. Hallazgos no concluyentes o anomalías estructurales requieren valoración especializada; no presentar una ecografía temprana normal como exclusión de anomalías que pueden manifestarse más tarde.",
+        "placeholder": "Asignar/confirmar FPP con CRL y datos de reproducción asistida; no redatar si existe ecografía previa temprana técnicamente adecuada y confiable. Si corresponde cribado de 11–14 semanas, utilizar plantilla específica de TN/anatomía temprana y algoritmo validado. No recomendar pruebas invasivas ni tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-23T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Obstétrica - 2do Trimestre (Evaluación Anatómica Fetal)",
@@ -5250,6 +5251,54 @@
         "required": false,
         "default_text": "",
         "placeholder": "Comunicar resultados anormales o no concluyentes al equipo de hematología/neurología pediátrica según circuito local. Repetición, confirmación y prevención primaria del ictus deben seguir la guía vigente y el programa especializado; no indicar transfusión ni hidroxiurea automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-25T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
+    "content_source": "content_v2"
+  },
+  {
+    "name": "Ecografía Obstétrica de 11–14 Semanas (Translucencia Nucal y Anatomía Temprana)",
+    "modality": "US",
+    "id": "311abde2-3249-4533-b1a7-b035b3282f9d",
+    "body_part": "OBSTÉTRICA",
+    "version": "1.0",
+    "description": "Estudio específico entre 11+0 y 14+0 semanas para translucencia nucal y evaluación anatómica temprana; requiere CRL 45–84 mm para interpretación validada de TN y operador entrenado.",
+    "defaults": {},
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana. Edad gestacional y FUR/FIV [ ]; CRL debe estar entre 45 y 84 mm para medición validada de TN. Obtener plano medio-sagital verdadero, feto en posición neutra, imagen ampliada cabeza-tórax, membrana amniótica separada; medir TN con calipers sobre bordes internos y realizar tres mediciones en imágenes separadas, usar la mayor. Evaluar anatomía temprana mínima según ISUOG 11–14 semanas; documentar vistas no obtenidas. Hueso nasal, ductus venoso y regurgitación tricuspídea solo si forman parte de protocolo de cribado validado y por operador acreditado. No calcular riesgo cromosómico fuera de algoritmo validado.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "CRL [ ] mm; TN [ ] mm y percentil [ ] según curva validada; hueso nasal [ ], ductus venoso onda a [ ], válvula tricúspide [ ] solo si evaluados. Anatomía temprana: cráneo/plexos coroideos, línea media, perfil/cara, corazón y ritmo, pared abdominal, estómago, vejiga, extremidades, columna y placenta según ventana. Número fetal y corionicidad/amnionicidad [ ]; marcadores/alteraciones [ ]; limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Estudio de 11–14 semanas: TN [ ] mm (percentil/curva), CRL [ ] mm, anatomía temprana [sin anomalía identificada en estructuras evaluables / hallazgos descritos], limitaciones [ ]. No diagnosticar aneuploidía ni calcular riesgo individual con marcadores aislados.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar riesgo solo mediante algoritmo validado que incluya variables ecográficas, bioquímicas y clínicas según programa local; cfDNA/NIPT y pruebas diagnósticas se discuten según riesgo y preferencias. Completar estudio anatómico cuando falten vistas; la evaluación temprana no sustituye la ecografía morfológica del segundo trimestre.",
         "order": 3
       }
     ],
