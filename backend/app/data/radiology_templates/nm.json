@@ -334,7 +334,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Ventilación con [Technegas / 99mTc-DTPA aerosol / Xe-133] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, tiempos, proyecciones planares y/o SPECT, cobertura, calidad, radiografía/TC correlativa y limitaciones. No llamar V/Q completo si una fase no se realizó."
+        "text": "Ventilación (preferentemente Technegas si disponible) y perfusión con 99mTc-MAA IV; registrar actividad, vía, secuencia, adquisiciones planares/SPECT, radiografía/TC correlativa, calidad y limitaciones. Si una fase no se realiza, declarar estudio incompleto y explicar el motivo."
       },
       "Hallazgos": {
         "required": true,
@@ -342,7 +342,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Según modalidad: [V/Q SPECT positivo / negativo / no diagnóstico para TEP según criterios tricotómicos] o [estudio planar con patrón de probabilidad según criterio validado]. En SPECT, mismatch segmentario o de dos subsegmentos con morfología vascular [presente/ausente]."
+        "text": "Para SPECT: criterios EANM tricotómicos. Para planar: categoría probabilística PIOPED II/PISA-PED o estándar local validado. No aplicar criterios V/Q cuando falta una fase."
       },
       "Recomendaciones": {
         "required": false,
@@ -355,7 +355,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventilación con [Technegas / 99mTc-DTPA aerosol / Xe-133] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, tiempos, proyecciones planares y/o SPECT, cobertura, calidad, radiografía/TC correlativa y limitaciones. No llamar V/Q completo si una fase no se realizó.",
+        "placeholder": "Ventilación con [99mTc-Technegas / 99mTc-DTPA aerosol / 133Xe / 81mKr] y perfusión con 99mTc-MAA IV. Registrar trazadores, actividades, vía, orden, intervalo, proyecciones (planar/SPECT), cobertura, posición, reconstrucción y calidad. Technegas suele preferirse cuando está disponible, especialmente en EPOC; justificar el aerosol alternativo según protocolo. Documentar radiografía de tórax reciente y TC previa si disponible. En embarazo, individualizar reducción de actividad/tiempos y considerar perfusión-only o evitar TC de baja dosis si SPECT es definitivo. Tras 99mTc-MAA, documentar instrucciones de interrupción de lactancia conforme a regulación local (habitualmente 12 h); no aplicar esa instrucción automáticamente a ventilación-only. No llamar V/Q completo si falta una fase.",
         "order": 0
       },
       {
@@ -371,7 +371,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Según modalidad: [V/Q SPECT positivo / negativo / no diagnóstico para TEP según criterios tricotómicos] o [estudio planar con patrón de probabilidad según criterio validado]. En SPECT, mismatch segmentario o de dos subsegmentos con morfología vascular [presente/ausente].",
+        "placeholder": "Interpretar según adquisición: V/Q SPECT [positivo / negativo / no diagnóstico] para TEP con criterios EANM (mismatch de al menos un segmento o dos subsegmentos, de morfología vascular); reportar un único defecto subsegmentario mismatch, pero no considerarlo suficiente por sí solo para cumplir criterio diagnóstico. Para planar, usar categorías probabilísticas PIOPED II/PISA-PED u otro estándar validado por el servicio; no aplicar umbrales tricotómicos de SPECT al planar. Si falta ventilación, no emitir conclusión V/Q ni clasificar mismatch.",
         "order": 2
       },
       {
@@ -386,7 +386,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:25:00",
     "content_source": "content_v2"
   },
   {
@@ -399,7 +399,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Ventilación con [Technegas / 99mTc-DTPA aerosol] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, intervalo, SPECT y TC de baja dosis, cobertura, reconstrucción, calidad y estudios anatómicos correlativos. Diferenciar TC de baja dosis de angiografía pulmonar por TC."
+        "text": "V/Q SPECT/CT con Technegas o aerosol 99mTc-DTPA y perfusión 99mTc-MAA; documentar actividades, secuencia, TC de baja dosis, cobertura, reconstrucción y radiografía correlativa. TC de baja dosis no equivale a CTPA."
       },
       "Hallazgos": {
         "required": true,
@@ -407,7 +407,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "TEP [positivo / negativo / no diagnóstico] según criterios EANM: positivo si mismatch de al menos un segmento o dos subsegmentos con distribución vascular; negativo si perfusión normal, defectos match/reverse mismatch o mismatch no vascular; no diagnóstico si alteraciones extensas no específicas."
+        "text": "Clasificación tricotómica EANM para SPECT: positivo, negativo o no diagnóstico; un único mismatch subsegmentario se informa, pero no cumple por sí solo el umbral diagnóstico."
       },
       "Recomendaciones": {
         "required": false,
@@ -420,7 +420,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventilación con [Technegas / 99mTc-DTPA aerosol] y perfusión con 99mTc-MAA IV. Registrar actividades, orden, intervalo, SPECT y TC de baja dosis, cobertura, reconstrucción, calidad y estudios anatómicos correlativos. Diferenciar TC de baja dosis de angiografía pulmonar por TC.",
+        "placeholder": "Ventilación con [99mTc-Technegas / 99mTc-DTPA aerosol] y perfusión con 99mTc-MAA IV. Registrar actividad, vía, orden, intervalo, SPECT y TC de baja dosis, cobertura, posición, reconstrucción, calidad y estudios anatómicos correlativos. Technegas suele preferirse cuando está disponible, especialmente en EPOC. Documentar radiografía de tórax reciente; distinguir TC de baja dosis de CTPA. En embarazo, individualizar reducción de actividad y considerar omitir TC de baja dosis si SPECT es concluyente. Tras 99mTc-MAA, registrar instrucciones locales de lactancia (habitualmente interrupción temporal de 12 h).",
         "order": 0
       },
       {
@@ -436,7 +436,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "TEP [positivo / negativo / no diagnóstico] según criterios EANM: positivo si mismatch de al menos un segmento o dos subsegmentos con distribución vascular; negativo si perfusión normal, defectos match/reverse mismatch o mismatch no vascular; no diagnóstico si alteraciones extensas no específicas.",
+        "placeholder": "TEP [positivo / negativo / no diagnóstico] según criterios EANM: positivo si existe mismatch de al menos un segmento o dos subsegmentos con distribución vascular; negativo si perfusión normal, defectos match/reverse mismatch o mismatch no vascular; no diagnóstico si alteraciones extensas no específicas. Describir y localizar un único mismatch subsegmentario, pero aclarar que aislado no alcanza el umbral diagnóstico EANM.",
         "order": 2
       },
       {
@@ -451,7 +451,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:25:00",
     "content_source": "content_v2"
   },
   {
@@ -464,7 +464,7 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Perfusión pulmonar con 99mTc-MAA IV, actividad [ ], adquisición [planar/SPECT], proyecciones y cobertura [ ]. Ventilación [no realizada / diferida / realizada posteriormente]. Documentar radiografía de tórax reciente o TC, indicación, embarazo si relevante y limitaciones."
+        "text": "Perfusión-only con 99mTc-MAA IV; registrar actividad, adquisición, cobertura, radiografía de tórax reciente, razón para omitir/diferir ventilación y si se planifica completar V/Q. Aplicar reducción de dosis y recomendaciones de lactancia según protocolo local."
       },
       "Hallazgos": {
         "required": true,
@@ -472,7 +472,7 @@
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "Perfusión-only [normal / anormal según criterios PISAPED u otro protocolo validado / no diagnóstica]. No clasificar como mismatch ni aplicar criterios V/Q si no se adquirió ventilación. Si no se cumplen criterios de perfusión-only, declarar indeterminado y recomendar completar evaluación."
+        "text": "Perfusión-only según PISAPED/PIOPED II modificado cuando la radiografía correlativa y el protocolo validado lo permitan; no usar criterios de mismatch ni clasificación V/Q si no hay ventilación."
       },
       "Recomendaciones": {
         "required": false,
@@ -485,7 +485,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión pulmonar con 99mTc-MAA IV, actividad [ ], adquisición [planar/SPECT], proyecciones y cobertura [ ]. Ventilación [no realizada / diferida / realizada posteriormente]. Documentar radiografía de tórax reciente o TC, indicación, embarazo si relevante y limitaciones.",
+        "placeholder": "Perfusión pulmonar con 99mTc-MAA IV, actividad [ ], vía, hora, adquisición [planar/SPECT], proyecciones y cobertura [ ]. Ventilación [no realizada / diferida / realizada posteriormente]; si se omite, registrar motivo (p. ej., reducción de dosis en embarazo/pediatría o riesgo de transmisión aérea) y si se prevé completar V/Q. Documentar radiografía de tórax reciente o TC, indicación, embarazo/lactancia, actividad ajustada y limitaciones. Tras 99mTc-MAA, documentar instrucciones locales de interrupción de lactancia (habitualmente 12 h).",
         "order": 0
       },
       {
@@ -501,7 +501,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Perfusión-only [normal / anormal según criterios PISAPED u otro protocolo validado / no diagnóstica]. No clasificar como mismatch ni aplicar criterios V/Q si no se adquirió ventilación. Si no se cumplen criterios de perfusión-only, declarar indeterminado y recomendar completar evaluación.",
+        "placeholder": "Perfusión-only [normal / anormal según PISAPED o PIOPED II modificado, con radiografía correlativa y protocolo validado / no diagnóstica]. No clasificar como mismatch ni aplicar criterios EANM tricotómicos de V/Q si no se adquirió ventilación. Si la radiografía no está disponible o no permite aplicar el criterio adoptado, declarar indeterminado; no extrapolar categorías probabilísticas de planar V/Q a SPECT Q-only sin validación.",
         "order": 2
       },
       {
@@ -509,14 +509,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si es posible, completar ventilación o prueba alternativa según probabilidad clínica. No extrapolar resultado de perfusión aislada a V/Q SPECT; integrar con Rx/TC y contexto.",
+        "placeholder": "La perfusión-only es una estrategia selectiva (p. ej., embarazo/niñez cuando se prioriza reducción de dosis, o cuando ventilación se omite por riesgo infeccioso); el V/Q combinado suele mejorar la especificidad. Completar ventilación si el resultado no es concluyente y el contexto lo permite, o seleccionar prueba alternativa según probabilidad clínica. Integrar con radiografía/TC y contexto; no indicar anticoagulación automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T02:25:00",
     "content_source": "content_v2"
   },
   {
