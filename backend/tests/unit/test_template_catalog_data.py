@@ -1794,3 +1794,31 @@ def test_tanda_170_craniocervical_finger_and_densitometry_positions():
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
         assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
+
+
+def test_tanda_171_discography_scapula_sternoclavicular_sternum_and_upper_gi_guardrails():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    discography = by_id["11296449-734d-4be5-b33a-fa5492fa8fba"]
+    scapula = by_id["51aab183-e30f-4e92-aedc-76bbac45ab32"]
+    sternoclavicular = by_id["fffd6534-e808-4224-97a6-2cbfa3e0bfc5"]
+    sternum = by_id["8072a324-1d28-4e55-a099-a5f87b2fbfaf"]
+    upper_gi = by_id["d24cb619-87f6-4480-993a-ef5ad16509f8"]
+
+    disc_text = " ".join(s["placeholder"] for s in discography["sections"]).lower()
+    assert "discos control" in disc_text and "presión" in disc_text and "falsos positivos" in disc_text
+    assert "no demuestran causalidad" in disc_text
+    scap_text = " ".join(s["placeholder"] for s in scapula["sections"]).lower()
+    assert "afectación glenoidea" in scap_text and "fractura escapular oculta" in scap_text
+    sc_text = " ".join(s["placeholder"] for s in sternoclavicular["sections"]).lower()
+    assert "no es prueba inicial rutinaria" in sc_text and "tc como modalidad de elección" in sc_text
+    sternum_text = " ".join(s["placeholder"] for s in sternum["sections"]).lower()
+    assert "no excluye fractura oculta" in sternum_text and "hematoma retroesternal" in sternum_text
+    gi_text = " ".join(s["placeholder"] for s in upper_gi["sections"]).lower()
+    assert "riesgo de aspiración" in gi_text and "contraste hidrosoluble" in gi_text
+    assert "calidad de recubrimiento/distensión" in gi_text
+    for item in (discography, scapula, sternoclavicular, sternum, upper_gi):
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
