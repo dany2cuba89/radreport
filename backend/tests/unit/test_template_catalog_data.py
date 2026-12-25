@@ -201,3 +201,32 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     face = " ".join(s["placeholder"] for s in by_id[ids[7]]["sections"]).lower()
     assert "no declarar normales estructuras fuera del campo" in face
 
+def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orders():
+    records = _catalog_records()
+    by_id = {item["id"]: item for _, item in records}
+    reviewed = [
+        "b969d09d-d5e5-42f0-bc5a-be309edcc857",
+        "4485e17c-dbcc-4cf4-aa77-f9428ba73f7d",
+        "b04a19ef-8738-423f-a416-57b2ff9d0938",
+        "a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1",
+        "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
+        "44c0ec85-c107-45bd-b0b4-030b11fee599",
+        "cf0ff502-8a6a-4421-ab12-ba65e32dd63d",
+        "c7c9ef86-891f-43f3-8bc7-16cf83ceb66a",
+        "c98e4348-63e0-4360-b932-505b838aa283",
+        "7128d087-e578-4489-9503-2c182bfe2b6a",
+        "e21a6a10-9c3d-4a5b-8f21-001000000005",
+    ]
+    for template_id in reviewed:
+        text = by_id[template_id]["sections"][3]["placeholder"].lower()
+        assert "automáticamente" in text or "individualizarse" in text or "depende" in text
+
+    ms = by_id["b04a19ef-8738-423f-a416-57b2ff9d0938"]["sections"][3]["placeholder"].lower()
+    assert "no fijar 6–12 meses" in ms
+    tumor = by_id["a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1"]["sections"][3]["placeholder"].lower()
+    assert "no inferir biopsia" in tumor
+    prostate = by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"][3]["placeholder"].lower()
+    assert "no indicar biopsia" in prostate
+    dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
+    assert "al menos 6 meses" in dmsa
+
