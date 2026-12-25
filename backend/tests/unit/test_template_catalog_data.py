@@ -1542,3 +1542,39 @@ def test_tanda_160_brain_perfusion_dat_and_parathyroid_scintigraphy_are_procedur
         assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+def test_tanda_161_leukocyte_hepatosplenic_and_mibg_scans_follow_tracer_specific_guidance():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
+    wbc = by_id["f1a0c005-0001-4000-8000-000000000001"]
+    colloid = by_id["f1a0c006-0001-4000-8000-000000000001"]
+    mibg = by_id["f1a0c007-0001-4000-8000-000000000002"]
+
+    wbc_tech = wbc["sections"][0]["placeholder"].lower()
+    wbc_findings = wbc["sections"][1]["placeholder"].lower()
+    assert "≥3.000/µl" in wbc_tech and "18–30 h" in wbc_tech
+    assert "20–24 h solo cuando" in wbc_tech
+    assert "infección abdominal/ibd" in wbc_tech
+    assert "inflamación estéril" in wbc["sections"][2]["placeholder"].lower()
+    assert "estudio medular" in wbc_findings
+
+    colloid_tech = colloid["sections"][0]["placeholder"].lower()
+    colloid_findings = colloid["sections"][1]["placeholder"].lower()
+    assert "10–20 min" in colloid_tech
+    assert "anteriores, posteriores, laterales y oblicuas" in colloid_tech
+    assert "desplazamiento coloidal" in colloid_findings
+    assert "no puede caracterizarse" in colloid_findings
+
+    mibg_tech = mibg["sections"][0]["placeholder"].lower()
+    mibg_findings = mibg["sections"][1]["placeholder"].lower()
+    assert "18–48 h" in mibg_tech and "bloqueo tiroideo" in mibg_tech
+    assert "labetalol" in mibg_tech and "antipsicóticos" in mibg_tech
+    assert "micción previa" in mibg_tech
+    assert "captación adrenal fisiológica variable" in mibg_findings
+    assert "no excluye feocromocitoma" in mibg["sections"][2]["placeholder"].lower()
+
+    for item in (wbc, colloid, mibg):
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
