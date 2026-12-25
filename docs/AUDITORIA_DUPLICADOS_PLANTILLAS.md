@@ -188,3 +188,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Eklund vs mamografía con implantes/cribado:** Eklund es técnica de desplazamiento añadida al examen, no un estudio independiente ni prueba de integridad del implante. Recomendar revisar catálogo/UX para convertirla en variante/proyección de la mamografía con implantes, evitando duplicidad de órdenes.
 - **CNB vs VAB:** no duplicadas; dispositivos y volumen de muestreo diferentes, con indicaciones superpuestas pero no intercambiables.
 - **Defaults heredados:** retirados de las cinco plantillas T203 para evitar normalidad, éxito de procedimiento o integridad protésica preseleccionados.
+
+
+## Triage de duplicados — Tanda 204 (RM)
+
+- **MRCP vs RM hepática multifásica/RM pancreática:** no duplicadas; MRCP es protocolo ductal T2 fuertemente ponderado y no sustituye caracterización parenquimatosa o de quistes/masas pancreáticas.
+- **RM ATM vs RM mandíbula:** no duplicadas; ATM caracteriza disco y tejidos intraarticulares; RM mandibular caracteriza médula/lesión y extensión a espacios adyacentes. CBCT/CT complementa el componente óseo.
+- **RM cadera nativa vs artro-RM:** no duplicadas; la primera no incluye inyección intraarticular. La elección depende de la sospecha y de la pregunta labral/cartilaginosa; no presentar como equivalentes universales.
+- **RM cerebral de ictus vs RM cerebral rutinaria:** no duplicadas; protocolo abreviado urgente prioriza DWI/ADC, FLAIR y SWI/GRE y no debe retrasar reperfusión. MRA/PWI se agregan solo si la decisión clínica lo requiere.
+- **Defaults retirados:** ATM, cadera e ictus tenían textos que presuponían normalidad o conducta. Se dejan campos vacíos y placeholders específicos; MRCP y mandíbula también quedan sin defaults.
