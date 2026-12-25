@@ -21,7 +21,7 @@ class TestStudiesFiltering:
         data = response.json()
         assert "items" in data
         for study in data["items"]:
-            assert study["status"] == "borrador"
+            assert study["status"] == "recibido"
 
     @pytest.mark.asyncio
     async def test_list_studies_filter_by_modality(self, async_client, especialista_headers, sample_study):
@@ -127,76 +127,55 @@ class TestStudiesPDF:
         assert response.status_code == 401
 
 class TestStudiesStatusPermissions:
-    """Test status change permissions by role."""
+    """Test permissions and transitions in the current three-state workflow."""
 
     @pytest.mark.asyncio
-    async def test_admin_can_change_all_status(self, async_client, admin_headers, sample_study):
-        """Admin can transition through all statuses."""
-        study_id = str(sample_study.id)
-        statuses = ["dictado", "en_revision", "firmado", "entregado"]
-        
-        for status in statuses:
-            response = await async_client.patch(
-                f"/api/v1/studies/{study_id}",
-                json={"status": status, "report_text": f"Reporte {status}"},
-                headers=admin_headers,
-            )
-            assert response.status_code == 200, f"Admin failed at {status}"
-            assert response.json()["status"] == status
-
-    @pytest.mark.asyncio
-    async def test_especialista_can_change_status(self, async_client, especialista_headers, sample_study):
-        """Especialista can transition through workflow."""
-        study_id = str(sample_study.id)
-        statuses = ["dictado", "en_revision", "firmado", "entregado"]
-        
-        for status in statuses:
-            response = await async_client.patch(
-                f"/api/v1/studies/{study_id}",
-                json={"status": status, "report_text": f"Reporte {status}"},
-                headers=especialista_headers,
-            )
-            assert response.status_code == 200, f"Especialista failed at {status}"
-
-    @pytest.mark.asyncio
-    async def test_residente_can_create_dictado(self, async_client, residente_headers, sample_study):
-        """Residente can move borrador -> dictado (as author)."""
-        study_id = str(sample_study.id)
+    async def test_admin_can_approve_received_study(self, async_client, admin_headers, sample_study):
         response = await async_client.patch(
-            f"/api/v1/studies/{study_id}",
-            json={"status": "dictado", "report_text": "Reporte por residente"},
-            headers=residente_headers,
+            f"/api/v1/studies/{sample_study.id}",
+            json={"status": "aprobado", "report_text": "Informe completo de prueba"},
+            headers=admin_headers,
         )
-        # Residente as author should be able to dictate
-        assert response.status_code in [200, 403]  # Depends on permission config
+        assert response.status_code == 200
+        assert response.json()["status"] == "aprobado"
+        assert response.json()["reviewer_signed_at"] is not None
 
     @pytest.mark.asyncio
-    async def test_residente_cannot_approve(self, async_client, residente_headers, signed_study):
-        """Residente cannot approve (firmado/entregado) studies."""
-        study_id = str(signed_study.id)
+    async def test_especialista_can_review_and_approve_own_study(
+        self, async_client, especialista_headers, sample_study
+    ):
         response = await async_client.patch(
-            f"/api/v1/studies/{study_id}",
-            json={"status": "entregado"},
+            f"/api/v1/studies/{sample_study.id}",
+            json={"status": "revisado", "report_text": "Informe completo de prueba"},
+            headers=especialista_headers,
+        )
+        assert response.status_code == 200
+        assert response.json()["status"] == "revisado"
+        response = await async_client.post(
+            f"/api/v1/studies/{sample_study.id}/sign",
+            headers=especialista_headers,
+        )
+        assert response.status_code == 200
+        assert response.json()["status"] == "aprobado"
+
+    @pytest.mark.asyncio
+    async def test_residente_cannot_approve(self, async_client, residente_headers, sample_study):
+        response = await async_client.post(
+            f"/api/v1/studies/{sample_study.id}/sign",
             headers=residente_headers,
         )
         assert response.status_code == 403
 
     @pytest.mark.asyncio
     async def test_tecnico_read_only(self, async_client, tecnico_headers, sample_study):
-        """Técnico can only read studies."""
-        study_id = str(sample_study.id)
-        
-        # Read should work
         response = await async_client.get(
-            f"/api/v1/studies/{study_id}",
+            f"/api/v1/studies/{sample_study.id}",
             headers=tecnico_headers,
         )
         assert response.status_code == 200
-        
-        # Write should fail
         response = await async_client.patch(
-            f"/api/v1/studies/{study_id}",
-            json={"status": "dictado"},
+            f"/api/v1/studies/{sample_study.id}",
+            json={"status": "revisado", "report_text": "No autorizado"},
             headers=tecnico_headers,
         )
         assert response.status_code == 403
