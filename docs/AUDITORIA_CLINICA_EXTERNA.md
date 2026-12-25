@@ -2272,3 +2272,31 @@ La revisión US encontró duplicados de ecografía escrotal y peneana, mezcla de
 5. **AIUM–ACR–SPR–SRU Practice Parameter for Extracranial Head and Neck Ultrasound.** La evaluación de ganglios cervicales es focal o comprehensiva según indicación; Doppler carotídeo/yugular corresponde a estudio vascular diferenciado. https://onlinelibrary.wiley.com/doi/10.1002/jum.14830
 
 **Límites:** ecografía convencional no sustituye RM para ligamentos cruzados/meniscos profundos, ni confirma cáncer prostático. Los protocolos de Doppler genitales se mantienen separados por territorio y objetivo.
+
+## Tanda 85 — precisión de radiografía musculoesquelética y tórax portátil
+
+Se revisaron nueve plantillas CR pendientes para corregir afirmaciones no sustentadas por la adquisición, proyecciones inseguras en trauma y hallazgos que debían condicionarse a la región realmente incluida:
+
+- **Antebrazo** `97e3ed5a-9211-4376-939c-a148512de33c`: se exige lateralidad y se limita la descripción de codo/muñeca a articulaciones efectivamente incluidas; se señala la evaluación dirigida de muñeca/DRUJ cuando se sospecha lesión de Essex-Lopresti.
+- **ATM** `3204ff79-b1ad-4380-b62b-40bf9e1ecfc2`: se distingue la proyección transcraneal de panorámica/Towne; la radiografía queda como evaluación ósea limitada, no como prueba de disco o de disfunción interna. CBCT/TC para hueso y trauma; RM para disco/tejidos blandos.
+- **Cadera** `6d0e31f3-fb2c-4efe-ae68-12391af43b8b`: se eliminó la suposición de estudio bilateral y el uso indiscriminado de rana/Lauenstein. En trauma/sospecha de fractura se prioriza AP y lateral cross-table; rana solo cuando no se sospecha fractura/luxación y el posicionamiento es seguro.
+- **Calcáneo** `4f2be252-9874-4db8-b383-bd3453e5ee6e`: título y técnica ahora requieren lateral y axial Harris; los ángulos de Böhler/Gissane solo se informan si son medibles en proyecciones adecuadas.
+- **Codo** `deee4639-7a1f-49cc-97fe-f8cf9e3ca139`: se incorporan línea radiocapitelar, línea humeral anterior y evaluación separada de almohadillas grasas anterior/posterior; un derrame sin fractura visible no se declara normal.
+- **Sacro/cóccix** `be64a7d7-ffb2-4f56-96e3-657be8d880e1`: se eliminó la afirmación de luxación sacroilíaca como hallazgo de una serie focal; las articulaciones SI solo se describen si están incluidas. Se delimitan vistas dinámicas a indicación seleccionada.
+- **Tórax AP portátil** `9e0714ba-02d0-41e6-a860-31f881e089d9`: se eliminó el hallazgo normal preescrito y la atribución automática de ensanchamiento a proyección; se documentan rotación, inspiración, penetración, magnificación AP, pleura y dispositivos.
+- **Tórax PA/lateral** `2b560cb1-85b7-4580-b894-191384164a6b`: se confirma que la movilidad diafragmática no puede inferirse de una radiografía estática; el índice cardiotorácico se limita a PA adecuada y no rotada.
+- **Dedo(s)** `a182cdbf-0fc0-41f1-a5d0-ccb0fdfbb4be`: se exige identificar dedo y lateralidad, describir articulaciones realmente incluidas y no extrapolar hallazgos a dedos no adquiridos.
+
+### Fuentes externas contrastadas
+
+1. **ACR Appropriateness Criteria — Acute Hip Pain (2024 Update).** En trauma, la serie estándar incluye AP y lateral cross-table; la rana puede desplazar una fractura y no debe usarse de rutina cuando se sospecha fractura proximal. https://www.sciencedirect.com/science/article/pii/S1546144025001450
+2. **ACR Appropriateness Criteria — Acute Elbow and Forearm Pain (2024).** La radiografía del área de interés es apropiada como imagen inicial; ante sospecha persistente con radiografías negativas/indeterminadas, se consideran repetición o TC según escenario. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=335
+3. **University of Utah — Traumatic Elbow Injury.** Describe línea radiocapitelar, línea humeral anterior y almohadillas grasas como signos indirectos de derrame/fractura oculta. https://prod.radiology.medicine.utah.edu/radiology/education/msk-ref/elbow/trauma
+4. **ADA/AAOMR Patient Selection for Dental Radiography and CBCT (2025).** La panorámica puede detectar alteraciones óseas groseras pero tiene sensibilidad limitada; CBCT/TC es preferible para hueso y RM para disco y tejidos blandos de ATM. https://pmc.ncbi.nlm.nih.gov/articles/PMC13580382/
+5. **ACR Practice Parameter for Chest Radiography.** El estudio estándar incluye PA erecta y lateral izquierda con inspiración completa; la técnica se modifica según condición clínica. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=129
+6. **ACR Appropriateness Criteria — Acute Trauma to the Foot.** Las vistas axiales del calcáneo pueden aumentar la especificidad y ayudar a identificar extensión intraarticular; TC caracteriza fracturas complejas. https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=172
+7. **Merck Manual Professional — Coccyx Disorders.** Las radiografías focales AP/lateral se dirigen al cóccix; vistas dinámicas sentada/de pie se reservan para valorar inestabilidad en coccigodinia seleccionada. https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/coccyx-disorders/coccyx-disorders
+8. **SAEM — Chest Radiograph.** La proyección AP portátil magnifica corazón/mediastino y suele tener menor inspiración y limitaciones basales frente a PA/lateral; la rotación altera la silueta. https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/m3-curriculum/group-diagnostic-testing/chest-radiograph
+
+**Límites:** la radiografía simple de ATM no evalúa de forma definitiva disco articular; el ángulo calcáneo solo se informa si la imagen lo permite; la ausencia de fractura en radiografías iniciales no excluye lesión oculta si la sospecha clínica persiste. En tórax AP no se usa el índice cardiotorácico de PA ni se atribuye toda prominencia a magnificación. La plantilla no debe rellenar hallazgos normales por defecto.
+
