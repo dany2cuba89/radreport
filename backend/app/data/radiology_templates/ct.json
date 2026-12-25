@@ -1925,7 +1925,7 @@
     "id": "e0414a93-5dfb-46ee-ab68-be7dff2f671e",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-TAC Carotídeas / Vertebrales / Arco Aórtico",
+    "description": "CTA de arco aórtico y vasos supraaórticos para estenosis, oclusión, disección, lesión traumática o planificación. La cobertura cervical/intracraneal se adapta a la indicación; NASCET se aplica a estenosis de carótida interna extracraneal cuando es medible.",
     "defaults": {},
     "sections": [
       {
@@ -1933,7 +1933,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de arco aórtico y vasos supraaórticos (troncos braquiocefálicos, carótidas y vertebrales), con cobertura desde el arco hasta el vértex cuando la indicación requiere evaluación completa cervical e intracraneal. Registrar fase/retardo, calidad de opacificación, reconstrucciones MPR, MIP curvas y 3D, dosis y limitaciones. Ajustar la cobertura a la pregunta clínica; si solo se adquirió cuello, no afirmar evaluación intracraneal.",
+        "placeholder": "CTA de arco aórtico y vasos supraaórticos; registrar límites proximal/distal reales (arco a vértex solo si adquirido), fase/retardo, opacificación, grosor de reconstrucción, MPR/MIP curvas/3D, dosis y artefactos. Si la indicación requiere evaluación intracraneal, incluir circulación intracraneal; no afirmar evaluación del vértex con cobertura cervical aislada.",
         "order": 0
       },
       {
@@ -1941,7 +1941,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir arco y variantes, orígenes y trayectos de troncos supraaórticos, carótidas comunes/internas/externas y vertebrales por segmentos incluidos. Para estenosis carotídea, medir con método NASCET usando diámetro distal normal de referencia; describir placa, ulceración, calcificación, near-occlusion/oclusión y colaterales. En vertebrales, indicar lado, segmento, estenosis/oclusión y dominancia si es relevante. Informar disección, aneurisma y lesiones traumáticas. Identificar segmentos no evaluables por artefacto o cobertura.",
+        "placeholder": "Arco y orígenes supraaórticos [ ]; carótidas comunes, bulbos e internas/externas [ ]; vertebrales por segmentos incluidos [ ]; intracraneal solo si cubierto [ ]. Para estenosis de carótida interna extracraneal, medir NASCET (diámetro mínimo/diámetro distal normal de referencia) y describir placa, ulceración, near-occlusion u oclusión. Señalar disección, trombo, aneurisma y lesión traumática; especificar segmentos no evaluables y artefactos.",
         "order": 1
       },
       {
@@ -1949,7 +1949,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Informar lado y grado de estenosis carotídea mediante NASCET cuando sea medible (sin estenosis, <50%, 50–69%, 70–99%, near-occlusion u oclusión), además de localización y características relevantes de placa. Resumir enfermedad vertebral y variantes/lesiones supraaórticas. No usar «hemodinámicamente significativa» como conclusión aislada de CTA ni informar territorios no cubiertos.",
+        "placeholder": "Informar lado, segmento y porcentaje NASCET cuando la medición sea válida; distinguir estenosis, near-occlusion y oclusión. Describir enfermedad vertebral y lesiones del arco/supraaórticas. No usar 'hemodinámicamente significativa' como sustituto de grado anatómico ni concluir sobre territorios no incluidos.",
         "order": 2
       },
       {
@@ -1957,7 +1957,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con síntomas y evaluación clínica. Doppler, MRA o angiografía pueden complementar cuando haya discordancia, artefacto o planificación específica. No generar recomendaciones terapéuticas ni intervalos automáticos.",
         "order": 3
       }
     ],
@@ -1973,7 +1973,7 @@
     "id": "212c4a66-08c3-4d3f-8e4a-e8cfc9aeb114",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-TAC Cerebral (Círculo de Willis)",
+    "description": "CTA arterial intracraneal para aneurisma, oclusión de gran vaso, estenosis, disección o malformación. No sustituye TC simple para hemorragia/parénquima ni CTV/MRV para trombosis venosa.",
     "defaults": {},
     "sections": [
       {
@@ -1981,7 +1981,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC cerebral con contraste yodado IV en fase arterial, con bolus tracking/test bolus según equipo y pregunta clínica. Cobertura [foramen magno/base de cráneo a vértex según indicación]; espesor fino y reconstrucciones solapadas ajustadas al territorio vascular y capacidad del equipo (ACR CTA Head/Neck: sección de adquisición ≤1,5 mm según territorio); reconstrucciones MIP, MPR y 3D VR cuando estén disponibles. Registrar fase, opacificación, acceso/contraste, artefactos y limitaciones; no fijar 0,6 mm ni otros parámetros universales.",
+        "placeholder": "CTA intracraneal con contraste IV temporizado a fase arterial; registrar cobertura (base de cráneo a vértex o territorio real), técnica de bolo, grosor/reconstrucciones finas, opacificación, MPR/MIP/3D y artefactos. Adaptar parámetros al equipo y pregunta, sin imponer grosor universal. Si se necesita evaluar cuello, añadir CTA cervical; si se necesita parénquima/hemorragia, documentar TC simple separada.",
         "order": 0
       },
       {
@@ -1989,7 +1989,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir los segmentos arteriales intracraneales efectivamente visualizados: carótidas internas, cerebrales anteriores y medias, vertebrales, basilar y cerebrales posteriores, comunicantes y variantes del polígono. Informar aneurisma (localización, dimensiones en ejes, cuello y morfología), oclusión/estenosis, disección, vasoconstricción/vasoespasmo o malformación vascular, con calidad y limitaciones. No asumir que el polígono es completo ni que todas las ramas distales son evaluables. La trombosis venosa dural requiere CTV/MRV; no excluirla con CTA arterial.",
+        "placeholder": "Carótidas internas intracraneales, ACA, ACM, vertebrales intracraneales, basilar, ACP y comunicantes en segmentos evaluables; variantes del polígono [ ]. Aneurisma [sitio, dimensiones en ejes, cuello/morfología]; estenosis/oclusión [segmento y extensión]; disección, vasoespasmo o malformación [ ]. Indicar calidad, ramas distales y segmentos no evaluables. CTA arterial no excluye trombosis venosa dural.",
         "order": 1
       },
       {
@@ -1997,7 +1997,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resumir aneurismas, estenosis/oclusiones, malformaciones y variantes relevantes, indicando dimensiones/localización y limitaciones. ASPECTS corresponde a evaluación del parénquima en TAC simple (o protocolo de ictus apropiado), no se calcula a partir de la angiografía aislada. No afirmar ausencia de hemorragia subaracnoidea si la CTA no incluye una evaluación parenquimatosa adecuada.",
+        "placeholder": "Resumir aneurisma, oclusión/estenosis, disección o malformación con sitio y dimensiones. ASPECTS y exclusión de hemorragia subaracnoidea requieren evaluación parenquimatosa apropiada; no calcularlos ni descartarlos en CTA aislada. No afirmar que el polígono es completo si no se visualizan sus componentes.",
         "order": 2
       },
       {
@@ -2005,7 +2005,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "En sospecha de trombosis venosa, solicitar CTV/MRV según escenario; en sospecha de hemorragia, TC simple/estudio apropiado. Recomendar evaluación adicional solo si una limitación o hallazgo cambia la conducta.",
         "order": 3
       }
     ],
@@ -2021,7 +2021,7 @@
     "id": "c3dd6123-8fe4-4c65-b5b0-de9bfd9e78a7",
     "body_part": "VASCULAR PULMONAR",
     "version": "1.0",
-    "description": "Plantilla estándar para Angio-TAC Pulmonar (TEP / Embolia)",
+    "description": "CTPA para sospecha clínica de embolia pulmonar, con adquisición sincronizada para opacificación arterial pulmonar. Un CT torácico venoso convencional no es sustituto; la conclusión debe limitarse a segmentos diagnósticos.",
     "defaults": {},
     "sections": [
       {
@@ -2029,7 +2029,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC pulmonar (CTPA) con contraste yodado y adquisición sincronizada con el bolo para opacificación adecuada de arterias pulmonares. Registrar volumen/concentración/velocidad de inyección, acceso, método y umbral de bolus tracking, cobertura, calidad de opacificación, artefactos respiratorios, reconstrucciones y dosis. Ajustar parámetros al equipo, gasto cardíaco y protocolo institucional; no tratar 4–5 mL/s ni un umbral fijo como universales.",
+        "placeholder": "CTPA con contraste IV y adquisición temporizada al pico de opacificación pulmonar; registrar concentración/volumen/flujo, acceso, bolus tracking/test bolus, cobertura, opacificación central y periférica, artefacto respiratorio/movimiento, dosis y reconstrucciones. Ajustar parámetros a gasto cardíaco, equipo y protocolo local; no imponer velocidad o umbral universal.",
         "order": 0
       },
       {
@@ -2037,7 +2037,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir opacificación y calibre de arterias pulmonares principales, lobares, segmentarias y subsegmentarias; presencia, localización y extensión de defectos de repleción agudos o signos crónicos. Indicar explícitamente los niveles diagnósticos y segmentos limitados/no evaluables. Cuando sea pertinente, medir relación VD/VI y describir septo interventricular, reflujo de contraste y otros signos de sobrecarga derecha. Valorar infarto pulmonar, pleura y hallazgos alternativos. No excluir TEP en segmentos no evaluables.",
+        "placeholder": "Arterias pulmonares principales, lobares, segmentarias y subsegmentarias según calidad; defectos de repleción agudos/crónicos y nivel más proximal; describir segmentos no evaluables. Si procede, relación VD/VI, septo, reflujo de contraste y signos de sobrecarga derecha. Infarto, parénquima, pleura y diagnósticos alternativos. No excluir TEP en ramas/segmentos no diagnósticos.",
         "order": 1
       },
       {
@@ -2045,7 +2045,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Concluir presencia o ausencia de TEP únicamente en el árbol arterial pulmonar adecuadamente evaluado; especificar distribución y nivel más proximal. Si la calidad limita el diagnóstico, declararlo y señalar los segmentos afectados. Informar signos de sobrecarga ventricular derecha cuando estén presentes y sustentados. Qanadli es opcional y solo si se calcula de forma explícita; no convertirlo en requisito.",
+        "placeholder": "Concluir TEP presente/ausente solo en el árbol arterial adecuadamente opacificado; precisar distribución y nivel más proximal. Si estudio limitado, declarar limitación y segmentos no evaluables. Informar signos de sobrecarga derecha si demostrados; Qanadli solo si se calcula explícitamente, nunca obligatorio.",
         "order": 2
       },
       {
@@ -2053,7 +2053,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con probabilidad clínica y D-dímero según algoritmo aplicable; imagen no debe indicarse de forma indiscriminada en pacientes de baja/intermedia probabilidad con D-dímero negativo. Si CTPA no diagnóstica, seleccionar alternativa (p. ej. V/Q) según contexto; no recomendar tratamiento automáticamente.",
         "order": 3
       }
     ],
@@ -2069,7 +2069,7 @@
     "id": "2c4c884b-8d07-4f34-9935-7fa7b198eb9a",
     "body_part": "VASCULAR PÉLVICA",
     "version": "1.0",
-    "description": "Angio-TC dirigida a la aorta distal, bifurcación e ilíacas con cobertura pélvica y femorales proximales según solicitud. No incluye por defecto ejes femoropoplíteos ni runoff infrapoplíteo; para estudio de toda la extremidad debe utilizarse el protocolo CTA de abdomen/pelvis con runoff o el protocolo vascular extendido apropiado.",
+    "description": "CTA dirigida a aorta distal, bifurcación e ilíacas para patología arterial pélvica o planificación de acceso. No equivale a CTA completa de miembros inferiores ni incluye runoff distal por defecto.",
     "defaults": {},
     "sections": [
       {
@@ -2077,7 +2077,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TC arterial dirigida a pelvis e ilíacas. Registrar indicación, cobertura proximal y distal realmente adquirida (aorta distal/bifurcación hasta ilíacas y femorales comunes o el límite efectivamente explorado), contraste, sincronización del bolo, calidad de opacificación, reconstrucciones MPR/MIP/3D y limitaciones. La extensión a muslos, ejes femoropoplíteos o runoff distal solo se informa si se adquirió expresamente; no asumir cobertura de miembros inferiores.",
+        "placeholder": "CTA arterial dirigida a pelvis/ilíacas; registrar indicación, cobertura proximal y distal real, fase/bolo, calidad de opacificación, reconstrucciones MPR/MIP/3D, dosis y artefactos. Precisar si incluye femorales comunes, muslos o territorios distales; no asumir ejes femoropoplíteos ni runoff tibial/pedal.",
         "order": 0
       },
       {
@@ -2085,7 +2085,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir por lado y segmento realmente incluido: aorta distal y bifurcación, ilíacas comunes, internas y externas, femorales comunes y ramas visibles. Para cada lesión: localización, longitud, diámetro de referencia, estenosis estimada si técnicamente medible, oclusión, trombo, calcificación, aneurisma, disección, pseudoaneurisma, extravasación, fístula o colaterales cuando se demuestren. Documentar endoprótesis/stent y complicaciones solo si presentes y evaluables. Indicar explícitamente segmentos no incluidos, artefactos y limitaciones de opacificación; no precargar normalidad ni afirmar permeabilidad de territorios no visualizados.",
+        "placeholder": "Aorta distal/bifurcación, ilíacas comunes, internas/externas y femorales comunes solo si incluidas. Por lesión: lado, segmento, longitud, estenosis, oclusión, trombo, calcificación, aneurisma, disección, pseudoaneurisma, extravasación, fístula, colaterales y complicación de stent/endoprótesis si evaluable. Registrar segmentos no incluidos/no opacificados y artefactos; no precargar normalidad.",
         "order": 1
       },
       {
@@ -2093,7 +2093,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Responder a la indicación vascular con lateralidad, territorio y extensión de las lesiones demostradas; resumir aneurisma, estenosis, oclusión, disección, complicación de dispositivo o extravasación solo si se identifican. Precisar si la evaluación quedó limitada a pelvis/ilíacas. No asignar Rutherford ni otra clasificación clínica a partir de la imagen aislada; no describir runoff distal si no fue adquirido.",
+        "placeholder": "Responder a la pregunta con lateralidad, segmento y extensión de la lesión demostrada. Explicitar si la evaluación se limita a pelvis/ilíacas. No asignar Rutherford ni declarar permeabilidad distal/runoff si no se adquirió.",
         "order": 2
       },
       {
@@ -2101,7 +2101,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con síntomas, exploración vascular y pruebas fisiológicas (p. ej., índice tobillo-brazo) cuando corresponda. La CTA para enfermedad arterial periférica debe responder a una pregunta clínica y a planificación cuando esté indicada; sugerir extensión anatómica o modalidad adicional solo si la cobertura actual no responde a la pregunta y el contexto clínico lo justifica.",
+        "placeholder": "Correlacionar con síntomas, examen vascular y pruebas fisiológicas (p. ej., ABI) cuando corresponda. Extender estudio o usar otra modalidad solo si la pregunta clínica requiere segmentos no incluidos y el resultado influye en manejo.",
         "order": 3
       }
     ],
@@ -2117,7 +2117,7 @@
     "id": "9c0f877a-9b6c-440e-8889-319f6777ac59",
     "body_part": "VASCULAR VISCERAL",
     "version": "1.0",
-    "description": "Angio-TAC dirigida a circulación celíaca y mesentérica para sospecha de isquemia, estenosis, trombosis, aneurisma o sangrado. La evaluación de arterias renales corresponde a plantilla/protocolo renal independiente.",
+    "description": "CTA mesentérica para sospecha de isquemia aguda/crónica, estenosis, trombosis, aneurisma o sangrado vascular. Debe incluir fases apropiadas para vasos y pared/realce intestinal; arterias renales no son objetivo por defecto.",
     "defaults": {},
     "sections": [
       {
@@ -2125,7 +2125,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de abdomen y pelvis con contraste IV, adquisición sincronizada con realce arterial y fase venosa portal según indicación clínica. Registrar cobertura, fases realmente adquiridas, calidad del realce y reconstrucciones MPR/MIP/3D. No asumir evaluación renal dedicada si no fue incluida.",
+        "placeholder": "CTA abdomen/pelvis con contraste IV, fase arterial y fase venosa portal según protocolo de isquemia mesentérica; registrar cobertura, sincronización del bolo, fases realmente adquiridas, dosis, reconstrucciones MPR/MIP/3D y limitaciones. No realizar fases sin y con contraste por rutina; fase sin contraste solo si indicación específica.",
         "order": 0
       },
       {
@@ -2133,7 +2133,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Describir tronco celíaco y ramas principales (hepática, esplénica y gástrica izquierda), arteria mesentérica superior e inferior, ostia, calibre, permeabilidad, estenosis, oclusión, trombo, disección, aneurisma y circulación colateral. Valorar además pared y realce intestinal, neumatosis, gas portal/mesentérico, edema, líquido libre y signos de infarto. En fase venosa, describir vena porta, vena mesentérica superior y esplénica cuando sean evaluables. No incluir arterias renales/suprarrenales salvo que estén dentro de la cobertura y sean parte explícita de la indicación.",
+        "placeholder": "Tronco celíaco y ramas, AMS, AMI y venas mesentéricas/porta según fases; ostia, estenosis, oclusión, trombo, disección, aneurisma, colaterales. Intestino: realce mural, engrosamiento, dilatación, neumatosis, gas portal/mesentérico, edema y líquido libre. Describir signos de infarto/perforación y hallazgos alternativos. Arterias renales solo si forman parte de la indicación y son evaluables.",
         "order": 1
       },
       {
@@ -2141,7 +2141,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Responder a la indicación: [sin alteración vascular mesentérica significativa / estenosis u oclusión de ... / trombosis venosa mesentérica / signos de isquemia intestinal / aneurisma o disección ...]. Precisar extensión y signos de complicación cuando estén presentes.",
+        "placeholder": "Responder si existe o no alteración vascular mesentérica en segmentos evaluados; localizar estenosis/oclusión/trombosis y correlacionar con signos intestinales. Distinguir hallazgos vasculares de signos secundarios de isquemia; ausencia de signos avanzados no excluye isquemia temprana. Señalar limitaciones y extensión.",
         "order": 2
       },
       {
@@ -2149,7 +2149,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Ante sospecha de isquemia mesentérica aguda, CTA abdomen/pelvis con contraste es el estudio de imagen apropiado y la urgencia clínica debe comunicarse; no retrasar evaluación por recomendaciones de seguimiento. En sospecha crónica, individualizar CTA/MRA/Doppler según contexto; no recomendar intervenciones automáticamente.",
         "order": 3
       }
     ],
