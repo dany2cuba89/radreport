@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 124 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
+Última actualización: Tanda 125 (separación de TC sin contraste para urolitiasis y TC de trauma abdominopélvico).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -16,6 +16,9 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 El catálogo distribuido contiene únicamente las 419 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 419 plantillas sigue en curso.
 
 ## Corregido / revisado
+
+- Tanda 125: auditoría de siete protocolos de TC craneal: simple, postcontraste, simple+postcontraste, CTP, espectral, CTA arterial y CTV venosa. Se aclara que la plantilla «con contraste» es postcontraste y no presupone fase simple; se elimina espesor fijo de 0,6 mm en CTA cerebral y se individualiza espesor/reconstrucción según territorio/equipo, en línea con ACR. Se confirma que CTP, CTA y CTV permanecen separadas. Prueba de no regresión; sin cambio en conteo.
+
 
 - Tanda 124: se restringe la TC abdominopélvica sin contraste a urolitiasis y otras indicaciones seleccionadas; deja de listar trauma/hemorragia como usos equivalentes. Se crea protocolo separado de TC abdominopélvica de trauma con contraste IV, fase portovenosa como base en trauma contuso estable y fases arterial/excretora solo según sospecha. Fuentes ACR Major Blunt Trauma 2025/2026. +1 plantilla CT.
 
