@@ -37,7 +37,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Tanda 95: se eliminan órdenes terapéuticas y controles rígidos de 10 plantillas RM y se precisa el uso de DMSA para cicatriz renal (≥6 meses), con guardarraíles de regresión.
 - Tanda 96: se corrigen 10 plantillas de mastoides/TC con afirmaciones no demostradas, se separan alcances y se actualiza TC de tamizaje pulmonar a ACR Lung-RADS v2026.
 - Tanda 97: se limitan las conclusiones de TC convencional de cráneo a su fase real y se eliminan afirmaciones no sustentadas en TC de columna y RM prostática.
-- Tanda 97: se detecta que las 11 plantillas CR de la Tanda 93 tenían `defaults` antiguos aunque sus `sections[].placeholder` ya estaban corregidos; se sincronizan los cuatro defaults con el contenido revisado. Se corrigen además los defaults heredados de las cinco plantillas dentales DX, que repetían texto genérico de ortopantomografía en estudios periapicales y bitewing. Se añaden pruebas que exigen igualdad entre defaults y secciones para estos grupos.
+- Tanda 97 (metadatos heredados): se sincronizaron campos JSON `defaults` en CR/DX, pero la inspección del flujo real confirmó que no forman parte de `TemplateResponse` ni del editor de informes. El editor usa `sections[].default_text` para contenido inicial (vacío en el catálogo) y `sections[].placeholder` como guía visible. Se retiraron las pruebas que confundían el metadato legado con el contenido efectivo del informe; no se atribuye a este ajuste un cambio funcional de los informes.
 
 ## Revisión crítica posterior al inventario
 
