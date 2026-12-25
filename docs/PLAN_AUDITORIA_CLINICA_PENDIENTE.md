@@ -882,3 +882,15 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - No se crean plantillas adicionales: la artro-RM directa ya es distinta de RM nativa, y mano/pie ya son regiones separadas; las variaciones de contraste o FOV no justifican duplicados.
 - Las tres entradas mantienen cuatro secciones editables, defaults vacíos y default_text vacío. Validación final pendiente; no se aprueba ninguna para liberación.
 - Fuentes: ACR Chronic Shoulder Pain 2022 (https://acsearch.acr.org/docs/3101482/narrative/); ACR Chronic Hand and Wrist Pain 2023 (https://acsearch.acr.org/docs/69427/Narrative/); ACR Chronic Foot Pain 2025 (https://acsearch.acr.org/docs/69424/Narrative/).
+
+
+### Tanda 219 — infección espinal, fuga de LCR, restadificación rectal y CMR (2026-12-25)
+- Segunda pasada acumulada: **319/430**; pendientes **111/430**. MR: **83/88** revisadas; **5 pendientes**.
+- RM por infección espinal: se retiran defaults; se explicita que RM sin contraste y RM sin/con contraste son opciones apropiadas según escenario; no realizar solo fase poscontraste. Se detallan compartimentos epidural/paravertebral, hardware y cautela ante cambios posoperatorios.
+- Mielografía-RM sin contraste por fuga de LCR: se mantiene 3D fuertemente T2 y se incorpora T2 axial FS para el compartimento lateral. La ausencia de SLEC no excluye fístula LCR-venosa; la elección de CTM/DSM depende del patrón y posición. Gadolino intratecal no es primera ni segunda línea.
+- Restadificación rectal postneoadyuvancia: actualizada con consenso ESGAR 2025/2026. DWI obligatoria e integrada con T2; respuesta global en categorías casi completa/residual menor/residual mayor; altura/longitud incluye todo el lecho fibrótico; no detallar ycT en casi-CR; DWI solo separa ycT0 de ycT+; mrTRG no identifica de forma fiable pCR. Se matiza MRF y EMVI.
+- MCH: se retiran defaults y se preservan los parámetros útiles en campos editables. Se evita inferir gradiente hemodinámico por RM o decisiones de DAI/intervención sin integración clínica/Doppler.
+- Miocardiopatía arritmogénica: se retiran defaults y se refuerza aplicación descriptiva de Padua, nomogramas por edad/sexo/superficie corporal, necesidad de anomalía regional más alteración global para criterio mayor VD, y cautela con grasa/realce de unión septal.
+- Las cinco plantillas conservan cuatro secciones, defaults vacíos y default_text vacío. No se crean registros nuevos: son flujos diferenciados existentes. Validación final y liberación siguen pendientes.
+- Fuentes: ACR Suspected Spine Infection (https://acsearch.acr.org/list/TopicNarrativePdf?topicId=279); consenso multidisciplinario SIH 2023 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10511987/); ESGAR Rectal MRI Restaging 2025/2026 (https://pmc.ncbi.nlm.nih.gov/articles/PMC13212783/); AHA/ACC HCM Guideline 2024 (https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014); Padua criteria 2024 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11267345/).
+- No se tocaron migraciones, base de datos ni backend ajeno al catálogo.
