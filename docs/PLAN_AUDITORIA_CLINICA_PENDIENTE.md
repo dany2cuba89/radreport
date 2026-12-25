@@ -34,7 +34,7 @@ El recuento de auditoría se calcula por intersección entre UUID del catálogo 
 - Tanda 94: se corrigen ocho plantillas vasculares invasivas/TC que precargaban normalidad o mezclaban procedimientos (linfangiografía, angiografías, cavernosografía/cavernosometría, colono-TC, TC de cráneo y macizo facial); se añaden pruebas de regresión.
 - Tanda 95: se eliminan órdenes terapéuticas y controles rígidos de 10 plantillas RM y se precisa el uso de DMSA para cicatriz renal (≥6 meses), con guardarraíles de regresión.
 - Tanda 96: se corrigen 10 plantillas de mastoides/TC con afirmaciones no demostradas, se separan alcances y se actualiza TC de tamizaje pulmonar a ACR Lung-RADS v2026.
-- Tanda 97: se detecta que las 11 plantillas CR de la Tanda 93 tenían `defaults` antiguos aunque sus `sections[].placeholder` ya estaban corregidos; se sincronizan los cuatro defaults con el contenido revisado. Se corrigen además los defaults heredados de las cinco plantillas dentales DX, que repetían texto genérico de ortopantomografía en estudios periapicales y bitewing. Se añaden pruebas que exigen igualdad entre defaults y secciones para estos grupos.
+- Tanda 97: se detecta que las plantillas CR revisadas tenían `defaults` antiguos aunque sus `sections[].placeholder` ya estaban corregidos: se sincronizan 29 plantillas activas CR en total, incluyendo las 11 de la Tanda 93 y otras 18 (DXA, mastoides, TIPS, vertebroplastia/cifoplastia, procedimientos vasculares, mielografías y nefrostomías). Se corrigen también las cinco plantillas dentales DX, cuyos defaults repetían contenido genérico de ortopantomografía en estudios periapicales y bitewing. Se añaden pruebas de consistencia para todas las CR activas y las cinco DX.
 
 ## Revisión crítica posterior al inventario
 
