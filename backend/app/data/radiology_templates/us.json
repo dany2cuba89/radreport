@@ -245,7 +245,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y factor de riesgo [ ]; hallazgo de cribado [ ]; edad gestacional [ ]; posición fetal y condiciones maternas [ ]. Equipo/transductor y vía [transabdominal/transvaginal según edad y factibilidad]. Evaluación segmentaria: situs, retorno venoso sistémico/pulmonar, conexiones AV y VA, cuatro cámaras, tractos de salida, grandes vasos, arcos aórtico/ductal y vista de tres vasos-tráquea. 2D y Doppler color/espectral con ajustes fetales y principio ALARA. Registrar vistas no obtenidas y limitaciones.",
+        "placeholder": "Indicación y factores de riesgo [ ]. Edad gestacional [ ], FCF/ritmo [ ], posición fetal [ ], condiciones maternas y calidad [ ]. Ecocardiografía fetal segmentaria con 2D, Doppler color y espectral, ajustes fetales y ALARA. Documentar situs/posición, retorno venoso sistémico y pulmonar, conexiones AV y VA, cuatro cámaras, tractos de salida, grandes vasos, arcos aórtico/ductal y vista de tres vasos-tráquea; vistas adicionales según sospecha. Registrar si el estudio es temprano y qué estructuras no son valorables por edad gestacional/posición.",
         "order": 0
       },
       {
@@ -253,7 +253,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs y posición cardíaca [ ]; retorno venoso [ ]; conexiones AV/VA [ ]; cámaras y septos [ ]; válvulas [ ]; tractos de salida y relación de grandes arterias [ ]; arcos [ ]; venas pulmonares [ ]; frecuencia/ritmo observado [ ]; función y derrame/hidrops [ ]. Biometría cardíaca y Doppler solo cuando medidos y pertinentes. Describir anomalías y vistas limitadas; no declarar anatomía normal si faltan vistas esenciales.",
+        "placeholder": "Situs y posición cardíaca/eje [ ]; retorno venoso sistémico y pulmonar [ ]; conexiones AV/VA [ ]; cámaras, septos y válvulas [ ]; tractos de salida y relación de grandes arterias [ ]; vista 3 vasos-tráquea [ ]; arcos aórtico/ductal [ ]; frecuencia/ritmo [ ]; función ventricular [ ]; derrame/hidrops [ ]. Biometría y Doppler solo cuando medidos y pertinentes. Documentar vistas incompletas y limitaciones; no declarar anatomía normal si faltan estructuras esenciales. Considerar que algunas lesiones pueden evolucionar durante la gestación.",
         "order": 1
       },
       {
@@ -261,7 +261,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Anatomía cardíaca fetal [sin anomalía identificada en las estructuras evaluables / anomalía sospechada o definida], con descripción y nivel de certeza [ ]. Función, ritmo y signos asociados [ ]. Limitaciones [ ].",
+        "placeholder": "Anatomía cardíaca fetal [sin anomalía identificada en estructuras evaluables / anomalía definida o sospechada], descripción segmentaria y nivel de certeza [ ]; función/ritmo [ ]; hallazgos asociados [ ]; limitaciones [ ]. No extrapolar resultado de examen temprano como exclusión definitiva de lesiones evolutivas o no visibles.",
         "order": 2
       },
       {
@@ -269,14 +269,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Valoración por cardiología fetal/pediátrica y planificación perinatal según lesión y riesgo. Seguimiento según diagnóstico, evolución gestacional y equipo especializado; no establecer intervalos ni conducta universales.",
+        "placeholder": "Valoración por cardiología fetal/pediátrica y planificación perinatal según lesión y riesgo. En examen temprano o vistas incompletas, recomendar reevaluación en edad gestacional apropiada según hallazgo/equipo; no fijar intervalo universal. Integrar con ecografía obstétrica anatómica y asesoramiento especializado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma Transesofágico Diagnóstico (2D y Doppler)",
@@ -291,7 +291,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación/pregunta clínica [ ]. Consentimiento y evaluación de riesgos/contraindicaciones esofágicas [ ]. Ayuno según protocolo local [ ]. Sedación/anestesia y monitorización [ ]. Sonda multiplanar; vistas esofágicas y transgástricas adaptadas a la pregunta. 2D, Doppler color, pulsado y continuo; contraste con microburbujas solo si se investiga shunt u otra indicación validada. Registrar tolerancia, calidad y segmentos no visualizados.",
+        "placeholder": "Indicación/pregunta clínica [ ]. Consentimiento y evaluación de riesgo/contraindicaciones esofágicas (estenosis, lesión, cirugía, sangrado, varices u otras) [ ]. Ayuno según protocolo; sedación/anestesia, monitorización y tolerancia [ ]. Sonda multiplanar; adquisición 2D sistemática adaptada a pregunta, vistas esofágicas y transgástricas. Doppler color, pulsado y continuo; contraste con microburbujas solo para shunt/pregunta específica. Registrar calidad, segmentos no visualizados y complicaciones.",
         "order": 0
       },
       {
@@ -299,7 +299,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Válvulas nativas/protésicas: morfología, movilidad, vegetaciones, abscesos, dehiscencia, regurgitación/estenosis y parámetros disponibles [ ]. Orejuela izquierda: trombo [sí/no/no concluyente], ecocontraste espontáneo y velocidad de vaciamiento si medida [ ]. Septo interauricular y shunt [ ]. Aorta torácica visualizada y placas [ ]. Cavidades, función global y pericardio [ ]. Dispositivos, fugas y complicaciones [ ]. Hallazgos negativos solo en estructuras adecuadamente visualizadas. Limitaciones [ ].",
+        "placeholder": "Válvulas nativas/protésicas: anatomía, movilidad, vegetaciones, absceso, perforación, pseudoaneurisma, dehiscencia/fuga paravalvular, estenosis/regurgitación con parámetros disponibles [ ]. Orejuela izquierda: trombo [sí/no/no concluyente], contraste espontáneo y velocidad de vaciamiento si medidos [ ]. Septo interauricular y shunt [ ]. Aorta torácica visualizada: ateroma, disección u otra lesión [ ]. Cavidades, función, pericardio, dispositivos y complicaciones [ ]. Hallazgos negativos solo en estructuras adecuadamente visualizadas. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -307,7 +307,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo principal y respuesta a la pregunta clínica [ ]. Válvula/prótesis [ ], endocarditis/complicación [ ], orejuela [ ], shunt [ ], aorta [ ]. Grado de certeza y limitaciones [ ].",
+        "placeholder": "Hallazgo principal y respuesta a pregunta clínica [ ]; válvula/prótesis y mecanismo [ ]; complicación infecciosa [ ]; orejuela [ ]; shunt [ ]; aorta [ ]; grado de certeza y limitaciones [ ]. Un TEE negativo no excluye por sí solo endocarditis si la sospecha clínica sigue alta o el estudio es precoz/limitado.",
         "order": 2
       },
       {
@@ -315,14 +315,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicar sospecha de endocarditis complicada, trombo u otra condición crítica según protocolo. Integrar con hemocultivos, clínica y otras imágenes; decisiones terapéuticas o intervencionistas corresponden al equipo tratante.",
+        "placeholder": "Comunicar sospecha de endocarditis complicada, trombo, disección u otra condición crítica según circuito institucional. Correlacionar con hemocultivos, clínica y otras imágenes; repetir/añadir modalidad solo si persiste sospecha y el equipo lo considera. Decisiones terapéuticas/intervencionistas corresponden al equipo tratante.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma Transesofágico 3D para Anatomía Valvular y Planificación Estructural",
@@ -337,7 +337,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación y procedimiento potencial [reparación mitral / intervención aórtica / cierre de orejuela / defecto septal / prótesis / otro]. Consentimiento, riesgo esofágico, ayuno, sedación/anestesia y monitorización [ ]. Adquisición 2D multiplanar y Doppler; volúmenes 3D/4D y reconstrucción multiplanar/en-face cuando sean factibles. Contraste de microburbujas solo para shunt o pregunta específica; no describirlo como perfusión miocárdica. Calidad, artefactos y limitaciones [ ].",
+        "placeholder": "Indicación y estructura/procedimiento potencial [reparación mitral / TAVI / cierre de orejuela / defecto septal / prótesis / tricúspide / otro]. Consentimiento, riesgo esofágico, ayuno, sedación/anestesia y monitorización [ ]. Adquisición 2D multiplanar y Doppler más volúmenes 3D/4D enfocados en estructura diana; MPR/en-face y 3D color si técnicamente adecuados. Documentar ECG-gating/multibeat o single-beat, ritmo, stitching/artefactos, frame rate y calidad. Contraste de microburbujas solo para pregunta específica; no describirlo como perfusión miocárdica.",
         "order": 0
       },
       {
@@ -345,7 +345,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Anatomía por segmentos y mecanismo de lesión [ ]. Válvula mitral: scallops, coaptación, flail/prolapso, anillo, calcificación, área y regurgitación con parámetros integrados [ ]. Válvula aórtica: número de valvas, mecanismo, dimensiones y parámetros [ ]. Prótesis/dispositivos: movilidad, fugas, trombo, dehiscencia [ ]. Orejuela: morfología, lóbulos, dimensiones en planos/ángulos relevantes y trombo [ ]. Septo/shunt [ ]. Aorta y otras estructuras [ ]. Mediciones 3D solo si calidad suficiente; limitaciones [ ].",
+        "placeholder": "Estructura diana y mecanismo [ ]. Mitral: scallops A1-A3/P1-P3, comisuras, coaptación, flail/prolapso, anillo, calcificación, área por MPR/planimetría si válida, regurgitación con evaluación integrada [ ]. Aórtica: número de valvas, mecanismo, anillo/root y parámetros [ ]. Tricúspide [ ]. Prótesis/dispositivo: movilidad, fugas, trombo, dehiscencia [ ]. Orejuela: morfología/lóbulos, ostium, zona de anclaje y profundidad en planos/MPR, trombo [ ]. Septo/shunt [ ]. Registrar medidas 3D con método y fase; limitaciones por sombra, stitching o resolución [ ].",
         "order": 1
       },
       {
@@ -353,7 +353,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo anatómico y mecanismo [ ]; severidad sustentada [ ]; dimensiones relevantes para planificación [ ]; factibilidad anatómica [solo descriptiva, no decisión aislada]; limitaciones [ ].",
+        "placeholder": "Anatomía y mecanismo [ ]; severidad sustentada por datos 2D/Doppler/3D [ ]; dimensiones relevantes para planificación [ ]; relación con estructuras vecinas y factibilidad anatómica descriptiva [ ]; limitaciones [ ]. No convertir una medición aislada en decisión de dispositivo o intervención.",
         "order": 2
       },
       {
@@ -361,14 +361,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con evaluación clínica y equipo estructural/cardiovascular. La selección de dispositivo, indicación y decisión de intervención no se establecen por una medida aislada; completar con TC u otra modalidad si la planificación lo requiere.",
+        "placeholder": "Integrar con evaluación clínica y Heart Team/equipo estructural. Completar con TC u otra modalidad si se requiere planificación anatómica, accesos o coronarias. La selección del dispositivo, indicación y decisión de intervención no se establecen por una medida aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma Transtorácico Completo del Adulto (2D, Doppler y Técnicas Avanzadas según indicación)",
@@ -383,7 +383,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [ ]. Ritmo/FC/PA [ ]. Calidad y ventanas [ ]. TTE 2D desde ventanas paraesternal, apical, subcostal y supraesternal según factibilidad; modo M cuando aporte. Doppler color, pulsado y continuo; TDI. GLS por speckle-tracking y volúmenes 3D solo si adquiridos con calidad adecuada. Comparación [fecha/estudio]. Registrar limitaciones y segmentos no evaluables.",
+        "placeholder": "Indicación [ ]. Ritmo/FC/PA [ ]. Calidad/ventanas [ ]. TTE 2D desde ventanas paraesternal, apical, subcostal y supraesternal según factibilidad; Doppler color, pulsado, continuo y TDI. Registrar vistas no obtenidas. FEVI por 3D si disponible y adecuado; si no, Simpson biplano. Volúmenes auriculares/ventriculares indexados. GLS por speckle tracking solo si adquirido y con tracking válido. Comparación [fecha/estudio].",
         "order": 0
       },
       {
@@ -391,7 +391,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VI: diámetros/volúmenes indexados [ ], geometría y masa [ ], FEVI por método [Simpson biplano/3D/visual] [ ], motilidad segmentaria [ ]. Función diastólica integrada [ ], e' septal/lateral, E/e' y volumen AI indexado cuando medibles. VD: dimensiones, TAPSE, S', FAC/strain si adquiridos [ ]. Aurículas [ ]. Válvulas: morfología, estenosis/regurgitación con parámetros cuantitativos concordantes [ ]. Aorta por segmentos visualizados [ ]. VCI y estimación de presión AD [método/limitaciones]. PSAP solo si señal TR y estimación válidas [ ]. Pericardio, masas, shunts y otros hallazgos [ ]. GLS [ ] y 3D [ ] solo si disponibles. Calidad/limitaciones [ ].",
+        "placeholder": "VI: volúmenes indexados, FEVI y método (3D/Simpson biplano) [ ], geometría/masa [ ], motilidad segmentaria [ ]. Diástole: e' septal/lateral, E/e', E/A, TR velocidad/PSAP, volumen AI indexado y strain AI si adquiridos; aplicar algoritmo ASE 2025 y señalar condiciones donde no es aplicable (FA, valvulopatía mitral significativa, etc.). VD en vista enfocada: dimensiones, TAPSE, S', FAC y strain si adquiridos [ ]. Aurículas [ ]. Válvulas: morfología y severidad por parámetros concordantes [ ]. Aorta por segmentos visualizados [ ]. VCI/estimación presión AD [método/limitaciones]. PSAP solo si señal TR y estimación válidas [ ]. Pericardio, masas, shunts [ ]. GLS/3D solo si disponibles y calidad adecuada. Limitaciones [ ].",
         "order": 1
       },
       {
@@ -399,7 +399,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión estructurada: función sistólica VI [ ], FEVI [método/valor]; función diastólica [ ]; función VD [ ]; valvulopatía [lesión y severidad sustentada]; presión pulmonar estimada [si evaluable]; aorta/pericardio/otros [ ]. Hallazgos significativos y comparación [ ]. No inferir etiología solo por un parámetro aislado.",
+        "placeholder": "Conclusión estructurada: función sistólica VI [ ], FEVI [método/valor]; función diastólica/presión AI [ ]; función VD [ ]; valvulopatía [lesión y severidad sustentada]; presión pulmonar estimada [si evaluable]; aorta/pericardio/otros [ ]; comparación [ ]. No graduar disfunción diastólica ni estimar PSAP si los datos son insuficientes o el algoritmo no aplica.",
         "order": 2
       },
       {
@@ -407,14 +407,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comparar con estudios previos cuando existan y señalar cambios relevantes. Comunicar hallazgos críticos/urgentes según circuito institucional. Estudios adicionales o seguimiento solo según pregunta clínica, calidad y hallazgos; no fijar intervalos ni tratamiento automáticamente.",
+        "placeholder": "Comparar con estudios previos y señalar cambios relevantes. Comunicar hallazgos críticos según circuito institucional. Estudios adicionales/seguimiento solo según pregunta clínica, calidad y hallazgos; no fijar intervalos ni tratamiento automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma de Estrés con Ejercicio (Cinta o Ergómetro)",
@@ -429,7 +429,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [isquemia / disnea / respuesta hemodinámica / diástole / otra]. Modalidad [cinta / bicicleta supina o erguida], protocolo y etapas [ ]. ECG y PA basales y seriados; síntomas y motivo de terminación [ ]. Imágenes 2D en reposo y en pico/recuperación inmediata; en bicicleta, durante etapas si procede. Registrar frecuencia, carga/METs, duración y porcentaje de carga prevista; contraste ecográfico si segmentos contiguos o territorio coronario no se visualizan adecuadamente. Doppler diastólico/hemodinámico si la pregunta lo requiere.",
+        "placeholder": "Indicación [isquemia / disnea / capacidad funcional / respuesta hemodinámica / otra]. Modalidad [cinta / bicicleta supina o erguida], protocolo/etapas [ ]. ECG continuo y PA/FC basales y seriadas; síntomas, arritmias y motivo de terminación [ ]. Imágenes 2D en reposo y pico/recuperación inmediata; en bicicleta, durante ejercicio si posible. Registrar duración, carga/METs, FC máxima y porcentaje previsto, doble producto y si el esfuerzo fue adecuado para la pregunta. Contraste ecográfico si ≥2 segmentos contiguos o un territorio coronario no se visualizan adecuadamente. Doppler hemodinámico solo si indicado/adquirido.",
         "order": 0
       },
       {
@@ -437,7 +437,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Reposo: FEVI y motilidad segmentaria [ ]. Carga alcanzada [ ], duración [ ], FC/PA [ ], síntomas [ ], arritmias/ECG [ ]. Respuesta de motilidad por segmentos/territorios en pico y recuperación [ ]. Cambios de FEVI/cavidad [ ]. Si evaluación hemodinámica: E/e', insuficiencia mitral, velocidad TR/PSAP y respuesta VD [solo si adquiridos]. Calidad de imágenes y rapidez de adquisición pos ejercicio [ ].",
+        "placeholder": "Reposo: FEVI y motilidad segmentaria [ ]. Carga/duración/METs [ ], FC/PA [ ], síntomas [ ], arritmias/ECG [ ], motivo de terminación [ ]. Respuesta de motilidad por segmentos/territorios en pico y recuperación [ ]; nueva hipocinesia/akinesia [ ]. Cambios de FEVI/cavidad [ ]. Si evaluación hemodinámica: E/e', insuficiencia mitral, velocidad TR/PSAP y respuesta VD [solo si adquiridos]. Registrar tiempo desde fin de ejercicio hasta imagen, calidad y uso/efecto de contraste [ ].",
         "order": 1
       },
       {
@@ -445,7 +445,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Resultado [negativo / positivo / no diagnóstico] para isquemia inducible; territorio y extensión [ ]. Adecuación del esfuerzo y factores que limitan sensibilidad [ ]. Respuesta funcional/hemodinámica [si evaluada]. No declarar negativo si carga/imagen insuficiente.",
+        "placeholder": "Resultado [negativo / positivo / no diagnóstico] para isquemia inducible; territorio/extensión [ ]; respuesta funcional/hemodinámica [si evaluada]. Adecuación del esfuerzo, carga alcanzada y calidad/tiempo de adquisición [ ]. No declarar negativo si carga insuficiente, imágenes tardías/inadecuadas o segmentos no evaluables.",
         "order": 2
       },
       {
@@ -453,14 +453,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con síntomas, ECG y riesgo clínico. Estudios adicionales según probabilidad pretest y resultado; no indicar coronariografía ni tratamiento de forma automática.",
+        "placeholder": "Correlacionar con síntomas, ECG y probabilidad clínica. Si prueba no diagnóstica, seleccionar estudio adicional según probabilidad pretest y contexto. No indicar coronariografía ni tratamiento de forma automática.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecocardiograma de Estrés Farmacológico con Dobutamina (Isquemia o Viabilidad)",
