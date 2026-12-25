@@ -3311,6 +3311,24 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 142 — Cardiología nuclear: perfusión, ERNA/MUGA, ATTR y viabilidad
+
+**Resultado:** cotejo de seis plantillas cardíacas NM contra guías de ASNC/SCMR/ESC:
+
+- Perfusión miocárdica SPECT/CT de 1 día y 2 días se conserva separada: el protocolo de 1 día permite estrategia estrés-primero con reposo opcional; el de 2 días documenta la separación temporal para evitar interferencia de actividad residual. No se fijan actividades universales.
+- MUGA/ERNA de reposo/estrés se mantiene separado de perfusión; no se infiere isquemia coronaria desde ventriculografía radionúclida.
+- MUGA de seguimiento cardio-oncológico se refuerza para dejar claro que es una alternativa de tercera línea cuando TTE no es diagnóstica y CMR no está disponible/está contraindicada, no una modalidad de vigilancia universal.
+- Gammagrafía PYP/DPD/HMDP para ATTR exige SPECT para confirmar captación miocárdica; H/CL no se usa como diagnóstico aislado. La plantilla exige cadenas ligeras libres e inmunofijación sérica y urinaria, y prohíbe concluir ATTR si existe proteína monoclonal.
+- Viabilidad miocárdica perfusión/FDG requiere perfusión en reposo y preparación metabólica específica; no equivale a perfusión de estrés ni determina por sí sola el beneficio de revascularización.
+
+**Fuentes externas contrastadas:**
+1. ASNC/AHA/ASE/EANM/HFSA/ISA/SCMR/SNMMI — *Expert Consensus Recommendations for Multimodality Imaging in Cardiac Amyloidosis* y addendum: SPECT obligatorio para localizar captación miocárdica, distinguir pool sanguíneo/hueso y evitar diagnóstico basado solo en H/CL. https://www.journalofnuclearcardiology.org/article/S1071-3581%2823%2901519-2/fulltext
+2. ASNC — *Imaging Guidelines for SPECT Nuclear Cardiology Procedures*: protocolos de 1 y 2 días, actividades adaptadas a paciente/cámara y uso de stress-first cuando sea posible. https://www.journalofnuclearcardiology.org/article/S1071-3581%2823%2906859-9/fulltext
+3. ESC — *2022 Guidelines on Cardio-Oncology*: ecocardiografía como primera línea; CMR si TTE no es diagnóstica; MUGA solo como tercera línea si TTE y CMR no están disponibles. https://academic.oup.com/ehjcimaging/article/23/10/e333/6675075
+4. SCMR — *Standardized Cardiovascular Magnetic Resonance Imaging Protocols: 2020 Update*: perfusión de estrés como adquisición de primer paso y secuencias de perfusión en reposo cuando correspondan. https://pmc.ncbi.nlm.nih.gov/articles/PMC7038611/
+
+**Resultado de contenido:** se corrige la jerarquía de selección de MUGA cardio-oncológica; las demás plantillas ya contenían las salvaguardas clave. Se agregan pruebas de regresión para mantener separadas estas indicaciones. No se cambió el conteo del catálogo.
+
 ## Tanda 141 — Terapias radionúclidas y radioembolización
 
 **Resultado:** revisión de la separación entre diagnóstico, administración terapéutica, planificación y verificación postratamiento:
