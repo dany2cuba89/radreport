@@ -8840,12 +8840,12 @@
     "content_source": "template_data"
   },
   {
-    "name": "Angiografía de Miembro Superior / Inferior",
+    "name": "Angiografía de Miembro Superior / Inferior (retirada: miembro superior e inferior no equivalentes)",
     "modality": "CR",
     "id": "22914209-9683-46f6-91a6-19223c9d75a2",
     "body_part": "VASCULAR PERIFÉRICA",
     "version": "1.0",
-    "description": "Plantilla estándar para Angiografía de Miembro Superior / Inferior",
+    "description": "Plantilla histórica conservada por UUID, retirada del selector porque mezclaba territorios anatómicos con adquisiciones, anatomía y criterios de informe diferentes. Utilizar el protocolo específico del miembro estudiado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -8898,7 +8898,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -8970,12 +8970,12 @@
     "content_source": "template_data"
   },
   {
-    "name": "Flebografía Miembro Inferior / Superior",
+    "name": "Flebografía Miembro Inferior / Superior (retirada: miembro superior e inferior no equivalentes)",
     "modality": "CR",
     "id": "9286c4b8-9049-45dc-9db9-c70523724456",
     "body_part": "VASCULAR VENOSA",
     "version": "1.0",
-    "description": "Plantilla estándar para Flebografía Miembro Inferior / Superior",
+    "description": "Plantilla histórica conservada por UUID, retirada del selector porque mezclaba territorios anatómicos con adquisiciones, anatomía y criterios de informe diferentes. Utilizar el protocolo específico del miembro estudiado.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -9028,7 +9028,7 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
     "updated_at": "2026-12-23T00:00:00",
@@ -9878,5 +9878,265 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "name": "Angiografía Diagnóstica de Miembro Superior",
+    "modality": "CR",
+    "id": "d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23",
+    "body_part": "ARTERIAS DE MIEMBRO SUPERIOR",
+    "version": "1.0",
+    "description": "Arteriografía por catéter del miembro superior. Registrar solo los segmentos y territorios efectivamente cateterizados y opacificados; no asumir estudio completo del arco aórtico ni del miembro contralateral.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Cateterismo arterial selectivo y angiografía por sustracción digital del miembro superior [derecho/izquierdo/bilateral]. Registrar acceso, vaso(s) cateterizados, proyecciones, fases y extensión real del estudio; indicar si se incluyó arco aórtico, subclavia, axilar, braquial, radial, cubital y/o arco palmar."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Subclavia y axilar: [permeabilidad, estenosis, oclusión, aneurisma, lesión]. Braquial y bifurcación: [ ]. Radial y cubital hasta muñeca/mano: [ ]. Arcos palmares y arterias digitales: [si visualizados]. Describir colaterales, embolias, extravasación, fístula o malformación, y territorios no evaluados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Angiografía de miembro superior [lado]: [sin lesión significativa / estenosis / oclusión / embolia / aneurisma / lesión traumática / fístula / malformación], con segmento y extensión. Delimitar la cobertura real."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comunicar de inmediato isquemia aguda, extravasación activa, lesión arterial traumática u otro hallazgo urgente. La indicación de angioplastia, trombectomía, embolización o cirugía corresponde al equipo vascular/intervencionista según contexto clínico."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cateterismo arterial selectivo y angiografía por sustracción digital del miembro superior [derecho/izquierdo/bilateral]. Registrar acceso, vaso(s) cateterizados, proyecciones, fases y extensión real del estudio; indicar si se incluyó arco aórtico, subclavia, axilar, braquial, radial, cubital y/o arco palmar.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Subclavia y axilar: [permeabilidad, estenosis, oclusión, aneurisma, lesión]. Braquial y bifurcación: [ ]. Radial y cubital hasta muñeca/mano: [ ]. Arcos palmares y arterias digitales: [si visualizados]. Describir colaterales, embolias, extravasación, fístula o malformación, y territorios no evaluados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angiografía de miembro superior [lado]: [sin lesión significativa / estenosis / oclusión / embolia / aneurisma / lesión traumática / fístula / malformación], con segmento y extensión. Delimitar la cobertura real.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comunicar de inmediato isquemia aguda, extravasación activa, lesión arterial traumática u otro hallazgo urgente. La indicación de angioplastia, trombectomía, embolización o cirugía corresponde al equipo vascular/intervencionista según contexto clínico.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "template_data"
+  },
+  {
+    "name": "Angiografía Diagnóstica de Miembro Inferior (Runoff)",
+    "modality": "CR",
+    "id": "d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34",
+    "body_part": "ARTERIAS DE MIEMBRO INFERIOR",
+    "version": "1.0",
+    "description": "Arteriografía por catéter de miembro inferior para caracterización anatómica y planificación de revascularización cuando esté indicada. Documentar el inflow, runoff y límites de adquisición; no asumir evaluación bilateral.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Angiografía por catéter con sustracción digital del miembro [derecho/izquierdo/bilateral]. Registrar acceso, catéteres, vasos selectivamente estudiados, proyecciones, bolus/runoff y cobertura desde aorta/ilíacas hasta pie según adquisición. Documentar limitaciones y contraste."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Aorta distal e ilíacas [si incluidas]. Femoral común, profunda y superficial: [ ]. Poplítea y segmentos infrapoplíteos (tibial anterior, tronco tibioperoneo, tibial posterior y peronea): [ ]. Arterias del pie y arco plantar: [si visualizados]. Para cada lesión, consignar segmento, longitud, estenosis/oclusión, calcificación, colaterales y flujo distal. Describir embolia, aneurisma o extravasación si presentes."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Arteriografía de miembro inferior [lado]: [sin lesión significativa / enfermedad estenótica / oclusión / embolia / aneurisma / lesión traumática], con niveles y vasos de runoff permeables. Precisar si la visualización distal fue limitada."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "La angiografía invasiva debe vincularse a una pregunta clínica y estrategia de revascularización; no recomendarla como evaluación anatómica aislada cuando no se contempla revascularización. Comunicar isquemia aguda o hallazgo urgente al equipo vascular."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Angiografía por catéter con sustracción digital del miembro [derecho/izquierdo/bilateral]. Registrar acceso, catéteres, vasos selectivamente estudiados, proyecciones, bolus/runoff y cobertura desde aorta/ilíacas hasta pie según adquisición. Documentar limitaciones y contraste.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Aorta distal e ilíacas [si incluidas]. Femoral común, profunda y superficial: [ ]. Poplítea y segmentos infrapoplíteos (tibial anterior, tronco tibioperoneo, tibial posterior y peronea): [ ]. Arterias del pie y arco plantar: [si visualizados]. Para cada lesión, consignar segmento, longitud, estenosis/oclusión, calcificación, colaterales y flujo distal. Describir embolia, aneurisma o extravasación si presentes.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Arteriografía de miembro inferior [lado]: [sin lesión significativa / enfermedad estenótica / oclusión / embolia / aneurisma / lesión traumática], con niveles y vasos de runoff permeables. Precisar si la visualización distal fue limitada.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La angiografía invasiva debe vincularse a una pregunta clínica y estrategia de revascularización; no recomendarla como evaluación anatómica aislada cuando no se contempla revascularización. Comunicar isquemia aguda o hallazgo urgente al equipo vascular.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "template_data"
+  },
+  {
+    "name": "Flebografía Diagnóstica de Miembro Superior",
+    "modality": "CR",
+    "id": "e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45",
+    "body_part": "VENAS DE MIEMBRO SUPERIOR",
+    "version": "1.0",
+    "description": "Flebografía por contraste del miembro superior, incluida la evaluación de drenaje central solo cuando se opacifique. Distinguir venografía periférica de venografía central selectiva y de procedimientos terapéuticos.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso venoso [mano/antebrazo/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición del miembro, maniobras, proyecciones, territorio opacificado y si se realizó venografía selectiva central."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Venas superficiales y profundas opacificadas (cefálica, basílica, braquiales, axilar, subclavia y braquiocefálica): [permeabilidad, calibre, defectos de repleción, estenosis/oclusión, colaterales]. VCS/aurícula derecha solo si incluidas. Relación con catéter/electrodo y compresión posicional solo si evaluadas. No inferir normalidad de segmentos no opacificados."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Flebografía de miembro superior [lado]: [sin obstrucción demostrable en segmentos opacificados / trombosis / estenosis / oclusión / compresión / circulación colateral], con localización y extensión."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "La flebografía invasiva se reserva para casos seleccionados cuando la ecografía es limitada/no diagnóstica, existe sospecha persistente o se planifica intervención; comunicar obstrucción central relevante al equipo tratante."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso venoso [mano/antebrazo/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición del miembro, maniobras, proyecciones, territorio opacificado y si se realizó venografía selectiva central.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Venas superficiales y profundas opacificadas (cefálica, basílica, braquiales, axilar, subclavia y braquiocefálica): [permeabilidad, calibre, defectos de repleción, estenosis/oclusión, colaterales]. VCS/aurícula derecha solo si incluidas. Relación con catéter/electrodo y compresión posicional solo si evaluadas. No inferir normalidad de segmentos no opacificados.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Flebografía de miembro superior [lado]: [sin obstrucción demostrable en segmentos opacificados / trombosis / estenosis / oclusión / compresión / circulación colateral], con localización y extensión.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La flebografía invasiva se reserva para casos seleccionados cuando la ecografía es limitada/no diagnóstica, existe sospecha persistente o se planifica intervención; comunicar obstrucción central relevante al equipo tratante.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "template_data"
+  },
+  {
+    "name": "Flebografía Diagnóstica de Miembro Inferior",
+    "modality": "CR",
+    "id": "f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56",
+    "body_part": "VENAS DE MIEMBRO INFERIOR",
+    "version": "1.0",
+    "description": "Flebografía de miembro inferior mediante contraste. No confundir con venografía por TC/RM, dúplex venoso, mapeo de reflujo ni venografía central selectiva.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Acceso venoso [dorsal del pie/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición, compresión/maniobras, proyecciones, segmentos opacificados y si se estudió el sistema profundo, superficial o ambos."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Venas profundas opacificadas (tibiales, poplítea, femoral, femoral común e ilíacas si incluidas): [permeabilidad, defectos de repleción, estenosis/oclusión, colaterales, cambios postrombóticos]. Sistema superficial [si estudiado]. Reflujo solo si el protocolo dinámico lo evaluó; no inferir incompetencia valvular por una flebografía convencional sin maniobras adecuadas. VCI solo si incluida."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Flebografía de miembro inferior [lado]: [sin obstrucción demostrable / trombosis / estenosis / oclusión / cambios postrombóticos / anomalía venosa], con extensión y segmentos opacificados. Delimitar limitaciones."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "La flebografía invasiva no es prueba inicial rutinaria: considerar cuando el dúplex es limitado/no diagnóstico, persiste alta sospecha o se planifica intervención. No indicar anticoagulación, ablación o cirugía automáticamente desde la plantilla."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Acceso venoso [dorsal del pie/otro], lado y sitio de punción. Inyección de contraste yodado bajo fluoroscopia; registrar posición, compresión/maniobras, proyecciones, segmentos opacificados y si se estudió el sistema profundo, superficial o ambos.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Venas profundas opacificadas (tibiales, poplítea, femoral, femoral común e ilíacas si incluidas): [permeabilidad, defectos de repleción, estenosis/oclusión, colaterales, cambios postrombóticos]. Sistema superficial [si estudiado]. Reflujo solo si el protocolo dinámico lo evaluó; no inferir incompetencia valvular por una flebografía convencional sin maniobras adecuadas. VCI solo si incluida.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Flebografía de miembro inferior [lado]: [sin obstrucción demostrable / trombosis / estenosis / oclusión / cambios postrombóticos / anomalía venosa], con extensión y segmentos opacificados. Delimitar limitaciones.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "La flebografía invasiva no es prueba inicial rutinaria: considerar cuando el dúplex es limitado/no diagnóstico, persiste alta sospecha o se planifica intervención. No indicar anticoagulación, ablación o cirugía automáticamente desde la plantilla.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-23T00:00:00",
+    "content_source": "template_data"
   }
 ]
