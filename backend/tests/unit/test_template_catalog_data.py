@@ -1720,3 +1720,27 @@ def test_tanda_167_clavicle_elbow_contrast_enema_and_scoliosis_limits():
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+
+
+def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    cervical = by_id["a33d93bb-071f-4b6d-8eff-664c4a616cee"]
+    cervical_dynamic = by_id["de7e5593-4f8a-44be-bea3-e7235f9ff63d"]
+    thoracic = by_id["a181ce5d-6d27-41c5-8ed7-b95aba359fbf"]
+    lumbar = by_id["8abc3ff0-6958-4866-bcde-fccdd2f7c825"]
+    lumbar_dynamic = by_id["d97107fd-91f2-4e13-9d90-ba9108ae9570"]
+    assert "tc sin contraste" in cervical["sections"][3]["placeholder"].lower()
+    assert "no se recomienda" in cervical_dynamic["sections"][3]["placeholder"].lower()
+    assert "no forzar movimiento" in cervical_dynamic["sections"][0]["placeholder"].lower()
+    assert "no es estudio inicial rutinario" in thoracic["description"].lower()
+    assert "osteoporosis" in thoracic["sections"][3]["placeholder"].lower()
+    assert "no se recomienda" in lumbar["description"].lower()
+    assert "cauda equina" in lumbar["sections"][3]["placeholder"].lower()
+    assert "no existe un umbral universal" in lumbar_dynamic["description"].lower()
+    assert "no hay consenso universal" in lumbar_dynamic["sections"][1]["placeholder"].lower()
+    for item in (cervical, cervical_dynamic, thoracic, lumbar, lumbar_dynamic):
+        assert item["is_active"]
+        assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
+        assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
+        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
