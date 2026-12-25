@@ -3417,3 +3417,35 @@ def test_tanda_224_neurosonography_salivary_shoulder_liver_and_breast_templates_
     assert "labrum" in shoulder_text and "subcoracoideo" in shoulder_text
     assert "no traducir automáticamente" in liver_text
     assert "elastografía consignada como complemento" in breast_text
+
+
+
+def test_tanda_225_breast_intervention_posttreatment_wrist_and_cervical_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "01c43271-0f58-49cd-bf9e-c5cc17600e79",
+        "69cf8295-d09a-4cfd-9ddc-672197ab93c9",
+        "5d7ac432-ba7f-43fa-95c7-10f03d0237d7",
+        "a8ecebd3-e1d0-41c1-b4d9-d6fb16dd96a9",
+        "998ec3da-c8e2-42b2-92ac-7b9a03f03cff",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    biopsy, posttreatment, unilateral, wrist, cervix = [by_id[i] for i in ids]
+    biopsy_text = " ".join(section["placeholder"] for section in biopsy["sections"]).lower()
+    post_text = " ".join(section["placeholder"] for section in posttreatment["sections"]).lower()
+    unilateral_text = " ".join(section["placeholder"] for section in unilateral["sections"]).lower()
+    wrist_text = " ".join(section["placeholder"] for section in wrist["sections"]).lower()
+    cervix_text = " ".join(section["placeholder"] for section in cervix["sections"]).lower()
+    assert "time-out" in biopsy_text and "concordancia radiológico-patológica" in biopsy_text
+    assert "necrosis grasa" in post_text and "integridad de implantes" in post_text
+    assert "no precargar orientación o ecogenicidad" in unilateral_text
+    assert "seis compartimentos extensores" in wrist_text
+    assert "menor de ≥3 mediciones válidas" in cervix_text
+    assert "≤20 mm antes de 24 semanas" in cervix_text
