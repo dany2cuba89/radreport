@@ -277,3 +277,13 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Angio-RM arterial vs venografía-RM:** mantener separadas por compartimento vascular y pregunta clínica. La MRV no debe interpretarse como MRA.
 - **Trombosis venosa cerebral:** la pérdida de señal TOF puede deberse a flujo lento o complejo; correlacionar con imágenes fuente, anatomía, secuencias sensibles a sangre y CE-MRV/CTV cuando proceda. No concluir trombosis por asimetría aislada de senos transversos.
 - **Defaults retirados:** tobillo, vejiga, angio-RM cervical e intracraneal y MRV cerebral. Los placeholders quedan como guía de captura, no como hallazgos preseleccionados.
+
+
+## Triage de agrupaciones y duplicados — Tanda 213
+
+- **Angio-RM runoff vs angio-RM aórtica:** conservar separadas; el runoff evalúa el eje arterial de miembros inferiores y solo incluye aortoilíacas si se adquieren para cartografía. Se reserva a evaluación anatómica cuando afecta decisión vascular/revascularización.
+- **RM órbitas vs RM cerebral/pares craneales:** conservar separadas por cobertura, bobina, planos finos y pregunta clínica. La RM cerebral no sustituye la evaluación dedicada del globo, nervio óptico intraorbitario, ápice y compartimentos orbitarios.
+- **RM suprarrenal vs RM abdomen general:** conservar como protocolo dirigido a caracterización adrenal; chemical-shift es clave en lesiones indeterminadas. No aplicar diagnóstico de adenoma a caída heterogénea de señal ni sustituir evaluación hormonal.
+- **Cisternografía-RM vs cine de flujo de LCR:** mantener separadas. Cisternografía 3D T2 busca comunicación/fístula craneal; cine de contraste de fase evalúa flujo pulsátil en un plano y no localiza fuga. No trasladar DSM/CTM espinal a recomendaciones para fuga de base de cráneo.
+- **Localización mamaria guiada por RM vs biopsia mamaria guiada por RM:** procedimientos distintos. Biopsia obtiene tejido; localización coloca dispositivo para guiar excisión quirúrgica. La localización no sustituye biopsia cuando esta es factible/indicada y debe coordinarse con cirugía.
+- **Defaults retirados:** runoff y órbitas; las otras tres plantillas no tenían defaults precargados, pero se revisaron placeholders y límites del flujo.
