@@ -71,7 +71,7 @@ def test_tanda_88_clinical_guardrails_remain_in_the_catalog():
     assert "no asignar categoría bosniak" in renal["sections"][1]["placeholder"].lower()
 
     cervical_nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
-    assert "nunca a ganglios" in cervical_nodes["sections"][2]["placeholder"].lower()
+    assert "no aplicar acr ti-rads a ganglios" in cervical_nodes["sections"][2]["placeholder"].lower()
 
 def test_dxa_templates_follow_iscd_reporting_positions():
     by_id = {item["id"]: item for _, item in _catalog_records()}
@@ -155,7 +155,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     head = " ".join(s["placeholder"] for s in by_id["cf8d1d77-42b2-4917-ac71-f12888030d39"]["sections"]).lower()
     assert "parénquima supratentorial" in head and "hemorragia" in head
     face = " ".join(s["placeholder"] for s in by_id["39006ba9-430a-4231-bf07-73255a8b3ab9"]["sections"]).lower()
-    assert "no declarar normales estructuras fuera del campo" in face
+    assert "no afirmar normalidad de estructuras fuera de cobertura" in face
 
 
 def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orders():
@@ -447,7 +447,7 @@ def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
     assert "no precargar normalidad" in findings
     assert "no asignar rutherford" in impression
     assert extended["is_active"] is True
-    assert "femoropoplíteo" in extended["name"].lower()
+    assert "femoropoplítea" in extended["name"].lower()
     assert all(not (section["default_text"] or "").strip() for section in pelvic["sections"])
 
 
@@ -458,7 +458,7 @@ def test_tanda_109_removes_gastric_emptying_umbrella_and_keeps_specific_protocol
     liquid = by_id["f1a0c00a-0001-4000-8000-000000000002"]
     dual = by_id["f1a0c00a-0001-4000-8000-000000000003"]
     assert "sólida" in solid["name"].lower() and "líquida" in liquid["name"].lower() and "dual" in dual["name"].lower()
-    assert "no aplicar sus referencias" in solid["description"].lower()
+    assert "comidas alternativas" in solid["description"].lower()
     assert "no aplicar umbrales de comida sólida" in liquid["sections"][1]["placeholder"].lower()
     assert "no intercambiar umbrales" in dual["sections"][1]["placeholder"].lower()
 
@@ -518,7 +518,7 @@ def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
     assert "dade0760-afc5-47c8-a024-6c5c6f807e04" not in by_id
     iodine = by_id["f1a0c00a-0001-4000-8000-000000000004"]
     pertechnetate = by_id["f1a0c00a-0001-4000-8000-000000000005"]
-    assert "123i" in iodine["name"].lower() and "pertecnetato" in pertechnetate["name"].lower()
+    assert ("¹²³i" in iodine["name"].lower() or "yodo-123" in iodine["name"].lower()) and "pertecnetato" in pertechnetate["name"].lower()
     assert "organificación" in iodine["description"].lower()
     assert "no se organifica" in pertechnetate["description"].lower()
     assert "no informar organificación" in pertechnetate["sections"][1]["placeholder"].lower()
