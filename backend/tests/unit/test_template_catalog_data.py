@@ -4048,7 +4048,7 @@ def test_tanda_240_hernia_split_and_final_us_templates_are_complete():
 
 
 
-def test_tanda_238_hernia_ganglion_hand_foot_and_sickle_tcd_templates_are_complete():
+def test_tanda_241_hernia_ganglion_hand_foot_and_sickle_tcd_templates_are_complete():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     ids = [
         "d4a7c9f1-5e63-4124-bda5-8f9012345678",
