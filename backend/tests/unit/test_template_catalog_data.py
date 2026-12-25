@@ -2400,3 +2400,26 @@ def test_tanda_189_abdominal_ct_protocols_are_distinct_and_phase_limited():
     assert "li-rads solo si" in liver and "fase portal y tardía" in liver
     assert "fase pancreática" in pancreas and "arteria mesentérica superior" in pancreas
     assert "bosniak solo" in renal and "fase corticomedular" in renal
+
+
+def test_tanda_190_cardiac_ct_tavi_colonography_and_ct_myelography_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["53b6386f-6f3c-47db-ade4-6a5abae6a824","3525bc4e-99fc-4609-8386-9df78b4e2d2a","66a8d05b-a506-4a97-b74a-b4e2bbf748d0","6d2a5247-290e-4dfb-97d1-ce7d36050eb2","d4ee5551-c158-4958-8cc6-725ecf0200ce"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    ccta = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    cac = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    tavi = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    colon = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    myelo = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "cad-rads" in ccta and "score de calcio" in ccta
+    assert "ag atston" in cac and "no excluye placa no calcificada" in cac
+    assert "plano anular" in tavi and "diámetros mínimos" in tavi
+    assert "c-rads" in colon and "segmentos no evaluables" in colon
+    assert "cortes finos" in myelo and "no es una tc simple de columna" in myelo
