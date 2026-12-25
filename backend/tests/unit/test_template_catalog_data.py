@@ -30,8 +30,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 554
-    assert len(ids) == len(set(ids)) == 554
+    assert len(records) == 555
+    assert len(ids) == len(set(ids)) == 555
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -53,7 +53,7 @@ def test_catalog_active_and_historical_counts_are_consistent():
     active = [item for item in records if item.get("is_active", True)]
     inactive = [item for item in records if not item.get("is_active", True)]
 
-    assert len(active) == 403
+    assert len(active) == 404
     assert len(inactive) == 151
     assert len(active) + len(inactive) == len(records)
 
@@ -229,6 +229,22 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     assert "no indicar biopsia" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
     assert "al menos 6 meses" in dmsa
+
+def test_tanda_101_separates_native_aortic_disease_cta_from_traumatic_aortic_injury():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    native = by_id["98e0af4b-721c-4a43-8275-c1b054547599"]
+    trauma = by_id["f1a0c003-0001-4000-8000-000000000014"]
+
+    assert native["name"] == "Angio-TC de Aorta Torácica Nativa (Aneurisma / Síndrome Aórtico Agudo)"
+    assert trauma["name"] == "Angio-TC de Aorta Torácica en Trauma (Lesión Aórtica Cerrada)"
+    assert "trauma" not in native["description"].lower()
+    assert "traumática" in trauma["description"].lower()
+    trauma_text = " ".join(section["placeholder"] for section in trauma["sections"]).lower()
+    assert "fase arterial" in trauma_text
+    assert "istmo" in trauma_text and "pseudoaneurisma" in trauma_text
+    assert "extravasación" in trauma_text and "hematoma mediastínico" in trauma_text
+    assert all(not (section["default_text"] or "").strip() for section in trauma["sections"])
+
 
 def test_tanda_100_separates_native_abdominal_aorta_ct_from_post_evar_surveillance():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
