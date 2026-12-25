@@ -827,7 +827,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "lGE preferiblemente psir".lower() in amyloidosis["sections"][0]["placeholder"].lower()
     assert "hematocrito" in amyloidosis["sections"][0]["placeholder"].lower()
     assert "no cuantificar porcentaje de lge" in amyloidosis["sections"][1]["placeholder"].lower()
-    assert "no distingue de forma definitiva al de attr" in amyloidosis["sections"][2]["placeholder"].lower()
+    assert "no distingue de forma definitiva al frente a attr" in amyloidosis["sections"][2]["placeholder"].lower()
     assert "cadenas ligeras libres" in amyloidosis["sections"][3]["placeholder"].lower()
     assert "sarcoidosis cardíaca" in sarcoidosis["name"].lower()
     sarcoid_text = " ".join(s["placeholder"] for s in sarcoidosis["sections"]).lower()
