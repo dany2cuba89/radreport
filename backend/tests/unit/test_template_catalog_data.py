@@ -600,3 +600,21 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
     assert "no está establecida de forma definitiva" in elast["sections"][3]["placeholder"].lower()
     assert all(item["defaults"] == {} for item in (thyroid, nodes, elast))
     assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
+
+
+def test_catalog_modality_totals_match_the_reviewed_inventory():
+    records = _catalog_records()
+    expected = {
+        "cr": (180, 109),
+        "ct": (75, 63),
+        "dx": (5, 5),
+        "mg": (10, 10),
+        "mr": (96, 73),
+        "nm": (60, 39),
+        "pt": (4, 2),
+        "us": (135, 108),
+    }
+    for modality, (total, active) in expected.items():
+        items = [item for file_modality, item in records if file_modality == modality]
+        assert len(items) == total, modality
+        assert sum(bool(item.get("is_active", True)) for item in items) == active, modality
