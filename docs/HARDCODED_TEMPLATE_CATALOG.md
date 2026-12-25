@@ -164,3 +164,11 @@ UUID históricos de otras plantillas.
 - Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 124 (99 activas).
 - Auditoría individual: **467 UUID del catálogo** documentados; **58 pendientes**. Inventario exacto: `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 - Tanda 85: correcciones de radiografía musculoesquelética, tórax portátil y limitaciones de proyecciones.
+
+
+## Estado tras Tanda 86
+
+- Total: **528** definiciones; **380** activas; **148** inactivas.
+- Modalidades: CR 169 (102 activas); CT 63 (53 activas); DX 5 (5 activas); MG 10 (10 activas); MR 93 (70 activas); NM 57 (37 activas); PT 4 (2 activas); US 127 (101 activas).
+- Auditoría individual: **477 UUID del catálogo** documentados; **51 pendientes**.
+- Tanda 86: protocolos TCD, carotídeo, biliar, tiroideo y mamario separados/actualizados.
