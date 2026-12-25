@@ -554,3 +554,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - TC-mielografía: se corrige técnica para exigir revisión previa, contraste intratecal aprobado, distribución homogénea, cortes finos y posiciones/reconstrucciones adecuadas; se aclara que complementa la mielografía fluoroscópica y no equivale a TC simple.
 - Fuentes: SCCT CCTA 2026 (https://www.journalofcardiovascularct.com/article/S1934-5925%2826%2900480-6/fulltext); CAD-RADS 2.0 (https://www.jacc.org/doi/full/10.1016/j.jcmg.2022.07.002); EACVI/ASE/ASNC/SCCT/SCMR non-invasive coronary imaging recommendations (https://www.journalofcardiovascularct.com/article/S1934-5925%2822%2900074-0/fulltext); ACR Preprocedural Planning for TAVR 2023 (https://www.jacr.org/article/S1546-1440%2823%2900608-7/pdf); SCCT/ESCR TAVI CT consensus (https://pmc.ncbi.nlm.nih.gov/articles/PMC7160220/); ACR C-RADS (https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/C-RADS); C-RADS 2023 update (https://pubmed.ncbi.nlm.nih.gov/38289209/); ACR–ASNR–SPR Myelography/Cisternography parameter (https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64).
 - Se añadieron pruebas T190. Validación independiente final/aprobación institucional permanecen en **0/425**; CI no ejecutado.
+
+
+
+### Actualización tras Tanda 191 (2026-12-25)
+- Segunda pasada semántica: **177/425**; pendientes: **248/425**.
+- CT **15/64** completadas; CR 117/117, DX 5/5, NM 37/37 y PT 3/3 completas; MG 0/10, MR 0/83 y US 0/106 pendientes.
+- CT de columna traumática: ACR Acute Spinal Trauma 2024. CT sin contraste para evaluación ósea en escenarios indicados; RM como modalidad siguiente ante sospecha de lesión ligamentosa, medular o radicular; CTA vascular es protocolo separado.
+- CT degenerativa de columna: ACR Cervical Pain/Radiculopathy 2024. Se elimina el requisito universal de grosor de 1 mm/adquisición en carga y se diferencia evaluación ósea CT de tejidos blandos, médula y raíces por RM.
+- CT espectral de cráneo: AAPM TG291. Mapas de yodo y VNC son herramientas complementarias; no equivalen universalmente a una adquisición basal ni sustituyen angio-TC/CTV.
+- CTP de ictus: AHA/ASA 2026. Se explicita selección por escenario, no retrasar reperfusión, documentar software/umbrales y advertir truncamiento de curvas; no se fijan parámetros universales ni se decide elegibilidad por CTP aislada.
+- TC cráneo sin contraste: ACR Head Trauma. Interpretación según riesgo/criterios clínicos; no es cribado universal de trauma leve de bajo riesgo y no sustituye CTA/CTV cuando se sospecha lesión vascular.
+- Fuentes: ACR Acute Spinal Trauma (https://acsearch.acr.org/docs/69359/Narrative/); ACR Cervical Pain or Cervical Radiculopathy (https://acsearch.acr.org/docs/69426/Narrative/); AAPM TG291 Principles and Applications of Multienergy CT (https://aapm.onlinelibrary.wiley.com/doi/10.1002/mp.14157); AHA/ASA 2026 Early Management of Acute Ischemic Stroke (https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000513); AHA Automated Brain Perfusion Imaging Pearls and Pitfalls (https://www.ahajournals.org/doi/pdf/10.1161/strokeaha.121.035049); ACR Head Trauma (https://acsearch.acr.org/docs/69481/Narrative/).
+- Se añadieron pruebas T191. Validación independiente final y aprobación institucional permanecen en **0/425**; CI no ejecutado.
