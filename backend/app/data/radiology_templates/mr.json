@@ -1920,37 +1920,20 @@
     "content_source": "content_v2"
   },
   {
-    "name": "RM de Tobillo (Simple / Contraste IV según indicación)",
+    "name": "RM de Tobillo sin Contraste Intravenoso",
     "modality": "MR",
     "id": "e08dc2c9-200d-4794-b859-f09685cc8548",
     "body_part": "TOBILLO",
     "version": "1.0",
-    "description": "RM dedicada de tobillo, sindesmosis, ligamentos, tendones y articulación tibiotalar/subtalar; excluye antepié y fascia plantar.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM de tobillo [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de mortaja, retropié y tendones/ligamentos del tobillo. Contraste IV solo ante pregunta específica (p. ej., infección, masa o sinovitis); no es artro-RM salvo procedimiento intraarticular documentado."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Mortaja y alineación tibiotalar/subtalar [ ]; sindesmosis [ ]; ligamentos laterales [ATFL/CFL/PTFL] y deltoideo [ ]; tendón de Aquiles [ ]; peroneos [ ]; tibial posterior, flexores y extensores [ ]; cartílago y lesión osteocondral del astrágalo [ ]; derrame/sinovitis [ ]; seno del tarso [ ]; hueso y médula [ ]. No incluir fascia plantar, metatarsianos ni neuroma interdigital."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgos de tobillo [ ], especificando lado, ligamento/tendón/articulación, grado y extensión cuando sean evaluables. Lesión osteocondral [ ] y alteración ósea [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlacionar con clínica y radiografías. Considerar estudio complementario solo si la pregunta clínica no queda resuelta; no recomendar inmovilización, cirugía ni control fijo desde la plantilla."
-      }
-    },
+    "description": "RM dedicada de tobillo, sindesmosis, ligamentos, tendones y articulaciones tibiotalar/subtalar, habitualmente sin contraste IV; excluye antepié y fascia plantar. El contraste IV no es rutinario y se reserva para preguntas específicas como infección, masa o sinovitis; la artro-RM es un procedimiento distinto.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de tobillo [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de mortaja, retropié y tendones/ligamentos del tobillo. Contraste IV solo ante pregunta específica (p. ej., infección, masa o sinovitis); no es artro-RM salvo procedimiento intraarticular documentado.",
+        "placeholder": "RM de tobillo [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de mortaja, retropié y tendones/ligamentos del tobillo. Protocolo convencional sin contraste IV. Añadir contraste IV solo ante pregunta específica (p. ej., infección, masa o sinovitis), documentando su administración; no es artro-RM salvo procedimiento intraarticular documentado.",
         "order": 0
       },
       {
@@ -1990,32 +1973,15 @@
     "id": "b02c677a-1a08-4248-b73d-53f6461e355c",
     "body_part": "VEJIGA",
     "version": "1.0",
-    "description": "RM multiparamétrica dedicada a la evaluación local de tumor vesical y probabilidad de invasión de muscular propia mediante VI-RADS cuando esté indicada y se disponga de protocolo adecuado. No sustituye cistoscopia ni confirmación histológica; no incluye protocolos prostáticos ni uretrales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "RM pélvica dedicada a vejiga con T2 de alta resolución en planos ortogonales, DWI/ADC y DCE si está indicado y es factible. Documentar distensión vesical, calidad, movimiento, contraste y si se realizó antes o después de TURBT/biopsia. Aplicar protocolo local compatible con VI-RADS."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Vejiga: distensión y calidad [ ]; lesión(es) [número], localización por pared/trígono/cuello, tamaño en tres ejes, morfología y relación con orificios ureterales. Base de implantación y continuidad de muscular propia; extensión perivesical, órganos adyacentes, ureterohidronefrosis y ganglios regionales incluidos. VI-RADS por lesión [1-5] solo si protocolo y calidad lo permiten. Cambios postinstrumentación [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Lesión vesical [localización/tamaño], categoría VI-RADS [1-5] y estimación de probabilidad de invasión muscular [ ], con limitaciones [ ]. Hallazgos extravesicales/adenopatías [ ]. No asignar estadio patológico definitivo."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con cistoscopia y anatomía patológica. Si se realiza para estadificación local primaria, considerar adquisición antes de TURBT cuando sea factible; consignar intervención previa por sus efectos sobre interpretación. La RM no sustituye evaluación endoscópica ni histológica."
-      }
-    },
+    "description": "RM multiparamétrica dedicada a la evaluación local de tumor vesical y probabilidad de invasión de muscular propia mediante VI-RADS solo cuando se adquiere un protocolo multiparamétrico adecuado, incluida DCE. Si no puede administrarse gadolinio, puede realizarse RM no contrastada, pero no debe asignarse categoría VI-RADS. No sustituye cistoscopia ni confirmación histológica; no incluye protocolos prostáticos ni uretrales.",
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [caracterización / estadificación local pretratamiento / respuesta / otra]. RM de vejiga con T2 alta resolución multiplanar, DWI/ADC y DCE [adquirida/no adquirida]; protocolo VI-RADS [sí/no]. Distensión vesical, antiperistáltico si utilizado, contraste, calidad y artefactos [ ]. TURBT/biopsia/cistoscopia previa y fecha [ ].",
+        "placeholder": "Indicación [caracterización / estadificación local pretratamiento / otra]. RM de vejiga con T2 de alta resolución multiplanar, DWI/ADC y DCE para asignación de VI-RADS. Documentar distensión vesical, calidad, movimiento, contraste y si se realizó antes o después de TURBT/biopsia. Si DCE no puede adquirirse, describir el estudio sin asignar VI-RADS.",
         "order": 0
       },
       {
@@ -2023,7 +1989,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Número, localización y tamaño de lesiones [ ]. Morfología/base [ ]. T2: continuidad de muscular propia [ ]. DWI/ADC [ ]. DCE [ ]. VI-RADS por lesión [1-5] si evaluable; indicar componente limitante. Extensión perivesical, órganos adyacentes, cuello, orificios ureterales, hidroureteronefrosis y ganglios regionales incluidos [ ]. Cambios post-TURBT/biopsia/inflamación [ ].",
+        "placeholder": "Número, localización y tamaño de lesiones [ ]. Morfología/base [ ]. T2: continuidad de muscular propia [ ]. DWI/ADC [ ]. DCE [ ]. Asignar VI-RADS 1–5 por lesión solo con protocolo multiparamétrico adecuado que incluya DCE; si falta DCE o la calidad es insuficiente, no puntuar. Extensión perivesical, órganos adyacentes, cuello, orificios ureterales, hidroureteronefrosis y ganglios regionales incluidos [ ]. Cambios post-TURBT/biopsia/inflamación [ ].",
         "order": 1
       },
       {
@@ -2031,7 +1997,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión [ ], localización [ ], tamaño [ ], VI-RADS [ ] y probabilidad de invasión muscular [ ], limitaciones [ ]. Extensión local/ganglios [ ]. Sin convertir VI-RADS en estadio histopatológico.",
+        "placeholder": "Lesión [ ], localización [ ], tamaño [ ], VI-RADS [1–5] solo si el protocolo completo y la calidad permiten puntuar; de lo contrario, describir hallazgos sin categoría. Extensión local/ganglios [ ]. No convertir VI-RADS en estadio histopatológico.",
         "order": 2
       },
       {
@@ -2039,7 +2005,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con cistoscopia e histología. Si estadificación local primaria por RM, registrar si fue antes de TURBT; interpretar con cautela tras resección/instrumentación. No sustituye cistoscopia, TURBT ni estadificación sistémica apropiada.",
+        "placeholder": "Correlacionar con cistoscopia e histología. Para estadificación local primaria, realizar RM antes de TURBT cuando sea factible; consignar intervención previa y sus efectos sobre interpretación. Si existe contraindicación para DCE, informar RM no contrastada sin asignar VI-RADS. No sustituye cistoscopia, TURBT ni estadificación sistémica apropiada.",
         "order": 3
       }
     ],
@@ -2056,24 +2022,7 @@
     "body_part": "VASCULAR CERVICAL",
     "version": "1.0",
     "description": "Angiografía por RM de arterias cervicales extracraneales. No incluye el polígono de Willis ni sustituye una angio-RM intracraneal dedicada.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-RM cervical con cobertura desde el arco aórtico/orígenes de troncos supraaórticos hasta la base del cráneo, técnica contrastada 3D o no contrastada validada según indicación. Reconstrucciones MIP y revisión obligatoria de imágenes fuente. Registrar cobertura y artefactos."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Arco y orígenes incluidos [ ]; carótidas comunes, bifurcaciones y carótidas internas/externas por lado; estenosis [segmento, longitud y estimación si fiable], oclusión, disección, aneurisma y tortuosidad. Vertebrales por segmentos cervicales, origen, dominancia, hipoplasia y estenosis. Subclavias si cubiertas. Señalar artefactos por flujo/turbulencia y limitaciones de cuantificación."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgo cervical [ ], lado y segmento [ ], extensión/grado cuando sea fiable [ ]. Arterias intracraneales/polígono de Willis no evaluados por este protocolo."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con Doppler, CTA o evaluación especializada si el grado de estenosis cambia la conducta o la RM es limitada. No extrapolar hallazgos cervicales a circulación intracraneal ni indicar intervención automáticamente."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2121,24 +2070,7 @@
     "body_part": "VASCULAR INTRACRANEAL",
     "version": "1.0",
     "description": "Angiografía por RM de arterias intracraneales para aneurisma, estenosis, oclusión o malformación vascular. No incluye evaluación completa de bifurcaciones carotídeas ni troncos supraaórticos cervicales.",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Angio-RM intracraneal, habitualmente TOF 3D, con reconstrucciones MIP y evaluación de imágenes fuente. Técnica contrastada u otra secuencia complementaria solo según indicación y limitaciones del TOF. Documentar cobertura, calidad y artefactos por flujo."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Carótidas internas intracraneales, segmentos A1/A2, M1/M2, vertebrales intracraneales, basilar y segmentos P1/P2; comunicantes y variantes del polígono. Estenosis, oclusión, aneurisma (localización, dimensiones y cuello si medible), malformación vascular y vasos aferentes/drenaje si visibles. Artefactos por flujo lento/turbulento y límites de resolución [ ]."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Hallazgo arterial intracraneal [ ], vaso/segmento [ ], dimensiones/extensión [ ], limitaciones [ ]. Variantes anatómicas relevantes [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "CTA o angiografía por catéter si la caracterización no invasiva es equívoca o se requiere planificación terapéutica. Seguimiento de aneurismas individualizado por morfología, tamaño, localización, antecedentes y factores clínicos; sin intervalos automáticos."
-      }
-    },
+    "defaults": {},
     "sections": [
       {
         "id": "technique",
@@ -2185,7 +2117,7 @@
     "id": "82e2ac30-ed18-4414-8c90-f41848348dfa",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Venografía-RM dedicada a senos venosos cerebrales y venas corticales para sospecha de trombosis, estenosis o anomalía venosa; no sustituye venografía cervical, portal ni central.",
+    "description": "Venografía-RM dedicada a senos venosos cerebrales y venas corticales para sospecha de trombosis, estenosis o anomalía venosa. La técnica debe elegirse según la pregunta y limitaciones: TOF/contraste de fase sin contraste o venografía contrastada; ante sospecha de trombosis, la técnica contrastada y las secuencias sensibles a sangre pueden resolver falsos defectos por flujo lento. No sustituye venografía cervical, portal ni central.",
     "defaults": {},
     "sections": [
       {
@@ -2193,7 +2125,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Venografía-RM por TOF venoso 2D/3D con saturación arterial, sin/con contraste o contraste de fase, cobertura de senos sagital superior, transverso, sigmoideo, cavernoso, venas corticales y yugulares; reconstrucciones MIP rotacionales, VR y fuente axiales; opción de ARM convencional previa.",
+        "placeholder": "RM cerebral con secuencias anatómicas y sensibles a sangre (SWI o T2*/GRE) según sospecha. Venografía-RM con TOF 2D/3D y/o contraste de fase sin contraste, o CE-MRV tras gadolinio; en sospecha de trombosis venosa cerebral, considerar ambas TOF y CE-MRV si no hay contraindicación, según protocolo local. Cobertura de senos durales, venas corticales y sistema venoso profundo; documentar técnica, temporización, contraste, calidad y artefactos. Revisar imágenes fuente además de MIP.",
         "order": 0
       },
       {
@@ -2201,7 +2133,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Seno sagital superior [calibre/flujo]; senos transversos y sigmoideos por lado [calibre, hipoplasia/agenesia, permeabilidad]; senos recto/petrosos/cavernosos y vena de Galeno [ ]; venas corticales principales [ ]. Defecto de señal/llenado y extensión de trombo [ ]; infarto venoso/hemorragia asociada [ ]. Diferenciar hipoplasia/flujo lento y artefacto TOF de trombosis; comparar secuencias fuente y, si hay duda, considerar técnica contrastada o CTV. Describir variantes anatómicas.",
+        "placeholder": "Senos sagital superior, recto, transversos y sigmoideos por lado; senos cavernosos/petrosos y sistema venoso profundo; venas corticales principales [ ]. Defecto de señal/llenado y extensión de trombo [ ]; infarto venoso/hemorragia asociada [ ]. Diferenciar hipoplasia, flujo lento, granulaciones aracnoideas y artefacto TOF de trombosis; comparar secuencias fuente y CE-MRV/CTV cuando proceda. Describir variantes anatómicas.",
         "order": 1
       },
       {
@@ -2209,7 +2141,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Venografía-RM cerebral: [senos permeables / trombosis en ... / estenosis / variante anatómica / estudio limitado], con extensión y complicaciones [ ]. No diagnosticar trombosis por asimetría aislada de flujo.",
+        "placeholder": "Venografía-RM cerebral: [senos permeables / trombosis en ... / estenosis / variante anatómica / estudio limitado], con extensión y complicaciones [ ]. No diagnosticar trombosis por asimetría aislada o pérdida de señal en TOF sin correlación.",
         "order": 2
       },
       {
@@ -2217,7 +2149,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y estudios previos. Si la distinción entre hipoplasia, flujo lento y trombosis cambia la conducta, completar con MRV contrastada o CTV. Anticoagulación y duración según equipo clínico/guía, no por informe aislado; seguimiento por imagen individualizado, sin intervalo fijo universal.",
+        "placeholder": "Correlacionar con clínica y estudios previos. Si la distinción entre hipoplasia, flujo lento y trombosis cambia la conducta, completar con CE-MRV o CTV; valorar secuencias SWI/T2* para venas corticales. Anticoagulación y duración según equipo clínico/guía, no por informe aislado; seguimiento por imagen individualizado.",
         "order": 3
       }
     ],
