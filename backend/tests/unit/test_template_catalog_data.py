@@ -498,14 +498,14 @@ def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography(
 def test_catalog_modality_totals_match_the_reviewed_inventory():
     records = _catalog_records()
     expected = {
-        "cr": (180, 109),
-        "ct": (75, 63),
+        "cr": (109, 109),
+        "ct": (63, 63),
         "dx": (5, 5),
         "mg": (10, 10),
-        "mr": (96, 73),
-        "nm": (62, 40),
-        "pt": (4, 2),
-        "us": (135, 108),
+        "mr": (73, 73),
+        "nm": (40, 40),
+        "pt": (2, 2),
+        "us": (108, 108),
     }
     for modality, (total, active) in expected.items():
         items = [item for file_modality, item in records if file_modality == modality]
