@@ -6,7 +6,7 @@ La auditoría se realiza sobre cada definición de estudio/protocolo, no sobre l
 
 Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; no se convierten en parámetros universales. Los parámetros de adquisición que dependen del fabricante, equipo, paciente o institución no deben fijarse como valores universales. Las recomendaciones terapéuticas no deben aparecer como instrucciones automáticas en una plantilla de informe.
 
-**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 419 UUID únicos y activos; los 419 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 419 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
+**Estado global tras la limpieza preproducción:** el catálogo oficial distribuido contiene 421 UUID únicos y activos; los 421 tienen una entrada de revisión individual documentada. Se eliminaron de los ocho JSON los 157 registros inactivos/históricos porque la aplicación aún no está en producción. Las menciones posteriores de esos UUID en este documento son trazabilidad de las decisiones de retirada, no plantillas disponibles para la aplicación. La cobertura documental individual no equivale a auditoría semántica integral, certificación clínica, validación prospectiva ni aprobación institucional. La revisión semántica de las 421 plantillas activas continúa en curso. El inventario operativo se mantiene en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md`.
 
 ## Tanda 1 — Mamografía y procedimientos mamarios (MG)
 
@@ -266,6 +266,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 3. Englman et al. — *PRECISE Version 2: Updated Recommendations for Reporting Prostate MRI in Patients on Active Surveillance* (European Urology, 2024): PRECISE 1–5, subcategorías 3-V/3-NonV, categoría X por calidad no diagnóstica y comparación con RM basal y previa. https://pubmed.ncbi.nlm.nih.gov/38556436/
 
 **Límite:** PI-RADS y PRECISE son sistemas distintos para preguntas distintas; PRECISE no sustituye biopsia ni determina por sí solo progresión histológica. La vigilancia integra MRI, PSA/PSAd, biopsias, comorbilidad y preferencias.
+
+## Tanda 130 — RM de columna posquirúrgica, infección espinal y fuga de LCR (MR)
+
+**Resultado:** la plantilla posquirúrgica que agrupaba hernia recidivante, fibrosis, infección y posible fístula de LCR se desglosó en tres protocolos. La plantilla original (`a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6`) queda para cambios posquirúrgicos, fibrosis epidural vs hernia recidivante y compresión residual; se eliminan infección y mielografía opcional, además del control fijo a 6–8 semanas. Se crean: (1) RM de columna para infección (`3dfa4f0a-883f-4c49-9b3a-0b2aec7da327`), con protocolo pre y poscontraste o sin contraste cuando esté indicado, para discitis-osteomielitis/absceso epidural; y (2) RM de columna para sospecha de fuga de LCR (`17e64cc2-38d7-4c3b-8dce-107f5454f8d4`), con secuencias 3D fuertemente T2 no invasivas, evaluación de SLEC y divertículos, sin gadolinio intratecal rutinario. Se explica que la MRM puede sugerir el sitio, pero la localización definitiva suele requerir CTM/DSM dinámica según patrón SLEC y sospecha de fístula venosa. Se limpian defaults heredados y se añade prueba de regresión.
+
+**Fuentes externas contrastadas:**
+1. ACR — *Appropriateness Criteria: Suspected Spine Infection*: MRI del segmento de interés sin y con contraste IV o sin contraste suele ser apropiada; MRI con contraste IV solamente no es apropiada. Incluye infección tras intervención reciente. https://acsearch.acr.org/docs/3148734/Narrative/
+2. ACR–ASNR–SPR — *Practice Parameter for the Performance of Myelography and Cisternography*: mielografía RM sin contraste intratecal usa secuencias fuertemente T2 3D; la fuga extradural puede detectarse, pero seroma posquirúrgico y otras colecciones pueden simularla. El gadolinio intratecal es excepcional y off-label. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=64&ReleaseId=2
+3. Cheema et al. — *Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension* (2023): selección de CTM/DSM dinámica según SLEC; decúbito lateral cuando se sospecha fístula LCR-venosa; gadolinio intratecal no es primera ni segunda línea. https://pmc.ncbi.nlm.nih.gov/articles/PMC10511987/
+
+**Límite:** RM no siempre localiza con precisión la fuga; no confundir hallazgos posoperatorios tempranos con infección sin contexto; PRECISE/PI-RADS no aplican a columna. El uso intratecal de gadolinio no se recomienda rutinariamente.
 
 ## Próximas tandas
 
