@@ -304,3 +304,16 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
     chest = " ".join(s["placeholder"] for s in by_id[ids[9]]["sections"]).lower()
     assert "no inferir permeabilidad vascular" in chest
 
+def test_tanda_97_nonangiographic_ct_and_prostate_mri_do_not_assert_unseen_findings():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    spine = " ".join(s["placeholder"] for s in by_id["10e7264a-c7b5-4995-8e98-a5a655ad8dd5"]["sections"]).lower()
+    assert "no afirmar ausencia de masas" in spine
+    head = by_id["a80b9f54-8323-4010-a535-6babea61cd23"]
+    head_text = " ".join(s["placeholder"] for s in head["sections"]).lower()
+    assert "no equivale a angio-tc" in head["description"].lower()
+    assert "no evaluables para permeabilidad" in head_text
+    assert "no concluir ausencia de trombosis venosa" in head_text
+    prostate = " ".join(s["placeholder"] for s in by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"]).lower()
+    assert "ganglios pélvicos" in prostate
+    assert "no afirmar ausencia de adenopatías" in prostate
+
