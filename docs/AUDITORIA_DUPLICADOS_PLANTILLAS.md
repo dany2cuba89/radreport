@@ -81,3 +81,11 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **CCTA/CAC vs TAVI:** no duplicadas. TAVI es un protocolo estructural y vascular de planificación del implante, con medición anular y evaluación de accesos; no sustituye el estudio coronario dedicado.
 - **Colono-TC:** procedimiento con preparación e insuflación colónica y clasificación C-RADS; no es una TC abdominopélvica convencional.
 - **TC-mielografía vs mielografía fluoroscópica:** estudios complementarios del mismo procedimiento cuando ambos se realizan, no duplicados. La TC-mielografía es la adquisición seccional posterior al contraste intratecal; el selector debe distinguirla de la TC simple y no sugerir que se realizó si no hubo contraste.
+
+
+
+## Triage de duplicados — Tanda 191
+
+- **CT columna traumática vs CT columna degenerativa:** no duplicadas. La primera busca lesión ósea aguda y estabilidad traumática; la segunda caracteriza cambios degenerativos óseos y estenosis. Mantener protocolos distintos y evitar inferir lesión ligamentosa/medular desde CT.
+- **TC cráneo espectral vs TC cráneo sin contraste:** no duplicadas. La espectral requiere adquisición multienergía y mapas específicos; la simple es adquisición anatómica basal sin contraste. VNC no debe tratarse como equivalente universal a una verdadera serie basal.
+- **CT perfusión vs TC cráneo simple:** no duplicadas. CTP es adquisición dinámica de perfusión con posprocesamiento y la simple evalúa parénquima/hemorragia; pueden formar parte de un protocolo multimodal, pero deben seleccionarse e informarse por separado.
