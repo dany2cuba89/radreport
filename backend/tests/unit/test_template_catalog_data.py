@@ -130,3 +130,38 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
     kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
     assert "no excluye litiasis" in kub_text
 
+def test_tanda_94_removes_unverified_normal_claims_from_vascular_and_ct_reports():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    expected = [
+        "02b045b8-e65e-4b27-911d-e9a3d72727df",
+        "61e51638-b257-455e-8424-a521504e0296",
+        "de928483-be4b-4be0-a667-39589f5b3306",
+        "2e8635f3-37d3-4166-ab8d-a64e3cf4e83e",
+        "acf53a02-3acf-4186-a457-a3be38a69fdf",
+        "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
+        "cf8d1d77-42b2-4917-ac71-f12888030d39",
+        "39006ba9-430a-4231-bf07-73255a8b3ab9",
+    ]
+    for template_id in expected:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+
+    lymph = " ".join(s["placeholder"] for s in by_id[expected[0]]["sections"]).lower()
+    assert "no declarar normalidad" in lymph
+    aorto = " ".join(s["placeholder"] for s in by_id[expected[1]]["sections"]).lower()
+    assert "no afirmar permeabilidad" in aorto
+    caverno = " ".join(s["placeholder"] for s in by_id[expected[2]]["sections"]).lower()
+    assert "no importar umbrales de doppler" in caverno
+    phallo = " ".join(s["placeholder"] for s in by_id[expected[3]]["sections"]).lower()
+    assert "no inferir fuga venosa" in phallo
+    spinal = " ".join(s["placeholder"] for s in by_id[expected[4]]["sections"]).lower()
+    assert "no concluir normalidad de pedículos no cateterizados" in spinal
+    colon = " ".join(s["placeholder"] for s in by_id[expected[5]]["sections"]).lower()
+    assert "no declarar ausencia de pólipos en segmentos no evaluables" in colon
+    head = " ".join(s["placeholder"] for s in by_id[expected[6]]["sections"]).lower()
+    assert "no se precargan" in by_id[expected[6]]["description"].lower()
+    assert "hemorragia" in head and "efecto de masa" in head
+    face = " ".join(s["placeholder"] for s in by_id[expected[7]]["sections"]).lower()
+    assert "no declarar normales estructuras fuera del campo" in face
+
