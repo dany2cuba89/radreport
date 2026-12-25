@@ -71,6 +71,17 @@ Las fuentes de protocolo de hospitales sirven como ejemplos técnicos locales; n
 
 **Límite:** esta revisión corrige alcance, campos de informe y guardarraíles contra las fuentes indicadas; no constituye diagnóstico odontológico ni aprobación institucional.
 
+## Tanda 115 — Radiografía abdominal por proyección e indicación (CR)
+
+**Resultado:** revisión semántica de cinco plantillas activas: abdomen supino, abdomen erecto, serie abdominal con proyección ortogonal, serie pediátrica por sospecha obstructiva y KUB para cálculos. Se confirma que la serie combinada es un conjunto de proyecciones complementarias del mismo examen y que el ACR contempla vistas supinas y/o de haz horizontal (erecta, decúbito o lateral cruzada); por tanto, no se desagrupa artificialmente. La plantilla KUB se mantiene como estudio dirigido a cálculos radiopacos/seguimiento, con limitación explícita para cálculos radiolúcidos y sin sustituir US/TC cuando estén indicadas. No se cambió el contenido de las cinco plantillas; se añadió una prueba que protege su separación y alcance.
+
+**Fuentes externas contrastadas:**
+1. ACR–SAR–SPR — *Practice Parameter for the Performance of Abdominal Radiography*: componentes de examen, vistas supinas y de haz horizontal, utilidad de una vista supina aislada en escenarios seleccionados, posiciones pediátricas y radiografía de cálculos. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=163&ReleaseId=2
+2. ACR — *Appropriateness Criteria: Acute Onset Flank Pain—Suspicion of Stone Disease (Urolithiasis)*: CT sin contraste suele ser apropiada para la evaluación inicial; la radiografía puede ser apropiada en escenarios seleccionados y seguimiento de cálculo conocido. https://acsearch.acr.org/docs/69362/Narrative/
+3. ACR — *Appropriateness Criteria: Abdominal Pain–Child* (2026): radiografía abdomen/pelvis suele ser apropiada para sospecha inicial de obstrucción intestinal pediátrica. https://www.sciencedirect.com/science/article/pii/S1546144026000402
+
+**Límite:** se verificó identidad, alcance y separación de las cinco plantillas; esta tanda no constituye validación prospectiva ni aprobación institucional.
+
 ## Próximas tandas
 
 La siguiente tanda debe revisar CR/DX (radiografía convencional, dental y estudios fluoroscópicos/intervencionistas) separando cada procedimiento que tenga objetivo o técnica distinta. Después: CT, MR, NM y US. Las fuentes genéricas de una modalidad no bastan para declarar validado un estudio específico; cada definición debe quedar vinculada a referencias pertinentes y a un estado explícito de auditoría.
