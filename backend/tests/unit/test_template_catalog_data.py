@@ -553,7 +553,7 @@ def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_sep
     assert "no usar como protocolo primario de coledocolitiasis" in pancreas["sections"][0]["placeholder"].lower()
     assert "no usar li-rads" in pancreas["sections"][2]["placeholder"].lower()
     assert "li-rads ct/mri v2018 solo en adultos" in liver["description"].lower()
-    assert "solo en población elegible" in liver["sections"][2]["placeholder"].lower()
+    assert "solo si el paciente y el protocolo cumplen criterios li-rads" in liver["sections"][2]["placeholder"].lower()
     assert "mrCP solo si existe pregunta biliar adicional" in liver["sections"][0]["placeholder"].lower()
     assert "suprarrenal" in renal["description"].lower() and "plantilla específica separada" in renal["description"].lower()
     assert "no utilizar esta plantilla para caracterizar suprarrenales" in renal["sections"][0]["placeholder"].lower()
