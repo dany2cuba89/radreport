@@ -445,7 +445,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Confirmar administración intratecal y registrar nivel/vía de punción, contraste y volumen, posición del paciente, extensión del contraste, tiempo hasta TC, región adquirida y proyecciones/reconstrucciones. Registrar si hubo bloqueo de ascenso, extravasación, reacción o limitaciones. No describir mielografía si no se administró contraste intratecal.",
+        "placeholder": "Revisar imágenes previas y confirmar administración intratecal de contraste yodado no iónico aprobado; registrar nivel/vía de punción, agente/volumen, posición y maniobras para distribuir el contraste, tiempo hasta TC, región y cobertura real. TC helicoidal de cortes finos con reconstrucciones multiplanares; posición prona/supina y rotación según necesidad para opacificación homogénea. Registrar bloqueo de ascenso, extravasación, reacción, dosis y limitaciones. No describir mielografía si no se administró contraste intratecal.",
         "order": 0
       },
       {
@@ -453,7 +453,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por nivel: alineación y numeración [ ]; cuerpos vertebrales [ ]; discos [ ]; canal y saco dural [calibre/contorno]; raíces [disposición, agrupamiento, compresión]; recesos laterales y forámenes [ ]; osteofitos/hernia [ ]; bloqueo parcial/completo [nivel]; fuga/extravasación de LCR [ ]; estructuras no opacificadas o no evaluables [ ].",
+        "placeholder": "Por nivel: alineación/numeración [ ]; cuerpos vertebrales [ ]; discos [ ]; canal y saco dural [calibre/contorno]; raíces [disposición, agrupamiento, compresión]; recesos laterales/forámenes [ ]; osteofitos/hernia [ ]; bloqueo parcial/completo [nivel]; fuga/extravasación de LCR [ ]; estructuras no opacificadas/no evaluables [ ]. Describir si el contraste opacifica adecuadamente el nivel y si existen artefactos o limitaciones.",
         "order": 1
       },
       {
@@ -461,7 +461,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo principal por nivel [ ]; grado y extensión de estenosis [ ]; compresión radicular [ ]; bloqueo o fuga demostrados [ ]. No declarar normalidad de niveles no opacificados o no adquiridos.",
+        "placeholder": "Hallazgo principal por nivel [ ]; grado/extensión de estenosis [ ]; compresión radicular [ ]; bloqueo o fuga demostrados [ ]. Diferenciar hallazgos de la mielografía fluoroscópica de los hallazgos adicionales de TC; no declarar normalidad de niveles no opacificados o no adquiridos.",
         "order": 2
       },
       {
@@ -469,7 +469,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y RM/TC previas. Si se sospecha fuga de LCR, especificar localización y limitaciones; no atribuir fuga si solo existe opacificación incompleta.",
+        "placeholder": "Correlacionar con clínica, RM y mielografía fluoroscópica cuando se realizó. La TC-mielografía es una adquisición complementaria tras contraste intratecal, no una TC simple de columna. Si se sospecha fuga de LCR, especificar localización y limitaciones; no atribuir fuga por opacificación incompleta.",
         "order": 3
       }
     ],
