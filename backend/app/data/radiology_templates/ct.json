@@ -2810,12 +2810,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Pelvis - Angio-TAC Ilíacas / Runoff",
+    "name": "Angio-TC de Pelvis e Ilíacas (Evaluación Vascular Dirigida)",
     "modality": "CT",
     "id": "2c4c884b-8d07-4f34-9935-7fa7b198eb9a",
     "body_part": "VASCULAR PÉLVICA",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Pelvis - Angio-TAC Ilíacas / Runoff",
+    "description": "Angio-TC dirigida a la aorta distal, bifurcación e ilíacas con cobertura pélvica y femorales proximales según solicitud. No incluye por defecto ejes femoropoplíteos ni runoff infrapoplíteo; para estudio de toda la extremidad debe utilizarse el protocolo CTA de abdomen/pelvis con runoff o el protocolo vascular extendido apropiado.",
     "defaults": {},
     "sections": [
       {
@@ -2823,7 +2823,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Angio-TAC de pelvis con contraste yodado en fase arterial, bolus tracking en aorta abdominal, cortes de 0,6-1 mm desde la bifurcación aórtica hasta tercio proximal de muslos y extensión a runoff distal si se solicita; MIP, MPR y 3D VR de ilíacas comunes, externas, internas y femorales.",
+        "placeholder": "Angio-TC arterial dirigida a pelvis e ilíacas. Registrar indicación, cobertura proximal y distal realmente adquirida (aorta distal/bifurcación hasta ilíacas y femorales comunes o el límite efectivamente explorado), contraste, sincronización del bolo, calidad de opacificación, reconstrucciones MPR/MIP/3D y limitaciones. La extensión a muslos, ejes femoropoplíteos o runoff distal solo se informa si se adquirió expresamente; no asumir cobertura de miembros inferiores.",
         "order": 0
       },
       {
@@ -2831,7 +2831,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Aorta distal y bifurcación aórtica de calibre ... mm; ilíacas comunes, externas e internas y femorales comunes con repleción homogénea. Se observa [estenosis de ilíaca común derecha del ...% / oclusión de ilíaca externa con colaterales pélvicas / aneurisma de ilíaca interna ... mm / placa calcificada / fuga de contraste posquirúrgica]. No disección, fístula arteriovenosa ni extravasación. [Endoprótesis ilíaca bien posicionada sin endofuga]. Tronco hipogástrico y ramas viscerales pélvicas permeables. No hematoma retroperitoneal.",
+        "placeholder": "Describir por lado y segmento realmente incluido: aorta distal y bifurcación, ilíacas comunes, internas y externas, femorales comunes y ramas visibles. Para cada lesión: localización, longitud, diámetro de referencia, estenosis estimada si técnicamente medible, oclusión, trombo, calcificación, aneurisma, disección, pseudoaneurisma, extravasación, fístula o colaterales cuando se demuestren. Documentar endoprótesis/stent y complicaciones solo si presentes y evaluables. Indicar explícitamente segmentos no incluidos, artefactos y limitaciones de opacificación; no precargar normalidad ni afirmar permeabilidad de territorios no visualizados.",
         "order": 1
       },
       {
@@ -2839,7 +2839,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Angio-TAC de ilíacas sin estenosis significativa / Enfermedad oclusiva ilíaca TASC ... con estenosis ...% / Aneurisma de ilíaca ... / Endoprótesis sin endofuga]. [Rutherford ...]",
+        "placeholder": "Responder a la indicación vascular con lateralidad, territorio y extensión de las lesiones demostradas; resumir aneurisma, estenosis, oclusión, disección, complicación de dispositivo o extravasación solo si se identifican. Precisar si la evaluación quedó limitada a pelvis/ilíacas. No asignar Rutherford ni otra clasificación clínica a partir de la imagen aislada; no describir runoff distal si no fue adquirido.",
         "order": 2
       },
       {
@@ -2847,7 +2847,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con síntomas, exploración vascular y pruebas fisiológicas (p. ej., índice tobillo-brazo) cuando corresponda. La CTA para enfermedad arterial periférica debe responder a una pregunta clínica y a planificación cuando esté indicada; sugerir extensión anatómica o modalidad adicional solo si la cobertura actual no responde a la pregunta y el contexto clínico lo justifica.",
         "order": 3
       }
     ],
