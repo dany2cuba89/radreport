@@ -5441,5 +5441,189 @@
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Radial y sus Ramas (Interóseo Posterior y Rama Superficial)",
+    "modality": "US",
+    "id": "1d4e7a90-2b61-4f83-9c15-7a2e6d0b4f91",
+    "body_part": "NERVIO RADIAL / BRAZO Y CODO",
+    "version": "1.0",
+    "description": "Protocolo focal para neuropatía radial, lesión traumática o atrapamiento de sus ramas profunda/interósea posterior y superficial. Se diferencia de la ecografía MSK de codo y muñeca; la exploración de ramas pequeñas depende de resolución, anatomía y experiencia.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lado, síntomas motores/sensitivos, nivel clínico sospechado, traumatismo, fractura humeral, cirugía, compresión prolongada, procedimientos y electrodiagnóstico. Transductor lineal de alta frecuencia; paciente con brazo accesible y codo flexionado según segmento. Identificar el nervio radial en brazo proximal/medio y seguirlo en eje corto alrededor del húmero y surco espiral, hacia el tabique intermuscular lateral y región anterior del codo. Documentar bifurcación en rama superficial sensitiva y rama profunda motora; seguir la rama profunda hacia el supinador y arcada de Frohse, y la superficial bajo braquiorradial junto a arteria radial hasta antebrazo distal/tabaquera anatómica cuando sea visible. Rastreo en eje corto, confirmación longitudinal de anomalías, maniobras dinámicas si indicadas; registrar segmentos no visualizados y comparar lado contralateral cuando aporte valor.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio radial por niveles (axila/brazo, surco espiral, tabique lateral, codo y bifurcación): calibre/área transversal con sitio y método [ ], fascículos, ecogenicidad, continuidad, aplanamiento/engrosamiento, hiperemia y desplazamiento [ ]. Rama profunda/interósea posterior: trayecto en supinador, arcada de Frohse, compresión, edema, masa o lesión [ ]. Rama superficial: relación con braquiorradial y arteria radial, salida fascial distal y ramas cutáneas visibles [ ]. Describir neuroma, discontinuidad, cicatriz, callo óseo, material quirúrgico, ganglión o masa; músculos dependientes con cambios de denervación si visibles. Comparación contralateral y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio radial [sin alteración estructural visible / con alteración focal] en [lado, segmento], [continuidad, calibre y patrón fascicular]. Rama afectada [tronco / profunda-interósea posterior / superficial] cuando pueda localizarse. Causa estructural asociada [ ]. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con distribución clínica y electrodiagnóstico para localizar y caracterizar déficit funcional. Considerar RM si lesión profunda, masa, fractura/callo complejo o segmento no accesible. La ecografía estructural no sustituye electrodiagnóstico ni permite graduar por sí sola la pérdida funcional; no usar área transversal aislada como umbral universal.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Cutáneo Femoral Lateral (Meralgia Parestésica)",
+    "modality": "US",
+    "id": "2e5f8b01-3c72-4a94-ad26-8b3f7e1c5a02",
+    "body_part": "NERVIO CUTÁNEO FEMORAL LATERAL / REGIÓN INGUINAL",
+    "version": "1.0",
+    "description": "Estudio focal del nervio cutáneo femoral lateral ante sospecha de meralgia parestésica, lesión iatrogénica o masa/compresión extrínseca. No es una ecografía genérica de cadera ni una evaluación completa del plexo lumbar; el trayecto intrapélvico no se considera evaluado.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lateralidad, territorio sensitivo, síntomas desencadenados por bipedestación/ropa/compresión, cirugía de cadera o columna, trauma, embarazo/obesidad si clínicamente pertinente y electrodiagnóstico disponible. Con transductor lineal de alta frecuencia, paciente supino y mínima presión, identificar EIAS, ligamento inguinal, sartorio y vasos circunflejos ilíacos. Localizar el nervio cerca de la EIAS y seguirlo desde su paso bajo o a través del ligamento inguinal hacia el tejido subcutáneo sobre el sartorio, hasta sus divisiones anterior y posterior si son visibles. Considerar variantes de trayecto y división; evaluar en eje corto y confirmar longitudinalmente. Comparar lado contralateral si es útil; registrar si no se identifica por variante anatómica, profundidad o resolución.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio cutáneo femoral lateral derecho/izquierdo: ubicación respecto a EIAS y ligamento inguinal [ ], patrón de paso [profundo / a través / superficial / variante], calibre/área transversal con nivel y método [ ], fascículos y ecogenicidad [ ]. Engrosamiento focal, pérdida de patrón fascicular, edema, hiperemia, atrapamiento, neuroma, discontinuidad o relación con cicatriz/masa [ ]. Divisiones anterior y posterior [visibles/no visibles]. Reproducibilidad de dolor/parestesias con presión suave sobre el punto [ ]. Comparación contralateral y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio cutáneo femoral lateral [sin alteración estructural identificable / con hallazgos focales] en [lado y nivel], con [relación anatómica, engrosamiento/alteración fascicular/causa extrínseca]. Variación anatómica [ ]. La no visualización o ecografía normal no excluye meralgia parestésica.",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con territorio sensitivo y evaluación clínica; el nervio es puramente sensitivo y la ecografía no valora por sí sola la función. Si persiste discordancia, sospecha de lesión proximal/plexopatía, masa profunda o trayecto intrapélvico, considerar electrodiagnóstico y/o RM según la pregunta clínica. No atribuir síntomas a hallazgo morfológico incidental sin correlación.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Sural (Pantorrilla Posterolateral y Tobillo)",
+    "modality": "US",
+    "id": "3f6a9c12-4d83-4ba5-be37-9c4a8f2d6b13",
+    "body_part": "NERVIO SURAL / PANTORRILLA Y TOBILLO",
+    "version": "1.0",
+    "description": "Protocolo focal de nervio sensitivo sural para dolor/parestesias posterolaterales, lesión traumática, neuroma o atrapamiento posquirúrgico. Se mantiene separado de la ecografía MSK de tobillo/pie y del estudio del nervio tibial.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lado, territorio sensitivo, antecedente de esguince/trauma, cirugía de Aquiles o tobillo, cicatriz, biopsia o procedimiento y electrodiagnóstico disponible. Utilizar transductor lineal de alta frecuencia y huella pequeña si es necesario; comenzar distalmente en región retromaleolar lateral o dorso-lateral del pie y seguir el nervio proximalmente, identificando su relación con vena safena menor, tendón de Aquiles y fascia crural. Rastrear en eje corto a través de pantorrilla distal y media; confirmar segmentos anormales en eje largo. Considerar variantes de formación/ramificación y comunicación con nervio fibular superficial. Comparar lado contralateral si aporta valor; documentar límites por calibre pequeño y profundidad.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio sural por niveles (retromaleolar lateral, pantorrilla distal/media y ramas distales visibles): trayecto y relación con vena safena menor/Aquiles [ ], calibre/área transversal con sitio y método [ ], patrón fascicular y ecogenicidad [ ]. Engrosamiento, aplanamiento, edema, hiperemia, neuroma, discontinuidad, atrapamiento, adherencia a cicatriz o compresión externa [ ]. Variantes anatómicas, comunicaciones y ramas visibles [ ]. Dolor reproducido con presión focal [ ]. Comparación contralateral y segmentos no evaluables [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio sural [sin alteración estructural visible / con alteración focal] en [lado y nivel], con [características y causa asociada]. Neuroma/lesión posquirúrgica [si corresponde]. Variantes y limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con territorio sensitivo y electrodiagnóstico cuando sea necesario. Por su pequeño calibre y variabilidad anatómica, la no visualización no excluye lesión; considerar RM si se sospecha lesión profunda, masa o compromiso de tejidos adyacentes no caracterizado. No inferir severidad funcional por diámetro aislado.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
+  },
+  {
+    "name": "Ecografía Neuromuscular del Nervio Safeno y Rama Infrapatelar",
+    "modality": "US",
+    "id": "4a7b0d23-5e94-4cb6-cf48-0d5b9e3a7c24",
+    "body_part": "NERVIO SAFENO / CANAL ADUCTOR Y RODILLA MEDIAL",
+    "version": "1.0",
+    "description": "Protocolo focal del nervio safeno y su rama infrapatelar ante dolor/parestesias mediales de rodilla o pierna, neuroma posquirúrgico y atrapamiento en canal aductor. No sustituye el Doppler venoso ni la ecografía musculoesquelética de rodilla.",
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Registrar lado, territorio sensitivo, antecedente de artroplastia/ artroscopia de rodilla, cirugía de safena, trauma, cicatriz y electrodiagnóstico si existe. Con transductor lineal de alta frecuencia, paciente supino y cadera en rotación externa según tolerancia, identificar el nervio safeno en el canal aductor profundo al sartorio y próximo a arteria femoral; seguirlo distalmente hacia el hiato aductor y salida de la rama infrapatelar, así como su trayecto superficial medial junto a vasos safenos cuando sea visible. Rastrear en eje corto, confirmar longitudinalmente anomalías y evaluar relaciones con membrana vastoaductora, sartorio, vasto medial, cicatrices y material quirúrgico. No confundir nervio safeno con nervio para vasto medial. Documentar segmentos no visibles y comparar lado contralateral si es útil.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio safeno en canal aductor: localización respecto a arteria femoral, sartorio y membrana vastoaductora [ ], calibre/área transversal con nivel y método [ ], fascículos/ecogenicidad/continuidad [ ]. Sitio de salida del canal e irritación/compresión [ ]. Rama infrapatelar: origen, trayecto, calibre, neuroma, discontinuidad o adherencia a cicatriz [ ]. Relación con portales artroscópicos, prótesis, incisiones, vena safena magna y masas [ ]. Reproducción de síntomas con presión focal [ ]. Comparación contralateral y limitaciones [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nervio safeno [sin alteración visible / con alteración focal] en [canal aductor / región medial de rodilla / rama infrapatelar], [lado], con [hallazgos]. Neuroma/atrapamiento/cicatriz asociado [ ]. Diferenciar de lesión del nervio para vasto medial cuando corresponda. Limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Correlacionar con distribución sensitiva y antecedentes quirúrgicos; considerar electrodiagnóstico si se requiere caracterización funcional. Si se sospecha masa profunda o lesión proximal del nervio femoral/plexo lumbar, ampliar estudio mediante RM según indicación. No asignar causalidad a una alteración morfológica sin concordancia clínica.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00"
   }
 ]
