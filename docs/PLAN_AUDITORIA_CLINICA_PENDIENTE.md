@@ -2,7 +2,7 @@
 
 Rama: `feat/hardcoded-radiology-catalog`  
 PR: https://github.com/dany2cuba89/radreport/pull/2  
-Última actualización: Tanda 152 (reconciliación y auditoría de ocho UUID sin cobertura documental).
+Última actualización: Tanda 153 (segunda pasada semántica de las tres plantillas PET/PT y creación del registro por UUID).
 
 ## Estado global verificado desde los ocho JSON
 
@@ -10,13 +10,28 @@ PR: https://github.com/dany2cuba89/radreport/pull/2
 - Distribución actualizada: CR 117; CT 64; DX 5; MG 10; MR 83; NM 37; PT 3; US 106.
 - Registros inactivos/históricos en los ocho JSON: **0** (se eliminaron 157 porque la aplicación aún no está en producción).
 - UUID únicos: **425**; duplicados: **0**.
-- UUID del catálogo actual con revisión individual documentada: **425**.
-- Pendientes de revisión individual por UUID: **0**.
+- UUID con entrada histórica en la auditoría documental: **425/425**. Esto solo demuestra trazabilidad de la revisión inicial por tandas.
+- Plantillas con segunda pasada semántica completa registrada en el nuevo ledger: **3/425** (PT: 3).
+- Pendientes de segunda pasada semántica: **422/425**.
+- Validación final independiente completada: **0/425**.
+- Plantillas aprobadas para liberación clínica: **0/425**.
 
-El catálogo distribuido contiene únicamente las 425 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad de decisiones, no como plantillas disponibles en la aplicación. «Revisado» significa cotejo individual documentado; no equivale a certificación clínica ni validación prospectiva. La auditoría semántica integral de las 425 plantillas sigue en curso.
+El catálogo distribuido contiene únicamente las 425 plantillas activas. Las 157 definiciones retiradas se eliminaron físicamente de los JSON; sus menciones en `AUDITORIA_CLINICA_EXTERNA.md` quedan solo como trazabilidad.
+
+### Definición obligatoria de estados (no usar «revisada» sin calificativo)
+
+- `REGISTRADA_EN_AUDITORIA`: el UUID tiene una entrada histórica en el documento. Acredita trazabilidad, no que se haya comprobado exhaustivamente cada sección ni que la plantilla esté correcta.
+- `PENDIENTE_SEGUNDA_PASADA`: debe releerse la plantilla completa y cotejar sus cuatro secciones con fuentes clínicas vigentes.
+- `REVISADA_Y_CORREGIDA_TNNN`: segunda pasada realizada sobre Técnica, Hallazgos, Impresión y Recomendaciones; fuentes identificadas; discrepancias corregidas o justificadas; pruebas de regresión añadidas cuando procede. No significa aprobación clínica final.
+- `PENDIENTE_VALIDACION_FINAL`: falta revisión independiente posterior a los cambios, verificación de pruebas y comprobación de que no haya contradicciones entre secciones, modalidad, indicación y recomendaciones.
+- `VALIDADA_PARA_LIBERACION`: solo se asigna tras completar la segunda pasada, revisión independiente, pruebas y aprobación clínica/institucional definida por el proyecto. No se asigna por inferencia ni por tener citas.
+- `NO_APROBADA_PARA_LIBERACION`: estado de liberación actual mientras no exista la validación final; no equivale por sí solo a declarar que el contenido sea incorrecto o inseguro.
+
+El CSV `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv` es la fuente operativa por UUID. Debe actualizarse en cada tanda; los conteos de este plan deben coincidir con él. No marcar una plantilla como terminada solo por tener UUID, documentación, citas o pruebas estructurales.
 
 ## Corregido / revisado
 
+- Tanda 153: segunda pasada semántica de las tres plantillas PET/PT. Se refuerza FDG oncológica: actividad neta (residual/extravasación), normalización SUVbw/SUL, comparabilidad seriada y uso restringido de PERCIST/Deauville. En FDG infección se precisa CTA inicial ante injerto vascular y preferencia por WBC SPECT/CT en primeros 4 meses, con cautela FDG. En SSTR PET se documentan ventanas de captación específicas 68Ga/64Cu, mayor tiempo por cama para 64Cu, proceso uncinado pancreático/falsos positivos, uso matizado de Krenning y no intercambiabilidad de SUV entre trazadores. Fuentes EANM/SNMMI, ACR–ACNM–SNMMI y EANM/ESVS 2026. Se añaden pruebas. PT 3 con segunda pasada; 422 pendientes.
 - Tanda 152: reconciliación automática del inventario contra la auditoría documental; se detectan y revisan individualmente ocho UUID que faltaban (7 MR cardíacas de Tandas 148–151 y 1 NM de leucocitos marcados). Se corrige ARVC para criterios Padua/nomogramas y exclusión de LGE de unión septal; se matiza T2* por campo 1,5/3 T según SCMR 2025; se ajustan ventanas HMPAO abdominales según EANM. Cobertura documental: 425/425; pendientes de revisión individual por UUID: 0. Sin cambio de conteo.
 - Tanda 151: se añade RM cardíaca específica para sospecha de sarcoidosis, con función VI/VD, adelgazamiento septal/aneurismas, patrón y distribución de LGE, mapping/edema si adquirido y guardarraíles: LGE no patognomónico, sin umbral universal, CMR normal no excluye con probabilidad clínica moderada/alta y FDG-PET complementaria para actividad. Cotejo AHA 2024, SCMR 2022, ACC 2024 y Delphi 2025. MR 83; total 425.
 - Tanda 150: se incorporan plantillas separadas para cuantificación de hierro miocárdico (T2* multi-eco GRE, ROI septal, campo/TE/ajuste, sin extrapolar umbrales de 1,5 T a 3 T) y sospecha de amiloidosis (PSIR/LGE, nulling, T1 nativo, ECV con hematocrito, probabilidad por imagen y límite AL vs ATTR). Cotejo SCMR 2022/2025, consenso SCMR/EACVI mapping y consenso multimodal ASNC/AHA/SCMR/SNMMI. MR 82; total 424.
