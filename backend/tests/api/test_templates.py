@@ -219,8 +219,8 @@ class TestBuiltinTemplateCatalog:
             for section in item["sections"]
         )
 
-        # Inactive official entries remain addressable for historical reports,
-        # but must not appear in the default selector.
+        # The application is pre-production: retired official templates are
+        # removed from the packaged catalog rather than retained as inactive rows.
         inactive_response = await async_client.get(
             "/api/v1/templates?limit=1000&is_active=false",
             headers=especialista_headers,
@@ -228,9 +228,7 @@ class TestBuiltinTemplateCatalog:
         assert inactive_response.status_code == 200
         inactive_data = inactive_response.json()
         inactive_builtins = [item for item in inactive_data["items"] if item["is_builtin"]]
-        assert len(inactive_builtins) == 157
-        assert len({item["id"] for item in inactive_builtins}) == 157
-        assert not ({item["id"] for item in active_builtins} & {item["id"] for item in inactive_builtins})
+        assert inactive_builtins == []
 
     @pytest.mark.asyncio
     async def test_builtin_template_is_readable_but_immutable(self, async_client, admin_headers):
