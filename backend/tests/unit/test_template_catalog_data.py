@@ -3761,3 +3761,34 @@ def test_tanda_234_pylorus_pediatric_urinary_torsion_and_transplant_templates_ar
     assert "signo del remolino" in scrotum_text and "no descarta torsión" in scrotum_text
     assert "no predice viabilidad ovárica" in adnexa_text and "flujo arterial conservado" in adnexa_text
     assert "ri elevado (>0,80) es inespecífico" in transplant_text and "no diagnosticar rechazo" in transplant_text
+
+
+
+def test_tanda_235_tips_evar_dialysis_access_and_vein_bypass_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "c6d4e2a2-9f73-4b85-a2c1-6e8f0d3b7a91",
+        "e7b6a914-3c82-4d5f-9a61-2f8c7b0d5e43",
+        "a64f17c2-8b39-4d51-a2e7-8c6f5b4d3e21",
+        "b75a28d3-9c40-4e62-b3f8-9d7e6c5b4a32",
+        "c86b39e4-ad51-4f73-c4a9-0e8f7d6c5b43",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    tips, evar, avf, avg, bypass = [by_id[i] for i in ids]
+    tips_text = " ".join(section["placeholder"] for section in tips["sections"]).lower()
+    evar_text = " ".join(section["placeholder"] for section in evar["sections"]).lower()
+    avf_text = " ".join(section["placeholder"] for section in avf["sections"]).lower()
+    avg_text = " ".join(section["placeholder"] for section in avg["sections"]).lower()
+    bypass_text = " ".join(section["placeholder"] for section in bypass["sections"]).lower()
+    assert "gradiente portosistémico invasivo" in tips_text
+    assert "perpendicular al eje aórtico" in evar_text and "dentro de 30 días" in evar_text
+    assert "no recomienda imagen rutinaria adicional" in avf_text
+    assert "no sugiere vigilancia rutinaria adicional" in avg_text
+    assert "1–3 meses" in bypass_text and "bypass protésico" in bypass_text
