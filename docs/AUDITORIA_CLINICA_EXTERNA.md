@@ -2592,3 +2592,31 @@ Se incorporan aserciones para los ocho UUID: campos específicos, ausencia de de
 
 **Límites:** las fuentes de procedimientos vasculares especializados incluyen revisiones técnicas y guías de sociedades; no equivalen a una norma universal ni sustituyen protocolos locales. La plantilla no diagnostica por sí sola ni prescribe intervención.
 
+## Tanda 95 — eliminación de órdenes terapéuticas y seguimientos rígidos en RM/DMSA
+
+La auditoría de recomendaciones encontró plantillas de RM que incluían fisioterapia, cirugía, biopsia, punción lumbar, infiltración, tratamientos modificadores o controles por imagen en plazos fijos. Una plantilla de informe no debe convertir un hallazgo aislado en una orden terapéutica ni imponer intervalos universales. Se reescribieron 10 plantillas de RM y una de medicina nuclear para separar hallazgos, comunicación urgente cuando corresponda y decisiones del equipo tratante.
+
+### Plantillas actualizadas
+
+- `b969d09d-d5e5-42f0-bc5a-be309edcc857` — RM de ATM: elimina férula, fisioterapia, artrocentesis/artroscopia y control fijo como recomendaciones predeterminadas.
+- `4485e17c-dbcc-4cf4-aa77-f9428ba73f7d` — RM de cadera: elimina fisioterapia/artroscopia automáticas y condiciona la comunicación ante sospecha de infección.
+- `b04a19ef-8738-423f-a416-57b2ff9d0938` — RM de esclerosis múltiple: elimina el intervalo universal 6–12 meses y la indicación automática de terapia modificadora.
+- `a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1` — RM de tumor cerebral: elimina la recomendación de biopsiar necesariamente el componente de mayor rCBV y el control universal a 6–8 semanas; RANO exige comparabilidad técnica y la decisión temporal depende de tumor/tratamiento.
+- `8fa79cf2-1624-4aba-84e2-4bf3b6c28d95` y `44c0ec85-c107-45bd-b0b4-030b11fee599` — RM cerebral: eliminan punción lumbar, biopsia, resección y controles fijos automáticos; estudios adicionales quedan condicionados a pregunta clínica, diagnóstico diferencial y contraindicaciones.
+- `cf0ff502-8a6a-4421-ab12-ba65e32dd63d` — RM de mielopatía: conserva la necesidad de comunicación urgente ante compresión relevante, pero no ordena descompresión ni punción lumbar desde la plantilla.
+- `c7c9ef86-891f-43f3-8bc7-16cf83ceb66a` — RM lumbar: elimina fisioterapia, infiltración por umbral temporal y cirugía como recomendaciones automáticas; mantiene comunicación urgente ante cauda equina/lesión aguda.
+- `c98e4348-63e0-4360-b932-505b838aa283` — RM multiparamétrica de próstata: biopsia y vigilancia dependen de PI-RADS, densidad de PSA, tacto, antecedentes y riesgo; elimina biopsia o RM a 6 meses como mandato universal.
+- `7128d087-e578-4489-9503-2c182bfe2b6a` — RM de rodilla: elimina fisioterapia, reconstrucción, reparación meniscal y control a 3–6 meses como órdenes automáticas.
+- `e21a6a10-9c3d-4a5b-8f21-001000000005` — DMSA: conserva el mínimo de **6 meses** para valorar cicatriz cortical permanente tras infección urinaria, según guía SNMMI/EANM; la necesidad de repetir el estudio se individualiza. No equipara defectos agudos a cicatriz madura.
+
+### Fuentes externas cotejadas
+
+1. **SNMMI/EANM Practice Guideline on Pediatric [99mTc]Tc-DMSA Renal Cortical Scintigraphy (2022).** Señala que un defecto agudo puede resolverse y que el estudio para valorar cicatriz permanente debe realizarse como mínimo aproximadamente seis meses tras la infección; la persistencia de defectos y la retracción/pérdida de volumen apoyan cicatriz. https://link.springer.com/article/10.1007/s40336-022-00484-x
+2. **RANO 2.0 — Response Assessment in Neuro-Oncology (2023).** Recomienda protocolos comparables entre evaluaciones y define criterios de respuesta/progresión; no convierte un intervalo de 6–8 semanas en regla universal para todo tumor cerebral. https://pmc.ncbi.nlm.nih.gov/articles/PMC10860967/
+3. **CMSC Consensus Guidelines — Standardized MRI Protocol for Multiple Sclerosis.** El seguimiento por RM se basa en indicación clínica, evolución y decisiones de tratamiento; no es correcto imponer un intervalo fijo a todos los pacientes sin contexto. https://pmc.ncbi.nlm.nih.gov/articles/PMC8148806/
+4. **ACR Appropriateness Criteria — Low Back Pain.** Distingue dolor lumbar sin señales de alarma de sospecha de cauda equina, para la cual la RM es apropiada y la radiografía no sustituye la evaluación urgente. https://acsearch.acr.org/docs/69483/narrative/
+5. **EAU Guidelines on Prostate Cancer — Diagnostic Evaluation.** La decisión de biopsia tras RM depende de PI-RADS, densidad de PSA y riesgo clínico; permite omitir biopsia en escenarios de baja sospecha y exige individualización. https://uroweb.org/guidelines/prostate-cancer/chapter/diagnostic-evaluation
+6. **AUA/ASTRO Guideline — Clinically Localized Prostate Cancer, Active Surveillance.** La RM complementa la estratificación, pero no sustituye la biopsia periódica ni convierte el intervalo de RM en una regla aislada. https://www.auajournals.org/doi/full/10.1097/JU.0000000000002758
+
+**Límites:** la revisión no determina tratamientos ni calendarios clínicos. Se preservan comunicaciones urgentes ante hallazgos potencialmente críticos y recomendaciones diagnósticas cuando están justificadas; la decisión final corresponde al equipo responsable.
+
