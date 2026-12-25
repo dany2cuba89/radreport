@@ -3677,7 +3677,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, edema, pesadez, congestión/cianosis, circulación colateral superficial y relación con ejercicio/esfuerzo o elevación del brazo [ ]. Inicio agudo/crónico y sospecha de trombosis asociada al esfuerzo [ ]. Antecedentes de catéter, PICC, marcapasos/electrodos, trombosis, cirugía o acceso de hemodiálisis [ ]. Modo B, color y Doppler espectral. Evaluar venas yugular interna, subclavia, axilar y braquiales; incluir cefálica/basílica y colaterales visibles según indicación. Evaluar compresibilidad en segmentos accesibles (axilar/braquial); no intentar comprimir directamente la vena subclavia bajo clavícula. En neutro documentar permeabilidad, llenado color, espontaneidad, fasicidad respiratoria/cardiaca y respuesta a aumento distal. Repetir en posiciones provocadoras protocolizadas (p. ej., abducción/rotación externa, hiperabducción y posición costoclavicular), consignando ángulo, duración, síntomas y cambios de flujo/colapso. Comparar lado contralateral si factible. Evitar maniobras forzadas; registrar limitaciones por clavícula, profundidad o anatomía.",
+        "placeholder": "Indicación, lado, edema/pesadez, congestión/cianosis, colaterales superficiales y relación con esfuerzo/elevación [ ]. Inicio agudo/crónico y sospecha de trombosis por esfuerzo [ ]. Antecedentes de catéter/PICC/marcapasos, cáncer, trombosis, cirugía o acceso HD [ ]. Modo B/color/espectral. Evaluar yugular interna, subclavia, axilar y braquiales; cefálica/basílica/colaterales si indicado. Compresión solo en segmentos accesibles; no intentar comprimir subclavia bajo clavícula. En neutro documentar permeabilidad, color, espontaneidad, fasicidad respiratoria/cardiaca y aumento distal. Repetir maniobras protocolizadas (abducción/rotación externa, hiperabducción/costoclavicular) con ángulo, duración, síntomas y cambios de flujo/colapso. Comparar lado contralateral. Evitar maniobras forzadas; registrar limitaciones anatómicas.",
         "order": 0
       },
       {
@@ -3685,7 +3685,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado y segmento: yugular interna, subclavia, axilar, braquiales y venas superficiales examinadas [permeabilidad, compresibilidad donde sea posible, material intraluminal, calibre, color, espectro y fasicidad]. Si trombosis: vena, extensión, segmento, oclusividad, características agudas/crónicas/indeterminadas sin datación por ecogenicidad aislada, relación con esfuerzo o dispositivo y extensión central accesible [ ]. Colaterales torácicas/hombro [ ]. En neutro y cada maniobra: cambio de calibre/luz, colapso o estrechamiento, flujo color, señal espectral, fasicidad, respuesta a aumento distal y recuperación al volver a neutro [ ]. Registrar reproducción de síntomas [ ]. Documentar segmentos centrales no visualizados/no evaluables; la ecografía no excluye enfermedad en vena braquiocefálica o cava superior.",
+        "placeholder": "Por lado/segmento: yugular interna, subclavia, axilar, braquiales y venas superficiales [permeabilidad, compresibilidad donde posible, material intraluminal, calibre, color, espectro/fasicidad]. Si trombo: vena, extensión, oclusividad, características agudas/crónicas/indeterminadas sin datación por ecogenicidad aislada, relación con esfuerzo/dispositivo [ ]. Colaterales torácicas/hombro [ ]. En neutro y cada posición: cambio de calibre/luz, colapso/estenosis, flujo color, señal espectral, fasicidad, aumento distal y recuperación [ ]; síntomas reproducidos [ ]. Documentar segmentos centrales no visualizados: ecografía no excluye enfermedad braquiocefálica ni de VCS. El estrechamiento subclavio posicional puede ocurrir en asintomáticos.",
         "order": 1
       },
       {
@@ -3693,7 +3693,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Trombosis venosa axilosubclavia [presente/ausente/no concluyente], extensión [ ], y signos indirectos de obstrucción central [ ]. Cambios posicionales [ausentes / reducción de flujo / colapso u oclusión] en [lado, segmento y posición], con síntomas [reproducidos/no reproducidos]. Hallazgos [compatibles / sugestivos / no concluyentes] para componente venoso de salida torácica; compresión posicional aislada no confirma enfermedad clínica. Limitaciones [ ].",
+        "placeholder": "Trombosis axilosubclavia [presente/ausente/no concluyente], extensión [ ], obstrucción central indirecta [ ]. Cambios posicionales [ausentes/reducción de flujo/colapso] en [lado, segmento, posición], síntomas [reproducidos/no]. Hallazgos [compatibles/sugestivos/no concluyentes] para TOS venoso en contexto clínico; compresión o reducción de calibre aislada no confirma enfermedad sintomática. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -3701,14 +3701,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante trombosis axilosubclavia aguda o sospecha de trombosis por esfuerzo, comunicar oportunamente y recomendar valoración clínica/vascular urgente según contexto. Si la sospecha persiste y la ecografía es limitada o se requiere definir anatomía central, considerar venografía por TC/RM o venografía convencional según pregunta clínica y planificación. La ausencia de trombo en segmentos visibles no excluye obstrucción central ni compresión dinámica. La pérdida de flujo con abducción puede ocurrir sin TOS sintomático; interpretar junto con síntomas y hallazgos anatómicos. No indicar anticoagulación, trombólisis o cirugía automáticamente desde el informe.",
+        "placeholder": "Ante trombosis axilosubclavia aguda/sospecha de Paget-Schroetter, comunicar oportunamente y recomendar valoración vascular urgente. Si persiste sospecha y dúplex es limitado o se requiere definir anatomía central, considerar CTV/MRV o venografía convencional según pregunta/planificación. La ausencia de trombo en segmentos visibles no excluye obstrucción central. La reducción de calibre/flujo con abducción puede observarse en controles asintomáticos; correlacionar con síntomas, colaterales y anatomía. No indicar anticoagulación, trombólisis o cirugía automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Plexo Braquial",
@@ -3723,7 +3723,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación, lado, distribución de dolor/sensibilidad/debilidad, inicio, trauma, cirugía, radioterapia, neoplasia, sospecha inflamatoria/neuralgia amiotrófica y resultados electrodiagnósticos previos [ ]. Sonda lineal de alta frecuencia (>12 MHz si profundidad lo permite), usando menor frecuencia si anatomía profunda. Posición supina o semisentada, cuello ligeramente extendido y rotado al lado opuesto, brazo relajado; minimizar presión del transductor. Evaluación sistemática bilateral comparativa desde ramos ventrales C5-T1 extraforaminales, intervalo interescalénico y troncos, región supraclavicular (divisiones cuando visibles), región infraclavicular/cordones y axila/ramas terminales según accesibilidad e indicación. Usar arteria subclavia/axilar, escalenos y referencias óseas como hitos; cortes transversales y longitudinales cuando sea posible. Registrar segmentos no visualizados; no afirmar evaluación de raíces intraforaminales/intraspinales ni del corto segmento retroclavicular no accesible.",
+        "placeholder": "Indicación, lado, distribución de dolor/sensibilidad/debilidad, inicio, trauma, cirugía, radioterapia, neoplasia, sospecha inflamatoria/neuralgia amiotrófica y electrodiagnóstico previo [ ]. Sonda lineal alta frecuencia (>12 MHz si profundidad lo permite), menor frecuencia para segmentos profundos; presión mínima. Evaluación sistemática bilateral desde ramos ventrales C5–T1 extraforaminales, intervalo interescalénico/troncos, región supraclavicular, divisiones visibles, infraclavicular/cordones y axila/ramas terminales accesibles. Usar escalenos, arteria subclavia/axilar y referencias óseas. Cortes transversales como eje principal y longitudinales de hallazgos. Registrar segmentos no visualizados; no afirmar evaluación de raíces intraforaminales/intraspinales ni de todo el segmento retroclavicular.",
         "order": 0
       },
       {
@@ -3731,7 +3731,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado y nivel (raíz extraforaminal, tronco, división, cordón y rama identificable): continuidad, calibre/área transversal cuando sea medible, contorno, ecotextura fascicular, ecogenicidad, vascularidad Doppler, desplazamiento, engrosamiento focal/difuso, edema, neuroma, discontinuidad, fibrosis, masa intrínseca/extrínseca o compresión [ ]. Comparación contralateral en niveles homólogos [ ]. Describir relación con escalenos, vasos subclavios/axilares, costilla/clavícula y masas adyacentes. Valorar nervios extraplexales (supraescapular, dorsal escapular, torácico largo u otros) solo si la indicación y la experiencia lo permiten. Registrar ventanas deficientes y limitaciones por clavícula, profundidad, edema o movilidad.",
+        "placeholder": "Por lado/nivel (raíz extraforaminal, tronco, división, cordón y rama): continuidad, calibre/CSA solo en sitio reproducible, contorno, patrón fascicular/ecogenicidad, vascularidad, desplazamiento, engrosamiento, edema, neuroma, discontinuidad, fibrosis, masa o compresión [ ]. Comparación contralateral en niveles homólogos [ ]. Relación con escalenos, vasos, costilla/clavícula y masas [ ]. Nervios extraplexales solo si indicación/experiencia [ ]. Ventanas deficientes y limitaciones por clavícula/profundidad [ ].",
         "order": 1
       },
       {
@@ -3739,7 +3739,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Plexo braquial [sin alteraciones ecográficas visibles / alteración focal o difusa] en [lado, nivel y segmento], con [continuidad/calibre/ecotextura/lesión] descritos. Hallazgo extrínseco asociado [ ]. Comparación contralateral [ ]. Limitaciones [ ]. Los hallazgos ecográficos no evalúan raíces intraforaminales/intraspinales ni excluyen por sí solos toda plexopatía; correlacionar con clínica y electrodiagnóstico.",
+        "placeholder": "Plexo braquial [sin alteración ecográfica visible / alteración focal o difusa] en [lado, nivel y segmento], con continuidad/calibre/ecotextura/lesión [ ]. Hallazgo extrínseco [ ]. Comparación contralateral [ ]. Limitaciones [ ]. Ecografía evalúa solo segmentos accesibles y no excluye lesión preganglionar/avulsión ni plexopatía con morfología normal.",
         "order": 2
       },
       {
@@ -3747,14 +3747,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Integrar con exploración neurológica y estudios electrodiagnósticos. En traumatismo con sospecha de avulsión/lesión preganglionar, masa, neoplasia o plexopatía compleja, la RM dedicada del plexo (y estudio complementario según escenario) suele ser necesaria; la ecografía es un complemento focal del componente postganglionar accesible. No diagnosticar radiculopatía cervical con esta exploración. Si el motivo es TOS, utilizar protocolo TOS correspondiente y no inferir compresión neural solo por hallazgos vasculares posicionales.",
+        "placeholder": "Integrar con exploración neurológica y electrodiagnóstico. En trauma con sospecha de avulsión/lesión preganglionar, masa/neoplasia o plexopatía compleja, RM dedicada del plexo (y estudios adicionales según escenario) suele ser necesaria; ecografía complementa el componente postganglionar accesible. No diagnosticar radiculopatía cervical ni compresión neural por hallazgos vasculares posicionales.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Mediano en Túnel Carpiano",
@@ -3769,7 +3769,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Síntomas, lateralidad, distribución sensitiva/motora, duración, mano dominante, antecedentes de diabetes/neuropatía, cirugía o tratamiento previo y resultados electrodiagnósticos [ ]. Sonda lineal de alta frecuencia; muñeca en posición neutra y mano relajada, mínima presión. Identificar nervio mediano en eje corto en entrada del túnel a nivel del pisiforme y tubérculo del escafoides y medir área transversal trazando dentro del borde hiperecogénico del epineuro; registrar método y sitio exacto. Explorar en eje corto desde antebrazo distal hasta túnel y palma, con imágenes longitudinales del segmento anormal. Medir sitio proximal de referencia en antebrazo y calcular relación muñeca/antebrazo solo si el laboratorio dispone de método validado. Evaluar canal carpiano y estructuras adyacentes; Doppler color para variantes vasculares.",
+        "placeholder": "Síntomas/lateralidad, distribución sensitiva/motora, duración, mano dominante, diabetes/neuropatía, cirugía/tratamiento y electrodiagnóstico [ ]. Sonda lineal alta frecuencia; muñeca neutra, mano relajada y presión mínima. Identificar nervio mediano en eje corto en entrada del túnel a nivel pisiforme/escafoides; trazar CSA dentro del borde hiperecogénico del epineuro, registrando sitio exacto y método. Seguir en eje corto desde antebrazo distal hasta túnel y palma; longitudinal en segmento anormal. Medir referencia proximal en antebrazo y relación muñeca/antebrazo solo si técnica local validada. Evaluar canal y causas secundarias; Doppler color para variantes vasculares.",
         "order": 0
       },
       {
@@ -3777,7 +3777,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio mediano: área transversal en entrada del túnel [ ] mm², sitio y método de trazado [ ]; medida proximal de antebrazo [ ] mm²; relación muñeca/antebrazo [ ] si calculada; calibre, aplanamiento, abombamiento del retináculo flexor, ecogenicidad y patrón fascicular [ ]. Distribución del engrosamiento y cambio focal [ ]. Variantes: nervio bífido, arteria mediana persistente, rama motora recurrente si visible, músculo accesorio, tenosinovitis, ganglión, tumor, anomalía vascular u otra causa de ocupación [ ]. Comparación contralateral [ ].",
+        "placeholder": "Nervio mediano: CSA en entrada [ ] mm², plano/nivel y trazado [ ]; CSA proximal de antebrazo [ ] mm²; relación muñeca/antebrazo [ ] si calculada; calibre, aplanamiento, abombamiento del retináculo, ecogenicidad y fascículos [ ]. Distribución del engrosamiento [ ]. Variantes/causas secundarias: nervio bífido, arteria mediana persistente, rama motora recurrente, músculo accesorio, tenosinovitis, ganglión, tumor o anomalía vascular [ ]. Comparación contralateral [ ].",
         "order": 1
       },
       {
@@ -3785,7 +3785,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [sin alteración estructural / engrosamiento del nervio mediano / signos de neuropatía en túnel carpiano / causa estructural secundaria] en [lado], con medidas [ ]. Variantes o lesión ocupante [ ]. No asignar severidad electrofisiológica ni diagnóstico clínico exclusivamente por un umbral de área transversal; interpretar con síntomas y referencias validadas localmente.",
+        "placeholder": "Hallazgos [sin alteración estructural / engrosamiento del nervio mediano / signos ecográficos de neuropatía / causa estructural secundaria] en [lado], medidas [ ]. Variantes/lesión ocupante [ ]. No asignar severidad electrofisiológica ni diagnosticar exclusivamente por un punto de corte de CSA; interpretar con síntomas, método y referencia local.",
         "order": 2
       },
       {
@@ -3793,14 +3793,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con clínica y, cuando esté indicado, estudios de conducción nerviosa/electromiografía; la ecografía aporta estructura y puede identificar variantes o causas secundarias, pero no reemplaza automáticamente electrodiagnóstico. Utilizar valores de referencia y técnica de medición validados por el laboratorio; no aplicar un punto de corte universal aislado.",
+        "placeholder": "Correlacionar con clínica y, cuando esté indicado, conducción nerviosa/EMG. La ecografía aporta morfología y puede identificar variantes/causas secundarias; no reemplaza automáticamente el electrodiagnóstico ni gradúa por sí sola la severidad. Usar técnica y referencias validadas; no aplicar umbral universal aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Cubital en el Codo",
@@ -3815,7 +3815,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Síntomas y lateralidad, distribución sensitiva/motora, duración, debilidad/atrofia, trauma, cirugía, deformidad, actividad repetitiva y resultados electrodiagnósticos [ ]. Sonda lineal de alta frecuencia; codo inicialmente en extensión o flexión leve. Identificar nervio cubital proximal al túnel, surco retroepicondíleo y segmento distal entre cabezas del flexor cubital del carpo. Seguir en eje corto proximal-distal y obtener eje largo del segmento patológico. Medir área transversal/diámetro en puntos reproducibles (incluido nivel del epicóndilo medial) y documentar método. Realizar flexión-extensión dinámica gradual para evaluar estabilidad y relación con epicóndilo; comparar lado contralateral cuando sea útil. Evitar presión excesiva y registrar posición angular.",
+        "placeholder": "Síntomas/lateralidad, distribución sensitiva/motora, duración, debilidad/atrofia, trauma, cirugía, deformidad y electrodiagnóstico [ ]. Sonda lineal alta frecuencia; codo en extensión o flexión leve. Identificar y seguir el nervio cubital desde brazo distal, surco retroepicondíleo/túnel cubital, hasta antebrazo proximal entre cabezas del flexor cubital del carpo; eje corto longitudinal y corto-axis completo. Medir CSA en epicóndilo medial y niveles proximal/distal reproducibles, documentando trazado. Flexión-extensión dinámica gradual para estabilidad/subluxación; registrar ángulo y comparar lado contralateral si útil. Presión mínima.",
         "order": 0
       },
       {
@@ -3823,7 +3823,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio cubital por segmento: área transversal [ ] mm² y/o diámetro [ ], nivel exacto y método; calibre proximal y distal, relación focal si se utiliza, ecogenicidad, patrón fascicular, hiperemia, aplanamiento y desplazamiento [ ]. Sitio de máximo engrosamiento [ ]. Durante flexión: permanece en surco / subluxación sobre epicóndilo / dislocación anterior al epicóndilo; grado, ángulo y reproducibilidad [ ]. Estructuras asociadas: retináculo, osteofitos, deformidad, engrosamiento del flexor cubital del carpo, músculo accesorio, masa, ganglión o anomalía vascular [ ]. Comparación contralateral [ ].",
+        "placeholder": "Nervio cubital por segmentos: CSA [ ] mm² y/o diámetro [ ], nivel exacto/método; calibre proximal/distal, relación focal si validada, ecogenicidad, patrón fascicular, hiperemia, aplanamiento/desplazamiento [ ]. Máximo engrosamiento [ ]. Durante flexión: permanece en surco / subluxación / dislocación anterior; grado, ángulo y reproducibilidad [ ]. Estructuras asociadas [retináculo, osteofitos, deformidad, flexor cubital del carpo, músculo accesorio, masa, ganglión, vaso]. Comparación contralateral [ ].",
         "order": 1
       },
       {
@@ -3831,7 +3831,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [sin alteración / engrosamiento focal del nervio cubital / signos ecográficos de neuropatía / subluxación / dislocación dinámica] en [lado y nivel], con medidas [ ]. Factor anatómico asociado [ ]. No establecer neuropatía clínica únicamente por subluxación o medida aislada; correlacionar con síntomas y electrodiagnóstico.",
+        "placeholder": "Hallazgos [sin alteración / engrosamiento focal / signos ecográficos de neuropatía / subluxación / dislocación dinámica] en [lado/nivel], medidas [ ]. Factor anatómico [ ]. No establecer neuropatía clínica por subluxación aislada o medida única; correlacionar con síntomas y electrodiagnóstico.",
         "order": 2
       },
       {
@@ -3839,14 +3839,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con exploración neurológica y estudios de conducción nerviosa/electromiografía según contexto. La medición ecográfica del área transversal o diámetro puede confirmar y localizar neuropatía cubital (guía AANEM nivel B); utilizar técnica y referencias del laboratorio. No usar un umbral universal sin contexto clínico.",
+        "placeholder": "Correlacionar con exploración neurológica y conducción nerviosa/EMG según contexto. AANEM recomienda medir CSA o diámetro para confirmar/localizar neuropatía cubital (nivel B); el consenso de estudio combinado favorece evaluación del nervio completo y movilidad. Utilizar técnica/referencias del laboratorio; no usar umbral universal aislado.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Ciático",
@@ -3861,7 +3861,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Registrar lateralidad, motivo clínico, distribución de síntomas, antecedentes de trauma/cirugía y resultados electrodiagnósticos disponibles. Utilizar transductor lineal de alta frecuencia, gel abundante y presión mínima; explorar en eje corto siguiendo el nervio proximal y distalmente (técnica de rastreo), con imágenes longitudinales de los segmentos anormales. Documentar niveles anatómicos exactos, medidas con método reproducible y comparación contralateral cuando aporte valor. Posición prona o lateral según tolerancia. Identificar el nervio en la región glútea profunda, próximo a la tuberosidad isquiática y profundo al glúteo mayor; seguirlo distalmente por el muslo posterior hasta la bifurcación tibial/fibular cuando sea accesible. Explorar el punto de máxima sensibilidad y el trayecto relacionado con piriforme/rotadores cortos, isquion, cicatrices o prótesis. Registrar segmentos no visualizados por profundidad o constitución.",
+        "placeholder": "Lateralidad, motivo, distribución de síntomas, antecedentes de trauma/cirugía y electrodiagnóstico [ ]. Transductor lineal alta frecuencia; menor frecuencia/convexo si profundidad lo exige; gel abundante y presión mínima. Posición prona o lateral según tolerancia. Rastreo en eje corto desde región glútea profunda/subglútea, próximo a tuberosidad isquiática y profundo al glúteo mayor, por muslo posterior hasta bifurcación tibial/fibular si accesible; longitudinal en segmentos anormales. Registrar niveles anatómicos, método reproducible de medida y comparación contralateral cuando aporte. Explorar punto de sensibilidad y relación con piriforme/rotadores cortos, isquion, isquiotibiales, cicatrices o prótesis. Anotar segmentos no visualizados por profundidad.",
         "order": 0
       },
       {
@@ -3869,7 +3869,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nervio ciático por lado y segmento: visualización/continuidad [ ], calibre y área transversal solo en nivel anatómico reproducible [ ] mm², ecogenicidad y patrón fascicular [ ], engrosamiento, aplanamiento, hiperemia persistente, discontinuidad, neuroma o desplazamiento [ ]. Relación con piriforme/rotadores cortos, tuberosidad isquiática, tendones isquiotibiales, masas, colecciones, cicatriz o material quirúrgico [ ]. Bifurcación y ramas tibial/fibular visibles [ ]. Comparación contralateral [ ]. Limitaciones por profundidad [ ].",
+        "placeholder": "Nervio ciático por lado/segmento: visualización y continuidad [ ], calibre/CSA solo en nivel anatómico reproducible [ ] mm², ecogenicidad/fascículos [ ], engrosamiento, aplanamiento, hiperemia persistente, discontinuidad, neuroma o desplazamiento [ ]. Relación con piriforme/rotadores cortos, tuberosidad isquiática, tendones isquiotibiales, masa/colección/cicatriz/material quirúrgico [ ]. Bifurcación y ramas visibles [ ]. Comparación contralateral [ ]. Limitaciones por profundidad [ ].",
         "order": 1
       },
       {
@@ -3877,7 +3877,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Estudio [sin alteración ecográfica visible / con alteración focal] del nervio ciático en [lado, nivel y extensión], caracterizada por [ ]. Causa extrínseca identificable [ ]. Segmentos no evaluables [ ]. La ecografía no excluye neuropatía si la morfología es normal.",
+        "placeholder": "Estudio [sin alteración ecográfica visible / con alteración focal] del nervio ciático en [lado, nivel y extensión], caracterizada por [ ]. Causa extrínseca [ ]. Segmentos no evaluables [ ]. La ecografía no excluye neuropatía si la morfología visible es normal y no evalúa adecuadamente el trayecto intrapélvico/raíces.",
         "order": 2
       },
       {
@@ -3885,14 +3885,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con distribución clínica y electrodiagnóstico. Si se sospecha lesión intrapélvica, plexopatía lumbosacra, radiculopatía, lesión profunda no accesible o masa, considerar RM/neurografía por RM según contexto. No atribuir síntomas al síndrome piriforme por proximidad anatómica aislada.",
+        "placeholder": "Correlacionar con distribución clínica y electrodiagnóstico. Si sospecha lesión intrapélvica, plexopatía lumbosacra, radiculopatía, masa profunda o segmento no accesible, considerar RM/neurografía por RM. No atribuir síntomas a síndrome piriforme por proximidad anatómica aislada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Neuromuscular del Nervio Fibular (Peroneo) Común",
