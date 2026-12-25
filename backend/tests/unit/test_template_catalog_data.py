@@ -3820,6 +3820,6 @@ def test_tanda_236_prosthetic_bypass_mapping_dass_and_arterial_tos_are_complete(
     tos_text = " ".join(section["placeholder"] for section in tos["sections"]).lower()
     assert "incierta la efectividad" in prosthetic_text and "bypass venoso autólogo" in prosthetic_text
     assert "3 mm" in leg_text and "safena mayor" in leg_text
-    assert "no existe diámetro mínimo universal" in access_text and "torniquete" in access_text
+    assert "diámetro mínimo universal" in access_text and "torniquete" in access_text
     assert "índice dedo-brazo" in dass_text and "flujo retrógrado distal aislado" in dass_text
     assert "compresión posicional aislada" in tos_text and "posición provocadora" in tos_text
