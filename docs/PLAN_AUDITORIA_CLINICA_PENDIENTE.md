@@ -847,3 +847,16 @@ Se añadió `docs/AUDITORIA_DUPLICADOS_PLANTILLAS.md` con la primera comparació
 - Se vaciaron los objetos `defaults` de las cinco entradas existentes revisadas. Las seis filas (incluida la nueva) permanecen pendientes de validación clínica final; **0 aprobadas para liberación**.
 - Fuentes: ACR Renovascular Hypertension Update 2026 (https://acsearch.acr.org/docs/69374/Narrative/); ACR Imaging of Mesenteric Ischemia (https://acsearch.acr.org/docs/70909/Narrative/); ACR Chronic Hip Pain (https://acsearch.acr.org/docs/69425/Narrative/); ACR Thoracic Venous Occlusions/SVC Syndrome (https://acsearch.acr.org/docs/3196043/Narrative/); ACR Nonthrombotic Iliac Vein Lesion (https://acsearch.acr.org/docs/3197174/Narrative/); ACR Lower Extremity Chronic Venous Disease (https://acsearch.acr.org/docs/69507/Narrative/); AASLD Vascular Liver Disorders/PVT guidance (https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/hep.31646).
 - No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
+
+
+### Tanda 216 — RM pélvica ginecológica (2026-12-25)
+- Segunda pasada acumulada: **306/430**; pendientes **124/430**. MR: **70/88** revisadas; 18 pendientes.
+- Endometriosis: eliminado `defaults`; estructura por compartimentos según consenso ESUR 2025, incluyendo uréteres/riñones, lesiones intestinales (longitud, espesor, distancia anal), pared abdominal y límites para enfermedad superficial. dPEI opcional si se aplica de forma completa.
+- Leiomiomas/adenomiosis: eliminado `defaults`; gadolinio no universal, descripción integrada de signos directos/indirectos de adenomiosis y cautela con zona de unión aislada; FIGO leiomioma solo si asignable.
+- Cáncer cervical: eliminado `defaults`; se separan estadificación inicial y respuesta postratamiento en la indicación/campos; se describe extensión cT/cN por imagen sin presentar RM como estadificación sistémica completa.
+- Cáncer endometrial: eliminado `defaults`; se adapta a FIGO 2023 y se impide inferir LVSI, subtipo, grado o perfil molecular por RM. La plantilla comunica extensión anatómica y reserva estadio completo para correlación clinicopatológica.
+- Masa anexial O-RADS MRI: eliminado `defaults`; se corrige la regla demasiado restrictiva de no asignar score sin DCE: existe algoritmo no-DCE, con menor precisión, si se cumple adquisición técnica poscontraste apropiada. Se exige identificar algoritmo, estado menopáusico y caracterización por lesión.
+- Agrupaciones: las cinco plantillas corresponden a preguntas clínicas diferenciadas y se mantienen separadas. No se creó una plantilla nueva en esta tanda: no se detectó una agrupación adicional que justificara aumentar el catálogo.
+- Las cinco entradas quedan pendientes de validación clínica final; **0 aprobadas para liberación**.
+- Fuentes: ESUR endometriosis consensus 2025 (https://link.springer.com/article/10.1007/s00330-025-11611-3); FIGO 2023 endometrial cancer staging (https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588/); ESGO/ESTRO/ESP cervical cancer guideline update 2023 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10247855/); ACR O-RADS MRI governing concepts/revised 2024 (https://cs.acr.org/-/media/ACR/Files/RADS/O-RADS/O-RADS-MR-Governing-Concepts-only-2024.pdf); FIGO fibroids MRI recommendations (https://www.figofibroids.org/mri).
+- No se modificaron migraciones, base de datos ni backend ajeno al catálogo.
