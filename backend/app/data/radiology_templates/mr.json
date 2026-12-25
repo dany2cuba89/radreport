@@ -3217,7 +3217,7 @@
       },
       "Hallazgos": {
         "required": true,
-        "text": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ]. Registrar VENC, FC, corrección de fondo/aliasing y flujos netos/anterógrados/retrógrados por vaso; volumen y fracción regurgitante si aplicable. Explicitar método y limitaciones de Qp/Qs. No calcular Qp/Qs si no se adquirieron mediciones de flujo técnicamente válidas o si existen discrepancias/artefactos no corregibles."
+        "text": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ]. Registrar VENC, FC, corrección de fondo/aliasing y flujos netos/anterógrados/retrógrados por vaso; volumen y fracción regurgitante si aplicable. Explicitar método y limitaciones de Qp/Qs. No calcular Qp/Qs si no se adquirieron mediciones de flujo técnicamente válidas o si existen discrepancias/artefactos no corregibles. No calcular Qp/Qs cuando no haya mediciones válidas de flujo por contraste de fase."
       },
       "Impresión Diagnóstica": {
         "required": true,
@@ -3242,7 +3242,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ]. Registrar VENC, FC, corrección de fondo/aliasing y flujos netos/anterógrados/retrógrados por vaso; volumen y fracción regurgitante si aplicable. Explicitar método y limitaciones de Qp/Qs. No calcular Qp/Qs si no se adquirieron mediciones de flujo técnicamente válidas o si existen discrepancias/artefactos no corregibles.",
+        "placeholder": "Situs/conexiones [ ]. Retorno venoso [ ]. Grandes vasos/ramas pulmonares [ ]. Reparación/conductos/shunts [ ]. VI/VD: volúmenes indexados, FE [ ]. Flujos aórtico/pulmonar [ ], Qp/Qs [ ], regurgitación [ ], distribución pulmonar [ ]. Estenosis/colaterales [ ]. Calidad y limitaciones por flujo [ ]. Registrar VENC, FC, corrección de fondo/aliasing y flujos netos/anterógrados/retrógrados por vaso; volumen y fracción regurgitante si aplicable. Explicitar método y limitaciones de Qp/Qs. No calcular Qp/Qs si no se adquirieron mediciones de flujo técnicamente válidas o si existen discrepancias/artefactos no corregibles. No calcular Qp/Qs cuando no haya mediciones válidas de flujo por contraste de fase.",
         "order": 1
       },
       {
