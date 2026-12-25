@@ -514,12 +514,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Abdomen - Colono-TAC (Colonoscopía Virtual)",
+    "name": "Colono-TC (Colonoscopia Virtual)",
     "modality": "CT",
     "id": "6d2a5247-290e-4dfb-97d1-ce7d36050eb2",
     "body_part": "COLON",
     "version": "1.0",
-    "description": "Plantilla estándar para TAC de Abdomen - Colono-TAC (Colonoscopía Virtual)",
+    "description": "TC con preparación e insuflación colónica para detección de pólipos y masas; la valoración depende de limpieza, distensión y segmentos evaluables. Hallazgos extracolónicos se describen por separado.",
     "defaults": {},
     "sections": [
       {
@@ -527,7 +527,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Colono-TAC (colonoscopía virtual) con preparación intestinal de bajo residuo, insuflación de CO2 o aire mediante sonda rectal, adquisición en decúbito supino y prono en inspiración, cortes de 0,6-1 mm y reconstrucciones 2D MPR y 3D de sumersión virtual. Sin contraste intravenoso; contraste opcional para valorar realce mural.",
+        "placeholder": "Preparación intestinal [adecuada/limitada]; marcaje fecal [ ]; insuflación [CO2/aire] y tolerancia [ ]; adquisiciones supino/prono/decúbito [realizadas]; contraste IV [sí/no e indicación]; espesor/reconstrucciones 2D y 3D [ ]; segmentos colónicos distendidos y evaluables [ ]; segmentos colapsados/no preparados [ ].",
         "order": 0
       },
       {
@@ -535,7 +535,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Distensión colónica adecuada en todos los segmentos. [Pólipo sésil o pediculado de ... mm en colon ascendente, transverso, descendente o sigmoides / engrosamiento mural / estenosis / diverticulosis]. No se identifica masa vegetante ni invasión extracolónica. Apéndice y ciego sin alteraciones; válvula ileocecal competente. No adenopatías regionales patológicas ni líquido libre. Reconstrucciones 3D confirman la lesión ...; se distingue [heces residuales / bulbo ileal / válvula] como causa de pseudolesión. [C-RADS ...].",
+        "placeholder": "Por segmento (recto, sigmoide, descendente, transverso, ascendente, ciego): distensión y limpieza [ ]; pólipos [morfología, número, tamaño, segmento]; masa/estenosis [ ]; divertículos [ ]; lesiones planas [ ]; válvula ileocecal/apéndice solo si visualizados [ ]; clasificación C-RADS según versión vigente y calidad técnica [ ]; hallazgos extracolónicos relevantes [ ]. No declarar ausencia de pólipos en segmentos no evaluables.",
         "order": 1
       },
       {
@@ -543,7 +543,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[Colono-TAC sin pólipos ni masas (C-RADS C1) / Pólipo ... de ... mm (C-RADS C2-C3), se recomienda colonoscopía óptica / Carcinoma de colon ... con estenosis (C-RADS C4)].",
+        "placeholder": "Hallazgo colónico principal [ ]; C-RADS [categoría y modificador] con justificación [ ]; limitaciones por segmento [ ]; hallazgos extracolónicos [ ].",
         "order": 2
       },
       {
@@ -551,14 +551,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Sugerir colonoscopia óptica u otra evaluación solo según tamaño, número, categoría C-RADS, calidad del estudio y contexto clínico. No asignar C-RADS C1 a un estudio técnicamente inadecuado ni generar intervalos automáticos.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -802,12 +802,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Cráneo Simple",
+    "name": "TC de Cráneo sin Contraste",
     "modality": "CT",
     "id": "cf8d1d77-42b2-4917-ac71-f12888030d39",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Tomografía axial computada de cráneo sin contraste",
+    "description": "Tomografía de cráneo sin contraste IV para evaluación de indicación aguda o no aguda; los hallazgos normales no se precargan.",
     "defaults": {},
     "sections": [
       {
@@ -815,7 +815,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de cráneo simple sin contraste intravenoso, cortes axiales de 0,625-1,25 mm desde foramen magno hasta vértice, reconstrucciones coronales, sagitales, MIP y 3D; ventana de parénquima cerebral, hueso y hematoma. Se registra el uso de protocolo de trauma o ictus si aplica.",
+        "placeholder": "TC de cráneo sin contraste IV; indicación/protocolo [trauma/ictus/cefalea/otro]; cobertura desde foramen magno hasta vértex; espesor y reconstrucciones [ ]; ventanas de parénquima y hueso [ ]; artefactos/movimiento [ ].",
         "order": 0
       },
       {
@@ -823,7 +823,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Parénquima cerebral de densidad homogénea, sin lesión hipodensa ni hiperdensa aguda. Ganglios basales, tálamos, tronco y cerebelo simétricos. Sistema ventricular de tamaño normal, línea media centrada, cisternas basales permeables. No hemorragia subaracnoidea, subdural, epidural ni intraparenquimatosa. Hueso calvarial sin fractura ni lisis; senos paranasales aireados; celdas mastoideas neumatizadas. No neumoencéfalo. Partes blandas del cuero cabelludo sin hematoma.",
+        "placeholder": "Parénquima supratentorial [densidad, diferenciación gris-blanca, edema, lesión focal]; ganglios basales/tálamos [ ]; fosa posterior [ ]; hemorragia [compartimento/localización]; efecto de masa y línea media [ ]; sistema ventricular y cisternas [ ]; infarto temprano/signos vasculares hiperdensos [ ]; calota/base [ ]; senos paranasales y mastoides [solo si incluidos]; tejidos extracraneales [ ]; limitaciones [ ].",
         "order": 1
       },
       {
@@ -831,7 +831,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de cráneo simple sin hallazgos agudos / sin hemorragia intracraneana ni fractura / infarto ... / hematoma ...]. [ASPECTS ... si ictus / Categoría de Marshall si trauma].",
+        "placeholder": "Hallazgo agudo principal [ ]; hemorragia/infarto/efecto de masa/fractura [ ]; hallazgos crónicos relevantes [ ]; limitaciones [ ]. Si no se identifica hallazgo agudo, usar una conclusión negativa solo tras revisar y completar los campos.",
         "order": 2
       },
       {
@@ -839,14 +839,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Ante sospecha persistente de ictus temprano, lesión vascular, infección o lesión no visible en TC simple, sugerir estudio adicional según protocolo y urgencia clínica. No incluir ASPECTS ni escalas de trauma si no fueron calculadas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -946,12 +946,12 @@
     "content_source": "content_v2"
   },
   {
-    "name": "TAC de Macizo Facial / Órbitas",
+    "name": "TC de Macizo Facial y/o Órbitas",
     "modality": "CT",
     "id": "39006ba9-430a-4231-bf07-73255a8b3ab9",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "TAC de cara, senos paranasales u órbitas",
+    "description": "TC de macizo facial, órbitas o ambos según solicitud; el informe delimita el territorio adquirido y no precarga hallazgos normales de órbitas o senos.",
     "defaults": {},
     "sections": [
       {
@@ -959,7 +959,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "TAC de macizo facial y órbitas sin contraste, cortes axiales de 0,6-1 mm, reconstrucciones coronales, sagitales y 3D VR; ventana ósea y de partes blandas. Se cubre desde la frente hasta el mentón incluyendo senos paranasales y ambas órbitas. No se administra contraste intravenoso.",
+        "placeholder": "Territorio [macizo facial/órbitas/ambos]; contraste IV [sí/no e indicación]; cortes finos y reconstrucciones multiplanares [ ]; ventanas ósea y de partes blandas [ ]; cobertura [ ]; artefactos/limitaciones [ ].",
         "order": 0
       },
       {
@@ -967,7 +967,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Macizo facial: [fractura de pared medial o inferior de órbita derecha con herniación de grasa / fractura de arco cigomático / fractura Le Fort I / fractura nasoorbitoetmoidal]. Órbitas: globos oculares simétricos, posición normal [enoftalmos o exoftalmos ... mm], músculos rectos y nervio óptico de aspecto conservado; grasa retroorbitaria sin hematoma [o hematoma subperióstico ...]. Senos maxilares y etmoidales con [hemoseno / velamiento mucoso]. Conducto infraorbitario [sin compromiso / fracturado]. Septum nasal desviado. No cuerpo extraño intraocular ni neumoencéfalo.",
+        "placeholder": "Huesos faciales por región [frontal, nasales, maxilares, cigomas, paredes orbitarias, mandíbula]; fractura [sitio, desplazamiento, conminución]; órbitas: globo [ ], músculos extraoculares [ ], nervio óptico [ ], grasa intra/extraconal [ ], hematoma [ ]; seno/hemoseno [solo si incluido]; conductos/forámenes [ ]; cuerpo extraño [ ]; tejidos blandos [ ]; limitaciones [ ]. No declarar normales estructuras fuera del campo.",
         "order": 1
       },
       {
@@ -975,7 +975,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "[TAC de macizo facial y órbitas sin fractura aguda / fractura orbitaria de pared ... con atrapamiento muscular / fractura cigomática / velamiento sinusal traumático]. [Clasificación de NOE, Le Fort o blow-out].",
+        "placeholder": "Fracturas y lesiones faciales/orbitarias [ ]; compromiso de contenido orbitario [ ]; complicaciones [ ]; limitaciones [ ]. Clasificación Le Fort/NOE solo si se cumplen los criterios anatómicos y se especifica.",
         "order": 2
       },
       {
@@ -983,14 +983,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos; sugerir estudio complementario o valoración especializada únicamente cuando esté justificado y conforme al protocolo institucional.",
+        "placeholder": "Correlacionar con exploración oftalmológica/maxilofacial. Sugerir valoración urgente solo ante hallazgos que la justifiquen (p. ej., atrapamiento, lesión del globo, hematoma orbitario con compromiso); no añadir recomendaciones automáticas.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
