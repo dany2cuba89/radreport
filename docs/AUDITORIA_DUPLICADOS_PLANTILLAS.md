@@ -359,3 +359,12 @@ Los cinco protocolos CT abdominales revisados no son duplicados: (1) CT sin cont
 - **Cadera adulta vs DDH infantil:** conservar separadas por anatomía en desarrollo, morfología acetabular Graf y estabilidad dinámica neonatal frente a patología musculotendinosa/bursal/neuromuscular adulta.
 - **Nervio ciático en ecografía adulta de cadera:** se corrige la restricción previa. El parámetro AIUM MSK contempla su evaluación en región posterior; la plantilla la permite si indicada, sin atribuirle capacidad para excluir patología intrapélvica.
 - No se identifican divisiones adicionales ni duplicados que justifiquen incrementar el catálogo.
+
+
+## Triage de agrupaciones y duplicados — Tanda 222
+
+- **Ecocardiograma fetal estructural vs fetal para arritmia/hemodinamia:** conservar separados: anatomía segmentaria estructural frente a ritmo/hemodinámica fetal y monitorización dirigida.
+- **TEE diagnóstico 2D vs TEE 3D para planificación estructural:** conservar separados. El segundo requiere volúmenes 3D, reconstrucción multiplanar/en-face, mediciones específicas de anatomía diana y evaluación de candidatura a dispositivo; no es simplemente un TEE diagnóstico con una secuencia adicional ocasional.
+- **TTE completo adulto vs eco estrés con ejercicio:** conservar separados por condiciones fisiológicas, adquisición seriada bajo carga, criterios de respuesta/isquemia y requisitos temporales de imagen.
+- **Eco estrés ejercicio vs farmacológico:** conservar separados; el agente/estímulo, protocolo, monitorización, etapas y criterios de interpretación difieren.
+- No se identifican divisiones adicionales justificadas ni duplicados entre estas cinco plantillas.
