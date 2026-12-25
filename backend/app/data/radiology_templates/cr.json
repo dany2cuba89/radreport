@@ -5070,12 +5070,12 @@
     "content_source": "export_fallback"
   },
   {
-    "name": "Vertebroplastia o Cifoplastia Percutánea",
+    "name": "Vertebroplastia Percutánea",
     "modality": "CR",
     "id": "14bfec3a-c0c6-4265-b878-571b09ca8784",
     "body_part": "INTERVENCIONISMO",
     "version": "1.0",
-    "description": "Aumento vertebral percutáneo con cemento bajo guía fluoroscópica o por TC.",
+    "description": "Inyección percutánea de cemento óseo en cuerpo vertebral bajo guía fluoroscópica o por TC, sin balón de expansión.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -5100,7 +5100,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s) y cánula(s) [ ]; balón de cifoplastia [sí/no, presión/volumen si registrado]; cemento [tipo/viscosidad/volumen por nivel].",
+        "placeholder": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s)/cánula(s) [ ]; cemento [tipo/viscosidad/volumen por nivel]. No se utiliza balón de cifoplastia.",
         "order": 0
       },
       {
@@ -5108,7 +5108,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Morfología y altura vertebral tratada; posición de las cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones.",
+        "placeholder": "Morfología y altura vertebral tratada; posición de cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones.",
         "order": 1
       },
       {
@@ -5116,7 +5116,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Vertebroplastia/cifoplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ].",
+        "placeholder": "Vertebroplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ].",
         "order": 2
       },
       {
@@ -5124,14 +5124,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilancia clínica neurológica y del dolor; instrucciones postprocedimiento según protocolo local. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente.",
+        "placeholder": "Vigilancia clínica y cuidados postprocedimiento según protocolo institucional. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -5713,10 +5713,10 @@
         "order": 3
       }
     ],
-    "is_active": true,
+    "is_active": false,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
     "content_source": "export_fallback"
   },
   {
@@ -10780,12 +10780,12 @@
     "content_source": "curated_clinical_audit"
   },
   {
-    "name": "Nefrostomía Percutánea (Colocación o Recambio)",
+    "name": "Colocación de Nefrostomía Percutánea",
     "modality": "CR",
     "id": "e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f",
     "body_part": "RIÑÓN Y SISTEMA COLECTOR",
     "version": "1.0",
-    "description": "Descompresión percutánea del sistema colector renal mediante colocación o recambio de catéter de nefrostomía; diferente de drenaje de absceso y de pielografía diagnóstica aislada.",
+    "description": "Acceso percutáneo inicial al sistema colector renal y colocación de catéter de nefrostomía para drenaje; distinto del recambio de un catéter ya establecido.",
     "defaults": {
       "Técnica": {
         "required": true,
@@ -10810,7 +10810,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], acceso [derecho/izquierdo], cáliz objetivo [ ], punción con aguja, aspiración de orina y muestra para cultivo si indicada. Opacificación con contraste/nefroma si realizada; guía y dilatación del trayecto; catéter [tipo/calibre] con extremo y asa en pelvis/cáliz. En recambio, describir catéter previo y técnica sobre guía. Registrar contraste, radiación y complicaciones.",
+        "placeholder": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], lado [derecho/izquierdo], cáliz objetivo [ ], punción y aspiración de orina [ ], muestra para cultivo si indicada; opacificación si realizada; guía, dilatación y colocación de catéter [tipo/calibre] con asa en pelvis/cáliz. Registrar contraste, radiación y complicaciones.",
         "order": 0
       },
       {
@@ -10818,7 +10818,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel y causa de obstrucción si demostrados [ ]. Cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; opacificación de pelvis/uréter y paso distal de contraste [solo si estudiado]. Volumen/aspecto de orina aspirada [ ], cultivo [ ]. Extravasación, sangrado, lesión pleural/intestinal u otras complicaciones [ ].",
+        "placeholder": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel/causa de obstrucción solo si demostrados [ ]; cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; paso distal de contraste solo si estudiado; volumen/aspecto de orina aspirada [ ]; extravasación, sangrado o lesión de estructuras vecinas [ ].",
         "order": 1
       },
       {
@@ -10826,7 +10826,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Nefrostomía percutánea [derecha/izquierda]: [colocación/recambio] técnicamente [exitoso/no completado], catéter [calibre] con extremo en [ ]. Descompresión/drenaje inicial [ ].",
+        "placeholder": "Colocación de nefrostomía percutánea [derecha/izquierda]: [exitosa/no completada], catéter [calibre] con extremo en [ ]. Drenaje inicial [ ]. Complicaciones inmediatas [ ].",
         "order": 2
       },
       {
@@ -10834,7 +10834,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Vigilar débito urinario, hematuria, fiebre, dolor y permeabilidad; cuidados, lavados y recambios según protocolo institucional y equipo de urología/radiología intervencionista. No fijar una fecha universal de retirada ni inferir resolución de la causa obstructiva.",
+        "placeholder": "Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados y lavados según protocolo institucional. No fijar fecha universal de retirada ni inferir resolución de la causa obstructiva.",
         "order": 3
       }
     ],
@@ -10965,6 +10965,136 @@
         "required": false,
         "default_text": "",
         "placeholder": "Cuidados y débito del catéter según protocolo local y equipo hepatobiliar; plan de control, colecistografía, recambio o retirada individualizado tras evolución clínica. No asumir permeabilidad del cístico ni indicar retirada automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "curated_clinical_audit"
+  },
+  {
+    "name": "Cifoplastia con Balón Percutánea",
+    "modality": "CR",
+    "id": "f4b5c6d7-e8f9-4012-ab34-567890abcdef",
+    "body_part": "INTERVENCIONISMO",
+    "version": "1.0",
+    "description": "Aumento vertebral percutáneo con creación de cavidad mediante balón antes de la cementación; procedimiento distinto de vertebroplastia sin balón.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja(s) y cánula(s) [ ]; balón de cifoplastia [sí/no, presión/volumen si registrado]; cemento [tipo/viscosidad/volumen por nivel]."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Morfología y altura vertebral tratada; posición de las cánulas; distribución del cemento en cuerpo vertebral; extensión a pedículos [ ]; fuga de cemento [disco/venosa/epidural/paravertebral/foramen] y relación con estructuras neurales; niveles adyacentes y limitaciones."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Vertebroplastia/cifoplastia en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Distribución del cemento [ ]. Fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilancia clínica neurológica y del dolor; instrucciones postprocedimiento según protocolo local. Correlacionar con clínica y etiología de fractura; no recomendar nueva cementación ni tratamiento oncológico automáticamente."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Nivel(es) vertebral(es) [ ]; abordaje [unipedicular/bipedicular]; guía [fluoroscopia/TC/combinada]; anestesia/sedación [ ]; aguja/cánula [ ]; balón [fabricante/modelo si relevante, volumen y presión máximos registrados]; altura/cavidad obtenida [ ]; cemento [tipo/viscosidad/volumen por nivel].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Morfología y altura vertebral antes/después si medida; posición de cánulas y balón; expansión y retirada del balón; distribución del cemento en cavidad; fuga [disco/venosa/epidural/paravertebral/foramen]; relación con estructuras neurales; niveles adyacentes y limitaciones.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Cifoplastia con balón en [niveles]: [técnicamente satisfactoria/parcial/no completada]. Cavidad/expansión [ ]; distribución del cemento [ ]; fuga extraósea [ausente/presente, localización]. Complicaciones inmediatas [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Vigilancia clínica y cuidados postprocedimiento según protocolo institucional. No inferir restauración anatómica completa ni recomendar tratamiento adicional automáticamente.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "export_fallback"
+  },
+  {
+    "name": "Recambio de Catéter de Nefrostomía Percutánea",
+    "modality": "CR",
+    "id": "a5c7e9f1-2345-4b67-8c90-d1e2f3a4b5c6",
+    "body_part": "RIÑÓN Y SISTEMA COLECTOR",
+    "version": "1.0",
+    "description": "Intercambio de un catéter de nefrostomía previamente establecido, habitualmente sobre guía; no es la colocación inicial de un acceso nuevo.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Con guía ecográfica identificar riñón, sistema colector y trayecto seguro; posición [prono/oblicua/decúbito], acceso [derecho/izquierdo], cáliz objetivo [ ], punción con aguja, aspiración de orina y muestra para cultivo si indicada. Opacificación con contraste/nefroma si realizada; guía y dilatación del trayecto; catéter [tipo/calibre] con extremo y asa en pelvis/cáliz. En recambio, describir catéter previo y técnica sobre guía. Registrar contraste, radiación y complicaciones."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Dilatación del sistema colector [grado/segmentos], contenido [orina/pus/coágulos], nivel y causa de obstrucción si demostrados [ ]. Cáliz de acceso [ ]; trayecto y posición final del catéter [ ]; opacificación de pelvis/uréter y paso distal de contraste [solo si estudiado]. Volumen/aspecto de orina aspirada [ ], cultivo [ ]. Extravasación, sangrado, lesión pleural/intestinal u otras complicaciones [ ]."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Nefrostomía percutánea [derecha/izquierda]: [colocación/recambio] técnicamente [exitoso/no completado], catéter [calibre] con extremo en [ ]. Descompresión/drenaje inicial [ ]."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Vigilar débito urinario, hematuria, fiebre, dolor y permeabilidad; cuidados, lavados y recambios según protocolo institucional y equipo de urología/radiología intervencionista. No fijar una fecha universal de retirada ni inferir resolución de la causa obstructiva."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Indicación del recambio [disfunción/obstrucción/desplazamiento/recambio programado/otro]; lado [ ]; fecha y tipo/calibre del catéter previo [ ]; guía fluoroscópica [ ]; opacificación del sistema colector si realizada; retirada sobre guía y colocación de nuevo catéter [tipo/calibre]; posición del asa; contraste, radiación y complicaciones.",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Catéter previo [posición/estado/permeabilidad]; sistema colector [grado de dilatación/contenido]; trayecto existente [ ]; paso de contraste a uréter/vejiga solo si evaluado; posición final del nuevo catéter [ ]; extravasación, sangrado o lesión [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Recambio de nefrostomía [derecha/izquierda]: [exitoso/no completado], nuevo catéter [tipo/calibre] con asa en [ ]. Permeabilidad inicial [ ]. Complicaciones inmediatas [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Vigilar débito, hematuria, fiebre, dolor y permeabilidad; cuidados y calendario de recambio según indicación clínica y protocolo institucional, sin intervalo universal.",
         "order": 3
       }
     ],
