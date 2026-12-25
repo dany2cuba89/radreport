@@ -929,14 +929,14 @@
     "id": "01c43271-0f58-49cd-bf9e-c5cc17600e79",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Mamaria - BAAF / BAGB Guiada (Biopsia / Marcaje)",
+    "description": "Procedimiento mamario percutáneo guiado por ecografía: BAAF, BAGB/core, biopsia asistida por vacío y/o colocación de marcador/localizador tisular según indicación. La técnica, muestras y dispositivo deben corresponder al procedimiento realmente realizado.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lesión diana [lado, cuadrante/reloj, distancia al pezón, profundidad, dimensiones]; tipo de biopsia [core/vacuum/otra]; guía ecográfica; anestesia local; número de pases y calibre; clip [tipo/posición] si colocado; imágenes de aguja en lesión.",
+        "placeholder": "Indicación y BI-RADS/lesión diana [ ]; lateralidad, cuadrante/reloj, distancia al pezón, profundidad y dimensiones [ ]; correlación con mamografía/RM [ ]. Consentimiento, alergias/riesgos, time-out y verificación de lado/sitio [ ]. Procedimiento [BAAF / core / vacuum-assisted / colocación de clip / otro]; guía ecográfica; asepsia/antisepsia, anestesia local [tipo/volumen], incisión [si], calibre y dispositivo, abordaje [ ], número de pases/muestras [ ]. Clip [tipo/forma y posición] si colocado. Documentar operador, tolerancia y limitaciones.",
         "order": 0
       },
       {
@@ -944,7 +944,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Confirmación de posición de aguja; número de cilindros y aspecto macroscópico; clip y localización final si colocado; hematoma/hemorragia o reacción vasovagal. Neumotórax no es hallazgo rutinario y solo se registra si ocurrió en una lesión muy posterior con extensión pleural.",
+        "placeholder": "Confirmación ecográfica de aguja dentro de lesión diana [ ]; número de cilindros/aspirados y adecuación macroscópica [ ]; imagen de muestras [si realizada]; marcador [tipo/posición y relación con lesión] si colocado; mamografía postprocedimiento [si realizada]. Complicaciones [hematoma/hemorragia/dolor/reacción vasovagal/otras] y manejo [ ]. Neumotórax solo si ocurrió, en lesión posterior con extensión pleural.",
         "order": 1
       },
       {
@@ -952,7 +952,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Biopsia mamaria guiada por US: [muestra obtenida / procedimiento parcial/no completado]; clip [colocado/no colocado]; complicaciones [ ].",
+        "placeholder": "Procedimiento [BAAF/BAGB/vacuum/clip] guiado por ecografía [completado/parcial/no completado]; muestra obtenida [ ]; clip [colocado/no colocado, tipo/posición]; complicaciones [ ]. No emitir diagnóstico histológico ni benignidad por aspecto macroscópico.",
         "order": 2
       },
       {
@@ -960,32 +960,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Enviar muestras a anatomía patológica; documentar concordancia radiológico-patológica y plan de manejo tras resultado. No presuponer benignidad ni indicar cirugía/seguimiento antes de correlación.",
+        "placeholder": "Enviar muestras a anatomía patológica/citología según procedimiento; documentar concordancia radiológico-patológica tras resultado. Si discordante o muestra no diagnóstica, revisión multidisciplinaria y nueva toma/exéresis según caso. Documentar cuidados posprocedimiento y comunicación; no presuponer benignidad ni indicar cirugía antes de correlación.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Lesión diana [lado, cuadrante/reloj, distancia al pezón, profundidad, dimensiones]; tipo de biopsia [core/vacuum/otra]; guía ecográfica; anestesia local; número de pases y calibre; clip [tipo/posición] si colocado; imágenes de aguja en lesión."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Confirmación de posición de aguja; número de cilindros y aspecto macroscópico; clip y localización final si colocado; hematoma/hemorragia o reacción vasovagal. Neumotórax no es hallazgo rutinario y solo se registra si ocurrió en una lesión muy posterior con extensión pleural."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Biopsia mamaria guiada por US: [muestra obtenida / procedimiento parcial/no completado]; clip [colocado/no colocado]; complicaciones [ ]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Enviar muestras a anatomía patológica; documentar concordancia radiológico-patológica y plan de manejo tras resultado. No presuponer benignidad ni indicar cirugía/seguimiento antes de correlación."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Mamaria Postquirúrgica / Post-Radioterapia",
@@ -1000,7 +983,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Antecedentes de cirugía/radioterapia [tipo/fecha/lado]; localización de cicatriz/lecho quirúrgico [ ]; región sintomática/marcador [ ]; transductor de alta frecuencia; comparación con mamografía/RM/US previos.",
+        "placeholder": "Antecedentes de cirugía/radioterapia [tipo/fecha/lado], tipo de tumor y tratamiento [si conocido], cicatriz/lecho [ ]; síntoma/marcador [ ]; transductor alta frecuencia; alcance dirigido o survey [ ]; comparación con mamografía/RM/US [fechas]. Axila/regiones regionales [si indicadas]. Implante [presente/ausente]; integridad protésica no se evalúa con esta plantilla.",
         "order": 0
       },
       {
@@ -1008,7 +991,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Piel y tejido subcutáneo; cicatriz, distorsión y fibrosis; colección/seroma/hematoma [localización, dimensiones]; lesión focal en lecho [morfología, orientación, márgenes, vascularidad]; ganglios regionales. No evaluar integridad de implante en este protocolo.",
+        "placeholder": "Piel/tejido subcutáneo [ ]; cicatriz/distorsión/fibrosis [ ]; lecho quirúrgico [localización]; seroma/hematoma/necrosis grasa [dimensiones, pared, contenido, vascularidad]; lesión focal [morfología BI-RADS, orientación, márgenes, vascularidad, relación con cicatriz]; cambios cutáneos/ductales [ ]; ganglios regionales [morfología]. Comparación temporal [ ]. No atribuir automáticamente toda lesión a cicatriz ni confundir este protocolo con evaluación de integridad de implantes.",
         "order": 1
       },
       {
@@ -1016,7 +999,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía mamaria postratamiento: [cambios esperables / colección / lesión focal sospechosa / estudio limitado].",
+        "placeholder": "Cambios postratamiento [esperables/colección/necrosis grasa/lesión focal sospechosa/estudio limitado], sitio y medidas [ ]; correlación con imagen previa [ ]; BI-RADS US [ ] según evaluación completa y contexto de malignidad conocida. Limitaciones [ ].",
         "order": 2
       },
       {
@@ -1024,32 +1007,15 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlación con mamografía/RM según edad, indicación y tratamiento; biopsia si lesión sospechosa. No atribuir toda lesión a cicatriz ni sustituir vigilancia oncológica.",
+        "placeholder": "Correlacionar con mamografía/RM según tipo de cirugía, edad, síntomas y vigilancia oncológica. Lesión sospechosa o cambio nuevo en lecho requiere evaluación tisular/MDT según contexto; colección sintomática puede requerir manejo dirigido. No asignar benignidad solo por antecedente quirúrgico ni fijar seguimiento automático.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
-    "defaults": {
-      "Técnica": {
-        "required": true,
-        "text": "Antecedentes de cirugía/radioterapia [tipo/fecha/lado]; localización de cicatriz/lecho quirúrgico [ ]; región sintomática/marcador [ ]; transductor de alta frecuencia; comparación con mamografía/RM/US previos."
-      },
-      "Hallazgos": {
-        "required": true,
-        "text": "Piel y tejido subcutáneo; cicatriz, distorsión y fibrosis; colección/seroma/hematoma [localización, dimensiones]; lesión focal en lecho [morfología, orientación, márgenes, vascularidad]; ganglios regionales. No evaluar integridad de implante en este protocolo."
-      },
-      "Impresión Diagnóstica": {
-        "required": true,
-        "text": "Ecografía mamaria postratamiento: [cambios esperables / colección / lesión focal sospechosa / estudio limitado]."
-      },
-      "Recomendaciones": {
-        "required": false,
-        "text": "Correlación con mamografía/RM según edad, indicación y tratamiento; biopsia si lesión sospechosa. No atribuir toda lesión a cicatriz ni sustituir vigilancia oncológica."
-      }
-    }
+    "updated_at": "2026-12-25T00:00:00",
+    "defaults": {}
   },
   {
     "name": "Ecografía Mamaria Unilateral (Problema Focal, Seguimiento)",
@@ -1057,14 +1023,14 @@
     "id": "5d7ac432-ba7f-43fa-95c7-10f03d0237d7",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "Plantilla estándar para Ecografía Mamaria Unilateral (Problema Focal, Seguimiento)",
+    "description": "Ecografía mamaria unilateral dirigida a síntoma/hallazgo focal o seguimiento de lesión conocida. No equivale a survey bilateral completo; correlacionar con mamografía y antecedentes para asignar BI-RADS final.",
     "sections": [
       {
         "id": "technique",
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía unilateral de mama [derecha/izquierda] dirigida al hallazgo descrito en mamografía o estudio previo: sonda lineal 12-18 MHz, paciente en decúbito supino u oblicuo, se localiza el nódulo según reloj y distancia al pezón, se realizan cortes ortogonales, medición de [ ] diámetros y comparación directa con el estudio de [fecha].",
+        "placeholder": "Ecografía unilateral [derecha/izquierda], indicación y región [ ]; dirigida a hallazgo mamográfico/palpable/previo [ ]; transductor lineal alta frecuencia; paciente/posición [ ]; localizar por reloj/cuadrante, distancia al pezón y profundidad; planos ortogonales; comparación con estudios previos [fecha]. Precisar si evaluación axilar/retroareolar fue incluida.",
         "order": 0
       },
       {
@@ -1072,7 +1038,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Nódulo localizado en posición horaria [ ] a [ ] cm del pezón, profundidad [ ], de [ ] x [ ] x [ ] mm, anteriormente de [ ] mm; ecotextura [hipoecoica/isoecoica], margen [ ], orientación [paralela], eco [ ], sombra [ ] y vascularidad [ ]. Se observa [cambio]. Piel y región retroareolar [ ]; axila homolateral [ ].",
+        "placeholder": "Hallazgo [masa/quiste/alteración ductal/distorsión/colección/otro] en [lado, reloj/cuadrante, distancia al pezón, profundidad], dimensiones 3D [ ], forma [ ], orientación [paralela/no paralela], márgenes [ ], patrón ecogénico [ ], características posteriores [ ], calcificaciones [ ], vascularidad [ ], cambios asociados [ ]. Evolución respecto a previa [ ]. Piel/retroareolar [ ]; axila [si evaluada]. No precargar orientación o ecogenicidad como normal.",
         "order": 1
       },
       {
@@ -1080,7 +1046,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía mamaria unilateral [derecha/izquierda]: hallazgo [descripción, localización y dimensiones], comparación [ ], categoría BI-RADS [0/1/2/3/4A/4B/4C/5/6] según evaluación completa y correlación multimodal cuando corresponda.",
+        "placeholder": "Ecografía mamaria unilateral [lado]: hallazgo [descripción/localización/medidas], comparación [ ], BI-RADS US [0-6] según lexicón vigente y evaluación completa. Si el estudio focal no permite valoración final, categoría 0 y especificar qué falta.",
         "order": 2
       },
       {
@@ -1088,14 +1054,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Conducta según categoría BI-RADS, contexto clínico y protocolo local. BI-RADS 0: completar evaluación; BI-RADS 1-2: manejo habitual según riesgo; BI-RADS 3: seguimiento protocolizado; BI-RADS 4-5: diagnóstico tisular recomendado; BI-RADS 6: correlacionar con malignidad ya conocida. No convertir estas categorías en intervalos automáticos ni sustituir la correlación con mamografía y examen clínico.",
+        "placeholder": "Conducta acorde con BI-RADS y contexto: 0 completar evaluación; 1-2 manejo habitual según riesgo; 3 seguimiento protocolizado; 4-5 diagnóstico tisular; 6 malignidad ya confirmada. Integrar con mamografía y examen clínico; no convertir categorías en intervalos automáticos ni asignar categoría final sin correlación requerida.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía MSK de Muñeca",
@@ -1110,7 +1076,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Sonda lineal de alta frecuencia en superficies palmar y dorsal de muñeca; explorar compartimentos extensores I-VI, tendones flexores, articulaciones radiocarpiana/mediocarpianas, ligamentos accesibles y canal carpiano/Guyon según indicación. Maniobras dinámicas y Doppler según pregunta clínica. No incluir MCP/IP ni tendones digitales salvo extensión solicitada.",
+        "placeholder": "Sonda lineal alta frecuencia; lado/pregunta [ ]. Volar: flexores, retináculo flexor, nervio mediano/canal carpiano y túnel ulnar/Guyon según indicación. Dorsal: seis compartimentos extensores, evaluación en eje corto/largo y dinámica con flexoextensión de dedos. Radial: primer compartimento y estiloides radial; cubital: ECU/FCU y TFCC solo en porciones accesibles. Evaluar articulaciones radiocarpiana/mediocarpiana, cortical y ligamento escafolunar dorsal si indicado, con estrés cuando procede. Registrar limitaciones y maniobras.",
         "order": 0
       },
       {
@@ -1118,7 +1084,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Tendones extensores por compartimento [ ]; flexores [ ]; articulación radiocarpiana/mediocarpiana [derrame/sinovitis/erosión]; ligamentos accesibles [ ]; ganglión/masa [localización, tamaño, contenido, vascularidad y relación]; nervio mediano/cubital [solo si se realizó evaluación dirigida y mediciones apropiadas].",
+        "placeholder": "Volar: tendones flexores y deslizamiento dinámico [ ]; nervio mediano [área transversal en nivel reproducible, morfología, relación con retináculo] si se evalúa; nervio/arteria cubital en Guyon [ ]. Dorsal: compartimentos extensores I-VI [tenosinovitis/rotura/subluxación]; articulaciones/derrame/sinovitis [ ]; ligamento escafolunar dorsal [si evaluado]; ganglión/masa [localización, tamaño, contenido, vascularidad]. Documentar anisotropía, compresión y limitaciones. No afirmar normalidad de ligamentos intercarpianos no evaluables.",
         "order": 1
       },
       {
@@ -1126,7 +1092,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos musculotendinosos, articulares y de partes blandas de muñeca [ ]. Hallazgo neural [ ] solo si se realizó protocolo específico.",
+        "placeholder": "Hallazgos tendinosos, articulares y de partes blandas [ ]; ganglión/masa [ ]; hallazgo neural [solo si protocolo/mediciones apropiadas]; lado y limitaciones [ ].",
         "order": 2
       },
       {
@@ -1134,14 +1100,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No generar recomendaciones terapéuticas ni intervalos de seguimiento automáticos. Correlacionar con la indicación clínica y los hallazgos descritos.",
+        "placeholder": "Correlacionar con exploración y radiografías. Si sospecha de inestabilidad carpiana, lesión ligamentaria profunda o patología intraarticular no accesible, considerar RM/otras modalidades. Si se sospecha neuropatía, integrar clínica y electrodiagnóstico; ecografía no sustituye evaluación electrofisiológica cuando está indicada.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Cervicometría (Longitud Cervical, Prematuridad)",
@@ -1156,7 +1122,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transvaginal con vejiga vacía, consentimiento e indicación documentados; sonda endocavitaria, plano sagital medio que muestre orificios interno y externo y canal endocervical completo. Evitar presión excesiva de la sonda y contracción del segmento uterino inferior que distorsione el orificio interno. Obtener al menos tres mediciones técnicamente correctas durante observación suficiente; registrar la menor medición válida. Documentar si se realizó vía transabdominal previa y motivo de conversión, edad gestacional, gestación única/múltiple y antecedentes obstétricos relevantes.",
+        "placeholder": "Ecografía transvaginal para longitud cervical, con consentimiento, vejiga vacía e indicación; edad gestacional exacta, gestación única/múltiple, antecedentes de parto pretérmino/cirugía cervical y síntomas [ ]. Plano sagital medio que muestre orificios interno/externo y canal completo; evitar presión excesiva y contracción del segmento uterino inferior. Obtener ≥3 mediciones técnicamente válidas durante observación suficiente y registrar la menor válida; documentar embudización/dilatación y cambios dinámicos. Registrar si transabdominal fue prescreening y motivo de conversión.",
         "order": 0
       },
       {
@@ -1164,7 +1130,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Longitud cervical transvaginal [ ] mm (menor de al menos tres mediciones válidas); visualización de orificios interno/externo [adecuada/no adecuada]; canal [cerrado/embudización en T-Y-V-U], longitud del embudo [ ] mm y dilatación [ ] mm si presentes. Cambios dinámicos durante observación [ ]. Membranas [ ]. Edad gestacional [ ]; gestación [única/múltiple]; antecedente de parto pretérmino/cirugía cervical [ ]. Limitaciones [ ].",
+        "placeholder": "Longitud cervical TV [ ] mm (menor de ≥3 mediciones válidas); orificios [visibles/no]; canal [cerrado/embudización T-Y-V-U], longitud del embudo [ ] mm y dilatación [ ] mm si presentes. Membranas [ ]; cambios dinámicos [ ]; edad gestacional [ ]; gestación única/múltiple [ ]; antecedente de parto pretérmino/cirugía cervical [ ]; síntomas [ ]; limitaciones [ ]. Diferenciar longitud cervical de dilatación.",
         "order": 1
       },
       {
@@ -1172,7 +1138,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Longitud cervical [ ] mm, con/sin embudización o dilatación. Describir la medición sin convertirla automáticamente en pronóstico. En gestación única asintomática sin antecedente de parto pretérmino, una longitud transvaginal ≤25 mm antes de 24 semanas corresponde al umbral usado por SMFM para definir cérvix corto; la interpretación y conducta varían con antecedentes, síntomas, número de fetos y protocolo local.",
+        "placeholder": "Longitud cervical transvaginal [ ] mm, con/sin embudización/dilatación. En gestación única asintomática sin antecedente de parto pretérmino, ≤25 mm en segundo trimestre define cérvix corto según SMFM; umbral y conducta no son extrapolables automáticamente a gestación múltiple, síntomas o antecedente de parto pretérmino. Documentar contexto y técnica.",
         "order": 2
       },
       {
@@ -1180,14 +1146,14 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "No prescribir progesterona, cerclaje, pesario ni seguimiento desde la plantilla. La valoración clínica debe integrar edad gestacional, síntomas, antecedentes de parto pretérmino/cirugía cervical, número de fetos y guías vigentes. Si la medición es técnicamente inadecuada o hay dilatación/membranas protruyentes, consignarlo y comunicarlo según protocolo obstétrico.",
+        "placeholder": "Comunicar resultado al equipo obstétrico integrando edad gestacional, síntomas, antecedente de parto pretérmino/cirugía cervical y número de fetos. En singleton sin antecedente de parto pretérmino, ≤20 mm antes de 24 semanas requiere valoración para progesterona vaginal; 21–25 mm puede considerarse mediante decisión compartida. No prescribir ni indicar cerclaje/pesario desde la plantilla; dilatación clínica/sonográfica requiere valoración obstétrica específica.",
         "order": 3
       }
     ],
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00"
+    "updated_at": "2026-12-25T00:00:00"
   },
   {
     "name": "Ecografía Obstétrica de Datación del Primer Trimestre (CRL)",
