@@ -4711,5 +4711,135 @@
     "created_at": "2026-12-24T00:00:00",
     "updated_at": "2026-12-24T00:00:00",
     "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000003",
+    "name": "RM Cardíaca de Circulación Fontan (Ventrículo Único)",
+    "modality": "MR",
+    "body_part": "CARDIO-CARDIOPATÍA CONGÉNITA",
+    "version": "1.0",
+    "description": "Seguimiento anatómico, funcional y hemodinámico de pacientes con circulación univentricular paliada tipo Fontan. Plantilla dedicada; no sustituye protocolos de otras cardiopatías congénitas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Indicación/etapa quirúrgica [ ]. Tipo de conexión cavopulmonar (Glenn/Fontan extracardíaco o túnel lateral), fecha, fenestración y permeabilidad conocida [ ]. Sedación/anestesia si aplica. Cine bSSFP ventricular en stack y planos largos; angiografía según indicación; contraste de fase en aorta, arterias pulmonares, venas cavas/conducto Fontan y venas pulmonares según anatomía. Registrar VENC, FC, plano, aliasing/corrección de fondo y calidad."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "Ventrículo dominante: VTD/VTS indexados, FE, masa, motilidad y morfología [ ]. Válvula AV común/sistémica: regurgitación/estenosis [ ]. Conexión Fontan: calibre, estrechamiento, trombo, obstrucción y flujo; Glenn/ramas pulmonares y distribución de flujo derecha/izquierda [ ]. Fenestración y flujo [ ]. Colaterales venovenosas y aortopulmonares [ ]. Retorno venoso sistémico/pulmonar [ ]. Hígado y estructuras extracardíacas solo si cubiertos. Flujos netos y balance; no forzar Qp/Qs si anatomía/colaterales invalidan supuestos."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Resumir función del ventrículo dominante, válvula AV, permeabilidad de la vía Fontan, ramas pulmonares, fenestración y colaterales. Cuantificar distribución de flujo cuando las medidas sean técnicamente válidas. Señalar limitaciones y no atribuir fisiología de presión a partir de RM sin cateterismo."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Integrar con historia quirúrgica y equipo de cardiopatías congénitas. Si se sospecha obstrucción, trombo o complicación hemodinámica relevante, recomendar evaluación dirigida/cateterismo según contexto; no inferir presiones invasivas por RM."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Etapa y tipo de Fontan [ ], fecha/cirugías [ ], fenestración [ ], ritmo [ ]. Cine ventricular [ ], angiografía [ ], contraste de fase: vasos/planos, VENC, FC, corrección de fondo/aliasing [ ], calidad [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Ventrículo dominante: VTD/VTS indexados, FE, masa/motilidad [ ]. Válvula AV [ ]. Glenn/conducto Fontan: calibre, estenosis, trombo, obstrucción [ ]. Ramas pulmonares y distribución de flujo [ ]. Fenestración [ ]. Colaterales venovenosas/aortopulmonares [ ]. Retorno venoso [ ]. Flujos por vaso y balance [ ]; Qp/Qs solo si válido y con limitaciones explícitas.",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Función ventricular [ ]; vía Fontan y ramas pulmonares [ ]; fenestración/colaterales [ ]; distribución de flujo [ ]; limitaciones [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Integrar con equipo congénito y antecedentes quirúrgicos. RM no mide directamente presión Fontan ni sustituye cateterismo.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
+  },
+  {
+    "id": "f1a0c002-0004-4000-8000-000000000004",
+    "name": "RM Cardíaca de Tetralogía de Fallot Reparada",
+    "modality": "MR",
+    "body_part": "CARDIO-CARDIOPATÍA CONGÉNITA",
+    "version": "1.0",
+    "description": "Seguimiento de tetralogía de Fallot reparada: cuantificación de volúmenes/función del VD, insuficiencia pulmonar, tracto de salida y anatomía de arterias pulmonares. No sustituye evaluación específica de otras lesiones congénitas.",
+    "defaults": {
+      "Técnica": {
+        "required": true,
+        "text": "Fecha/tipo de reparación, parche transanular/conducto valvulado y reintervenciones [ ]. Cine bSSFP stack ventricular y planos del tracto de salida VD; angiografía de arterias pulmonares/aorta según cobertura. Contraste de fase en arteria pulmonar principal y aorta ascendente; ramas si necesario. Registrar VENC, FC, plano, corrección de fondo/aliasing, calidad y contraste."
+      },
+      "Hallazgos": {
+        "required": true,
+        "text": "VD: VTD/VTS indexados, FE, masa y motilidad [ ]. Insuficiencia pulmonar: volumen y fracción regurgitante por contraste de fase [ ]. Tracto de salida VD: dimensiones, aneurisma/disquinesia del parche, estenosis [ ]. Arterias pulmonares principal/derecha/izquierda: calibre, estenosis y distribución de flujo [ ]. Válvula tricúspide [ ]. VI: volúmenes/FE [ ]. Aorta raíz/ascendente y regurgitación aórtica [ ]. VSD residual [ ]. Colaterales [ ]. LGE solo si adquirido y con patrón/localización."
+      },
+      "Impresión Diagnóstica": {
+        "required": true,
+        "text": "Informar volúmenes y FE del VD, severidad cuantitativa de insuficiencia pulmonar, anatomía del tracto de salida y ramas pulmonares, función VI, lesiones residuales y limitaciones. No convertir valores aislados en indicación automática de reemplazo valvular; integrar síntomas, evolución y parámetros seriados."
+      },
+      "Recomendaciones": {
+        "required": false,
+        "text": "Comparar con RM previa mediante técnica y contornos comparables. Integrar con cardiología congénita; considerar evaluación de intervención según evolución clínica, volúmenes/función VD, insuficiencia pulmonar y lesiones residuales, no por un único parámetro aislado."
+      }
+    },
+    "sections": [
+      {
+        "id": "technique",
+        "label": "Técnica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Reparación y fecha [ ], parche/conducto y reintervenciones [ ]. Cine VD/VI y tracto de salida [ ], angiografía [ ], contraste de fase AP/aorta/ramas [ ], VENC/FC/corrección/aliasing [ ], calidad [ ].",
+        "order": 0
+      },
+      {
+        "id": "findings",
+        "label": "Hallazgos",
+        "required": true,
+        "default_text": "",
+        "placeholder": "VD: VTD/VTS indexados, FE, masa [ ]. Insuficiencia pulmonar: volumen/fracción regurgitante [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal y ramas: diámetros/estenosis/flujo [ ]. VI: VTD/VTS/FE [ ]. Válvulas tricúspide/aórtica [ ]. VSD residual/colaterales [ ]. LGE si adquirido [ ].",
+        "order": 1
+      },
+      {
+        "id": "impression",
+        "label": "Impresión Diagnóstica",
+        "required": true,
+        "default_text": "",
+        "placeholder": "Función/volúmenes VD [ ]; insuficiencia pulmonar [ ]; tracto de salida y ramas [ ]; lesiones residuales [ ]; función VI [ ]; comparación [ ].",
+        "order": 2
+      },
+      {
+        "id": "recommendations",
+        "label": "Recomendaciones",
+        "required": false,
+        "default_text": "",
+        "placeholder": "Comparar con estudios seriados técnicamente comparables. Decisiones de intervención deben integrar clínica, tendencias de volumen/función VD y evaluación del equipo congénito.",
+        "order": 3
+      }
+    ],
+    "is_active": true,
+    "created_by": null,
+    "created_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-24T00:00:00",
+    "content_source": "clinical_split_v1"
   }
 ]
