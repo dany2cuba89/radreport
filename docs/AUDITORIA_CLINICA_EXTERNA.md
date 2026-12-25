@@ -3311,6 +3311,27 @@ Se verifica la separación entre hemodinámica general, vasoespasmo post-HSA, sh
 **Límites:** actividades, tiempos y referencias dependen de edad, indicación, equipo y protocolo local; no se fijan valores universales.
 
 
+## Tanda 145 — RM prostática: diagnóstico, mapeo prebiopsia y vigilancia activa (MR)
+
+**Resultado:** se revisaron las tres plantillas prostáticas activas y se mantiene su separación clínica:
+1. **mpMRI diagnóstica PI-RADS v2.1:** detección/localización de cáncer clínicamente significativo en próstata sin tratamiento radical previo.
+2. **Mapeo prebiopsia:** comunicación de blancos para fusión RM-ecografía/biopsia dirigida; no informa el procedimiento de biopsia ni vigilancia activa.
+3. **Vigilancia activa PRECISE v2:** evaluación longitudinal en cáncer confirmado, con comparación de imágenes y cambio radiológico; no es diagnóstico inicial ni mapeo prebiopsia.
+
+**Correcciones implementadas tras cotejo:**
+- En diagnóstico PI-RADS, Hallazgos ahora explicita hasta cuatro lesiones PI-RADS 3–5 ordenadas por sospecha, sector PI-RADS v2.1, tamaño, plano/secuencia, serie/imagen, lesión índice, margen/EPE, haces neurovasculares y vesículas seminales. Se conservan los campos de PSA, PSAd, calidad y antecedentes.
+- En vigilancia activa, Técnica exige calidad diagnóstica mínima PI-QUAL ≥4 para aplicar PRECISE v2; si la calidad es insuficiente, se asigna PRECISE X y se explica por qué no se puede puntuar 1–5.
+- La comparación incluye explícitamente la RM basal (primera RM asociada al diagnóstico histológico) y la inmediatamente previa. Se documentan cambios por lesión, medición en T2 (al menos dos diámetros cuando sea posible), secuencia/imagen y mapa visual si disponible.
+- Se explicita que la puntuación PRECISE global corresponde a la máxima de cualquier lesión, y se mantienen 3-V/3-NonV y PRECISE 5 solo para progresión radiológica a ≥T3a.
+
+**Fuentes externas contrastadas:**
+1. ACR — *PI-RADS v2.1 Report Template*: recomienda documentar PSA/biopsias previas, técnica conforme a PI-RADS, volumen y densidad de PSA, hasta cuatro lesiones en orden de sospecha, sector e imagen/serie, tamaño, secuencias, margen/EPE, haces neurovasculares y vesículas seminales. https://cs.acr.org/-/media/ACR/Files/RADS/PI-RADS/PIRADS-V2-1Report-Template.pdf
+2. ACR — página oficial PI-RADS: acceso al estándar y léxico v2.1. https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/PI-RADS
+3. Englman et al. — *PRECISE Version 2: Updated Recommendations for Reporting Prostate Magnetic Resonance Imaging in Patients on Active Surveillance for Prostate Cancer*, European Urology, 2024. Consenso sobre calidad mínima, comparación basal y previa, score máximo por lesión, subcategorías 3-V/3-NonV, medición en T2 y PRECISE X. https://pubmed.ncbi.nlm.nih.gov/38556436/
+4. Texto completo PRECISE v2: https://discovery.ucl.ac.uk/id/eprint/10190430/1/1-s2.0-S0302283824022322-main.pdf
+
+**Resultado de contenido:** las tres indicaciones siguen separadas; se refuerza la estructura de mapeo PI-RADS y se corrigen requisitos de calidad y comparación PRECISE v2. Se añadieron aserciones de regresión. Sin cambio de conteo. La puntuación final y las decisiones de biopsia/vigilancia siguen requiriendo interpretación radiológica y contexto clínico.
+
 ## Tanda 144 — PET con FDG y SSTR: indicaciones y comparabilidad cuantitativa (PT)
 
 **Resultado:** revisión de las tres plantillas PET activas. Se confirma que FDG-PET/CT oncológico y FDG-PET/CT para infección/inflamación son estudios distintos, con preparación, historia clínica, cobertura, interpretación y conclusiones específicas. La plantilla SSTR-DOTATATE permanece como PET híbrido y no se mezcla con gammagrafía SPECT ni con PRRT terapéutica.
