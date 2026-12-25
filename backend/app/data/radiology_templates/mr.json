@@ -317,19 +317,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN de flujo y cisternografía: secuencias 3D CISS/FIESTA/DRIVE de alta resolución en T2 (cortes sub-milimétricos) en bloque del tronco y acueducto, cine de flujo con gradiente ecoplanar/SSFP cardiac-gateado en plano sagital medio para cuantificar flujo acueductal y de agujeros de Luschka/Magendie, y T1/T2 convencionales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
+        "text": "Acueducto de Silvio permeable [sí/no], flujo anterógrado conservado [sí/no], flujo pulsátil [ml/min] [...]; membrana/estenosis acueductal o tumor tectal [sí/no]. Cuarto ventrículo [mm] y salidas de Luschka-Magendie [permeables/obstruidas]. Cisternas supraselar, prepontina y ambiens con aracnoidocele intrasupraselar [grado] y silla turca vacía [parcial/total]. Ventrículos [mm], transependimario en FLAIR [sí/no]. Senos esfenoidales con líquido/encefalocele [sí/no]. Fosa posterior con Chiari I (tonsilas [mm]) [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
+        "text": "Hidrocefalia triventricular con [estenosis acueductal/obstrucción de salida] [confirmada/probable]; aracnoidocele intrasupraselar [grado] sin efecto de masa [no]; flujo acueductal [conservado/descendido]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
+        "text": "Cine de flujo y cisternografía para planificar ventriculostomía endoscópica del tercer ventrículo; cisternografía con contraste intratecal si rinorrea/otorrea; control post-derivación."
       }
     },
     "sections": [
@@ -369,7 +369,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -382,19 +382,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN cerebral protocolo demencia: 3D T1 MPRAGE/IR-SPGR isotrópico volumétrico para reformateo sagital, coronal y axial y volumetría hipocampal y cortical; T2 y FLAIR axial, DWI y SWI; opciones de espesor cortical y morfometría automatizada (FreeSurfer/volBrain). Angio-RM de troncos si componente vascular."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
+        "text": "Atrofia cortical generalizada [leve/moderada/severa] con predominio [frontal/temporal/parietal/postcentral]; escala MTA bilateral [grado 0-4] y atrofia cortical global [GCA]; atrofia parietotemporal [sí/no], signo del surco [...]. Volumen hipocampal y parahipocampal [mL/mm3] [normal/límite/bajo] con asimetría [...]. Pérdida de señal del claustro [...]; ventrículos laterales [mm], índice de Evans [%]. Leucoaraiosis Fazekas [grado], infartos lacunares [n], microhemorragias en SWI [n]. Sin lesión expansiva ni hidrocefalia obstructiva [...]; realce patológico [no/sí]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
+        "text": "Atrofia cerebral con patrón [temporal-mesial compatible con enfermedad de Alzheimer; frontotemporal; mixta]; MTA [grado] en rango [leve/moderado/avanzado] para edad; microangiopatía Fazekas [grado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
+        "text": "Correlación neuropsicológica y del perfil de demencia; valorar hidrocefalia normotensiva si Evans >0,3 con desproporción; control con RMN anual en demencia rápidamente progresiva; considerar PET-FDG/amiloide y biomarcadores en LCR."
       }
     },
     "sections": [
@@ -434,7 +434,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -447,19 +447,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN protocolo epilepsia: T1 3D isotrópico volumétrico, T2 coronal oblicuo orientado perpendicular al eje longitudinal del hipocampo (cortes de 2-3 mm), FLAIR coronal de alta resolución, DWI/ADC y GRE/SWI; opcional secuencia con contraste IV y 3D T1 poscontraste. Planos axial y sagital oblicuos paralelos al plano AC-PC."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
+        "text": "Hipocampo derecho/izquierdo con tamaño y señal T2/FLAIR [normal/hiperintenso] y pérdida de la arquitectura laminar/colapso del asta temporal [grado]; asimetría de volumen [%] y rotación [sí/no]; esclerosis mesial [grado I-IV]. Corteza: malformación cortical del desarrollo, heterotopía nodular, polimicrogiria o displasia en [región/lóbulo] [no/sí]. Esclerosis tuberosa, hamartoma, cavernoma con hemosiderina en SWI [...]; lesión temporal/extrahipocampal de bajo grado [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
+        "text": "Esclerosis mesial hipocampal [grado] [derecha/izquierda]; sin lesión epileptógena estructural extrahipocampal [no valorable/confirmada]; hallazgo [displasia cortical/cavernoma/MCD] [...]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
+        "text": "Comité de cirugía de epilepsia y video-EEG; RMN de alta resolución repetida y correlación anatomopatológica en esclerosis mesial; secuencia con contraste si hay lesión atípica; evitar conclusiones en RMN no dedicada."
       }
     },
     "sections": [
@@ -499,7 +499,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -512,19 +512,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN de esclerosis múltiple protocolo McDonald: T2/FLAIR sagital (3D) y axial de cráneo, T1 3D pre y post-gadolinio (0,1 mmol/kg), DWI; opcional T1 con realce en fosa posterior; médula espinal con STIR sagital, T2 sagital cervical-dorsal y axiales en niveles lesionales. Cobertura de cuerpos callosos en plano sagital."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
+        "text": "Lesiones T2/FLAIR hiperintensas [n] supratentoriales periventriculares/yuxtacorticales y [n] infratentoriales; lesión de cuerpo calloso (dedos de Dawson) [sí/no]. Lesiones con captación nodular/abierta (Gad+) [n] en [localización]; T1 hipointenso (agujeros negros) [n]. Médula cervical/dorsal: lesiones cortas [mm], [n], en [dorsal/lateral], realce [sí/no]; sin mielopatía longitudinal extensa. Criterios McDonald 2017: diseminación en espacio [sí/no] y en tiempo [sí/no] con lesiones activas y antiguas sintomáticas [...]. Diagnóstico alternativo (NMOSD/MOGAD: área postrema, nervio óptico) [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
+        "text": "Enfermedad desmielinizante tipo esclerosis múltiple con diseminación en espacio y tiempo [cumplidos/no]; [n] lesiones totales y [n] activas; [criterios McDonald 2017 para EMRR/EMSP]; sin datos de NMOSD [no valorable]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
+        "text": "Comparar con estudios previos usando protocolo y técnica comparables; documentar actividad nueva o realce cuando se evalúe. El intervalo de RM de seguimiento y la decisión de tratamiento modificador corresponden al equipo de neurología según curso clínico, terapia y guías vigentes; no fijar 6–12 meses de forma automática."
       }
     },
     "sections": [
@@ -577,19 +577,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN oncológica cerebral: T1 pre/post gadolinio 3D isotrópico, T2/FLAIR, DWI/ADC, SWI, perfusión por RMN (DSC T2* o DCE T1) y 1H-MRS de voxel único/multivoxel en lesión y tejido normal contralateral; opcional T2 mapping y permeabilidad. Cortes axiales, coronales y sagitales."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
+        "text": "Lesión [mm] en [lóbulo/región] con realce [homogéneo/anular/nodular/necrosis central] [sí/no], pared [mm], quiste/necrosis [%], edema perilesional [mm] y efecto de masa con herniación [subfalcina/uncal], desplazamiento de línea media [mm]. DWI: restricción en pared/nódulo [sí/no], ADC [valor]. Perfusión: rCBV normalizado [valor] en tejido tumoral vs [valor] en sustancia blanca; aumento de Ktrans [...]. MRS: Cho/NAA [valor], lactato/lípidos [presente], colina elevada [sí/no]. Hemicerebro contralateral [...]; fosa posterior y realce leptomeníngeo [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
+        "text": "Neoplasia glial de [alto/bajo grado] [sugerente de glioblastoma IDH silvestre vs glioma IDH mutante] con rCBV [valor] y signos de [neovascularización/necrosis]; sin metástasis múltiples [sí/no]; efecto de masa con herniación [...]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
+        "text": "Correlacionar con histología, tratamiento, estado molecular y estudios previos. La selección de sitio de biopsia, comité neurooncológico y momento de RM de seguimiento dependen del caso y del protocolo terapéutico; no inferir biopsia del mayor rCBV ni imponer un control universal a 6–8 semanas."
       }
     },
     "sections": [
@@ -642,19 +642,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN cerebral sin contraste: localizadores sagitales, T1 sagital (5 mm), T2 axial, FLAIR axial, DWI/ADC axial (b 0-1000) y GRE o SWI axial; opción de T1 coronal; cobertura de cráneo a foramen magno en bobina de cráneo. Sin administración de gadolinio."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Ventriculos/cisternas/surcos: [normales / atrofia / hidrocefalia]. Sustancia blanca: [normal / leucoaraiosis Fazekas X / focos desmielinizantes Dawson / gliosis / tumor / isquemia aguda DWI+]. Gris-blanca: diferenciación. Tronco/cerebelo: normales. Hipófisis: [normal / micro/macroadenoma]. [DWI]: restricción [ausente / aguda / crónica]. [PWI]: TTP/MTT/CBF/CBV - mismatch [isquemia/penumbra]. [Espectro]: NAA/Cr, Cho/Cr, Lac/Lip. [Angio-RM]: Willis [permeable / estenosis / aneurisma / MAM]. [Venografía]: senos [permeables / trombosis]. [CSF-flow]: flujo [normal / obstruido - Chiari]."
+        "text": "Parénquima sin restricción en difusión [no/sí, focos], lesiones T2/FLAIR de sustancia blanca profunda/periventricular [n] y localización [...], sin lesión expansiva [confirmado/no valorable] ni edema vasogénico. Ausencia de microhemorragias o hemosiderina en GRE/SWI [no/sí]. Ventrículos [simétricos, mm] sin hidrocefalia; cisternas basales y surcos [normales/amplios]. Fosa posterior, cerebelo, tronco y unión craneocervical [...]. Senos venosos con vacío de flujo [normal]; mastoides y senos [...]. Hipófisis y quiasma [...]. Línea media centrada [...]; artefactos por movimiento [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN cerebral: [Normal / Isquemia aguda/subaguda / Hemorragia / Tumor / Desmielinización (EM) / Atrofia / MAM / Trombosis senos / Malformación Chiari / Epilepsia]"
+        "text": "RMN cerebral sin contraste sin lesión aguda ni signo de sangrado [confirmado/no valorable]; leucoaraiosis Fazekas [grado] y atrofia cortical [leve/moderada] acorde a edad; sin lesión ocupante [confirmado]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Trombólisis/MEC isquemia <4.5-24h. Neurocirugía tumor. Inmunomoduladores EM. Anticoagulación trombosis. Descompresión Chiari. Cirugía epilepsia refractaria."
+        "text": "Repetir con contraste si nueva focalidad o sospecha de lesión captante; control con RMN en 6-12 meses si síntomas progresivos; correlación clínica neurológica."
       }
     },
     "sections": [
@@ -694,7 +694,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -916,19 +916,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN de columna en protocolo mielopatía: sagital T1, T2 y STIR de columna completa o segmento sintomático, axiales T2* y T1 sensibles a médula, difusión medular si disponible y T1 con gadolinio con/sin supresión grasa para médula y estructuras epidurales; cobertura craneocervical a cono en 2-3 estaciones."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cuerpos vertebrales: altura conservada, señal normal T1/T2 / [fractura / edema medular (Modic I/II/III) / lesión focal]. Discos: hidratación normal T2 / [deshidratación / protusión / hernia: central/paramediana/foraminal/extraforaminal / migrada / sequestrada] compresión [raíz / bolsa dural / médula]. Ligamento amarillo: [normal / hipertrofiado]. Canal raquídeo: calibre [normal / estenosis central grado]. Forámenes: [permeables / estenosis foraminal]. Médula espinal/conus: [normal / edema / siringomielia / tumor / atrofia]. Post-contraste: [sin realce / realce disco/raíz/meníngeo/medular]."
+        "text": "Médula cervical/dorsal con mielopatía compresiva [nivel], señal T2 intramedular [hiperintensa/no] multisegmentaria [mm], edema [sí/no], realce medular [sí/no]; compresión por hernia discal/osteofito/tejido epidural/tumor [describir]; cambios mielomalácicos [crónicos]. Mielopatía no compresiva: mielitis transversa (LME [segmentos]), esclerosis múltiple (lesiones [n], periféricas <2 segmentos), neuromielitis óptica [sí/no], infarto medular [territorio], déficit de B12 [...]. Arteria espinal anterior, malformación vascular (FAV/MAV medular) [...]; epidural: metástasis [n], absceso, hematoma [sí/no]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN columna: [Normal / Hernia discal X / Estenosis / Mielopatía / Neoplasia / Espondilodiscitis]"
+        "text": "Mielopatía [compresiva/no compresiva] a nivel [C/T/L] con [edema/realce]; etiología [degenerativa/tumoral/inflamatoria/vascular]; sin signos de mielomalacia establecida [no/sí]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Neurocirugía si compresión medular/raíz severa con déficit. Infiltración/ bloqueo si radiculopatía. Antibioterapia/ cirugía si espondilodiscitis."
+        "text": "Ante compresión medular significativa o hallazgos que puedan requerir actuación urgente, comunicar directamente al equipo clínico y documentar la comunicación. Estudios de neuroeje, LCR y seguimiento se seleccionan según sospecha etiológica; no indicar descompresión ni punción lumbar automáticamente."
       }
     },
     "sections": [
@@ -981,19 +981,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN de columna total o segmentaria en dos estaciones con bobina de columna: sagital T1, T2 y STIR de cráneo-cervical-dorsal-lumbar-sacro (o segmento dorsolumbar / craneocervical); axiales T2 y T1 en cada región; cobertura de unión craneocervical, cono medular y saco dural; sagitales de todo el neuroeje si mielopatía. Contraste con gadolinio si se sospecha enfermedad oncológica."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Cuerpos vertebrales: altura conservada, señal normal T1/T2 / [fractura / edema medular (Modic I/II/III) / lesión focal]. Discos: hidratación normal T2 / [deshidratación / protusión / hernia: central/paramediana/foraminal/extraforaminal / migrada / sequestrada] compresión [raíz / bolsa dural / médula]. Ligamento amarillo: [normal / hipertrofiado]. Canal raquídeo: calibre [normal / estenosis central grado]. Forámenes: [permeables / estenosis foraminal]. Médula espinal/conus: [normal / edema / siringomielia / tumor / atrofia]. Post-contraste: [sin realce / realce disco/raíz/meníngeo/medular]."
+        "text": "Columna total/segmentaria con alineación [...]; niveles con degeneración discal [n], estenosis de canal [localizaciones y grados], protrusiones [mayores mm]. Médula cervicotorácica con lesiones [n] (p. ej. EM, [nivel]) y cono en [nivel]; mielopatía [sí/no]. Unión craneocervical con [tonsilas/impresión basilar/platibasia] [...]. Hueso: lesiones focales [n] con patrón [metástasis/hemangiomas]; fracturas [n] [...]. Cola de caballo, saco dural y plexos [sacro]; inestabilidad [sí/no]; cordón terminal [sí/no]. Artefactos y calidad [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN columna: [Normal / Hernia discal X / Estenosis / Mielopatía / Neoplasia / Espondilodiscitis]"
+        "text": "Enfermedad degenerativa multisegmentaria con estenosis [predominio]; lesión medular [nivel] compatible con [mielitis/EM]; metástasis vertebrales [n] / columna sin enfermedad ósea neoplásica [confirmado]; meningocele/espina bífida oculta [...]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Neurocirugía si compresión medular/raíz severa con déficit. Infiltración/ bloqueo si radiculopatía. Antibioterapia/ cirugía si espondilodiscitis."
+        "text": "Priorizar el segmento reversible; RMN de neuroeje completo y LCR si mielitis; radioterapia/estabilización si metástasis con inestabilidad (escala SINS); controles dirigidos, sin repetir columna total sin indicación."
       }
     },
     "sections": [
@@ -1033,7 +1033,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1371,19 +1371,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de hombro con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; artro-RMN o contraste si indicado."
+        "text": "RM de hombro [derecho/izquierdo] con bobina dedicada; planos oblicuo coronal, oblicuo sagital y axial con T1, T2/DP FS y STIR según protocolo. Registrar si se administró contraste intravenoso y la indicación; no describir distensión intraarticular ni artrografía si no se realizó."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tendones del manguito rotador (supraespinoso, infraespinoso, subescapular) íntegros, sin rotura ni tendinosis significativa. Tendón largo del bíceps y labrum glenoideo conservados. Bursa subacromial-subdeltoidea sin derrame. Cartílago articular normal. Sin lesión ósea."
+        "text": "Manguito rotador: supraespinoso [ ], infraespinoso [ ], subescapular [ ], redondo menor [ ]; tipo/extensión/retracción de rotura [ ]; trofismo y reemplazo graso [ ]. Labrum [solo si valorable en el estudio]; cartílago, hueso, articulación AC, bíceps largo, bursa y músculos [ ]. Derrame/sinovitis [ ]. Limitaciones [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN hombro: [Normal / Rotura del manguito rotador / Tendinosis / Lesión labral (SLAP/Bankart) / Bursitis / Capsulitis adhesiva]."
+        "text": "Hallazgos de RM convencional del hombro [ ]. Precisar limitaciones para labrum y estructuras intraarticulares si no hubo distensión artrográfica."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía artroscópica si rotura completa o inestabilidad."
+        "text": "Correlacionar con clínica y radiografías. Si la pregunta clínica específica sobre labrum/estabilidad permanece no resuelta, considerar artro-RM solo cuando esté indicada; no recomendar cirugía, rehabilitación ni seguimiento fijo desde la plantilla."
       }
     },
     "sections": [
@@ -1423,7 +1423,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1484,19 +1484,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "Intervención mamaria por RMN en decúbito prono con bobina bilateral y compresión suave: localización de lesión realzante dudosa, guía reticular, marcaje con clip o semilla magnética/radiactiva bajo control de RMN; secuencias T1 3D dinámicas con contraste en tres fases y sustracción para confirmar colocación. Control mamográfico posterior."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Patrón de realce parenquimatoso: [mínimo / leve / moderado / marcado] (fase menstrual). Lesiones: [número], localización [reloj/cuadrante/profundidad], morfología [masa / no masa (realce lineal/segmentario/puntiforme/regional/difuso)], cinética [tipo I persistente / II meseta / III washout], márgenes [regulares / irregulares / espiculados]. BI-RADS MRI: [1-6]. Ganglios axilares: [normales / cortical engrosada / realce sospechoso]. Contralateral: [normal / hallazgo]."
+        "text": "Lesión diana en [cuadrante/unión de cuadrantes] de mama [derecha/izquierda] a [distancia del pezón] cm, [mm], con realce [patrón] y cinética [tipo I-II-III]; clip [colocado/no] a [mm] de la lesión. Posición de aguja/coaxial correcta; lesión realzante residual [sí/no]. Hematoma [pequeño] [...]. Mamografía post-marcaje muestra el clip [estable]. Biopsia de la lesión con [número de muestras] y complicaciones [leve]. Registro de la ubicación quirúrgica [...]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN mamaria: BI-RADS [1-6] - [Descripción]"
+        "text": "Biopsia/marcaje por RMN de lesión mamaria [localización, mm] realzante [tipo] con clip confirmado [sí/no]; procedimiento [completado/sin incidencias]; sin complicaciones inmediatas."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Biopsia guiada por RMN si BI-RADS 4-5 solo visible en RMN. Correlación mamografía/ecografía obligatoria. Cirugía/neoadyuvancia si confirmado."
+        "text": "Localización preoperatoria y mamografía de control con el clip; resultados anatomopatológicos en 5-7 días y revisión en comité mamario; repetir biopsia si discordancia; control ecográfico si hematoma."
       }
     },
     "sections": [
@@ -1536,7 +1536,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1693,19 +1693,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "Estudio realizado según protocolo estándar."
+        "text": "RMN mamaria unilateral (con opción de comparación contralateral) en decúbito prono: T1/T2 axial, DWI/ADC, T1 3D dinámico con contraste en 5 fases y sustracción, cinética asistida por CAD; reconstrucciones sagitales; protocolo dirigido a correlacionar con mamografía/ecografía previas (BI-RADS 0/3) y resolver un hallazgo equívoco."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Patrón de realce parenquimatoso: [mínimo / leve / moderado / marcado] (fase menstrual). Lesiones: [número], localización [reloj/cuadrante/profundidad], morfología [masa / no masa (realce lineal/segmentario/puntiforme/regional/difuso)], cinética [tipo I persistente / II meseta / III washout], márgenes [regulares / irregulares / espiculados]. BI-RADS MRI: [1-6]. Ganglios axilares: [normales / cortical engrosada / realce sospechoso]. Contralateral: [normal / hallazgo]."
+        "text": "Mama [derecha/izquierda] con realce de fondo [mínimo/leve]; lesión diana en [cuadrante] a [cm del pezón], [mm], morfología [ovalada/lobulada/irregular], márgenes [circunscritos/irregulares/espiculados], realce interno [homogéneo/heterogéneo/rim], cinética [persistente/plateau/lavado], restricción [sí/no], ADC [valor]; correlato con mamografía/ecografía [fibroadenoma/ carcinoma/cicatriz radial]. Cambios postquirúrgicos con realce en pared [sí/no]; mastitis/absceso [colección con rim y restricción]; papiloma intraductal con captación ductal [sí/no]; realce [foco/segmentario/lineal]. Piel, pezón y axila [normal/adenopatías]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN mamaria: BI-RADS [1-6] - [Descripción]"
+        "text": "Hallazgo mamario [unilateral] [BI-RADS 2/3/4/5] compatible con [fibroadenoma/papiloma/carcinoma/realce benigno]; distorsión con realce [sospechosa] [...]; sin hallazgo adicional en axila ni piel."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Biopsia guiada por RMN si BI-RADS 4-5 solo visible en RMN. Correlación mamografía/ecografía obligatoria. Cirugía/neoadyuvancia si confirmado."
+        "text": "Biopsia percutánea con aguja gruesa (preferible ecoguiada si hay correlato) y clip; RMN de seguimiento a 6-12 meses si BI-RADS 3; interconsulta con cirugía mamaria; revisión anatomopatológica si discordancia."
       }
     },
     "sections": [
@@ -1745,7 +1745,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -1758,19 +1758,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de muñeca/mano con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; contraste si indicado."
+        "text": "RM de muñeca [derecha/izquierda] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de radio/ulna distales y carpo; contraste IV solo si la pregunta clínica lo requiere. Artro-RM directa únicamente si se solicita y se realiza como procedimiento separado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Huesos del carpo, metacarpianos y falanges sin fractura ni lesión lítica. Ligamentos intrínsecos/extrínsecos del carpo íntegros. Tendones flexores/extensores sin tenosinovitis. Nervio mediano/cubital sin engrosamiento. Sin gangliones ni derrame articular."
+        "text": "Alineación carpiana y arcos de Gilula [ ]; TFCC [ ]; ligamentos escafolunar y lunotriquetral [ ]; huesos del carpo, escafoides y semilunar [fractura/edema/osteonecrosis]; articulaciones y sinovial [ ]; tendones flexores/extensores [ ]; túnel carpiano y canal de Guyon [solo si evaluados]; gangliones/masas [ ]; limitaciones [ ]. No describir metacarpianos ni falanges fuera del campo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN muñeca/mano: [Normal / Fractura oculta / Rotura de ligamento / Tenosinovitis / Ganglión / Artritis / Necrosis avascular]."
+        "text": "Hallazgos de muñeca [ ], con localización y estructuras afectadas. Lesión ligamentaria [ ] y TFCC [ ] si demostrados; cambios óseos/articulares [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cirugía de mano/reumatología según hallazgo. RMN de control; fisioterapia."
+        "text": "Correlacionar con clínica y radiografías. La necesidad de estudio adicional o valoración especializada depende de los hallazgos y la pregunta clínica; no indicar férula, cirugía ni controles fijos automáticamente."
       }
     },
     "sections": [
@@ -1810,7 +1810,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -2371,19 +2371,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de tobillo/pie con secuencias T1/T2/PD/STIR en planos axial, sagital y coronal; contraste si indicado."
+        "text": "RM de tobillo [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de mortaja, retropié y tendones/ligamentos del tobillo. Contraste IV solo ante pregunta específica (p. ej., infección, masa o sinovitis); no es artro-RM salvo procedimiento intraarticular documentado."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tendones de Aquiles, tibial posterior, peroneos y flexores/extensores íntegros. Ligamentos laterales/mediales sin rotura. Cartílago articular y médula ósea normales. Sin derrame ni lesión osteocondral. Fascia plantar normal."
+        "text": "Mortaja y alineación tibiotalar/subtalar [ ]; sindesmosis [ ]; ligamentos laterales [ATFL/CFL/PTFL] y deltoideo [ ]; tendón de Aquiles [ ]; peroneos [ ]; tibial posterior, flexores y extensores [ ]; cartílago y lesión osteocondral del astrágalo [ ]; derrame/sinovitis [ ]; seno del tarso [ ]; hueso y médula [ ]. No incluir fascia plantar, metatarsianos ni neuroma interdigital."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN tobillo/pie: [Normal / Rotura tendinosa / Lesión ligamentosa / Lesión osteocondral / Fascitis plantar / Artrosis / Sinovitis / Neuroma de Morton]."
+        "text": "Hallazgos de tobillo [ ], especificando lado, ligamento/tendón/articulación, grado y extensión cuando sean evaluables. Lesión osteocondral [ ] y alteración ósea [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía si rotura tendinosa o inestabilidad."
+        "text": "Correlacionar con clínica y radiografías. Considerar estudio complementario solo si la pregunta clínica no queda resuelta; no recomendar inmovilización, cirugía ni control fijo desde la plantilla."
       }
     },
     "sections": [
@@ -2423,7 +2423,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-23T00:00:00",
-    "updated_at": "2026-12-23T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -4253,19 +4253,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de hombro con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; artro-RMN o contraste si indicado."
+        "text": "Artro-RM directa de hombro [derecho/izquierdo]. Registrar guía para punción [fluoroscopia/US], abordaje, posición de aguja, confirmación intraarticular, contraste utilizado y volumen administrado según protocolo local, tolerancia y eventual extravasación. RM inmediata con bobina dedicada, planos axial/coronal oblicuo/sagital oblicuo y secuencias T1 FS multiplanares; secuencias adicionales según pregunta clínica. No confundir con contraste intravenoso."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tendones del manguito rotador (supraespinoso, infraespinoso, subescapular) íntegros, sin rotura ni tendinosis significativa. Tendón largo del bíceps y labrum glenoideo conservados. Bursa subacromial-subdeltoidea sin derrame. Cartílago articular normal. Sin lesión ósea."
+        "text": "Distensión articular [adecuada/limitada]; labrum superior/anterior/posterior/inferior [ ], lesión SLAP [ ], Bankart/variantes [ ], cápsula y ligamentos glenohumerales [ ], cartílago [ ], manguito rotador [ ], bíceps intraarticular [ ], cuerpos libres [ ], extravasación [ ], estructuras óseas y lesiones de Hill-Sachs/defecto glenoideo [ ]."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN hombro: [Normal / Rotura del manguito rotador / Tendinosis / Lesión labral (SLAP/Bankart) / Bursitis / Capsulitis adhesiva]."
+        "text": "Artro-RM directa de hombro [lado]: [sin lesión labrocapsular demostrable / lesión labral descrita / lesión capsuloligamentaria / hallazgo osteocondral], con distensión [adecuada/limitada] y limitaciones [ ]."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía artroscópica si rotura completa o inestabilidad."
+        "text": "Correlacionar con mecanismo de inestabilidad y exploración clínica. La elección de tratamiento corresponde al equipo tratante; no recomendar reparación artroscópica automáticamente."
       }
     },
     "sections": [
@@ -4305,7 +4305,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -4318,19 +4318,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de muñeca/mano con secuencias T1/T2/PD/STIR en planos axial, coronal y sagital; contraste si indicado."
+        "text": "RM de mano [derecha/izquierda] con bobina dedicada de alta resolución; planos axial, coronal y sagital T1, T2/DP FS y STIR. Cobertura de metacarpianos, falanges, articulaciones MCP/IP, placas volares, poleas y tendones; contraste IV solo si la pregunta clínica lo requiere. Registrar región y dedos incluidos."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Huesos del carpo, metacarpianos y falanges sin fractura ni lesión lítica. Ligamentos intrínsecos/extrínsecos del carpo íntegros. Tendones flexores/extensores sin tenosinovitis. Nervio mediano/cubital sin engrosamiento. Sin gangliones ni derrame articular."
+        "text": "Metacarpianos y falanges [alineación, fractura, edema, lesión focal]; articulaciones MCP/IP [cartílago, derrame, sinovitis, erosiones]; tendones flexores/extensores [continuidad, tenosinovitis, rotura]; poleas y placas volares [ ]; ligamentos colaterales [ ]; masas/quistes [localización, tamaño y relación]; tejidos blandos [ ]; limitaciones [ ]. No informar estructuras carpianas no incluidas."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN muñeca/mano: [Normal / Fractura oculta / Rotura de ligamento / Tenosinovitis / Ganglión / Artritis / Necrosis avascular]."
+        "text": "Hallazgos de mano [ ], con dedo, lado, nivel anatómico y estructura afectados. Lesión tendinosa/ligamentaria/ósea/articular [ ] según lo demostrado."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Cirugía de mano/reumatología según hallazgo. RMN de control; fisioterapia."
+        "text": "Correlacionar con exploración y radiografías. No indicar reparación, inmovilización ni seguimiento fijo automáticamente; sugerir evaluación adicional solo si la pregunta clínica no queda resuelta."
       }
     },
     "sections": [
@@ -4370,7 +4370,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
@@ -4383,19 +4383,19 @@
     "defaults": {
       "Técnica": {
         "required": true,
-        "text": "RMN de tobillo/pie con secuencias T1/T2/PD/STIR en planos axial, sagital y coronal; contraste si indicado."
+        "text": "RM de pie [derecho/izquierdo] con bobina dedicada; planos axial, coronal y sagital T1, T2/DP FS y STIR, con FOV centrado en la región clínica. Cobertura de tarso, metatarsianos y falanges según indicación. Contraste IV solo ante sospecha de infección, masa o sinovitis específica; artro-RM solo si se realiza procedimiento intraarticular."
       },
       "Hallazgos": {
         "required": true,
-        "text": "Tendones de Aquiles, tibial posterior, peroneos y flexores/extensores íntegros. Ligamentos laterales/mediales sin rotura. Cartílago articular y médula ósea normales. Sin derrame ni lesión osteocondral. Fascia plantar normal."
+        "text": "Huesos del tarso/metatarsianos/falanges [fractura, edema, osteonecrosis, lesión focal]; articulaciones tarsometatarsianas/MTP/IP [ ]; placas plantares y ligamentos [ ]; fascia plantar [espesor/rotura]; tendones [ ]; espacios intermetatarsianos [ ]; masa/colección/cuerpo extraño [ ]; tejidos blandos [ ]. No incluir ligamentos de tobillo ni describir mortaja tibiotalar fuera del campo."
       },
       "Impresión Diagnóstica": {
         "required": true,
-        "text": "RMN tobillo/pie: [Normal / Rotura tendinosa / Lesión ligamentosa / Lesión osteocondral / Fascitis plantar / Artrosis / Sinovitis / Neuroma de Morton]."
+        "text": "Hallazgos de pie [ ], con localización precisa por hueso, articulación, tendón o espacio interdigital. Lesión de placa plantar/fascia/masa [ ] si demostrada."
       },
       "Recomendaciones": {
         "required": false,
-        "text": "Traumatología/medicina deportiva. Fisioterapia; cirugía si rotura tendinosa o inestabilidad."
+        "text": "Correlacionar con radiografías y pregunta clínica. Considerar modalidad complementaria solo si aporta información necesaria; no recomendar tratamiento ni seguimiento fijo desde la plantilla."
       }
     },
     "sections": [
@@ -4435,7 +4435,7 @@
     "is_active": true,
     "created_by": null,
     "created_at": "2026-12-24T00:00:00",
-    "updated_at": "2026-12-24T00:00:00",
+    "updated_at": "2026-12-25T00:00:00",
     "content_source": "content_v2"
   },
   {
