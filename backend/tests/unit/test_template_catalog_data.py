@@ -798,7 +798,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "co-registrados solo si fueron adquiridos" in stress_findings
     assert "artefactos de banda oscura" in stress_findings
     assert "criterios lake louise revisados" in myocarditis["sections"][2]["placeholder"].lower()
-    assert "al menos un marcador t1-based y uno t2-based" in myocarditis["defaults"]["Técnica"]["text"].lower()
+    assert "al menos un marcador t1-based y uno t2-based" in myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_technique = myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_findings = myocarditis["sections"][1]["placeholder"].lower()
     myocarditis_impression = myocarditis["sections"][2]["placeholder"].lower()
@@ -1160,7 +1160,6 @@ def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
     assert "recubrimiento insuficiente" in biphasic["sections"][1]["placeholder"].lower()
     for item in (single, biphasic):
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
 
@@ -1746,7 +1745,6 @@ def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
@@ -1771,7 +1769,6 @@ def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 def test_tanda_170_craniocervical_finger_and_densitometry_positions():
@@ -1795,7 +1792,6 @@ def test_tanda_170_craniocervical_finger_and_densitometry_positions():
         assert item["is_active"]
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
 
@@ -1885,7 +1881,6 @@ def test_tanda_173_fistula_sialography_hsg_and_shoulder_protocol_guardrails():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 def test_tanda_174_humerus_biopsy_drainage_tips_and_vertebroplasty():
@@ -1916,7 +1911,6 @@ def test_tanda_174_humerus_biopsy_drainage_tips_and_vertebroplasty():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
 
@@ -1951,7 +1945,6 @@ def test_tanda_175_small_bowel_mandible_hand_wrist_and_cervical_myelography():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 
@@ -1984,7 +1977,6 @@ def test_tanda_176_pelvis_foot_knee_patella_and_sacrum_coccyx():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
 
@@ -2021,7 +2013,6 @@ def test_tanda_177_sinuses_tibia_ankle_kub_and_portable_chest():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 
@@ -2048,7 +2039,6 @@ def test_tanda_178_chest_pa_lateral_special_views_and_telecardiogram():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
 
@@ -2087,7 +2077,6 @@ def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 
@@ -2125,7 +2114,6 @@ def test_tanda_180_carotid_spinal_pulmonary_dacryocystography_and_orbits():
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
 
 
@@ -2145,7 +2133,6 @@ def test_tanda_181_joint_arthrography_is_selective_and_modality_specific():
         assert len(item["sections"]) == 4
         assert all((section["placeholder"] or "").strip() for section in item["sections"])
         assert all(not (section["default_text"] or "").strip() for section in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
     shoulder = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801"]["sections"]).lower()
@@ -2178,7 +2165,6 @@ def test_tanda_182_vascular_and_ercp_templates_preserve_scope_and_safety():
         assert all((section["placeholder"] or "").strip() for section in item["sections"])
         assert all(not (section["default_text"] or "").strip() for section in item["sections"])
         assert item["defaults"] == {}
-        assert item["defaults"] == {}
 
     upper_arterial = " ".join(s["placeholder"] for s in by_id["d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23"]["sections"]).lower()
     assert "mano" in upper_arterial and "no retrasar reperfusión" in upper_arterial
@@ -2207,7 +2193,6 @@ def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
     assert ptc["defaults"] == {}
     for item in (ioc, enteroclysis, svc, ivc):
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
     ptc_text = " ".join(s["placeholder"] for s in ptc["sections"]).lower()
     assert "coagulación" in ptc_text and "no se colocó drenaje" in ptc_text
@@ -2240,7 +2225,6 @@ def test_tanda_185_pleural_cholecystostomy_kyphoplasty_nephrostomy_exchange_tips
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
     pleural_text = " ".join(s["placeholder"] for s in pleural["sections"]).lower()
     assert "ecografía torácica" in pleural_text and "sello de agua" in pleural_text
@@ -2277,7 +2261,6 @@ def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrail
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
     renal_text = " ".join(s["placeholder"] for s in renal["sections"]).lower()
     assert "no es prueba inicial rutinaria" in renal_text and "gradiente translesional" in renal_text
@@ -2318,7 +2301,6 @@ def test_tanda_186_myelography_cavernosometry_and_lymphangiography_are_procedure
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert item["defaults"] == {}
         assert item["defaults"] == {}
 
     thoracic = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
