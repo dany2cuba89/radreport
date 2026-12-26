@@ -792,7 +792,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     myocarditis_technique = myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_findings = myocarditis["sections"][1]["placeholder"].lower()
     myocarditis_impression = myocarditis["sections"][2]["placeholder"].lower()
-    assert "hematocrito" in myocarditis_technique and "24 h" in myocarditis_technique
+    assert "hematocrito" in myocarditis_technique and "inicio de síntomas" in myocarditis_technique
     assert "rangos locales validados" in myocarditis_technique and "controles de calidad" in myocarditis_technique
     assert "derrame/pericarditis" in myocarditis_findings and "disfunción sistólica" in myocarditis_findings
     assert "menor especificidad" in myocarditis_impression
