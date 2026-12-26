@@ -206,12 +206,12 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     assert "microembólicas" in microemboli["name"].lower()
     assert "drepanocitosis" in sickle["name"].lower()
     assert "no incluir contraste con microburbujas" in general["sections"][0]["placeholder"].lower()
-    assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
+    assert "índice de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
     assert "no diagnosticar isquemia cerebral tardía solo por doppler" in vasospasm["sections"][2]["placeholder"].lower()
-    assert "no extrapolar ausencia de mes" in microemboli["sections"][3]["placeholder"].lower()
-    assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
-    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
-    assert "no sustituir la velocidad media máxima por psv" in sickle["sections"][1]["placeholder"].lower()
+    assert "ausencia durante la ventana monitorizada no excluye embolización" in microemboli["sections"][3]["placeholder"].lower()
+    assert "no diferencia por sí solo origen intracardíaco de intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
+    assert "ni intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
+    assert "no sustituir por psv" in sickle["sections"][1]["placeholder"].lower()
     assert all(
         not (section["default_text"] or "").strip()
         for item in (general, vasospasm, microemboli, shunt, sickle)
@@ -426,27 +426,6 @@ def test_tanda_97_nonangiographic_ct_and_prostate_mri_do_not_assert_unseen_findi
     assert "ganglios pélvicos" in prostate
     assert "no afirmar ausencia de adenopatías" in prostate
 
-def test_tanda_107_separates_transcranial_doppler_indications():
-    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
-    general = by_id["ec84a895-f0d1-4ceb-bb37-3718b4faa763"]
-    vasospasm = by_id["d890fa99-e3ab-431c-ae38-e4cd8566b349"]
-    shunt = by_id["d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6"]
-    sickle = by_id["f1a0c006-0001-4000-8000-000000000007"]
-
-    assert general["name"] == "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)"
-    assert "vasoespasmo" in vasospasm["name"].lower() and "hsa" in vasospasm["name"].lower()
-    assert "microburbujas" in shunt["name"].lower()
-    assert "drepanocitosis" in sickle["name"].lower()
-    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
-    assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
-    assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
-    assert all(
-        not (section["default_text"] or "").strip()
-        for item in (general, vasospasm, shunt, sickle)
-        for section in item["sections"]
-    )
-
-
 def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
     pelvic = by_id["2c4c884b-8d07-4f34-9935-7fa7b198eb9a"]
@@ -493,21 +472,29 @@ def test_tanda_110_brain_mri_general_and_cranial_nerve_protocols_are_distinct():
     assert all(not (section["default_text"] or "").strip() for item in (general, cranial) for section in item["sections"])
 
 
-def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography():
+def test_tanda_111_thyroid_and_cervical_nodes_remain_distinct_after_elastography_consolidation():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
     thyroid = by_id["5f0ff94a-dd84-45f9-b714-7ddd6343d569"]
     nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
-    elast = by_id["9b54072b-0c93-41be-8a81-d78efa33a3b2"]
 
-    assert thyroid["is_active"] and nodes["is_active"] and elast["is_active"]
+    # T229 consolidated the former standalone thyroid elastography template.
+    assert "9b54072b-0c93-41be-8a81-d78efa33a3b2" not in by_id
+    assert thyroid["is_active"] and nodes["is_active"]
     assert "tiroides" in thyroid["name"].lower() and "ganglios" not in thyroid["name"].lower()
     assert "ganglios cervicales" in nodes["name"].lower()
-    assert "elastografía" in elast["name"].lower()
+    assert "elastografía" in thyroid["description"].lower()
+    thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
     assert "mapeo ganglionar completo" in thyroid["sections"][0]["placeholder"].lower()
+    assert "cinco dominios b-mode" in thyroid_text
+    assert "no aplicar cortes universales" in thyroid_text
+    assert "no modifica el puntaje acr ti-rads" in thyroid["sections"][3]["placeholder"].lower()
     assert "niveles ii-vi" in nodes["name"].lower()
-    assert "no está establecida de forma definitiva" in elast["sections"][3]["placeholder"].lower()
-    assert all(item["defaults"] == {} for item in (thyroid, nodes, elast))
-    assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
+    assert all(item.get("defaults", {}) == {} for item in (thyroid, nodes))
+    assert all(
+        not (section["default_text"] or "").strip()
+        for item in (thyroid, nodes)
+        for section in item["sections"]
+    )
 
 
 def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
