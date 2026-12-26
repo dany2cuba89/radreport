@@ -782,7 +782,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "tiempo transcurrido" in ischemic_technique
     assert "≤25%" in ischemic_findings and "76–100%" in ischemic_findings
     assert "reserva contráctil" in ischemic_findings
-    assert "antes, durante el estrés, en pico y recuperación" in stress_technique
+    assert "antes del estrés" in stress_technique and "pico de estrés" in stress_technique and "recuperación" in stress_technique
     assert "aminofilina" in stress_technique and "cafeína/metilxantinas" in stress_technique
     assert "modelo aha de 17 segmentos" in stress_findings
     assert "≤5, >5–10 o >10 latidos" in stress_findings
