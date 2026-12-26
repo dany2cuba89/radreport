@@ -469,7 +469,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Correlacionar con histopatología, perfil molecular, tratamiento y evolución. Para gliomas, utilizar protocolo y criterios de respuesta apropiados (p. ej., RANO 2.0 cuando corresponda) y comparación estandarizada; considerar perfusión/espectroscopia como complementos, no como criterios únicos. Recomendación de biopsia, sitio de muestreo y calendario de control corresponde a equipo multidisciplinario.",
+        "placeholder": "Correlacionar con histopatología, perfil molecular, tratamiento y evolución. Para gliomas, utilizar protocolo y criterios de respuesta apropiados (p. ej., RANO 2.0 cuando corresponda) y comparación estandarizada; considerar perfusión/espectroscopia como complementos, no como criterios únicos. La recomendación de biopsia, el sitio de muestreo y el calendario de control corresponden al equipo multidisciplinario.",
         "order": 3
       }
     ],
