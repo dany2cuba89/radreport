@@ -709,7 +709,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Ante sospecha persistente de ictus temprano, lesión vascular, infección o lesión no visible en TC simple, sugerir estudio adicional según protocolo y urgencia clínica. No incluir ASPECTS ni escalas de trauma si no fueron calculadas.",
+        "placeholder": "Ante sospecha persistente de ictus temprano, lesión vascular, infección o lesión no visible en TC simple, sugerir estudio adicional según protocolo y urgencia clínica; considerar angio-TC/venografía-TC cuando la pregunta sea vascular y la técnica esté indicada. No incluir ASPECTS ni escalas de trauma si no fueron calculadas.",
         "order": 3
       }
     ],
