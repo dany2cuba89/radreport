@@ -2509,7 +2509,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cardíaca sincronizada con ECG: cine bSSFP, al menos una técnica T2-based (T2 mapping o imagen sensible a edema) y una técnica T1-based (T1 mapping nativo, ECV y/o LGE) según disponibilidad. Registrar inicio de síntomas, ritmo, campo, secuencias, valores y referencias locales, contraste, hematocrito si se calcula ECV, calidad y secuencias no adquiridas.",
+        "placeholder": "RM cardíaca sincronizada con ECG: cine bSSFP, al menos una técnica T2-based (T2 mapping o imagen sensible a edema) y una técnica T1-based (T1 mapping nativo, ECV y/o LGE) según disponibilidad. Registrar inicio de síntomas, ritmo, campo, secuencias, valores cuantitativos, unidades y rangos locales validados de referencia para el mismo campo/equipo/secuencia, contraste, hematocrito si se calcula ECV, calidad de imágenes fuente y mapas, artefactos y controles de calidad; consignar secuencias no adquiridas. Revisar imágenes fuente, mapas de error y mapas de control de calidad; repetir la adquisición si es subóptima o no diagnóstica. No informar cuantitativamente T1/T2 sin referencias locales apropiadas.",
         "order": 0
       },
       {
