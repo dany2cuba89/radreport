@@ -1833,7 +1833,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgo tiroideo [ ]; nódulo(s) con puntuación/categoría ACR TI-RADS [ ] basada solo en B-mode si dominios completos; elastografía [resultado y limitaciones] como complemento sin categoría de malignidad propia; bocio/tiroiditis/cambios postquirúrgicos [ ]. No concluir malignidad por elastografía aislada.",
+        "placeholder": "Hallazgo tiroideo [ ]; nódulo(s) con puntuación/categoría ACR TI-RADS (TR1–TR5) [ ] basada solo en B-mode si dominios completos; elastografía [resultado y limitaciones] como complemento sin categoría de malignidad propia; bocio/tiroiditis/cambios postquirúrgicos [ ]. No concluir malignidad por elastografía aislada.",
         "order": 2
       },
       {
@@ -2321,7 +2321,7 @@
     "id": "9d0ac14e-7ceb-450c-8d09-120976e097f0",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias para estenosis, placa, oclusión y robo subclavio. Clasificar estenosis de ICA con criterios IAC 2021 actualizados si adoptados por el laboratorio, o con criterios locales escritos y validados.",
+    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias para estenosis, placa, oclusión y robo subclavio. Clasificar estenosis de ICA con criterios IAC 2023 actualizados si adoptados por el laboratorio, o con criterios locales escritos y validados.",
     "sections": [
       {
         "id": "technique",
@@ -2336,7 +2336,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Por lado/segmento: placa (localización, espesor, composición/superficie), ICA PSV/EDV, CCA PSV, ratio ICA/CCA, aliasing/turbulencia y flujo distal. IAC 2021 si adoptado: ≥50% suele requerir PSV ≥180 cm/s o PSV 125–180 con ratio ≥2 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, integrando escala de grises y espectro. Near-occlusion puede presentar velocidades altas, bajas o indetectables; no aplicar criterios lineales. Vertebrales: dirección/patrón/velocidad; subclavias: PSV/patrón/estenosis. Documentar presión interbraquial y respuesta a hiperemia si se realizó.",
+        "placeholder": "Por lado/segmento: placa (localización, espesor, composición/superficie), ICA PSV/EDV, CCA PSV, ratio ICA/CCA, aliasing/turbulencia y flujo distal. IAC 2023 si adoptado: ≥50% suele requerir PSV ≥180 cm/s o PSV 125–180 con ratio ≥2 y placa significativa; ≥70% suele requerir PSV >230, ratio >4 y EDV >100, integrando escala de grises y espectro. Near-occlusion puede presentar velocidades altas, bajas o indetectables; no aplicar criterios lineales. Vertebrales: dirección/patrón/velocidad; subclavias: PSV/patrón/estenosis. Documentar presión interbraquial y respuesta a hiperemia si se realizó.",
         "order": 1
       },
       {
@@ -2344,7 +2344,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Conclusión por vaso/lado [sin estenosis significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], categoría según criterios IAC 2021 o estándar validado del laboratorio; citar parámetros. Vertebrales/subclavias [flujo anterógrado / pre-robo / bidireccional / retrógrado], correlación y limitaciones. Si discordancia, no forzar porcentaje.",
+        "placeholder": "Conclusión por vaso/lado [sin estenosis significativa / <50% / 50–69% / ≥70% / near-occlusion / oclusión], categoría según criterios IAC 2023 o estándar validado del laboratorio; citar parámetros. Vertebrales/subclavias [flujo anterógrado / pre-robo / bidireccional / retrógrado], correlación y limitaciones. Si discordancia, no forzar porcentaje.",
         "order": 2
       },
       {
@@ -2899,7 +2899,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Apéndice [visualizado completo/parcial/no visualizado]; origen/base y punta [ ]; diámetro externo-externo máximo [mm], grosor de pared [mm], compresibilidad [no compresible en apendicitis], peristalsis [ ], contenido/apendicolito [ ], hiperemia Doppler [ ]. Hallazgos secundarios: grasa periappendicular hiperecogénica, líquido/colección, flemón/absceso, engrosamiento cecal, ganglios, íleo [ ]. Si no visualizado, documentar hallazgos secundarios y región explorada. Diámetro >6 mm aislado no basta sin otros signos; no visualización sin secundarios reduce probabilidad, pero no equivale siempre a exclusión.",
+        "placeholder": "Apéndice [visualizado completo/parcial/no visualizado]; origen/base y punta [ ]; diámetro externo-externo máximo [mm], grosor de pared [mm]; grosor de pared (una sola pared) ≥3 mm es un signo adicional (en menores de 6 años, hasta 3 mm puede ser normal), compresibilidad [no compresible en apendicitis], peristalsis [ ], contenido/apendicolito [ ], hiperemia Doppler [ ]. Hallazgos secundarios: grasa periappendicular hiperecogénica, líquido/colección, flemón/absceso, engrosamiento cecal, ganglios, íleo [ ]. Si no visualizado, documentar hallazgos secundarios y región explorada. Diámetro >6 mm aislado no basta sin otros signos; no visualización sin secundarios reduce probabilidad, pero no equivale siempre a exclusión.",
         "order": 1
       },
       {
@@ -4137,7 +4137,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Lado, territorio sensitivo, esguince/trauma, cirugía de Aquiles/tobillo, cicatriz/biopsia/procedimiento y electrodiagnóstico [ ]. Transductor lineal alta frecuencia y huella pequeña si es necesario; comenzar retromaleolar lateral o dorso-lateral del pie y seguir proximalmente, identificando relación con vena safena menor, tendón de Aquiles y fascia crural. Rastrear en eje corto por pantorrilla distal/media; longitudinal en anomalías. Registrar variantes de formación/ramificación y comunicación con fibular superficial. Comparar contralateral si útil; documentar límites por calibre pequeño/profundidad.",
+        "placeholder": "Lado, territorio sensitivo, esguince/trauma, cirugía de Aquiles/tobillo, cicatriz/biopsia/procedimiento y electrodiagnóstico [ ]. Transductor lineal alta frecuencia y huella pequeña si es necesario; comenzar retromaleolar lateral o dorso-lateral del pie y seguir proximalmente, identificando relación con vena safena menor, tendón de Aquiles y fascia crural. En región proximal, identificar las ramas cutáneas surales entre las cabezas del gastrocnemio y seguir su unión variable para formar el nervio sural; distalmente, seguir el trayecto junto a la vena safena menor y el tendón de Aquiles. Rastrear en eje corto por pantorrilla distal/media; longitudinal en anomalías. Registrar variantes de formación/ramificación y comunicación con fibular superficial. Comparar contralateral si útil; documentar límites por calibre pequeño/profundidad.",
         "order": 0
       },
       {

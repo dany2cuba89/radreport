@@ -1301,7 +1301,7 @@
     "id": "f55add54-2558-4bbb-9bb1-af9e01b66ef7",
     "body_part": "MAMA",
     "version": "1.0",
-    "description": "RM mamaria bilateral basal para determinar extensión locorregional de cáncer de mama histológicamente confirmado antes del tratamiento definitivo o neoadyuvante. No incluye evaluación seriada de respuesta durante/después de neoadyuvancia, que dispone de plantilla separada.",
+    "description": "RM mamaria bilateral basal para determinar extensión locorregional de cáncer de mama histológicamente confirmado antes del tratamiento definitivo o neoadyuvante. No incluye evaluación seriada de respuesta durante/después de neoadyuvancia, que dispone de plantilla separada. No es una plantilla de cribado.",
     "defaults": {},
     "sections": [
       {
@@ -3317,7 +3317,7 @@
     "id": "f1a0c002-0003-4000-8000-000000000002",
     "body_part": "URETRA",
     "version": "1.0",
-    "description": "RM uretral y periuretral de resolución espacial alta para anatomía compleja: lesión uretral posterior/trauma pélvico, estenosis seleccionada, divertículo (incluido femenino), fístula, tumor o complicación periuretral. Es complementaria y no sustituye de forma universal RUG/VCUG, cistoscopia o ecografía uretral; la elección depende de sexo/anatomía y pregunta clínica.",
+    "description": "RM uretral y periuretral de resolución espacial alta para anatomía compleja: lesión uretral posterior/trauma pélvico, estenosis seleccionada, divertículo uretral (incluido el divertículo uretral femenino), fístula, tumor o complicación periuretral. Es complementaria y no sustituye de forma universal RUG/VCUG, cistoscopia o ecografía uretral; la elección depende de sexo/anatomía y pregunta clínica.",
     "defaults": {},
     "sections": [
       {

@@ -2501,7 +2501,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000004",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "TC de órbitas con contraste IV para sospecha de celulitis orbitaria, absceso o masa. MRI puede complementar para tejidos blandos, ápice, nervio óptico o extensión intracraneal.",
+    "description": "TC de órbitas con contraste IV para sospecha de celulitis orbitaria, absceso o masa. El campo es orbitario y se limita a las estructuras incluidas; MRI puede complementar para tejidos blandos, ápice, nervio óptico o extensión intracraneal.",
     "defaults": {},
     "sections": [
       {
