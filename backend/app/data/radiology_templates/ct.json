@@ -725,7 +725,7 @@
     "id": "a80b9f54-8323-4010-a535-6babea61cd23",
     "body_part": "CRÁNEO",
     "version": "1.0",
-    "description": "Protocolo combinado simple y postcontraste IV reservado a una pregunta clínica concreta en la que ambas fases aporten información y no exista alternativa más apropiada. No es protocolo inicial rutinario de trauma, ictus, masa ni infección; ACR no respalda de forma general la TC craneal sin y con contraste como estudio inicial. La RM suele ser preferible para caracterización intracraneal cuando es viable. No sustituye CTA/CTV.",
+    "description": "Protocolo combinado simple y postcontraste IV reservado a una pregunta clínica concreta en la que ambas fases aporten información y no exista alternativa más apropiada. No es protocolo inicial rutinario de trauma, ictus, masa ni infección; ACR no respalda de forma general la TC craneal sin y con contraste como estudio inicial. La RM suele ser preferible para caracterización intracraneal cuando es viable. No sustituye CTA/CTV. No concluir permeabilidad vascular ni excluir trombosis sin CTA/CTV dedicada.",
     "defaults": {},
     "sections": [
       {
@@ -1285,7 +1285,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Si la pregunta es adenoma, lesión hipofisaria, quiasma o seno cavernoso, recomendar RM selar dedicada cuando sea factible. CT puede complementar la evaluación de destrucción/remodelación ósea o cuando RM está contraindicada; no asignar clasificación de invasión cavernosa desde una TC ósea no optimizada.",
+        "placeholder": "Si la pregunta es adenoma, lesión hipofisaria, quiasma o seno cavernoso, recomendar RM selar dedicada cuando sea factible. CT puede complementar la evaluación de destrucción/remodelación ósea o cuando RM está contraindicada; no asignar clasificación de invasión cavernosa desde una TC ósea no optimizada. No diagnosticar ni excluir microadenoma por TC; RM selar dedicada es la modalidad preferible.",
         "order": 3
       }
     ],
@@ -2501,7 +2501,7 @@
     "id": "f1a0c003-0001-4000-8000-000000000004",
     "body_part": "ÓRBITAS",
     "version": "1.0",
-    "description": "TC de órbitas con contraste IV para sospecha de celulitis orbitaria, absceso o masa. El campo es orbitario y se limita a las estructuras incluidas; MRI puede complementar para tejidos blandos, ápice, nervio óptico o extensión intracraneal.",
+    "description": "TC de órbitas con contraste IV para sospecha de celulitis orbitaria, absceso o masa. El campo es orbitario y se limita a las estructuras incluidas; MRI puede complementar para tejidos blandos, ápice, nervio óptico o extensión intracraneal. Campo orbitario dedicado, limitado a las estructuras incluidas en la cobertura.",
     "defaults": {},
     "sections": [
       {

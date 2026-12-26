@@ -2321,7 +2321,7 @@
     "id": "9d0ac14e-7ceb-450c-8d09-120976e097f0",
     "body_part": "VASCULAR CEREBRAL",
     "version": "1.0",
-    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias para estenosis, placa, oclusión y robo subclavio. Clasificar estenosis de ICA con criterios IAC 2023 actualizados si adoptados por el laboratorio, o con criterios locales escritos y validados.",
+    "description": "Dúplex extracraneal bilateral de carótidas, vertebrales y subclavias para estenosis, placa, oclusión y robo subclavio. Clasificar estenosis de ICA con criterios IAC 2023 actualizados si adoptados por el laboratorio, o con criterios locales escritos y validados. Aplicar criterios de estenosis por PSV/EDV/ratio según criterios escritos y validados localmente.",
     "sections": [
       {
         "id": "technique",
@@ -4845,7 +4845,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana. Edad gestacional/FUR/FIV [ ]; CRL en posición neutra y plano correcto [ ] mm. Para TN validada, CRL 45–84 mm; obtener plano medio-sagital verdadero, feto neutro, imagen ampliada cabeza-tórax y amnios separado. Medir en máximo grosor con calipers sobre márgenes ecogénicos; tres mediciones en imágenes separadas y usar la mayor. Evaluar anatomía temprana mínima ISUOG; documentar vistas no obtenidas. Hueso nasal, ductus venoso y regurgitación tricuspídea solo si forman parte de protocolo validado y operador acreditado. No calcular riesgo fuera de algoritmo validado.",
+        "placeholder": "Ecografía transabdominal y/o transvaginal según ventana. Edad gestacional/FUR/FIV [ ]; CRL en posición neutra y plano correcto [ ] mm. Para TN validada, CRL 45–84 mm; obtener plano medio-sagital verdadero, feto neutro, imagen ampliada cabeza-tórax y amnios separado. Medir en máximo grosor con calipers sobre márgenes ecogénicos; tres mediciones en imágenes separadas y usar la mayor. Evaluar anatomía temprana mínima ISUOG; documentar vistas no obtenidas. Hueso nasal, ductus venoso y regurgitación tricuspídea solo si forman parte de protocolo validado y operador acreditado. No calcular riesgo fuera de algoritmo validado. Para el algoritmo de TN de 11–14 semanas, CRL debe estar entre 45 y 84 mm; fuera de rango no aplicar el algoritmo.",
         "order": 0
       },
       {

@@ -13,7 +13,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM de abdomen superior con secuencias T2 fuertemente ponderadas 2D y/o 3D (MRCP), T2 axial/coronal y T1 en fase/fuera de fase; DWI/ADC según protocolo. Registrar cobertura, calidad respiratoria y artefactos. Documentar contraste IV y secuencias dinámicas solo si la indicación requiere evaluar masa, inflamación, complicación o parénquima; no administrar contraste como requisito de MRCP aislada. Incluir conductos intra/extrahepáticos, confluencia, colédoco distal, ampolla y conducto pancreático visible.",
+        "placeholder": "RM de abdomen superior con secuencias T2 fuertemente ponderadas 2D y/o 3D (MRCP), T2 axial/coronal y T1 en fase/fuera de fase; DWI/ADC según protocolo. Registrar cobertura, calidad respiratoria y artefactos. Documentar contraste IV y secuencias dinámicas solo si la indicación requiere evaluar masa, inflamación, complicación o parénquima; no administrar contraste como requisito de MRCP aislada. Incluir conductos intra/extrahepáticos, confluencia, colédoco distal, ampolla y conducto pancreático visible. No incluir de rutina protocolo hepático con gadoxetato; reservarlo para pregunta de caracterización hepatocelular.",
         "order": 0
       },
       {
@@ -1261,7 +1261,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM mamaria bilateral de cribado con y sin gadolinio en paciente asintomática; documentar motivo de alto riesgo, modelo y estimación de riesgo cuando se use, variante genética/antecedentes y radioterapia torácica previa, edad de inicio, estudios previos y fecha de última mamografía. T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP. Protocolo abreviado solo si validado. Registrar BPE, artefactos, implantes y limitaciones. No utilizar para síntomas o seguimiento de lesión conocida.",
+        "placeholder": "RM mamaria bilateral de cribado con y sin gadolinio en paciente asintomática; documentar motivo de alto riesgo, modelo y estimación de riesgo cuando se use, variante genética/antecedentes y radioterapia torácica previa, edad de inicio, estudios previos y fecha de última mamografía. T2, T1 precontraste, DWI/ADC si disponible y T1 3D dinámico poscontraste con sustracción/MIP. Protocolo abreviado solo si validado. Registrar BPE, artefactos, implantes y limitaciones. No utilizar para síntomas o seguimiento de lesión conocida. No incluir estadificación de cáncer conocido; utilizar la plantilla de estadificación dedicada.",
         "order": 0
       },
       {
@@ -3613,7 +3613,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM rectal de restadificación tras CRT/TNT [esquema y fechas], intervalo desde final de tratamiento [ ], comparar con RM basal [fecha]. T2 alta resolución en tres planos y DWI obligatoria con ADC; FOV amplio si se evalúan ganglios pélvicos laterales. Microenema si tolerado; gadolinio no rutinario. Documentar calidad, artefactos, mucina y limitaciones.",
+        "placeholder": "RM rectal de restadificación tras CRT/TNT [esquema y fechas], intervalo desde final de tratamiento [ ], comparar con RM basal [fecha]. T2 alta resolución en tres planos y DWI obligatoria con ADC; FOV amplio si se evalúan ganglios pélvicos laterales. Microenema preparatorio si tolerado; gadolinio no rutinario. Documentar calidad, artefactos, mucina y limitaciones.",
         "order": 0
       },
       {
