@@ -14,7 +14,7 @@ Las plantillas oficiales se distribuyen con el código en
 - `pt.json` (PET/CT)
 - `us.json`
 
-Estado de la rama `feat/hardcoded-radiology-catalog` tras la limpieza preproducción y tandas de auditoría: **425 definiciones**, todas activas. Las 157 plantillas retiradas se eliminaron físicamente de los JSON; sus UUID y motivos de retirada permanecen solo en la auditoría documental. Esta decisión es válida porque la aplicación aún no está en producción y no hay informes reales que dependan de esos UUID. Las plantillas oficiales son contenido versionado en código, no filas SQL.
+Estado vigente de la rama `feat/hardcoded-radiology-catalog` tras T240–T242: **430 definiciones activas**, **430 UUID únicos**, distribuidas en los ocho JSON. La auditoría conserva **431 filas** por una fila histórica consolidada de elastografía tiroidea que no se carga como plantilla activa. Las plantillas oficiales son contenido versionado en código.
 
 La aplicación carga los JSON al iniciar. La validación no depende de un total fijo de plantillas: comprueba que el catálogo exista, que los UUID sean únicos y que cada registro mantenga cuatro secciones. Así, las tandas futuras pueden ampliar el catálogo sin dejar obsoleto el cargador.
 
@@ -52,9 +52,8 @@ Se aplica con el flujo habitual de despliegue de Alembic (`alembic upgrade head`
 
 ## Estado de auditoría clínica
 
-La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`.
-Tras eliminar los registros retirados, el catálogo distribuido contiene 425 UUID únicos; los 425 tienen una entrada de revisión individual documentada. Esto no significa que la auditoría semántica integral de las 420 plantillas activas esté concluida; esa revisión continúa. El registro de auditoría conserva referencias históricas únicamente como trazabilidad y no como datos cargados por la aplicación.
-La integración en código no equivale a validación clínica.
+La auditoría documentada por definición está en `docs/AUDITORIA_CLINICA_EXTERNA.md`; el plan operativo y el estado por UUID están en `docs/PLAN_AUDITORIA_CLINICA_PENDIENTE.md` y `docs/REGISTRO_ESTADO_AUDITORIA_CLINICA.csv`.
+Tras T242, la segunda pasada semántica está completada: **431/431 filas de auditoría, 0 pendientes**. La cifra de filas incluye una entrada histórica consolidada que no es plantilla activa. La validación clínica final independiente sigue en **0 aprobadas** y la liberación institucional en **0 aprobadas**. La revisión semántica, las referencias externas y la integración en código no equivalen a validación clínica ni autorización de producción.
 
 Para añadir o corregir una plantilla oficial, editar el JSON de la modalidad
 correspondiente, conservar el UUID de los registros existentes y mantener cuatro
