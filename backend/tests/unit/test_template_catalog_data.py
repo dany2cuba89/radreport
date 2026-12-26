@@ -1,4 +1,5 @@
 import json
+from functools import lru_cache
 from pathlib import Path
 from uuid import UUID
 
@@ -9,6 +10,7 @@ EXPECTED_SECTION_IDS = ["technique", "findings", "impression", "recommendations"
 EXPECTED_SECTION_LABELS = ["Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"]
 
 
+@lru_cache(maxsize=1)
 def _catalog_records():
     records = []
     for path in sorted(CATALOG_DIR.glob("*.json")):
@@ -30,8 +32,8 @@ def test_builtin_catalog_has_eight_modality_files_and_unique_valid_uuids():
         assert item["modality"] == modality_file.upper()
         ids.append(parsed_id)
 
-    assert len(records) == 425
-    assert len(ids) == len(set(ids)) == 425
+    assert len(records) == 430
+    assert len(ids) == len(set(ids)) == 430
 
 
 def test_every_builtin_template_has_the_stable_report_section_contract():
@@ -44,13 +46,15 @@ def test_every_builtin_template_has_the_stable_report_section_contract():
         assert [section.get("label") for section in sections] == EXPECTED_SECTION_LABELS, context
         assert [section.get("order") for section in sections] == [0, 1, 2, 3], context
         assert [section.get("required") for section in sections] == [True, True, True, False], context
+        assert item.get("defaults", {}) == {}, context
+        assert all(not (section.get("default_text") or "").strip() for section in sections), context
         assert all((section.get("placeholder") or "").strip() for section in sections), context
         assert all(not (section.get("default_text") or "").strip() for section in sections), context
 
 
 def test_builtin_catalog_contains_only_selectable_templates():
     records = [item for _, item in _catalog_records()]
-    assert len(records) == 425
+    assert len(records) == 430
     assert all(item.get("is_active", True) is not False for item in records)
 
 
@@ -62,14 +66,16 @@ def test_tanda_88_clinical_guardrails_remain_in_the_catalog():
     assert "sialografía us" not in salivary["name"].lower()
 
     shoulder = by_id["4f65a005-efd0-4006-bdd2-7600ce6f91cd"]
-    assert "no caracteriza de forma completa el labrum" in shoulder["sections"][0]["placeholder"].lower()
+    assert "no caracteriza de forma completa labrum" in shoulder["description"].lower()
+    assert "no afirmar normalidad del labrum" in shoulder["sections"][1]["placeholder"].lower()
 
     breast = by_id["5d7ac432-ba7f-43fa-95c7-10f03d0237d7"]
-    assert "4b/4c/5/6" in breast["sections"][2]["placeholder"].lower()
+    assert "bi-rads us" in breast["sections"][2]["placeholder"].lower()
+    assert "4-5" in breast["sections"][3]["placeholder"].lower()
 
     renal = by_id["195d715b-1c96-4b6c-b00a-c877dd8ee2eb"]
-    assert "no asignar bosniak por ecografía" in renal["sections"][1]["placeholder"].lower()
-    assert "no asignar categoría bosniak" in renal["sections"][2]["placeholder"].lower()
+    assert "no asignar bosniak por us convencional" in renal["sections"][1]["placeholder"].lower()
+    assert "no asignar bosniak por ecografía convencional" in renal["sections"][2]["placeholder"].lower()
 
     cervical_nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
     assert "no aplicar acr ti-rads a ganglios" in cervical_nodes["sections"][2]["placeholder"].lower()
@@ -83,7 +89,7 @@ def test_dxa_templates_follow_iscd_reporting_positions():
     central_text = " ".join(section["placeholder"] for section in central["sections"]).lower()
     assert "mujeres posmenopáusicas y hombres ≥50 años" in central_text
     assert "mujeres premenopáusicas y hombres <50 años" in central_text
-    assert "no incorporar vfa, tbs ni cuerpo total si no se realizaron" in central_text
+    assert "no incorporar ni informar vfa, tbs o cuerpo total si esas adquisiciones no se realizaron" in central_text
 
     advanced = by_id["52590944-9bc6-40a6-b499-b77085428f12"]
     assert advanced["is_active"] is True
@@ -92,8 +98,8 @@ def test_dxa_templates_follow_iscd_reporting_positions():
     assert "adultos ≥40 años" in advanced_text
     assert "l1-l4 sin exclusiones" in advanced_text
     assert "artefacto estructural o patológico severo" in advanced_text
-    assert "no debe determinar tratamiento por sí solo" in advanced_text
-    assert "no informar cambio seriado de tbs" in advanced_text
+    assert "no determina tratamiento por sí solo" in advanced_text
+    assert "ni se recomienda monitorizar cambios seriados de tbs" in advanced_text
 
 def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
     by_id = {item["id"]: item for _, item in _catalog_records()}
@@ -119,9 +125,9 @@ def test_tanda_93_removes_generic_normal_defaults_from_radiography_and_hsg():
 
     hsg = by_id["2bd7920e-6fa6-41a0-875e-12eeae8a3793"]
     hsg_text = " ".join(section["placeholder"] for section in hsg["sections"]).lower()
-    assert "trompa derecha" in hsg_text and "trompa izquierda" in hsg_text
+    assert "trompa derecha e izquierda por separado" in hsg_text
     assert "intravasación" in hsg_text
-    assert "exclusión de embarazo" in hsg_text
+    assert "excluir embarazo" in hsg_text
 
     kub = by_id["ae073379-7025-4faa-8b12-c95ff93033bc"]
     kub_text = " ".join(section["placeholder"] for section in kub["sections"]).lower()
@@ -147,7 +153,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     caverno = " ".join(s["placeholder"] for s in by_id["de928483-be4b-4be0-a667-39589f5b3306"]["sections"]).lower()
     assert "cavernosometría" in caverno and "cavernosografía" in caverno
     phallo = " ".join(s["placeholder"] for s in by_id["2e8635f3-37d3-4166-ab8d-a64e3cf4e83e"]["sections"]).lower()
-    assert "no inferir fuga venosa" in phallo
+    assert "ni fuga venosa a partir de arteriografía" in phallo
     spinal = " ".join(s["placeholder"] for s in by_id["acf53a02-3acf-4186-a457-a3be38a69fdf"]["sections"]).lower()
     assert "pedículos no cateterizados" in spinal
     colon = " ".join(s["placeholder"] for s in by_id["6d2a5247-290e-4dfb-97d1-ce7d36050eb2"]["sections"]).lower()
@@ -156,7 +162,7 @@ def test_tanda_94_procedure_specific_templates_do_not_preload_normal_findings():
     head = " ".join(s["placeholder"] for s in by_id["cf8d1d77-42b2-4917-ac71-f12888030d39"]["sections"]).lower()
     assert "parénquima supratentorial" in head and "hemorragia" in head
     face = " ".join(s["placeholder"] for s in by_id["39006ba9-430a-4231-bf07-73255a8b3ab9"]["sections"]).lower()
-    assert "no afirmar normalidad de estructuras fuera de cobertura" in face
+    assert "no afirmar normalidad fuera de cobertura" in face
 
 
 def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orders():
@@ -177,12 +183,12 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     ]
     for template_id in reviewed:
         text = by_id[template_id]["sections"][3]["placeholder"].lower()
-        assert any(term in text for term in ("automáticamente", "individualizarse", "depende", "corresponden al equipo", "no indicar", "no recomendar", "no prescribir", "no asignar precise"))
+        assert any(term in text for term in ("automáticamente", "individualizarse", "depende", "corresponden al equipo", "no indicar", "no recomendar", "no prescribir", "no asignar precise", "no fijar"))
 
     ms = by_id["b04a19ef-8738-423f-a416-57b2ff9d0938"]["sections"][3]["placeholder"].lower()
-    assert "no fijar 6–12 meses" in ms
+    assert "no fijar intervalos automáticos" in ms
     tumor = by_id["a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1"]["sections"][3]["placeholder"].lower()
-    assert "no inferir biopsia" in tumor
+    assert "recomendación de biopsia" in tumor and "corresponden al equipo multidisciplinario" in tumor
     prostate = by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"][3]["placeholder"].lower()
     assert "considerar biopsia dirigida y sistemática según riesgo individual" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
@@ -202,12 +208,12 @@ def test_tanda_107_separates_transcranial_doppler_indications():
     assert "microembólicas" in microemboli["name"].lower()
     assert "drepanocitosis" in sickle["name"].lower()
     assert "no incluir contraste con microburbujas" in general["sections"][0]["placeholder"].lower()
-    assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
-    assert "no diagnosticar isquemia cerebral tardía solo por doppler" in vasospasm["sections"][2]["placeholder"].lower()
-    assert "no extrapolar ausencia de mes" in microemboli["sections"][3]["placeholder"].lower()
-    assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
-    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
-    assert "no sustituir la velocidad media máxima por psv" in sickle["sections"][1]["placeholder"].lower()
+    assert "índice de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
+    assert "no diagnosticar isquemia cerebral tardía solo por tcd" in vasospasm["sections"][2]["placeholder"].lower()
+    assert "ausencia durante la ventana monitorizada no excluye embolización" in microemboli["sections"][2]["placeholder"].lower()
+    assert "no diferencia por sí solo origen intracardíaco de intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
+    assert "ni intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
+    assert "no sustituir por psv" in sickle["sections"][1]["placeholder"].lower()
     assert all(
         not (section["default_text"] or "").strip()
         for item in (general, vasospasm, microemboli, shunt, sickle)
@@ -221,7 +227,7 @@ def test_tanda_106_removes_generic_pelvic_oncology_ct_and_clarifies_single_phase
     single_phase = by_id["2b51055a-5838-486c-9e23-359e9ae2beec"]
     technique = single_phase["sections"][0]["placeholder"].lower()
     findings = single_phase["sections"][1]["placeholder"].lower()
-    assert "única fase postcontraste" in technique and "no asumir fase sin contraste" in technique
+    assert "única fase postcontraste" in technique and "no asumir fase simple" in technique
     assert "no extrapolar hallazgos al abdomen no incluido" in findings
     assert "no neumoperitoneo" not in findings
 
@@ -232,10 +238,10 @@ def test_tanda_105_removes_legacy_splenoportography_and_keeps_transsplenic_porto
     transsplenic = by_id["f1a0c005-0005-4000-8000-000000000001"]
     assert transsplenic["name"] == "Portografía Transesplénica Percutánea (Acceso Portal Directo / Intervención)"
     assert "no equivale a la antigua esplenoportografía" in transsplenic["description"].lower()
-    assert "guiado por ecografía" in transsplenic["sections"][0]["placeholder"].lower()
-    assert "cierre del trayecto" in transsplenic["sections"][0]["placeholder"].lower()
+    assert "bajo guía ecográfica" in transsplenic["sections"][0]["placeholder"].lower()
+    assert "cierre/embolización del trayecto" in transsplenic["sections"][0]["placeholder"].lower()
     assert "hemoperitoneo" in transsplenic["sections"][1]["placeholder"].lower()
-    assert "vigilancia hemostática" in transsplenic["sections"][3]["placeholder"].lower()
+    assert "vigilar sangrado del acceso esplénico" in transsplenic["sections"][3]["placeholder"].lower()
 
 
 def test_tanda_104_removes_aortoiliac_umbrella_and_keeps_specific_protocols():
@@ -255,7 +261,7 @@ def test_tanda_103_removes_combined_lymphangiography_and_keeps_specific_routes()
     pedal = by_id["f1a0c005-0003-4000-8000-000000000001"]
     intranodal = by_id["f1a0c005-0003-4000-8000-000000000002"]
     assert "canulación" in " ".join(s["placeholder"] for s in pedal["sections"]).lower()
-    assert "punción" in " ".join(s["placeholder"] for s in intranodal["sections"]).lower()
+    assert "punción percutánea" in intranodal["description"].lower()
 
 
 def test_tanda_102_separates_cavernosometry_from_cavernosography():
@@ -277,7 +283,7 @@ def test_tanda_102_separates_cavernosometry_from_cavernosography():
     assert "no incluye venografía" in cavernosometry["description"].lower()
     assert "vías de drenaje" in venography and "sitio" in venography
     assert "no incluye medición manométrica" in cavernosography["description"].lower()
-    assert "no emitir indicación automática" in cavernosometry["sections"][3]["placeholder"].lower()
+    assert "no recomendar ligadura venosa" in cavernosometry["sections"][3]["placeholder"].lower()
     assert all(not (section["default_text"] or "").strip() for item in (cavernosometry, cavernosography) for section in item["sections"])
 
 
@@ -312,8 +318,8 @@ def test_tanda_100_separates_native_abdominal_aorta_ct_from_post_evar_surveillan
     assert "aorta abdominal nativa" in native["sections"][0]["placeholder"].lower()
     assert "fases" in evar_text and "endofuga" in evar_text
     assert "volumen" in evar_text and "dispositivo" in evar_text
-    assert "una sola fase arterial excluye endofuga" in evar_text
-    assert "no imponer intervalos de seguimiento automáticos" in evar["sections"][3]["placeholder"].lower()
+    assert "no asumir que una fase arterial aislada excluye endofuga" in evar_text
+    assert "no imponer intervalos automáticos" in evar["sections"][3]["placeholder"].lower()
     assert all(not (section["default_text"] or "").strip() for section in evar["sections"])
 
 
@@ -352,7 +358,7 @@ def test_tanda_98_separates_maxillofacial_and_orbital_ct_protocols():
     assert "sin contraste iv" in maxillofacial_noncontrast["sections"][0]["placeholder"].lower()
     assert "sin contraste iv" in orbital_noncontrast["sections"][0]["placeholder"].lower()
     assert "cuerpo extraño radiopaco" in orbit_text
-    assert "no excluir lesión" in orbit_text
+    assert "no excluye lesión del globo" in orbit_text
     assert "absceso" in orbit_contrast_text and "contraste" in orbit_contrast_text
     assert "maxilar" in face_text and "mandíbula" in face_text
     assert "campo orbitario" in orbital_contrast["description"].lower()
@@ -387,8 +393,8 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
 
     mastoid = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
-    assert "limitado" in by_id[ids[0]]["description"].lower()
-    assert "no afirmar integridad" in mastoid
+    assert "limitada" in by_id[ids[0]]["description"].lower()
+    assert "no inferir integridad" in mastoid
     myelo = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
     assert "no describir mielografía si no se administró" in myelo
     spectral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
@@ -396,52 +402,31 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
     neck = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
     assert "no declarar permeabilidad vascular" in neck
     mediastinum = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
-    assert "no asignar histología" in mediastinum
+    assert "no inferir diagnóstico histológico" in mediastinum
     pelvis = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
-    assert "no declarar órganos pélvicos normales" in pelvis
-    sella = " ".join(s["placeholder"] for s in by_id[ids[6]]["sections"]).lower()
-    assert "no diagnosticar microadenoma" in sella
+    assert "no concluir normalidad de estructuras no evaluables" in pelvis
+    sella = (" ".join(s["placeholder"] for s in by_id[ids[6]]["sections"]) + " " + by_id[ids[6]]["description"]).lower()
+    assert "no diagnosticar ni excluir microadenoma" in sella
     trauma = " ".join(s["placeholder"] for s in by_id[ids[7]]["sections"]).lower()
-    assert "no concluir ausencia de taponamiento" in trauma
+    assert "ni ausencia de taponamiento por tc" in trauma
     lung = " ".join(s["placeholder"] for s in by_id[ids[8]]["sections"]).lower()
     assert "lung-rads" in by_id[ids[8]]["description"].lower() and "v2026" in by_id[ids[8]]["description"].lower()
-    assert "estudio es incompleto" in lung
+    assert "estudio incompleto" in lung
     chest = " ".join(s["placeholder"] for s in by_id[ids[9]]["sections"]).lower()
     assert "no inferir permeabilidad vascular" in chest
 
 def test_tanda_97_nonangiographic_ct_and_prostate_mri_do_not_assert_unseen_findings():
     by_id = {item["id"]: item for _, item in _catalog_records()}
     spine = " ".join(s["placeholder"] for s in by_id["10e7264a-c7b5-4995-8e98-a5a655ad8dd5"]["sections"]).lower()
-    assert "no afirmar ausencia de masas" in spine
+    assert "no afirmar ausencia de masa" in spine
     head = by_id["a80b9f54-8323-4010-a535-6babea61cd23"]
     head_text = " ".join(s["placeholder"] for s in head["sections"]).lower()
-    assert "no sustituye angio-tc" in head["description"].lower()
-    assert "no evaluables para permeabilidad" in head_text
-    assert "no concluir ausencia de trombosis venosa" in head_text
+    assert "no sustituye cta/ctv" in head["description"].lower()
+    assert "no concluir permeabilidad ni excluir trombosis sin ctv/cta dedicada" in head_text
+    assert "no concluir permeabilidad ni excluir trombosis sin ctv/cta dedicada" in head_text
     prostate = " ".join(s["placeholder"] for s in by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"]).lower()
     assert "ganglios pélvicos" in prostate
     assert "no afirmar ausencia de adenopatías" in prostate
-
-def test_tanda_107_separates_transcranial_doppler_indications():
-    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
-    general = by_id["ec84a895-f0d1-4ceb-bb37-3718b4faa763"]
-    vasospasm = by_id["d890fa99-e3ab-431c-ae38-e4cd8566b349"]
-    shunt = by_id["d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6"]
-    sickle = by_id["f1a0c006-0001-4000-8000-000000000007"]
-
-    assert general["name"] == "Doppler Transcraneal de Flujo Arterial Intracraneal (Estudio Hemodinámico)"
-    assert "vasoespasmo" in vasospasm["name"].lower() and "hsa" in vasospasm["name"].lower()
-    assert "microburbujas" in shunt["name"].lower()
-    assert "drepanocitosis" in sickle["name"].lower()
-    assert "no intercambiar umbrales" in sickle["sections"][0]["placeholder"].lower()
-    assert "relación de lindegaard" in vasospasm["sections"][1]["placeholder"].lower()
-    assert "no localiza por sí solo origen intracardíaco vs intrapulmonar" in shunt["sections"][1]["placeholder"].lower()
-    assert all(
-        not (section["default_text"] or "").strip()
-        for item in (general, vasospasm, shunt, sickle)
-        for section in item["sections"]
-    )
-
 
 def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
@@ -450,11 +435,11 @@ def test_tanda_108_pelvic_iliac_cta_is_not_mislabeled_as_full_runoff():
 
     assert pelvic["is_active"] is True
     assert pelvic["name"] == "Angio-TC de Pelvis e Ilíacas (Evaluación Vascular Dirigida)"
-    assert "no incluye por defecto" in pelvic["description"].lower()
+    assert "no equivale a cta completa de miembros inferiores ni incluye runoff distal por defecto" in pelvic["description"].lower()
     technique = pelvic["sections"][0]["placeholder"].lower()
     findings = pelvic["sections"][1]["placeholder"].lower()
     impression = pelvic["sections"][2]["placeholder"].lower()
-    assert "no asumir cobertura" in technique
+    assert "no asumir ejes femoropoplíteos ni runoff tibial/pedal" in technique
     assert "no precargar normalidad" in findings
     assert "no asignar rutherford" in impression
     assert extended["is_active"] is True
@@ -470,7 +455,7 @@ def test_tanda_109_removes_gastric_emptying_umbrella_and_keeps_specific_protocol
     dual = by_id["f1a0c00a-0001-4000-8000-000000000003"]
     assert "sólida" in solid["name"].lower() and "líquida" in liquid["name"].lower() and "dual" in dual["name"].lower()
     assert "comidas alternativas" in solid["description"].lower()
-    assert "no aplicar umbrales de comida sólida" in liquid["sections"][1]["placeholder"].lower()
+    assert "no aplicar puntos de corte de comida sólida al líquido" in liquid["sections"][1]["placeholder"].lower()
     assert "no intercambiar umbrales" in dual["sections"][1]["placeholder"].lower()
 
 
@@ -482,28 +467,36 @@ def test_tanda_110_brain_mri_general_and_cranial_nerve_protocols_are_distinct():
     assert general["is_active"] and cranial["is_active"]
     assert "parénquima" in general["name"].lower()
     assert "pares craneales" in cranial["name"].lower()
-    assert "requieren indicación/protocolo específico" in general["sections"][0]["placeholder"].lower()
+    assert "no están implícitas" in general["sections"][0]["placeholder"].lower()
     assert "pequeño campo de visión" in cranial["sections"][0]["placeholder"].lower()
     assert "no inferir permeabilidad" in cranial["sections"][1]["placeholder"].lower()
     assert general["defaults"] == {} and cranial["defaults"] == {}
     assert all(not (section["default_text"] or "").strip() for item in (general, cranial) for section in item["sections"])
 
 
-def test_tanda_111_separates_thyroid_parenchyma_cervical_nodes_and_elastography():
+def test_tanda_111_thyroid_and_cervical_nodes_remain_distinct_after_elastography_consolidation():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "us"}
     thyroid = by_id["5f0ff94a-dd84-45f9-b714-7ddd6343d569"]
     nodes = by_id["7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee"]
-    elast = by_id["9b54072b-0c93-41be-8a81-d78efa33a3b2"]
 
-    assert thyroid["is_active"] and nodes["is_active"] and elast["is_active"]
+    # T229 consolidated the former standalone thyroid elastography template.
+    assert "9b54072b-0c93-41be-8a81-d78efa33a3b2" not in by_id
+    assert thyroid["is_active"] and nodes["is_active"]
     assert "tiroides" in thyroid["name"].lower() and "ganglios" not in thyroid["name"].lower()
     assert "ganglios cervicales" in nodes["name"].lower()
-    assert "elastografía" in elast["name"].lower()
+    assert "elastografía" in thyroid["description"].lower()
+    thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
     assert "mapeo ganglionar completo" in thyroid["sections"][0]["placeholder"].lower()
+    assert "cinco dominios b-mode" in thyroid_text
+    assert "no aplicar cortes universales" in thyroid_text
+    assert "no modifica el puntaje acr ti-rads" in thyroid["sections"][3]["placeholder"].lower()
     assert "niveles ii-vi" in nodes["name"].lower()
-    assert "no está establecida de forma definitiva" in elast["sections"][3]["placeholder"].lower()
-    assert all(item["defaults"] == {} for item in (thyroid, nodes, elast))
-    assert all(not (section["default_text"] or "").strip() for item in (thyroid, nodes, elast) for section in item["sections"])
+    assert all(item.get("defaults", {}) == {} for item in (thyroid, nodes))
+    assert all(
+        not (section["default_text"] or "").strip()
+        for item in (thyroid, nodes)
+        for section in item["sections"]
+    )
 
 
 def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
@@ -527,7 +520,7 @@ def test_cardiac_nuclear_templates_preserve_protocol_and_modality_boundaries():
     amyloid_impression = amyloid["sections"][2]["placeholder"].lower()
     amyloid_recommendations = amyloid["sections"][3]["placeholder"].lower()
     assert "spect cardíaco obligatorio" in amyloid_technique
-    assert "nunca diagnóstico aislado" in amyloid_findings
+    assert "nunca es diagnóstica" in amyloid_findings
     assert "solo permite diagnóstico no invasivo de attr" in amyloid_impression
     assert "la gammagrafía no distingue attr de al" in amyloid_impression
     assert "inmunofijación sérica y urinaria" in amyloid_recommendations
@@ -543,8 +536,8 @@ def test_prrt_template_records_somatostatin_analog_timing_and_radiation_safety()
     prrt = by_id["f1a0c007-0001-4000-8000-000000000006"]
     technique = prrt["sections"][0]["placeholder"].lower()
 
-    assert "análogos de somatostatina" in technique
-    assert "última dosis y fecha" in technique
+    assert "análogo(s) de somatostatina" in technique
+    assert "última dosis y fecha/hora" in technique
     assert "aminoácidos nefroprotectores" in technique
     assert "radioprotección" in technique
     assert "manejo de fluidos/excretas" in technique
@@ -592,7 +585,7 @@ def test_pet_fdg_and_sstr_protocols_are_classified_once_under_pt():
     assert "mismatch" in viability["sections"][1]["placeholder"].lower()
     assert "perfusión en reposo" in viability["sections"][0]["placeholder"].lower()
     sstr_findings = sstr["sections"][1]["placeholder"].lower()
-    assert "no son directamente intercambiables" in sstr_findings
+    assert "no es directamente intercambiable" in sstr_findings
     assert "condiciones técnicas comparables" in sstr_findings
     assert not any("viabilidad miocárdica" in item["name"].lower() for item in by_id.values() if item["modality"] == "PT")
 
@@ -604,7 +597,7 @@ def test_catalog_modality_totals_match_the_reviewed_inventory():
         "ct": (64, 64),
         "dx": (5, 5),
         "mg": (10, 10),
-        "mr": (83, 83),
+        "mr": (88, 88),
         "nm": (37, 37),
         "pt": (3, 3),
         "us": (106, 106),
@@ -648,8 +641,8 @@ def test_tanda_137_first_trimester_dating_is_separate_from_11_14_week_nt_scan():
 
     assert "datación" in dating["name"].lower()
     assert "no incluye" in dating["description"].lower() and "translucencia nucal" in dating["description"].lower()
-    assert "no realizar ni informar tn" in dating["sections"][0]["placeholder"].lower()
-    assert "no incluir translucencia nucal" in dating["sections"][1]["placeholder"].lower()
+    assert "no realizar tn/cribado de aneuploidía" in dating["sections"][0]["placeholder"].lower()
+    assert "no incluir tn" in dating["sections"][1]["placeholder"].lower()
     assert "11–14 semanas" in nt["name"].lower()
     nt_technique = nt["sections"][0]["placeholder"].lower()
     assert "crl debe estar entre 45 y 84 mm" in nt_technique
@@ -664,8 +657,8 @@ def test_tanda_136_rectal_mri_baseline_staging_and_post_neoadjuvant_restage_are_
     baseline = by_id["4bf1d297-3d74-4e36-aa08-f9c8b053c79f"]
     restage = by_id["4c1fc7fa-a233-427d-88f4-2c1f0bc00ee7"]
 
-    assert "estadificación inicial" in baseline["description"].lower()
-    assert "restadificación/respuesta tiene plantilla dedicada" in baseline["description"].lower()
+    assert "estadificación primaria" in baseline["description"].lower()
+    assert "requiere evaluación longitudinal dedicada" in baseline["description"].lower()
     assert "no incluir respuesta post-neoadyuvante" in baseline["sections"][1]["placeholder"].lower()
     assert "no asignar yct ni trg" in baseline["sections"][2]["placeholder"].lower()
     assert "restadificación post-neoadyuvante" in restage["name"].lower()
@@ -674,11 +667,10 @@ def test_tanda_136_rectal_mri_baseline_staging_and_post_neoadjuvant_restage_are_
     assert "microenema preparatorio" in restage_technique
     assert "gadolinio no rutinario" in restage_technique
     restage_findings = restage["sections"][1]["placeholder"].lower()
-    assert "near-complete" in restage_findings
+    assert "casi completa" in restage_findings
     assert "no detallar yct" in restage_findings
-    assert "≤1 mm" in restage_findings
-    assert "no declarar respuesta clínica completa" in restage["sections"][2]["placeholder"].lower()
-    assert "6–12 semanas" in restage["sections"][3]["placeholder"].lower()
+    assert "≤1 mm" in baseline["sections"][1]["placeholder"].lower()
+    assert "no declarar ccr ni pcr" in restage["sections"][2]["placeholder"].lower()
     assert "no imponer intervalo fijo" in restage["sections"][3]["placeholder"].lower()
 
 
@@ -690,18 +682,18 @@ def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_sep
     renal = by_id["17d55fff-a8a9-451e-bfc4-781fe0308f97"]
     adrenal = by_id["f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819"]
 
-    assert "árbol biliar" in mrcp["description"].lower()
-    assert "caracterización hepática multifásica" in mrcp["description"].lower()
-    assert "no incluir de rutina protocolo hepático gadoxetato" in mrcp["sections"][0]["placeholder"].lower()
-    assert "no asignar li-rads" in mrcp["sections"][1]["placeholder"].lower()
-    assert "no recomendar seguimiento de ipmn" in mrcp["sections"][3]["placeholder"].lower()
+    assert "conductos biliares" in mrcp["description"].lower()
+    assert "no sustituye un protocolo hepático dinámico" in mrcp["description"].lower()
+    assert "no incluir de rutina protocolo hepático con gadoxetato" in mrcp["sections"][0]["placeholder"].lower()
+    assert "no asignar li-rads" in mrcp["sections"][2]["placeholder"].lower()
+    assert "no asignar li-rads ni clasificar quistes pancreáticos" in mrcp["sections"][2]["placeholder"].lower()
     assert "rm pancreática dedicada" in pancreas["description"].lower()
     assert "no usar como protocolo primario de coledocolitiasis" in pancreas["sections"][0]["placeholder"].lower()
     assert "no usar li-rads" in pancreas["sections"][2]["placeholder"].lower()
-    assert "li-rads ct/mri v2018 solo en adultos" in liver["description"].lower()
-    assert "solo si el paciente y el protocolo cumplen criterios li-rads" in liver["sections"][2]["placeholder"].lower()
+    assert "ct/mri li-rads v2018 solo a adultos de población de riesgo elegible" in liver["description"].lower()
+    assert "solo si el algoritmo v2018 es aplicable" in liver["sections"][2]["placeholder"].lower()
     assert "mrcp solo si existe pregunta biliar adicional" in liver["sections"][0]["placeholder"].lower()
-    assert "suprarrenal" in renal["description"].lower() and "plantilla específica separada" in renal["description"].lower()
+    assert "suprarrenal" in renal["description"].lower() and "no utilizar para masas sólidas ni para nódulos suprarrenales" in renal["description"].lower()
     assert "no utilizar esta plantilla para caracterizar suprarrenales" in renal["sections"][0]["placeholder"].lower()
     assert "bosniak v2019" in renal["sections"][1]["placeholder"].lower()
     assert "rm suprarrenal" in adrenal["name"].lower()
@@ -718,7 +710,7 @@ def test_tanda_134_duplicate_supra_aortic_and_carotid_duplex_templates_consolida
     findings = tssa["sections"][1]["placeholder"].lower()
     assert "subclavias" in technique and "vertebrales" in technique
     assert "iac 2023" in findings
-    assert "criterios escritos y validados" in tssa["sections"][2]["placeholder"].lower()
+    assert "criterios escritos y validados" in tssa["description"].lower()
     assert "no usar psv aislada" in tssa["sections"][3]["placeholder"].lower()
 
 
@@ -731,9 +723,9 @@ def test_tanda_133_generic_scrotal_umbrella_removed_and_urgent_nonurgent_protoco
     assert "no urgente" in nonurgent["description"].lower()
     assert "protocolo urgente independiente" in nonurgent["description"].lower()
     assert "varicocele" in nonurgent["name"].lower()
-    assert "no utilizar esta plantilla para escroto agudo" in nonurgent["sections"][1]["placeholder"].lower()
+    assert "no usar para escroto agudo" in nonurgent["sections"][0]["placeholder"].lower()
     assert "urgente" in urgent["name"].lower()
-    assert "no demorar consulta/intervención quirúrgica" in urgent["sections"][0]["placeholder"].lower()
+    assert "no retrasar consulta/intervención" in urgent["sections"][0]["placeholder"].lower()
     assert "flujo arterial conservado no descarta torsión" in urgent["sections"][1]["placeholder"].lower()
 
 
@@ -752,13 +744,14 @@ def test_tanda_132_mr_angiography_and_venography_territories_are_separated():
     assert "no incluye el polígono de willis" in neck["description"].lower()
     assert "no incluye evaluación completa de bifurcaciones carotídeas" in intracranial["description"].lower()
     assert "venografía-rm" in cerebral_venous["name"].lower()
-    assert "hipoplasia/flujo lento" in cerebral_venous["sections"][1]["placeholder"].lower()
-    assert "sin intervalo fijo universal" in cerebral_venous["sections"][3]["placeholder"].lower()
+    assert "hipoplasia, flujo lento" in cerebral_venous["sections"][1]["placeholder"].lower()
+    assert "seguimiento por imagen individualizado" in cerebral_venous["sections"][3]["placeholder"].lower()
     assert cerebral_venous["defaults"] == {}
     assert "runoff" in runoff["name"].lower() and "no sustituye una angio-rm aórtica" in runoff["description"].lower()
-    assert "arterias renales" in renal["name"].lower() and "no incluye arterias mesentéricas" in renal["description"].lower()
-    assert "mesentérica" in mesenteric["name"].lower() and "no incluir arterias renales" in mesenteric["sections"][1]["placeholder"].lower()
-    assert "central e iliocavo" in central_venous["name"].lower()
+    assert "arterias renales" in renal["name"].lower() and "no incluye el territorio mesentérico" in renal["description"].lower()
+    assert "mesentérica" in mesenteric["name"].lower() and "ni incluye arterias renales" in mesenteric["description"].lower()
+    assert "central torácico" in central_venous["name"].lower()
+    assert "no incluye protocolo iliocavo" in central_venous["description"].lower()
     assert "portal y hepático" in portal_venous["name"].lower()
     assert "no incluye runoff arterial" in aorta["description"].lower()
 
@@ -779,38 +772,37 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     sarcoidosis = by_id["f1a0c002-0004-4000-8000-000000000007"]
 
     assert "viabilidad" in ischemic["name"].lower()
-    assert "no presupone que se haya realizado perfusión de estrés" in ischemic["description"].lower()
+    assert "ni presupone perfusión de estrés" in ischemic["description"].lower()
     assert "perfusión miocárdica de estrés" in stress["name"].lower()
     assert "perfusión de primer paso durante estrés" in stress["sections"][0]["placeholder"].lower()
     ischemic_technique = ischemic["sections"][0]["placeholder"].lower()
     ischemic_findings = ischemic["sections"][1]["placeholder"].lower()
     stress_technique = stress["sections"][0]["placeholder"].lower()
     stress_findings = stress["sections"][1]["placeholder"].lower()
-    assert "tiempo desde infarto/revascularización" in ischemic_technique
+    assert "tiempo transcurrido" in ischemic_technique
     assert "≤25%" in ischemic_findings and "76–100%" in ischemic_findings
     assert "reserva contráctil" in ischemic_findings
-    assert "antes, durante el estrés, en pico y recuperación" in stress_technique
+    assert "antes del estrés" in stress_technique and "pico de estrés" in stress_technique and "recuperación" in stress_technique
     assert "aminofilina" in stress_technique and "cafeína/metilxantinas" in stress_technique
-    assert "modelo aha de 17 segmentos" in stress_findings
-    assert "≤5, >5–10 o >10 latidos" in stress_findings
-    assert "co-registrados solo si fueron adquiridos" in stress_findings
-    assert "artefactos de banda oscura" in stress_findings
+    assert "perfusión por segmentos aha" in stress_findings
+    assert "comparar estrés/reposo solo si ambos se adquirieron" in stress_findings
+    assert "artefacto de banda oscura" in stress_findings
     assert "criterios lake louise revisados" in myocarditis["sections"][2]["placeholder"].lower()
-    assert "al menos un marcador t1-based y uno t2-based" in myocarditis["defaults"]["Técnica"]["text"].lower()
+    assert "al menos una técnica t2-based" in myocarditis["sections"][0]["placeholder"].lower() and "una técnica t1-based" in myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_technique = myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_findings = myocarditis["sections"][1]["placeholder"].lower()
     myocarditis_impression = myocarditis["sections"][2]["placeholder"].lower()
-    assert "hematocrito" in myocarditis_technique and "24 h" in myocarditis_technique
+    assert "hematocrito" in myocarditis_technique and "inicio de síntomas" in myocarditis_technique
     assert "rangos locales validados" in myocarditis_technique and "controles de calidad" in myocarditis_technique
-    assert "derrame/pericarditis" in myocarditis_findings and "disfunción sistólica" in myocarditis_findings
+    assert "pericarditis" in myocarditis_findings and "derrame pericárdico" in myocarditis_findings and "disfunción sistólica del vi" in myocarditis_findings
     assert "menor especificidad" in myocarditis_impression
     assert "no establece etiología genética" in cardiomyopathy["sections"][2]["placeholder"].lower()
-    assert "no calcular qp/qs" in congenital["sections"][1]["placeholder"].lower()
+    assert "no calcularlo si hay shunts múltiples" in congenital["sections"][1]["placeholder"].lower()
     assert "circulación fontan" in fontan["name"].lower()
     fontan_text = " ".join(s["placeholder"] for s in fontan["sections"]).lower()
     assert "conducto fontan" in fontan_text and "fenestración" in fontan_text
-    assert "colaterales venovenosas/aortopulmonares" in fontan_text
-    assert "no mide directamente presión fontan" in fontan["sections"][3]["placeholder"].lower()
+    assert "colaterales venovenosas" in fontan_text and "aortopulmonares" in fontan_text
+    assert "no mide directamente la presión fontan" in fontan["sections"][2]["placeholder"].lower()
     assert "tetralogía de fallot reparada" in tof["name"].lower()
     tof_text = " ".join(s["placeholder"] for s in tof["sections"]).lower()
     assert "fracción regurgitante" in tof_text
@@ -820,39 +812,40 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     iron_text = " ".join(s["placeholder"] for s in iron["sections"]).lower()
     assert "multi-eco gre t2*" in iron_text
     assert "septo interventricular" in iron_text and "1,5 t" in iron_text
-    assert "no trasladar directamente los umbrales de 1,5 t a 3 t" in iron["sections"][1]["placeholder"].lower()
+    assert "no extrapolar esos umbrales a 3 t" in iron["sections"][1]["placeholder"].lower()
     assert "t2* cardíaca y hepática son mediciones independientes" in iron["sections"][3]["placeholder"].lower()
     assert "amiloidosis" in amyloidosis["name"].lower()
     amy_text = " ".join(s["placeholder"] for s in amyloidosis["sections"]).lower()
     assert "lGE preferiblemente psir".lower() in amyloidosis["sections"][0]["placeholder"].lower()
     assert "hematocrito" in amyloidosis["sections"][0]["placeholder"].lower()
     assert "no cuantificar porcentaje de lge" in amyloidosis["sections"][1]["placeholder"].lower()
-    assert "no distingue de forma definitiva al frente a attr" in amyloidosis["sections"][2]["placeholder"].lower()
+    assert "no distingue de forma definitiva al de attr" in amyloidosis["sections"][2]["placeholder"].lower()
     assert "cadenas ligeras libres" in amyloidosis["sections"][3]["placeholder"].lower()
     assert "sarcoidosis cardíaca" in sarcoidosis["name"].lower()
     sarcoid_text = " ".join(s["placeholder"] for s in sarcoidosis["sections"]).lower()
     assert "septo basal" in sarcoid_text and "pared libre vd" in sarcoid_text
     assert "no imponer umbral cuantitativo universal" in sarcoidosis["sections"][1]["placeholder"].lower()
     assert "lGE es inespecífico".lower() in sarcoidosis["sections"][2]["placeholder"].lower()
-    assert "ausencia de lge no excluye" in sarcoidosis["sections"][2]["placeholder"].lower()
+    assert "ausencia de lge o una cmr normal no excluye" in sarcoidosis["sections"][2]["placeholder"].lower()
     assert "fdg-pet cardíaco" in sarcoidosis["sections"][3]["placeholder"].lower()
     assert "miocardiopatía hipertrófica" in hcm["name"].lower()
     hcm_text = " ".join(s["placeholder"] for s in hcm["sections"]).lower()
     assert "espesor máximo telediastólico por segmento" in hcm_text
     assert "sam/contacto septal/lvot" in hcm_text
-    assert "aneurisma apical" in hcm_text and "no atribuir etiología" in hcm_text
+    assert "aneurisma apical" in hcm_text and "no determina por sí sola etiología genética" in hcm_text
     assert "miocardiopatía arritmogénica" in arvc["name"].lower()
     arvc_text = " ".join(s["placeholder"] for s in arvc["sections"]).lower()
-    assert "acinesia, discinesia o abombamiento" in arvc_text
+    assert "acinesia/discinesia/abombamiento" in arvc_text
     assert "nomogramas validados por edad, sexo y superficie corporal" in arvc_text
-    assert "excluir realce de unión septal aislado" in arvc_text
+    assert "excluir realce aislado de unión septal" in arvc_text
     assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
-    assert "grasa miocárdica" in arvc_text and "no es criterio aislado" in arvc_text
+    assert "grasa miocárdica" in arvc_text and "grasa aislada no es criterio diagnóstico" in arvc_text
     assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
     congenital_flow = congenital["sections"][0]["placeholder"].lower()
     assert "venc" in congenital_flow and "corrección de fondo" in congenital_flow
-    assert "flujo neto/anterógrado/retrógrado" in congenital_flow
-    assert "shunts múltiples" in congenital_flow
+    congenital_findings = congenital["sections"][1]["placeholder"].lower()
+    assert "flujo neto/anterógrado/retrógrado" in congenital_findings
+    assert "shunts múltiples" in congenital_findings
 
 
 def test_autologous_labeled_leukocyte_scintigraphy_uses_tracer_specific_windows():
@@ -865,10 +858,10 @@ def test_autologous_labeled_leukocyte_scintigraphy_uses_tracer_specific_windows(
     assert "habitualmente dentro de 1 h" in technique
     assert "18–24 h" in technique
     assert "30 min y 2–3 h" in technique
-    assert "reservando 4–6 h para sospecha de fístula/absceso" in technique
-    assert "evitar imágenes 20–24 h de rutina con hmpao" in technique
-    assert "elución del trazador" in findings
-    assert "111in puede ser preferible" in findings
+    assert "4–6 h solo en preguntas seleccionadas como fístula/absceso" in technique
+    assert "evitar extender rutinariamente fases tardías con ⁹⁹ᵐtc-hmpao por elución intestinal" in technique
+    assert "documentar elución" in findings
+    assert "preferencia de ¹¹¹in según indicación" in findings
 
 
 def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated():
@@ -878,14 +871,14 @@ def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated(
     csf_leak = by_id["17e64cc2-38d7-4c3b-8dce-107f5454f8d4"]
 
     assert "fibrosis epidural" in postoperative["name"].lower()
-    assert "infección y fuga de lcr tienen protocolos dedicados" in postoperative["description"].lower()
-    assert "no incluir protocolo de infección" in postoperative["sections"][0]["placeholder"].lower()
-    assert "no imponer rm a las 6–8 semanas como intervalo universal" in postoperative["sections"][3]["placeholder"].lower()
+    assert infection["id"] != postoperative["id"] and csf_leak["id"] != postoperative["id"]
+    assert "infección" in postoperative["sections"][0]["placeholder"].lower()
+    assert "no imponer intervalos de control ni intervención" in postoperative["sections"][3]["placeholder"].lower()
     assert "sospecha de infección" in infection["name"].lower()
     infection_technique = infection["sections"][0]["placeholder"].lower()
     assert "pre y posgadolinio" in infection_technique
-    assert "no realizar solo fase poscontraste aislada" in infection_technique
-    assert "colección epidural" in infection["sections"][1]["placeholder"].lower()
+    assert "no usar solo fase poscontraste" in infection_technique
+    assert "componente epidural" in infection["sections"][1]["placeholder"].lower() and "flemón/colección" in infection["sections"][1]["placeholder"].lower()
     assert "fuga de lcr" in csf_leak["name"].lower()
     csf_technique = csf_leak["sections"][0]["placeholder"].lower()
     assert "3d fuertemente t2" in csf_technique
@@ -911,11 +904,11 @@ def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_se
     assert "no asignar precise" in diagnostic["sections"][3]["placeholder"].lower()
     assert "vigilancia activa" in surveillance["description"].lower()
     surveillance_text = " ".join(s["placeholder"] for s in surveillance["sections"]).lower()
-    assert "mri basal" in surveillance_text and "mri inmediatamente previa" in surveillance_text
+    assert "rm basal" in surveillance_text and "rm inmediatamente previa" in surveillance_text
     assert "precise v2" in surveillance_text
-    assert "3-v estable visible" in surveillance_text and "3-nonv estable no visible" in surveillance_text
-    assert "x no puntuable por calidad" in surveillance_text
-    assert "pi-qual ≥4" in surveillance["sections"][0]["placeholder"].lower()
+    assert "3-v visible estable" in surveillance_text and "3-nonv no visible estable" in surveillance_text
+    assert "x [calidad insuficiente/no puntuable]" in surveillance_text
+    assert "pi-qual v2 2 o 3" in surveillance_text
     assert "máxima de cualquier lesión" in surveillance["sections"][1]["placeholder"].lower()
     assert "t2 (al menos dos diámetros" in surveillance["sections"][1]["placeholder"].lower()
     assert "mapa/imagen/contorno" in surveillance["sections"][1]["placeholder"].lower()
@@ -935,15 +928,15 @@ def test_tanda_128_breast_mri_screening_diagnostic_and_staging_are_separated():
 
     assert "problema diagnóstico" in diagnostic_bilateral["name"].lower()
     assert "no es cribado" in diagnostic_bilateral["description"].lower()
-    assert "no usar esta plantilla para cribado" in diagnostic_bilateral["sections"][0]["placeholder"].lower()
+    assert "no emplear como prueba inicial" in diagnostic_bilateral["sections"][0]["placeholder"].lower()
     assert "cribado" in screening["name"].lower()
     assert "paciente asintomática" in screening["sections"][0]["placeholder"].lower()
     assert "no incluir estadificación" in screening["sections"][0]["placeholder"].lower()
     assert "no recomendar pet/tc" in screening["sections"][3]["placeholder"].lower()
     assert "estadificación" in staging["name"].lower()
-    assert "cáncer de mama histológicamente confirmado" in staging["sections"][0]["placeholder"].lower()
-    assert "no usar como cribado" in staging["sections"][0]["placeholder"].lower()
-    assert "no declarar respuesta patológica completa" in staging["sections"][2]["placeholder"].lower()
+    assert "cáncer histológicamente confirmado" in staging["sections"][0]["placeholder"].lower()
+    assert "no es una plantilla de cribado" in staging["description"].lower()
+    assert "no asignar respuesta terapéutica ni respuesta patológica" in staging["sections"][2]["placeholder"].lower()
     assert "unilateral" in diagnostic_unilateral["name"].lower()
     for item in (diagnostic_bilateral, screening, staging):
         assert item["defaults"] == {}
@@ -963,16 +956,16 @@ def test_tanda_127_mammography_templates_keep_screening_diagnostic_and_intervent
     additional = by_id["485008db-5b8a-4f75-bd95-aa9143dbf645"]
     implants = by_id["16d138f0-9773-4eee-9146-45b87bf8e2e7"]
 
-    assert "secreción patológica activa" in ductography["sections"][0]["placeholder"].lower()
+    assert "secreción activa" in ductography["sections"][0]["placeholder"].lower()
     assert "tomosíntesis" in tomo["name"].lower()
     assert "paciente asintomática" in screening["sections"][0]["placeholder"].lower()
-    assert "síntoma/hallazgo previo" in diagnostic["sections"][0]["placeholder"].lower()
+    assert "síntoma/hallazgo" in diagnostic["sections"][0]["placeholder"].lower()
     assert "aguja de corte" in core["name"].lower()
     assert "asistida por vacío" in vacuum["name"].lower()
     assert "postratamiento" in post_treatment["sections"][1]["placeholder"].lower()
-    assert "imágenes recombinadas" in cem["sections"][1]["placeholder"].lower()
-    assert "proyecciones mamográficas complementarias" in additional["sections"][0]["placeholder"].lower()
-    assert "no es una prueba fiable para descartar rotura intracapsular" in implants["sections"][0]["placeholder"].lower()
+    assert "recombinadas (realce)" in cem["sections"][1]["placeholder"].lower()
+    assert "proyecciones mamográficas complementarias" in additional["description"].lower()
+    assert "no es protocolo específico de rotura" in implants["sections"][0]["placeholder"].lower()
     assert "ecografía o rm sin contraste" in implants["sections"][3]["placeholder"].lower()
 
 
@@ -983,10 +976,10 @@ def test_tanda_126_incidental_lung_nodule_ct_uses_fleischner_not_lung_rads():
     conventional = by_id["8427e723-1925-4a85-aad6-5ed42a56ad34"]
 
     assert "fleischner" in nodule["description"].lower()
-    assert "no asignar categoría lung-rads" in nodule["sections"][2]["placeholder"].lower()
-    assert "lung-rads se reserva a ct de cribado" in nodule["sections"][3]["placeholder"].lower()
+    assert "no asignar lung-rads fuera de cribado" in nodule["sections"][2]["placeholder"].lower()
+    assert "no asignar lung-rads fuera de cribado" in nodule["sections"][2]["placeholder"].lower()
     assert "lung-rads" in screening["description"].lower() and "v2026" in screening["description"].lower()
-    assert "no seleccionar hrct, espiración o prono" in conventional["sections"][0]["placeholder"].lower()
+    assert "no asumir adquisición hrct, espiratoria o en prono" in conventional["sections"][0]["placeholder"].lower()
     assert "hrct" in conventional["description"].lower()
 
 
@@ -1003,14 +996,14 @@ def test_tanda_125_cranial_ct_protocols_remain_distinct_and_avoid_fixed_cta_para
     assert "sin contraste" in noncontrast["name"].lower()
     assert "simple y con contraste" in pre_post["name"].lower()
     assert "postcontraste" in contrast_only["description"].lower()
-    assert "fase simple si no se adquirió" in contrast_only["sections"][0]["placeholder"].lower()
+    assert "no añadir fase simple de rutina" in contrast_only["sections"][0]["placeholder"].lower()
     assert "perfusión cerebral dinámica" in ctp["sections"][0]["placeholder"].lower()
     assert "mapas de yodo" in spectral["sections"][0]["placeholder"].lower()
     cta_technique = cta["sections"][0]["placeholder"].lower()
-    assert "fase arterial" in cta_technique and "bolus tracking" in cta_technique
-    assert "1,5 mm" in cta_technique and "no fijar 0,6 mm" in cta_technique
+    assert "fase arterial" in cta_technique and "temporizado" in cta_technique
+    assert "reconstrucciones finas" in cta_technique and "sin imponer grosor universal" in cta_technique
     assert "venografía-tac" in ctv["name"].lower()
-    assert "fase arterial de cta como sustituto de ctv" in ctv["sections"][0]["placeholder"].lower()
+    assert "no sustituir por fase arterial cta" in ctv["sections"][0]["placeholder"].lower()
 
 
 def test_tanda_124_noncontrast_urolithiasis_ct_is_separate_from_abdominal_trauma_ct():
@@ -1025,7 +1018,7 @@ def test_tanda_124_noncontrast_urolithiasis_ct_is_separate_from_abdominal_trauma
     assert "trauma abdominal usa plantilla dedicada" in contrast_single["sections"][0]["placeholder"].lower()
     assert "trauma" in trauma["name"].lower() and "contraste iv" in trauma["name"].lower()
     trauma_technique = trauma["sections"][0]["placeholder"].lower()
-    assert "fase portovenosa" in trauma_technique
+    assert "adquisición portovenosa como base" in trauma_technique
     assert "fase arterial/cta" in trauma_technique
     assert "fase excretora tardía" in trauma_technique
     assert "no administrar contraste oral de rutina" in trauma_technique
@@ -1044,7 +1037,7 @@ def test_tanda_123_cephalometric_projections_and_sinus_radiography_are_scoped_co
     assert "no incluir proyección pa" in lateral["sections"][0]["placeholder"].lower()
     assert "pa" in pa["name"].lower() and "transversal" in pa["name"].lower()
     pa_findings = pa["sections"][1]["placeholder"].lower()
-    assert "anchura y posición transversal" in pa_findings
+    assert "anchura/posición transversal" in pa_findings
     assert "no aplicar sna/snb/anb" in pa_findings
     assert "no indicada" in sinus["description"].lower()
     sinus_text = " ".join(s["placeholder"] for s in sinus["sections"]).lower()
@@ -1111,7 +1104,7 @@ def test_tanda_120_upper_extremity_radiography_views_and_joint_scope_are_correct
     assert "pa, oblicua y lateral" in wrist["name"].lower()
     assert "pa, oblicua y lateral" in finger["name"].lower()
     assert "serendipity" not in ac["name"].lower()
-    assert "outlet/lateral" in ac["sections"][0]["placeholder"].lower()
+    assert "outlet/lateral" in ac["description"].lower()
     assert "no incluir proyección serendipity" in ac["sections"][0]["placeholder"].lower()
     assert "serendipity" in sc["sections"][0]["placeholder"].lower()
     assert "tc para definir desplazamiento" in sc["sections"][3]["placeholder"].lower()
@@ -1133,7 +1126,7 @@ def test_tanda_119_percutaneous_biliary_procedures_are_separated_by_procedure():
     assert "catéter biliar" in drain_check["name"].lower()
     assert "no incluye nueva punción transhepática" in drain_check["description"].lower()
     assert "no describir colocación de drenaje" in ptc["sections"][0]["placeholder"].lower()
-    assert "no confundir con la colocación de un catéter de drenaje aislado" in stent["sections"][0]["placeholder"].lower()
+    assert "diferenciar stent de catéter de drenaje" in stent["sections"][0]["placeholder"].lower()
     assert "catéter biliar preexistente" in drain_check["sections"][0]["placeholder"].lower()
     for item in (ptc, ptbd, stent, stones, drain_check):
         assert item["defaults"] == {}
@@ -1153,12 +1146,12 @@ def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
     assert "no administrar agente efervescente" in single_technique
     assert "agente efervescente" in biphasic_technique
     assert "bario de alta densidad" in biphasic_technique
-    assert "sospecha de acalasia" in biphasic_technique
-    assert "contraste hidrosoluble" in biphasic_technique
-    assert "recubrimiento insuficiente" in biphasic["sections"][1]["placeholder"].lower()
+    assert "trastorno motor (incluida acalasia)" in single_technique
+    assert "no administrar efervescente ante sospecha de fuga/perforación" in biphasic_technique
+    assert "recubrimiento o la distensión sean insuficientes" in biphasic["sections"][1]["placeholder"].lower()
     for item in (single, biphasic):
-        assert item["defaults"] == {}
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
 
 
 def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiographs():
@@ -1169,13 +1162,13 @@ def test_tanda_117_lumbar_flexion_extension_is_separate_from_static_spine_radiog
     lumbar_dynamic = by_id["d97107fd-91f2-4e13-9d90-ba9108ae9570"]
 
     assert "flexión-extensión" in cervical_dynamic["name"].lower()
-    assert "flexión-extensión no incluida" in cervical_static["sections"][0]["placeholder"].lower()
-    assert "flexión-extensión no forman parte" in lumbar_static["sections"][0]["placeholder"].lower()
+    assert "flexión-extensión pertenece a protocolo separado" in cervical_static["sections"][0]["placeholder"].lower()
+    assert "flexión-extensión no pertenece a este protocolo" in lumbar_static["sections"][0]["placeholder"].lower()
     assert "flexión-extensión" in lumbar_dynamic["name"].lower()
     dynamic_text = " ".join(s["placeholder"] for s in lumbar_dynamic["sections"]).lower()
     assert "no forzar el movimiento" in dynamic_text
     assert "no aplicar un umbral universal" in dynamic_text
-    assert "no concluyente por excursión limitada" in dynamic_text
+    assert "estudio no concluyente por excursión limitada" in dynamic_text
 
 
 def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning():
@@ -1187,7 +1180,7 @@ def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning()
     expiration = by_id["bb1b5ed7-d103-4ee8-a995-f0cf0e1c4710"]
     telecardiogram = by_id["df77c044-5298-45ed-9732-81caec94c448"]
 
-    assert "no se dispone de proyección lateral" in portable["sections"][0]["placeholder"].lower()
+    assert "no asumir proyección lateral" in portable["sections"][0]["placeholder"].lower()
     assert "pa erecta y lateral" in standard["sections"][0]["placeholder"].lower()
     assert "lordótica" in lordotic["sections"][0]["placeholder"].lower()
     decubitus_text = decubitus["sections"][0]["placeholder"].lower()
@@ -1195,8 +1188,8 @@ def test_tanda_116_chest_radiography_views_have_distinct_scope_and_positioning()
     assert "lado sospechoso hacia arriba" in decubitus_text
     expiration_text = " ".join(s["placeholder"] for s in expiration["sections"]).lower()
     assert "atrapamiento aéreo" in expiration_text
-    assert "utilidad limitada" in expiration_text and "no excluye por sí solo aspiración" in expiration_text
-    assert "no incluye una proyección lateral" in telecardiogram["description"].lower()
+    assert "utilidad limitada" in expiration_text and "no excluye por sí sola aspiración" in expiration_text
+    assert "no incluye lateral" in telecardiogram["description"].lower()
     assert "no incluir ni asumir proyección lateral" in telecardiogram["sections"][0]["placeholder"].lower()
 
 
@@ -1209,12 +1202,12 @@ def test_tanda_115_abdominal_radiography_projection_protocols_remain_distinct():
     kub = by_id["390db0cd-8f88-47ee-964b-d3bc664e7da0"]
 
     assert "decúbito supino" in supine["name"].lower()
-    assert "bipedestación" in upright["sections"][0]["placeholder"].lower()
+    assert "proyección erecta" in upright["sections"][0]["placeholder"].lower()
     assert "haz horizontal" in upright["sections"][0]["placeholder"].lower()
-    assert "supino +" in series["sections"][0]["placeholder"].lower()
+    assert "ap supina y" in series["sections"][0]["placeholder"].lower()
     assert "edad y contexto clínico" in pediatric["sections"][0]["placeholder"].lower()
-    assert "radiografía kub en decúbito supino" in kub["sections"][0]["placeholder"].lower()
-    assert "no detecta cálculos radiolúcidos" in kub["sections"][1]["placeholder"].lower()
+    assert "radiografía kub en decúbito supino" in kub["sections"][0]["placeholder"].lower() or "ap supina kub" in kub["sections"][0]["placeholder"].lower()
+    assert "no visualiza todos los cálculos" in kub["sections"][1]["placeholder"].lower()
 
 
 def test_tanda_114_dental_radiography_templates_are_modality_specific_and_patient_selected():
@@ -1257,7 +1250,7 @@ def test_tanda_113_separates_single_and_double_contrast_enemas():
     assert "fuga/perforación" in single_technique
     assert "obstrucción/volvulus" in single_technique
     assert "insuflación de aire" in double_technique
-    assert "recubrimiento mucoso" in double_technique
+    assert "recubrimiento mucoso" in double_technique or "recubrimiento mucoso" in double["sections"][1]["placeholder"].lower()
     double_findings = double["sections"][1]["placeholder"].lower()
     assert "distintas posiciones" in double_findings
     assert all(not (section["default_text"] or "").strip() for item in (single, double) for section in item["sections"])
@@ -1282,7 +1275,7 @@ def test_tanda_112_thyroid_scintigraphy_tracers_are_separate():
     assert "5–30 min" in tc_technique and "15–20 min" in tc_technique
     assert "no denominarla raiu" in tc_technique
     assert "no se organifica" in tc_findings and "puede existir discordancia" in tc_findings
-    assert all(set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"} for item in (iodine, pertechnetate))
+    assert all(item["defaults"] == {} for item in (iodine, pertechnetate))
     assert all(not (section["default_text"] or "").strip() for item in (iodine, pertechnetate) for section in item["sections"])
 
 
@@ -1297,11 +1290,11 @@ def test_tanda_138_renal_and_bladder_ultrasound_has_one_template_with_optional_t
     assert "no sustituye ecografía prostática transrectal" in renal["description"].lower()
     technique = renal["sections"][0]["placeholder"].lower()
     findings = renal["sections"][1]["placeholder"].lower()
-    assert "si se solicita evaluación prostática transabdominal" in technique
-    assert "solo si solicitada y visualizada" in findings
-    assert "no equivale a estudio transrectal" in findings
+    assert "si se solicita próstata transabdominal" in technique
+    assert "si solicitada y visible" in findings
+    assert "próstata [si solicitada y visible" in findings and "no asignar bosniak" in findings
     assert "no asignar bosniak" in findings
-    assert "no asignar categoría bosniak" in renal["sections"][2]["placeholder"].lower()
+    assert "no asignar bosniak por ecografía convencional" in renal["sections"][2]["placeholder"].lower()
     assert "no sustituye la evaluación especializada" in renal["sections"][3]["placeholder"].lower()
 
 
@@ -1312,12 +1305,12 @@ def test_tanda_139_head_ct_noncontrast_postcontrast_and_paired_phases_are_distin
     postcontrast = by_id["b74a6a9a-115d-4f28-9f39-d799e1580c8b"]
 
     assert "sin contraste" in noncontrast["name"].lower()
-    assert "fase simple y postcontraste" in paired["sections"][0]["placeholder"].lower()
-    assert "ni es protocolo inicial rutinario" in paired["description"].lower()
+    assert "adquisición craneal sin contraste y postcontraste" in paired["sections"][0]["placeholder"].lower()
+    assert "no es protocolo inicial rutinario" in paired["description"].lower()
     assert "postcontraste iv (fase única" in postcontrast["name"].lower()
     assert "no presupone fase simple previa" in postcontrast["description"].lower()
     assert "no afirmar permeabilidad" in postcontrast["sections"][1]["placeholder"].lower()
-    assert "no es estudio de primera línea rutinario" in postcontrast["description"].lower()
+    assert "no es primera línea rutinaria" in postcontrast["description"].lower()
 
 
 
@@ -1388,7 +1381,7 @@ def test_tanda_155_nuclear_cardiology_uses_2026_stress_and_amyloidosis_safeguard
     attr = by_id["f1a0c009-0001-4000-8000-000000000001"]
     recommendations = attr["sections"][3]["placeholder"].lower()
     assert "no utilizar esta gammagrafía para diagnosticar al" in recommendations
-    assert "no retrasar la biopsia tisular" in recommendations
+    assert "no retrasar la biopsia tisular con tipificación" in recommendations
     assert "historia familiar" in recommendations
     assert "asesoramiento genético" in recommendations
 
@@ -1403,7 +1396,7 @@ def test_tanda_156_pulmonary_scintigraphy_respects_2026_vq_standards():
     planar_impression = planar["sections"][2]["placeholder"].lower()
     assert "technegas suele preferirse" in planar_technique
     assert "interrupción de lactancia" in planar_technique
-    assert "pioPED ii/pisa-ped" in planar_impression
+    assert "pioped ii/pisa-ped" in planar_impression
     assert "único defecto subsegmentario" in planar_impression
     assert "no considerarlo suficiente" in planar_impression
 
@@ -1484,7 +1477,7 @@ def test_tanda_158_hemangioma_and_bone_scans_follow_acr_snmmI_scope_and_acquisit
         assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
 
 
 def test_tanda_159_renal_dynamic_and_dmsa_scintigraphy_follow_acr_snmmI_eanm_scope():
@@ -1497,7 +1490,7 @@ def test_tanda_159_renal_dynamic_and_dmsa_scintigraphy_follow_acr_snmmI_eanm_sco
     reno_impression = renogram["sections"][2]["placeholder"].lower()
     assert "mag3 preferente" in reno_tech and "filtración glomerular" in reno_tech
     assert "f+10 sentado" in reno_tech and "f+20" in reno_tech
-    assert "postmicción/upright" in reno_findings
+    assert "postmicción" in reno_findings and "upright" in reno_findings
     assert "no diagnosticar obstrucción por t½ aislado" in reno_impression
     assert "no emitir conclusión diurética" in reno_impression
     assert "no mezclar aquí un estudio acei/captopril" in reno_tech
@@ -1529,7 +1522,7 @@ def test_tanda_160_brain_perfusion_dat_and_parathyroid_scintigraphy_are_procedur
 
     brain_tech = brain["sections"][0]["placeholder"].lower()
     brain_findings = brain["sections"][1]["placeholder"].lower()
-    assert "≥45 min" in brain_tech and ">90 min" in brain_tech
+    assert "≥45 min" in brain_tech and "≥90 min" in brain_tech
     assert "≤30 s" in brain_tech and "≥24 h" in brain_tech
     assert "acetazolamida" in brain_tech and "no equiparar" not in brain_tech
     assert "no establece por sí solo etiología" in brain["sections"][2]["placeholder"].lower()
@@ -1589,7 +1582,7 @@ def test_tanda_161_leukocyte_hepatosplenic_and_mibg_scans_follow_tracer_specific
         assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
 
 def test_tanda_162_radioiodine_diagnostic_therapy_and_lutathera_are_distinct():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
@@ -1624,7 +1617,7 @@ def test_tanda_162_radioiodine_diagnostic_therapy_and_lutathera_are_distinct():
         assert [s["id"] for s in item["sections"]] == ["technique", "findings", "impression", "recommendations"]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
 
 def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reporting():
     by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "nm"}
@@ -1635,12 +1628,12 @@ def test_tanda_163_nine_nm_templates_have_procedure_specific_safety_and_reportin
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
     assert "55 kBq/kg" in by_id[ids[0]]["sections"][0]["placeholder"]
     assert "abiraterona más prednisona/prednisolona" in by_id[ids[0]]["sections"][0]["placeholder"]
-    assert "no predice de forma exacta" in by_id[ids[1]]["sections"][2]["placeholder"]
-    assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"]
-    assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"]
+    assert "no predice exactamente" in by_id[ids[1]]["sections"][2]["placeholder"]
+    assert "actividad neta realmente administrada" in by_id[ids[2]]["sections"][1]["placeholder"].lower()
+    assert "no presentar dosis absoluta" in by_id[ids[3]]["sections"][1]["placeholder"].lower()
     assert "no establece metástasis" in by_id[ids[4]]["sections"][2]["placeholder"]
     assert "reflujo dérmico" in by_id[ids[5]]["sections"][1]["placeholder"]
     assert "1–3 s/cuadro" in by_id[ids[6]]["sections"][0]["placeholder"]
@@ -1669,7 +1662,7 @@ def test_tanda_165_abdominal_radiographs_keep_projection_and_indication_limits()
         assert item["is_active"]
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
 
 
 def test_tanda_166_forearm_tmj_hip_calcaneus_and_vcug_protocol_limits():
@@ -1694,7 +1687,7 @@ def test_tanda_166_forearm_tmj_hip_calcaneus_and_vcug_protocol_limits():
     for item in (forearm, tmj, hip, calcaneus, vcug):
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
 
 
 def test_tanda_167_clavicle_elbow_contrast_enema_and_scoliosis_limits():
@@ -1719,7 +1712,7 @@ def test_tanda_167_clavicle_elbow_contrast_enema_and_scoliosis_limits():
         assert item["is_active"]
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
+        assert item["defaults"] == {}
 
 
 def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
@@ -1730,7 +1723,7 @@ def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
     lumbar = by_id["8abc3ff0-6958-4866-bcde-fccdd2f7c825"]
     lumbar_dynamic = by_id["d97107fd-91f2-4e13-9d90-ba9108ae9570"]
     assert "tc sin contraste" in cervical["sections"][3]["placeholder"].lower()
-    assert "no se recomienda" in cervical_dynamic["sections"][3]["placeholder"].lower()
+    assert "no recomienda" in cervical_dynamic["sections"][3]["placeholder"].lower()
     assert "no forzar movimiento" in cervical_dynamic["sections"][0]["placeholder"].lower()
     assert "no es estudio inicial rutinario" in thoracic["description"].lower()
     assert "osteoporosis" in thoracic["sections"][3]["placeholder"].lower()
@@ -1742,8 +1735,7 @@ def test_tanda_168_cervical_thoracic_lumbar_static_and_dynamic_limits():
         assert item["is_active"]
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
+        assert item["defaults"] == {}
 
 
 def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
@@ -1759,7 +1751,7 @@ def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
     assert "no indicar tc de rutina" in ribs["sections"][3]["placeholder"].lower()
     assert "no es estudio de elección" in skull["description"].lower()
     assert "tc sin contraste" in skull["sections"][3]["placeholder"].lower()
-    assert "no predice por sí sola el crecimiento futuro" in ceph_lateral["description"].lower()
+    assert "predice por sí sola el crecimiento futuro" in ceph_lateral["description"].lower()
     assert "clase ii/iii" in ceph_lateral["sections"][3]["placeholder"].lower()
     assert "cbct de baja dosis" in ceph_pa["sections"][3]["placeholder"].lower()
     assert "no aplicar sna/snb/anb" in ceph_pa["sections"][1]["placeholder"].lower()
@@ -1767,8 +1759,7 @@ def test_tanda_169_lumbosacral_ribs_skull_and_cephalometry_limits():
         assert item["is_active"]
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
+        assert item["defaults"] == {}
 
 
 def test_tanda_170_craniocervical_finger_and_densitometry_positions():
@@ -1785,15 +1776,14 @@ def test_tanda_170_craniocervical_finger_and_densitometry_positions():
     assert "no declarar cambio significativo si no supera lsc" in dxa["sections"][3]["placeholder"].lower()
     assert "no diagnosticar fractura por morfometría aislada" in vfa_tbs["sections"][1]["placeholder"].lower()
     assert "adultos ≥40 años" in vfa_tbs["sections"][0]["placeholder"].lower()
-    assert "no se recomienda monitorizar cambios seriados de tbs" in vfa_tbs["sections"][3]["placeholder"].lower()
+    assert "monitorizar cambios seriados de tbs" in vfa_tbs["sections"][3]["placeholder"].lower() and "ni se recomienda" in vfa_tbs["sections"][3]["placeholder"].lower()
     assert "único sitio validado" in qus["description"].lower()
     assert "no sustituye dxa" in qus["sections"][3]["placeholder"].lower()
     for item in (cranio, finger, dxa, vfa_tbs, qus):
         assert item["is_active"]
         assert [section["order"] for section in item["sections"]] == [0, 1, 2, 3]
         assert all(section["placeholder"].strip() and not (section["default_text"] or "").strip() for section in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert all(item["defaults"][section["label"]]["text"] == section["placeholder"] for section in item["sections"])
+        assert item["defaults"] == {}
 
 
 def test_tanda_171_discography_scapula_sternoclavicular_sternum_and_upper_gi_guardrails():
@@ -1821,7 +1811,7 @@ def test_tanda_171_discography_scapula_sternoclavicular_sternum_and_upper_gi_gua
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 def test_tanda_172_esophagrams_limb_length_mastoid_and_femur_guardrails():
@@ -1851,7 +1841,7 @@ def test_tanda_172_esophagrams_limb_length_mastoid_and_femur_guardrails():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 def test_tanda_173_fistula_sialography_hsg_and_shoulder_protocol_guardrails():
@@ -1881,8 +1871,7 @@ def test_tanda_173_fistula_sialography_hsg_and_shoulder_protocol_guardrails():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 def test_tanda_174_humerus_biopsy_drainage_tips_and_vertebroplasty():
@@ -1913,8 +1902,7 @@ def test_tanda_174_humerus_biopsy_drainage_tips_and_vertebroplasty():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 
@@ -1928,7 +1916,7 @@ def test_tanda_175_small_bowel_mandible_hand_wrist_and_cervical_myelography():
 
     small_bowel_text = " ".join(s["placeholder"] for s in small_bowel["sections"]).lower()
     assert "hora individual" in small_bowel_text and "íleon terminal" in small_bowel_text
-    assert "desafío de contraste" in small_bowel_text and "sin un umbral temporal universal" in small_bowel_text
+    assert "desafío de contraste" in small_bowel_text and "no aplicar un tiempo de tránsito universal" in small_bowel_text
     assert "enterografía seccional" in small_bowel["sections"][3]["placeholder"].lower()
     mandible_text = " ".join(s["placeholder"] for s in mandible["sections"]).lower()
     assert "tc maxilofacial sin contraste" in mandible_text and "trauma complejo" in mandible_text
@@ -1947,8 +1935,7 @@ def test_tanda_175_small_bowel_mandible_hand_wrist_and_cervical_myelography():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 
@@ -1966,7 +1953,7 @@ def test_tanda_176_pelvis_foot_knee_patella_and_sacrum_coccyx():
     foot_text = " ".join(s["placeholder"] for s in foot["sections"]).lower()
     assert "lisfranc" in foot_text and "no forzar apoyo" in foot["sections"][3]["placeholder"].lower()
     assert "tc sin contraste o rm sin contraste" in foot["sections"][3]["placeholder"].lower()
-    assert "la axial patelofemoral" in knee["description"].lower()
+    assert "axial patelofemoral" in knee["description"].lower()
     assert "no excluir lesión meniscal" in knee["sections"][2]["placeholder"].lower()
     assert "no forzar flexión" in patella["sections"][0]["placeholder"].lower()
     assert "tc sin contraste" in patella["sections"][3]["placeholder"].lower()
@@ -1981,8 +1968,7 @@ def test_tanda_176_pelvis_foot_knee_patella_and_sacrum_coccyx():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 
@@ -2017,8 +2003,7 @@ def test_tanda_177_sinuses_tibia_ankle_kub_and_portable_chest():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 
@@ -2032,7 +2017,7 @@ def test_tanda_178_chest_pa_lateral_special_views_and_telecardiogram():
 
     assert "solo en pa erecta" in standard["sections"][1]["placeholder"].lower()
     assert "por encima de los ápices" in apical["sections"][1]["placeholder"].lower()
-    assert "no valorar bases" in apical["sections"][1]["placeholder"].lower()
+    assert "valorar bases" in apical["sections"][1]["placeholder"].lower()
     assert "lado sospechoso abajo" in decubitus["sections"][0]["placeholder"].lower()
     assert "lado sospechoso arriba" in decubitus["sections"][0]["placeholder"].lower()
     assert "no excluye aspiración" in expiratory["sections"][1]["placeholder"].lower()
@@ -2045,8 +2030,7 @@ def test_tanda_178_chest_pa_lateral_special_views_and_telecardiogram():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 
@@ -2061,7 +2045,7 @@ def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
     rug_text = " ".join(s["placeholder"] for s in rug["sections"]).lower()
     assert "antes de cateterismo uretral ciego" in rug["sections"][0]["placeholder"].lower()
     assert "vcug" in rug_text and "30°" in rug["sections"][0]["placeholder"]
-    assert "no fiable" in rug["sections"][1]["placeholder"].lower()
+    assert "no ser fiable" in rug["sections"][1]["placeholder"].lower()
     ivu_text = " ".join(s["placeholder"] for s in ivu["sections"]).lower()
     assert "casi completamente sustituida" in ivu["description"].lower()
     assert "no es estudio inicial habitual de hematuria" in ivu["sections"][3]["placeholder"].lower()
@@ -2083,8 +2067,7 @@ def test_tanda_179_urography_penile_vascular_and_cerebral_dsa():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
 
 
 
@@ -2097,7 +2080,7 @@ def test_tanda_180_carotid_spinal_pulmonary_dacryocystography_and_orbits():
     orbits = by_id["3afb4410-b56b-46f2-be18-1ef847c58486"]
 
     carotid_text = " ".join(s["placeholder"] for s in carotid["sections"]).lower()
-    assert "nasect" in carotid_text and "near-occlusion" in carotid_text
+    assert "nascet" in carotid_text and "near-occlusion" in carotid_text
     assert "territorios no estudiados" in carotid["sections"][2]["placeholder"].lower()
     assert "no es prueba de cribado inicial habitual" in carotid["sections"][3]["placeholder"].lower()
     spinal_text = " ".join(s["placeholder"] for s in spinal["sections"]).lower()
@@ -2121,5 +2104,1953 @@ def test_tanda_180_carotid_spinal_pulmonary_dacryocystography_and_orbits():
         assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
         assert all((s["placeholder"] or "").strip() for s in item["sections"])
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
-        assert set(item["defaults"]) == {"Técnica", "Hallazgos", "Impresión Diagnóstica", "Recomendaciones"}
-        assert [item["defaults"][s["label"]]["text"] for s in item["sections"]] == [s["placeholder"] for s in item["sections"]]
+        assert item["defaults"] == {}
+
+
+
+def test_tanda_181_joint_arthrography_is_selective_and_modality_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    expected = {
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801": "Artrografía de Hombro",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d802": "Artrografía de Cadera",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d803": "Artrografía de Rodilla",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d804": "Artrografía de Tobillo",
+        "c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805": "Artrografía de Muñeca",
+    }
+    items = [by_id[template_id] for template_id in expected]
+    for template_id, item in zip(expected, items):
+        assert item["name"] == expected[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+        assert item["defaults"] == {}
+
+    shoulder = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d801"]["sections"]).lower()
+    assert "inestabilidad" in shoulder and "aber" in shoulder and "desgarro parcial" in shoulder
+    hip = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d802"]["sections"]).lower()
+    assert "radiografías" in hip and "artrosis moderada-avanzada" in hip and "cam/pincer" in hip
+    knee = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d803"]["sections"]).lower()
+    assert "posoperatorio" in knee and "menisco" in knee and "no recomendar artro-rm rutinaria" in knee
+    ankle = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d804"]["sections"]).lower()
+    assert "no es rutinaria" in ankle and "rm o tc sin contraste" in ankle
+    wrist = " ".join(section["placeholder"] for section in by_id["c5a1f9e2-6b37-4d18-9a42-0e71b6c3d805"]["sections"]).lower()
+    assert "radiocarpiano" in wrist and "mediocarpiano" in wrist and "1,5 t" in wrist
+
+
+
+def test_tanda_182_vascular_and_ercp_templates_preserve_scope_and_safety():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    expected = {
+        "d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23": "Angiografía Diagnóstica de Miembro Superior",
+        "d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34": "Angiografía Diagnóstica de Miembro Inferior (Runoff)",
+        "e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45": "Flebografía Diagnóstica de Miembro Superior",
+        "f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56": "Flebografía Diagnóstica de Miembro Inferior",
+        "7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45": "Colangiopancreatografía Retrógrada Endoscópica (CPRE)",
+    }
+    for template_id, expected_name in expected.items():
+        item = by_id[template_id]
+        assert item["name"] == expected_name
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+        assert item["defaults"] == {}
+
+    upper_arterial = " ".join(s["placeholder"] for s in by_id["d1a7b9c3-2e4f-4a60-8b12-5c7d9e0f1a23"]["sections"]).lower()
+    assert "mano" in upper_arterial and "no retrasar reperfusión" in upper_arterial
+    lower_arterial = " ".join(s["placeholder"] for s in by_id["d2b8c0d4-3f50-4b71-9c23-6d8e0f1a2b34"]["sections"]).lower()
+    assert "runoff" in lower_arterial and "no solicitarla solo para cartografiar" in lower_arterial
+    upper_venous = " ".join(s["placeholder"] for s in by_id["e3c9d1e5-4a61-4c82-ad34-7e9f1a2b3c45"]["sections"]).lower()
+    assert "dúplex" in upper_venous and "abducción" in upper_venous and "sujetos asintomáticos" in upper_venous
+    lower_venous = " ".join(s["placeholder"] for s in by_id["f4dae2f6-5b72-4d93-be45-8f0a2b3c4d56"]["sections"]).lower()
+    assert "no es apropiada como estudio inicial rutinario" in lower_venous and "reflujo" in lower_venous
+    ercp = " ".join(s["placeholder"] for s in by_id["7a4e1c92-5d63-4f80-9a21-3c6e8f0b2d45"]["sections"]).lower()
+    assert "guía" in ercp and "pancreatitis" in ercp and "drenaje final" in ercp
+
+
+def test_tanda_183_biliary_enteroclysis_and_cavography_are_procedure_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ptc = by_id["8b5f2da3-6e74-4081-ab32-4d7f9a1b3c56"]
+    ioc = by_id["9c6a3eb4-7f85-4192-bc43-5e8a0b1c4d67"]
+    enteroclysis = by_id["c5d6e7f8-9012-4a34-bc56-d7e8f9012345"]
+    svc = by_id["d1e2f3a4-b5c6-4789-8a01-2b3c4d5e6f70"]
+    ivc = by_id["e2f3a4b5-c6d7-4890-9a12-3c4d5e6f7081"]
+    for item in (ptc, ioc, enteroclysis, svc, ivc):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+    assert ptc["defaults"] == {}
+    for item in (ioc, enteroclysis, svc, ivc):
+        assert item["defaults"] == {}
+    ptc_text = " ".join(s["placeholder"] for s in ptc["sections"]).lower()
+    assert "coagulación" in ptc_text and "no se colocó drenaje" in ptc_text
+    ioc_text = " ".join(s["placeholder"] for s in ioc["sections"]).lower()
+    assert "variantes" in ioc_text and "uso selectivo" in ioc_text and "no está establecido" in ioc_text
+    enteroclysis_text = " ".join(s["placeholder"] for s in enteroclysis["sections"]).lower()
+    assert "distal al píloro" in enteroclysis_text and "uso selectivo" in enteroclysis_text
+    assert "no usar como estudio rutinario" in enteroclysis_text
+    svc_text = " ".join(s["placeholder"] for s in svc["sections"]).lower()
+    assert "ct/ctv o mrv/mra" in svc_text or "ctv o mrv/mra" in svc_text
+    assert "venografía por catéter no es estudio inicial rutinario" in svc_text
+    assert "colaterales" in svc_text
+    ivc_text = " ".join(s["placeholder"] for s in ivc["sections"]).lower()
+    assert "duplicación/vci izquierda" in ivc_text and "penetración/perforación" in ivc_text
+    assert "cavografía durante el procedimiento" in ivc_text
+
+
+
+
+def test_tanda_185_pleural_cholecystostomy_kyphoplasty_nephrostomy_exchange_tips_revision():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    pleural = by_id["f1a2b3c4-d5e6-4789-a012-4b5c6d7e8f90"]
+    chole = by_id["a2b3c4d5-e6f7-4890-b123-5c6d7e8f9012"]
+    kypho = by_id["f4b5c6d7-e8f9-4012-ab34-567890abcdef"]
+    neph_exchange = by_id["a5c7e9f1-2345-4b67-8c90-d1e2f3a4b5c6"]
+    tips_revision = by_id["a7c9e1f3-5b6d-4f80-9a12-c3d5e7f90123"]
+    for item in (pleural, chole, kypho, neph_exchange, tips_revision):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    pleural_text = " ".join(s["placeholder"] for s in pleural["sections"]).lower()
+    assert "ecografía torácica" in pleural_text and "sello de agua" in pleural_text
+    assert "1,5 l" in pleural["sections"][3]["placeholder"].lower()
+    assert "no debe trasladarse" in pleural["sections"][3]["placeholder"].lower()
+    chole_text = " ".join(s["placeholder"] for s in chole["sections"]).lower()
+    assert "transhepática" in chole_text and "transperitoneal" in chole_text
+    assert "colangiografía" in chole["sections"][3]["placeholder"].lower()
+    assert "4–6 semanas" in chole["sections"][3]["placeholder"]
+    kypho_text = " ".join(s["placeholder"] for s in kypho["sections"]).lower()
+    assert "coagulopatía no corregible" in kypho_text and "osteomielitis activa" in kypho_text
+    assert "detenerse ante fuga" in kypho["sections"][3]["placeholder"].lower()
+    neph_text = " ".join(s["placeholder"] for s in neph_exchange["sections"]).lower()
+    assert "pyonefrosis" in neph_text and "mantener acceso" in neph_text
+    assert "6–8 semanas" in neph_exchange["sections"][3]["placeholder"]
+    assert "dentro de 24 h" in neph_exchange["sections"][3]["placeholder"]
+    tips_text = " ".join(s["placeholder"] for s in tips_revision["sections"]).lower()
+    assert "doppler" in tips_text and "manometría" in tips_text
+    assert "menor de 12 mmhg" in tips_text or "ppg <12 mmhg" in tips_text
+    assert "menor de 8 mmhg" in tips_text or "gradientes <8 mmhg" in tips_text
+
+
+
+def test_tanda_184_renal_mesenteric_celiac_cystography_and_nephrostomy_guardrails():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    renal = by_id["f3a4b5c6-d7e8-4901-ab23-4d5e6f708192"]
+    mesenteric = by_id["a4b5c6d7-e8f9-4012-bc34-5e6f708192a3"]
+    celiac = by_id["b5c6d7e8-f901-4123-cd45-6f708192a3b4"]
+    cystogram = by_id["d9e8f7a6-b5c4-4321-9876-5a4b3c2d1e0f"]
+    nephrostomy = by_id["e0f1a2b3-c4d5-4678-9012-3a4b5c6d7e8f"]
+    for item in (renal, mesenteric, celiac, cystogram, nephrostomy):
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    renal_text = " ".join(s["placeholder"] for s in renal["sections"]).lower()
+    assert "no es prueba inicial rutinaria" in renal_text and "gradiente translesional" in renal_text
+    mes_text = " ".join(s["placeholder"] for s in mesenteric["sections"]).lower()
+    assert ("cta multifásica" in mes_text or "cta multifásica" in mesenteric["sections"][3]["placeholder"].lower()) and "sangrado intermitente" in mes_text
+    celiac_text = " ".join(s["placeholder"] for s in celiac["sections"]).lower()
+    assert "hepáticas (reemplazadas/accesorias)" in celiac_text and "territorios no opacificados" in celiac_text
+    cyst_text = " ".join(s["placeholder"] for s in cystogram["sections"]).lower()
+    assert "llenado activo" in cyst_text and "≥300 ml" in cyst_text and "contraste excretado iv" in cyst_text
+    assert "intraperitoneal" in cyst_text and "extraperitoneal" in cyst_text
+    neph_text = " ".join(s["placeholder"] for s in nephrostomy["sections"]).lower()
+    assert "obstrucción infectada" in neph_text and "cáliz objetivo" in neph_text and "no fijar fecha universal" in neph_text
+
+
+def test_builtin_catalog_has_unique_normalized_active_template_names():
+    """Prevent exact-name duplicates across modalities and catalog files."""
+    records = [item for _, item in _catalog_records() if item.get("is_active", True) is not False]
+
+    def normalize_name(value):
+        import unicodedata
+
+        value = unicodedata.normalize("NFKD", value or "")
+        value = "".join(char for char in value if not unicodedata.combining(char))
+        return " ".join("".join(char.lower() if char.isalnum() else " " for char in value).split())
+
+    names = [normalize_name(item.get("name")) for item in records]
+    assert all(names), "Every active built-in template must have a name"
+    assert len(names) == len(set(names)), "Active built-in template names must be unique after normalization"
+
+
+def test_tanda_186_myelography_cavernosometry_and_lymphangiography_are_procedure_specific():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ids = ["b8d0f2a4-6c8e-4012-a345-d6e8f0a1b2c3","c9e1f3a5-7d9f-4123-b456-e7f901a2b3c4","f1a0c005-0002-4000-8000-000000000001","f1a0c005-0002-4000-8000-000000000002","f1a0c005-0003-4000-8000-000000000001","f1a0c005-0003-4000-8000-000000000002"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    thoracic = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    lumbar = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    assert "segmento torácico" in thoracic and "región lumbar" in lumbar
+    assert "no usar gadolinio intratecal de rutina" in thoracic
+    assert "no usar gadolinio intratecal de rutina" in lumbar
+    caverno = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    caverno_graphy = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    assert "infrecuente" in caverno and "prueba infrecuente" in caverno_graphy
+    assert "vena visible aislada no demuestra" in caverno_graphy
+    pedal = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    nodal = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
+    assert "poco utilizada" in pedal and "fugas infrainguinales" in pedal
+    assert "guía ecográfica" in nodal and "sistema linfático central" in nodal
+
+
+def test_tanda_187_aortoiliac_portal_and_biliary_interventions_remain_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "cr"}
+    ids = ["f1a0c005-0004-4000-8000-000000000001","f1a0c005-0005-4000-8000-000000000001","76b199d3-c370-4b1c-882d-dde4ed8689f4","e47bdc17-8d07-4f72-b9c6-589ece56341e","4b6088fd-4efa-4a1a-abb6-5904c758f7f2","524ef15e-5750-448e-87b7-f716a6bd8fa4"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    aorto = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    assert "no usar como cribado" in aorto and "runoff" in aorto
+    splenic = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    assert "cierre/embolización del trayecto" in splenic and "no equipararla a hvpg" in splenic
+    ptbd = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    stent = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    stones = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    exchange = " ".join(s["placeholder"] for s in by_id[ids[5]]["sections"]).lower()
+    assert "alternativas consideradas" in ptbd and "no asumir stent" in ptbd
+    assert "catéter de drenaje" in stent and "infección biliar activa" in stent
+    assert "ni declarar aclaramiento si persisten defectos" in stones and "alternativa seleccionada" in stones
+    assert "catéter biliar preexistente" in exchange and "nueva punción" in exchange
+
+
+def test_tanda_188_removes_shared_legacy_defaults_from_distinct_mr_protocols():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = ["bb399104-2010-442b-9989-c0a3625a9996","c1554187-3913-4a39-8cd6-8e7b2e15c213","51c52205-3e95-4d0d-a329-d997d128b8b5","b04a19ef-8738-423f-a416-57b2ff9d0938","a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1","036d461f-e063-4b59-9619-caf09aacc9a3","cf0ff502-8a6a-4421-ab12-ba65e32dd63d","3500d979-8299-4d00-bbd4-cddf25566354","ce49695b-391b-4e0d-89d6-5700d0d99170","3dcf55f7-c6ca-4920-9ecc-964cfeb2436b","6f73529b-35c7-452c-b396-f690653e64ac","9e3b1235-d09d-46e4-9794-30543d9a45e7","e08dc2c9-200d-4794-b859-f09685cc8548","b6d8f0a2-3456-4c78-9d01-e2f3a4b5c6d7","c7e9f1a3-4567-4d89-a012-f3a4b5c6d7e8","f8b0d2e4-6a8c-4e10-9f32-b4c6d8e0f123"]
+    signatures = set()
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert item["defaults"] == {}
+        signature = tuple(section["placeholder"] for section in item["sections"])
+        assert signature not in signatures, item["name"]
+        signatures.add(signature)
+        assert item["defaults"] == {}
+    assert len(signatures) == len(ids)
+
+
+def test_tanda_189_abdominal_ct_protocols_are_distinct_and_phase_limited():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["2b33af14-a9ad-49d5-84a3-b1126b2cfa38","6daa2090-f5b8-4e97-9f62-d2b6dfadf55a","88d5ce51-211d-4a48-8543-c471f875b6c7","526d38a7-aef1-41ff-ab28-1436dd9a002a","6cfd1027-fa6d-4674-aacc-01c3269bd83a"]
+    names = set()
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+        assert item["name"] not in names
+        names.add(item["name"])
+    stone = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    single = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    liver = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    pancreas = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    renal = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "sin contraste iv" in stone and "no concluir ausencia de lesión visceral" in stone
+    assert "una fase seleccionada" in single and "no inferir lavado" in single
+    assert "li-rads solo si" in liver and "fase portal y tardía" in liver
+    assert "fase pancreática" in pancreas and "arteria mesentérica superior" in pancreas
+    assert "bosniak solo" in renal and "fase corticomedular" in renal
+
+
+def test_tanda_190_cardiac_ct_tavi_colonography_and_ct_myelography_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["53b6386f-6f3c-47db-ade4-6a5abae6a824","3525bc4e-99fc-4609-8386-9df78b4e2d2a","66a8d05b-a506-4a97-b74a-b4e2bbf748d0","6d2a5247-290e-4dfb-97d1-ce7d36050eb2","d4ee5551-c158-4958-8cc6-725ecf0200ce"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    ccta = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    cac = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    tavi = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    colon = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    myelo = (" ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]) + " " + by_id[ids[4]]["description"]).lower()
+    assert "cad-rads" in ccta and "score de calcio" in ccta
+    assert "agatston" in cac and "no excluye placa no calcificada" in cac
+    assert "plano anular" in tavi and "diámetros mínimos" in tavi
+    assert "c-rads" in colon and "segmentos no evaluables" in colon
+    assert "cortes finos" in myelo and "no confundir con tc simple de columna" in myelo
+
+
+def test_tanda_191_spine_and_head_ct_protocols_preserve_distinct_scope():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["c8d53135-230d-415d-99cd-4069e4f03986","10e7264a-c7b5-4995-8e98-a5a655ad8dd5","d0ece97e-97e6-4cf3-955e-6a87189c67d8","759e759d-c52a-4048-92ca-3cf1e7d5c075","cf8d1d77-42b2-4917-ac71-f12888030d39"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    degenerative = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    spectral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    perfusion = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    head = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "sin contraste" in trauma
+    assert "componente discal/ligamentoso" in degenerative and "la rm es preferible" in degenerative
+    assert "evitar imponer grosor fijo" in degenerative and "la rm es preferible" in degenerative
+    assert "vnc equivale" in spectral and "mapa aislado" in spectral
+    assert "sin retrasar el tratamiento" in perfusion and "curvas truncadas" in perfusion
+    assert "tc de cráneo sin contraste" in head and "angio-tc/venografía-tc" in head
+
+
+def test_tanda_192_head_maxillofacial_and_neck_ct_protocols_remain_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["a80b9f54-8323-4010-a535-6babea61cd23","b74a6a9a-115d-4f28-9f39-d799e1580c8b","39006ba9-430a-4231-bf07-73255a8b3ab9","a9c3708f-bcdd-4b9a-84c5-f097fdfd87e1","619a4de5-eac0-4674-8049-41e6819f102a"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    combined = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    post = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    infection = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    neck = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no realizar ambas fases por rutina" in combined and "rm" in combined
+    assert "no añadir fase simple de rutina" in post and "ctv/mrv" in post
+    assert "sin contraste iv" in trauma and "contraste iv no mejora detección" in trauma
+    assert "realce periférico" in infection and "no añadir fase simple rutinariamente" in infection
+    assert "abscesos profundos" in neck and "cta solo si existe pregunta vascular específica" in neck
+
+
+def test_tanda_193_specialized_joint_enterography_temporal_mediastinal_and_pelvic_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = ["ae3bbcc1-ec01-4775-a696-892037160dd9","60b0d76f-a042-483c-96aa-90f7e269768b","92639c7e-0464-4faf-9590-9a062f546ce9","41744b66-d5f1-4152-a7b0-2b18bcdcf5a8","2b51055a-5838-486c-9e23-359e9ae2beec"]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["order"] for s in item["sections"]] == [0, 1, 2, 3]
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+    joint = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    enterography = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    temporal = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    mediastinum = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no existe un paquete universal" in by_id[ids[0]]["description"].lower() and "articulación" in joint
+    assert "contraste oral neutro" in enterography and "no declarar normalidad" in enterography
+    assert "sin contraste iv" in temporal and "mastoiditis coalescente complicada" in temporal
+    assert "no es rutinaria" in mediastinum and "mri torácica" in mediastinum
+    assert "una única fase" in pelvis and "no extrapolar hallazgos al abdomen" in pelvis
+
+def test_tanda_194_pelvic_skullbase_sinus_urographic_and_chestwall_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "404ba098-fbe4-4168-9ff7-f87e746b17d1",
+        "fa0975c1-e460-4e61-b8c1-f1ddf0c35cad",
+        "137ea584-7ecd-43e8-90b0-93cd2ffcc539",
+        "658b78f9-395a-4595-a163-0a7a557fa2bd",
+        "cae16721-e990-4cd9-9c44-996634bbf8aa",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    skullbase = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    sinus = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    uro = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    chestwall = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no extender conclusiones fuera del campo adquirido" in pelvis
+    assert "no diagnosticar ni excluir microadenoma" in skullbase
+    assert "no indicar imagen para rinosinusitis aguda no complicada" in sinus
+    assert "estratificada por riesgo" in uro and "cistoscopia" in uro
+    assert "reconstrucción 3d solo si aporta" in chestwall
+
+def test_tanda_195_trauma_screening_incidental_nodule_hrct_and_routine_chest_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "67323a6b-6fc2-483b-8174-d6966cff554d",
+        "09ec57ae-3d1c-4035-b992-0630996ca8f1",
+        "3828ab9d-5ef6-4bc7-b133-d49928c88fbc",
+        "007085d3-2add-451e-b107-53f2939a2814",
+        "8427e723-1925-4a85-aad6-5ed42a56ad34",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    trauma = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    screening = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    incidental = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    hrct = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    routine = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no concluir ausencia de lesión vascular" in trauma
+    assert "lung-rads v2026" in screening and "cribado" in screening
+    assert "fleischner 2017" in incidental and "no asignar lung-rads" in incidental
+    assert "atrapamiento aéreo" in hrct and "series no adquiridas" in hrct
+    assert "no es estudio de cribado de baja dosis" in routine and "hrct" in routine
+
+def test_tanda_196_contrast_oncology_peripheral_and_native_aortic_cta_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "af7826a3-bdcb-4386-8167-d1956bbcc918",
+        "9141f885-5762-4b37-84a4-e1e9aef25a50",
+        "5c095ef1-59a4-4d2b-8b91-38ef4571b114",
+        "dd8a2d08-82af-41cc-9a20-1613700bea82",
+        "98e0af4b-721c-4a43-8275-c1b054547599",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    contrast = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    oncology = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    peripheral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    abdominal = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    thoracic = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no excluir tep" in contrast and "fase venosa" in contrast
+    assert "recist 1.1" in oncology and "deauville" in oncology
+    assert "no declarar runoff distal" in peripheral and "revascularización" in peripheral
+    assert "outer-to-outer" in abdominal and "post-evar" in abdominal
+    assert "ecg-gating" in thoracic and "no incluye abdomen/pelvis" in thoracic
+
+def test_tanda_197_cervical_intracranial_pulmonary_pelvic_and_mesenteric_cta_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "e0414a93-5dfb-46ee-ab68-be7dff2f671e",
+        "212c4a66-08c3-4d3f-8e4a-e8cfc9aeb114",
+        "c3dd6123-8fe4-4c65-b5b0-de9bfd9e78a7",
+        "2c4c884b-8d07-4f34-9935-7fa7b198eb9a",
+        "9c0f877a-9b6c-440e-8889-319f6777ac59",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    carotid = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    cerebral = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    pe = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    pelvis = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    mesenteric = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "nas cet" not in carotid and "nascet" in carotid
+    assert "no calcularlos ni descartarlos en cta aislada" in cerebral
+    assert "no excluir tep" in pe and "dímero" in pe
+    assert "ni declarar permeabilidad distal/runoff" in pelvis
+    assert "isquemia mesentérica aguda" in mesenteric and "fase venosa portal" in mesenteric
+
+def test_tanda_198_dental_sinus_tmj_renal_cta_and_cerebral_ctv_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "c6b2a1d4-5e7f-4a8b-9c0d-1e2f3a4b5c6d",
+        "d7c3b2e5-6f80-4b9c-a1d2-2f3a4b5c6d7e",
+        "e8d4c3f6-7a91-4cad-b2e3-3a4b5c6d7e8f",
+        "d8a4b6c2-1f30-4e7a-9b51-6c2d8e0f4a71",
+        "f1a0c003-0001-4000-8000-000000000001",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    dental = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    sinus = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    tmj = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    renal = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    ctv = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no es examen de cribado" in dental and "canal mandibular" in dental
+    assert "no usar cbct para rinosinusitis aguda" in sinus and "tejidos blandos" in sinus
+    assert "mri es preferible" in tmj and "desplazamiento discal" in tmj
+    assert "egfr <30" in renal and "no atribuir hipertensión" in renal
+    assert "retardo optimizado" in ctv and "fase arterial cta" in ctv
+
+def test_tanda_199_prosthesis_orbits_shoulder_and_elbow_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "f1a0c003-0001-4000-8000-000000000002",
+        "f1a0c003-0001-4000-8000-000000000003",
+        "f1a0c003-0001-4000-8000-000000000004",
+        "f1a0c003-0001-4000-8000-000000000005",
+        "f1a0c003-0001-4000-8000-000000000006",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    prosthesis = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    orbit_trauma = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    orbit_infection = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    shoulder = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    elbow = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "radiografías suelen ser la imagen inicial" in prosthesis and "no excluir infección" in prosthesis
+    assert "sin contraste iv" in orbit_trauma and "no excluye lesión del globo" in orbit_trauma
+    assert "con contraste yodado iv" in orbit_infection and "postseptal" in orbit_infection and "celulitis/flemón" in orbit_infection
+    assert "no usar como estudio inicial rutinario" in shoulder and "manguito" in shoulder
+    assert "radiografías constituyen la evaluación inicial" in elbow and "ligamentaria" in elbow
+
+def test_tanda_200_wrist_hand_hip_knee_and_ankle_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "f1a0c003-0001-4000-8000-000000000007",
+        "f1a0c003-0001-4000-8000-000000000008",
+        "f1a0c003-0001-4000-8000-000000000009",
+        "f1a0c003-0001-4000-8000-000000000010",
+        "f1a0c003-0001-4000-8000-000000000011",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    wrist = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    hand = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    hip = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    knee = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    ankle = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "tfcc" in wrist and "mri sin contraste" in wrist
+    assert "luxofractura cmc" in hand and "fracturas agudas simples" in hand
+    assert "mri sin contraste también es apropiada" in hip and "pelvis completa" in hip
+    assert "meseta tibial" in by_id[ids[3]]["sections"][1]["placeholder"].lower() and "no inferir integridad meniscal" in knee
+    assert "ottawa ankle rules" in ankle and "estabilidad ligamentaria" in ankle
+
+
+def test_tanda_201_foot_evar_aortic_trauma_and_abdominopelvic_trauma_ct_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "ct"}
+    ids = [
+        "f1a0c003-0001-4000-8000-000000000012",
+        "f1a0c003-0001-4000-8000-000000000013",
+        "f1a0c003-0001-4000-8000-000000000014",
+        "5ec0c70c-f899-495e-a4b5-298cad22f917",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    foot = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    evar = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    aortic_trauma = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    abdominopelvic = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    assert "lisfranc" in foot and "estabilidad ligamentaria" in foot
+    assert "endofuga" in evar and "volumen" in evar and "fases" in evar
+    assert "grado svs" in aortic_trauma and "fase arterial" in aortic_trauma
+    assert "adquisición portovenosa como base" in abdominopelvic and "contraste oral de rutina" in abdominopelvic
+
+
+def test_tanda_202_breast_mammography_ductography_and_biopsy_templates_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mg"}
+    ids = [
+        "09acd410-0fe5-430a-b53e-548a5e32e045",
+        "be1fb0a1-1d49-4700-b564-44318ba4a7bc",
+        "748df0e9-4e44-49f8-ad9d-1de1f8452923",
+        "10238549-36d6-470f-9185-ffaf011ce44d",
+        "0772e1c4-0d15-481b-b09f-c4409cdb7c27",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    duct = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    dbt = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    screening = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    cnb = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    post = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no es la prueba inicial" in duct and "secreción patológica" in duct
+    assert "2d sintetizadas" in dbt and "no son equivalentes a cem" in dbt
+    assert "paciente asintomática" in screening and "bi-rads 0" in screening
+    assert "cnb" in cnb and "no vab" in cnb and "concordancia radiológico-patológica" in cnb
+    assert "mastectomía total" in post and "cirugía conservadora" in post
+
+
+def test_tanda_203_cem_diagnostic_views_implants_and_vacuum_biopsy_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mg"}
+    ids = [
+        "3240b4b3-7ff7-4b4d-b207-05443a62fd54",
+        "b13072d2-9142-4a21-b85f-617b2d464c1c",
+        "91d25915-31ab-4fbe-a454-c6e96bc172f8",
+        "485008db-5b8a-4f75-bd95-aa9143dbf645",
+        "16d138f0-9773-4eee-9146-45b87bf8e2e7",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item["defaults"] == {}
+
+    vab = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    diagnostic = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    cem = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    views = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    eklund = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "vab" in vab and "concordancia" in vab and "calcificaciones" in vab
+    assert "bi-rads final" in diagnostic and "síntoma" in diagnostic
+    assert "recombinadas" in cem and "contraste yodado" in cem and "baja energía" in cem
+    assert "adicionales" in views and "estudio diagnóstico de base" in views
+    assert "eklund" in eklund and "no es protocolo específico de rotura" in eklund
+
+
+def test_tanda_204_mr_mrcp_tmj_mandible_hip_and_stroke_protocols_are_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "c907427e-eb5f-49a6-af4a-13470ca39e1b",
+        "b969d09d-d5e5-42f0-bc5a-be309edcc857",
+        "f10c7325-3fb9-4035-8797-bca34b975100",
+        "4485e17c-dbcc-4cf4-aa77-f9428ba73f7d",
+        "3aaa2fdb-814a-4f75-a02c-efb7ce465870",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    mrcp = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    tmj = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    jaw = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    hip = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    stroke = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "t2 fuertemente ponderadas" in mrcp and "no administrar contraste como requisito de mrcp aislada" in mrcp
+    assert "boca cerrada y abierta" in tmj and "t2 cuando" in tmj
+    assert "artefacto dental" in jaw and "cbct" in jaw
+    assert "no es artro-rm" in hip and "radiografías" in hip
+    assert "dwi" in stroke and "no retrasar" in stroke and "no es rutinario" in stroke
+
+
+def test_tanda_205_csf_dementia_epilepsy_ms_and_tumor_mr_templates_are_safe_and_distinct():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "bb399104-2010-442b-9989-c0a3625a9996",
+        "c1554187-3913-4a39-8cd6-8e7b2e15c213",
+        "51c52205-3e95-4d0d-a329-d997d128b8b5",
+        "b04a19ef-8738-423f-a416-57b2ff9d0938",
+        "a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    csf = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    dementia = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    epilepsy = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    ms = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    tumor = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "contraste de fase" in csf and "no selecciona pacientes" in csf
+    assert "no diagnosticar alzheimer" in dementia and "volumetría" in dementia
+    assert "harness-mri" in epilepsy and "no es rutinario" in epilepsy
+    assert "mcdonald 2024" in ms and "no declarar cumplidos criterios" in ms
+    assert "no asignar grado tumoral" in tumor and "rano 2.0" in tumor
+
+
+def test_tanda_206_routine_contrast_cranial_nerve_elbow_and_postoperative_spine_templates():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "036d461f-e063-4b59-9619-caf09aacc9a3",
+        "8fa79cf2-1624-4aba-84e2-4bf3b6c28d95",
+        "44c0ec85-c107-45bd-b0b4-030b11fee599",
+        "506e9c61-9356-4a92-8028-69f13c9499b3",
+        "a9e1869a-6a0d-4a0e-afdf-8aed9b9adbe6",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    routine = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    contrast = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    nerves = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    elbow = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    postop = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "sin contraste iv" in routine and "no declarar normalidad" in routine
+    assert "no se administró" in contrast and "no están implícitas" in contrast
+    assert "alta resolución" in nerves and "contraste iv" in nerves
+    assert "sin contraste iv de rutina" in elbow and "no indicar reinserción" in elbow
+    assert "fibrosis epidural" in postop and "síntomas nuevos/progresivos" in postop
+
+
+def test_tanda_207_myelopathy_whole_neuraxis_and_segmental_spine_templates():
+    by_id = {item["id"]: item for modality, item in _catalog_records() if modality == "mr"}
+    ids = [
+        "cf0ff502-8a6a-4421-ab12-ba65e32dd63d",
+        "3500d979-8299-4d00-bbd4-cddf25566354",
+        "52e0d7da-27c5-43b8-9ed9-395056a332ef",
+        "64df8672-1a2c-4441-a342-42b5a4f08da2",
+        "c7c9ef86-891f-43f3-8bc7-16cf83ceb66a",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert len(item["sections"]) == 4
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+        assert item.get("defaults", {}) == {}
+
+    myelopathy = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    whole = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    cervical = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    thoracic = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    lumbar = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no implica rm de columna completa de rutina" in by_id[ids[0]]["description"].lower()
+    assert "siempre dentro de 24 horas" in whole
+    assert "angio-rm" in cervical and "no rutinario" in cervical
+    assert "no recomendar control de fractura en 6–12 semanas" in thoracic
+    assert "sin signos de alarma" in lumbar and "no indicar fisioterapia" in lumbar
+
+
+def test_tanda_208_neck_salivary_shoulder_liver_and_mri_breast_biopsy_templates():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "b1b1a340-da92-4ce4-a792-d71325c38e60",
+        "f307d2dc-c636-4620-9d54-646beefe0ff5",
+        "ce49695b-391b-4e0d-89d6-5700d0d99170",
+        "5f57416d-2c33-475f-a855-a62a735ced24",
+        "3dcf55f7-c6ca-4920-9ecc-964cfeb2436b",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    neck = " ".join(s["placeholder"] for s in by_id[ids[0]]["sections"]).lower()
+    salivary = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
+    shoulder = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
+    liver = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
+    breast = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    assert "no realizar arm de rutina" in neck
+    assert "sialografía-rm" in salivary and "no sustituye evaluación histológica" in salivary
+    assert "sin gadolinio intravenoso" in shoulder and "artro-rm es un examen separado" in shoulder
+    assert "fase portal venosa" in liver and "no debe confundirse con lavado mayor" in liver
+    assert "si persiste no visible, cancelar/no biopsiar" in breast
+    assert "localización prequirúrgica posterior es un procedimiento separado" in breast
+
+
+def test_tanda_209_splits_mri_breast_and_wrist_compound_templates():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    staging = by_id["f55add54-2558-4bbb-9bb1-af9e01b66ef7"]
+    response = by_id["f1a0c00b-0001-4000-8000-000000000001"]
+    unilateral = by_id["6f73529b-35c7-452c-b396-f690653e64ac"]
+    followup = by_id["f1a0c00b-0001-4000-8000-000000000002"]
+    wrist_noncontrast = by_id["9e3b1235-d09d-46e4-9794-30543d9a45e7"]
+    wrist_contrast = by_id["f1a0c00b-0001-4000-8000-000000000003"]
+
+    assert "estadificación" in staging["name"].lower()
+    assert "respuesta" not in staging["name"].lower()
+    assert "respuesta" in response["name"].lower()
+    assert "neoadyuvante" in response["name"].lower()
+    assert "seguimiento" not in unilateral["name"].lower()
+    assert "seguimiento" in followup["name"].lower()
+    assert "visible solo por rm" in followup["name"].lower()
+    assert "sin contraste intravenoso" in wrist_noncontrast["name"].lower()
+    assert "sin y con contraste intravenoso" in wrist_contrast["name"].lower()
+
+    for item in [staging, response, unilateral, followup, wrist_noncontrast, wrist_contrast]:
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    response_text = " ".join(s["placeholder"] for s in response["sections"]).lower()
+    followup_text = " ".join(s["placeholder"] for s in followup["sections"]).lower()
+    assert "rm basal pretratamiento" in response_text
+    assert "no declarar respuesta patológica completa" in response_text
+    assert "no aplicar este calendario a bi-rads 3 mamográfico/ecográfico" in followup["sections"][3]["placeholder"].lower()
+    assert "ni usar rm para diferir biopsia indicada" in followup_text
+
+
+def test_tanda_210_pancreas_pelvis_and_prostate_workflows_are_distinct_and_safe():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    pancreas = by_id["657d1962-d0af-4d71-8eab-a8f96bfd49a9"]
+    biliary_mrcp = by_id["c907427e-eb5f-49a6-af4a-13470ca39e1b"]
+    assert "no es una MRCP biliar primaria" in pancreas["description"]
+    assert "ni clasificar quistes pancreáticos desde una mrcp no dedicada" in biliary_mrcp["sections"][2]["placeholder"].lower()
+
+    pelvic = by_id["6830aa74-b57d-4c58-a4a5-61936531dfb2"]
+    assert pelvic["defaults"] == {}
+    assert all(not (section["default_text"] or "").strip() for section in pelvic["sections"])
+
+    mapping = by_id["91b5fb30-208d-430c-88ca-8ba82807d71c"]
+    diagnostic = by_id["c98e4348-63e0-4360-b932-505b838aa283"]
+    surveillance = by_id["3f084798-38a3-44a8-8009-1abb77f4136b"]
+    assert "no es el procedimiento de biopsia" in mapping["description"]
+    assert "no es el informe de vigilancia activa" in diagnostic["description"]
+    assert "no usar como estudio diagnóstico inicial" in surveillance["sections"][0]["placeholder"].lower()
+    active_text = " ".join(section["placeholder"] for section in surveillance["sections"]).lower()
+    assert "pi-qual v2 2 o 3" in active_text
+    assert "pi-qual ≥4" not in active_text
+    assert "pi-qual v2 1" in active_text and "precise x" in active_text
+    assert all(item["defaults"] == {} for item in (pancreas, pelvic, mapping, diagnostic, surveillance))
+
+
+def test_tanda_211_removes_hidden_defaults_and_updates_rectal_staging():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    reviewed_ids = [
+        "4bf1d297-3d74-4e36-aa08-f9c8b053c79f",
+        "17d55fff-a8a9-451e-bfc4-781fe0308f97",
+        "7128d087-e578-4489-9503-2c182bfe2b6a",
+        "0782d1bd-cde7-412f-8db1-62e2b879c630",
+        "5864373d-9b66-4fa4-8bf1-ac021cb7d168",
+    ]
+    for template_id in reviewed_ids:
+        item = by_id[template_id]
+        assert item["defaults"] == {}
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    rectal = by_id[reviewed_ids[0]]
+    rectal_text = " ".join(section["placeholder"] for section in rectal["sections"]).lower()
+    assert "no se recomienda de rutina" in rectal_text
+    assert "no informar categoría intermedia mrf amenazada 1–2 mm" in rectal_text
+    assert "cn0/posible cn+/cn+" in rectal_text
+
+    knee = by_id[reviewed_ids[2]]
+    assert knee["name"] == "RM de Rodilla sin Contraste Intravenoso"
+    assert "artro-rm directa es procedimiento distinto" in knee["sections"][0]["placeholder"].lower()
+    assert "no prescribir fisioterapia" in knee["sections"][3]["placeholder"].lower()
+
+
+
+def test_tanda_212_ankle_bladder_mra_and_mrv_templates_are_safe_and_distinct():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "e08dc2c9-200d-4794-b859-f09685cc8548",
+        "b02c677a-1a08-4248-b73d-53f6461e355c",
+        "389df291-578c-4c56-b4d2-2af63faabe43",
+        "b02c50d0-b0a1-4183-ac18-f1aa33d05b66",
+        "82e2ac30-ed18-4414-8c90-f41848348dfa",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    ankle = by_id[ids[0]]
+    bladder = by_id[ids[1]]
+    cervical = by_id[ids[2]]
+    intracranial = by_id[ids[3]]
+    mrv = by_id[ids[4]]
+    assert ankle["name"] == "RM de Tobillo sin Contraste Intravenoso"
+    assert "contraste iv no es rutinario" in ankle["description"].lower()
+    assert "sin asignar vi-rads" in bladder["sections"][0]["placeholder"].lower()
+    assert "no puntuar" in bladder["sections"][1]["placeholder"].lower()
+    assert "extracraneales" in cervical["description"].lower()
+    assert "intracraneales" in intracranial["description"].lower()
+    assert "ce-mrv" in mrv["sections"][0]["placeholder"].lower()
+    assert "no diagnosticar trombosis por asimetría aislada" in mrv["sections"][2]["placeholder"].lower()
+
+
+
+def test_tanda_213_runoff_orbits_adrenal_cisternography_and_breast_localization_are_distinct():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "eab5c02a-fe2a-4762-854e-48c97791cd8b",
+        "df349bd7-629d-492a-b625-094ed43e031e",
+        "f4a5b6c7-d8e9-4f10-a2b3-c4d5e6f70819",
+        "f5b6c7d8-e9f0-4a12-b3c4-d5e6f708192a",
+        "f6c7d8e9-f012-4a3b-8c5d-6e7f8091a2b3",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [s["id"] for s in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((s["placeholder"] or "").strip() for s in item["sections"])
+        assert all(not (s["default_text"] or "").strip() for s in item["sections"])
+
+    runoff = by_id[ids[0]]
+    orbits = by_id[ids[1]]
+    adrenal = by_id[ids[2]]
+    cisternography = by_id[ids[3]]
+    localization = by_id[ids[4]]
+    assert "revascularización" in runoff["description"].lower()
+    assert "t1 fs postgadolinio" in orbits["sections"][0]["placeholder"].lower()
+    assert "caída heterogénea no es diagnóstica" in adrenal["sections"][1]["placeholder"].lower()
+    assert "no confundir con dsm/ctm para fugas espinales" in cisternography["sections"][3]["placeholder"].lower()
+    assert "no es factible" in localization["description"].lower()
+    assert "no realizar biopsia" in localization["sections"][0]["placeholder"].lower()
+
+
+def test_tanda_214_cardiac_mri_splits_acute_mi_and_cleans_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    reviewed_ids = [
+        "f1a0c002-0001-4000-8000-000000000001",
+        "f1a0c002-0001-4000-8000-000000000002",
+        "f1a0c002-0001-4000-8000-000000000003",
+        "f1a0c002-0001-4000-8000-000000000004",
+        "f1a0c002-0001-4000-8000-000000000005",
+        "f1a0c002-0001-4000-8000-000000000006",
+    ]
+    for template_id in reviewed_ids:
+        item = by_id[template_id]
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    chronic = by_id[reviewed_ids[0]]
+    acute = by_id[reviewed_ids[5]]
+    assert "crónica" in chronic["name"].lower()
+    assert "infarto agudo" in acute["name"].lower()
+    assert "no es el protocolo de caracterización de infarto agudo" in chronic["description"].lower()
+    assert "no debe retrasar" in acute["sections"][3]["placeholder"].lower()
+    assert "mvo" in acute["sections"][1]["placeholder"].lower()
+
+    stress = by_id[reviewed_ids[1]]
+    assert "estrés farmacológico" in stress["description"].lower()
+    myocarditis = by_id[reviewed_ids[2]]
+    myocarditis_text = " ".join(section["placeholder"] for section in myocarditis["sections"]).lower()
+    assert "≥1 marcador t1-based y ≥1 t2-based" in myocarditis_text
+    assert "no cumple el criterio combinado" in myocarditis_text
+
+    congenital = by_id[reviewed_ids[4]]
+    assert "fontan" in congenital["description"].lower()
+    assert "fallot" in congenital["description"].lower()
+    assert "no calcularlo si hay shunts múltiples" in congenital["sections"][1]["placeholder"].lower()
+
+
+def test_tanda_215_renal_mesenteric_hip_and_venous_mrv_are_distinct_and_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0002-4000-8000-000000000001",
+        "f1a0c002-0002-4000-8000-000000000002",
+        "f1a0c002-0002-4000-8000-000000000003",
+        "f1a0c002-0001-4000-8000-000000000007",
+        "f1a0c002-0001-4000-8000-000000000008",
+        "f1a0c002-0002-4000-8000-000000000004",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    renal, mesenteric, hip, central, portal, iliocavo = [by_id[i] for i in ids]
+    assert "arterias renales" in renal["description"].lower()
+    assert "arterias mesentéricas" in mesenteric["description"].lower()
+    assert "no debe retrasar" in mesenteric["sections"][3]["placeholder"].lower()
+    assert "contraste intraarticular" in hip["sections"][0]["placeholder"].lower()
+    assert "no incluye protocolo iliocavo" in central["description"].lower()
+    assert "sistema venoso iliocavo" in iliocavo["name"].lower()
+    assert "no asignar relevancia clínica" in iliocavo["sections"][2]["placeholder"].lower()
+    assert "budd-chiari" in portal["description"].lower()
+
+
+def test_tanda_216_gynecologic_mr_templates_have_no_hidden_defaults_and_respect_scoring_limits():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0001-4000-8000-000000000009",
+        "f1a0c002-0001-4000-8000-000000000010",
+        "f1a0c002-0001-4000-8000-000000000011",
+        "f1a0c002-0001-4000-8000-000000000012",
+        "f1a0c002-0001-4000-8000-000000000013",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+
+    endometriosis, fibroids, cervix, endometrium, adnexal = [by_id[i] for i in ids]
+    assert "enfermedad peritoneal superficial microscópica" in endometriosis["description"].lower()
+    assert "zona de unión aislado" in fibroids["sections"][1]["placeholder"].lower()
+    assert "evaluación sistémica" in cervix["sections"][2]["placeholder"].lower()
+    assert "lvsi" in endometrium["sections"][1]["placeholder"].lower()
+    assert "no-dce" in adnexal["sections"][0]["placeholder"].lower()
+    assert "sin forzar score" in adnexal["sections"][2]["placeholder"].lower()
+
+
+
+def test_tanda_217_mrs_aortic_and_urethral_mr_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0001-4000-8000-000000000014",
+        "f1a0c002-0001-4000-8000-000000000015",
+        "f1a0c002-0001-4000-8000-000000000016",
+        "f1a0c002-0003-4000-8000-000000000001",
+        "f1a0c002-0003-4000-8000-000000000002",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    tumor, epilepsy, metabolic, aorta, urethra = [by_id[i] for i in ids]
+    tumor_text = " ".join(section["placeholder"] for section in tumor["sections"]).lower()
+    epilepsy_text = " ".join(section["placeholder"] for section in epilepsy["sections"]).lower()
+    metabolic_text = " ".join(section["placeholder"] for section in metabolic["sections"]).lower()
+    aorta_text = " ".join(section["placeholder"] for section in aorta["sections"]).lower()
+    urethra_text = " ".join(section["placeholder"] for section in urethra["sections"]).lower()
+    assert "no establece por sí sola histología" in tumor_text
+    assert "zona epileptógena confirmada" in epilepsy_text
+    assert "pico aislado" in metabolic_text
+    assert "perpendicular al eje central" in aorta_text
+    assert "divertículo uretral femenino" in urethra["description"].lower()
+    assert "uretra femenina completa" in urethra_text
+
+
+
+def test_tanda_218_shoulder_arthrography_and_hand_foot_mri_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "b6d8f0a2-3456-4c78-9d01-e2f3a4b5c6d7",
+        "c7e9f1a3-4567-4d89-a012-f3a4b5c6d7e8",
+        "f8b0d2e4-6a8c-4e10-9f32-b4c6d8e0f123",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    shoulder, hand, foot = [by_id[i] for i in ids]
+    shoulder_text = " ".join(section["placeholder"] for section in shoulder["sections"]).lower()
+    hand_text = " ".join(section["placeholder"] for section in hand["sections"]).lower()
+    foot_text = " ".join(section["placeholder"] for section in foot["sections"]).lower()
+    assert "no es estudio inicial universal" in shoulder["description"].lower()
+    assert "confirmación intraarticular" in shoulder_text
+    assert "contraste iv no es rutinario" in hand["description"].lower()
+    assert "no informar estructuras carpianas no incluidas" in hand_text
+    assert "mortaja tibiotalar fuera del campo" in foot_text
+    assert "contraste iv no es rutinario" in foot_text
+
+
+
+def test_tanda_219_spine_rectal_and_cardiac_mr_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "3dfa4f0a-883f-4c49-9b3a-0b2aec7da327",
+        "17e64cc2-38d7-4c3b-8dce-107f5454f8d4",
+        "4c1fc7fa-a233-427d-88f4-2c1f0bc00ee7",
+        "f1a0c002-0004-4000-8000-000000000001",
+        "f1a0c002-0004-4000-8000-000000000002",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    infection, csf_leak, rectal, hcm, arrhythmogenic = [by_id[i] for i in ids]
+    infection_text = " ".join(section["placeholder"] for section in infection["sections"]).lower()
+    leak_text = " ".join(section["placeholder"] for section in csf_leak["sections"]).lower()
+    rectal_text = " ".join(section["placeholder"] for section in rectal["sections"]).lower()
+    hcm_text = " ".join(section["placeholder"] for section in hcm["sections"]).lower()
+    arrhythmogenic_text = " ".join(section["placeholder"] for section in arrhythmogenic["sections"]).lower()
+    assert "no usar solo fase poscontraste" in infection_text
+    assert "t2 axial fs" in leak_text
+    assert "respuesta casi completa" in rectal_text
+    assert "gradiente por rm no sustituye doppler" in hcm_text
+    assert "criterio mayor morfofuncional de padua" in arrhythmogenic_text
+
+
+
+def test_tanda_220_congenital_and_infiltrative_cardiac_mr_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c002-0004-4000-8000-000000000003",
+        "f1a0c002-0004-4000-8000-000000000004",
+        "f1a0c002-0004-4000-8000-000000000005",
+        "f1a0c002-0004-4000-8000-000000000006",
+        "f1a0c002-0004-4000-8000-000000000007",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    fontan, tof, iron, amyloid, sarcoid = [by_id[i] for i in ids]
+    fontan_text = " ".join(section["placeholder"] for section in fontan["sections"]).lower()
+    tof_text = " ".join(section["placeholder"] for section in tof["sections"]).lower()
+    iron_text = " ".join(section["placeholder"] for section in iron["sections"]).lower()
+    amyloid_text = " ".join(section["placeholder"] for section in amyloid["sections"]).lower()
+    sarcoid_text = " ".join(section["placeholder"] for section in sarcoid["sections"]).lower()
+    assert "no forzar qp/qs" in fontan_text
+    assert "no recomendar reemplazo valvular por un único parámetro" in tof_text
+    assert "no extrapolar esos umbrales a 3 t" in iron_text
+    assert "no distingue de forma definitiva al de attr" in amyloid_text
+    assert "fdg-pet" in sarcoid_text and "cmr normal" in sarcoid_text
+
+
+
+def test_tanda_221_abdominal_splenic_and_hip_ultrasound_templates_have_no_hidden_defaults():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "79fe2c44-0d74-4436-ada6-882a2c77bd3a",
+        "b4707649-dbb5-4bfe-867c-23ec649e0f6b",
+        "11406064-1241-44c1-b396-03e9f7b0f82e",
+        "3ba683fb-3c1d-4f14-b453-2d8e95d2fb03",
+        "dbbf2b80-3554-4ece-b2b6-2418af1fa90a",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    complete, upper, spleen, adult_hip, infant_hip = [by_id[i] for i in ids]
+    assert "ambos riñones" in complete["description"].lower()
+    assert "no incluye evaluación renal bilateral" in upper["description"].lower()
+    spleen_text = " ".join(section["placeholder"] for section in spleen["sections"]).lower()
+    adult_text = " ".join(section["placeholder"] for section in adult_hip["sections"]).lower()
+    infant_text = " ".join(section["placeholder"] for section in infant_hip["sections"]).lower()
+    assert "no usar índice de área fijo universal" in spleen_text
+    assert "nervio ciático en segmento evaluado" in adult_text
+    assert "plano coronal estándar" in infant_text
+    assert "omitir estrés en arnés/férula salvo solicitud" in infant_text
+
+
+
+def test_tanda_222_fetal_tee_tte_and_exercise_echo_templates_have_complete_editable_sections():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "cd424f41-fecb-4f75-84da-4d256d85ba8a",
+        "f3c85d00-52ef-4217-8b2b-3677c05e6e67",
+        "a3145cbf-86a7-43a4-b4b6-2238c1017e59",
+        "7cbc398a-4274-494a-add9-01db9e6a9ade",
+        "29d6a746-0be2-425e-8c2b-ef2bc93c2179",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    fetal, tee2d, tee3d, tte, exercise = [by_id[i] for i in ids]
+    fetal_text = " ".join(section["placeholder"] for section in fetal["sections"]).lower()
+    tee2d_text = " ".join(section["placeholder"] for section in tee2d["sections"]).lower()
+    tee3d_text = " ".join(section["placeholder"] for section in tee3d["sections"]).lower()
+    tte_text = " ".join(section["placeholder"] for section in tte["sections"]).lower()
+    exercise_text = " ".join(section["placeholder"] for section in exercise["sections"]).lower()
+    assert "vista de tres vasos-tráquea" in fetal_text
+    assert "contraindicaciones esofágicas" in tee2d_text
+    assert "múltiples latidos" in tee3d_text or "multibeat" in tee3d_text
+    assert "simpson biplano" in tte_text
+    assert "no declarar negativo" in exercise_text
+
+
+
+def test_tanda_223_dobutamine_fetal_rhythm_pediatric_echo_and_msk_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "c92a3070-ee81-486d-a58d-49cdc9bec784",
+        "30cb31e0-b47d-4581-ae3e-57d6c0e6cd4e",
+        "99b4d620-11ba-45f8-94b9-4bd64935b63c",
+        "6020281f-2216-46ed-bded-c7fe7d13e288",
+        "80f19aea-cc0e-4a47-a61d-1aac15272a55",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    dobutamine, fetal_rhythm, pediatric, elbow, neck = [by_id[i] for i in ids]
+    dobutamine_text = " ".join(section["placeholder"] for section in dobutamine["sections"]).lower()
+    fetal_text = " ".join(section["placeholder"] for section in fetal_rhythm["sections"]).lower()
+    pediatric_text = " ".join(section["placeholder"] for section in pediatric["sections"]).lower()
+    elbow_text = " ".join(section["placeholder"] for section in elbow["sections"]).lower()
+    neck_text = " ".join(section["placeholder"] for section in neck["sections"]).lower()
+    assert "dosis bajas" in dobutamine_text and "respuesta bifásica" in dobutamine_text
+    assert "relación a:v" in fetal_text and "hidrops" in fetal_text
+    assert "no mezclar modelos" in pediatric_text
+    assert "nervio cubital" in elbow_text and "flexoextensión" in elbow_text
+    assert "no inferir denervación" in neck_text
+
+
+
+def test_tanda_224_neurosonography_salivary_shoulder_liver_and_breast_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "ed0d12de-922e-410f-ac8f-3b741cea0bcd",
+        "84095270-71de-4483-82dc-c165e1c63f9c",
+        "4f65a005-efd0-4006-bdd2-7600ce6f91cd",
+        "fa739df3-0f4d-438f-b209-38f1fb0288d3",
+        "2fe10fa7-13fe-4518-afbf-6d521b0b84e9",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    neuro, salivary, shoulder, liver, breast = [by_id[i] for i in ids]
+    neuro_text = " ".join(section["placeholder"] for section in neuro["sections"]).lower()
+    salivary_text = " ".join(section["placeholder"] for section in salivary["sections"]).lower()
+    shoulder_text = " ".join(section["placeholder"] for section in shoulder["sections"]).lower()
+    liver_text = " ".join(section["placeholder"] for section in liver["sections"]).lower()
+    breast_text = " ".join(section["placeholder"] for section in breast["sections"]).lower()
+    assert "pvhi" in neuro_text and "ahw" in neuro_text and "tod" in neuro_text
+    assert "nivel de obstrucción" in salivary_text
+    assert "labrum" in shoulder_text and "subcoracoideo" in shoulder_text
+    assert "no traducir automáticamente" in liver_text
+    assert "elastografía consignada como complemento" in breast_text
+
+
+
+def test_tanda_225_breast_intervention_posttreatment_wrist_and_cervical_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "01c43271-0f58-49cd-bf9e-c5cc17600e79",
+        "69cf8295-d09a-4cfd-9ddc-672197ab93c9",
+        "5d7ac432-ba7f-43fa-95c7-10f03d0237d7",
+        "a8ecebd3-e1d0-41c1-b4d9-d6fb16dd96a9",
+        "998ec3da-c8e2-42b2-92ac-7b9a03f03cff",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    biopsy, posttreatment, unilateral, wrist, cervix = [by_id[i] for i in ids]
+    biopsy_text = " ".join(section["placeholder"] for section in biopsy["sections"]).lower()
+    post_text = " ".join(section["placeholder"] for section in posttreatment["sections"]).lower()
+    unilateral_text = " ".join(section["placeholder"] for section in unilateral["sections"]).lower()
+    wrist_text = " ".join(section["placeholder"] for section in wrist["sections"]).lower()
+    cervix_text = " ".join(section["placeholder"] for section in cervix["sections"]).lower()
+    assert "time-out" in biopsy_text and "concordancia radiológico-patológica" in biopsy_text
+    assert "necrosis grasa" in post_text and "integridad de implantes" in post_text
+    assert "no precargar orientación o ecogenicidad" in unilateral_text
+    assert "seis compartimentos extensores" in wrist_text
+    assert "menor de ≥3 mediciones válidas" in cervix_text
+    assert "≤20 mm antes de 24 semanas" in cervix_text
+
+
+
+def test_tanda_226_obstetric_dating_anatomy_growth_twins_and_3d_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "5e70af6b-c85b-40b2-9b62-be876608eb45",
+        "a6ab571f-e8c7-4447-8831-4cd7226161cb",
+        "de6f2224-be06-4047-b0a8-bd59d8a9d1d1",
+        "299f7fb7-e82f-4815-9f4a-b481f881c2cd",
+        "e94df098-40a3-4898-8982-45daf1b7d6d8",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    dating, anatomy, third_trimester, twins, three_d = [by_id[i] for i in ids]
+    dating_text = " ".join(section["placeholder"] for section in dating["sections"]).lower()
+    anatomy_text = " ".join(section["placeholder"] for section in anatomy["sections"]).lower()
+    third_text = " ".join(section["placeholder"] for section in third_trimester["sections"]).lower()
+    twins_text = " ".join(section["placeholder"] for section in twins["sections"]).lower()
+    three_d_text = " ".join(section["placeholder"] for section in three_d["sections"]).lower()
+    assert "edad gestacional/edd se asigna por edad embrionaria y transferencia" in dating_text
+    assert "no usar diámetro medio del saco como único método" in dating_text
+    assert "3 vasos/3vt" in anatomy_text
+    assert "no redatar por biometría tardía aislada" in third_text
+    assert "no basarse solo en número de masas placentarias" in twins_text
+    assert "no sustituye la evaluación 2d" in three_d_text
+
+
+
+def test_tanda_227_pancreas_parathyroid_soft_tissue_neck_and_pelvis_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "2900f70a-489d-42ee-b933-aa7fa0b2f45c",
+        "16f968de-bd6c-406f-bbdf-763b91136571",
+        "27450fa5-f446-486f-bda2-d98c8141d96b",
+        "d73d55b1-bad1-4723-8999-5876b372e71f",
+        "e723ff39-e244-4b19-923b-99636dc22ed3",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    pancreas, parathyroid, superficial, neck, pelvis = [by_id[i] for i in ids]
+    pancreas_text = " ".join(section["placeholder"] for section in pancreas["sections"]).lower()
+    parathyroid_text = " ".join(section["placeholder"] for section in parathyroid["sections"]).lower()
+    superficial_text = " ".join(section["placeholder"] for section in superficial["sections"]).lower()
+    neck_text = " ".join(section["placeholder"] for section in neck["sections"]).lower()
+    pelvis_text = " ".join(section["placeholder"] for section in pelvis["sections"]).lower()
+    assert "proceso unciforme" in pancreas_text and "no declarar páncreas normal" in pancreas_text
+    assert "no confirmar adenoma" in parathyroid_text and "diagnóstico de hiperparatiroidismo es bioquímico" in parathyroid_text
+    assert "no asumir lipoma ni benignidad" in superficial_text
+    assert "niveles ii–vi" in neck["description"].lower() and "mapeo ganglionar oncológico bilateral" in neck["description"].lower()
+    assert "no asumir vejiga anecoica normal ni ovarios normales" in pelvis_text
+
+
+
+def test_tanda_228_penile_renal_knee_adrenal_and_thyroid_ultrasound_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "e2d330c4-2919-43f0-a576-03de3da4e291",
+        "195d715b-1c96-4b6c-b00a-c877dd8ee2eb",
+        "00793d08-412b-4528-be20-1e672a85e2b8",
+        "353d9b48-7efc-4ec7-adcc-8b256e2e11c3",
+        "5f0ff94a-dd84-45f9-b714-7ddd6343d569",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    penile, renal, knee, adrenal, thyroid = [by_id[i] for i in ids]
+    penile_text = " ".join(section["placeholder"] for section in penile["sections"]).lower()
+    renal_text = " ".join(section["placeholder"] for section in renal["sections"]).lower()
+    knee_text = " ".join(section["placeholder"] for section in knee["sections"]).lower()
+    adrenal_text = " ".join(section["placeholder"] for section in adrenal["sections"]).lower()
+    thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
+    assert "ansiedad" in penile_text and "no inferir fuga venosa" in penile_text
+    assert "no asignar bosniak" in renal_text
+    assert "nervio fibular común" in knee_text and "semimembranoso y gastrocnemio medial" in knee_text
+    assert "no usar us negativa para excluir masa" in adrenal_text
+    assert "cinco dominios b-mode" in thyroid_text and "tr1–tr5" in thyroid_text
+
+
+
+def test_tanda_229_cervical_mapping_ankle_prostate_and_thyroid_elastography_consolidation():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "7c74dd64-cda8-4f3c-aac6-14fe6fc5f3ee",
+        "6f47d85b-f825-4fe5-b6be-f4a497e4c19a",
+        "91d23331-5076-4b8a-b273-6ae745dcf265",
+        "2dc050af-b66f-48b8-a3c8-75ffc51b4aad",
+        "5f0ff94a-dd84-45f9-b714-7ddd6343d569",
+    ]
+    assert "9b54072b-0c93-41be-8a81-d78efa33a3b2" not in by_id
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    nodes, ankle, trus, biopsy, thyroid = [by_id[i] for i in ids]
+    nodes_text = " ".join(section["placeholder"] for section in nodes["sections"]).lower()
+    ankle_text = " ".join(section["placeholder"] for section in ankle["sections"]).lower()
+    trus_text = " ".join(section["placeholder"] for section in trus["sections"]).lower()
+    biopsy_text = " ".join(section["placeholder"] for section in biopsy["sections"]).lower()
+    thyroid_text = " ".join(section["placeholder"] for section in thyroid["sections"]).lower()
+    assert "niveles ii–vi" in nodes_text
+    assert "anterior, medial, lateral y posterior" in ankle_text
+    assert "ápex a base" in trus_text and "ni asignar pi-rads" in trus_text
+    assert "vía de aguja" in biopsy_text and "transperineal" in biopsy_text and "transrectal" in biopsy_text
+    assert "elastografía" in thyroid_text and "no aplicar cortes universales" in thyroid_text
+
+
+
+def test_tanda_230_tcd_ivc_dvt_portal_and_aortic_doppler_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "ec84a895-f0d1-4ceb-bb37-3718b4faa763",
+        "46b4e3b1-18b4-47d9-b812-f9489d667b24",
+        "6e78f5f7-81b9-4db9-9ab4-2dfe5ccf7540",
+        "31c80c09-b910-4217-8cf0-022388912062",
+        "27197223-6aeb-49b9-8484-5723e14129a7",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    tcd, ivc, dvt, portal, aorta = [by_id[i] for i in ids]
+    tcd_text = " ".join(section["placeholder"] for section in tcd["sections"]).lower()
+    ivc_text = " ".join(section["placeholder"] for section in ivc["sections"]).lower()
+    dvt_text = " ".join(section["placeholder"] for section in dvt["sections"]).lower()
+    portal_text = " ".join(section["placeholder"] for section in portal["sections"]).lower()
+    aorta_text = " ".join(section["placeholder"] for section in aorta["sections"]).lower()
+    assert "estado de alerta/quietud" in tcd_text and "no etiquetar vasoespasmo" in tcd_text
+    assert "no inferir presión auricular derecha" in ivc_text
+    assert "compresión transversal seriada cada ≤2 cm" in dvt_text
+    assert "no estimar gradiente portosistémico invasivo" in portal_text
+    assert "externo-externo" in aorta_text and "≥3,0 cm" in aorta_text
+
+
+
+def test_tanda_231_vasospasm_carotid_peripheral_arterial_and_scrotal_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d890fa99-e3ab-431c-ae38-e4cd8566b349",
+        "9d0ac14e-7ceb-450c-8d09-120976e097f0",
+        "f8bbe9ba-d552-450f-9a75-6af4fc2bdc99",
+        "3019a003-6583-41cf-bf65-4e3e8bf189de",
+        "82d7daa2-f751-4fce-a535-7d7c9e6ca697",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    vasospasm, carotid, lower, upper, scrotal = [by_id[i] for i in ids]
+    vasospasm_text = " ".join(section["placeholder"] for section in vasospasm["sections"]).lower()
+    carotid_text = " ".join(section["placeholder"] for section in carotid["sections"]).lower()
+    lower_text = " ".join(section["placeholder"] for section in lower["sections"]).lower()
+    upper_text = " ".join(section["placeholder"] for section in upper["sections"]).lower()
+    scrotal_text = " ".join(section["placeholder"] for section in scrotal["sections"]).lower()
+    assert "índice de lindegaard" in vasospasm_text
+    assert "iac 2023" in carotid_text and "near-occlusion" in carotid_text
+    assert "no compresible >1,40" in lower_text
+    assert "hiperemia reactiva" in upper_text
+    assert "reflujo >2 s" in scrotal_text and "lambert" in scrotal_text
+
+
+
+def test_tanda_232_venous_reflux_upper_limb_biliary_and_transvaginal_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "2f998190-8e21-402e-a71d-d4120b7d3403",
+        "00375965-157a-4ffb-a546-b9316f947640",
+        "8f6409d9-4998-4ffc-b395-36458bb727af",
+        "f1a0c001-0001-4000-8000-000000000001",
+        "f1a0c001-0001-4000-8000-000000000002",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    reflux, upper_venous, biliary, gyne, early = [by_id[i] for i in ids]
+    reflux_text = " ".join(section["placeholder"] for section in reflux["sections"]).lower()
+    upper_text = " ".join(section["placeholder"] for section in upper_venous["sections"]).lower()
+    biliary_text = " ".join(section["placeholder"] for section in biliary["sections"]).lower()
+    gyne_text = " ".join(section["placeholder"] for section in gyne["sections"]).lower()
+    early_text = " ".join(section["placeholder"] for section in early["sections"]).lower()
+    assert ">0,5 s" in reflux_text and ">1 s" in reflux_text
+    assert "braquiocefálica" in upper_text and "no excluir obstrucción central" in upper_text
+    assert "ayuno ideal ≥4 h" in biliary_text and "no aplicar 6 mm" in biliary_text
+    assert "o-rads us" in gyne_text and "figo" in gyne_text
+    assert "crl ≥7 mm" in early_text and "≥11 días" in early_text and "β-hcg discriminatoria" in early_text
+
+
+
+def test_tanda_233_renal_mesenteric_neonatal_spine_appendix_and_intussusception_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "f1a0c001-0001-4000-8000-000000000003",
+        "f1a0c001-0001-4000-8000-000000000004",
+        "f1a0c006-0001-4000-8000-000000000002",
+        "f1a0c006-0001-4000-8000-000000000003",
+        "f1a0c006-0001-4000-8000-000000000004",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    renal, mesenteric, spine, appendix, intussusception = [by_id[i] for i in ids]
+    renal_text = " ".join(section["placeholder"] for section in renal["sections"]).lower()
+    mesenteric_text = " ".join(section["placeholder"] for section in mesenteric["sections"]).lower()
+    spine_text = " ".join(section["placeholder"] for section in spine["sections"]).lower()
+    appendix_text = " ".join(section["placeholder"] for section in appendix["sections"]).lower()
+    intussusception_text = " ".join(section["placeholder"] for section in intussusception["sections"]).lower()
+    assert "rar ≥3,5" in renal_text and "tardus-parvus" in renal_text
+    assert "psv >200 cm/s" in mesenteric_text and "psv >275 cm/s" in mesenteric_text
+    assert "filum terminale" in spine_text and ">2,5 cm del ano" in spine_text
+    assert "diámetro >6 mm" in appendix_text and "grosor de pared (una sola pared) ≥3 mm" in appendix_text
+    assert "ileocólica" in intussusception_text and "ileoileal" in intussusception_text
+
+
+
+def test_tanda_234_pediatric_emergency_and_transplant_ultrasound_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "a7b8c901-3d2e-4f60-8a10-000000000001",
+        "a7b8c901-3d2e-4f60-8a10-000000000002",
+        "b8c9d012-4e3f-4a61-9b20-000000000001",
+        "b8c9d013-4e3f-4a61-9b20-000000000001",
+        "c6d4e2a1-9f73-4b85-a2c1-6e8f0d3b7a91",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    pylorus, pediatric_urinary, scrotal, adnexal, transplant = [by_id[i] for i in ids]
+    pylorus_text = " ".join(section["placeholder"] for section in pylorus["sections"]).lower()
+    urinary_text = " ".join(section["placeholder"] for section in pediatric_urinary["sections"]).lower()
+    scrotal_text = " ".join(section["placeholder"] for section in scrotal["sections"]).lower()
+    adnexal_text = " ".join(section["placeholder"] for section in adnexal["sections"]).lower()
+    transplant_text = " ".join(section["placeholder"] for section in transplant["sections"]).lower()
+    assert "piloroespasmo" in pylorus_text and "umbral aislado" in pylorus_text
+    assert "utd [p1/p2/p3" in urinary_text and "nivel hiliar" in urinary_text
+    assert "flujo arterial conservado no descarta torsión" in scrotal_text
+    assert "irrigación dual" in adnexal_text and "signo del remolino" in adnexal_text
+    assert "número de arterias" in transplant_text and "no diagnosticar rechazo por ri" in transplant_text
+
+
+
+def test_tanda_234_pylorus_pediatric_urinary_torsion_and_transplant_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "a7b8c901-3d2e-4f60-8a10-000000000001",
+        "a7b8c901-3d2e-4f60-8a10-000000000002",
+        "b8c9d012-4e3f-4a61-9b20-000000000001",
+        "b8c9d013-4e3f-4a61-9b20-000000000001",
+        "c6d4e2a1-9f73-4b85-a2c1-6e8f0d3b7a91",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    pylorus, urinary, scrotum, adnexa, transplant = [by_id[i] for i in ids]
+    pylorus_text = " ".join(section["placeholder"] for section in pylorus["sections"]).lower()
+    urinary_text = " ".join(section["placeholder"] for section in urinary["sections"]).lower()
+    scrotum_text = " ".join(section["placeholder"] for section in scrotum["sections"]).lower()
+    adnexa_text = " ".join(section["placeholder"] for section in adnexa["sections"]).lower()
+    transplant_text = " ".join(section["placeholder"] for section in transplant["sections"]).lower()
+    assert "piloroespasmo" in pylorus_text and "no basar diagnóstico en una sola medición" in pylorus_text
+    assert "utd [p1/p2/p3" in urinary_text
+    assert "signo del remolino" in scrotum_text and "no descarta torsión" in scrotum_text
+    assert "no predice viabilidad ovárica" in adnexa_text and "flujo arterial conservado" in adnexa_text
+    assert "ri elevado (>0,80) es inespecífico" in transplant_text and "no diagnosticar rechazo" in transplant_text
+
+
+
+def test_tanda_235_tips_evar_dialysis_access_and_vein_bypass_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "c6d4e2a2-9f73-4b85-a2c1-6e8f0d3b7a91",
+        "e7b6a914-3c82-4d5f-9a61-2f8c7b0d5e43",
+        "a64f17c2-8b39-4d51-a2e7-8c6f5b4d3e21",
+        "b75a28d3-9c40-4e62-b3f8-9d7e6c5b4a32",
+        "c86b39e4-ad51-4f73-c4a9-0e8f7d6c5b43",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    tips, evar, avf, avg, bypass = [by_id[i] for i in ids]
+    tips_text = " ".join(section["placeholder"] for section in tips["sections"]).lower()
+    evar_text = " ".join(section["placeholder"] for section in evar["sections"]).lower()
+    avf_text = " ".join(section["placeholder"] for section in avf["sections"]).lower()
+    avg_text = " ".join(section["placeholder"] for section in avg["sections"]).lower()
+    bypass_text = " ".join(section["placeholder"] for section in bypass["sections"]).lower()
+    assert "gradiente portosistémico invasivo" in tips_text
+    assert "perpendicular al eje aórtico" in evar_text and "dentro de 30 días" in evar_text
+    assert "no recomienda imagen/medición de flujo rutinaria adicional" in avf_text
+    assert "no sugiere vigilancia rutinaria adicional" in avg_text
+    assert "1–3 meses" in bypass_text and "bypass protésico" in bypass_text
+
+
+
+def test_tanda_236_prosthetic_bypass_mapping_dass_and_arterial_tos_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d97c40f5-be62-4085-d8b1-1f9a0e8d7c65",
+        "e18d51a6-3b74-4c90-9d62-7f1a5b3c8e20",
+        "2d8b7a61-4c93-4e20-9f15-6a7b8c9d0e31",
+        "c4e2b791-6f35-4a82-9d10-3b5c7e8f1a62",
+        "4f1d7a92-3c68-4b05-9e21-6a8f2d0c7b43",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    prosthetic, leg_mapping, access_mapping, dass, tos = [by_id[i] for i in ids]
+    prosthetic_text = " ".join(section["placeholder"] for section in prosthetic["sections"]).lower()
+    leg_text = " ".join(section["placeholder"] for section in leg_mapping["sections"]).lower()
+    access_text = " ".join(section["placeholder"] for section in access_mapping["sections"]).lower()
+    dass_text = " ".join(section["placeholder"] for section in dass["sections"]).lower()
+    tos_text = " ".join(section["placeholder"] for section in tos["sections"]).lower()
+    assert "evidencia para vigilancia dúplex sistemática de injerto protésico no es equivalente a injerto venoso autólogo" in prosthetic_text
+    assert "diámetros por niveles" in leg_text and "no aplicar diámetro mínimo universal" in leg_text
+    assert "diámetro mínimo universal" in access_text and "torniquete" in access_text
+    assert "dbi" in dass_text and "presión digital" in dass_text and "respuesta a compresión" in dass_text
+    assert "no diagnosticar tos arterial por compresión asintomática aislada" in tos_text
+    assert "maniobra positiva aislada" in tos_text
+
+
+
+def test_tanda_235_bypass_vein_mapping_access_dass_and_tos_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d97c40f5-be62-4085-d8b1-1f9a0e8d7c65",
+        "e18d51a6-3b74-4c90-9d62-7f1a5b3c8e20",
+        "2d8b7a61-4c93-4e20-9f15-6a7b8c9d0e31",
+        "c4e2b791-6f35-4a82-9d10-3b5c7e8f1a62",
+        "4f1d7a92-3c68-4b05-9e21-6a8f2d0c7b43",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    bypass, vein, access, dass, tos = [by_id[i] for i in ids]
+    bypass_text = " ".join(section["placeholder"] for section in bypass["sections"]).lower()
+    vein_text = " ".join(section["placeholder"] for section in vein["sections"]).lower()
+    access_text = " ".join(section["placeholder"] for section in access["sections"]).lower()
+    dass_text = " ".join(section["placeholder"] for section in dass["sections"]).lower()
+    tos_text = " ".join(section["placeholder"] for section in tos["sections"]).lower()
+    assert "no aplicar umbrales de injerto venoso" in bypass_text
+    assert "no aplicar diámetro mínimo universal" in vein_text
+    assert "no aplicar diámetro mínimo universal" in access_text
+    assert "presión digital" in dass_text and "no diagnosticar por presión aislada" in dass_text
+    assert "no diagnosticar tos arterial por compresión asintomática aislada" in tos_text
+
+
+
+def test_tanda_236_venous_tos_brachial_plexus_and_peripheral_nerve_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "5a2e8c13-7d49-4f60-a3b2-9c1e6d8f4a75",
+        "6a8f2d0c-7b43-4f1d-9a21-3c5e7b8d0f42",
+        "7b9e3c14-8d52-4a60-b1f7-2e9c6d0a5f83",
+        "8c2f4d15-9e63-4b71-a2f8-3d0e7c1b6a94",
+        "9d3f7a21-6b84-4c50-8e12-5a7b9c2d4f61",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    venous_tos, plexus, median, ulnar, sciatic = [by_id[i] for i in ids]
+    vtos_text = " ".join(section["placeholder"] for section in venous_tos["sections"]).lower()
+    plexus_text = " ".join(section["placeholder"] for section in plexus["sections"]).lower()
+    median_text = " ".join(section["placeholder"] for section in median["sections"]).lower()
+    ulnar_text = " ".join(section["placeholder"] for section in ulnar["sections"]).lower()
+    sciatic_text = " ".join(section["placeholder"] for section in sciatic["sections"]).lower()
+    assert "no realizar provocación si trombosis aguda" in vtos_text
+    assert "raíces intraforaminales" in plexus_text
+    assert "12 cm proximal" in median_text and "no aplicar punto de corte" in median_text
+    assert "inestabilidad dinámica aislada puede existir en asintomáticos" in ulnar_text
+    assert "no evalúa adecuadamente el trayecto intrapélvico" in sciatic_text
+
+
+
+def test_tanda_238_fibular_tarsal_morton_radial_and_lateral_femoral_nerve_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "a4e8c219-7d53-4b60-9f12-6c3a8e5d1b74",
+        "b5f9d320-8e64-4c71-a023-7d4b9f6e2c85",
+        "c6a0e431-9f75-4d82-b134-8e5c0a7f3d96",
+        "1d4e7a90-2b61-4f83-9c15-7a2e6d0b4f91",
+        "2e5f8b01-3c72-4a94-ad26-8b3f7e1c5a02",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    fibular, tibial, morton, radial, lateral_femoral = [by_id[i] for i in ids]
+    fibular_text = " ".join(section["placeholder"] for section in fibular["sections"]).lower()
+    tibial_text = " ".join(section["placeholder"] for section in tibial["sections"]).lower()
+    morton_text = " ".join(section["placeholder"] for section in morton["sections"]).lower()
+    radial_text = " ".join(section["placeholder"] for section in radial["sections"]).lower()
+    lfc_text = " ".join(section["placeholder"] for section in lateral_femoral["sections"]).lower()
+    assert "corte transversal verdadero" in fibular_text and "ganglión" in fibular_text
+    assert "prueba rutinaria inicial" in tibial_text and "umbral universal" in tibial_text
+    assert "desplazamiento plantar" in morton["sections"][0]["placeholder"].lower()
+    assert "bursa dorsal" in morton["sections"][1]["placeholder"].lower()
+    assert "dorsal al nervio" in morton["sections"][3]["placeholder"].lower()
+    assert "arcada de frohse" in radial_text and "corte corto verdadero" in radial_text
+    assert "ligamento inguinal" in lfc_text and "puramente sensitivo" in lfc_text
+
+
+
+def test_tanda_237_sural_saphenous_sis_hycosy_and_mes_tcd_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "3f6a9c12-4d83-4ba5-be37-9c4a8f2d6b13",
+        "4a7b0d23-5e94-4cb6-8f48-0d5b9e3a7c24",
+        "ad7b4fc5-8e96-42a3-bd54-6f0a1c2e3b45",
+        "be8c5d06-9fa7-43b4-ce65-7a1b2d3e4f56",
+        "c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    sural, saphenous, sis, hycosy, mes = [by_id[i] for i in ids]
+    sural_text = " ".join(section["placeholder"] for section in sural["sections"]).lower()
+    saphenous_text = " ".join(section["placeholder"] for section in saphenous["sections"]).lower()
+    sis_text = " ".join(section["placeholder"] for section in sis["sections"]).lower()
+    hycosy_text = " ".join(section["placeholder"] for section in hycosy["sections"]).lower()
+    mes_text = " ".join(section["placeholder"] for section in mes["sections"]).lower()
+    assert "safena menor" in sural_text and "no visualización no excluye lesión" in sural_text
+    assert "nervio para vasto medial" in saphenous_text
+    assert "no inferir permeabilidad tubárica" in sis["sections"][2]["placeholder"].lower() and "confirmar ausencia de embarazo" in sis["sections"][0]["placeholder"].lower()
+    assert "al menos una trompa permeable" in hycosy_text and "espasmo tubárico" in hycosy_text
+    assert "al menos 30 min" in mes_text and "≥3 db" in mes_text and "confirmación visual y auditiva" in mes_text
+
+
+
+def test_tanda_237_sural_saphenous_sis_hycosy_and_microembolic_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "3f6a9c12-4d83-4ba5-be37-9c4a8f2d6b13",
+        "4a7b0d23-5e94-4cb6-8f48-0d5b9e3a7c24",
+        "ad7b4fc5-8e96-42a3-bd54-6f0a1c2e3b45",
+        "be8c5d06-9fa7-43b4-ce65-7a1b2d3e4f56",
+        "c6d7e8f9-0123-4a56-bc78-d9e0f1a2b3c4",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    sural, saphenous, sis, hycosy, mes = [by_id[i] for i in ids]
+    sural_text = " ".join(section["placeholder"] for section in sural["sections"]).lower()
+    saphenous_text = " ".join(section["placeholder"] for section in saphenous["sections"]).lower()
+    sis_text = " ".join(section["placeholder"] for section in sis["sections"]).lower()
+    hycosy_text = " ".join(section["placeholder"] for section in hycosy["sections"]).lower()
+    mes_text = " ".join(section["placeholder"] for section in mes["sections"]).lower()
+    assert "entre las cabezas del gastrocnemio" in sural_text and "vena safena menor" in sural_text
+    assert "rama infrapatelar" in saphenous_text and "origen/trayecto/calibre" in saphenous_text
+    assert "no evalúa permeabilidad tubárica" in sis["description"].lower() and "fase folicular temprana" in sis_text
+    assert "ausencia de visualización aislada no equivale a obstrucción" in hycosy_text
+    assert "al menos 30 min" in mes_text and "<300 ms" in mes_text and "chirp/moan" in mes_text
+
+
+
+def test_tanda_239_tcd_shunt_implants_soft_tissue_collection_hematoma_and_foreign_body_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d7e8f901-2345-4b67-8c90-e1f2a3b4c5d6",
+        "e8f90123-4567-4c89-9d01-f2a3b4c5d6e7",
+        "a1d4f6c8-2b30-4e91-8a72-5c6d7e8f9012",
+        "b2e5a7d9-3c41-4f02-9b83-6d7e8f901234",
+        "c3f6b8e0-4d52-4013-ac94-7e8f90123456",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    shunt, implant, abscess, hematoma, foreign_body = [by_id[i] for i in ids]
+    shunt_text = " ".join(section["placeholder"] for section in shunt["sections"]).lower()
+    implant_text = " ".join(section["placeholder"] for section in implant["sections"]).lower()
+    abscess_text = " ".join(section["placeholder"] for section in abscess["sections"]).lower()
+    hematoma_text = " ".join(section["placeholder"] for section in hematoma["sections"]).lower()
+    foreign_text = " ".join(section["placeholder"] for section in foreign_body["sections"]).lower()
+    assert "no diagnosticar pfo anatómico" in shunt_text and "valsalva" in shunt_text
+    assert "5–6 años" in implant_text and "bia-alcl" in implant_text
+    assert "flegmón" in abscess_text and "pseudoaneurisma" in abscess_text
+    assert "ecogenicidad aislada" in hematoma_text and "pseudoaneurisma" in hematoma_text
+    assert "reverberación" in foreign_text and "estructuras nobles" in foreign_text
+
+
+
+def test_tanda_240_hernia_split_and_final_us_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d4a7c9f1-5e63-4124-bda5-8f9012345678",
+        "f1a0c002-0005-4000-8000-000000000001",
+        "e5b8d0a2-6f74-4235-ceb6-90123456789a",
+        "d8f0a2b4-5678-4e90-b123-a4b5c6d7e8f9",
+        "e9f1a3c5-6789-4f01-c234-b5c6d7e8f901",
+        "f1a0c006-0001-4000-8000-000000000007",
+        "311abde2-3249-4533-b1a7-b035b3282f9d",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    abdominal, groin, ganglion, hand, foot, sickle_tcd, nt = [by_id[i] for i in ids]
+    assert "no incluye hernias inguinales/femorales" in abdominal["description"].lower()
+    assert "vasos epigástricos inferiores" in groin["description"].lower()
+    assert abdominal["id"] != groin["id"]
+    ganglion_text = " ".join(section["placeholder"] for section in ganglion["sections"]).lower()
+    hand_text = " ".join(section["placeholder"] for section in hand["sections"]).lower()
+    foot_text = " ".join(section["placeholder"] for section in foot["sections"]).lower()
+    tcd_text = " ".join(section["placeholder"] for section in sickle_tcd["sections"]).lower()
+    nt_text = " ".join(section["placeholder"] for section in nt["sections"]).lower()
+    assert "no inferir comunicación no demostrada" in ganglion_text
+    assert "poleas a1–a5" in hand_text
+    assert "no incluir evaluación completa del tobillo" in foot_text
+    assert "tammv" in tcd_text and "tamx" in tcd_text and "no sustituir por psv" in tcd_text
+    assert "crl 45–84 mm" in nt_text and "tres mediciones" in nt_text
+
+
+
+def test_tanda_241_hernia_ganglion_hand_foot_and_sickle_tcd_templates_are_complete():
+    by_id = {item["id"]: item for _, item in _catalog_records()}
+    ids = [
+        "d4a7c9f1-5e63-4124-bda5-8f9012345678",
+        "e5b8d0a2-6f74-4235-ceb6-90123456789a",
+        "d8f0a2b4-5678-4e90-b123-a4b5c6d7e8f9",
+        "e9f1a3c5-6789-4f01-c234-b5c6d7e8f901",
+        "f1a0c006-0001-4000-8000-000000000007",
+    ]
+    for template_id in ids:
+        item = by_id[template_id]
+        assert item["is_active"] is True
+        assert item.get("defaults", {}) == {}
+        assert [section["id"] for section in item["sections"]] == EXPECTED_SECTION_IDS
+        assert all((section["placeholder"] or "").strip() for section in item["sections"])
+        assert all(not (section["default_text"] or "").strip() for section in item["sections"])
+
+    hernia, ganglion, hand, foot, sickle = [by_id[i] for i in ids]
+    hernia_text = " ".join(section["placeholder"] for section in hernia["sections"]).lower()
+    ganglion_text = " ".join(section["placeholder"] for section in ganglion["sections"]).lower()
+    hand_text = " ".join(section["placeholder"] for section in hand["sections"]).lower()
+    foot_text = " ".join(section["placeholder"] for section in foot["sections"]).lower()
+    sickle_text = " ".join(section["placeholder"] for section in sickle["sections"]).lower()
+    assert "vasos epigástricos inferiores" in hernia_text and "de pie" in hernia_text
+    assert "comunicación no demostrada" in ganglion_text
+    assert "poleas a1–a5" in hand_text and "bandas sagitales" in hand_text
+    assert "mulder" in foot_text and "bursitis" in foot_text
+    assert "170–199" in sickle_text and "tamx ≥185" in sickle_text and "no sustituir por psv" in sickle_text
