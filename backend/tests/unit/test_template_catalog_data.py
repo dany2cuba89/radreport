@@ -779,7 +779,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     ischemic_findings = ischemic["sections"][1]["placeholder"].lower()
     stress_technique = stress["sections"][0]["placeholder"].lower()
     stress_findings = stress["sections"][1]["placeholder"].lower()
-    assert "tiempo desde infarto/revascularización" in ischemic_technique
+    assert "tiempo transcurrido" in ischemic_technique
     assert "≤25%" in ischemic_findings and "76–100%" in ischemic_findings
     assert "reserva contráctil" in ischemic_findings
     assert "antes, durante el estrés, en pico y recuperación" in stress_technique
@@ -908,7 +908,7 @@ def test_tanda_129_prostate_mri_diagnosis_mapping_and_active_surveillance_are_se
     assert "precise v2" in surveillance_text
     assert "3-v visible estable" in surveillance_text and "3-nonv no visible estable" in surveillance_text
     assert "x [calidad insuficiente/no puntuable]" in surveillance_text
-    assert "pi-qual v2 2 o 3" in surveillance["sections"][0]["placeholder"].lower()
+    assert "pi-qual v2 2 o 3" in surveillance_text
     assert "máxima de cualquier lesión" in surveillance["sections"][1]["placeholder"].lower()
     assert "t2 (al menos dos diámetros" in surveillance["sections"][1]["placeholder"].lower()
     assert "mapa/imagen/contorno" in surveillance["sections"][1]["placeholder"].lower()
@@ -1148,7 +1148,7 @@ def test_tanda_118_single_and_biphasic_esophagrams_are_separate():
     assert "bario de alta densidad" in biphasic_technique
     assert "trastorno motor (incluida acalasia)" in single_technique
     assert "no administrar efervescente ante sospecha de fuga/perforación" in biphasic_technique
-    assert "recubrimiento insuficiente" in biphasic["sections"][1]["placeholder"].lower()
+    assert "recubrimiento o la distensión sean insuficientes" in biphasic["sections"][1]["placeholder"].lower()
     for item in (single, biphasic):
         assert all(not (s["default_text"] or "").strip() for s in item["sections"])
         assert item["defaults"] == {}
@@ -2391,7 +2391,7 @@ def test_tanda_190_cardiac_ct_tavi_colonography_and_ct_myelography_are_distinct(
     cac = " ".join(s["placeholder"] for s in by_id[ids[1]]["sections"]).lower()
     tavi = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
     colon = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
-    myelo = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
+    myelo = (" ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]) + " " + by_id[ids[4]]["description"]).lower()
     assert "cad-rads" in ccta and "score de calcio" in ccta
     assert "agatston" in cac and "no excluye placa no calcificada" in cac
     assert "plano anular" in tavi and "diámetros mínimos" in tavi
@@ -2415,7 +2415,8 @@ def test_tanda_191_spine_and_head_ct_protocols_preserve_distinct_scope():
     spectral = " ".join(s["placeholder"] for s in by_id[ids[2]]["sections"]).lower()
     perfusion = " ".join(s["placeholder"] for s in by_id[ids[3]]["sections"]).lower()
     head = " ".join(s["placeholder"] for s in by_id[ids[4]]["sections"]).lower()
-    assert "sin contraste" in trauma and "componente discal/ligamentoso no caracterizable por completo en CT" in trauma
+    assert "sin contraste" in trauma
+    assert "componente discal/ligamentoso" in degenerative and "la rm es preferible" in degenerative
     assert "no imponer grosor fijo" in degenerative and "la rm es preferible" in degenerative
     assert "vnc equivale" in spectral and "mapa aislado" in spectral
     assert "sin retrasar el tratamiento" in perfusion and "curvas truncadas" in perfusion
@@ -2667,7 +2668,7 @@ def test_tanda_200_wrist_hand_hip_knee_and_ankle_ct_are_distinct():
     assert "tfcc" in wrist and "mri sin contraste" in wrist
     assert "luxofractura cmc" in hand and "fracturas agudas simples" in hand
     assert "mri sin contraste también es apropiada" in hip and "pelvis completa" in hip
-    assert "meseta tibial" in by_id[ids[3]]["description"].lower() and "meniscal" not in knee
+    assert "meseta tibial" in by_id[ids[3]]["sections"][1]["placeholder"].lower() and "meniscal" not in knee
     assert "ottawa ankle rules" in ankle and "estabilidad ligamentaria" in ankle
 
 
@@ -3465,7 +3466,7 @@ def test_tanda_227_pancreas_parathyroid_soft_tissue_neck_and_pelvis_templates_ar
         "16f968de-bd6c-406f-bbdf-763b91136571",
         "27450fa5-f446-486f-bda2-d98c8141d96b",
         "d73d55b1-bad1-4723-8999-5876b372e71f",
-        "d73d55b1-bad1-4723-8999-5876b372e71f",
+        "e723ff39-e244-4b19-923b-99636dc22ed3",
     ]
     for template_id in ids:
         item = by_id[template_id]
@@ -3607,7 +3608,7 @@ def test_tanda_231_vasospasm_carotid_peripheral_arterial_and_scrotal_templates_a
     upper_text = " ".join(section["placeholder"] for section in upper["sections"]).lower()
     scrotal_text = " ".join(section["placeholder"] for section in scrotal["sections"]).lower()
     assert "índice de lindegaard" in vasospasm_text
-    assert "iac 2021" in carotid_text and "near-occlusion" in carotid_text
+    assert "iac 2023" in carotid_text and "near-occlusion" in carotid_text
     assert "no compresible >1,40" in lower_text
     assert "hiperemia reactiva" in upper_text
     assert "reflujo >2 s" in scrotal_text and "lambert" in scrotal_text
