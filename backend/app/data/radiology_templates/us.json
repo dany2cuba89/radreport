@@ -3609,7 +3609,7 @@
         "label": "Recomendaciones",
         "required": false,
         "default_text": "",
-        "placeholder": "Comunicación con equipo de acceso/cirugía vascular; valorar corrección de inflow/outflow o estrategia de acceso según severidad y anatomía. La compresión que mejora presión/síntomas apoya componente hemodinámico, pero la decisión terapéutica no se basa en un único umbral. No indicar ligadura/revisión automáticamente.",
+        "placeholder": "Comunicación con equipo de acceso/cirugía vascular; valorar corrección de inflow/outflow o estrategia de acceso según severidad y anatomía. La compresión que mejora presión/síntomas apoya componente hemodinámico, pero la decisión terapéutica no se basa en un único umbral. El flujo retrógrado distal aislado, sin síntomas ni alteración de perfusión digital, no establece DASS. No indicar ligadura/revisión automáticamente.",
         "order": 3
       }
     ],
