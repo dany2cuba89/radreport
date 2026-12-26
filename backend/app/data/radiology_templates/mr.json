@@ -3773,7 +3773,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Función del ventrículo sistémico [ ]; válvula AV [ ]; permeabilidad y anatomía de vía Fontan/Glenn [ ]; ramas pulmonares y flujo [ ]; fenestración, trombo y colaterales [ ]; lesiones residuales [ ]; limitaciones de flujo/medición [ ]. La RM no mide directamente presión Fontan ni resistencia vascular pulmonar.",
+        "placeholder": "Función del ventrículo sistémico [ ]; válvula AV [ ]; permeabilidad y anatomía de vía Fontan/Glenn [ ]; ramas pulmonares y flujo [ ]; fenestración, trombo y colaterales [ ]; lesiones residuales [ ]; limitaciones de flujo/medición [ ]. La RM no mide directamente la presión Fontan ni resistencia vascular pulmonar.",
         "order": 2
       },
       {
