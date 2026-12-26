@@ -2461,7 +2461,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "RM cardíaca sincronizada con ECG. Cine en ejes estándar; perfusión de primer paso durante estrés farmacológico [agente, dosis, respuesta] tras gadolinio. Registrar las adquisiciones antes del estrés, durante la infusión, en el pico de estrés y durante la recuperación según el protocolo; indicar qué fases se obtuvieron realmente. Reposo, LGE, mapping o cuantificación de flujo solo si adquiridos. Registrar preparación (cafeína/metilxantinas y fármacos pertinentes), PA, FC, ritmo/ECG, síntomas, respuesta, interrupción, reversión y eventos adversos. Indicar calidad, resolución, artefactos y limitaciones.",
+        "placeholder": "RM cardíaca sincronizada con ECG. Cine en ejes estándar; perfusión de primer paso durante estrés farmacológico [agente, dosis, respuesta] tras gadolinio. Registrar las adquisiciones antes del estrés, durante la infusión, en el pico de estrés y durante la recuperación según el protocolo; indicar qué fases se obtuvieron realmente. Reposo, LGE, mapping o cuantificación de flujo solo si adquiridos. Registrar preparación (cafeína/metilxantinas y fármacos pertinentes), PA, FC, ritmo/ECG, síntomas, respuesta, interrupción, reversión farmacológica (aminofilina cuando esté indicada por el agente y el protocolo) y eventos adversos. Indicar calidad, resolución, artefactos y limitaciones.",
         "order": 0
       },
       {
