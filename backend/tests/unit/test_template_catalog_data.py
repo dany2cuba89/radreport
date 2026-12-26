@@ -794,15 +794,15 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     myocarditis_impression = myocarditis["sections"][2]["placeholder"].lower()
     assert "hematocrito" in myocarditis_technique and "inicio de síntomas" in myocarditis_technique
     assert "rangos locales validados" in myocarditis_technique and "controles de calidad" in myocarditis_technique
-    assert "derrame/pericarditis" in myocarditis_findings and "disfunción sistólica" in myocarditis_findings
+    assert "pericarditis" in myocarditis_findings and "derrame pericárdico" in myocarditis_findings and "disfunción sistólica del vi" in myocarditis_findings
     assert "menor especificidad" in myocarditis_impression
     assert "no establece etiología genética" in cardiomyopathy["sections"][2]["placeholder"].lower()
-    assert "no calcular qp/qs" in congenital["sections"][1]["placeholder"].lower()
+    assert "no calcularlo si hay shunts múltiples" in congenital["sections"][1]["placeholder"].lower()
     assert "circulación fontan" in fontan["name"].lower()
     fontan_text = " ".join(s["placeholder"] for s in fontan["sections"]).lower()
     assert "conducto fontan" in fontan_text and "fenestración" in fontan_text
-    assert "colaterales venovenosas/aortopulmonares" in fontan_text
-    assert "no mide directamente presión fontan" in fontan["sections"][3]["placeholder"].lower()
+    assert "colaterales venovenosas" in fontan_text and "aortopulmonares" in fontan_text
+    assert "no mide directamente la presión fontan" in fontan["sections"][2]["placeholder"].lower()
     assert "tetralogía de fallot reparada" in tof["name"].lower()
     tof_text = " ".join(s["placeholder"] for s in tof["sections"]).lower()
     assert "fracción regurgitante" in tof_text
@@ -812,39 +812,40 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     iron_text = " ".join(s["placeholder"] for s in iron["sections"]).lower()
     assert "multi-eco gre t2*" in iron_text
     assert "septo interventricular" in iron_text and "1,5 t" in iron_text
-    assert "no trasladar directamente los umbrales de 1,5 t a 3 t" in iron["sections"][1]["placeholder"].lower()
+    assert "no extrapolar esos umbrales a 3 t" in iron["sections"][1]["placeholder"].lower()
     assert "t2* cardíaca y hepática son mediciones independientes" in iron["sections"][3]["placeholder"].lower()
     assert "amiloidosis" in amyloidosis["name"].lower()
     amy_text = " ".join(s["placeholder"] for s in amyloidosis["sections"]).lower()
     assert "lGE preferiblemente psir".lower() in amyloidosis["sections"][0]["placeholder"].lower()
     assert "hematocrito" in amyloidosis["sections"][0]["placeholder"].lower()
     assert "no cuantificar porcentaje de lge" in amyloidosis["sections"][1]["placeholder"].lower()
-    assert "no distingue de forma definitiva al frente a attr" in amyloidosis["sections"][2]["placeholder"].lower()
+    assert "no distingue de forma definitiva al de attr" in amyloidosis["sections"][2]["placeholder"].lower()
     assert "cadenas ligeras libres" in amyloidosis["sections"][3]["placeholder"].lower()
     assert "sarcoidosis cardíaca" in sarcoidosis["name"].lower()
     sarcoid_text = " ".join(s["placeholder"] for s in sarcoidosis["sections"]).lower()
     assert "septo basal" in sarcoid_text and "pared libre vd" in sarcoid_text
     assert "no imponer umbral cuantitativo universal" in sarcoidosis["sections"][1]["placeholder"].lower()
     assert "lGE es inespecífico".lower() in sarcoidosis["sections"][2]["placeholder"].lower()
-    assert "ausencia de lge no excluye" in sarcoidosis["sections"][2]["placeholder"].lower()
+    assert "ausencia de lge o una cmr normal no excluye" in sarcoidosis["sections"][2]["placeholder"].lower()
     assert "fdg-pet cardíaco" in sarcoidosis["sections"][3]["placeholder"].lower()
     assert "miocardiopatía hipertrófica" in hcm["name"].lower()
     hcm_text = " ".join(s["placeholder"] for s in hcm["sections"]).lower()
     assert "espesor máximo telediastólico por segmento" in hcm_text
     assert "sam/contacto septal/lvot" in hcm_text
-    assert "aneurisma apical" in hcm_text and "no atribuir etiología" in hcm_text
+    assert "aneurisma apical" in hcm_text and "no determina por sí sola etiología genética" in hcm_text
     assert "miocardiopatía arritmogénica" in arvc["name"].lower()
     arvc_text = " ".join(s["placeholder"] for s in arvc["sections"]).lower()
-    assert "acinesia, discinesia o abombamiento" in arvc_text
+    assert "acinesia/discinesia/abombamiento" in arvc_text
     assert "nomogramas validados por edad, sexo y superficie corporal" in arvc_text
-    assert "excluir realce de unión septal aislado" in arvc_text
+    assert "excluir realce aislado de unión septal" in arvc_text
     assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
-    assert "grasa miocárdica" in arvc_text and "no es criterio aislado" in arvc_text
+    assert "grasa miocárdica" in arvc_text and "grasa aislada no es criterio diagnóstico" in arvc_text
     assert "no diagnosticar por grasa aislada" in arvc["sections"][2]["placeholder"].lower()
     congenital_flow = congenital["sections"][0]["placeholder"].lower()
     assert "venc" in congenital_flow and "corrección de fondo" in congenital_flow
-    assert "flujo neto/anterógrado/retrógrado" in congenital_flow
-    assert "shunts múltiples" in congenital_flow
+    congenital_findings = congenital["sections"][1]["placeholder"].lower()
+    assert "flujo neto/anterógrado/retrógrado" in congenital_findings
+    assert "shunts múltiples" in congenital_findings
 
 
 def test_autologous_labeled_leukocyte_scintigraphy_uses_tracer_specific_windows():

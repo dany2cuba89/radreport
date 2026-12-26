@@ -2517,7 +2517,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Volúmenes, FEVI/FEVD y motilidad. Dominio T2: edema por T2 mapping o imagen T2. Dominio T1: T1 nativo/ECV elevado o LGE no isquémico. Describir distribución, segmentos AHA, extensión y pericardio. Derrame y disfunción sistólica son hallazgos de apoyo, no sustituyen los dominios principales. Interpretar valores frente a referencias locales validadas para campo/equipo/secuencia.",
+        "placeholder": "Volúmenes, FEVI/FEVD y motilidad. Dominio T2: edema por T2 mapping o imagen T2. Dominio T1: T1 nativo/ECV elevado o LGE no isquémico. Describir distribución, segmentos AHA y extensión. Evaluar el pericardio: derrame pericárdico, engrosamiento y signos de inflamación (aumento de señal T2 y/o realce en LGE) compatibles con pericarditis, si son evaluables. Registrar disfunción sistólica del VI regional o global. Los signos de pericarditis, incluido el derrame pericárdico, y la disfunción sistólica ventricular son criterios de apoyo; no sustituyen los dominios principales T1/T2. Interpretar valores frente a referencias locales validadas para campo/equipo/secuencia.",
         "order": 1
       },
       {
@@ -3757,7 +3757,7 @@
         "label": "Técnica",
         "required": true,
         "default_text": "",
-        "placeholder": "Indicación [seguimiento rutinario / deterioro clínico / hipoxemia / arritmia / sospecha de trombo u obstrucción]. Anatomía quirúrgica y tipo de Fontan (atriopulmonar, túnel lateral, conducto extracardíaco), fecha, fenestración y reintervenciones [ ]. Cine bSSFP de ventrículo sistémico y anatomía; angiografía según indicación; contraste de fase en aorta, ramas pulmonares, SVC/IVC/conducto y venas pulmonares según pregunta. Documentar VENC, plano perpendicular, FC, aliasing/corrección de fondo y calidad. Contraste IV según pregunta y protocolo; no inferir hemodinámica invasiva.",
+        "placeholder": "Indicación [seguimiento rutinario / deterioro clínico / hipoxemia / arritmia / sospecha de trombo u obstrucción]. Anatomía quirúrgica y tipo de Fontan (atriopulmonar, túnel lateral o conducto Fontan extracardíaco), fecha, fenestración y reintervenciones [ ]. Cine bSSFP de ventrículo sistémico y anatomía; angiografía según indicación; contraste de fase en aorta, ramas pulmonares, SVC/IVC/conducto y venas pulmonares según pregunta. Documentar VENC, plano perpendicular, FC, aliasing/corrección de fondo y calidad. Contraste IV según pregunta y protocolo; no inferir hemodinámica invasiva.",
         "order": 0
       },
       {
@@ -3765,7 +3765,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Ventrículo sistémico/dominante: morfología, VTD/VTS indexados, FE, masa y motilidad [ ]; válvula AV sistémica: regurgitación/estenosis [ ]. Vía Glenn/Fontan: calibre, estenosis, compresión, trombo, fenestración/fuga [ ]. Ramas pulmonares: diámetros y distribución diferencial de flujo [ ]. Venas cavas/hepáticas/pulmonares [ ]. Colaterales veno-venosas y aortopulmonares [si evaluables]; flujos por vaso y balance, método de estimación de colaterales [ ]. Residual shunt [ ]. Hígado/linfáticos solo si incluidos y evaluados. No forzar Qp/Qs ni inferir presiones/resistencias si colaterales, streaming o anatomía hacen inválidos los supuestos; señalar limitaciones.",
+        "placeholder": "Ventrículo sistémico/dominante: morfología, VTD/VTS indexados, FE, masa y motilidad [ ]; válvula AV sistémica: regurgitación/estenosis [ ]. Vía Glenn/Fontan: calibre, estenosis, compresión, trombo, fenestración/fuga [ ]. Ramas pulmonares: diámetros y distribución diferencial de flujo [ ]. Venas cavas/hepáticas/pulmonares [ ]. Colaterales venovenosas y aortopulmonares [si evaluables]; flujos por vaso y balance, método de estimación de colaterales [ ]. Residual shunt [ ]. Hígado/linfáticos solo si incluidos y evaluados. No forzar Qp/Qs ni inferir presiones/resistencias si colaterales, streaming o anatomía hacen inválidos los supuestos; señalar limitaciones.",
         "order": 1
       },
       {
@@ -3813,7 +3813,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "VD/VI: VTD/VTS indexados, FE, masa y motilidad regional [ ]; contornos completos y convención de fase [ ]. Insuficiencia pulmonar: volumen y fracción regurgitante [ ]; estenosis [ ]. Tracto de salida/parche: dimensiones, aneurisma/disquinesia/estenosis [ ]. AP principal/ramas: diámetros, estenosis y flujos diferenciales [ ]. Válvula tricúspide/aórtica [ ]; VSD residual/shunts y colaterales aortopulmonares [ ]. LGE/cicatriz [si adquirido]. Describir relación entre carga de volumen, función y anatomía; no inferir umbral terapéutico aislado.",
+        "placeholder": "VD/VI: VTD/VTS indexados, FE, masa y motilidad regional [ ]; contornos completos y convención de fase [ ]. Insuficiencia pulmonar: volumen y fracción regurgitante [ ]; estenosis [ ]. Tracto de salida del VD/parche: dimensiones, aneurisma/disquinesia del parche y estenosis [ ]. AP principal/ramas: diámetros, estenosis y flujos diferenciales [ ]. Válvula tricúspide/aórtica [ ]; VSD residual/shunts y colaterales aortopulmonares [ ]. LGE/cicatriz [si adquirido]. Describir relación entre carga de volumen, función y anatomía; no inferir umbral terapéutico aislado.",
         "order": 1
       },
       {
@@ -3965,7 +3965,7 @@
         "label": "Impresión Diagnóstica",
         "required": true,
         "default_text": "",
-        "placeholder": "Hallazgos [no sugestivos/equívocos/sugestivos] de afectación cardíaca por sarcoidosis en contexto clínico [ ]. Describir patrón LGE, función y edema/mapping [ ]. LGE es inespecífico y puede solaparse con miocarditis y otras miocardiopatías; representa lesión/fibrosis y no prueba por sí solo inflamación activa. CMR normal reduce probabilidad en contexto de baja sospecha, pero no excluye enfermedad temprana si la probabilidad clínica es alta.",
+        "placeholder": "Hallazgos [no sugestivos/equívocos/sugestivos] de afectación cardíaca por sarcoidosis en contexto clínico [ ]. Describir patrón LGE, función y edema/mapping [ ]. LGE es inespecífico y puede solaparse con miocarditis y otras miocardiopatías; representa lesión/fibrosis y no prueba por sí solo inflamación activa. La ausencia de LGE o una CMR normal no excluye enfermedad temprana cuando la probabilidad clínica es alta; una CMR normal reduce la probabilidad especialmente en contextos de baja sospecha.",
         "order": 2
       },
       {
