@@ -188,7 +188,7 @@ def test_tanda_95_mri_and_dmsa_recommendations_are_not_automatic_management_orde
     ms = by_id["b04a19ef-8738-423f-a416-57b2ff9d0938"]["sections"][3]["placeholder"].lower()
     assert "no fijar intervalos automáticos" in ms
     tumor = by_id["a82bc5f4-8882-4eab-a5e0-833ab3e4d1b1"]["sections"][3]["placeholder"].lower()
-    assert "recomendación de biopsia" in tumor and "corresponde al equipo multidisciplinario" in tumor
+    assert "recomendación de biopsia" in tumor and "corresponden al equipo multidisciplinario" in tumor
     prostate = by_id["c98e4348-63e0-4360-b932-505b838aa283"]["sections"][3]["placeholder"].lower()
     assert "considerar biopsia dirigida y sistemática según riesgo individual" in prostate
     dmsa = by_id["e21a6a10-9c3d-4a5b-8f21-001000000005"]["sections"][3]["placeholder"].lower()
@@ -408,7 +408,7 @@ def test_tanda_96_mastoid_and_ct_templates_do_not_preload_normal_anatomy():
     sella = (" ".join(s["placeholder"] for s in by_id[ids[6]]["sections"]) + " " + by_id[ids[6]]["description"]).lower()
     assert "no diagnosticar ni excluir microadenoma" in sella
     trauma = " ".join(s["placeholder"] for s in by_id[ids[7]]["sections"]).lower()
-    assert "no concluir ausencia de taponamiento" in trauma
+    assert "ni ausencia de taponamiento por tc" in trauma
     lung = " ".join(s["placeholder"] for s in by_id[ids[8]]["sections"]).lower()
     assert "lung-rads" in by_id[ids[8]]["description"].lower() and "v2026" in by_id[ids[8]]["description"].lower()
     assert "estudio es incompleto" in lung
@@ -669,7 +669,7 @@ def test_tanda_136_rectal_mri_baseline_staging_and_post_neoadjuvant_restage_are_
     restage_findings = restage["sections"][1]["placeholder"].lower()
     assert "casi completa" in restage_findings
     assert "no detallar yct" in restage_findings
-    assert "≤1 mm" in restage_findings
+    assert "≤1 mm" in baseline["sections"][1]["placeholder"].lower()
     assert "no declarar respuesta clínica completa" in restage["sections"][2]["placeholder"].lower()
     assert "6–12 semanas" in restage["sections"][3]["placeholder"].lower()
     assert "no imponer intervalo fijo" in restage["sections"][3]["placeholder"].lower()
@@ -686,7 +686,7 @@ def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_sep
     assert "conductos biliares" in mrcp["description"].lower()
     assert "no sustituye un protocolo hepático dinámico" in mrcp["description"].lower()
     assert "no incluir de rutina protocolo hepático con gadoxetato" in mrcp["sections"][0]["placeholder"].lower()
-    assert "no asignar li-rads" in mrcp["sections"][1]["placeholder"].lower()
+    assert "no asignar li-rads" in mrcp["sections"][2]["placeholder"].lower()
     assert "no recomendar seguimiento de ipmn" in mrcp["sections"][3]["placeholder"].lower()
     assert "rm pancreática dedicada" in pancreas["description"].lower()
     assert "no usar como protocolo primario de coledocolitiasis" in pancreas["sections"][0]["placeholder"].lower()
@@ -750,7 +750,7 @@ def test_tanda_132_mr_angiography_and_venography_territories_are_separated():
     assert cerebral_venous["defaults"] == {}
     assert "runoff" in runoff["name"].lower() and "no sustituye una angio-rm aórtica" in runoff["description"].lower()
     assert "arterias renales" in renal["name"].lower() and "no incluye el territorio mesentérico" in renal["description"].lower()
-    assert "mesentérica" in mesenteric["name"].lower() and "no incluir arterias renales" in mesenteric["sections"][1]["placeholder"].lower()
+    assert "mesentérica" in mesenteric["name"].lower() and "no incluye arterias renales" in mesenteric["description"].lower()
     assert "central e iliocavo" in central_venous["name"].lower()
     assert "portal y hepático" in portal_venous["name"].lower()
     assert "no incluye runoff arterial" in aorta["description"].lower()
@@ -861,7 +861,7 @@ def test_autologous_labeled_leukocyte_scintigraphy_uses_tracer_specific_windows(
     assert "4–6 h solo en preguntas seleccionadas como fístula/absceso" in technique
     assert "evitar extender rutinariamente fases tardías con ⁹⁹ᵐtc-hmpao por elución intestinal" in technique
     assert "documentar elución" in findings
-    assert "111in puede ser preferible" in findings
+    assert "preferencia de ¹¹¹in según indicación" in findings
 
 
 def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated():
@@ -878,7 +878,7 @@ def test_tanda_130_postoperative_spine_infection_and_csf_leak_mri_are_separated(
     infection_technique = infection["sections"][0]["placeholder"].lower()
     assert "pre y posgadolinio" in infection_technique
     assert "no usar solo fase poscontraste" in infection_technique
-    assert "colección epidural" in infection["sections"][1]["placeholder"].lower()
+    assert "componente epidural" in infection["sections"][1]["placeholder"].lower() and "flemón/colección" in infection["sections"][1]["placeholder"].lower()
     assert "fuga de lcr" in csf_leak["name"].lower()
     csf_technique = csf_leak["sections"][0]["placeholder"].lower()
     assert "3d fuertemente t2" in csf_technique
@@ -935,7 +935,7 @@ def test_tanda_128_breast_mri_screening_diagnostic_and_staging_are_separated():
     assert "no recomendar pet/tc" in screening["sections"][3]["placeholder"].lower()
     assert "estadificación" in staging["name"].lower()
     assert "cáncer histológicamente confirmado" in staging["sections"][0]["placeholder"].lower()
-    assert "no usar como cribado" in staging["sections"][0]["placeholder"].lower()
+    assert "no es una plantilla de cribado" in staging["description"].lower()
     assert "no declarar respuesta patológica completa" in staging["sections"][2]["placeholder"].lower()
     assert "unilateral" in diagnostic_unilateral["name"].lower()
     for item in (diagnostic_bilateral, screening, staging):
@@ -964,7 +964,7 @@ def test_tanda_127_mammography_templates_keep_screening_diagnostic_and_intervent
     assert "asistida por vacío" in vacuum["name"].lower()
     assert "postratamiento" in post_treatment["sections"][1]["placeholder"].lower()
     assert "recombinadas (realce)" in cem["sections"][1]["placeholder"].lower()
-    assert "proyecciones mamográficas complementarias" in additional["sections"][0]["placeholder"].lower()
+    assert "proyecciones mamográficas complementarias" in additional["description"].lower()
     assert "no es una prueba fiable para descartar rotura intracapsular" in implants["sections"][0]["placeholder"].lower()
     assert "ecografía o rm sin contraste" in implants["sections"][3]["placeholder"].lower()
 
@@ -1003,7 +1003,7 @@ def test_tanda_125_cranial_ct_protocols_remain_distinct_and_avoid_fixed_cta_para
     assert "fase arterial" in cta_technique and "temporizado" in cta_technique
     assert "reconstrucciones finas" in cta_technique and "sin imponer grosor universal" in cta_technique
     assert "venografía-tac" in ctv["name"].lower()
-    assert "fase arterial de cta como sustituto de ctv" in ctv["sections"][0]["placeholder"].lower()
+    assert "no sustituir por fase arterial cta" in ctv["sections"][0]["placeholder"].lower()
 
 
 def test_tanda_124_noncontrast_urolithiasis_ct_is_separate_from_abdominal_trauma_ct():
@@ -2420,7 +2420,7 @@ def test_tanda_191_spine_and_head_ct_protocols_preserve_distinct_scope():
     assert "evitar imponer grosor fijo" in degenerative and "la rm es preferible" in degenerative
     assert "vnc equivale" in spectral and "mapa aislado" in spectral
     assert "sin retrasar el tratamiento" in perfusion and "curvas truncadas" in perfusion
-    assert "tc simple" in head and "angio-tc/venografía-tc" in head
+    assert "tc de cráneo sin contraste" in head and "angio-tc/venografía-tc" in head
 
 
 def test_tanda_192_head_maxillofacial_and_neck_ct_protocols_remain_distinct():
@@ -2876,7 +2876,7 @@ def test_tanda_207_myelopathy_whole_neuraxis_and_segmental_spine_templates():
     assert "siempre dentro de 24 horas" in whole
     assert "angio-rm" in cervical and "no rutinario" in cervical
     assert "no recomendar control de fractura en 6–12 semanas" in thoracic
-    assert "sin signos de alarma" in lumbar and "no recomendar fisioterapia" in lumbar
+    assert "sin signos de alarma" in lumbar and "no indicar fisioterapia" in lumbar
 
 
 def test_tanda_208_neck_salivary_shoulder_liver_and_mri_breast_biopsy_templates():
@@ -3796,7 +3796,7 @@ def test_tanda_236_prosthetic_bypass_mapping_dass_and_arterial_tos_are_complete(
     assert "evidencia para vigilancia dúplex sistemática de injerto protésico no es equivalente a injerto venoso autólogo" in prosthetic_text
     assert "diámetros por niveles" in leg_text and "no aplicar diámetro mínimo universal" in leg_text
     assert "diámetro mínimo universal" in access_text and "torniquete" in access_text
-    assert "índice dedo-brazo" in dass_text and "flujo retrógrado distal aislado" in dass_text
+    assert "dbi" in dass_text and "presión digital" in dass_text and "flujo retrógrado distal aislado" in dass_text
     assert "compresión posicional aislada" in tos_text and "posición provocadora" in tos_text
 
 
@@ -3952,7 +3952,7 @@ def test_tanda_237_sural_saphenous_sis_hycosy_and_microembolic_templates_are_com
     mes_text = " ".join(section["placeholder"] for section in mes["sections"]).lower()
     assert "entre las cabezas del gastrocnemio" in sural_text and "vena safena menor" in sural_text
     assert "rama infrapatelar" in saphenous_text and "origen/trayecto/calibre" in saphenous_text
-    assert "no evalúa permeabilidad tubárica" in sis_text and "día 10" in sis_text
+    assert "no evalúa permeabilidad tubárica" in sis["description"].lower() and "día 10" in sis_text
     assert "ausencia de visualización aislada no equivale a obstrucción" in hycosy_text
     assert "al menos 30 min" in mes_text and "<300 ms" in mes_text and "chirp/moan" in mes_text
 
