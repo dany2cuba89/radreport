@@ -693,7 +693,7 @@ def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_sep
     assert "ct/mri li-rads v2018 solo a adultos de población de riesgo elegible" in liver["description"].lower()
     assert "solo si el algoritmo v2018 es aplicable" in liver["sections"][2]["placeholder"].lower()
     assert "mrcp solo si existe pregunta biliar adicional" in liver["sections"][0]["placeholder"].lower()
-    assert "suprarrenal" in renal["description"].lower() and "plantilla específica separada" in renal["description"].lower()
+    assert "suprarrenal" in renal["description"].lower() and "no utilizar para masas sólidas ni para nódulos suprarrenales" in renal["description"].lower()
     assert "no utilizar esta plantilla para caracterizar suprarrenales" in renal["sections"][0]["placeholder"].lower()
     assert "bosniak v2019" in renal["sections"][1]["placeholder"].lower()
     assert "rm suprarrenal" in adrenal["name"].lower()
@@ -788,7 +788,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "comparar estrés/reposo solo si ambos se adquirieron" in stress_findings
     assert "artefacto de banda oscura" in stress_findings
     assert "criterios lake louise revisados" in myocarditis["sections"][2]["placeholder"].lower()
-    assert "al menos un marcador t1-based y uno t2-based" in myocarditis["sections"][0]["placeholder"].lower()
+    assert "al menos una técnica t2-based" in myocarditis["sections"][0]["placeholder"].lower() and "una técnica t1-based" in myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_technique = myocarditis["sections"][0]["placeholder"].lower()
     myocarditis_findings = myocarditis["sections"][1]["placeholder"].lower()
     myocarditis_impression = myocarditis["sections"][2]["placeholder"].lower()
