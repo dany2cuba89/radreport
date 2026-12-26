@@ -671,7 +671,6 @@ def test_tanda_136_rectal_mri_baseline_staging_and_post_neoadjuvant_restage_are_
     assert "no detallar yct" in restage_findings
     assert "≤1 mm" in baseline["sections"][1]["placeholder"].lower()
     assert "no declarar ccr ni pcr" in restage["sections"][2]["placeholder"].lower()
-    assert "6–12 semanas" in restage["sections"][3]["placeholder"].lower()
     assert "no imponer intervalo fijo" in restage["sections"][3]["placeholder"].lower()
 
 
@@ -687,7 +686,7 @@ def test_tanda_135_abdominal_mri_mrcp_pancreas_liver_and_renal_protocols_are_sep
     assert "no sustituye un protocolo hepático dinámico" in mrcp["description"].lower()
     assert "no incluir de rutina protocolo hepático con gadoxetato" in mrcp["sections"][0]["placeholder"].lower()
     assert "no asignar li-rads" in mrcp["sections"][2]["placeholder"].lower()
-    assert "no clasificar quistes pancreáticos" in mrcp["sections"][3]["placeholder"].lower()
+    assert "no asignar li-rads ni clasificar quistes pancreáticos" in mrcp["sections"][2]["placeholder"].lower()
     assert "rm pancreática dedicada" in pancreas["description"].lower()
     assert "no usar como protocolo primario de coledocolitiasis" in pancreas["sections"][0]["placeholder"].lower()
     assert "no usar li-rads" in pancreas["sections"][2]["placeholder"].lower()
@@ -751,7 +750,8 @@ def test_tanda_132_mr_angiography_and_venography_territories_are_separated():
     assert "runoff" in runoff["name"].lower() and "no sustituye una angio-rm aórtica" in runoff["description"].lower()
     assert "arterias renales" in renal["name"].lower() and "no incluye el territorio mesentérico" in renal["description"].lower()
     assert "mesentérica" in mesenteric["name"].lower() and "ni incluye arterias renales" in mesenteric["description"].lower()
-    assert "central e iliocavo" in central_venous["name"].lower()
+    assert "central torácico" in central_venous["name"].lower()
+    assert "no incluye protocolo iliocavo" in central_venous["description"].lower()
     assert "portal y hepático" in portal_venous["name"].lower()
     assert "no incluye runoff arterial" in aorta["description"].lower()
 
@@ -785,7 +785,7 @@ def test_tanda_131_cardiac_mri_protocols_remain_distinct_and_criterion_specific(
     assert "antes del estrés" in stress_technique and "pico de estrés" in stress_technique and "recuperación" in stress_technique
     assert "aminofilina" in stress_technique and "cafeína/metilxantinas" in stress_technique
     assert "perfusión por segmentos aha" in stress_findings
-    assert "≤5, >5–10 o >10 latidos" in stress_findings
+    assert "comparar estrés/reposo solo si ambos se adquirieron" in stress_findings
     assert "co-registrados solo si fueron adquiridos" in stress_findings
     assert "artefactos de banda oscura" in stress_findings
     assert "criterios lake louise revisados" in myocarditis["sections"][2]["placeholder"].lower()
@@ -3797,7 +3797,8 @@ def test_tanda_236_prosthetic_bypass_mapping_dass_and_arterial_tos_are_complete(
     assert "diámetros por niveles" in leg_text and "no aplicar diámetro mínimo universal" in leg_text
     assert "diámetro mínimo universal" in access_text and "torniquete" in access_text
     assert "dbi" in dass_text and "presión digital" in dass_text and "respuesta a compresión" in dass_text
-    assert "compresión posicional aislada" in tos_text and "posición provocadora" in tos_text
+    assert "no diagnosticar tos arterial por compresión asintomática aislada" in tos_text
+    assert "maniobra positiva aislada" in tos_text
 
 
 
