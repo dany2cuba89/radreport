@@ -1685,7 +1685,7 @@
         "label": "Hallazgos",
         "required": true,
         "default_text": "",
-        "placeholder": "Riñones D/I: longitud bipolar, contorno, ecogenicidad comparada con hígado/bazo, diferenciación corticomedular y espesor parenquimatoso [ ]. Sistema colector: pelvis AP [mm], cálices/uréter visible, grado de dilatación [ ]; litiasis [localización/tamaño/sombra]; lesión quística/sólida [ ]. Quiste simple: anecoico, pared fina, refuerzo posterior y sin septos/componente sólido; no asignar Bosniak por US convencional. Vejiga: volumen/distensión, pared, contenido, lesión/divertículo [ ]; jets ureterales [si evaluados]; residuo postmiccional [mL y método] solo si medido. Próstata [si solicitada y visible: 3 ejes, volumen, protrusión intravesical]. Limitaciones [ ].",
+        "placeholder": "Riñones D/I: longitud bipolar, contorno, ecogenicidad comparada con hígado/bazo, diferenciación corticomedular y espesor parenquimatoso [ ]. Sistema colector: pelvis AP [mm], cálices/uréter visible, grado de dilatación [ ]; litiasis [localización/tamaño/sombra]; lesión quística/sólida [ ]. Quiste simple: anecoico, pared fina, refuerzo posterior y sin septos/componente sólido; no asignar Bosniak por US convencional. Vejiga: volumen/distensión, pared, contenido, lesión/divertículo [ ]; jets ureterales [si evaluados]; residuo postmiccional [mL y método] solo si medido. Próstata [si solicitada y visible: 3 ejes, volumen, protrusión intravesical]. La medición transabdominal no equivale a un estudio prostático transrectal. Limitaciones [ ].",
         "order": 1
       },
       {
