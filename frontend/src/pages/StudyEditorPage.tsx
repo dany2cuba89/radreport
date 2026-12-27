@@ -299,13 +299,19 @@ export function StudyEditorPage() {
 
     if (resolvedTemplate) {
       setSelectedTemplate(resolvedTemplate);
+      const structuredData = study.structured_data || {};
+      const hasSavedSectionContent = Object.values(structuredData).some(
+        (value) => String(value ?? "").trim().length > 0
+      );
       const sectionsData = resolvedTemplate.sections.map((s: TemplateSection, idx: number) => ({
         id: s.id,
         label: s.label,
         required: s.required,
-        content: study.structured_data && Object.prototype.hasOwnProperty.call(study.structured_data, s.id)
-          ? String(study.structured_data[s.id] ?? "")
-          : (s.default_text || ""),
+        // Si el estudio aún no contiene dictado, convertir la guía de la plantilla
+        // en contenido editable. Si ya hay dictado, respetar incluso las secciones vacías.
+        content: hasSavedSectionContent && Object.prototype.hasOwnProperty.call(structuredData, s.id)
+          ? String(structuredData[s.id] ?? "")
+          : (s.default_text?.trim() ? s.default_text : (s.placeholder || "")),
         placeholder: s.placeholder || "",
         order: idx,
       }));
@@ -520,7 +526,8 @@ export function StudyEditorPage() {
         id: s.id,
         label: s.label,
         required: s.required,
-        content: s.default_text || "",
+        // La guía de la plantilla es el punto de partida editable del informe.
+        content: s.default_text?.trim() ? s.default_text : (s.placeholder || ""),
         placeholder: s.placeholder || "",
         order: idx,
       }));
@@ -1513,7 +1520,7 @@ export function StudyEditorPage() {
                       <textarea
                         {...register(`sections.${index}.content`)}
                         rows={4}
-                        className="w-full px-3 py-2 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 resize-y font-medium"
+                        className="w-full px-3 py-2 border border-slate-200 rounded-xl bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 resize-y"
                         placeholder={watch(`sections.${index}.placeholder`) || "Contenido de la sección..."}
                       />
                       {errors.sections?.[index]?.content && (
